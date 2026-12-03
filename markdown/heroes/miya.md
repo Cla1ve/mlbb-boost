@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 49,96% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,00% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -69,8 +69,8 @@ C
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
--   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -462,7 +462,7 @@ C
 
 ### Кто контрит Мию
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 ### Кого контрит Мия
 
@@ -557,7 +557,7 @@ C
 
 Кто контрит Мию в MLBB?
 
-За последние 30 дней Мию чаще всего обыгрывают Сабер, Обсидия, Москов, Харит и Иритель.
+За последние 30 дней Мию чаще всего обыгрывают Сабер, Обсидия, Харит, Москов и Иритель.
 
 Как играть за Мию?
 
@@ -565,7 +565,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-49,96% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+50,00% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -573,7 +573,7 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 59-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,3% матчей (бан 1,7%) и выигрывает 50,0%.
+Тир C, 59-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 1,7%) и выигрывает 50,0%.
 
 Какая сборка на Мию лучшая?
 

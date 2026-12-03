@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,00% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,04% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№26**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **45,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -322,7 +322,7 @@ D
 
 ### Кто контрит Матильду
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Матильда
 
@@ -391,7 +391,7 @@ D
 
 Кто контрит Матильду в MLBB?
 
-За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Хелкарт и Бенедетта.
+За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Бенедетта и Хелкарт.
 
 Как играть за Матильду?
 
@@ -399,7 +399,7 @@ D
 
 Какой процент побед у Матильды сейчас?
 
-44,00% в Мифической славе за последние 7 дней и 44,41% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+44,04% в Мифической славе за последние 7 дней и 44,40% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -407,7 +407,7 @@ D
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 109-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,2%) и выигрывает 44,0%.
+Тир D, 109-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,2%) и выигрывает 44,0%.
 
 Какая сборка на Матильду лучшая?
 

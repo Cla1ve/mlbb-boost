@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.80% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.79% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-69.5%
+69.3%
 
 Mythical Glory, 7 days
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -419,11 +419,11 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Marcel counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Best teammates for Marcel
 
@@ -530,7 +530,7 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Johnson.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Chip.
 
 How do you play Marcel?
 
@@ -538,7 +538,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-56.80% at Mythical Glory over the last 7 days and 57.26% across all ranks over 30 days, as of 1 December 2026.
+56.79% at Mythical Glory over the last 7 days and 57.24% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Marcel play?
 
@@ -546,7 +546,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 73.0% of matches (banned in 69.5%) and wins 56.8%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.9% of matches (banned in 69.3%) and wins 56.8%.
 
 What is the best build for Marcel?
 

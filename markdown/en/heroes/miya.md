@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 49.96% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.00% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
--   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -462,7 +462,7 @@ Increased her early to mid game mobility and mid to late game damage.
 
 ### Who counters Miya
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ### Who Miya counters
 
@@ -557,7 +557,7 @@ The Moon Elves rushed out from the trees and caught the Abyss legion completely 
 
 Who counters Miya in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Obsidia, Moskov, Harith and Irithel.
+Over the last 30 days the toughest opponents are Saber, Obsidia, Harith, Moskov and Irithel.
 
 How do you play Miya?
 
@@ -565,7 +565,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-49.96% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 1 December 2026.
+50.00% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Miya play?
 
@@ -573,7 +573,7 @@ Marksman, played in the Gold Lane.
 
 Is Miya strong in the current meta?
 
-Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.3% of matches (banned in 1.7%) and wins 50.0%.
+Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 1.7%) and wins 50.0%.
 
 What is the best build for Miya?
 

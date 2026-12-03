@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -322,7 +322,7 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Who Hylos counters
 
@@ -361,7 +361,7 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Vale, Nana and Silvanna.
+Over the last 30 days the toughest opponents are Layla, Vale, Nana, Silvanna and Zilong.
 
 How do you play Hylos?
 
@@ -369,11 +369,11 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-46.96% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 1 December 2026.
+46.96% at Mythical Glory over the last 7 days and 48.53% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Hylos play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (30%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
 
 Is Hylos strong in the current meta?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,47% побед, тир C."
+description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,51% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
 ---
@@ -30,7 +30,7 @@ C
 Мифическая слава, 7 дней
 
 -   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№13**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,18 +62,18 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ли Сун-Сина[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -388,7 +388,7 @@ C
 
 ### Кто контрит Ли Сун-Сина
 
-[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### С кем Ли Сун-Син выигрывает чаще
 
@@ -447,7 +447,7 @@ C
 
 Кто контрит Ли Сун-Сина в MLBB?
 
-За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Хуфра, Тамуз, Бенедетта, Нана и Мелисса.
+За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Тамуз, Хуфра, Бенедетта, Мелисса и Нана.
 
 Как играть за Ли Сун-Сина?
 
@@ -455,7 +455,7 @@ C
 
 Какой процент побед у Ли Сун-Сина сейчас?
 
-48,47% в Мифической славе за последние 7 дней и 48,92% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+48,51% в Мифической славе за последние 7 дней и 48,90% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Ли Сун-Сина?
 

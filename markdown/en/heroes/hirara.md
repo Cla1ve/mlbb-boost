@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.53% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.57% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.5%
+49.6%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#3**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#1**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#1**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#1**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -372,7 +372,7 @@ Hirara could use her invincibility skill too frequently, making her difficult to
 
 ### Who counters Hirara
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Best teammates for Hirara
 
@@ -441,7 +441,7 @@ Ah, it was everything Hirara had dreamed of. She unfurled her fans, adorned hers
 
 Who counters Hirara in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Hanzo, X.Borg, Yin and Lolita.
+Over the last 30 days the toughest opponents are Karina, Hanzo, X.Borg, Yin and Sun.
 
 How do you play Hirara?
 
@@ -449,7 +449,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.53% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 1 December 2026.
+49.57% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Hirara play?
 
@@ -457,7 +457,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.9% of matches (banned in 84.2%) and wins 49.5%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.8% of matches (banned in 84.2%) and wins 49.6%.
 
 What is the best build for Hirara?
 

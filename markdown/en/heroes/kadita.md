@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.19% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -32,7 +32,7 @@ Mythical Glory, 7 days
 -   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#17**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
 
@@ -415,7 +415,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-51.19% at Mythical Glory over the last 7 days and 51.07% across all ranks over 30 days, as of 1 December 2026.
+51.22% at Mythical Glory over the last 7 days and 51.05% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Kadita play?
 

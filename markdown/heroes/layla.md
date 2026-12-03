@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,33% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,36% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,3%
+48,4%
 
 Выбор
 
@@ -63,7 +63,7 @@ D
 2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лейлу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -307,7 +307,7 @@ D
 
 ### Кто контрит Лейлу
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Кого контрит Лейла
 
@@ -380,7 +380,7 @@ D
 
 Кто контрит Лейлу в MLBB?
 
-За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Рафаэль, Фовиус, Эдит и Одетта.
+За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Рафаэль, Фовиус, Эдит и Бруно.
 
 Как играть за Лейлу?
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,33% в Мифической славе за последние 7 дней и 49,48% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+48,36% в Мифической славе за последние 7 дней и 49,48% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -396,7 +396,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 83-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,6%) и выигрывает 48,3%.
+Тир D, 83-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,6%) и выигрывает 48,4%.
 
 Какая сборка на Лейлу лучшая?
 

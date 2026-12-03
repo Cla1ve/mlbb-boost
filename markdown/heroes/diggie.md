@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,06% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 55,99% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-56,1%
+56,0%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-5,7%
+5,8%
 
 Мифическая слава, 7 дней
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Дигги
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Кого контрит Дигги
 
@@ -335,7 +335,7 @@ D
 
 Кто контрит Дигги в MLBB?
 
-За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Гвиневра, Чичи и Валир.
+За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Гвиневра, Чичи и Обсидия.
 
 Как играть за Дигги?
 
@@ -343,7 +343,7 @@ D
 
 Какой процент побед у Дигги сейчас?
 
-56,06% в Мифической славе за последние 7 дней и 54,59% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+55,99% в Мифической славе за последние 7 дней и 54,62% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -351,7 +351,7 @@ D
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир D, 70-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 5,7%) и выигрывает 56,1%.
+Тир D, 70-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 5,8%) и выигрывает 56,0%.
 
 Какая сборка на Дигги лучшая?
 

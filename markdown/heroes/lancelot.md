@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 42,21% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 42,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№36**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№35**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№28**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ D
 
 1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **43,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -391,7 +391,7 @@ D
 
 Какой процент побед у Ланселота сейчас?
 
-42,21% в Мифической славе за последние 7 дней и 42,99% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+42,19% в Мифической славе за последние 7 дней и 42,97% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 

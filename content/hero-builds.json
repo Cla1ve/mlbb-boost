@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
@@ -28086,6 +28086,37 @@
   "suyou": {
    "builds": [
     {
+     "id": "33e52e53-4cc1-40db-813e-095d338cc1c2",
+     "title": "EXP Sustain Frontline",
+     "lane": "EXP",
+     "source": "curated",
+     "official": true,
+     "cost": 11270,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "hunter-strike",
+      "queens-wings",
+      "brute-force-breastplate",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "hunter-strike",
+      "queens-wings"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "firmness",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-06-22"
+    },
+    {
      "id": "16d6cbad-6806-469e-9bde-0986382f6740",
      "title": "Best",
      "lane": "Jungle",
@@ -28153,7 +28184,7 @@
      "title": "Jungle Snowball Execute",
      "lane": "Jungle",
      "source": "curated",
-     "official": true,
+     "official": null,
      "cost": 11170,
      "items": [
       "magic-boots",
@@ -28175,37 +28206,6 @@
       "killing-spree"
      ],
      "spell": "retribution",
-     "patch": "2.2.23",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "33e52e53-4cc1-40db-813e-095d338cc1c2",
-     "title": "EXP Sustain Frontline",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 11270,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "hunter-strike",
-      "queens-wings",
-      "brute-force-breastplate",
-      "immortality"
-     ],
-     "core": [
-      "war-axe",
-      "hunter-strike",
-      "queens-wings"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "firmness",
-      "festival-of-blood",
-      "brave-smite"
-     ],
-     "spell": "vengeance",
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"

@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.29% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Julian
 
@@ -280,7 +280,7 @@ Julian has not changed on the live server since November 4, 2025.
 
 ### Who counters Julian
 
-[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Julian counters
 
@@ -407,7 +407,7 @@ He finally found himself and learned to smile genuinely again.
 
 Who counters Julian in MLBB?
 
-Over the last 30 days the toughest opponents are Faramis, Esmeralda, Alice, Phoveus and Odette.
+Over the last 30 days the toughest opponents are Faramis, Esmeralda, Alice, Phoveus and X.Borg.
 
 How do you play Julian?
 
@@ -415,7 +415,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.29% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 1 December 2026.
+49.28% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Julian play?
 

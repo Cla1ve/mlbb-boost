@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#29**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#28**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -373,7 +373,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.25% at Mythical Glory over the last 7 days and 48.20% across all ranks over 30 days, as of 1 December 2026.
+46.25% at Mythical Glory over the last 7 days and 48.19% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Chang'e play?
 

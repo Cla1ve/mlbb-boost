@@ -94,6 +94,34 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Все брат удачи
+
+HeroСесилион
+
+Time2ч 59м после оплаты
+
+2 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2340)
+
 Р
 
 Booster
@@ -120,11 +148,11 @@ Time1ч 54м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2282)
 
-Д
+Т
 
 Booster
 
-Дайтона
+Терпение
 
 Verified booster
 
@@ -132,47 +160,19 @@ Verified booster
 
 Client rating
 
-On a hero
+Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 9⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 15⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 20⭐
 
-очень быстро получилось, бустер приятный человек в общении и по скилу… я бы дал
+Вообще мужик слова дал и сделал
 
-Heroкагура
+Time2ч 33м после оплаты
 
-Time1д 57м после оплаты
+2 December 2026
 
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2248)
-
-Y
-
-Booster
-
-Yandigo
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Буст был выполнен быстро и качественно, результатом очень довольна. Выдал три саваги и несколько маньяков, чудесно керрил 5 игр подряд. Очень рекомендую как бустера.
-
-Time1ч 48м после оплаты
-
-12 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2222)
+[Open review](https://t.me/Cla1ve_boost/2336)
 
 ## Price your placement
 

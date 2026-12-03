@@ -195,11 +195,11 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-V
+Т
 
 Booster
 
-VlapTzy
+Терпение
 
 Verified booster
 
@@ -209,19 +209,47 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 173⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 193⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
 
-Классный чувак, быстро и без лишних вопросов выполнил, очень советую.
+Все брат удачи
 
-HeroЛюнокс
+HeroСесилион
 
-Time16ч 26м после оплаты
+Time2ч 59м после оплаты
 
-1 December 2026
+2 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2324)
+[Open review](https://t.me/Cla1ve_boost/2340)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 249⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 255⭐
+
+Отличная работа, очень приятный бустер, почти все мвп
+
+HeroЛсс
+
+Time2ч 18м после оплаты
+
+2 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2337)
 
 D
 
@@ -250,34 +278,6 @@ Time4ч 51м после оплаты
 30 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2317)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 26⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
-
-Спасибо за буст
-
-HeroОбсидия
-
-Time12ч 33м после оплаты
-
-26 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2300)
 
 ## What your hero costs
 

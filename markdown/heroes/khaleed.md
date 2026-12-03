@@ -1,6 +1,6 @@
 ---
 title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,20% побед, тир D."
+description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,2%
+49,3%
 
 Выбор
 
@@ -62,17 +62,17 @@ D
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -374,7 +374,7 @@ D
 
 ### Кто контрит Халида
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Халид
 
@@ -443,7 +443,7 @@ D
 
 Кто контрит Халида в MLBB?
 
-За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Джонсон, Вэйл и Ханаби.
+За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Вэйл, Ханаби и Джонсон.
 
 Как играть за Халида?
 
@@ -451,7 +451,7 @@ D
 
 Какой процент побед у Халида сейчас?
 
-49,20% в Мифической славе за последние 7 дней и 50,26% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+49,29% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Халида?
 
@@ -459,7 +459,7 @@ D
 
 Стоит ли брать Халида в текущей мете?
 
-Тир D, 102-е место из 133 героев и 34-е среди бойцов. В турнирах за последний месяц Халида берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,1%) и выигрывает 49,2%.
+Тир D, 102-е место из 133 героев и 34-е среди бойцов. В турнирах за последний месяц Халида берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,1%) и выигрывает 49,3%.
 
 Какая сборка на Халида лучшая?
 

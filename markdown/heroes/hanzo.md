@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,25% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№23**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -471,7 +471,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-49,25% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+49,29% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 

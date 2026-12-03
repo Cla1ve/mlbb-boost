@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,09% побед, тир A."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,10% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -31,7 +31,7 @@ A
 
 -   [**№23**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№7**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№5**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№5**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -446,7 +446,7 @@ A
 
 Какой процент побед у Цзэтянь сейчас?
 
-50,09% в Мифической славе за последние 7 дней и 50,82% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+50,10% в Мифической славе за последние 7 дней и 50,81% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 

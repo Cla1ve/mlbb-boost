@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.14% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.13% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -21,16 +21,16 @@ Win rate
 
 Pick rate
 
-1.4%
+1.3%
 
 Ban rate
 
-9.8%
+9.6%
 
 Mythical Glory, 7 days
 
 -   [**#12**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#4**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#4**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -438,15 +438,15 @@ Level "Jab" first and take the ultimate whenever it is available. Stronger early
 
 What is Paquito’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 1 December 2026.
+50.13% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (44%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (46%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 9.8%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.0% of matches (banned in 9.6%) and wins 50.1%.
 
 What is the best build for Paquito?
 

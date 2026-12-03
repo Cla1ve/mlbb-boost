@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.41% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.39% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#76**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -351,7 +351,7 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 
 ### Who counters Beatrix
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Beatrix counters
 
@@ -418,7 +418,7 @@ Responsible for averting a crisis in Eruditio, Beatrix finally earned herself an
 
 Who counters Beatrix in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick and Minotaur.
+Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick and Baxia.
 
 How do you play Beatrix?
 
@@ -426,7 +426,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-50.41% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 1 December 2026.
+50.39% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -434,7 +434,7 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier D, #78 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.4%) and wins 50.4%.
+Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 0.4%) and wins 50.4%.
 
 What is the best build for Beatrix?
 

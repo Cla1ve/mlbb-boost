@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.95% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.97% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#106**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.6%**![](/images/ranks/Legend.webp)Legend
 3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Terizla[All counters](https://boostmlbb.ru/#draft)
@@ -392,7 +392,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-49.95% at Mythical Glory over the last 7 days and 50.61% across all ranks over 30 days, as of 1 December 2026.
+49.97% at Mythical Glory over the last 7 days and 50.62% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Terizla play?
 
@@ -400,7 +400,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Terizla strong in the current meta?
 
-Tier D, #105 of 133 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 50.0%.
+Tier D, #106 of 133 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 50.0%.
 
 What is the best build for Terizla?
 

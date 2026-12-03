@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 46.98% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.4%**![](/images/ranks/Epic.webp)Epic
+1.  **45.3%**![](/images/ranks/Epic.webp)Epic
 2.  **47.8%**![](/images/ranks/Legend.webp)Legend
 3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -344,7 +344,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-46.98% at Mythical Glory over the last 7 days and 47.42% across all ranks over 30 days, as of 1 December 2026.
+47.04% at Mythical Glory over the last 7 days and 47.42% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Wanwan play?
 

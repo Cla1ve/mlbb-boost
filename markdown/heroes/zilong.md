@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,85% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -62,7 +62,7 @@ D
 
 1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -337,7 +337,7 @@ D
 
 ### Кто контрит Зилонга
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Кого контрит Зилонг
 
@@ -394,7 +394,7 @@ D
 
 Кто контрит Зилонга в MLBB?
 
-За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Чичи, Дигги, Фанни и Ксавьер.
+За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Чичи, Дигги, Ксавьер и Фанни.
 
 Как играть за Зилонга?
 
@@ -402,7 +402,7 @@ D
 
 Какой процент побед у Зилонга сейчас?
 
-44,85% в Мифической славе за последние 7 дней и 46,26% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+44,88% в Мифической славе за последние 7 дней и 46,27% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 

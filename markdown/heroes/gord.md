@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,82% побед, тир D."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -31,7 +31,7 @@ D
 
 -   [**№97**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№23**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№22**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -64,7 +64,7 @@ D
 2.  **52,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Горда[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -316,7 +316,7 @@ D
 
 ### Кого контрит Горд
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### С кем Горд выигрывает чаще
 
@@ -359,7 +359,7 @@ D
 
 Какой процент побед у Горда сейчас?
 
-51,82% в Мифической славе за последние 7 дней и 52,45% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+51,84% в Мифической славе за последние 7 дней и 52,43% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Горда?
 

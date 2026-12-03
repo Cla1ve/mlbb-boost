@@ -1,6 +1,6 @@
 ---
 title: "Беатрис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,41% побед, тир D."
+description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/beatrix.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№76**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -351,7 +351,7 @@ D
 
 ### Кто контрит Беатрис
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Беатрис
 
@@ -418,7 +418,7 @@ D
 
 Кто контрит Беатрис в MLBB?
 
-За последние 30 дней Беатрис чаще всего обыгрывают Эстес, Ханаби, Эдит, Белерик и Минотавр.
+За последние 30 дней Беатрис чаще всего обыгрывают Эстес, Ханаби, Эдит, Белерик и Баксий.
 
 Как играть за Беатрис?
 
@@ -426,7 +426,7 @@ D
 
 Какой процент побед у Беатрис сейчас?
 
-50,41% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+50,39% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Беатрис?
 
@@ -434,7 +434,7 @@ D
 
 Стоит ли брать Беатрис в текущей мете?
 
-Тир D, 78-е место из 133 героев и 15-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 0,4%) и выигрывает 50,4%.
+Тир D, 76-е место из 133 героев и 15-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 0,4%) и выигрывает 50,4%.
 
 Какая сборка на Беатрис лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.07% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.1%
+51.0%
 
 Pick rate
 
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#20**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cyclops[All counters](https://boostmlbb.ru/#draft)
 
@@ -343,7 +343,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.07% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 1 December 2026.
+51.04% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -351,7 +351,7 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #87 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.6%) and wins 51.1%.
+Tier D, #87 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.6%) and wins 51.0%.
 
 What is the best build for Cyclops?
 

@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.01% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.07% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.0%
+49.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.6%
+7.4%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.2%**![](/images/ranks/Epic.webp)Epic
-2.  **54.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
+1.  **55.1%**![](/images/ranks/Epic.webp)Epic
+2.  **54.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -439,7 +439,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-49.01% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 1 December 2026.
+49.07% at Mythical Glory over the last 7 days and 50.73% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Atlas play?
 
@@ -447,7 +447,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.3% of matches (banned in 7.6%) and wins 49.0%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 7.4%) and wins 49.1%.
 
 What is the best build for Atlas?
 

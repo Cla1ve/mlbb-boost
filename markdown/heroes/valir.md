@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,42% побед, тир B."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,41% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -25,13 +25,13 @@ B
 
 Баны
 
-4,5%
+4,8%
 
 Мифическая слава, 7 дней
 
 -   [**№29**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№9**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№7**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ B
 
 1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -345,7 +345,7 @@ B
 
 ### Кого контрит Валир
 
-[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Валир выигрывает чаще
 
@@ -402,7 +402,7 @@ B
 
 Какой процент побед у Валира сейчас?
 
-53,42% в Мифической славе за последние 7 дней и 53,93% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+53,41% в Мифической славе за последние 7 дней и 53,92% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -410,7 +410,7 @@ B
 
 Стоит ли брать Валира в текущей мете?
 
-Тир B, 29-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 18,1% матчей (бан 4,5%) и выигрывает 53,4%.
+Тир B, 29-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 18,6% матчей (бан 4,8%) и выигрывает 53,4%.
 
 Какая сборка на Валира лучшая?
 

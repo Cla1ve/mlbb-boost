@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.42% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.37% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-66.3%
+66.5%
 
 Mythical Glory, 7 days
 
@@ -417,7 +417,7 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 ### Who Obsidia counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Obsidia
 
@@ -506,7 +506,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.42% at Mythical Glory over the last 7 days and 53.01% across all ranks over 30 days, as of 1 December 2026.
+52.37% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -514,7 +514,7 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.2% of matches (banned in 66.3%) and wins 52.4%.
+Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.2% of matches (banned in 66.5%) and wins 52.4%.
 
 What is the best build for Obsidia?
 

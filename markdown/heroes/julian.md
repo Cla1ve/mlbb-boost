@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,29% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№25**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Джулиан выигрывает чаще
 
@@ -280,7 +280,7 @@ D
 
 ### Кто контрит Джулиана
 
-[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Джулиан
 
@@ -407,7 +407,7 @@ D
 
 Кто контрит Джулиана в MLBB?
 
-За последние 30 дней Джулиана чаще всего обыгрывают Фарамис, Эсмеральда, Алиса, Фовиус и Одетта.
+За последние 30 дней Джулиана чаще всего обыгрывают Фарамис, Эсмеральда, Алиса, Фовиус и Икс.Борг.
 
 Как играть за Джулиана?
 
@@ -415,7 +415,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,29% в Мифической славе за последние 7 дней и 49,86% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+49,28% в Мифической славе за последние 7 дней и 49,86% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 

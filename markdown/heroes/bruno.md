@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 54,71% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 54,82% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-54,7%
+54,8%
 
 Выбор
 
@@ -59,11 +59,11 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **54,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **54,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ A
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -393,11 +393,11 @@ A
 
 ### Кто контрит Бруно
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Кого контрит Бруно
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Бруно выигрывает чаще
 
@@ -494,7 +494,7 @@ A
 
 Кто контрит Бруно в MLBB?
 
-За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Фанни, Бенедетта и Джой.
+За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Фанни, Бенедетта и Марсель.
 
 Как играть за Бруно?
 
@@ -502,7 +502,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-54,71% в Мифической славе за последние 7 дней и 53,93% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+54,82% в Мифической славе за последние 7 дней и 53,95% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -510,7 +510,7 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 0,6%) и выигрывает 54,7%.
+Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,9% матчей (бан 0,6%) и выигрывает 54,8%.
 
 Какая сборка на Бруно лучшая?
 

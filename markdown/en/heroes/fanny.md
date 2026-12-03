@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.03% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 43.01% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#22**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.1%**![](/images/ranks/Epic.webp)Epic
-2.  **43.4%**![](/images/ranks/Legend.webp)Legend
+1.  **45.2%**![](/images/ranks/Epic.webp)Epic
+2.  **43.5%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
@@ -375,7 +375,7 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Who Fanny counters
 
@@ -428,7 +428,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Gloo, Yve, Atlas and Clint.
+Over the last 30 days the toughest opponents are Granger, Yve, Gloo, Atlas and Clint.
 
 How do you play Fanny?
 
@@ -436,7 +436,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-43.03% at Mythical Glory over the last 7 days and 42.83% across all ranks over 30 days, as of 1 December 2026.
+43.01% at Mythical Glory over the last 7 days and 42.85% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Fanny play?
 

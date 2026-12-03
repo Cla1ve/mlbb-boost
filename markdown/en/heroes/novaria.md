@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.37% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.38% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
 -   [**#58**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#14**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
 
@@ -467,7 +467,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.37% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 1 December 2026.
+48.38% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Novaria play?
 
@@ -475,7 +475,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.6% of matches (banned in 2.0%) and wins 48.4%.
+Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 2.1%) and wins 48.4%.
 
 What is the best build for Novaria?
 

@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.73% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.69% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.8%
+0.9%
 
 Mythical Glory, 7 days
 
 -   [**#39**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#9**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#11**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+-   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -408,7 +408,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ### Who Harley counters
 
@@ -513,7 +513,7 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Gord.
+Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Suyou.
 
 How do you play Harley?
 
@@ -521,7 +521,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.73% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 1 December 2026.
+48.69% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Harley play?
 
@@ -529,7 +529,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.8%) and wins 48.7%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.9%) and wins 48.7%.
 
 What is the best build for Harley?
 

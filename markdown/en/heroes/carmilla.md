@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.24% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.26% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-37.1%
+36.9%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -404,7 +404,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 1 December 2026.
+52.26% at Mythical Glory over the last 7 days and 53.03% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -412,7 +412,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 53.2% of matches (banned in 37.1%) and wins 52.2%.
+Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 52.9% of matches (banned in 36.9%) and wins 52.3%.
 
 What is the best build for Carmilla?
 

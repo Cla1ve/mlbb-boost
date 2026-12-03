@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.64% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.6%
+52.8%
 
 Pick rate
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **55.1%**![](/images/ranks/Legend.webp)Legend
-3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+2.  **55.0%**![](/images/ranks/Legend.webp)Legend
+3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
 
@@ -306,7 +306,7 @@ To balance this, we've reduced the shield effect granted to allies.
 
 ### Who Lolita counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
 
 ### Best teammates for Lolita
 
@@ -419,7 +419,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Even 
 
 What is Lolita’s win rate right now?
 
-52.64% at Mythical Glory over the last 7 days and 53.37% across all ranks over 30 days, as of 1 December 2026.
+52.80% at Mythical Glory over the last 7 days and 53.39% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Lolita play?
 
@@ -427,7 +427,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 52.6%.
+Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 52.8%.
 
 What is the best build for Lolita?
 

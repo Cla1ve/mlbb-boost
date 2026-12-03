@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,50% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,46% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -31,7 +31,7 @@ B
 
 -   [**№31**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№10**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№8**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **42,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **42,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -311,7 +311,7 @@ B
 
 ### Кого контрит Валентина
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Валентина выигрывает чаще
 
@@ -398,7 +398,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,50% в Мифической славе за последние 7 дней и 44,45% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+44,46% в Мифической славе за последние 7 дней и 44,42% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 

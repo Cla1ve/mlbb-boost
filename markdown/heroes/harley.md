@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,73% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,69% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -25,12 +25,12 @@ B
 
 Баны
 
-0,8%
+0,9%
 
 Мифическая слава, 7 дней
 
 -   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,7 +62,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -73,7 +73,7 @@ B
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+-   [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -408,7 +408,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
 ### Кого контрит Харли
 
@@ -513,7 +513,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Мелисса, Джой и Горд.
+За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Мелисса, Джой и Су Ё.
 
 Как играть за Харли?
 
@@ -521,7 +521,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,73% в Мифической славе за последние 7 дней и 48,35% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+48,69% в Мифической славе за последние 7 дней и 48,36% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -529,7 +529,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 0,8%) и выигрывает 48,7%.
+Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 0,9%) и выигрывает 48,7%.
 
 Какая сборка на Харли лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,43% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,38% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№108**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№27**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -291,7 +291,7 @@ D
 
 ### Кто контрит Мартиса
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Кого контрит Мартис
 
@@ -330,7 +330,7 @@ D
 
 Кто контрит Мартиса в MLBB?
 
-За последние 30 дней Мартиса чаще всего обыгрывают Сабер, Чип, Москов, Хуфра и Сора.
+За последние 30 дней Мартиса чаще всего обыгрывают Сабер, Чип, Москов, Сора и Хуфра.
 
 Как играть за Мартиса?
 
@@ -338,7 +338,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-47,43% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+47,38% в Мифической славе за последние 7 дней и 47,18% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -346,7 +346,7 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 108-е место из 133 героев и 37-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,2%) и выигрывает 47,4%.
+Тир D, 108-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,2%) и выигрывает 47,4%.
 
 Какая сборка на Мартиса лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.28% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.22% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.3%
+51.2%
 
 Pick rate
 
@@ -457,7 +457,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-51.28% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 1 December 2026.
+51.22% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Moskov play?
 
@@ -465,7 +465,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #53 of 133 heroes and #9 among marksmen. In professional games over the last month Moskov is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.2%) and wins 51.3%.
+Tier C, #53 of 133 heroes and #9 among marksmen. In professional games over the last month Moskov is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.2%) and wins 51.2%.
 
 What is the best build for Moskov?
 

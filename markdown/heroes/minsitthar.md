@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,02% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,0%
+52,1%
 
 Выбор
 
@@ -63,7 +63,7 @@ D
 2.  **53,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -357,7 +357,7 @@ D
 
 ### Кого контрит Минситтар
 
-[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Минситтар выигрывает чаще
 
@@ -460,7 +460,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,02% в Мифической славе за последние 7 дней и 52,31% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+52,06% в Мифической славе за последние 7 дней и 52,33% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -468,7 +468,7 @@ D
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 88-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,8%) и выигрывает 52,0%.
+Тир D, 88-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,8%) и выигрывает 52,1%.
 
 Какая сборка на Минситтара лучшая?
 

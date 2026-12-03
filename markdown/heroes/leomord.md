@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 49,97% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,03% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -30,7 +30,7 @@ C
 Мифическая слава, 7 дней
 
 -   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№12**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -440,7 +440,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-49,97% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+50,03% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 

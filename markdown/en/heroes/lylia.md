@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.66% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.72% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#26**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#6**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -424,7 +424,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.66% at Mythical Glory over the last 7 days and 49.03% across all ranks over 30 days, as of 1 December 2026.
+47.72% at Mythical Glory over the last 7 days and 48.99% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Lylia play?
 
@@ -432,7 +432,7 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Lylia?
 

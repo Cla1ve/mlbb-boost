@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.30% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.3%
+45.4%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.9%
+1.0%
 
 Mythical Glory, 7 days
 
 -   [**#132**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#32**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#31**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#30**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -399,7 +399,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.30% at Mythical Glory over the last 7 days and 47.16% across all ranks over 30 days, as of 1 December 2026.
+45.36% at Mythical Glory over the last 7 days and 47.15% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Nana play?
 
@@ -407,7 +407,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.9%) and wins 45.3%.
+Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.0%) and wins 45.4%.
 
 What is the best build for Nana?
 

@@ -1,6 +1,6 @@
 ---
 title: "Blade of Despair MLBB: 3,010 gold, recipe and effect | MLBB Boost"
-description: "Blade of Despair in Mobile Legends: 3,010 gold, +160 Physical Attack, +5% Movement Speed. Builds from Legion Sword ×2. Built by Chou, Lesley and Alpha."
+description: "Blade of Despair in Mobile Legends: 3,010 gold, +160 Physical Attack, +5% Movement Speed. Builds from Legion Sword ×2. Built by Chou, Lesley and Beatrix."
 canonical: https://boostmlbb.ru/en/items/blade-of-despair.html
 language: en
 ---
@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/chou.webp)Chou51.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/alpha.webp)Alpha60.0%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/beatrix.webp)Beatrix51.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/alpha.webp)Alpha60.0%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta57.9%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/alucard.webp)Alucard59.6%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
@@ -81,4 +81,4 @@ What does Blade of Despair give?
 
 Which heroes build Blade of Despair?
 
-It is in the popular ranked builds of 7 heroes, among them Chou, Lesley, Alpha, Beatrix, Benedetta and Alucard.
+It is in the popular ranked builds of 7 heroes, among them Chou, Lesley, Beatrix, Alpha, Benedetta and Alucard.

@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.18% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.24% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-32.6%
+32.4%
 
 Mythical Glory, 7 days
 
 -   [**#18**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#3**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#3**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
 
@@ -521,7 +521,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.18% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 1 December 2026.
+50.24% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Eudora play?
 
@@ -529,7 +529,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 49.0% of matches (banned in 32.6%) and wins 50.2%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.7% of matches (banned in 32.4%) and wins 50.2%.
 
 What is the best build for Eudora?
 

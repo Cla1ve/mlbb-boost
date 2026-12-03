@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.69% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.80% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.7%
+48.8%
 
 Pick rate
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -375,7 +375,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 49.44% across all ranks over 30 days, as of 1 December 2026.
+48.80% at Mythical Glory over the last 7 days and 49.45% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Uranus play?
 
@@ -383,7 +383,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 48.7%.
+Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 48.8%.
 
 What is the best build for Uranus?
 

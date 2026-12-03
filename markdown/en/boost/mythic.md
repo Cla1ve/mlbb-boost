@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,341**reviews on Telegram
+**1,348**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,11 +140,39 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-D
+Т
 
 Booster
 
-Dere
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Все брат удачи
+
+HeroСесилион
+
+Time2ч 59м после оплаты
+
+2 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2340)
+
+Z
+
+Booster
+
+zxc чикинтос
 
 Verified booster
 
@@ -154,23 +182,23 @@ Client rating
 
 Standard
 
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 70⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 43⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 55⭐
 
-Freedom dive
+Всё круть. Спасибо
 
-Time22ч 18м после оплаты
+Time22ч 14м после оплаты
 
-1 December 2026
+2 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2328)
+[Open review](https://t.me/Cla1ve_boost/2338)
 
-I
+V
 
 Booster
 
-Izy
+VenomSkie.
 
 Verified booster
 
@@ -178,45 +206,21 @@ Verified booster
 
 Client rating
 
-Standard
+On a hero
 
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 102⭐
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 249⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 255⭐
 
-Рекомендую Хорошо выполнил работу Без сомнений
+Отличная работа, очень приятный бустер, почти все мвп
 
-Time1д 15ч 42м после оплаты
+HeroЛсс
 
-1 December 2026
+Time2ч 18м после оплаты
 
-[Open review](https://t.me/Cla1ve_boost/2327)
+2 December 2026
 
-K
-
-Booster
-
-Koldunishkawkwk
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 10⭐
-
-От души, быстро и качественно всё сделал :3
-
-Time21ч 19м после оплаты
-
-28 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2310)
+[Open review](https://t.me/Cla1ve_boost/2337)
 
 ## Price your route
 

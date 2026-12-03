@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.56% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.59% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#16**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#15**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -409,7 +409,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.56% at Mythical Glory over the last 7 days and 50.74% across all ranks over 30 days, as of 1 December 2026.
+50.59% at Mythical Glory over the last 7 days and 50.71% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Cecilion play?
 

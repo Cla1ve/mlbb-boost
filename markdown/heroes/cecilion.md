@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,56% побед, тир C."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,59% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -31,7 +31,7 @@ C
 
 -   [**№62**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№17**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№15**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -409,7 +409,7 @@ C
 
 Какой процент побед у Сесилиона сейчас?
 
-50,56% в Мифической славе за последние 7 дней и 50,74% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+50,59% в Мифической славе за последние 7 дней и 50,71% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 

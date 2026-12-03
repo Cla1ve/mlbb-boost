@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.94% win rate, tier D."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.9%
+50.0%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#113**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#30**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#29**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -420,7 +420,7 @@ Level "Charged Punch" first and take the ultimate whenever it is available. Stro
 
 What is Yin’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 49.71% across all ranks over 30 days, as of 1 December 2026.
+49.95% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Yin play?
 
@@ -428,7 +428,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Yin strong in the current meta?
 
-Tier D, #113 of 133 heroes and #39 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.5%) and wins 49.9%.
+Tier D, #113 of 133 heroes and #39 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Yin?
 

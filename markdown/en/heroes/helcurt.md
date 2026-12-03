@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-2.4%
+2.5%
 
 Mythical Glory, 7 days
 
 -   [**#95**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#24**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#22**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.6%**![](/images/ranks/Epic.webp)Epic
+1.  **48.7%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Helcurt[All counters](https://boostmlbb.ru/#draft)
 
@@ -389,7 +389,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.80% at Mythical Glory over the last 7 days and 47.80% across all ranks over 30 days, as of 1 December 2026.
+46.80% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,7 +397,7 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 2.4%) and wins 46.8%.
+Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 2.5%) and wins 46.8%.
 
 What is the best build for Helcurt?
 

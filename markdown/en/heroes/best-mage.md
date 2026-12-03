@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 1 December
+32 heroes · Updated 2 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.3%
+50.2%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-8.1%
+8.0%
 
 [
 
@@ -217,7 +217,7 @@ S
 
 A
 
-49.6%
+49.7%
 
 0.3%
 
@@ -231,11 +231,11 @@ A
 
 A
 
-50.3%
+50.2%
 
 0.9%
 
-8.1%
+8.0%
 
 57.1%
 
@@ -245,7 +245,7 @@ A
 
 A
 
-48.1%
+48.0%
 
 0.8%
 
@@ -263,7 +263,7 @@ A
 
 1.6%
 
-32.6%
+32.4%
 
 35.6%
 
@@ -277,7 +277,7 @@ A
 
 1.4%
 
-3.2%
+3.1%
 
 36.2%
 
@@ -319,7 +319,7 @@ B
 
 1.4%
 
-4.5%
+4.8%
 
 27.6%
 
@@ -347,7 +347,7 @@ B
 
 0.7%
 
-0.8%
+0.9%
 
 18.4%
 
@@ -385,11 +385,11 @@ B
 
 C
 
-53.0%
+52.9%
 
-1.9%
+2.0%
 
-1.6%
+1.8%
 
 4.8%
 
@@ -399,11 +399,11 @@ C
 
 C
 
-48.6%
+48.7%
 
 0.2%
 
-0.0%
+0.1%
 
 11.8%
 
@@ -417,7 +417,7 @@ C
 
 1.2%
 
-2.0%
+2.1%
 
 5.2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-51.1%
+51.0%
 
 0.8%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-46.7%
+46.8%
 
 0.2%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-48.5%
+48.4%
 
 0.5%
 
@@ -535,31 +535,31 @@ D
 
 25
 
-[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
-
-D
-
-51.2%
-
-0.4%
-
-0.1%
-
-0.1%
-
-26
-
 [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 D
 
-51.5%
+51.4%
+
+0.5%
+
+0.1%
+
+0.0%
+
+26
+
+[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+
+D
+
+51.1%
 
 0.4%
 
 0.1%
 
-0.0%
+0.1%
 
 27
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50.6%
+50.7%
 
 0.1%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49.0%
+49.1%
 
 0.3%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-46.3%
+46.4%
 
 0.1%
 
@@ -637,11 +637,11 @@ D
 
 D
 
-45.3%
+45.4%
 
 0.9%
 
-0.9%
+1.0%
 
 0.0%
 
@@ -665,7 +665,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/gord.webp)Gord52.7%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Zetian52.1%](https://boostmlbb.ru/en/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Bane51.5%](https://boostmlbb.ru/en/heroes/bane.html)
+6.  [![](/images/heroes/bane.webp)Bane51.6%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Who beats mages
 
@@ -686,7 +686,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.8% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 1 December 2026.
+Esmeralda: tier S, 46.8% win rate, banned in 1.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 2 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -694,11 +694,11 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (32.6%), Alice (8.1%) and Valir (4.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (32.4%), Alice (8.0%) and Valir (4.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 1 December 2026. The list has every hero with the Mage role.
+32 of 133 heroes as of 2 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 

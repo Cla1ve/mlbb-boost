@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,09% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,05% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,1%
+48,0%
 
 Выбор
 
@@ -32,7 +32,7 @@ A
 -   [**№17**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№2**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№4**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№2**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№2**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -64,8 +64,8 @@ A
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -432,7 +432,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-48,09% в Мифической славе за последние 7 дней и 48,41% на всех рангах за 30 дней, данные на 1 декабря 2026 года.
+48,05% в Мифической славе за последние 7 дней и 48,37% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -440,7 +440,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 0,5%) и выигрывает 48,1%.
+Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,5%) и выигрывает 48,0%.
 
 Какая сборка на Кимми лучшая?
 

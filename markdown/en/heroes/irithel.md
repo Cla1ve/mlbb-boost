@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
 
@@ -404,7 +404,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.30% at Mythical Glory over the last 7 days and 52.90% across all ranks over 30 days, as of 1 December 2026.
+53.30% at Mythical Glory over the last 7 days and 52.91% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Irithel play?
 
@@ -412,7 +412,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier D, #99 of 133 heroes and #18 among marksmen. In professional games over the last month Irithel is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.1%) and wins 53.3%.
+Tier D, #99 of 133 heroes and #18 among marksmen. In professional games over the last month Irithel is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.1%) and wins 53.3%.
 
 What is the best build for Irithel?
 

@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.51% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.47% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-1.2%
+1.3%
 
 Mythical Glory, 7 days
 
 -   [**#91**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#22**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -476,7 +476,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.51% at Mythical Glory over the last 7 days and 51.39% across all ranks over 30 days, as of 1 December 2026.
+52.47% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -484,7 +484,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 1.2%) and wins 52.5%.
+Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 1.3%) and wins 52.5%.
 
 What is the best build for Fredrinn?
 

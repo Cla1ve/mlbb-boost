@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие бойцы MLBB
 
-44 героя · Обновлено 1 декабря
+44 героя · Обновлено 2 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 59,0% побед и бан в 65,3% матчей Мифической славы за 7 дней. В списке 44 героя, из них 7 в тире S или A.
+Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 58,9% побед и бан в 64,7% матчей Мифической славы за 7 дней. В списке 44 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-59,0%
+58,9%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-65,3%
+64,7%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Победы
 
-52,1%
+52,2%
 
 Выбор
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-12,3%
+12,7%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Победы
 
-51,9%
+52,0%
 
 Выбор
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-14,5%
+14,6%
 
 [
 
@@ -203,11 +203,11 @@ S
 
 S
 
-59,0%
+58,9%
 
 0,6%
 
-65,3%
+64,7%
 
 98,6%
 
@@ -217,11 +217,11 @@ S
 
 S
 
-52,1%
+52,2%
 
 1,3%
 
-12,3%
+12,7%
 
 90,1%
 
@@ -231,11 +231,11 @@ S
 
 S
 
-51,9%
+52,0%
 
 0,9%
 
-14,5%
+14,6%
 
 79,6%
 
@@ -245,11 +245,11 @@ S
 
 S
 
-53,2%
+53,3%
 
-0,7%
+0,6%
 
-14,3%
+12,7%
 
 72,4%
 
@@ -261,9 +261,9 @@ S
 
 50,1%
 
-1,4%
+1,3%
 
-9,8%
+9,6%
 
 67,6%
 
@@ -277,7 +277,7 @@ A
 
 0,7%
 
-2,8%
+2,7%
 
 42,7%
 
@@ -285,13 +285,13 @@ A
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
-B
+A
 
-49,3%
+49,2%
 
-1,7%
+1,9%
 
-2,1%
+2,4%
 
 28,4%
 
@@ -301,7 +301,7 @@ B
 
 A
 
-48,3%
+48,2%
 
 0,7%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-53,0%
+52,9%
 
 1,5%
 
-60,6%
+61,2%
 
 0,1%
 
@@ -357,7 +357,7 @@ B
 
 B
 
-48,9%
+48,8%
 
 0,8%
 
@@ -399,11 +399,11 @@ B
 
 B
 
-50,8%
+50,9%
 
 0,8%
 
-25,4%
+23,6%
 
 7,9%
 
@@ -413,11 +413,11 @@ B
 
 C
 
-50,0%
+49,9%
 
 1,5%
 
-5,4%
+5,5%
 
 4,8%
 
@@ -469,7 +469,7 @@ C
 
 C
 
-57,5%
+57,4%
 
 0,6%
 
@@ -487,7 +487,7 @@ C
 
 1,1%
 
-1,3%
+1,4%
 
 2,6%
 
@@ -501,7 +501,7 @@ C
 
 0,4%
 
-4,5%
+4,7%
 
 1,5%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-46,0%
+46,1%
 
 0,3%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-48,9%
+48,8%
 
 0,5%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-48,4%
+48,5%
 
 0,6%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-52,0%
+52,1%
 
 0,6%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-48,9%
+49,0%
 
 0,4%
 
@@ -613,7 +613,7 @@ D
 
 0,6%
 
-1,2%
+1,3%
 
 0,3%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-51,7%
+51,6%
 
 0,5%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-50,4%
+50,5%
 
 0,7%
 
@@ -665,7 +665,7 @@ D
 
 D
 
-49,2%
+49,3%
 
 0,1%
 
@@ -674,6 +674,20 @@ D
 1,4%
 
 35
+
+[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+
+D
+
+51,4%
+
+0,5%
+
+0,1%
+
+0,0%
+
+36
 
 [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
@@ -687,13 +701,13 @@ D
 
 0,6%
 
-36
+37
 
 [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 D
 
-53,2%
+53,1%
 
 0,4%
 
@@ -701,7 +715,7 @@ D
 
 —
 
-37
+38
 
 [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
@@ -715,27 +729,13 @@ D
 
 —
 
-38
-
-[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
-
-D
-
-51,5%
-
-0,4%
-
-0,1%
-
-0,0%
-
 39
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 D
 
-49,9%
+50,0%
 
 0,3%
 
@@ -749,7 +749,7 @@ D
 
 D
 
-49,4%
+49,5%
 
 0,4%
 
@@ -829,11 +829,11 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/argus.webp)Аргус57,2%](https://boostmlbb.ru/heroes/argus.html)
-2.  [![](/images/heroes/hilda.webp)Хильда53,2%](https://boostmlbb.ru/heroes/hilda.html)
-3.  [![](/images/heroes/aldous.webp)Алдос53,1%](https://boostmlbb.ru/heroes/aldous.html)
+2.  [![](/images/heroes/aldous.webp)Алдос53,3%](https://boostmlbb.ru/heroes/aldous.html)
+3.  [![](/images/heroes/hilda.webp)Хильда53,2%](https://boostmlbb.ru/heroes/hilda.html)
 4.  [![](/images/heroes/minsitthar.webp)Минситтар52,9%](https://boostmlbb.ru/heroes/minsitthar.html)
 5.  [![](/images/heroes/benedetta.webp)Бенедетта52,8%](https://boostmlbb.ru/heroes/benedetta.html)
-6.  [![](/images/heroes/aulus.webp)Аулус52,5%](https://boostmlbb.ru/heroes/aulus.html)
+6.  [![](/images/heroes/aulus.webp)Аулус52,4%](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Кто обыгрывает бойцов
 
@@ -842,9 +842,9 @@ D
 1.  [![](/images/heroes/saber.webp)Сабер11 из 44](https://boostmlbb.ru/heroes/saber.html)
 2.  [![](/images/heroes/helcurt.webp)Хелкарт8 из 44](https://boostmlbb.ru/heroes/helcurt.html)
 3.  [![](/images/heroes/phoveus.webp)Фовиус8 из 44](https://boostmlbb.ru/heroes/phoveus.html)
-4.  [![](/images/heroes/natalia.webp)Наталья7 из 44](https://boostmlbb.ru/heroes/natalia.html)
-5.  [![](/images/heroes/x-borg.webp)Икс.Борг7 из 44](https://boostmlbb.ru/heroes/x-borg.html)
-6.  [![](/images/heroes/odette.webp)Одетта6 из 44](https://boostmlbb.ru/heroes/odette.html)
+4.  [![](/images/heroes/x-borg.webp)Икс.Борг8 из 44](https://boostmlbb.ru/heroes/x-borg.html)
+5.  [![](/images/heroes/natalia.webp)Наталья6 из 44](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/argus.webp)Аргус5 из 44](https://boostmlbb.ru/heroes/argus.html)
 
 **Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
@@ -854,7 +854,7 @@ D
 
 Кто лучший боец в MLBB сейчас?
 
-Маша: тир S, 59,0% побед, бан в 65,3% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 1 декабря 2026 года.
+Маша: тир S, 58,9% побед, бан в 64,7% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 2 декабря 2026 года.
 
 Что выбрать новичку среди бойцов?
 
@@ -862,11 +862,11 @@ D
 
 Каких бойцов чаще всего банят?
 
-Маша (65,3%), Сан (60,6%) и Лукас (25,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Маша (64,7%), Сан (61,2%) и Лукас (23,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько бойцов в Mobile Legends?
 
-44 из 133 героев на 1 декабря 2026 года. В списке все герои роли «Боец».
+44 из 133 героев на 2 декабря 2026 года. В списке все герои роли «Боец».
 
 Какие предметы чаще всего собирают на бойцах?
 

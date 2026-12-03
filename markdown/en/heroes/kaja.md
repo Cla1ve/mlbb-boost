@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.62% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.61% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
-29.6%
+29.0%
 
 Mythical Glory, 7 days
 
@@ -447,7 +447,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.62% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 1 December 2026.
+49.61% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Kaja play?
 
@@ -455,7 +455,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 38.2% of matches (banned in 29.6%) and wins 49.6%.
+Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 37.5% of matches (banned in 29.0%) and wins 49.6%.
 
 What is the best build for Kaja?
 

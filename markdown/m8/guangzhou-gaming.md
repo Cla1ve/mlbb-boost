@@ -232,7 +232,7 @@ MLBB China Masters 2025: Closed Qualifier
 
 4:3
 
-2025-05-02
+2025-05-04
 
 MLBB Super Cup Invitational 2025
 

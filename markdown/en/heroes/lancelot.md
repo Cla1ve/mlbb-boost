@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.21% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#129**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#36**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#35**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
 2.  **44.2%**![](/images/ranks/Legend.webp)Legend
-3.  **43.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -391,7 +391,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.21% at Mythical Glory over the last 7 days and 42.99% across all ranks over 30 days, as of 1 December 2026.
+42.19% at Mythical Glory over the last 7 days and 42.97% across all ranks over 30 days, as of 2 December 2026.
 
 What role and lane does Lancelot play?
 
