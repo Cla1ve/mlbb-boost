@@ -44,12 +44,12 @@ Blood Wings
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/eudora.webp)Эйдора54,1%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/valentina.webp)Валентина52,2%](https://boostmlbb.ru/heroes/valentina.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора54,3%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина52,1%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра56,2%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша53,0%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,7%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора54,6%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда52,5%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История

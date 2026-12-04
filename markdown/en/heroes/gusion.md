@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.94% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.9%
+49.0%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Gusion
 
--   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.4%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Zetian+1.3%](https://boostmlbb.ru/en/heroes/zetian.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.5%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ### More assassins on this lane
 
@@ -262,14 +262,14 @@ In the laning phase, Gusion can use his 1st Skill to mark the enemies, then use 
 
 ### When strongest
 
-Stronger late: 50.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.2**10–12 min
-2.  **45.5**12–14 min
-3.  **48.1**14–16 min
+1.  **41.3**10–12 min
+2.  **45.7**12–14 min
+3.  **48.2**14–16 min
 4.  **50.1**16–18 min
 5.  **50.5**18–20 min
-6.  **50.9**20+ min
+6.  **50.7**20+ min
 
 ### Level-up priority
 
@@ -285,7 +285,7 @@ Passive
 
 ### Dagger Specialist
 
-Each skill cast adds a rune to Gusion's dagger (stacks up to 4 times). Each stack enhances Gusion's next Basic Attack to deal additional damage equal to 3% of the target's HP and recover 50 (+25% Total Magic Power) HP for himself.
+Each skill cast adds a rune to Gusion's dagger (stacks up to 4 times). Each stack enhances Gusion's next Basic Attack to deal additional damage equal to 3% of the target's Max HP and recover 50 (+25% Total Magic Power) HP for himself.
 
 Skill 1
 
@@ -337,10 +337,10 @@ Gusion has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.4%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Zetian+1.3%](https://boostmlbb.ru/en/heroes/zetian.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.5%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Gusion skins
 
@@ -412,11 +412,11 @@ Over the last 30 days the toughest opponents are Aamon, Yve, Valir, X.Borg and N
 
 How do you play Gusion?
 
-Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
+Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
 
 What is Gusion’s win rate right now?
 
-48.94% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 2 December 2026.
+48.96% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Gusion play?
 
@@ -424,8 +424,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #71 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.7% of matches (banned in 1.9%) and wins 48.9%.
+Tier D, #71 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.7% of matches (banned in 1.9%) and wins 49.0%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 55.58% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.43% of matches.

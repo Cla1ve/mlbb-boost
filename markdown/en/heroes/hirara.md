@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.57% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.58% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-84.2%
+84.1%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -306,13 +306,13 @@ In teamfights, wait for the enemy backline to become isolated and use Hirara's 1
 
 ### When strongest
 
-Stronger early: 51.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.8**10–12 min
+1.  **51.9**10–12 min
 2.  **50.8**12–14 min
-3.  **49.7**14–16 min
+3.  **49.9**14–16 min
 4.  **49.1**16–18 min
-5.  **48.9**18–20 min
+5.  **49.0**18–20 min
 6.  **49.1**20+ min
 
 ### Level-up priority
@@ -381,7 +381,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/joy.webp)Joy+1.1%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/melissa.webp)Melissa+1.0%](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ## Hirara skins
 
@@ -445,11 +445,11 @@ Over the last 30 days the toughest opponents are Karina, Hanzo, X.Borg, Yin and 
 
 How do you play Hirara?
 
-Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 51.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
+Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
 
 What is Hirara’s win rate right now?
 
-49.57% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 2 December 2026.
+49.58% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hirara play?
 
@@ -457,11 +457,11 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.8% of matches (banned in 84.2%) and wins 49.6%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.7% of matches (banned in 84.1%) and wins 49.6%.
 
 What is the best build for Hirara?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.16% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.11% of matches.
 
 When was Hirara last changed?
 

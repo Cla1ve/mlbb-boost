@@ -54,17 +54,17 @@ Enchanted Talisman
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/esmeralda.webp)Эсмеральда55,4%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/selena.webp)Селена53,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда55,3%](https://boostmlbb.ru/heroes/esmeralda.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,0%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,2%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/estes.webp)Эстес58,9%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/estes.webp)Эстес58,7%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,7%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/xavier.webp)Ксавьер59,5%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп57,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/luo-yi.webp)Ло Йи49,1%](https://boostmlbb.ru/heroes/luo-yi.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер59,7%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион55,1%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп57,6%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда52,5%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/luo-yi.webp)Ло Йи48,9%](https://boostmlbb.ru/heroes/luo-yi.html#build)
 
 ## Изменения в патчах
 

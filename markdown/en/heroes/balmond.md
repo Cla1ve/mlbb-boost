@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.08% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.1%**![](/images/ranks/Epic.webp)Epic
+1.  **47.0%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -217,14 +217,14 @@ Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep f
 
 ### When strongest
 
-Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.0**10–12 min
-2.  **44.6**12–14 min
-3.  **46.0**14–16 min
-4.  **46.4**16–18 min
-5.  **47.2**18–20 min
-6.  **48.2**20+ min
+1.  **42.8**10–12 min
+2.  **44.5**12–14 min
+3.  **46.1**14–16 min
+4.  **46.5**16–18 min
+5.  **47.3**18–20 min
+6.  **48.1**20+ min
 
 ### Level-up priority
 
@@ -240,7 +240,7 @@ Passive
 
 ### Bloodthirst
 
-Balmond recovers 5% HP upon killing a minion or creep, and 10% HP upon a hero kill or assist.
+Balmond recovers 5% Max HP upon killing a minion or creep, and 10% Max HP upon a hero kill or assist.
 
 Skill 1
 
@@ -309,7 +309,7 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who counters Balmond
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Balmond counters
 
@@ -320,9 +320,9 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/sun.webp)Sun+2.2%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+1.7%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.6%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## Balmond skins
 
@@ -388,15 +388,15 @@ Only beasts can see through the masks people don, and crush their conspirators t
 
 Who counters Balmond in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Lukas, Barats, Chip and Phoveus.
+Over the last 30 days the toughest opponents are Saber, Lukas, Barats, Phoveus and Chip.
 
 How do you play Balmond?
 
-Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
+Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
 
 What is Balmond’s win rate right now?
 
-45.08% at Mythical Glory over the last 7 days and 46.51% across all ranks over 30 days, as of 2 December 2026.
+45.13% at Mythical Glory over the last 7 days and 46.49% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Balmond play?
 
@@ -408,7 +408,7 @@ Tier D, #130 of 133 heroes and #43 among fighters. In professional games over th
 
 What is the best build for Balmond?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, War Axe and Queen's Wings first win 53.24% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 52.32% of matches.
 
 When was Balmond last changed?
 

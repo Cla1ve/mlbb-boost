@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.97% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **51.6%**![](/images/ranks/Legend.webp)Legend
 3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Terizla[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -221,8 +221,8 @@ Stronger early: 55.7% at 10–12 minutes. Push your lane, take objectives and cl
 2.  **53.7**12–14 min
 3.  **51.7**14–16 min
 4.  **48.9**16–18 min
-5.  **47.7**18–20 min
-6.  **47.1**20+ min
+5.  **47.8**18–20 min
+6.  **47.2**20+ min
 
 ### Level-up priority
 
@@ -299,7 +299,7 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 ### Who counters Terizla
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Who Terizla counters
 
@@ -309,10 +309,10 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Terizla skins
 
@@ -384,7 +384,7 @@ Anyone unfortunate enough to find themselves in Terizla's unholy forge would fin
 
 Who counters Terizla in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Phoveus, Lolita, Popol and Kupa and Tigreal.
+Over the last 30 days the toughest opponents are Argus, Phoveus, Lolita, Tigreal and Popol and Kupa.
 
 How do you play Terizla?
 
@@ -392,7 +392,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 50.62% across all ranks over 30 days, as of 2 December 2026.
+49.96% at Mythical Glory over the last 7 days and 50.61% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Terizla play?
 
@@ -404,7 +404,7 @@ Tier D, #106 of 133 heroes and #19 among tanks. In professional games over the l
 
 What is the best build for Terizla?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Radiant Armor, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.21% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Radiant Armor, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.33% of matches.
 
 When was Terizla last changed?
 

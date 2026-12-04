@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,56% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,52% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,6%
+51,5%
 
 Выбор
 
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,14 +296,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,3**10–12 мин
-2.  **55,1**12–14 мин
-3.  **54,0**14–16 мин
-4.  **52,2**16–18 мин
-5.  **50,6**18–20 мин
-6.  **48,0**20+ мин
+1.  **58,5**10–12 мин
+2.  **55,4**12–14 мин
+3.  **54,2**14–16 мин
+4.  **52,4**16–18 мин
+5.  **50,8**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -331,7 +331,7 @@ C
 
 **Пассивный:** когда Ханаби имеет щит от любого источника, она получает иммунитет к эффектам контроля.
 
-**Активный:** Ханаби получает 300 (+40% общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее ОЗ.
+**Активный:** Ханаби получает 300 (+40% общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее Макс. ОЗ.
 
 2-й навык
 
@@ -381,18 +381,18 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Кого контрит Ханаби
 
-[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Ханаби выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/franco.webp)Франко+2,1%](https://boostmlbb.ru/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/franco.webp)Франко+2,2%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд+1,7%](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
 
@@ -470,15 +470,15 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Пополь и Купа, Москов, Акай и Калеа.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Пополь и Купа, Москов, Калеа и Акай.
 
 Как играть за Ханаби?
 
-В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
+В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
 
 Какой процент побед у Ханаби сейчас?
 
-51,56% в Мифической славе за последние 7 дней и 52,81% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+51,52% в Мифической славе за последние 7 дней и 52,83% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -486,11 +486,11 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,4% матчей (бан 1,7%) и выигрывает 51,6%.
+Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,5% матчей (бан 1,7%) и выигрывает 51,5%.
 
 Какая сборка на Ханаби лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 59,43% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,35% матчей.
 
 Когда последний раз меняли Ханаби?
 

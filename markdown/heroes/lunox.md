@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,92% побед, тир C."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,95% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,9%
+52,0%
 
 Выбор
 
@@ -60,10 +60,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -271,11 +271,11 @@ C
 Сильнее в долгой игре: на 16–18 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 1.  **49,9**10–12 мин
-2.  **51,3**12–14 мин
+2.  **51,4**12–14 мин
 3.  **52,3**14–16 мин
 4.  **53,1**16–18 мин
-5.  **53,1**18–20 мин
-6.  **52,6**20+ мин
+5.  **52,9**18–20 мин
+6.  **52,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -312,7 +312,7 @@ C
 
 Перезарядка **2 Mana Cost: 30 с**
 
-Люнокс обрушивает энергию хаоса на указанного врага, нанося 250 (+120% общей магической силы) (+3.5% от ОЗ цели) единиц магического урона (+2.1% по монстрам).
+Люнокс обрушивает энергию хаоса на указанного врага, нанося 250 (+120% общей магической силы) (+3.5% от Макс. ОЗ цели) единиц магического урона (+2.1% по монстрам).
 
 У этого навыка общая перезарядка со "Звездным пульсом". Его применение дает силу хаоса и завершает состояние силы порядка.
 
@@ -376,7 +376,7 @@ C
 
 ### Кто контрит Люнокс
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Люнокс
 
@@ -386,9 +386,9 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+4,5%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Чип+4,4%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь+3,8%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,4%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,3%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+2,0%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Люнокс
@@ -417,7 +417,7 @@ C
 
 Кто контрит Люнокс в MLBB?
 
-За последние 30 дней Люнокс чаще всего обыгрывают Глу, Кайя, Ванван, Эсмеральда и Карина.
+За последние 30 дней Люнокс чаще всего обыгрывают Глу, Кайя, Ванван, Карина и Эсмеральда.
 
 Как играть за Люнокс?
 
@@ -425,7 +425,7 @@ C
 
 Какой процент побед у Люнокс сейчас?
 
-51,92% в Мифической славе за последние 7 дней и 51,53% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+51,95% в Мифической славе за последние 7 дней и 51,60% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
@@ -433,11 +433,11 @@ C
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир C, 45-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,3% матчей (бан 2,0%) и выигрывает 51,9%.
+Тир C, 45-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 2,0%) и выигрывает 52,0%.
 
 Какая сборка на Люнокс лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Божественный меч» и «Палочка гения» выигрывают 54,03% матчей.
+Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Божественный меч» и «Палочка гения» выигрывают 54,26% матчей.
 
 Когда последний раз меняли Люнокс?
 

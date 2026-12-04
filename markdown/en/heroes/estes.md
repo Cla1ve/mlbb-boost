@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.63% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.57% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-33.9%
+34.1%
 
 Mythical Glory, 7 days
 
@@ -235,14 +235,14 @@ Estes can use his 2nd Skill to slow down and poke enemies, and heal allies with 
 
 ### When strongest
 
-Stronger early: 58.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.9**10–12 min
+1.  **59.1**10–12 min
 2.  **54.7**12–14 min
-3.  **51.2**14–16 min
+3.  **51.3**14–16 min
 4.  **48.7**16–18 min
 5.  **48.0**18–20 min
-6.  **46.2**20+ min
+6.  **46.3**20+ min
 
 ### Level-up priority
 
@@ -348,9 +348,9 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/atlas.webp)Atlas+5.2%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+4.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/atlas.webp)Atlas+5.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+4.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/saber.webp)Saber+3.7%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Estes skins
@@ -383,23 +383,23 @@ Over the last 30 days the toughest opponents are Faramis, Cyclops, Alice, Cici a
 
 How do you play Estes?
 
-Level "Moonlight Immersion" first and take the ultimate whenever it is available. Stronger early: 58.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Estes should use his 2nd Skill to slow down the enemy team, then heal his teammates with his Ultimate and 1st Skill.
+Level "Moonlight Immersion" first and take the ultimate whenever it is available. Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Estes should use his 2nd Skill to slow down the enemy team, then heal his teammates with his Ultimate and 1st Skill.
 
 What is Estes’s win rate right now?
 
-52.63% at Mythical Glory over the last 7 days and 52.76% across all ranks over 30 days, as of 2 December 2026.
+52.57% at Mythical Glory over the last 7 days and 52.76% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Estes play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (35%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (40%) of the hero's picks over 60 days.
 
 Is Estes strong in the current meta?
 
-Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.1% of matches (banned in 33.9%) and wins 52.6%.
+Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.2% of matches (banned in 34.1%) and wins 52.6%.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.88% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.72% of matches.
 
 When was Estes last changed?
 

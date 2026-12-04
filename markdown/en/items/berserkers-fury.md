@@ -45,16 +45,19 @@ Parts cost 1,550, assembly adds 840 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/bruno.webp)Bruno61.5%](https://boostmlbb.ru/en/heroes/bruno.html#build)
--   [![](/images/heroes/melissa.webp)Melissa61.5%](https://boostmlbb.ru/en/heroes/melissa.html#build)
--   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/miya.webp)Miya55.8%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Argus63.0%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/ling.webp)Ling57.7%](https://boostmlbb.ru/en/heroes/ling.html#build)
+-   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa61.6%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley56.9%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.3%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/ling.webp)Ling57.6%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/layla.webp)Layla54.7%](https://boostmlbb.ru/en/heroes/layla.html#build)
--   [![](/images/heroes/irithel.webp)Irithel58.8%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/natalia.webp)Natalia60.5%](https://boostmlbb.ru/en/heroes/natalia.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.8%](https://boostmlbb.ru/en/heroes/zilong.html#build)
+-   [![](/images/heroes/irithel.webp)Irithel58.7%](https://boostmlbb.ru/en/heroes/irithel.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan61.6%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia60.7%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.8%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.6%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes
 
@@ -101,4 +104,4 @@ What does Berserker's Fury give?
 
 Which heroes build Berserker's Fury?
 
-It is in the popular ranked builds of 10 heroes, among them Bruno, Melissa, Lesley, Miya, Argus and Ling.
+It is in the popular ranked builds of 13 heroes, among them Bruno, Melissa, Lesley, Miya, Argus and Ling.

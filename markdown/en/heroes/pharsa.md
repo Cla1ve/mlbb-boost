@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.79% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.86% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+46.9%
 
 Pick rate
 
@@ -253,14 +253,14 @@ Pharsa should start with her 1st Skill to mark the enemy, follow up with her 2nd
 
 ### When strongest
 
-Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.5**10–12 min
-2.  **46.3**12–14 min
-3.  **47.5**14–16 min
-4.  **47.7**16–18 min
+1.  **44.6**10–12 min
+2.  **46.4**12–14 min
+3.  **47.6**14–16 min
+4.  **47.8**16–18 min
 5.  **48.0**18–20 min
-6.  **48.9**20+ min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -276,7 +276,7 @@ Passive
 
 ### Spiritual Unity
 
-Every 5s to 8s (scales with Feathered Air Strike level), Verri enters the Hunting state. On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's HP (+ 1% per 200 Magic Power) and slows them by 60% for 1s.
+Every 5s to 8s (scales with Feathered Air Strike level), Verri enters the Hunting state. On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's Max HP (+ 1% per 200 Magic Power) and slows them by 60% for 1s.
 
 Skill 1
 
@@ -352,10 +352,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.1%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Pharsa skins
 
@@ -387,11 +387,11 @@ Over the last 30 days the toughest opponents are Lolita, Melissa, Diggie, Hanabi
 
 How do you play Pharsa?
 
-Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
+Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
 
 What is Pharsa’s win rate right now?
 
-46.79% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 2 December 2026.
+46.86% at Mythical Glory over the last 7 days and 47.10% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -399,11 +399,11 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.8%.
+Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Pharsa?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.71% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.74% of matches.
 
 When was Pharsa last changed?
 

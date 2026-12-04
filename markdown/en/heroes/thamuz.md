@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -279,10 +279,10 @@ In the laning phase, use Thamuz's 1st Skill, then leap to enemy using his 2nd Sk
 
 Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
+1.  **47.5**10–12 min
 2.  **48.3**12–14 min
-3.  **49.0**14–16 min
-4.  **49.7**16–18 min
+3.  **48.9**14–16 min
+4.  **49.6**16–18 min
 5.  **49.9**18–20 min
 6.  **50.1**20+ min
 
@@ -330,7 +330,7 @@ Cooldown **38 s**
 
 Thamuz spouts the lava within, dealing 300 (+80% Total Physical Attack) Physical Damage to nearby enemies and creating a Cauterant Zone around himself. The Cauterant Zone lasts 9s and deals 30 (+10% Extra Physical Attack) Physical Damage every 0.5s to enemies in the area.
 
-Meanwhile, Thamuz gains 800 (+50% Extra Max HP) HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
+Meanwhile, Thamuz gains 800 (+50% Extra Max HP) Max HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
 
 ## Thamuz patch history
 
@@ -369,7 +369,7 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 ### Who counters Thamuz
 
-[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Who Thamuz counters
 
@@ -379,10 +379,10 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.8%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere+1.7%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Thamuz skins
 
@@ -430,7 +430,7 @@ I will become the new sun of the Abyss, and my blood will ensure that the lava b
 
 Who counters Thamuz in MLBB?
 
-Over the last 30 days the toughest opponents are Alucard, Alice, Odette, Saber and Faramis.
+Over the last 30 days the toughest opponents are Alucard, Alice, Odette, Saber and Diggie.
 
 How do you play Thamuz?
 
@@ -438,7 +438,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.46% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 2 December 2026.
+48.46% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -446,11 +446,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #84 of 133 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.5%) and wins 48.5%.
+Tier D, #84 of 133 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 0.5%) and wins 48.5%.
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.53% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.38% of matches.
 
 When was Thamuz last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.79% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.78% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -269,14 +269,14 @@ During the laning phase, use Marcel's 2nd Skill to run up to the enemy and cast 
 
 ### When strongest
 
-Stronger early: 62.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 61.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **62.0**10–12 min
-2.  **59.3**12–14 min
-3.  **57.3**14–16 min
-4.  **55.8**16–18 min
-5.  **54.4**18–20 min
-6.  **52.4**20+ min
+1.  **61.3**10–12 min
+2.  **59.1**12–14 min
+3.  **57.2**14–16 min
+4.  **55.7**16–18 min
+5.  **54.2**18–20 min
+6.  **52.3**20+ min
 
 ### Level-up priority
 
@@ -292,9 +292,9 @@ Passive
 
 ### Platinum Snap
 
-Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+40% Total Physical Attack)(+40% Total Magic Defense)(+40% Total Physical Defense) Physical Damage. His Extra HP is converted into 1.5% Hybrid Defense.
+Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+40% Total Physical Attack)(+40% Total Magic Defense)(+40% Total Physical Defense) Physical Damage. His Extra Max HP is converted into 1.5% Hybrid Defense.
 
-Clemar automatically snaps photos of enemy heroes near Marcel, causing a brief Frozen Moment and dealing 20 (+ 5% of HP) True Damage (triggers Attack Effects). It also grants a shield of the same value to Marcel and a nearby allied hero. Cooldown: 12s per target.
+Clemar automatically snaps photos of enemy heroes near Marcel, causing a brief Frozen Moment and dealing 20 (+ 5% of Max HP) True Damage (triggers Attack Effects). It also grants a shield of the same value to Marcel and a nearby allied hero. Cooldown: 12s per target.
 
 Skill 1
 
@@ -423,16 +423,16 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who Marcel counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Best teammates for Marcel
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+6.2%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+4.3%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Kalea+6.0%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+4.2%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/carmilla.webp)Carmilla+3.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.7%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Marcel skins
 
@@ -534,11 +534,11 @@ Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kup
 
 How do you play Marcel?
 
-Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 62.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
+Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 61.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
 
 What is Marcel’s win rate right now?
 
-56.79% at Mythical Glory over the last 7 days and 57.24% across all ranks over 30 days, as of 2 December 2026.
+56.78% at Mythical Glory over the last 7 days and 57.22% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Marcel play?
 
@@ -546,11 +546,11 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.9% of matches (banned in 69.3%) and wins 56.8%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.8% of matches (banned in 69.3%) and wins 56.8%.
 
 What is the best build for Marcel?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 64.38% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.69% of matches.
 
 When was Marcel last changed?
 

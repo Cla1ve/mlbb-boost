@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.94% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.92% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#78**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#17**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alpha[All counters](https://boostmlbb.ru/#draft)
@@ -286,14 +286,14 @@ In the laning phase, slow the enemy with Alpha's 1st Skill, then hit them with h
 
 ### When strongest
 
-Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.8**10–12 min
-2.  **46.2**12–14 min
-3.  **48.1**14–16 min
-4.  **48.8**16–18 min
+1.  **43.6**10–12 min
+2.  **46.1**12–14 min
+3.  **48.0**14–16 min
+4.  **48.7**16–18 min
 5.  **49.3**18–20 min
-6.  **49.8**20+ min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -374,16 +374,16 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 ### Who Alpha counters
 
-[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Alpha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/khaleed.webp)Khaleed+1.9%](https://boostmlbb.ru/en/heroes/khaleed.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/terizla.webp)Terizla+1.4%](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alpha skins
 
@@ -461,11 +461,11 @@ Over the last 30 days the toughest opponents are Phoveus, Saber, Odette, Barats 
 
 How do you play Alpha?
 
-Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
+Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
 
 What is Alpha’s win rate right now?
 
-47.94% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 2 December 2026.
+47.92% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Alpha play?
 
@@ -477,7 +477,7 @@ Tier D, #78 of 133 heroes and #23 among fighters. In professional games over the
 
 What is the best build for Alpha?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 54.98% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 55.01% of matches.
 
 When was Alpha last changed?
 

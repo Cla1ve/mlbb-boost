@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,80% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,78% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,2%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -217,14 +217,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 52,0% до 54,3%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 52,2% до 54,4%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **53,7**10–12 мин
-2.  **53,9**12–14 мин
-3.  **54,3**14–16 мин
-4.  **53,9**16–18 мин
-5.  **53,6**18–20 мин
-6.  **52,0**20+ мин
+1.  **54,0**10–12 мин
+2.  **54,0**12–14 мин
+3.  **54,4**14–16 мин
+4.  **54,0**16–18 мин
+5.  **53,7**18–20 мин
+6.  **52,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -306,16 +306,16 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 ### С кем Лолита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+2,9%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,0%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/jawhead.webp)Кусака+2,0%](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/kalea.webp)Калеа+1,9%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+2,0%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+2,0%](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ## Скины Лолиты
 
@@ -415,11 +415,11 @@ D
 
 Как играть за Лолиту?
 
-В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сила ровная всю игру, от 52,0% до 54,3%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
+В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сила ровная всю игру, от 52,2% до 54,4%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
 
 Какой процент побед у Лолиты сейчас?
 
-52,80% в Мифической славе за последние 7 дней и 53,39% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+52,78% в Мифической славе за последние 7 дней и 53,40% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -431,7 +431,7 @@ D
 
 Какая сборка на Лолиту лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,55% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,48% матчей.
 
 Когда последний раз меняли Лолиту?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,17% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,21% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -60,10 +60,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
@@ -278,14 +278,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,2**10–12 мин
-2.  **52,7**12–14 мин
-3.  **50,1**14–16 мин
-4.  **49,5**16–18 мин
-5.  **49,3**18–20 мин
-6.  **49,4**20+ мин
+1.  **56,3**10–12 мин
+2.  **52,1**12–14 мин
+3.  **49,8**14–16 мин
+4.  **49,0**16–18 мин
+5.  **49,0**18–20 мин
+6.  **48,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -301,7 +301,7 @@ B
 
 ### Галактическая сила
 
-Когда Ив наносит урон вражеским героям навыками, она получает "Галактическую силу" (перезарядка: 0.5 сек.), до 3 зарядов. Каждый заряд дает Ив 120 (+10 × ур. героя) (+50% общей магической силы) ед. щита на 3 сек.
+Когда Ив наносит урон вражеским героям навыками, она получает "Галактическую силу" (перезарядка: 0.5 сек.), до 3 зарядов. Каждый заряд дает Ив 120 (+10\*Уровень героя) (+50% общей магической силы) ед. щита на 3 сек.
 
 1-й навык
 
@@ -376,16 +376,16 @@ B
 
 ### Кого контрит Ив
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Ив выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+11,6%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+8,8%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/kalea.webp)Калеа+3,7%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/diggie.webp)Дигги+3,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+11,5%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+9,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,9%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/freya.webp)Фрейя+3,5%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Ив
 
@@ -443,11 +443,11 @@ B
 
 Как играть за Ив?
 
-В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
+В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
 
 Какой процент побед у Ив сейчас?
 
-51,17% в Мифической славе за последние 7 дней и 51,84% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+51,21% в Мифической славе за последние 7 дней и 51,79% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Ив?
 
@@ -459,7 +459,7 @@ B
 
 Какая сборка на Ив лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл снежной королевы», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Палочка гения» и «Кираса грубой силы» выигрывают 52,29% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл снежной королевы», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Палочка гения» и «Кираса грубой силы» выигрывают 52,38% матчей.
 
 Когда последний раз меняли Ив?
 

@@ -64,19 +64,19 @@ A
 2.  **43,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **41,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **42,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **43,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 
 ### С кем Фанни выигрывает чаще
 
--   [![](/images/heroes/joy.webp)Джой+3,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
@@ -314,8 +314,8 @@ A
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 47,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **34,5**10–12 мин
-2.  **40,4**12–14 мин
+1.  **34,7**10–12 мин
+2.  **40,5**12–14 мин
 3.  **42,6**14–16 мин
 4.  **45,9**16–18 мин
 5.  **46,4**18–20 мин
@@ -375,7 +375,7 @@ A
 
 ### Кто контрит Фанни
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 
 ### Кого контрит Фанни
 
@@ -385,7 +385,7 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
@@ -428,7 +428,7 @@ A
 
 Кто контрит Фанни в MLBB?
 
-За последние 30 дней Фанни чаще всего обыгрывают Грейнджер, Ив, Глу, Атлас и Клинт.
+За последние 30 дней Фанни чаще всего обыгрывают Грейнджер, Глу, Ив, Атлас и Клинт.
 
 Как играть за Фанни?
 
@@ -436,7 +436,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-43,01% в Мифической славе за последние 7 дней и 42,85% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+43,01% в Мифической славе за последние 7 дней и 42,86% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -448,4 +448,4 @@ A
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Золотой метеор» выигрывают 47,97% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Золотой метеор» выигрывают 48,19% матчей.

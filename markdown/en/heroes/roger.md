@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Roger
 
--   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/ixia.webp)Ixia+2.1%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.2%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### More fighters on this lane
 
@@ -228,10 +228,10 @@ In the laning phase, Roger should poke the enemy while in his Human form. Use hi
 Even through the game, from 47.5% to 51.1%. Pick fights by your items rather than the clock.
 
 1.  **47.5**10–12 min
-2.  **50.6**12–14 min
+2.  **50.7**12–14 min
 3.  **51.1**14–16 min
-4.  **50.7**16–18 min
-5.  **50.2**18–20 min
+4.  **50.8**16–18 min
+5.  **50.1**18–20 min
 6.  **50.0**20+ min
 
 ### Level-up priority
@@ -250,7 +250,7 @@ Passive
 
 Roger can freely switch between human and wolf forms.
 
-In human form, Roger's attack deals extra damage equal to 4% of the target's current HP. In wolf form, his attack deals extra damage equal to 4% of the target's \[lost C6HP.
+In human form, Roger's attack deals extra damage equal to 4% of the target's current Max HP. In wolf form, his attack deals extra damage equal to 4% of the target's \[lost C6HP.
 
 Extra damage against creeps is capped at 60.
 
@@ -300,10 +300,10 @@ Roger has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/ixia.webp)Ixia+2.1%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.2%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## Roger skins
 
@@ -353,7 +353,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.54% at Mythical Glory over the last 7 days and 48.23% across all ranks over 30 days, as of 2 December 2026.
+46.54% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Roger play?
 
@@ -365,4 +365,4 @@ Tier D, #126 of 133 heroes and #42 among fighters. In professional games over th
 
 What is the best build for Roger?
 
-A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.25% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.19% of matches.

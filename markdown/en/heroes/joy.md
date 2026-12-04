@@ -1,6 +1,6 @@
 ---
 title: "Joy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 49.55% win rate, tier D."
+description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 49.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/joy.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.5%
+49.9%
 
 Pick rate
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **46.7%**![](/images/ranks/Legend.webp)Legend
-3.  **46.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
+2.  **46.8%**![](/images/ranks/Legend.webp)Legend
+3.  **46.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Joy[All counters](https://boostmlbb.ru/#draft)
 
@@ -217,11 +217,11 @@ In the laning phase, Joy should place her 1st Skill on top of the enemy, then us
 
 Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.6**10–12 min
-2.  **47.6**12–14 min
-3.  **48.6**14–16 min
+1.  **46.0**10–12 min
+2.  **47.8**12–14 min
+3.  **48.8**14–16 min
 4.  **49.1**16–18 min
-5.  **49.6**18–20 min
+5.  **49.8**18–20 min
 6.  **50.3**20+ min
 
 ### Level-up priority
@@ -298,10 +298,10 @@ Joy has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hayabusa.webp)Hayabusa+4.7%](https://boostmlbb.ru/en/heroes/hayabusa.html)
--   [![](/images/heroes/leomord.webp)Leomord+4.2%](https://boostmlbb.ru/en/heroes/leomord.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+4.0%](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/nolan.webp)Nolan+3.7%](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/leomord.webp)Leomord+4.5%](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa+4.4%](https://boostmlbb.ru/en/heroes/hayabusa.html)
+-   [![](/images/heroes/nolan.webp)Nolan+3.5%](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/fanny.webp)Fanny+3.5%](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## Joy skins
 
@@ -403,7 +403,7 @@ Level "Meow, Rhythm of Joy!" first and take the ultimate whenever it is availabl
 
 What is Joy’s win rate right now?
 
-49.55% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 2 December 2026.
+49.88% at Mythical Glory over the last 7 days and 48.82% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Joy play?
 
@@ -411,11 +411,11 @@ Assassin, played in the jungle.
 
 Is Joy strong in the current meta?
 
-Tier D, #110 of 133 heroes and #24 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.2%) and wins 49.5%.
+Tier D, #110 of 133 heroes and #24 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.2%) and wins 49.9%.
 
 What is the best build for Joy?
 
-A full build: Arcane Boots, Concentrated Energy, Holy Crystal, Divine Glaive, Glowing Wand and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Genius Wand, Concentrated Energy and Holy Crystal first win 54.55% of matches.
+A full build: Arcane Boots, Concentrated Energy, Holy Crystal, Divine Glaive, Glowing Wand and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Genius Wand, Concentrated Energy and Holy Crystal first win 54.84% of matches.
 
 When was Joy last changed?
 

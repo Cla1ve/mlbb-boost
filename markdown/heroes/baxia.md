@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 46,05% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,0%
+45,8%
 
 Выбор
 
@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **44,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **44,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,3% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,7% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,2**10–12 мин
-2.  **46,3**12–14 мин
-3.  **47,8**14–16 мин
-4.  **47,2**16–18 мин
-5.  **47,7**18–20 мин
-6.  **47,3**20+ мин
+1.  **47,4**10–12 мин
+2.  **46,7**12–14 мин
+3.  **48,2**14–16 мин
+4.  **47,6**16–18 мин
+5.  **47,3**18–20 мин
+6.  **47,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -241,7 +241,7 @@ D
 
 ### Метка Баксия
 
-Баксий активирует "Метку Баксия", уменьшая финальный получаемый урон на 15 (+1 × ур. героя).
+Баксий активирует "Метку Баксия", уменьшая финальный получаемый урон на 15 (+1\*Уровень героя).
 
 Кроме того, Баксий будет уменьшать щит и регенерацию ОЗ врагов, пораженных его навыками, на 40% на 4 сек.
 
@@ -261,7 +261,7 @@ D
 
 Перезарядка **7 Mana Cost: 20 с**
 
-Баксий кидает свой щит, нанося 120 (+100% общей магической силы) (+5% от ОЗ цели) единиц магического урона врагам на пути, отмечая их на 5 сек. и замедляя на 50% на 1 сек. Щит исчезает при ударе по первому вражескому герою или монстру.
+Баксий кидает свой щит, нанося 120 (+100% общей магической силы) (+5% от Макс. ОЗ цели) единиц магического урона врагам на пути, отмечая их на 5 сек. и замедляя на 50% на 1 сек. Щит исчезает при ударе по первому вражескому герою или монстру.
 
 Баксий может снова использовать навык через короткое время. Если навык поражает вражеского героя или монстра, перезарядка навыка сокращается до 15%.
 
@@ -292,19 +292,19 @@ D
 
 ### Кто контрит Баксия
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Баксий выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+11,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Грейнджер+8,6%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Флорин+7,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Дигги+11,0%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+8,2%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Флорин+7,5%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/ixia.webp)Иксия+3,8%](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Скины Баксия
@@ -335,15 +335,15 @@ D
 
 Кто контрит Баксия в MLBB?
 
-За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Алиса, Сабер, Лукас и Минситтар.
+За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Алиса, Сабер, Лукас и Заск.
 
 Как играть за Баксия?
 
-В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,3% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
+В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,7% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
 
 Какой процент побед у Баксия сейчас?
 
-46,05% в Мифической славе за последние 7 дней и 45,82% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+45,79% в Мифической славе за последние 7 дней и 45,82% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -351,11 +351,11 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 114-е место из 133 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 46,0%.
+Тир D, 114-е место из 133 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 45,8%.
 
 Какая сборка на Баксия лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,52% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,40% матчей.
 
 Когда последний раз меняли Баксия?
 

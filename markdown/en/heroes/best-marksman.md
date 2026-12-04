@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB marksmen
 
-23 heroes · Updated 2 December
+23 heroes · Updated 4 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-54.8%
+54.9%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-54.8%
+54.9%
 
 1.0%
 
-0.6%
+0.7%
 
 39.1%
 
@@ -287,7 +287,7 @@ B
 
 C
 
-52.3%
+52.1%
 
 0.4%
 
@@ -301,7 +301,7 @@ C
 
 C
 
-51.6%
+51.5%
 
 1.7%
 
@@ -333,7 +333,7 @@ C
 
 2.1%
 
-6.2%
+6.3%
 
 2.1%
 
@@ -385,7 +385,7 @@ C
 
 D
 
-49.7%
+49.8%
 
 0.6%
 
@@ -413,7 +413,7 @@ D
 
 D
 
-48.4%
+48.3%
 
 0.9%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-47.0%
+47.1%
 
 0.2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-52.3%
+52.2%
 
 0.3%
 
@@ -497,9 +497,9 @@ D
 
 D
 
-49.5%
+49.7%
 
-0.3%
+0.2%
 
 0.4%
 
@@ -522,9 +522,9 @@ D
 ## What they build most
 
 -   [![](/images/mlbb/items/3005.webp)Windtalker9 of 23](https://boostmlbb.ru/en/items/windtalker.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer8 of 23](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/2008.webp)Corrosion Scythe7 of 23](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 23](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/3002.webp)Haas's Claws7 of 23](https://boostmlbb.ru/en/items/haas-claws.html)
+-   [![](/images/mlbb/items/3002.webp)Haas's Claws6 of 23](https://boostmlbb.ru/en/items/haas-claws.html)
 -   [![](/images/mlbb/items/3003.webp)Berserker's Fury6 of 23](https://boostmlbb.ru/en/items/berserkers-fury.html)
 -   [![](/images/mlbb/items/3015.webp)Malefic Gun6 of 23](https://boostmlbb.ru/en/items/malefic-gun.html)
 
@@ -535,10 +535,10 @@ The three core items of every hero’s most common build. Spell: Flicker on 12 a
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/hanabi.webp)Hanabi53.9%](https://boostmlbb.ru/en/heroes/hanabi.html)
-2.  [![](/images/heroes/edith.webp)Edith53.8%](https://boostmlbb.ru/en/heroes/edith.html)
+2.  [![](/images/heroes/edith.webp)Edith53.9%](https://boostmlbb.ru/en/heroes/edith.html)
 3.  [![](/images/heroes/irithel.webp)Irithel52.5%](https://boostmlbb.ru/en/heroes/irithel.html)
-4.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-5.  [![](/images/heroes/bruno.webp)Bruno52.4%](https://boostmlbb.ru/en/heroes/bruno.html)
+4.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/bruno.webp)Bruno52.3%](https://boostmlbb.ru/en/heroes/bruno.html)
 6.  [![](/images/heroes/natan.webp)Natan50.8%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Who beats marksmen
@@ -550,7 +550,7 @@ How many heroes of this list it beats, by official counters.
 3.  [![](/images/heroes/lolita.webp)Lolita4 of 23](https://boostmlbb.ru/en/heroes/lolita.html)
 4.  [![](/images/heroes/yin.webp)Yin4 of 23](https://boostmlbb.ru/en/heroes/yin.html)
 5.  [![](/images/heroes/atlas.webp)Atlas3 of 23](https://boostmlbb.ru/en/heroes/atlas.html)
-6.  [![](/images/heroes/baxia.webp)Baxia3 of 23](https://boostmlbb.ru/en/heroes/baxia.html)
+6.  [![](/images/heroes/beatrix.webp)Beatrix3 of 23](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -560,7 +560,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best marksman in MLBB right now?
 
-Obsidia: tier S, 52.4% win rate, banned in 66.5% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 2 December 2026.
+Obsidia: tier S, 52.4% win rate, banned in 66.5% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 4 December 2026.
 
 Which of the marksmen should a beginner pick?
 
@@ -568,12 +568,12 @@ Hanabi, Miya and Layla are the easiest to play: their difficulty on the in-game 
 
 Which marksmen get banned most?
 
-Obsidia (66.5%), Lesley (6.2%) and Miya (1.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Obsidia (66.5%), Lesley (6.3%) and Hanabi (1.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many marksmen are there in Mobile Legends?
 
-23 of 133 heroes as of 2 December 2026. The list has every hero with the Marksman role.
+23 of 133 heroes as of 4 December 2026. The list has every hero with the Marksman role.
 
 Which items do marksmen build most often?
 
-The most common builds most often include Windtalker (9 of 23), Corrosion Scythe (7 of 23) and Sky Piercer (7 of 23). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Windtalker (9 of 23), Sky Piercer (8 of 23) and Corrosion Scythe (7 of 23). Every hero’s full build is on its page, in the Build tab.

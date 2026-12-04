@@ -219,14 +219,14 @@ Poke and zone out enemies with his 1st Skill while clearing minions. When the en
 
 ### When strongest
 
-Even through the game, from 48.9% to 50.9%. Pick fights by your items rather than the clock.
+Stronger early: 50.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.8**10–12 min
-2.  **50.5**12–14 min
+1.  **50.4**10–12 min
+2.  **50.7**12–14 min
 3.  **50.9**14–16 min
-4.  **49.7**16–18 min
-5.  **49.6**18–20 min
-6.  **48.9**20+ min
+4.  **49.8**16–18 min
+5.  **49.5**18–20 min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -335,10 +335,10 @@ To balance this, we've removed the shield granted in skill 1.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.2%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/joy.webp)Joy+4.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.0%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Leomord skins
 
@@ -436,11 +436,11 @@ Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Popol 
 
 How do you play Leomord?
 
-Level "Momentum" first and take the ultimate whenever it is available. Even through the game, from 48.9% to 50.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
+Level "Momentum" first and take the ultimate whenever it is available. Stronger early: 50.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
 
 What is Leomord’s win rate right now?
 
-50.03% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 2 December 2026.
+50.03% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Leomord play?
 
@@ -448,11 +448,11 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.2%) and wins 50.0%.
+Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.2%) and wins 50.0%.
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.32% of matches.
+A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.25% of matches.
 
 When was Leomord last changed?
 

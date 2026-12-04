@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.22% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.16% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -279,12 +279,12 @@ In the laning phase, Claude can use his 1st Skill to poke the enemy, and use his
 
 ### When strongest
 
-Stronger late: 50.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.6**10–12 min
-2.  **49.5**12–14 min
-3.  **50.1**14–16 min
-4.  **50.5**16–18 min
+1.  **45.3**10–12 min
+2.  **49.2**12–14 min
+3.  **49.9**14–16 min
+4.  **50.3**16–18 min
 5.  **49.2**18–20 min
 6.  **49.3**20+ min
 
@@ -390,10 +390,10 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/harith.webp)Harith+2.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/saber.webp)Saber+1.1%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/roger.webp)Roger+1.0%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Claude skins
 
@@ -453,11 +453,11 @@ Over the last 30 days the toughest opponents are Lolita, Chang'e, Ixia, Balmond 
 
 How do you play Claude?
 
-Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
+Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
 
 What is Claude’s win rate right now?
 
-48.22% at Mythical Glory over the last 7 days and 48.78% across all ranks over 30 days, as of 2 December 2026.
+48.16% at Mythical Glory over the last 7 days and 48.76% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Claude play?
 
@@ -469,7 +469,7 @@ Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the 
 
 What is the best build for Claude?
 
-A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.39% of matches.
+A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.33% of matches.
 
 When was Claude last changed?
 

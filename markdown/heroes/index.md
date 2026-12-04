@@ -7,7 +7,7 @@ language: ru
 
 # Тир-лист и мета MLBB
 
-Мета на декабрь 2026 · 133 персонажа · Обновлено 2 декабря
+Мета на декабрь 2026 · 133 персонажа · Обновлено 4 декабря
 
 Найти героя
 
@@ -31,11 +31,11 @@ language: ru
 
 ## C
 
-[![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## D
 
-[![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+[![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 Победы, выбор и баны героев
 
@@ -67,36 +67,23 @@ language: ru
 
 Мифическая слава, 7 дней
 
-1.  [![](/images/heroes/hirara.webp)Хирара84,2%](https://boostmlbb.ru/heroes/hirara.html)
+1.  [![](/images/heroes/hirara.webp)Хирара84,1%](https://boostmlbb.ru/heroes/hirara.html)
 2.  [![](/images/heroes/marcel.webp)Марсель69,3%](https://boostmlbb.ru/heroes/marcel.html)
 3.  [![](/images/heroes/obsidia.webp)Обсидия66,5%](https://boostmlbb.ru/heroes/obsidia.html)
-4.  [![](/images/heroes/masha.webp)Маша64,7%](https://boostmlbb.ru/heroes/masha.html)
-5.  [![](/images/heroes/sun.webp)Сан61,2%](https://boostmlbb.ru/heroes/sun.html)
+4.  [![](/images/heroes/masha.webp)Маша64,4%](https://boostmlbb.ru/heroes/masha.html)
+5.  [![](/images/heroes/sun.webp)Сан61,4%](https://boostmlbb.ru/heroes/sun.html)
 
 ### Поднялись в тир-листе
 
-с 27 ноября
+с 29 ноября
 
-1.  [![](/images/heroes/belerick.webp)БелерикA → S](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/gatotkaca.webp)ГатоткачаC → B](https://boostmlbb.ru/heroes/gatotkaca.html)
-3.  [![](/images/heroes/leomord.webp)ЛеомордD → C](https://boostmlbb.ru/heroes/leomord.html)
-4.  [![](/images/heroes/rafaela.webp)РафаэльC → B](https://boostmlbb.ru/heroes/rafaela.html)
-5.  [![](/images/heroes/cecilion.webp)СесилионD → C](https://boostmlbb.ru/heroes/cecilion.html)
-
-### Опустились
-
-с 27 ноября
-
-1.  [![](/images/heroes/kimmy.webp)КиммиS → A](https://boostmlbb.ru/heroes/kimmy.html)
-2.  [![](/images/heroes/zhuxin.webp)ЧжусиньS → A](https://boostmlbb.ru/heroes/zhuxin.html)
-3.  [![](/images/heroes/valir.webp)ВалирA → B](https://boostmlbb.ru/heroes/valir.html)
-4.  [![](/images/heroes/harith.webp)ХаритB → C](https://boostmlbb.ru/heroes/harith.html)
+1.  [![](/images/heroes/suyou.webp)Су ЁB → A](https://boostmlbb.ru/heroes/suyou.html)
 
 ## Лучшие герои по ролям
 
 ### ![](/images/mlbb/filters/tank.webp)Лучшие танки
 
-1.  [![](/images/heroes/masha.webp)Маша58,9%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша59,0%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/carmilla.webp)Кармилла52,3%](https://boostmlbb.ru/heroes/carmilla.html)
 3.  [![](/images/heroes/atlas.webp)Атлас49,1%](https://boostmlbb.ru/heroes/atlas.html)
 4.  [![](/images/heroes/esmeralda.webp)Эсмеральда46,8%](https://boostmlbb.ru/heroes/esmeralda.html)
@@ -104,9 +91,9 @@ language: ru
 
 ### ![](/images/mlbb/filters/fighter.webp)Лучшие бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша58,9%](https://boostmlbb.ru/heroes/masha.html)
-2.  [![](/images/heroes/freya.webp)Фрейя52,2%](https://boostmlbb.ru/heroes/freya.html)
-3.  [![](/images/heroes/kalea.webp)Калеа52,0%](https://boostmlbb.ru/heroes/kalea.html)
+1.  [![](/images/heroes/masha.webp)Маша59,0%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/freya.webp)Фрейя52,3%](https://boostmlbb.ru/heroes/freya.html)
+3.  [![](/images/heroes/kalea.webp)Калеа52,1%](https://boostmlbb.ru/heroes/kalea.html)
 4.  [![](/images/heroes/aulus.webp)Аулус53,3%](https://boostmlbb.ru/heroes/aulus.html)
 5.  [![](/images/heroes/paquito.webp)Пакито50,1%](https://boostmlbb.ru/heroes/paquito.html)
 
@@ -124,20 +111,20 @@ language: ru
 2.  [![](/images/heroes/zhuxin.webp)Чжусинь49,7%](https://boostmlbb.ru/heroes/zhuxin.html)
 3.  [![](/images/heroes/alice.webp)Алиса50,2%](https://boostmlbb.ru/heroes/alice.html)
 4.  [![](/images/heroes/kimmy.webp)Кимми48,0%](https://boostmlbb.ru/heroes/kimmy.html)
-5.  [![](/images/heroes/eudora.webp)Эйдора50,2%](https://boostmlbb.ru/heroes/eudora.html)
+5.  [![](/images/heroes/eudora.webp)Эйдора50,3%](https://boostmlbb.ru/heroes/eudora.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Лучшие стрелки
 
 1.  [![](/images/heroes/obsidia.webp)Обсидия52,4%](https://boostmlbb.ru/heroes/obsidia.html)
 2.  [![](/images/heroes/kimmy.webp)Кимми48,0%](https://boostmlbb.ru/heroes/kimmy.html)
-3.  [![](/images/heroes/bruno.webp)Бруно54,8%](https://boostmlbb.ru/heroes/bruno.html)
+3.  [![](/images/heroes/bruno.webp)Бруно54,9%](https://boostmlbb.ru/heroes/bruno.html)
 4.  [![](/images/heroes/claude.webp)Клауд48,2%](https://boostmlbb.ru/heroes/claude.html)
 5.  [![](/images/heroes/clint.webp)Клинт50,1%](https://boostmlbb.ru/heroes/clint.html)
 
 ### ![](/images/mlbb/filters/support.webp)Лучшая поддержка
 
 1.  [![](/images/heroes/marcel.webp)Марсель56,8%](https://boostmlbb.ru/heroes/marcel.html)
-2.  [![](/images/heroes/kalea.webp)Калеа52,0%](https://boostmlbb.ru/heroes/kalea.html)
+2.  [![](/images/heroes/kalea.webp)Калеа52,1%](https://boostmlbb.ru/heroes/kalea.html)
 3.  [![](/images/heroes/carmilla.webp)Кармилла52,3%](https://boostmlbb.ru/heroes/carmilla.html)
 4.  [![](/images/heroes/minotaur.webp)Минотавр53,7%](https://boostmlbb.ru/heroes/minotaur.html)
 5.  [![](/images/heroes/estes.webp)Эстес52,6%](https://boostmlbb.ru/heroes/estes.html)

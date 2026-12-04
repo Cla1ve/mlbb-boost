@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.39% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.33% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.4%
+48.3%
 
 Pick rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -235,11 +235,11 @@ In the laning phase, use Aurora's 2nd Skill to freeze the enemy, then follow up 
 
 ### When strongest
 
-Stronger early: 50.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Even through the game, from 48.2% to 49.7%. Pick fights by your items rather than the clock.
 
-1.  **50.1**10–12 min
-2.  **49.4**12–14 min
-3.  **48.9**14–16 min
+1.  **49.7**10–12 min
+2.  **49.1**12–14 min
+3.  **48.8**14–16 min
 4.  **48.4**16–18 min
 5.  **48.2**18–20 min
 6.  **48.8**20+ min
@@ -258,7 +258,7 @@ Passive
 
 ### Pride of Ice
 
-Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible during this time and gradually recovering 30% HP. This effect has a 150s cooldown.
+Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible during this time and gradually recovering 30% Max HP. This effect has a 150s cooldown.
 
 Aurora's freeze effects can also affect Turrets.
 
@@ -338,16 +338,16 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 ### Who counters Aurora
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Best teammates for Aurora
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.7%](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Aurora skins
 
@@ -495,15 +495,15 @@ She shall grant you snow, ice and warmth, in Her embrace, your essence shall res
 
 Who counters Aurora in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Odette, Eudora, Saber and Estes.
+Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Eudora and Estes.
 
 How do you play Aurora?
 
-Level "Hailstone Blast" first and take the ultimate whenever it is available. Stronger early: 50.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first cast Aurora's Ultimate when the enemy is grouped, then use her 2nd Skill immediately to freeze them inside the Ultimate's AOE, and finish with her 1st Skill on the CC'ed targets for maximum damage.
+Level "Hailstone Blast" first and take the ultimate whenever it is available. Even through the game, from 48.2% to 49.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first cast Aurora's Ultimate when the enemy is grouped, then use her 2nd Skill immediately to freeze them inside the Ultimate's AOE, and finish with her 1st Skill on the CC'ed targets for maximum damage.
 
 What is Aurora’s win rate right now?
 
-48.39% at Mythical Glory over the last 7 days and 48.73% across all ranks over 30 days, as of 2 December 2026.
+48.33% at Mythical Glory over the last 7 days and 48.70% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Aurora play?
 
@@ -511,11 +511,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #104 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.1%) and wins 48.4%.
+Tier D, #104 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.1%) and wins 48.3%.
 
 What is the best build for Aurora?
 
-A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.88% of matches.
+A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.69% of matches.
 
 When was Aurora last changed?
 

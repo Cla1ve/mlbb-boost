@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-29.0%
+28.7%
 
 Mythical Glory, 7 days
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -235,13 +235,13 @@ In the laning phase, use Kaja's 1st Skill to poke and recover HP. If the enemy e
 
 ### When strongest
 
-Stronger early: 53.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.2**10–12 min
-2.  **51.1**12–14 min
-3.  **48.6**14–16 min
-4.  **47.9**16–18 min
-5.  **48.1**18–20 min
+1.  **52.8**10–12 min
+2.  **50.8**12–14 min
+3.  **48.5**14–16 min
+4.  **48.0**16–18 min
+5.  **48.2**18–20 min
 6.  **48.3**20+ min
 
 ### Level-up priority
@@ -278,7 +278,7 @@ Cooldown **14 s**
 
 Kaja dashes to the target area, gaining Control Immunity during the dash. On arrival, he deals 250 (+120% Total Magic Power) Magic Damage, knocking back and stunning nearby enemies for 0.5s, then enters the Soaring state.
 
-The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+25% Total Magic Power) (+ 2% target's HP) Magic Damage to surrounding enemies. Each Basic Attack hit extends the Soaring state by 0.2s.
+The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+25% Total Magic Power) (+ 2% target's Max HP) Magic Damage to surrounding enemies. Each Basic Attack hit extends the Soaring state by 0.2s.
 
 Upon entering the Soaring state, the cooldown of Soaring Wings is reduced to 4s (unaffected by Cooldown Reduction). Hitting an enemy with Soaring Wings extends the Soaring state by 2.6s.
 
@@ -352,7 +352,7 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 ### Who counters Kaja
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Who Kaja counters
 
@@ -362,10 +362,10 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/chip.webp)Chip+3.5%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/faramis.webp)Faramis+2.8%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/aurora.webp)Aurora+2.8%](https://boostmlbb.ru/en/heroes/aurora.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Chip+3.1%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/aurora.webp)Aurora+2.7%](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## Kaja skins
 
@@ -439,15 +439,15 @@ Then, like a bolt of lightning tearing across the sky, Kaja began his new journe
 
 Who counters Kaja in MLBB?
 
-Over the last 30 days the toughest opponents are Valir, Akai, Grock, Beatrix and Baxia.
+Over the last 30 days the toughest opponents are Valir, Akai, Grock, Beatrix and Gloo.
 
 How do you play Kaja?
 
-Level "Ring of Order" first and take the ultimate whenever it is available. Stronger early: 53.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: For initiating teamfights, use Kaja's 2nd Skill to soar, use the terrain to reposition. Follow up with his 1st Skill to slow and reduce their damage, then immediately cast his Ultimate and let the team clean up.
+Level "Ring of Order" first and take the ultimate whenever it is available. Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: For initiating teamfights, use Kaja's 2nd Skill to soar, use the terrain to reposition. Follow up with his 1st Skill to slow and reduce their damage, then immediately cast his Ultimate and let the team clean up.
 
 What is Kaja’s win rate right now?
 
-49.61% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 2 December 2026.
+49.61% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Kaja play?
 
@@ -455,7 +455,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 37.5% of matches (banned in 29.0%) and wins 49.6%.
+Tier C, #47 of 133 heroes and #7 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 37.1% of matches (banned in 28.7%) and wins 49.6%.
 
 What is the best build for Kaja?
 

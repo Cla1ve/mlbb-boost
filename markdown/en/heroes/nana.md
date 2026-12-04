@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.36% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.34% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.4%
+45.3%
 
 Pick rate
 
@@ -215,14 +215,14 @@ In the laning phase, Nana can use her 2nd Skill to harass enemy heroes and her 1
 
 ### When strongest
 
-Even through the game, from 46.6% to 48.3%. Pick fights by your items rather than the clock.
+Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock.
 
-1.  **46.6**10–12 min
-2.  **47.3**12–14 min
+1.  **46.7**10–12 min
+2.  **47.4**12–14 min
 3.  **47.1**14–16 min
 4.  **47.2**16–18 min
 5.  **47.4**18–20 min
-6.  **48.3**20+ min
+6.  **48.2**20+ min
 
 ### Level-up priority
 
@@ -238,7 +238,7 @@ Passive
 
 ### Molina's Gift
 
-Upon taking fatal damage, Molina's Gift removes all debuffs from Nana and transforms her for 2s. While transformed, Nana is immune to all damage, gains 30% Movement Speed, and recovers 10% HP per second, but cannot cast skills.
+Upon taking fatal damage, Molina's Gift removes all debuffs from Nana and transforms her for 2s. While transformed, Nana is immune to all damage, gains 30% Movement Speed, and recovers 10% Max HP per second, but cannot cast skills.
 
 This effect can trigger only once every 150s.
 
@@ -324,9 +324,9 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/zilong.webp)Zilong+1.5%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Nana skins
@@ -395,11 +395,11 @@ Over the last 30 days the toughest opponents are Odette, Saber, Lolita, Dyrroth 
 
 How do you play Nana?
 
-Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.6% to 48.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
+Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
 
 What is Nana’s win rate right now?
 
-45.36% at Mythical Glory over the last 7 days and 47.15% across all ranks over 30 days, as of 2 December 2026.
+45.34% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Nana play?
 
@@ -407,11 +407,11 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.0%) and wins 45.4%.
+Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.0%) and wins 45.3%.
 
 What is the best build for Nana?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 51.00% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.97% of matches.
 
 When was Nana last changed?
 

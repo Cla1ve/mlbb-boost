@@ -52,17 +52,17 @@ Parts cost 1,890, assembly adds 180 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/esmeralda.webp)Esmeralda55.4%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
--   [![](/images/heroes/selena.webp)Selena53.2%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda55.3%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
+-   [![](/images/heroes/selena.webp)Selena53.0%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia52.2%](https://boostmlbb.ru/en/heroes/lylia.html#build)
--   [![](/images/heroes/estes.webp)Estes58.9%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela61.9%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/estes.webp)Estes58.7%](https://boostmlbb.ru/en/heroes/estes.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela61.7%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/xavier.webp)Xavier59.5%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/cyclops.webp)Cyclops57.8%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda52.3%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/luo-yi.webp)Luo Yi49.1%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
+-   [![](/images/heroes/xavier.webp)Xavier59.7%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion55.1%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops57.6%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda52.5%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/luo-yi.webp)Luo Yi48.9%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 
 ## Patch changes
 

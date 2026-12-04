@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.13% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.12% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-9.6%
+9.4%
 
 Mythical Glory, 7 days
 
@@ -238,13 +238,13 @@ In the laning phase, Paquito can use his 1st Skill to gain a stack for the Champ
 
 ### When strongest
 
-Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.3**10–12 min
-2.  **50.2**12–14 min
+1.  **51.1**10–12 min
+2.  **50.1**12–14 min
 3.  **49.4**14–16 min
 4.  **49.4**16–18 min
-5.  **49.0**18–20 min
+5.  **49.1**18–20 min
 6.  **49.4**20+ min
 
 ### Level-up priority
@@ -375,10 +375,10 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+1.3%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/bane.webp)Bane+1.1%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/yve.webp)Yve+0.9%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/harith.webp)Harith+0.9%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/alice.webp)Alice+1.4%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/harith.webp)Harith+1.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/sun.webp)Sun+0.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/masha.webp)Masha+0.9%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Paquito skins
 
@@ -434,23 +434,23 @@ Over the last 30 days the toughest opponents are Natalia, X.Borg, Karina, Benede
 
 How do you play Paquito?
 
-Level "Jab" first and take the ultimate whenever it is available. Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
+Level "Jab" first and take the ultimate whenever it is available. Stronger early: 51.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
 
 What is Paquito’s win rate right now?
 
-50.13% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 2 December 2026.
+50.12% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (46%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (47%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.0% of matches (banned in 9.6%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.8% of matches (banned in 9.4%) and wins 50.1%.
 
 What is the best build for Paquito?
 
-A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.37% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.28% of matches.
 
 When was Paquito last changed?
 

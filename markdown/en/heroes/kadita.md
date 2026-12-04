@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#75**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#17**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
@@ -217,14 +217,14 @@ In the laning phase, use Kadita's 1st Skill to constantly harass enemies, and lo
 
 ### When strongest
 
-Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
+1.  **52.9**10–12 min
 2.  **51.9**12–14 min
 3.  **51.3**14–16 min
 4.  **50.7**16–18 min
-5.  **50.1**18–20 min
-6.  **50.4**20+ min
+5.  **50.0**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -315,9 +315,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+1.7%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+1.7%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.6%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.2%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Kadita skins
 
@@ -411,11 +411,11 @@ Over the last 30 days the toughest opponents are Lolita, Ixia, Johnson, Silvanna
 
 How do you play Kadita?
 
-Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
+Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
 
 What is Kadita’s win rate right now?
 
-51.22% at Mythical Glory over the last 7 days and 51.05% across all ranks over 30 days, as of 2 December 2026.
+51.22% at Mythical Glory over the last 7 days and 51.02% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Kadita play?
 
@@ -423,11 +423,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #74 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.2%.
+Tier D, #75 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.2%.
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.53% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.61% of matches.
 
 When was Kadita last changed?
 

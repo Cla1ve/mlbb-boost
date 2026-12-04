@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.47% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.48% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **48.9%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
@@ -224,10 +224,10 @@ In the laning phase, Alucard can use his 1st Skill to deal damage and slow enemi
 
 Stronger late: 51.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.2**10–12 min
+1.  **46.3**10–12 min
 2.  **49.2**12–14 min
-3.  **50.3**14–16 min
-4.  **50.9**16–18 min
+3.  **50.2**14–16 min
+4.  **50.8**16–18 min
 5.  **51.4**18–20 min
 6.  **51.4**20+ min
 
@@ -307,10 +307,10 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.8%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/joy.webp)Joy+1.7%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.4%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Alucard skins
 
@@ -362,7 +362,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.47% at Mythical Glory over the last 7 days and 49.10% across all ranks over 30 days, as of 2 December 2026.
+49.48% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Alucard play?
 
@@ -374,7 +374,7 @@ Tier D, #117 of 133 heroes and #40 among fighters. In professional games over th
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.63% of matches.
+A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.64% of matches.
 
 When was Alucard last changed?
 

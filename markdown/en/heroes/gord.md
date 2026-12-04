@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.84% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.86% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.8%
+51.9%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.6%**![](/images/ranks/Legend.webp)Legend
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -216,11 +216,11 @@ Gord should look to stun the enemy heroes with his 1st Skill, then follow up wit
 
 ### When strongest
 
-Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.0**10–12 min
-2.  **53.7**12–14 min
-3.  **52.7**14–16 min
+1.  **54.5**10–12 min
+2.  **53.5**12–14 min
+3.  **52.6**14–16 min
 4.  **52.5**16–18 min
 5.  **51.8**18–20 min
 6.  **50.5**20+ min
@@ -316,16 +316,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Gord counters
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Best teammates for Gord
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hylos.webp)Hylos+1.1%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.1%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.0%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Gord skins
 
@@ -355,11 +355,11 @@ Over the last 30 days the toughest opponents are Barats, Fredrinn, Lolita, Phove
 
 How do you play Gord?
 
-Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
+Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 54.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
 
 What is Gord’s win rate right now?
 
-51.84% at Mythical Glory over the last 7 days and 52.43% across all ranks over 30 days, as of 2 December 2026.
+51.86% at Mythical Glory over the last 7 days and 52.41% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Gord play?
 
@@ -367,11 +367,11 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #97 of 133 heroes and #23 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.1%) and wins 51.8%.
+Tier D, #97 of 133 heroes and #23 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.1%) and wins 51.9%.
 
 What is the best build for Gord?
 
-A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Sky Piercer and Wishing Lantern first win 55.78% of matches.
+A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Sky Piercer and Wishing Lantern first win 55.72% of matches.
 
 When was Gord last changed?
 

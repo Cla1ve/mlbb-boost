@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.24% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.22% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **46.2%**![](/images/ranks/Legend.webp)Legend
 3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -230,14 +230,14 @@ In the laning phase, use Gatotkaca's 2nd Skill to CC the enemy by charging up to
 
 ### When strongest
 
-Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.5**10–12 min
-2.  **45.0**12–14 min
-3.  **47.2**14–16 min
+1.  **41.7**10–12 min
+2.  **45.1**12–14 min
+3.  **47.3**14–16 min
 4.  **47.8**16–18 min
-5.  **47.9**18–20 min
-6.  **48.0**20+ min
+5.  **48.1**18–20 min
+6.  **48.2**20+ min
 
 ### Level-up priority
 
@@ -325,10 +325,10 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.7%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.8%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Gatotkaca skins
 
@@ -358,11 +358,11 @@ Over the last 30 days the toughest opponents are Odette, Saber, Miya, Zilong and
 
 How do you play Gatotkaca?
 
-Level "Blast Iron Fist" first and take the ultimate whenever it is available. Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Gatotkaca's Ultimate to dive into the enemy team, then use his 2nd Skill to taunt them, and slow them with his 1st Skill before finishing with Basic Attacks.
+Level "Blast Iron Fist" first and take the ultimate whenever it is available. Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Gatotkaca's Ultimate to dive into the enemy team, then use his 2nd Skill to taunt them, and slow them with his 1st Skill before finishing with Basic Attacks.
 
 What is Gatotkaca’s win rate right now?
 
-44.24% at Mythical Glory over the last 7 days and 45.45% across all ranks over 30 days, as of 2 December 2026.
+44.22% at Mythical Glory over the last 7 days and 45.46% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -374,7 +374,7 @@ Tier B, #33 of 133 heroes and #11 among tanks. In professional games over the la
 
 What is the best build for Gatotkaca?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.98% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 55.11% of matches.
 
 When was Gatotkaca last changed?
 

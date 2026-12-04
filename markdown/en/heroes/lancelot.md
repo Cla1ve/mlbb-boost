@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.19% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -216,14 +216,14 @@ In the laning phase, clear Minions by repeatedly using Lancelot's 1st Skill than
 
 ### When strongest
 
-Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.8% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **35.2**10–12 min
-2.  **39.9**12–14 min
-3.  **42.3**14–16 min
-4.  **45.3**16–18 min
-5.  **47.6**18–20 min
-6.  **49.1**20+ min
+2.  **39.7**12–14 min
+3.  **42.1**14–16 min
+4.  **45.1**16–18 min
+5.  **47.3**18–20 min
+6.  **48.8**20+ min
 
 ### Level-up priority
 
@@ -311,9 +311,9 @@ Lancelot has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Joy+2.7%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/argus.webp)Argus+0.9%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/joy.webp)Joy+2.2%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.4%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/zilong.webp)Zilong+0.9%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Lancelot skins
 
@@ -387,11 +387,11 @@ Over the last 30 days the toughest opponents are Atlas, Yin, Alpha, X.Borg and J
 
 How do you play Lancelot?
 
-Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
+Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 48.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
 
 What is Lancelot’s win rate right now?
 
-42.19% at Mythical Glory over the last 7 days and 42.97% across all ranks over 30 days, as of 2 December 2026.
+42.18% at Mythical Glory over the last 7 days and 42.95% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -403,7 +403,7 @@ Tier D, #129 of 133 heroes and #28 among assassins. In professional games over t
 
 What is the best build for Lancelot?
 
-A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Brute Force Breastplate first win 44.19% of matches.
+A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Brute Force Breastplate first win 44.30% of matches.
 
 When was Lancelot last changed?
 

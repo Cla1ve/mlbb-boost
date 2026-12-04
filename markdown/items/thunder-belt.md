@@ -47,22 +47,22 @@ Thunder Belt
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша63,1%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/marcel.webp)Марсель64,4%](https://boostmlbb.ru/heroes/marcel.html#build)
--   [![](/images/heroes/belerick.webp)Белерик61,1%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Уранус58,7%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/masha.webp)Маша63,4%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель57,7%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик60,9%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Уранус58,9%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,6%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача57,6%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус56,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус56,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/kaja.webp)Кайя55,7%](https://boostmlbb.ru/heroes/kaja.html#build)
--   [![](/images/heroes/badang.webp)Баданг57,3%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра61,6%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/badang.webp)Баданг57,2%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра61,8%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/hilda.webp)Хильда58,0%](https://boostmlbb.ru/heroes/hilda.html#build)
--   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо53,8%](https://boostmlbb.ru/heroes/hanzo.html#build)
--   [![](/images/heroes/khaleed.webp)Халид55,9%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/aldous.webp)Алдос62,3%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/hilda.webp)Хильда58,1%](https://boostmlbb.ru/heroes/hilda.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,2%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо53,9%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид56,3%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос62,5%](https://boostmlbb.ru/heroes/aldous.html#build)
 
 ## История
 

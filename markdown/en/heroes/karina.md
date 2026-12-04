@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.78% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.3%
+6.4%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
 
@@ -219,14 +219,14 @@ In the laning phase, use Karina's 1st Skill first to enter the Dance of Blades s
 
 ### When strongest
 
-Stronger late: 54.1% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **40.2**10–12 min
 2.  **47.2**12–14 min
-3.  **50.8**14–16 min
-4.  **53.2**16–18 min
-5.  **54.1**18–20 min
-6.  **53.5**20+ min
+3.  **50.9**14–16 min
+4.  **53.3**16–18 min
+5.  **54.2**18–20 min
+6.  **53.4**20+ min
 
 ### Level-up priority
 
@@ -307,10 +307,10 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/joy.webp)Joy+2.2%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/zetian.webp)Zetian+1.1%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/sora.webp)Sora+1.0%](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Karina skins
 
@@ -376,11 +376,11 @@ Over the last 30 days the toughest opponents are Natalia, Kimmy, Ling, Helcurt a
 
 How do you play Karina?
 
-Level "Dance of Death" first and take the ultimate whenever it is available. Stronger late: 54.1% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, close in on the enemy using Karina's 1st Skill and cut into their formation with her Ultimate. Use her 2nd Skill for a quick AOE followed by her Ultimate to dash back to her Shadowform. Finally, use her 1st Skill again and enhanced Basic Attacks to chase down enemies.
+Level "Dance of Death" first and take the ultimate whenever it is available. Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, close in on the enemy using Karina's 1st Skill and cut into their formation with her Ultimate. Use her 2nd Skill for a quick AOE followed by her Ultimate to dash back to her Shadowform. Finally, use her 1st Skill again and enhanced Basic Attacks to chase down enemies.
 
 What is Karina’s win rate right now?
 
-48.78% at Mythical Glory over the last 7 days and 49.00% across all ranks over 30 days, as of 2 December 2026.
+48.83% at Mythical Glory over the last 7 days and 49.04% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Karina play?
 
@@ -388,11 +388,11 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 6.3%) and wins 48.8%.
+Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 6.4%) and wins 48.8%.
 
 What is the best build for Karina?
 
-A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.22% of matches.
+A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.05% of matches.
 
 When was Karina last changed?
 

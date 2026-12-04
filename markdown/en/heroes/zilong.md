@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.88% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -217,14 +217,14 @@ In the laning phase, Zilong should use his 2nd Skill to close in on the target e
 
 ### When strongest
 
-Stronger late: 50.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **44.9**10–12 min
 2.  **45.8**12–14 min
-3.  **46.4**14–16 min
-4.  **48.1**16–18 min
-5.  **49.1**18–20 min
-6.  **50.4**20+ min
+3.  **46.3**14–16 min
+4.  **47.9**16–18 min
+5.  **48.8**18–20 min
+6.  **50.2**20+ min
 
 ### Level-up priority
 
@@ -337,11 +337,11 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who counters Zilong
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Who Zilong counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Zilong
 
@@ -349,7 +349,7 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/hilda.webp)Hilda+2.1%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.3%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.9%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Zilong skins
@@ -394,15 +394,15 @@ Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he u
 
 Who counters Zilong in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Xavier and Fanny.
+Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Fanny and Xavier.
 
 How do you play Zilong?
 
-Level "Spear Strike" first and take the ultimate whenever it is available. Stronger late: 50.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, activate Zilong's Ultimate to gain Movement and Attack Speed bonus before charging at the target enemy with his 2nd Skill. Cast his 1st Skill after closing in on the enemy and follow up with Basic Attacks to trigger the Passive effects.
+Level "Spear Strike" first and take the ultimate whenever it is available. Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, activate Zilong's Ultimate to gain Movement and Attack Speed bonus before charging at the target enemy with his 2nd Skill. Cast his 1st Skill after closing in on the enemy and follow up with Basic Attacks to trigger the Passive effects.
 
 What is Zilong’s win rate right now?
 
-44.88% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 2 December 2026.
+44.93% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Zilong play?
 
@@ -414,7 +414,7 @@ Tier D, #133 of 133 heroes and #44 among fighters. In professional games over th
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.83% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.60% of matches.
 
 When was Zilong last changed?
 

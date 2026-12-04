@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.86% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.92% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-23.6%
+22.8%
 
 Mythical Glory, 7 days
 
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lukas[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -285,14 +285,14 @@ In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack
 
 ### When strongest
 
-Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.8**10–12 min
-2.  **48.9**12–14 min
-3.  **50.9**14–16 min
-4.  **52.0**16–18 min
-5.  **51.9**18–20 min
-6.  **51.2**20+ min
+1.  **44.5**10–12 min
+2.  **48.6**12–14 min
+3.  **50.6**14–16 min
+4.  **51.7**16–18 min
+5.  **51.8**18–20 min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -322,7 +322,7 @@ Cooldown **5.5 s**
 
 **Passive:** Basic Attacks grant Vigor (up to 2 stacks), each stack lasting 4s. Vigor enhances Flash Combo.
 
-Lukas consumes all Vigor to unleash Pulverize, dealing 400 (+60% Total Physical Attack) Physical Damage and recovering 8% of his HP when hitting a hero or minion.
+Lukas consumes all Vigor to unleash Pulverize, dealing 400 (+60% Total Physical Attack) Physical Damage and recovering 8% of his Max HP when hitting a hero or minion.
 
 **1 Stack:** Lukas briefly stuns the target and spins his tonfa hammers to deal 95 (+25% Total Physical Attack) Physical Damage 3 times, pulling the enemy toward him.
 
@@ -346,7 +346,7 @@ Ultimate
 
 **Use Again:** Fires a Shockwave Blast in the target direction that explodes upon hitting an enemy hero or reaching its maximum range, dealing 450 (+155% Total Physical Attack) Physical Damage.
 
-**All attributes:** HP, Physical Attack, Physical Defense, Magic Defense, Attack Speed, and Attack Range.
+**All attributes:** Max HP, Physical Attack, Physical Defense, Magic Defense, Attack Speed, and Attack Range.
 
 ## Lukas patch history
 
@@ -420,7 +420,7 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 ### Who counters Lukas
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Who Lukas counters
 
@@ -430,10 +430,10 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+1.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+2.6%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.5%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.4%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.6%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.5%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## Lukas skins
 
@@ -507,15 +507,15 @@ In front of the emblem of the sun and sword was a golden-horned beast with its h
 
 Who counters Lukas in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Natalia, Helcurt, Arlott and Fanny.
+Over the last 30 days the toughest opponents are Ling, Natalia, Arlott, Helcurt and Fanny.
 
 How do you play Lukas?
 
-Level "Flash Combo" first and take the ultimate whenever it is available. Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack, then another Basic Attack to get 2 stacks of Vigor. Use his 1st Skill to inflict high damage and CC, and finish off with Shockwave Blast to devastate the enemy with a massive AOE attack.
+Level "Flash Combo" first and take the ultimate whenever it is available. Stronger late: 51.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack, then another Basic Attack to get 2 stacks of Vigor. Use his 1st Skill to inflict high damage and CC, and finish off with Shockwave Blast to devastate the enemy with a massive AOE attack.
 
 What is Lukas’s win rate right now?
 
-50.86% at Mythical Glory over the last 7 days and 51.35% across all ranks over 30 days, as of 2 December 2026.
+50.92% at Mythical Glory over the last 7 days and 51.30% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lukas play?
 
@@ -523,11 +523,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #43 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 31.9% of matches (banned in 23.6%) and wins 50.9%.
+Tier B, #43 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 22.8%) and wins 50.9%.
 
 What is the best build for Lukas?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Meteor and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.83% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Meteor and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.74% of matches.
 
 When was Lukas last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.29% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.15% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.3%
+52.1%
 
 Pick rate
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
 
@@ -297,14 +297,14 @@ Link the enemy with her 2nd Skill and use Basic Attacks to deal extra damage. Ch
 
 ### When strongest
 
-Stronger late: 54.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **48.2**10–12 min
-2.  **50.7**12–14 min
-3.  **53.0**14–16 min
-4.  **54.2**16–18 min
-5.  **54.6**18–20 min
-6.  **53.1**20+ min
+1.  **47.8**10–12 min
+2.  **50.5**12–14 min
+3.  **52.7**14–16 min
+4.  **53.8**16–18 min
+5.  **54.2**18–20 min
+6.  **52.8**20+ min
 
 ### Level-up priority
 
@@ -443,10 +443,10 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.7%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.5%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.5%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## Melissa skins
 
@@ -528,11 +528,11 @@ Over the last 30 days the toughest opponents are Lolita, Popol and Kupa, Joy, Le
 
 How do you play Melissa?
 
-Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
+Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
 
 What is Melissa’s win rate right now?
 
-52.29% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 2 December 2026.
+52.15% at Mythical Glory over the last 7 days and 50.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Melissa play?
 
@@ -540,11 +540,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #44 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.5%) and wins 52.3%.
+Tier C, #44 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.5%) and wins 52.1%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.54% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.60% of matches.
 
 When was Melissa last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,32% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,33% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -61,11 +61,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Наталью[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -218,12 +218,12 @@ D
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,9**10–12 мин
-2.  **51,7**12–14 мин
-3.  **54,4**14–16 мин
-4.  **56,3**16–18 мин
+1.  **47,7**10–12 мин
+2.  **52,1**12–14 мин
+3.  **54,6**14–16 мин
+4.  **56,4**16–18 мин
 5.  **56,8**18–20 мин
-6.  **56,3**20+ мин
+6.  **56,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -344,16 +344,16 @@ D
 
 ### Кого контрит Наталья
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### С кем Наталья выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+3,4%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/khufra.webp)Хуфра+3,1%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,7%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+3,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Хилос+3,2%](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/akai.webp)Акай+3,1%](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Хилос+2,8%](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Скины Натальи
 
@@ -385,7 +385,7 @@ D
 
 Какой процент побед у Натальи сейчас?
 
-50,32% в Мифической славе за последние 7 дней и 51,20% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+50,33% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -397,7 +397,7 @@ D
 
 Какая сборка на Наталью лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,53% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,71% матчей.
 
 Когда последний раз меняли Наталью?
 

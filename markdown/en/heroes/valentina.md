@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.46% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.49% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **42.4%**![](/images/ranks/Epic.webp)Epic
+1.  **42.5%**![](/images/ranks/Epic.webp)Epic
 2.  **42.2%**![](/images/ranks/Legend.webp)Legend
 3.  **42.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **43.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
@@ -220,13 +220,13 @@ Use 1st Skill to poke, then 2nd Skill to refresh its CD, and 1st Skill on the sa
 
 ### When strongest
 
-Even through the game, from 43.0% to 45.1%. Pick fights by your items rather than the clock.
+Stronger late: 45.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.0**10–12 min
-2.  **43.8**12–14 min
-3.  **44.1**14–16 min
-4.  **44.3**16–18 min
-5.  **43.6**18–20 min
+1.  **42.4**10–12 min
+2.  **43.3**12–14 min
+3.  **44.0**14–16 min
+4.  **44.2**16–18 min
+5.  **43.5**18–20 min
 6.  **45.1**20+ min
 
 ### Level-up priority
@@ -311,16 +311,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Valentina counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Valentina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+8.8%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/xavier.webp)Xavier+3.0%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/lylia.webp)Lylia+3.0%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+11.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+9.5%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/xavier.webp)Xavier+3.5%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/lylia.webp)Lylia+3.1%](https://boostmlbb.ru/en/heroes/lylia.html)
 
 ## Valentina skins
 
@@ -394,11 +394,11 @@ Over the last 30 days the toughest opponents are Carmilla, Atlas, X.Borg, Lukas 
 
 How do you play Valentina?
 
-Level "Shadow Strike" first and take the ultimate whenever it is available. Even through the game, from 43.0% to 45.1%. Pick fights by your items rather than the clock. Teamfight combo: Copy an Ultimate or use 2nd Skill for better positioning. Use 1st Skill and reset its cooldown with 2nd Skill, then Terrify the target and use her copied Ultimate to secure the kill.
+Level "Shadow Strike" first and take the ultimate whenever it is available. Stronger late: 45.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Copy an Ultimate or use 2nd Skill for better positioning. Use 1st Skill and reset its cooldown with 2nd Skill, then Terrify the target and use her copied Ultimate to secure the kill.
 
 What is Valentina’s win rate right now?
 
-44.46% at Mythical Glory over the last 7 days and 44.42% across all ranks over 30 days, as of 2 December 2026.
+44.49% at Mythical Glory over the last 7 days and 44.41% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Valentina play?
 
@@ -410,7 +410,7 @@ Tier B, #31 of 133 heroes and #10 among mages. In professional games over the la
 
 What is the best build for Valentina?
 
-A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 50.78% of matches.
+A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 48.33% of matches.
 
 When was Valentina last changed?
 

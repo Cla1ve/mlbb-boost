@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB heroes for beginners
 
-34 heroes · Updated 2 December
+34 heroes · Updated 4 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 43 of them, and 34 win at least 49% in Epic and Legend. Marcel, Masha and Belerick win the most.
+A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 43 of them, and 34 win at least 49% in Epic and Legend. Marcel, Belerick and Masha win the most.
 
 ## Three heroes to start with
 
@@ -67,67 +67,13 @@ Flask of the Oasis
 
 Support
 
-![](/images/mlbb/spells/20050.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Revitalize
-
-[![](/images/heroes/art/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html)
-
-2
-
-### [Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-S
-
-Win, Epic
-
-53.8%
-
-Win, Legend
-
-57.0%
-
-Difficulty
-
-30
-
-[
-
-![](/images/mlbb/items/2212.webp)
-
-Thunder Belt
-
-
-
-](https://boostmlbb.ru/en/items/thunder-belt.html)[
-
-![](/images/mlbb/items/2008.webp)
-
-Corrosion Scythe
-
-
-
-](https://boostmlbb.ru/en/items/corrosion-scythe.html)[
-
-![](/images/mlbb/items/3202.webp)
-
-Guardian Helmet
-
-
-
-](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
+Flicker
 
 [![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html)
 
-3
+2
 
 ### [Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
@@ -179,27 +125,81 @@ Tank
 
 Vengeance
 
+[![](/images/heroes/art/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html)
+
+3
+
+### [Masha](https://boostmlbb.ru/en/heroes/masha.html)
+
+S
+
+Win, Epic
+
+53.7%
+
+Win, Legend
+
+56.9%
+
+Difficulty
+
+30
+
+[
+
+![](/images/mlbb/items/2212.webp)
+
+Thunder Belt
+
+
+
+](https://boostmlbb.ru/en/items/thunder-belt.html)[
+
+![](/images/mlbb/items/2008.webp)
+
+Corrosion Scythe
+
+
+
+](https://boostmlbb.ru/en/items/corrosion-scythe.html)[
+
+![](/images/mlbb/items/3202.webp)
+
+Guardian Helmet
+
+
+
+](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
 ## Easy heroes by role
 
 Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
-1.  [![](/images/heroes/masha.webp)Masha55.4%](https://boostmlbb.ru/en/heroes/masha.html)
-2.  [![](/images/heroes/belerick.webp)Belerick55.3%](https://boostmlbb.ru/en/heroes/belerick.html)
+1.  [![](/images/heroes/belerick.webp)Belerick55.3%](https://boostmlbb.ru/en/heroes/belerick.html)
+2.  [![](/images/heroes/masha.webp)Masha55.3%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Hilda54.2%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha55.4%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha55.3%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Hilda54.2%](https://boostmlbb.ru/en/heroes/hilda.html)
 3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.4%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Silvanna52.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
 
-1.  [![](/images/heroes/saber.webp)Saber49.1%](https://boostmlbb.ru/en/heroes/saber.html)
+1.  [![](/images/heroes/saber.webp)Saber49.0%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
@@ -217,8 +217,8 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel56.0%](https://boostmlbb.ru/en/heroes/marcel.html)
-2.  [![](/images/heroes/floryn.webp)Floryn55.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+1.  [![](/images/heroes/marcel.webp)Marcel55.9%](https://boostmlbb.ru/en/heroes/marcel.html)
+2.  [![](/images/heroes/floryn.webp)Floryn55.1%](https://boostmlbb.ru/en/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Carmilla54.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
@@ -250,18 +250,6 @@ support
 
 0.3%
 
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-tank, fighter
-
-30
-
-53.8%
-
-57.0%
-
-0.5%
-
 [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 tank
@@ -273,6 +261,18 @@ tank
 54.8%
 
 1.7%
+
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+
+tank, fighter
+
+30
+
+53.7%
+
+56.9%
+
+0.5%
 
 [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
@@ -378,7 +378,7 @@ mage
 
 52.5%
 
-52.6%
+52.5%
 
 0.6%
 
@@ -412,11 +412,11 @@ fighter
 
 20
 
-51.2%
+51.1%
 
 51.9%
 
-0.7%
+0.6%
 
 [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
@@ -534,9 +534,9 @@ fighter
 
 50.3%
 
-50.8%
+50.7%
 
-0.8%
+0.7%
 
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
@@ -544,7 +544,7 @@ marksman
 
 30
 
-50.3%
+50.2%
 
 50.5%
 
@@ -558,7 +558,7 @@ fighter
 
 50.0%
 
-50.4%
+50.3%
 
 1.4%
 
@@ -717,7 +717,7 @@ Difficulty 80 out of 100 or higher.
 
 Which hero is the easiest in Mobile Legends?
 
-11 heroes have a difficulty of 10 out of 100. Among the easy ones, Marcel, Masha and Belerick win the most in Epic and Legend.
+11 heroes have a difficulty of 10 out of 100. Among the easy ones, Marcel, Belerick and Masha win the most in Epic and Legend.
 
 Which role is easiest for a beginner?
 

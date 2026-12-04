@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.53% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.52% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **55.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
 3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
 
@@ -250,14 +250,14 @@ In teamfights, charge into the enemy formation with Belerick's 2nd Skill and tau
 
 ### When strongest
 
-Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.6**10–12 min
-2.  **52.4**12–14 min
-3.  **52.2**14–16 min
-4.  **51.6**16–18 min
-5.  **51.4**18–20 min
-6.  **50.8**20+ min
+1.  **53.7**10–12 min
+2.  **52.7**12–14 min
+3.  **52.4**14–16 min
+4.  **51.9**16–18 min
+5.  **51.7**18–20 min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -273,7 +273,7 @@ Passive
 
 ### Deadly Thorns
 
-Whenever Belerick takes 50 or more damage, he has a 25% chance to shoot the nearest enemy unit, dealing 55 (+5 × hero level) (+ 1.8% of his HP) Magic Damage (scales with level). This attack can be triggered once every 0.4s.
+Whenever Belerick takes 50 or more damage, he has a 25% chance to shoot the nearest enemy unit, dealing 55 (+5 × hero level) (+ 1.8% of his Max HP) Magic Damage (scales with level). This attack can be triggered once every 0.4s.
 
 His HP obtained from equipment and emblems is increased by 30%.
 
@@ -295,7 +295,7 @@ Cooldown **14 Mana Cost: 60 s**
 
 Belerick gains 80% Movement Speed (decays over 2s) and enhances his next Basic Attack.
 
-The enhanced Basic Attack deals 300 (+60% Total Magic Power) Magic Damage and slows the target by 60% for 1.4s. Belerick also recovers HP equal to 240 + 10% of his Max HP.
+The enhanced Basic Attack deals 300 (+60% Total Magic Power) Magic Damage and slows the target by 60% for 1.4s. Belerick also recovers HP equal to 240 + 10% of his Lost HP.
 
 Each time Deadly Thorns is triggered, this skill's cooldown is reduced by 1s.
 
@@ -389,11 +389,11 @@ Over the last 30 days the toughest opponents are Miya, Zhask, Silvanna, Johnson 
 
 How do you play Belerick?
 
-Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
+Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 53.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
 
 What is Belerick’s win rate right now?
 
-50.53% at Mythical Glory over the last 7 days and 51.89% across all ranks over 30 days, as of 2 December 2026.
+50.52% at Mythical Glory over the last 7 days and 51.90% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Belerick play?
 
@@ -405,7 +405,7 @@ Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the las
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 61.14% of matches.
+A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 60.92% of matches.
 
 When was Belerick last changed?
 

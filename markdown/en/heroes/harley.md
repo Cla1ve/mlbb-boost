@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
+-   [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -313,14 +313,14 @@ In the laning phase, first use Harley's 2nd Skill to get a good angle to cast hi
 
 ### When strongest
 
-Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **31.9**10–12 min
 2.  **39.0**12–14 min
-3.  **43.5**14–16 min
-4.  **46.3**16–18 min
-5.  **47.5**18–20 min
-6.  **49.1**20+ min
+3.  **43.4**14–16 min
+4.  **46.2**16–18 min
+5.  **47.4**18–20 min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -408,7 +408,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Who Harley counters
 
@@ -419,9 +419,9 @@ Enhanced his mobility and the controls of his Ultimate.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhask.webp)Zhask+2.5%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Lylia+2.4%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/yve.webp)Yve+2.0%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/lylia.webp)Lylia+2.3%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Zetian+2.0%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.9%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Harley skins
 
@@ -513,15 +513,15 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Suyou.
+Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Gord.
 
 How do you play Harley?
 
-Level "Poker Trick" first and take the ultimate whenever it is available. Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Harley's 2nd Skill to find a good position to land his Ultimate. Then cast his Ultimate at the target, and follow up with his 1st Skill before moving back to safety with his 2nd Skill.
+Level "Poker Trick" first and take the ultimate whenever it is available. Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Harley's 2nd Skill to find a good position to land his Ultimate. Then cast his Ultimate at the target, and follow up with his 1st Skill before moving back to safety with his 2nd Skill.
 
 What is Harley’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 2 December 2026.
+48.69% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Harley play?
 
@@ -529,11 +529,11 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.9%) and wins 48.7%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.9%) and wins 48.7%.
 
 What is the best build for Harley?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Genius Wand and Glowing Wand first win 49.28% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 44.97% of matches.
 
 When was Harley last changed?
 

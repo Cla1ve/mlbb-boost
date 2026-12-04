@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.66% win rate, tier S."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.67% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-44.6%
+45.0%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -314,13 +314,13 @@ In the laning phase, use Nolan's 2nd Skill and enhanced Basic Attack to catch th
 
 ### When strongest
 
-Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.8**10–12 min
-2.  **51.0**12–14 min
-3.  **48.5**14–16 min
-4.  **47.7**16–18 min
-5.  **47.2**18–20 min
+1.  **55.4**10–12 min
+2.  **51.4**12–14 min
+3.  **48.8**14–16 min
+4.  **47.9**16–18 min
+5.  **47.4**18–20 min
 6.  **48.7**20+ min
 
 ### Level-up priority
@@ -403,10 +403,10 @@ Slightly increased Nolan's sustainability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.7%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/yve.webp)Yve+1.9%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.6%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Nolan skins
 
@@ -516,11 +516,11 @@ Over the last 30 days the toughest opponents are Estes, Yve, X.Borg, Zhuxin and 
 
 How do you play Nolan?
 
-Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
+Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 55.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
 
 What is Nolan’s win rate right now?
 
-50.66% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 2 December 2026.
+50.67% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Nolan play?
 
@@ -528,11 +528,11 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 66.7% of matches (banned in 44.6%) and wins 50.7%.
+Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 66.7% of matches (banned in 45.0%) and wins 50.7%.
 
 What is the best build for Nolan?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Blade of Despair, Malefic Roar and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Blade of the Heptaseas and Malefic Roar first win 52.08% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Blade of Despair, Malefic Roar and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Blade of the Heptaseas and Malefic Roar first win 52.34% of matches.
 
 When was Nolan last changed?
 

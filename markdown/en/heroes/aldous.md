@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.14% win rate, tier D."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+2.  **53.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
 
@@ -219,13 +219,13 @@ In the laning phase, Use Aldous' 1st Skill to enhance his next Basic Attack, the
 
 ### When strongest
 
-Stronger late: 59.7% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 59.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.7**10–12 min
-2.  **50.7**12–14 min
-3.  **54.3**14–16 min
-4.  **58.2**16–18 min
-5.  **59.7**18–20 min
+1.  **44.9**10–12 min
+2.  **50.9**12–14 min
+3.  **54.5**14–16 min
+4.  **58.4**16–18 min
+5.  **59.8**18–20 min
 6.  **59.5**20+ min
 
 ### Level-up priority
@@ -276,7 +276,7 @@ Cooldown **60 Mana Cost: 150 s**
 
 Aldous gains vision of all enemy heroes for 5s.
 
-**Use Again:** During this time, he dashes toward an enemy hero, dealing 250 (+ 8% target's HP) Physical Damage and knocking the target back for 1s.
+**Use Again:** During this time, he dashes toward an enemy hero, dealing 250 (+ 8% target's Max HP) Physical Damage and knocking the target back for 1s.
 
 Aldous can interrupt the target's Recall while dashing.
 
@@ -341,10 +341,10 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/x-borg.webp)X.Borg+2.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+3.0%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/gloo.webp)Gloo+2.5%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+2.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
 -   [![](/images/heroes/alice.webp)Alice+2.1%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+2.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Aldous skins
 
@@ -376,11 +376,11 @@ Over the last 30 days the toughest opponents are Uranus, Xavier, Helcurt, Hanzo 
 
 How do you play Aldous?
 
-Level "Contract: Soul Steal" first and take the ultimate whenever it is available. Stronger late: 59.7% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Use Aldous' Ultimate to gain vision on the enemy team, then use his Ultimate again to dash to the most vulnerable target. After the dash, use Aldous' 1st and 2nd skill combo to hit the enemy with his enhanced Basic Attacks.
+Level "Contract: Soul Steal" first and take the ultimate whenever it is available. Stronger late: 59.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Use Aldous' Ultimate to gain vision on the enemy team, then use his Ultimate again to dash to the most vulnerable target. After the dash, use Aldous' 1st and 2nd skill combo to hit the enemy with his enhanced Basic Attacks.
 
 What is Aldous’s win rate right now?
 
-53.14% at Mythical Glory over the last 7 days and 52.85% across all ranks over 30 days, as of 2 December 2026.
+53.15% at Mythical Glory over the last 7 days and 52.93% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Aldous play?
 
@@ -392,7 +392,7 @@ Tier D, #107 of 133 heroes and #37 among fighters. In professional games over th
 
 What is the best build for Aldous?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 59.17% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 59.06% of matches.
 
 When was Aldous last changed?
 

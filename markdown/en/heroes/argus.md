@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.42% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.40% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.8%
 
 Mythical Glory, 7 days
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -219,13 +219,13 @@ In teamfights, use Argus's 1st Skill to pull himself towards the enemy formation
 
 ### When strongest
 
-Stronger late: 61.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 61.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **51.9**10–12 min
-2.  **55.6**12–14 min
-3.  **57.7**14–16 min
-4.  **60.5**16–18 min
-5.  **61.8**18–20 min
+1.  **52.0**10–12 min
+2.  **55.7**12–14 min
+3.  **57.9**14–16 min
+4.  **60.6**16–18 min
+5.  **61.9**18–20 min
 6.  **60.3**20+ min
 
 ### Level-up priority
@@ -274,7 +274,7 @@ Ultimate
 
 Cooldown **45 s**
 
-Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+50% Total Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
+Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+50% Total Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current Max HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
 
 **Passive:** If Argus takes fatal damage while Eternal Evil is not on cooldown, he removes all control effects and automatically enters Death Immunity without triggering AOE Damage.
 
@@ -405,7 +405,7 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who counters Argus
 
-[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Argus counters
 
@@ -416,9 +416,9 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.9%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.5%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
 
@@ -490,15 +490,15 @@ Now, he’s Argus: the only Dark Angel in this world.
 
 Who counters Argus in MLBB?
 
-Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Saber and Guinevere.
+Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Saber.
 
 How do you play Argus?
 
-Level "Meteoric Sword" first and take the ultimate whenever it is available. Stronger late: 61.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Argus's 1st Skill to pull himself towards the enemy formation, then use the skill again to dash into their backline. Next, slow the enemy with his 2nd Skill and use Basic Attacks until his HP is low, then pop his Ultimate and continue the assault with Basic Attacks.
+Level "Meteoric Sword" first and take the ultimate whenever it is available. Stronger late: 61.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Argus's 1st Skill to pull himself towards the enemy formation, then use the skill again to dash into their backline. Next, slow the enemy with his 2nd Skill and use Basic Attacks until his HP is low, then pop his Ultimate and continue the assault with Basic Attacks.
 
 What is Argus’s win rate right now?
 
-57.42% at Mythical Glory over the last 7 days and 57.01% across all ranks over 30 days, as of 2 December 2026.
+57.40% at Mythical Glory over the last 7 days and 57.03% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Argus play?
 
@@ -506,11 +506,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.5% of matches (banned in 0.7%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.4%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Haas's Claws first win 61.64% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.33% of matches.
 
 When was Argus last changed?
 

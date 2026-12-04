@@ -51,9 +51,9 @@ Guardian Helmet
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша63,1%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/belerick.webp)Белерик61,1%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,4%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/masha.webp)Маша63,4%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик60,9%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/akai.webp)Акай55,3%](https://boostmlbb.ru/heroes/akai.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
 

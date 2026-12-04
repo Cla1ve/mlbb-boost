@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.11% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -215,14 +215,14 @@ In the laning phase, use Vale's 2nd Skill to knock the opponent airborne, then f
 
 ### When strongest
 
-Stronger late: 52.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.1**10–12 min
-2.  **49.2**12–14 min
-3.  **50.7**14–16 min
-4.  **51.9**16–18 min
-5.  **52.3**18–20 min
-6.  **52.0**20+ min
+1.  **46.2**10–12 min
+2.  **49.4**12–14 min
+3.  **50.9**14–16 min
+4.  **52.0**16–18 min
+5.  **52.4**18–20 min
+6.  **52.1**20+ min
 
 ### Level-up priority
 
@@ -306,8 +306,8 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.4%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hylos.webp)Hylos+1.3%](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Vale skins
@@ -340,11 +340,11 @@ Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela
 
 How do you play Vale?
 
-Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
+Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
 
 What is Vale’s win rate right now?
 
-49.11% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 2 December 2026.
+49.12% at Mythical Glory over the last 7 days and 50.13% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Vale play?
 
@@ -356,7 +356,7 @@ Tier D, #120 of 133 heroes and #28 among mages. In professional games over the l
 
 What is the best build for Vale?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.05% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.13% of matches.
 
 When was Vale last changed?
 

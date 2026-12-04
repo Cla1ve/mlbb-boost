@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.83% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters X.Borg[All counters](https://boostmlbb.ru/#draft)
@@ -214,14 +214,14 @@ In the laning phase, cast X.Borg's 1st Skill then use his 2nd Skill to pull enem
 
 ### When strongest
 
-Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.7**10–12 min
-2.  **50.7**12–14 min
-3.  **49.9**14–16 min
-4.  **48.7**16–18 min
+1.  **52.3**10–12 min
+2.  **50.5**12–14 min
+3.  **49.7**14–16 min
+4.  **48.5**16–18 min
 5.  **48.8**18–20 min
-6.  **48.7**20+ min
+6.  **48.6**20+ min
 
 ### Level-up priority
 
@@ -237,7 +237,7 @@ Passive
 
 ### Firaga Armor
 
-Firaga Armor inherits 160% of X.Borg's HP and absorbs all incoming damage when it's active. When destroyed, X.Borg rolls in the direction of the Joystick (he is invincible during this process). The Armor's energy will gradually regenerate while X.Borg is in the Armorless State. At full energy, X.Borg re-equips the Armor and restores it to 30% HP.
+Firaga Armor inherits 160% of X.Borg's Max HP and absorbs all incoming damage when it's active. When destroyed, X.Borg rolls in the direction of the Joystick (he is invincible during this process). The Armor's energy will gradually regenerate while X.Borg is in the Armorless State. At full energy, X.Borg re-equips the Armor and restores it to 30% HP.
 
 X.Borg's attacks cause enemies to enter the Overheated state. Enemies in the Overheated state will drop Firaga Supplies when they take damage from X.Borg. Picking up supplies restores 10% of the Armor's HP (or 10 Energy while in the Armorless State).
 
@@ -271,7 +271,7 @@ Cooldown **30 s**
 
 X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 90 (+60% Extra Physical Attack) (+45% Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
 
-After 3s, his mecha suit detonates, dealing 300 (+ 15% target's HP) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
+After 3s, his mecha suit detonates, dealing 300 (+ 15% target's Max HP) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
 
 **Use Again:** Immediately stop spraying fire and detonate early.
 
@@ -317,9 +317,9 @@ New: Damage Dealt +4%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/aldous.webp)Aldous+2.9%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/masha.webp)Masha+1.9%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/aldous.webp)Aldous+3.0%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## X.Borg skins
@@ -392,11 +392,11 @@ Over the last 30 days the toughest opponents are Baxia, Barats, Terizla, Phoveus
 
 How do you play X.Borg?
 
-Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
+Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
 
 What is X.Borg’s win rate right now?
 
-48.83% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 2 December 2026.
+48.82% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -404,11 +404,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #82 of 133 heroes and #25 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 1.0%) and wins 48.8%.
+Tier D, #82 of 133 heroes and #25 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 1.0%) and wins 48.8%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 55.05% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.91% of matches.
 
 When was X.Borg last changed?
 

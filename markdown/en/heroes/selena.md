@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.37% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.35% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.7%**![](/images/ranks/Epic.webp)Epic
-2.  **49.3%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+1.  **50.8%**![](/images/ranks/Epic.webp)Epic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -253,14 +253,14 @@ Elven Form Selena can use her 2nd Skill to stun the enemy, then use her 1st Skil
 
 ### When strongest
 
-Stronger late: 49.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.2**10–12 min
-2.  **48.9**12–14 min
+1.  **46.3**10–12 min
+2.  **49.0**12–14 min
 3.  **49.4**14–16 min
-4.  **49.4**16–18 min
-5.  **48.8**18–20 min
-6.  **49.4**20+ min
+4.  **49.3**16–18 min
+5.  **48.6**18–20 min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -336,7 +336,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Who Selena counters
 
@@ -349,7 +349,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/zhask.webp)Zhask+1.6%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Selena skins
 
@@ -375,15 +375,15 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, Ixia, X.Borg, Beatrix and Helcurt.
+Over the last 30 days the toughest opponents are Benedetta, Ixia, X.Borg, Helcurt and Beatrix.
 
 How do you play Selena?
 
-Level "Abyssal Trap" first and take the ultimate whenever it is available. Stronger late: 49.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Stay in Elven Form to cast her 1st and 2nd skill combo to catch the enemy hero in distance. Then cast her Ultimate to enter her Abyssal Form. Follow with her 2nd and 1st skill combo to close in and finish off the target, then cast her 2nd Skill to dash away.
+Level "Abyssal Trap" first and take the ultimate whenever it is available. Stronger late: 49.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Stay in Elven Form to cast her 1st and 2nd skill combo to catch the enemy hero in distance. Then cast her Ultimate to enter her Abyssal Form. Follow with her 2nd and 1st skill combo to close in and finish off the target, then cast her 2nd Skill to dash away.
 
 What is Selena’s win rate right now?
 
-48.37% at Mythical Glory over the last 7 days and 48.59% across all ranks over 30 days, as of 2 December 2026.
+48.35% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Selena play?
 
@@ -391,11 +391,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.7% of matches (banned in 3.1%) and wins 48.4%.
+Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.6% of matches (banned in 3.1%) and wins 48.4%.
 
 What is the best build for Selena?
 
-A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Glowing Wand and Wishing Lantern first win 53.41% of matches.
+A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Glowing Wand and Wishing Lantern first win 53.55% of matches.
 
 When was Selena last changed?
 

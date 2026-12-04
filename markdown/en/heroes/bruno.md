@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.82% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.88% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-54.8%
+54.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
@@ -312,14 +312,14 @@ In the laning phase, use Bruno's 1st Skill to get a Powerball, and start attacki
 
 ### When strongest
 
-Even through the game, from 52.9% to 55.4%. Pick fights by your items rather than the clock.
+Even through the game, from 53.4% to 55.3%. Pick fights by your items rather than the clock.
 
-1.  **52.9**10–12 min
-2.  **53.8**12–14 min
+1.  **53.5**10–12 min
+2.  **54.0**12–14 min
 3.  **55.1**14–16 min
-4.  **55.4**16–18 min
-5.  **55.1**18–20 min
-6.  **53.6**20+ min
+4.  **55.3**16–18 min
+5.  **54.9**18–20 min
+6.  **53.4**20+ min
 
 ### Level-up priority
 
@@ -403,10 +403,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/fanny.webp)Fanny+1.8%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/harith.webp)Harith+3.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.4%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.0%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Bruno skins
 
@@ -498,11 +498,11 @@ Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Benedetta 
 
 How do you play Bruno?
 
-Level "Volley Shot" first and take the ultimate whenever it is available. Even through the game, from 52.9% to 55.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
+Level "Volley Shot" first and take the ultimate whenever it is available. Even through the game, from 53.4% to 55.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
 
 What is Bruno’s win rate right now?
 
-54.82% at Mythical Glory over the last 7 days and 53.95% across all ranks over 30 days, as of 2 December 2026.
+54.88% at Mythical Glory over the last 7 days and 53.98% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Bruno play?
 
@@ -510,11 +510,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 0.6%) and wins 54.8%.
+Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.7%) and wins 54.9%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.51% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.56% of matches.
 
 When was Bruno last changed?
 

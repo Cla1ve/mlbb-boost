@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,95% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -220,14 +220,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,5**10–12 мин
-2.  **49,2**12–14 мин
+1.  **49,8**10–12 мин
+2.  **49,4**12–14 мин
 3.  **49,2**14–16 мин
-4.  **50,0**16–18 мин
-5.  **50,7**18–20 мин
-6.  **51,6**20+ мин
+4.  **50,1**16–18 мин
+5.  **50,5**18–20 мин
+6.  **51,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -275,7 +275,7 @@ D
 
 После небольшой задержки Инь захватывает в цель вражеского героя (невозможно взять в цель питомцев и клонов) и утягивает его во владения на период до 8 сек., а сам становится Лие. Во владениях на них не могут влиять навыки других героев.
 
-Лие имеет усиленные навыки и получает 50 доп. физ. защита и маг. защита на 8 сек.
+Лие имеет усиленные навыки и получает 50 доп. Физическая защита и Магическая защита на 8 сек.
 
 Владения исчезнут раньше, если кто-то из двоих погибнет. Если Лие успешно убьет врага, то восстановит 20% от своих макс. ОЗ, покинет владения, сбросив перезарядку навыков "Безбашенный удар" и "Мгновенный взрыв", и продолжит драться в форме Лие в течение 8 сек.
 
@@ -307,16 +307,16 @@ D
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Инь выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/gloo.webp)Глу+1,8%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,7%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,2%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,4%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Иня
 
@@ -416,11 +416,11 @@ D
 
 Как играть за Иня?
 
-В первую очередь качайте «Заряженный удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком наберите скорость, вторым подойдите к важной цели, ударьте усиленной атакой и заприте ультом. В форме Лиэ оглушите вторым и добейте первым.
+В первую очередь качайте «Заряженный удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком наберите скорость, вторым подойдите к важной цели, ударьте усиленной атакой и заприте ультом. В форме Лиэ оглушите вторым и добейте первым.
 
 Какой процент побед у Иня сейчас?
 
-49,95% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+49,96% в Мифической славе за последние 7 дней и 49,73% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -432,7 +432,7 @@ D
 
 Какая сборка на Иня лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Трезубец» выигрывают 53,71% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Трезубец» выигрывают 54,00% матчей.
 
 Когда последний раз меняли Иня?
 

@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.80% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.78% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+1.  **54.1%**![](/images/ranks/Epic.webp)Epic
 2.  **55.0%**![](/images/ranks/Legend.webp)Legend
 3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -217,14 +217,14 @@ In the laning phase, use Lolita's 1st Skill and enhanced Basic Attack to stun th
 
 ### When strongest
 
-Even through the game, from 52.0% to 54.3%. Pick fights by your items rather than the clock.
+Even through the game, from 52.2% to 54.4%. Pick fights by your items rather than the clock.
 
-1.  **53.7**10–12 min
-2.  **53.9**12–14 min
-3.  **54.3**14–16 min
-4.  **53.9**16–18 min
-5.  **53.6**18–20 min
-6.  **52.0**20+ min
+1.  **54.0**10–12 min
+2.  **54.0**12–14 min
+3.  **54.4**14–16 min
+4.  **54.0**16–18 min
+5.  **53.7**18–20 min
+6.  **52.2**20+ min
 
 ### Level-up priority
 
@@ -306,16 +306,16 @@ To balance this, we've reduced the shield effect granted to allies.
 
 ### Who Lolita counters
 
-[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
+[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ### Best teammates for Lolita
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+2.0%](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/kalea.webp)Kalea+1.9%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.0%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+2.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Lolita skins
 
@@ -415,11 +415,11 @@ Over the last 30 days the toughest opponents are Cyclops, Edith, Chang'e, Bane a
 
 How do you play Lolita?
 
-Level "Power Charge" first and take the ultimate whenever it is available. Even through the game, from 52.0% to 54.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Lolita's 2nd Skill to reflect ranged attacks, followed by her 1st Skill to charge into enemies' midst, then use her enhanced Basic Attack to stun the target and deal damage. Follow up with her Ultimate for more damage and CC, and finish off the enemy with your team.
+Level "Power Charge" first and take the ultimate whenever it is available. Even through the game, from 52.2% to 54.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Lolita's 2nd Skill to reflect ranged attacks, followed by her 1st Skill to charge into enemies' midst, then use her enhanced Basic Attack to stun the target and deal damage. Follow up with her Ultimate for more damage and CC, and finish off the enemy with your team.
 
 What is Lolita’s win rate right now?
 
-52.80% at Mythical Glory over the last 7 days and 53.39% across all ranks over 30 days, as of 2 December 2026.
+52.78% at Mythical Glory over the last 7 days and 53.40% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lolita play?
 
@@ -431,7 +431,7 @@ Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the l
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Chastise Pauldron and Guardian Helmet first win 58.55% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Chastise Pauldron and Guardian Helmet first win 58.48% of matches.
 
 When was Lolita last changed?
 

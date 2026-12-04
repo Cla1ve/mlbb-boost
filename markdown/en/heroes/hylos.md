@@ -1,6 +1,6 @@
 ---
 title: "Hylos MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.96% win rate, tier D."
+description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hylos.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.0%
+46.9%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -237,14 +237,14 @@ In the laning phase, Hylos should use his 1st Skill to get close and stun the en
 
 ### When strongest
 
-Stronger late: 51.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **43.0**10–12 min
 2.  **46.8**12–14 min
 3.  **49.4**14–16 min
-4.  **50.9**16–18 min
-5.  **51.2**18–20 min
-6.  **51.0**20+ min
+4.  **50.8**16–18 min
+5.  **51.3**18–20 min
+6.  **50.8**20+ min
 
 ### Level-up priority
 
@@ -260,7 +260,7 @@ Passive
 
 ### Thickened Blood
 
-Hylos gains 1 extra Max Mana for every 2.5 Extra HP gained.
+Hylos gains 1 extra Max Mana for every 2.5 Extra Max HP gained.
 
 When out of Mana, he can consume HP to cast skills.
 
@@ -292,7 +292,7 @@ Cooldown **40 s**
 
 Hylos creates a huge pathway in the target direction, reducing enemies' Movement Speed by 75% for 1s. The pathway lasts 6s.
 
-When on the pathway, Hylos gains Slow Immunity and recovers 3% HP per second. Allied heroes moving along the pathway gain 60% extra Movement Speed, while enemy heroes on the pathway will be slowed by 25%.
+When on the pathway, Hylos gains Slow Immunity and recovers 3% Max HP per second. Allied heroes moving along the pathway gain 60% extra Movement Speed, while enemy heroes on the pathway will be slowed by 25%.
 
 ## Hylos patch history
 
@@ -322,7 +322,7 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Hylos counters
 
@@ -332,10 +332,10 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+2.9%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.8%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+2.1%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.2%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Hylos skins
 
@@ -361,27 +361,27 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Vale, Nana, Silvanna and Zilong.
+Over the last 30 days the toughest opponents are Layla, Vale, Nana, Silvanna and Yin.
 
 How do you play Hylos?
 
-Level "Ring of Punishment" first and take the ultimate whenever it is available. Stronger late: 51.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Hylos' Ultimate to create a pathway into the enemy team and then his 1st Skill to get in and stun an enemy. At the same time, use his 2nd Skill and Basic Attacks to deal continuous damage.
+Level "Ring of Punishment" first and take the ultimate whenever it is available. Stronger late: 51.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Hylos' Ultimate to create a pathway into the enemy team and then his 1st Skill to get in and stun an enemy. At the same time, use his 2nd Skill and Basic Attacks to deal continuous damage.
 
 What is Hylos’s win rate right now?
 
-46.96% at Mythical Glory over the last 7 days and 48.53% across all ranks over 30 days, as of 2 December 2026.
+46.93% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hylos play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (32%) of the hero's picks over 60 days.
 
 Is Hylos strong in the current meta?
 
-Tier D, #72 of 133 heroes and #13 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 47.0%.
+Tier D, #72 of 133 heroes and #13 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Hylos?
 
-A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.87% of matches.
+A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.93% of matches.
 
 When was Hylos last changed?
 

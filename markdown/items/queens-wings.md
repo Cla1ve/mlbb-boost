@@ -55,23 +55,24 @@ Queen's Wings
 
 -   [![](/images/heroes/hirara.webp)Хирара52,3%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/barats.webp)Бартс59,2%](https://boostmlbb.ru/heroes/barats.html#build)
--   [![](/images/heroes/suyou.webp)Су Ё53,5%](https://boostmlbb.ru/heroes/suyou.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача55,0%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/suyou.webp)Су Ё53,4%](https://boostmlbb.ru/heroes/suyou.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача55,1%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/yu-zhong.webp)Чонг55,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,9%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Чонг55,3%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,7%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус57,2%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/lukas.webp)Лукас54,8%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/guinevere.webp)Гвиневра54,9%](https://boostmlbb.ru/heroes/guinevere.html#build)
+-   [![](/images/heroes/lukas.webp)Лукас54,7%](https://boostmlbb.ru/heroes/lukas.html#build)
+-   [![](/images/heroes/karina.webp)Карина63,0%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/guinevere.webp)Гвиневра55,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа55,0%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/thamuz.webp)Тамуз57,0%](https://boostmlbb.ru/heroes/thamuz.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,8%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп61,9%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,6%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп61,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/ruby.webp)Руби56,7%](https://boostmlbb.ru/heroes/ruby.html#build)
--   [![](/images/heroes/fredrinn.webp)Фредрин61,2%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/terizla.webp)Тэризла57,2%](https://boostmlbb.ru/heroes/terizla.html#build)
+-   [![](/images/heroes/fredrinn.webp)Фредрин60,9%](https://boostmlbb.ru/heroes/fredrinn.html#build)
+-   [![](/images/heroes/terizla.webp)Тэризла57,3%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/martis.webp)Мартис56,9%](https://boostmlbb.ru/heroes/martis.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд53,2%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд53,4%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## Изменения в патчах
 
@@ -107,4 +108,4 @@ Queen's Wings
 
 Каким героям собирать предмет «Крылья королевы»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Хирара, Бартс, Су Ё, Гатоткача, Сора и Чонг.
+Предмет есть в популярных сборках 20 героев в рейтинге, среди них Хирара, Бартс, Су Ё, Гатоткача, Сора и Чонг.

@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,53% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,54% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -62,7 +62,7 @@ B
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -256,7 +256,7 @@ B
 1.  **45,7**10–12 мин
 2.  **49,2**12–14 мин
 3.  **50,7**14–16 мин
-4.  **49,5**16–18 мин
+4.  **49,7**16–18 мин
 5.  **48,9**18–20 мин
 6.  **48,1**20+ мин
 
@@ -274,7 +274,7 @@ B
 
 ### Демоническая сила
 
-При следующей базовой атаке Фовиус совершает рывок к врагу, отбрасывая его, нанося дополнительный магический урон, равный 4% - 6% от ОЗ врага (зависит от уровня), и получая щит в размере 8% - 12% от ОЗ. Перезарядка: 26 сек. - 14 сек. (зависит от уровня "Адской погони").
+При следующей базовой атаке Фовиус совершает рывок к врагу, отбрасывая его, нанося дополнительный магический урон, равный 4% - 6% от Макс. ОЗ врага (зависит от уровня), и получая щит в размере 8% - 12% от Макс. ОЗ. Перезарядка: 26 сек. - 14 сек. (зависит от уровня "Адской погони").
 
 **Взгляд Астароса:** каждый раз, когда вражеский герой совершает рывок, перемещение или его смещают в пределах 8 ед. расстояния, сокращается перезарядка "Демонической силы" на 20%, а остальных навыков — на 0.5 сек.
 
@@ -302,7 +302,7 @@ B
 
 **Пассивный:** при попадании по вражескому герою "Демоническая сила", "Глаз Астароса" и "Темная волна" накладывают метку грешника.
 
-**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+100% общей физической атаки) (+ 5% от ОЗ цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его макс. ОЗ).
+**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+100% общей физической атаки) (+ 5% от Макс. ОЗ цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его Потерянные ОЗ).
 
 "Адскую погоню" можно использовать, только если рядом есть враги с меткой грешника. Восстановление ОЗ уменьшается на 80% при попадании по нескольким врагам.
 
@@ -357,15 +357,15 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Фовиус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/lukas.webp)Лукас+1,5%](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/sun.webp)Сан+1,5%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/lukas.webp)Лукас+1,6%](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,5%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/badang.webp)Баданг+1,5%](https://boostmlbb.ru/heroes/badang.html)
 
 ## Скины Фовиуса
@@ -450,7 +450,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,53% в Мифической славе за последние 7 дней и 48,27% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+48,54% в Мифической славе за последние 7 дней и 48,29% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -462,7 +462,7 @@ B
 
 Какая сборка на Фовиуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,24% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,23% матчей.
 
 Когда последний раз меняли Фовиуса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,47% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -218,11 +218,11 @@ D
 
 Сила ровная всю игру, от 49,4% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,5**10–12 мин
+1.  **49,6**10–12 мин
 2.  **49,4**12–14 мин
-3.  **50,0**14–16 мин
+3.  **50,1**14–16 мин
 4.  **50,0**16–18 мин
-5.  **49,9**18–20 мин
+5.  **50,0**18–20 мин
 6.  **50,8**20+ мин
 
 ### Приоритет прокачки
@@ -317,7 +317,7 @@ D
 
 ### Кто контрит Акая
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Кого контрит Акай
 
@@ -327,10 +327,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+3,4%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,3%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/natalia.webp)Наталья+3,1%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+2,9%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,3%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,2%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Скины Акая
 
@@ -440,7 +440,7 @@ D
 
 Кто контрит Акая в MLBB?
 
-За последние 30 дней Акая чаще всего обыгрывают Алукард, Грейнджер, Харит, Нана и Сильвана.
+За последние 30 дней Акая чаще всего обыгрывают Алукард, Грейнджер, Харит, Сильвана и Нана.
 
 Как играть за Акая?
 
@@ -448,7 +448,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,47% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+49,51% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -460,7 +460,7 @@ D
 
 Какая сборка на Акая лучшая?
 
-Полная сборка: «Прочные сапоги», «Проклятый шлем», «Защитный шлем», «Господство льда», «Древняя кираса» и «Бессмертие»; эмблема танка с талантами «Прочность», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,30% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Защитный шлем», «Господство льда», «Древняя кираса» и «Бессмертие»; эмблема танка с талантами «Прочность», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,32% матчей.
 
 Когда последний раз меняли Акая?
 

@@ -43,8 +43,8 @@ Parts cost 1,070, assembly adds 840 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/grock.webp)Grock54.3%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Johnson56.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/grock.webp)Grock54.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson56.8%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla56.9%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 
 ## Story

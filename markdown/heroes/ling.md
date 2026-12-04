@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,75% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-51,8%
+51,7%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№80**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№18**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -239,13 +239,13 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 56,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 56,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,6**10–12 мин
-2.  **50,7**12–14 мин
-3.  **53,1**14–16 мин
-4.  **55,3**16–18 мин
-5.  **56,4**18–20 мин
+1.  **44,4**10–12 мин
+2.  **50,5**12–14 мин
+3.  **53,0**14–16 мин
+4.  **55,2**16–18 мин
+5.  **56,2**18–20 мин
 6.  **56,4**20+ мин
 
 ### Приоритет прокачки
@@ -324,15 +324,15 @@ D
 
 ### Кого контрит Линг
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Линг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/joy.webp)Джой+2,1%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/joy.webp)Джой+1,8%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/odette.webp)Одетта+1,1%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/odette.webp)Одетта+1,3%](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/lesley.webp)Лесли+0,8%](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Скины Линга
@@ -375,11 +375,11 @@ D
 
 Как играть за Линга?
 
-В первую очередь качайте «Дерзкий клинок», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке запрыгните на стену первым навыком, вторым упадите на дальние цели. Бейте их обычными атаками и ультуйте, чтобы уйти от урона. В воздухе преследуйте и подбрасывайте, а рывками между клинками бури обновляйте второй навык и восстанавливайте очки лёгкости.
+В первую очередь качайте «Дерзкий клинок», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 56,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке запрыгните на стену первым навыком, вторым упадите на дальние цели. Бейте их обычными атаками и ультуйте, чтобы уйти от урона. В воздухе преследуйте и подбрасывайте, а рывками между клинками бури обновляйте второй навык и восстанавливайте очки лёгкости.
 
 Какой процент побед у Линга сейчас?
 
-51,75% в Мифической славе за последние 7 дней и 52,41% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+51,74% в Мифической славе за последние 7 дней и 52,39% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -387,11 +387,11 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 80-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 0,7%) и выигрывает 51,8%.
+Тир D, 80-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,7%) и выигрывает 51,7%.
 
 Какая сборка на Линга лучшая?
 
-Полная сборка: «Прочные сапоги», «Пронзающий небеса», «Ярость берсерка», «Когти Хааса», «Бесконечная битва» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,68% матчей.
+Полная сборка: «Прочные сапоги», «Пронзающий небеса», «Ярость берсерка», «Когти Хааса», «Бесконечная битва» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,61% матчей.
 
 Когда последний раз меняли Линга?
 

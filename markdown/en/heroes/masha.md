@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 58.92% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 58.96% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-58.9%
+59.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-64.7%
+64.4%
 
 Mythical Glory, 7 days
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **57.0%**![](/images/ranks/Legend.webp)Legend
-3.  **58.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **60.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **59.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **53.7%**![](/images/ranks/Epic.webp)Epic
+2.  **56.9%**![](/images/ranks/Legend.webp)Legend
+3.  **58.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **60.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **59.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
@@ -315,14 +315,14 @@ In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enh
 
 ### When strongest
 
-Even through the game, from 56.4% to 58.8%. Pick fights by your items rather than the clock.
+Even through the game, from 55.8% to 58.5%. Pick fights by your items rather than the clock.
 
-1.  **56.5**10–12 min
-2.  **57.9**12–14 min
-3.  **58.4**14–16 min
-4.  **58.8**16–18 min
-5.  **58.6**18–20 min
-6.  **56.4**20+ min
+1.  **55.8**10–12 min
+2.  **57.4**12–14 min
+3.  **58.0**14–16 min
+4.  **58.5**16–18 min
+5.  **58.4**18–20 min
+6.  **56.3**20+ min
 
 ### Level-up priority
 
@@ -342,7 +342,7 @@ Passive
 
 **Power of Wildness:** When Masha's skills damage an enemy hero, a Wound appears on a random side of the target. Breaking a Wound with a Basic Attack puts her into the Feral state.
 
-**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.5% Extra Physical Attack) (+0.2 × hero level)% HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
+**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.5% Extra Physical Attack) (+0.2 × hero level)% Max HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
 
 Breaking another Wound during the Feral state refreshes the state's duration. Up to 6 claw strikes can be stored.
 
@@ -440,10 +440,10 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.0%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/xavier.webp)Xavier+2.0%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/saber.webp)Saber+1.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Masha skins
 
@@ -477,23 +477,23 @@ Over the last 30 days the toughest opponents are Lesley, Eudora, Gloo, Aamon and
 
 How do you play Masha?
 
-Level "Claw Strike" first and take the ultimate whenever it is available. Even through the game, from 56.4% to 58.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
+Level "Claw Strike" first and take the ultimate whenever it is available. Even through the game, from 55.8% to 58.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
 
 What is Masha’s win rate right now?
 
-58.92% at Mythical Glory over the last 7 days and 59.55% across all ranks over 30 days, as of 2 December 2026.
+58.96% at Mythical Glory over the last 7 days and 59.45% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (83%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (84%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 71.0% of matches (banned in 64.7%) and wins 58.9%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 70.7% of matches (banned in 64.4%) and wins 59.0%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.12% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.37% of matches.
 
 When was Masha last changed?
 

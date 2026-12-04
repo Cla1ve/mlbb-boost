@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.13% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.1%**![](/images/ranks/Epic.webp)Epic
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -217,13 +217,13 @@ In the laning phase, use Odette's 1st Skill to harass the opponent, and immobili
 
 ### When strongest
 
-Even through the game, from 49.3% to 51.0%. Pick fights by your items rather than the clock.
+Even through the game, from 49.4% to 51.2%. Pick fights by your items rather than the clock.
 
-1.  **49.3**10–12 min
-2.  **50.0**12–14 min
-3.  **51.0**14–16 min
-4.  **50.3**16–18 min
-5.  **50.1**18–20 min
+1.  **49.4**10–12 min
+2.  **50.1**12–14 min
+3.  **51.2**14–16 min
+4.  **50.4**16–18 min
+5.  **50.2**18–20 min
 6.  **49.8**20+ min
 
 ### Level-up priority
@@ -323,10 +323,10 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+9.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+4.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+3.0%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.3%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+4.7%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+3.1%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Odette skins
 
@@ -388,11 +388,11 @@ Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafael
 
 How do you play Odette?
 
-Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 49.3% to 51.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
+Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 49.4% to 51.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
 
 What is Odette’s win rate right now?
 
-51.13% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 2 December 2026.
+51.12% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Odette play?
 
@@ -404,7 +404,7 @@ Tier D, #111 of 133 heroes and #26 among mages. In professional games over the l
 
 What is the best build for Odette?
 
-A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.30% of matches.
+A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.28% of matches.
 
 When was Odette last changed?
 

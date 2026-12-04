@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 40.56% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 40.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.6%
+40.8%
 
 Pick rate
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **44.2%**![](/images/ranks/Epic.webp)Epic
 2.  **42.3%**![](/images/ranks/Legend.webp)Legend
-3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **42.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **41.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **40.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **40.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -220,10 +220,10 @@ Use 1st Skill to hook the enemy into a bad position. Follow up with 2nd Skill to
 Stronger late: 45.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **38.0**10–12 min
-2.  **40.5**12–14 min
+2.  **40.6**12–14 min
 3.  **41.0**14–16 min
 4.  **42.7**16–18 min
-5.  **43.8**18–20 min
+5.  **43.7**18–20 min
 6.  **45.6**20+ min
 
 ### Level-up priority
@@ -240,7 +240,7 @@ Passive
 
 ### Wasteland Force
 
-If Franco takes no damage for 5s, he gains 10% Movement Speed, recovers 1% HP per second, and begins gaining Wasteland Force (up to 10 stacks).
+If Franco takes no damage for 5s, he gains 10% Movement Speed, recovers 1% Max HP per second, and begins gaining Wasteland Force (up to 10 stacks).
 
 Franco's next skill consumes all Wasteland Force stacks, increasing its damage by up to 150%.
 
@@ -258,7 +258,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 40 s**
 
-Franco lashes out, dealing 300 (+ 4% of his HP) Physical Damage to nearby enemies, slowing them by 70% for 1.5s.
+Franco lashes out, dealing 300 (+ 4% of his Max HP) Physical Damage to nearby enemies, slowing them by 70% for 1.5s.
 
 Ultimate
 
@@ -317,7 +317,7 @@ Test servernot in the game yet
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hanabi.webp)Hanabi+2.1%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/layla.webp)Layla+1.5%](https://boostmlbb.ru/en/heroes/layla.html)
@@ -378,7 +378,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-40.56% at Mythical Glory over the last 7 days and 41.63% across all ranks over 30 days, as of 2 December 2026.
+40.84% at Mythical Glory over the last 7 days and 41.69% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Franco play?
 
@@ -386,11 +386,11 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 1.8%) and wins 40.6%.
+Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 1.8%) and wins 40.8%.
 
 What is the best build for Franco?
 
-A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique Cuirass and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Antique Cuirass first win 44.23% of matches.
+A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique Cuirass and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Antique Cuirass first win 44.29% of matches.
 
 When was Franco last changed?
 

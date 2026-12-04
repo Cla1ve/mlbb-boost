@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.51% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.49% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -287,14 +287,14 @@ In the laning phase, Yi Sun-shin should use his enhanced Basic Attacks from a di
 
 ### When strongest
 
-Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.1**10–12 min
-2.  **49.0**12–14 min
-3.  **47.9**14–16 min
-4.  **47.8**16–18 min
-5.  **48.0**18–20 min
-6.  **48.8**20+ min
+1.  **51.9**10–12 min
+2.  **48.8**12–14 min
+3.  **47.7**14–16 min
+4.  **47.6**16–18 min
+5.  **47.7**18–20 min
+6.  **48.6**20+ min
 
 ### Level-up priority
 
@@ -396,8 +396,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/joy.webp)Joy+2.7%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.6%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/chip.webp)Chip+1.1%](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Yi Sun-shin skins
 
@@ -449,11 +449,11 @@ Over the last 30 days the toughest opponents are Thamuz, Khufra, Benedetta, Meli
 
 How do you play Yi Sun-shin?
 
-Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
+Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
 
 What is Yi Sun-shin’s win rate right now?
 
-48.51% at Mythical Glory over the last 7 days and 48.90% across all ranks over 30 days, as of 2 December 2026.
+48.49% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -465,7 +465,7 @@ Tier C, #65 of 133 heroes and #12 among assassins. In professional games over th
 
 What is the best build for Yi Sun-shin?
 
-A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.86% of matches.
+A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.72% of matches.
 
 When was Yi Sun-shin last changed?
 

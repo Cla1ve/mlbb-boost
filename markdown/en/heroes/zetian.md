@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.10% win rate, tier A."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.08% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.4%
 
 Mythical Glory, 7 days
 
@@ -252,11 +252,11 @@ In the laning phase, Use Zetian's 2nd Skill to slow the enemy and reduce their M
 
 ### When strongest
 
-Even through the game, from 49.7% to 51.8%. Pick fights by your items rather than the clock.
+Even through the game, from 49.7% to 51.9%. Pick fights by your items rather than the clock.
 
 1.  **49.7**10–12 min
 2.  **51.0**12–14 min
-3.  **51.8**14–16 min
+3.  **51.9**14–16 min
 4.  **51.4**16–18 min
 5.  **50.8**18–20 min
 6.  **50.3**20+ min
@@ -351,9 +351,9 @@ Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage out
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+2.0%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Zetian skins
@@ -442,11 +442,11 @@ Over the last 30 days the toughest opponents are Lolita, Natalia, Tigreal, Helcu
 
 How do you play Zetian?
 
-Level "Phoenix Strike" first and take the ultimate whenever it is available. Even through the game, from 49.7% to 51.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zetian's Ultimate to boost her team's Movement Speed and launch the global attack, then immediately use her 2nd Skill to slow enemies, making it easier for the Ultimate to land. Follow-up with her 1st Skill for more AoE, and recast the 2nd Skill if enemies try to leave its range.
+Level "Phoenix Strike" first and take the ultimate whenever it is available. Even through the game, from 49.7% to 51.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zetian's Ultimate to boost her team's Movement Speed and launch the global attack, then immediately use her 2nd Skill to slow enemies, making it easier for the Ultimate to land. Follow-up with her 1st Skill for more AoE, and recast the 2nd Skill if enemies try to leave its range.
 
 What is Zetian’s win rate right now?
 
-50.10% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 2 December 2026.
+50.08% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Zetian play?
 
@@ -454,11 +454,11 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier A, #23 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.6% of matches (banned in 3.3%) and wins 50.1%.
+Tier A, #23 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.6% of matches (banned in 3.4%) and wins 50.1%.
 
 What is the best build for Zetian?
 
-A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 56.91% of matches.
+A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.64% of matches.
 
 When was Zetian last changed?
 

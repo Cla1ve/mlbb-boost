@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.94% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.89% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-61.2%
+61.4%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **55.9%**![](/images/ranks/Epic.webp)Epic
 2.  **55.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
@@ -218,13 +218,13 @@ Use Sun's 1st Skill to chip away at enemies, and close the distance once they're
 
 ### When strongest
 
-Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 56.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.7**10–12 min
-2.  **50.5**12–14 min
-3.  **51.8**14–16 min
+1.  **48.1**10–12 min
+2.  **50.7**12–14 min
+3.  **52.0**14–16 min
 4.  **55.6**16–18 min
-5.  **56.8**18–20 min
+5.  **56.9**18–20 min
 6.  **56.0**20+ min
 
 ### Level-up priority
@@ -376,10 +376,10 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/terizla.webp)Terizla+2.5%](https://boostmlbb.ru/en/heroes/terizla.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.4%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+2.3%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/balmond.webp)Balmond+2.2%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## Sun skins
 
@@ -475,11 +475,11 @@ Over the last 30 days the toughest opponents are Jawhead, Diggie, Harley, Saber 
 
 How do you play Sun?
 
-Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
+Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
 
 What is Sun’s win rate right now?
 
-52.94% at Mythical Glory over the last 7 days and 54.03% across all ranks over 30 days, as of 2 December 2026.
+52.89% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Sun play?
 
@@ -487,11 +487,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 75.9% of matches (banned in 61.2%) and wins 52.9%.
+Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.1% of matches (banned in 61.4%) and wins 52.9%.
 
 What is the best build for Sun?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 59.85% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 59.87% of matches.
 
 When was Sun last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 48.65% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 48.68% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.6%
+48.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.7%
+4.8%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.6%**![](/images/ranks/Legend.webp)Legend
 3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
@@ -247,14 +247,14 @@ In the laning phase, Hilda can use her 1st Skill to close in on a target enemy, 
 
 ### When strongest
 
-Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **45.2**10–12 min
-2.  **49.1**12–14 min
-3.  **51.6**14–16 min
-4.  **51.5**16–18 min
-5.  **51.3**18–20 min
-6.  **51.1**20+ min
+2.  **49.2**12–14 min
+3.  **51.4**14–16 min
+4.  **51.6**16–18 min
+5.  **51.5**18–20 min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -280,7 +280,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Hilda gains 60% Movement Speed for 3s and receives a shield that absorbs damage equal to 10% HP, lasting 3s.
+Hilda gains 60% Movement Speed for 3s and receives a shield that absorbs damage equal to 10% Max HP, lasting 3s.
 
 Skill 2
 
@@ -298,7 +298,7 @@ Cooldown **32 s**
 
 Hilda launches a powerful slash at the target enemy, dealing 600 (+250% Extra Physical Attack) Physical Damage and stunning them for 0.2s. Nearby enemies take 60% of the damage.
 
-Each stack of Wilderness Mark increases Power of Wildness's damage by 2.5% of the target's HP. At max stacks, the extra damage increases to 20% of the target's HP.
+Each stack of Wilderness Mark increases Power of Wildness's damage by 2.5% of the target's Max HP. At max stacks, the extra damage increases to 20% of the target's Max HP.
 
 ## Hilda patch history
 
@@ -358,16 +358,16 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 ### Who Hilda counters
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ### Best teammates for Hilda
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/silvanna.webp)Silvanna+2.6%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zilong.webp)Zilong+2.1%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.9%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar+1.8%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/zilong.webp)Zilong+2.3%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.9%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.8%](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## Hilda skins
 
@@ -425,11 +425,11 @@ Over the last 30 days the toughest opponents are Granger, Yin, Helcurt, Harley a
 
 How do you play Hilda?
 
-Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
+Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
 
 What is Hilda’s win rate right now?
 
-48.65% at Mythical Glory over the last 7 days and 51.10% across all ranks over 30 days, as of 2 December 2026.
+48.68% at Mythical Glory over the last 7 days and 51.11% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hilda play?
 
@@ -437,11 +437,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #73 of 133 heroes and #14 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 4.7%) and wins 48.6%.
+Tier C, #73 of 133 heroes and #14 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 4.8%) and wins 48.7%.
 
 What is the best build for Hilda?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.05% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.07% of matches.
 
 When was Hilda last changed?
 

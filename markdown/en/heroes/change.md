@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.25% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.26% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -217,14 +217,14 @@ In the laning phase, get the buff from Chang'e's 2nd Skill first, then mark the 
 
 ### When strongest
 
-Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **45.8**10–12 min
-2.  **46.5**12–14 min
-3.  **47.0**14–16 min
+2.  **46.6**12–14 min
+3.  **47.1**14–16 min
 4.  **49.9**16–18 min
-5.  **51.3**18–20 min
-6.  **51.5**20+ min
+5.  **51.4**18–20 min
+6.  **51.6**20+ min
 
 ### Level-up priority
 
@@ -331,7 +331,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/harley.webp)Harley+1.9%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/franco.webp)Franco+1.6%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.5%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Chang'e skins
 
@@ -369,11 +369,11 @@ Over the last 30 days the toughest opponents are Diggie, Balmond, Gatotkaca, Mar
 
 How do you play Chang'e?
 
-Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
+Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
 
 What is Chang'e’s win rate right now?
 
-46.25% at Mythical Glory over the last 7 days and 48.19% across all ranks over 30 days, as of 2 December 2026.
+46.26% at Mythical Glory over the last 7 days and 48.19% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Chang'e play?
 
@@ -381,11 +381,11 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier D, #124 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 46.3%.
+Tier D, #124 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.3%.
 
 What is the best build for Chang'e?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.35% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.38% of matches.
 
 When was Chang'e last changed?
 

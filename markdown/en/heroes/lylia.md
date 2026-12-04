@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.72% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.75% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-47.7%
+47.8%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -266,14 +266,14 @@ Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, t
 
 ### When strongest
 
-Stronger early: 52.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.5**10–12 min
-2.  **49.0**12–14 min
-3.  **47.7**14–16 min
-4.  **48.2**16–18 min
+1.  **52.2**10–12 min
+2.  **48.8**12–14 min
+3.  **47.5**14–16 min
+4.  **48.0**16–18 min
 5.  **48.4**18–20 min
-6.  **48.4**20+ min
+6.  **48.3**20+ min
 
 ### Level-up priority
 
@@ -323,7 +323,7 @@ Ultimate
 
 Cooldown **45 Mana Cost: 120 s**
 
-Lylia returns to the Black Shoes' location 4s ago, restoring her HP and Mana to their previous state and recovering an extra 10% HP.
+Lylia returns to the Black Shoes' location 4s ago, restoring her HP and Mana to their previous state and recovering an extra 10% Max HP.
 
 She also gains 20% Movement Speed for 2s.
 
@@ -373,10 +373,10 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+4.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+3.0%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Harley+2.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+3.1%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harley.webp)Harley+2.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/gusion.webp)Gusion+1.5%](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Lylia skins
 
@@ -420,11 +420,11 @@ Over the last 30 days the toughest opponents are Johnson, Hanabi, Alpha, Barats 
 
 How do you play Lylia?
 
-Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 52.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
+Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 52.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
 
 What is Lylia’s win rate right now?
 
-47.72% at Mythical Glory over the last 7 days and 48.99% across all ranks over 30 days, as of 2 December 2026.
+47.75% at Mythical Glory over the last 7 days and 48.96% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lylia play?
 
@@ -432,11 +432,11 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.2%) and wins 47.8%.
 
 What is the best build for Lylia?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.21% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.24% of matches.
 
 When was Lylia last changed?
 

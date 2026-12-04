@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.47% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.48% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.2%
+3.3%
 
 Mythical Glory, 7 days
 
@@ -224,14 +224,14 @@ When the opponent is focused on clearing Minions, poke them with Sora's 1st Skil
 
 ### When strongest
 
-Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.4**10–12 min
-2.  **51.6**12–14 min
+1.  **54.3**10–12 min
+2.  **51.5**12–14 min
 3.  **49.7**14–16 min
 4.  **47.5**16–18 min
-5.  **46.6**18–20 min
-6.  **46.6**20+ min
+5.  **46.5**18–20 min
+6.  **46.5**20+ min
 
 ### Level-up priority
 
@@ -249,9 +249,9 @@ Passive
 
 Sora can ascend to Thunder or Torrent by using his Ultimate. After ascending, dealing damage to heroes or summoned units grants 1 stack of Cloudstep. Upon reaching 5 stacks, he unlocks his True Art.
 
-**Thunder:** Adopts an assassin style, converting 30% HP into Physical Attack (Equal to 10% of HP).
+**Thunder:** Adopts an assassin style, converting 30% Max HP into Physical Attack (Equal to 10% of Max HP).
 
-**Torrent:** Adopts a tank style, converting 30% Physical Attack into HP (Gains 10 HP for every 1 Attack).
+**Torrent:** Adopts a tank style, converting 30% Physical Attack into Max HP (Gains 10 HP for every 1 Attack).
 
 Skill 1
 
@@ -363,10 +363,10 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.5%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+2.6%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.7%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Sora skins
 
@@ -446,11 +446,11 @@ Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Rafaela,
 
 How do you play Sora?
 
-Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
+Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
 
 What is Sora’s win rate right now?
 
-49.47% at Mythical Glory over the last 7 days and 49.49% across all ranks over 30 days, as of 2 December 2026.
+49.48% at Mythical Glory over the last 7 days and 49.48% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Sora play?
 
@@ -458,11 +458,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.8% of matches (banned in 3.2%) and wins 49.5%.
+Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 3.3%) and wins 49.5%.
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.19% of matches.
+A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.20% of matches.
 
 When was Sora last changed?
 

@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mid laners
 
-30 heroes · Updated 2 December
+30 heroes · Updated 4 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.2%
+50.3%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-32.4%
+32.3%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-50.2%
+50.3%
 
 1.6%
 
-32.4%
+32.3%
 
 35.6%
 
@@ -263,7 +263,7 @@ A
 
 1.8%
 
-3.3%
+3.4%
 
 30.0%
 
@@ -273,7 +273,7 @@ A
 
 A
 
-47.7%
+47.8%
 
 0.5%
 
@@ -291,7 +291,7 @@ B
 
 1.4%
 
-4.8%
+5.0%
 
 27.6%
 
@@ -319,7 +319,7 @@ B
 
 0.6%
 
-33.9%
+34.1%
 
 9.3%
 
@@ -333,7 +333,7 @@ B
 
 0.8%
 
-8.3%
+8.2%
 
 14.7%
 
@@ -343,7 +343,7 @@ B
 
 C
 
-51.9%
+52.0%
 
 0.9%
 
@@ -413,7 +413,7 @@ C
 
 D
 
-48.9%
+49.0%
 
 1.2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-46.8%
+46.9%
 
 0.2%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-51.8%
+51.9%
 
 0.5%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-48.4%
+48.3%
 
 0.5%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-51.7%
+51.6%
 
 0.3%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-46.4%
+46.3%
 
 0.1%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45.4%
+45.3%
 
 0.9%
 
@@ -626,7 +626,7 @@ D
 -   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 30](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 30](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 3. Mage on 18, Assassin on 7.
+The three core items of every hero’s most common build. Spell: Flicker on 20 and Flameshot on 4. Mage on 19, Assassin on 6.
 
 ## Who to pick solo
 
@@ -637,7 +637,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Gord52.7%](https://boostmlbb.ru/en/heroes/gord.html)
 5.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
-6.  [![](/images/heroes/zetian.webp)Zetian52.1%](https://boostmlbb.ru/en/heroes/zetian.html)
+6.  [![](/images/heroes/zetian.webp)Zetian52.0%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Who beats mid laners
 
@@ -658,7 +658,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.7% win rate, banned in 0.5% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 2 December 2026.
+Zhuxin: tier A, 49.7% win rate, banned in 0.5% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 4 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -666,11 +666,11 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (33.9%), Eudora (32.4%) and Rafaela (8.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (34.1%), Eudora (32.3%) and Rafaela (8.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-30 of 133 heroes as of 2 December 2026. The list has every hero that plays the mid lane, according to the game.
+30 of 133 heroes as of 4 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 

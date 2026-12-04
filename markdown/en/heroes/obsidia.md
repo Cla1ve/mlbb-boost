@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.37% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.38% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -265,14 +265,14 @@ During the laning phase, use Obsidia's 1st Skill often on enemy Minions and hero
 
 ### When strongest
 
-Stronger early: 54.4% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.6**10–12 min
-2.  **54.4**12–14 min
-3.  **54.0**14–16 min
-4.  **52.7**16–18 min
-5.  **51.5**18–20 min
-6.  **51.5**20+ min
+1.  **53.2**10–12 min
+2.  **54.1**12–14 min
+3.  **53.9**14–16 min
+4.  **52.6**16–18 min
+5.  **51.4**18–20 min
+6.  **51.4**20+ min
 
 ### Level-up priority
 
@@ -423,9 +423,9 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/fanny.webp)Fanny+0.7%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Fanny+0.8%](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/odette.webp)Odette+0.7%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Obsidia skins
@@ -502,11 +502,11 @@ Over the last 30 days the toughest opponents are Helcurt, Benedetta, Aldous, Yin
 
 How do you play Obsidia?
 
-Level "Phantom Shadowmeld" first and take the ultimate whenever it is available. Stronger early: 54.4% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
+Level "Phantom Shadowmeld" first and take the ultimate whenever it is available. Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
 
 What is Obsidia’s win rate right now?
 
-52.37% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 2 December 2026.
+52.38% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -514,11 +514,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.2% of matches (banned in 66.5%) and wins 52.4%.
+Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.1% of matches (banned in 66.5%) and wins 52.4%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Windtalker, Haas's Claws and Sky Piercer first win 55.13% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Windtalker, Haas's Claws and Sky Piercer first win 55.14% of matches.
 
 When was Obsidia last changed?
 

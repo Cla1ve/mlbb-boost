@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,29% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,34% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -266,13 +266,13 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,1% до 51,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,0% до 51,6%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,1**10–12 мин
-2.  **51,3**12–14 мин
-3.  **51,6**14–16 мин
-4.  **51,9**16–18 мин
-5.  **50,8**18–20 мин
+1.  **47,0**10–12 мин
+2.  **51,2**12–14 мин
+3.  **51,5**14–16 мин
+4.  **51,6**16–18 мин
+5.  **50,7**18–20 мин
 6.  **49,5**20+ мин
 
 ### Приоритет прокачки
@@ -392,15 +392,15 @@ D
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+2,1%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,5%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,6%](https://boostmlbb.ru/heroes/dyrroth.html)
 -   [![](/images/heroes/valir.webp)Валир+1,4%](https://boostmlbb.ru/heroes/valir.html)
 
 ## Скины Ханзо
@@ -467,11 +467,11 @@ D
 
 Как играть за Ханзо?
 
-В первую очередь качайте «Ниндзюцу: пир демона», ульт берите, как только доступен. Сила ровная всю игру, от 47,1% до 51,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Включите ульт из безопасного места и заходите в бой призраком. Вторым навыком влетите и подбросьте, чёрным туманом и атаками накопите пассивку и бейте первым на максимуме.
+В первую очередь качайте «Ниндзюцу: пир демона», ульт берите, как только доступен. Сила ровная всю игру, от 47,0% до 51,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Включите ульт из безопасного места и заходите в бой призраком. Вторым навыком влетите и подбросьте, чёрным туманом и атаками накопите пассивку и бейте первым на максимуме.
 
 Какой процент побед у Ханзо сейчас?
 
-49,29% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+49,34% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -483,7 +483,7 @@ D
 
 Какая сборка на Ханзо лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Пронзающий небеса» и «Злобный рык»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Золотой посох» и «Кираса грубой силы» выигрывают 53,78% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Пронзающий небеса» и «Злобный рык»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Золотой посох» и «Кираса грубой силы» выигрывают 53,88% матчей.
 
 Когда последний раз меняли Ханзо?
 

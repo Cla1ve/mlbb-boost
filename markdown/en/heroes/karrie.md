@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.71% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.7%
+49.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#75**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karrie[All counters](https://boostmlbb.ru/#draft)
@@ -297,13 +297,13 @@ Use her 1st Skill to poke enemies and slow them, then follow up with Basic Attac
 
 ### When strongest
 
-Stronger late: 52.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **43.2**10–12 min
-2.  **47.3**12–14 min
-3.  **50.5**14–16 min
-4.  **52.2**16–18 min
-5.  **52.1**18–20 min
+1.  **43.7**10–12 min
+2.  **47.7**12–14 min
+3.  **50.8**14–16 min
+4.  **52.5**16–18 min
+5.  **52.2**18–20 min
 6.  **51.8**20+ min
 
 ### Level-up priority
@@ -322,7 +322,7 @@ Passive
 
 Karrie's Basic Attacks and skills apply a stack of Lightwheel Mark on hit.
 
-Once a target has 5 stacks of Lightwheel Marks, the marks will turn into a lightwheel, dealing True Damage equal to 5 of the target's HP to them (only up to 5 damage against creeps).
+Once a target has 5 stacks of Lightwheel Marks, the marks will turn into a lightwheel, dealing True Damage equal to 5 of the target's Max HP to them (only up to 5 damage against creeps).
 
 Skill 1
 
@@ -404,10 +404,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/harith.webp)Harith+1.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/hanzo.webp)Hanzo+1.0%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/alice.webp)Alice+1.0%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Karrie skins
 
@@ -437,11 +437,11 @@ Over the last 30 days the toughest opponents are Alice, Esmeralda, Baxia, Balmon
 
 How do you play Karrie?
 
-Level "Phantom Step" first and take the ultimate whenever it is available. Stronger late: 52.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Use her Ultimate to apply extra Lightwheel Marks with Basic Attacks and 1st Skill to slow enemies, and then chase with her 2nd Skill to secure the kill.
+Level "Phantom Step" first and take the ultimate whenever it is available. Stronger late: 52.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Use her Ultimate to apply extra Lightwheel Marks with Basic Attacks and 1st Skill to slow enemies, and then chase with her 2nd Skill to secure the kill.
 
 What is Karrie’s win rate right now?
 
-49.71% at Mythical Glory over the last 7 days and 49.06% across all ranks over 30 days, as of 2 December 2026.
+49.79% at Mythical Glory over the last 7 days and 49.08% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Karrie play?
 
@@ -449,11 +449,11 @@ Marksman, played in the Gold Lane.
 
 Is Karrie strong in the current meta?
 
-Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.7%) and wins 49.7%.
+Tier D, #74 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 0.7%) and wins 49.8%.
 
 What is the best build for Karrie?
 
-A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.99% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.13% of matches.
 
 When was Karrie last changed?
 

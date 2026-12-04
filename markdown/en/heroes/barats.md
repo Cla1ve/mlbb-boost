@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.83% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.87% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-51.8%
+51.9%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
-2.7%
+2.6%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.6%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Barats[All counters](https://boostmlbb.ru/#draft)
@@ -237,11 +237,11 @@ In the laning phase, spam Barats' low Mana cost 1st Skill to build Big Guy stack
 
 ### When strongest
 
-Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.2**10–12 min
-2.  **54.5**12–14 min
-3.  **50.8**14–16 min
+1.  **60.3**10–12 min
+2.  **54.7**12–14 min
+3.  **51.0**14–16 min
 4.  **48.0**16–18 min
 5.  **47.2**18–20 min
 6.  **47.3**20+ min
@@ -338,8 +338,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Barats skins
 
@@ -401,11 +401,11 @@ Over the last 30 days the toughest opponents are Silvanna, Phoveus, Argus, Aluca
 
 How do you play Barats?
 
-Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
+Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
 
 What is Barats’s win rate right now?
 
-51.83% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 2 December 2026.
+51.87% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Barats play?
 
@@ -413,11 +413,11 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 2.7%) and wins 51.8%.
+Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 2.6%) and wins 51.9%.
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Queen's Wings and Brute Force Breastplate first win 59.22% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Queen's Wings and Brute Force Breastplate first win 59.18% of matches.
 
 When was Barats last changed?
 

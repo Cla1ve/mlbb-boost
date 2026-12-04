@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -285,10 +285,10 @@ Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and cl
 
 1.  **56.7**10–12 min
 2.  **48.9**12–14 min
-3.  **45.1**14–16 min
-4.  **42.9**16–18 min
-5.  **42.7**18–20 min
-6.  **45.1**20+ min
+3.  **44.9**14–16 min
+4.  **42.7**16–18 min
+5.  **42.5**18–20 min
+6.  **44.9**20+ min
 
 ### Level-up priority
 
@@ -338,7 +338,7 @@ Cooldown **50 s**
 
 Kimmy charges up and fires a Traction Pulse in the target direction. Upon hitting an enemy or reaching its max range, it explodes, dealing 150 (+45% Total Physical Attack) (+54% Total Magic Power) Magic Damage to nearby enemies and creating a force field that slows enemies within by 50%.
 
-After 1s, the field contracts, pulling enemy heroes within it to its center and dealing 15% of their current HP as Magic Damage. It also slows them by 50% for 2s. Each enemy hero hit grants Kimmy 40 Starlium.
+After 1s, the field contracts, pulling enemy heroes within it to its center and dealing 15% of their current Max HP as Magic Damage. It also slows them by 50% for 2s. Each enemy hero hit grants Kimmy 40 Starlium.
 
 ## Kimmy patch history
 
@@ -359,7 +359,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Who Kimmy counters
 
@@ -369,10 +369,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/estes.webp)Estes+2.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.1%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.2%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/ixia.webp)Ixia+1.7%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+1.5%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Kimmy skins
 
@@ -424,7 +424,7 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Hylos, Atlas, Uranus and Hilda.
+Over the last 30 days the toughest opponents are Sun, Hylos, Atlas, Uranus and Hanzo.
 
 How do you play Kimmy?
 
@@ -432,7 +432,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.05% at Mythical Glory over the last 7 days and 48.37% across all ranks over 30 days, as of 2 December 2026.
+48.05% at Mythical Glory over the last 7 days and 48.33% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -444,7 +444,7 @@ Tier A, #17 of 133 heroes and #4 among mages. In professional games over the las
 
 What is the best build for Kimmy?
 
-A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 53.72% of matches.
+A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 53.80% of matches.
 
 When was Kimmy last changed?
 

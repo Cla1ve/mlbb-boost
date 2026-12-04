@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.9%
+2.0%
 
 Mythical Glory, 7 days
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -265,14 +265,14 @@ In the laning phase, use Chou's 2nd Skill to get close to the enemy and follow u
 
 ### When strongest
 
-Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.1**10–12 min
-2.  **44.8**12–14 min
-3.  **45.3**14–16 min
-4.  **47.0**16–18 min
-5.  **48.0**18–20 min
-6.  **49.9**20+ min
+1.  **43.0**10–12 min
+2.  **44.6**12–14 min
+3.  **45.2**14–16 min
+4.  **46.8**16–18 min
+5.  **47.8**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -364,16 +364,16 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 ### Who counters Chou
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Chou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.8%](https://boostmlbb.ru/en/heroes/minotaur.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.7%](https://boostmlbb.ru/en/heroes/minotaur.html)
 -   [![](/images/heroes/grock.webp)Grock+1.5%](https://boostmlbb.ru/en/heroes/grock.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Chou skins
 
@@ -399,15 +399,15 @@ One day, Chou rescued a mystic monk under pursuit by his captors and took him ba
 
 Who counters Chou in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia and Benedetta.
+Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia and Natalia.
 
 How do you play Chou?
 
-Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
+Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
 
 What is Chou’s win rate right now?
 
-44.59% at Mythical Glory over the last 7 days and 45.01% across all ranks over 30 days, as of 2 December 2026.
+44.59% at Mythical Glory over the last 7 days and 45.01% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Chou play?
 
@@ -415,11 +415,11 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 1.9%) and wins 44.6%.
+Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 2.0%) and wins 44.6%.
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Blade of Despair and Malefic Roar first win 51.16% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Blade of Despair and Malefic Roar first win 51.17% of matches.
 
 When was Chou last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.42% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-11.3%
+11.4%
 
 Mythical Glory, 7 days
 
@@ -280,14 +280,14 @@ In the laning phase, use Angela's 1st Skill to constantly poke the enemy. When t
 
 ### When strongest
 
-Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.4**10–12 min
-2.  **50.6**12–14 min
+1.  **44.5**10–12 min
+2.  **50.7**12–14 min
 3.  **51.8**14–16 min
-4.  **50.8**16–18 min
-5.  **50.2**18–20 min
-6.  **49.6**20+ min
+4.  **50.9**16–18 min
+5.  **50.3**18–20 min
+6.  **49.5**20+ min
 
 ### Level-up priority
 
@@ -397,10 +397,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/akai.webp)Akai+3.4%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+3.3%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.8%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/akai.webp)Akai+3.3%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Angela skins
 
@@ -432,11 +432,11 @@ Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Lancelo
 
 How do you play Angela?
 
-Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
+Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
 
 What is Angela’s win rate right now?
 
-49.42% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 2 December 2026.
+49.39% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Angela play?
 
@@ -444,11 +444,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #48 of 133 heroes and #8 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.4% of matches (banned in 11.3%) and wins 49.4%.
+Tier C, #48 of 133 heroes and #8 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.5% of matches (banned in 11.4%) and wins 49.4%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.72% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.71% of matches.
 
 When was Angela last changed?
 

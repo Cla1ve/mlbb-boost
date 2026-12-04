@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,54% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -68,10 +68,10 @@ D
 ### Кто контрит Иксию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -216,14 +216,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,7**10–12 мин
-2.  **52,2**12–14 мин
-3.  **49,7**14–16 мин
+1.  **57,6**10–12 мин
+2.  **52,1**12–14 мин
+3.  **49,6**14–16 мин
 4.  **47,8**16–18 мин
-5.  **47,4**18–20 мин
-6.  **47,0**20+ мин
+5.  **47,3**18–20 мин
+6.  **47,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -239,7 +239,7 @@ D
 
 ### Старлиумовое поглощение
 
-Базовые атаки и навыки Иксии при попадании накладывают на врагов старлиумовый заряд. Когда Иксия совершает базовую атаку по врагу с двумя старлиумовыми зарядами, эта атака расходует заряды и становится "Старлиумовым поглощением", нанося цели (+150% общей физической атаки) + (+10 × ур. героя) единиц физического урона. Иксия восстанавливает ОЗ, равные нанесенному урону (только 10 % против юнитов не-героев), и замедляет цель на 25% на 1 сек.
+Базовые атаки и навыки Иксии при попадании накладывают на врагов старлиумовый заряд. Когда Иксия совершает базовую атаку по врагу с двумя старлиумовыми зарядами, эта атака расходует заряды и становится "Старлиумовым поглощением", нанося цели (+150% общей физической атаки) + (+10\*Уровень героя) единиц физического урона. Иксия восстанавливает ОЗ, равные нанесенному урону (только 10 % против юнитов не-героев), и замедляет цель на 25% на 1 сек.
 
 "Старлиумовое поглощение" может поразить всех врагов перед Иксией в пределах дальности ее базовой атаки, но не наносит критический удар.
 
@@ -348,20 +348,20 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Иксия
 
-[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### С кем Иксия выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/diggie.webp)Дигги+7,3%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Харит+5,8%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Харит+5,4%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/baxia.webp)Баксий+3,8%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/estes.webp)Эстес+2,7%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,8%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Иксии
 
@@ -437,15 +437,15 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Циклоп, Рафаэль, Лолита и Ив.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Циклоп и Рафаэль.
 
 Как играть за Иксию?
 
-В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
+В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
 
 Какой процент побед у Иксии сейчас?
 
-50,54% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+50,51% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -457,7 +457,7 @@ D
 
 Какая сборка на Иксию лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Коса коррозии», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,99% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Коса коррозии», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,88% матчей.
 
 Когда последний раз меняли Иксию?
 

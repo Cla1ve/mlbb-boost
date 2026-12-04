@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.2%
+6.3%
 
 Mythical Glory, 7 days
 
@@ -248,14 +248,14 @@ In the laning phase, once Lesley reaches full energy, and her enhanced Basic Att
 
 ### When strongest
 
-Stronger late: 54.6% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **41.1**10–12 min
 2.  **45.8**12–14 min
 3.  **47.9**14–16 min
-4.  **50.2**16–18 min
-5.  **52.8**18–20 min
-6.  **54.6**20+ min
+4.  **50.3**16–18 min
+5.  **52.9**18–20 min
+6.  **54.5**20+ min
 
 ### Level-up priority
 
@@ -336,10 +336,10 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+2.1%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/xavier.webp)Xavier+1.3%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/harith.webp)Harith+3.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+2.2%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## Lesley skins
 
@@ -371,11 +371,11 @@ Over the last 30 days the toughest opponents are Claude, Marcel, Bruno, Gatotkac
 
 How do you play Lesley?
 
-Level "Master of Camouflage" first and take the ultimate whenever it is available. Stronger late: 54.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Lesley can repeatedly use her 1st Skill to deal more damage with her enhanced Basic Attack while moving. When the enemy hero is close, Lesley can use her 2nd Skill and the enhanced Basic Attack for the counterattack, and use his Ultimate to start reaping.
+Level "Master of Camouflage" first and take the ultimate whenever it is available. Stronger late: 54.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Lesley can repeatedly use her 1st Skill to deal more damage with her enhanced Basic Attack while moving. When the enemy hero is close, Lesley can use her 2nd Skill and the enhanced Basic Attack for the counterattack, and use his Ultimate to start reaping.
 
 What is Lesley’s win rate right now?
 
-48.67% at Mythical Glory over the last 7 days and 48.33% across all ranks over 30 days, as of 2 December 2026.
+48.67% at Mythical Glory over the last 7 days and 48.34% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lesley play?
 
@@ -383,11 +383,11 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.2% of matches (banned in 6.2%) and wins 48.7%.
+Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.3% of matches (banned in 6.3%) and wins 48.7%.
 
 What is the best build for Lesley?
 
-A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.95% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.85% of matches.
 
 When was Lesley last changed?
 

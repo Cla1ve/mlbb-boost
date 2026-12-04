@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.41% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.38% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.8%
+5.0%
 
 Mythical Glory, 7 days
 
@@ -252,14 +252,14 @@ In the laning phase, harass enemies with Valir's 1st Skill until their HP is low
 
 ### When strongest
 
-Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.5**10–12 min
+1.  **58.4**10–12 min
 2.  **55.3**12–14 min
 3.  **53.6**14–16 min
 4.  **52.6**16–18 min
 5.  **52.3**18–20 min
-6.  **51.9**20+ min
+6.  **51.7**20+ min
 
 ### Level-up priority
 
@@ -275,9 +275,9 @@ Passive
 
 ### Ashing
 
-Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.2% Total Magic Power)% of their HP per second for 3s.
+Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.2% Total Magic Power)% of their Max HP per second for 3s.
 
-At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+1% Total Magic Power)% of the target's HP and stunning them for 1s.
+At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+1% Total Magic Power)% of the target's Max HP and stunning them for 1s.
 
 A target can only be stunned by Valir's skills once every 7s.
 
@@ -354,7 +354,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Valir skins
 
@@ -398,11 +398,11 @@ Over the last 30 days the toughest opponents are Fredrinn, Alice, Balmond, Leomo
 
 How do you play Valir?
 
-Level "Burst Fireball" first and take the ultimate whenever it is available. Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, activate Valir's Ultimate to enhance his skills, then blast the enemy with his 1st Skill. If the enemy tries to get close, use his 2nd Skill to push them away, and hit them with his 1st Skill for high damage.
+Level "Burst Fireball" first and take the ultimate whenever it is available. Stronger early: 58.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, activate Valir's Ultimate to enhance his skills, then blast the enemy with his 1st Skill. If the enemy tries to get close, use his 2nd Skill to push them away, and hit them with his 1st Skill for high damage.
 
 What is Valir’s win rate right now?
 
-53.41% at Mythical Glory over the last 7 days and 53.92% across all ranks over 30 days, as of 2 December 2026.
+53.38% at Mythical Glory over the last 7 days and 53.90% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Valir play?
 
@@ -410,11 +410,11 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.6% of matches (banned in 4.8%) and wins 53.4%.
+Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.8% of matches (banned in 5.0%) and wins 53.4%.
 
 What is the best build for Valir?
 
-A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.40% of matches.
+A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.34% of matches.
 
 When was Valir last changed?
 

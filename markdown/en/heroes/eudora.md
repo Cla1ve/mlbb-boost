@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.24% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.28% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.2%
+50.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-32.4%
+32.3%
 
 Mythical Glory, 7 days
 
@@ -311,11 +311,11 @@ During the laning phase, start with Eudora's 2nd Skill to stun the enemy hero an
 
 ### When strongest
 
-Stronger early: 50.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 50.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.7**10–12 min
-2.  **50.7**12–14 min
-3.  **50.6**14–16 min
+1.  **50.9**10–12 min
+2.  **50.8**12–14 min
+3.  **50.7**14–16 min
 4.  **49.9**16–18 min
 5.  **49.2**18–20 min
 6.  **49.4**20+ min
@@ -456,9 +456,9 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Eudora skins
@@ -517,11 +517,11 @@ Over the last 30 days the toughest opponents are Floryn, Helcurt, Natalia, Irith
 
 How do you play Eudora?
 
-Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 50.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
+Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 50.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
 
 What is Eudora’s win rate right now?
 
-50.24% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 2 December 2026.
+50.28% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Eudora play?
 
@@ -529,11 +529,11 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.7% of matches (banned in 32.4%) and wins 50.2%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.6% of matches (banned in 32.3%) and wins 50.3%.
 
 What is the best build for Eudora?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Genius Wand and Blood Wings first win 54.13% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Genius Wand and Blood Wings first win 54.27% of matches.
 
 When was Eudora last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.56% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.52% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.6%
+51.5%
 
 Pick rate
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -296,14 +296,14 @@ In the laning phase, use Hanabi's 2nd Skill to poke the enemy and mark them, and
 
 ### When strongest
 
-Stronger early: 58.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.3**10–12 min
-2.  **55.1**12–14 min
-3.  **54.0**14–16 min
-4.  **52.2**16–18 min
-5.  **50.6**18–20 min
-6.  **48.0**20+ min
+1.  **58.5**10–12 min
+2.  **55.4**12–14 min
+3.  **54.2**14–16 min
+4.  **52.4**16–18 min
+5.  **50.8**18–20 min
+6.  **48.1**20+ min
 
 ### Level-up priority
 
@@ -331,7 +331,7 @@ Cooldown **15 Mana Cost: 75 s**
 
 **Passive:** Whenever Hanabi has a shield from any source, she is immune to control effects.
 
-**Active:** Hanabi gains a 300 (+40% Total Physical Attack) shield for 5s. When the shield is active, she gains 20% Movement Speed and 25% Attack Speed, and 20% of her damage dealt to enemy heroes is added to this shield (only 10% of the damage dealt to non-hero units is added). This shield cannot exceed 50% of her HP.
+**Active:** Hanabi gains a 300 (+40% Total Physical Attack) shield for 5s. When the shield is active, she gains 20% Movement Speed and 25% Attack Speed, and 20% of her damage dealt to enemy heroes is added to this shield (only 10% of the damage dealt to non-hero units is added). This shield cannot exceed 50% of her Max HP.
 
 Skill 2
 
@@ -381,18 +381,18 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Hanabi
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Who Hanabi counters
 
-[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Best teammates for Hanabi
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/franco.webp)Franco+2.1%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/franco.webp)Franco+2.2%](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Balmond+1.7%](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -470,15 +470,15 @@ She raised her head and looked up at the night sky. The moon was beautiful tonig
 
 Who counters Hanabi in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Popol and Kupa, Moskov, Akai and Kalea.
+Over the last 30 days the toughest opponents are Saber, Popol and Kupa, Moskov, Kalea and Akai.
 
 How do you play Hanabi?
 
-Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 58.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
+Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
 
 What is Hanabi’s win rate right now?
 
-51.56% at Mythical Glory over the last 7 days and 52.81% across all ranks over 30 days, as of 2 December 2026.
+51.52% at Mythical Glory over the last 7 days and 52.83% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -486,11 +486,11 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.4% of matches (banned in 1.7%) and wins 51.6%.
+Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.5% of matches (banned in 1.7%) and wins 51.5%.
 
 What is the best build for Hanabi?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 59.43% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.35% of matches.
 
 When was Hanabi last changed?
 

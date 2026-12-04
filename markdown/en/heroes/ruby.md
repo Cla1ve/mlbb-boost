@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 48.99% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -251,13 +251,13 @@ In the laning phase, Use Ruby's 1st Skill to slow down the enemy, and the dash f
 
 ### When strongest
 
-Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.7**10–12 min
-2.  **50.7**12–14 min
-3.  **49.2**14–16 min
-4.  **47.6**16–18 min
-5.  **47.9**18–20 min
+1.  **53.0**10–12 min
+2.  **51.0**12–14 min
+3.  **49.4**14–16 min
+4.  **47.8**16–18 min
+5.  **47.8**18–20 min
 6.  **47.6**20+ min
 
 ### Level-up priority
@@ -370,8 +370,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/faramis.webp)Faramis+2.0%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Bane+1.5%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/julian.webp)Julian+1.4%](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## Ruby skins
 
@@ -409,11 +409,11 @@ Over the last 30 days the toughest opponents are Sun, Gloo, Argus, Karina and Lu
 
 How do you play Ruby?
 
-Level "Be Good!" first and take the ultimate whenever it is available. Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Ruby's 1st Skill to slow the enemy at a distance, and close in with her Passive dash. Then use her 2nd Skill to stun the enemies in range and use her Ultimate to pull back those who try to escape.
+Level "Be Good!" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Ruby's 1st Skill to slow the enemy at a distance, and close in with her Passive dash. Then use her 2nd Skill to stun the enemies in range and use her Ultimate to pull back those who try to escape.
 
 What is Ruby’s win rate right now?
 
-48.99% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 2 December 2026.
+49.04% at Mythical Glory over the last 7 days and 49.10% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Ruby play?
 
@@ -425,7 +425,7 @@ Tier D, #90 of 133 heroes and #29 among fighters. In professional games over the
 
 What is the best build for Ruby?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.73% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.67% of matches.
 
 When was Ruby last changed?
 

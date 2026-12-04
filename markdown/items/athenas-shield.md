@@ -47,10 +47,9 @@ Athena's Shield
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/carmilla.webp)Кармилла58,3%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/belerick.webp)Белерик53,7%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,6%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон52,3%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил48,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон52,4%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/franco.webp)Франко46,3%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
@@ -81,4 +80,4 @@ Athena's Shield
 
 Каким героям собирать предмет «Щит валькирии»?
 
-Предмет есть в популярных сборках 6 героев в рейтинге, среди них Кармилла, Белерик, Минотавр, Тигрил, Джонсон и Франко.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Минотавр, Тигрил, Джонсон и Франко.

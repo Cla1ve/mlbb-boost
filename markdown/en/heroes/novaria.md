@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.38% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
@@ -279,14 +279,14 @@ In the laning phase, initiate by using Novaria's 2nd Skill to gain extra Movemen
 
 ### When strongest
 
-Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
-2.  **48.0**12–14 min
-3.  **48.3**14–16 min
-4.  **49.6**16–18 min
-5.  **50.8**18–20 min
-6.  **51.7**20+ min
+1.  **47.1**10–12 min
+2.  **47.7**12–14 min
+3.  **48.0**14–16 min
+4.  **49.5**16–18 min
+5.  **50.7**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -310,7 +310,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Novaria summons an Astral Sphere at the target location, dealing 75 (+25% Total Magic Power) Magic Damage every 0.33s and continuously slowing enemies (up to 2.5 times). After 2s, the Astral Sphere explodes, dealing 260 (+50% Total Magic Power) (+ 4% target's HP) Magic Damage and slowing enemies by 2.5 times.
+Novaria summons an Astral Sphere at the target location, dealing 75 (+25% Total Magic Power) Magic Damage every 0.33s and continuously slowing enemies (up to 2.5 times). After 2s, the Astral Sphere explodes, dealing 260 (+50% Total Magic Power) (+ 4% target's Max HP) Magic Damage and slowing enemies by 2.5 times.
 
 Skill 2
 
@@ -320,7 +320,7 @@ Cooldown **20 Mana Cost: 60 s**
 
 **First Cast:** Novaria summons an Astral Sphere at a distance and draws it toward her. She gains 80% Movement Speed (decays to 30%) and can pass through obstacles.
 
-**Use Again:** Upon catching the Astral Sphere, she can cast Star Shatter to launch it in the target direction within 5s. Upon hitting an enemy hero, it deals 260 (+95% Total Magic Power) (+ 5% target's HP) Magic Damage to them and nearby heroes. The damage will increase based on the Astral Sphere's travel distance (draw + launch), up to 2.2 times the original damage.
+**Use Again:** Upon catching the Astral Sphere, she can cast Star Shatter to launch it in the target direction within 5s. Upon hitting an enemy hero, it deals 260 (+95% Total Magic Power) (+ 5% target's Max HP) Magic Damage to them and nearby heroes. The damage will increase based on the Astral Sphere's travel distance (draw + launch), up to 2.2 times the original damage.
 
 Ultimate
 
@@ -380,10 +380,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.1%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/akai.webp)Akai+1.0%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Novaria skins
 
@@ -463,11 +463,11 @@ Over the last 30 days the toughest opponents are Diggie, Valir, Bane, Hanabi and
 
 How do you play Novaria?
 
-Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
+Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
 
 What is Novaria’s win rate right now?
 
-48.38% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 2 December 2026.
+48.37% at Mythical Glory over the last 7 days and 49.17% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Novaria play?
 
@@ -479,7 +479,7 @@ Tier C, #58 of 133 heroes and #16 among mages. In professional games over the la
 
 What is the best build for Novaria?
 
-A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Lightning Truncheon and Holy Crystal first win 53.72% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Lightning Truncheon and Holy Crystal first win 53.39% of matches.
 
 When was Novaria last changed?
 

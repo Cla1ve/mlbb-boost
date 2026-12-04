@@ -49,13 +49,13 @@ Parts cost 1,390, assembly adds 730 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/bruno.webp)Bruno61.5%](https://boostmlbb.ru/en/heroes/bruno.html#build)
--   [![](/images/heroes/clint.webp)Clint51.8%](https://boostmlbb.ru/en/heroes/clint.html#build)
--   [![](/images/heroes/brody.webp)Brody53.3%](https://boostmlbb.ru/en/heroes/brody.html#build)
--   [![](/images/heroes/melissa.webp)Melissa59.8%](https://boostmlbb.ru/en/heroes/melissa.html#build)
--   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix51.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/ixia.webp)Ixia56.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
+-   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
+-   [![](/images/heroes/clint.webp)Clint51.9%](https://boostmlbb.ru/en/heroes/clint.html#build)
+-   [![](/images/heroes/brody.webp)Brody53.4%](https://boostmlbb.ru/en/heroes/brody.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa59.4%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley56.9%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/ixia.webp)Ixia55.9%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 
 ## Story
 

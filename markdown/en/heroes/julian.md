@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.28% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.23% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.3%
+49.2%
 
 Pick rate
 
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Julian
 
--   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/sora.webp)Sora+1.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ### More fighters on this lane
 
@@ -215,13 +215,13 @@ In the laning phase, Julian can use his 2nd Skill to close in on the enemy, and 
 
 ### When strongest
 
-Even through the game, from 47.3% to 51.1%. Pick fights by your items rather than the clock.
+Even through the game, from 47.3% to 51.0%. Pick fights by your items rather than the clock.
 
-1.  **51.1**10–12 min
-2.  **48.7**12–14 min
+1.  **51.0**10–12 min
+2.  **48.6**12–14 min
 3.  **47.3**14–16 min
 4.  **48.5**16–18 min
-5.  **49.3**18–20 min
+5.  **49.2**18–20 min
 6.  **49.8**20+ min
 
 ### Level-up priority
@@ -290,10 +290,10 @@ Julian has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/sora.webp)Sora+1.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Julian skins
 
@@ -411,11 +411,11 @@ Over the last 30 days the toughest opponents are Faramis, Esmeralda, Alice, Phov
 
 How do you play Julian?
 
-Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 47.3% to 51.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
+Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 47.3% to 51.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
 
 What is Julian’s win rate right now?
 
-49.28% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 2 December 2026.
+49.23% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Julian play?
 
@@ -423,8 +423,8 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #100 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.3%) and wins 49.3%.
+Tier D, #100 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.3%) and wins 49.2%.
 
 What is the best build for Julian?
 
-A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.74% of matches.
+A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.62% of matches.

@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.53% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.54% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Phoveus[All counters](https://boostmlbb.ru/#draft)
@@ -256,7 +256,7 @@ Even through the game, from 45.7% to 50.7%. Pick fights by your items rather tha
 1.  **45.7**10–12 min
 2.  **49.2**12–14 min
 3.  **50.7**14–16 min
-4.  **49.5**16–18 min
+4.  **49.7**16–18 min
 5.  **48.9**18–20 min
 6.  **48.1**20+ min
 
@@ -274,7 +274,7 @@ Passive
 
 ### Demonic Force
 
-Phoveus's next Basic Attack charges at the enemy, knocking them back, dealing extra Magic Damage equal to 4% - 6% of the enemy's HP (scales with level), and gaining a 8% - 12% HP shield. Cooldown: 26s-14s (based on Infernal Pursuit's level).
+Phoveus's next Basic Attack charges at the enemy, knocking them back, dealing extra Magic Damage equal to 4% - 6% of the enemy's Max HP (scales with level), and gaining a 8% - 12% Max HP shield. Cooldown: 26s-14s (based on Infernal Pursuit's level).
 
 **Astaros' Gaze:** Whenever an enemy hero blinks, dashes, or is displaced within 8 units, reduces the cooldown of Demonic Force by 20% and other skills by 0.5s.
 
@@ -302,7 +302,7 @@ Ultimate
 
 **Passive:** Demonic Force, Astaros Eye, and Dark Wave apply Sinner's Mark to enemy heroes hit.
 
-**Active:** Phoveus leaps into the air and smashes down with his monolith at the enemy hero with Sinner's Mark, dealing 250 (+100% Total Physical Attack) (+ 5% target's HP) Physical Damage to enemies in the area and recovering 50 (+ 6% of his Max HP).
+**Active:** Phoveus leaps into the air and smashes down with his monolith at the enemy hero with Sinner's Mark, dealing 250 (+100% Total Physical Attack) (+ 5% target's Max HP) Physical Damage to enemies in the area and recovering 50 (+ 6% of his Lost HP).
 
 Infernal Pursuit can only be used when there are enemies with Sinner's Mark nearby. HP recovered is reduced by 80% when multiple enemies are hit.
 
@@ -357,15 +357,15 @@ Phoveus is strong in the early and mid game but struggles in the late game. We h
 
 ### Who Phoveus counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ### Best teammates for Phoveus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/lukas.webp)Lukas+1.5%](https://boostmlbb.ru/en/heroes/lukas.html)
--   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/lukas.webp)Lukas+1.6%](https://boostmlbb.ru/en/heroes/lukas.html)
+-   [![](/images/heroes/saber.webp)Saber+1.5%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/badang.webp)Badang+1.5%](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Phoveus skins
@@ -450,7 +450,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.53% at Mythical Glory over the last 7 days and 48.27% across all ranks over 30 days, as of 2 December 2026.
+48.54% at Mythical Glory over the last 7 days and 48.29% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -462,7 +462,7 @@ Tier B, #41 of 133 heroes and #13 among fighters. In professional games over the
 
 What is the best build for Phoveus?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Oracle and Queen's Wings first win 57.24% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Oracle and Queen's Wings first win 57.23% of matches.
 
 When was Phoveus last changed?
 

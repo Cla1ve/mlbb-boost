@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T00:40:17.883Z",
+  "checkedAt": "2026-12-04T03:18:18.390Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -283,7 +283,7 @@
     }
   ],
   "reviewStats": {
-    "count": 1348,
+    "count": 1350,
     "rating": 5,
     "satisfaction": 99
   },

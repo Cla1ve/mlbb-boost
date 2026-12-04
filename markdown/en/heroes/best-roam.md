@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB roamers
 
-34 heroes · Updated 2 December
+34 heroes · Updated 4 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Marcel and Kalea lead the roamers right now. Masha wins 58.9% of Mythical Glory games over 7 days and is banned in 64.7% of them. The list has 34 heroes, 7 of them in tier S or A.
+Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 64.4% of them. The list has 34 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-58.9%
+59.0%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-64.7%
+64.4%
 
 [
 
@@ -121,9 +121,9 @@ Flask of the Oasis
 
 Support
 
-![](/images/mlbb/spells/20050.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Revitalize
+Flicker
 
 [![](/images/heroes/art/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html)
 
@@ -135,7 +135,7 @@ S
 
 Win rate
 
-52.0%
+52.1%
 
 Pick rate
 
@@ -203,11 +203,11 @@ Pro
 
 S
 
-58.9%
+59.0%
 
 0.6%
 
-64.7%
+64.4%
 
 98.6%
 
@@ -231,7 +231,7 @@ S
 
 S
 
-52.0%
+52.1%
 
 0.9%
 
@@ -249,7 +249,7 @@ S
 
 1.6%
 
-36.9%
+36.8%
 
 66.3%
 
@@ -261,9 +261,9 @@ S
 
 49.1%
 
-1.0%
+0.9%
 
-7.4%
+7.3%
 
 77.8%
 
@@ -291,7 +291,7 @@ B
 
 1.3%
 
-10.6%
+10.7%
 
 26.7%
 
@@ -305,7 +305,7 @@ A
 
 0.8%
 
-33.9%
+33.8%
 
 25.9%
 
@@ -333,7 +333,7 @@ B
 
 0.6%
 
-33.9%
+34.1%
 
 9.3%
 
@@ -347,7 +347,7 @@ B
 
 0.8%
 
-8.3%
+8.2%
 
 14.7%
 
@@ -361,7 +361,7 @@ B
 
 1.0%
 
-1.9%
+2.0%
 
 16.1%
 
@@ -375,7 +375,7 @@ C
 
 0.8%
 
-29.0%
+28.7%
 
 0.7%
 
@@ -389,7 +389,7 @@ C
 
 1.9%
 
-11.3%
+11.4%
 
 3.1%
 
@@ -403,7 +403,7 @@ C
 
 1.5%
 
-5.5%
+5.6%
 
 4.8%
 
@@ -413,11 +413,11 @@ C
 
 C
 
-54.0%
+53.9%
 
 1.3%
 
-15.0%
+15.1%
 
 —
 
@@ -427,11 +427,11 @@ C
 
 C
 
-55.1%
+55.2%
 
 0.6%
 
-4.5%
+4.6%
 
 2.6%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-47.0%
+46.9%
 
 0.3%
 
@@ -469,11 +469,11 @@ D
 
 C
 
-48.6%
+48.7%
 
 0.4%
 
-4.7%
+4.8%
 
 1.5%
 
@@ -483,7 +483,7 @@ C
 
 D
 
-46.1%
+46.0%
 
 0.3%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-44.0%
+44.2%
 
 0.2%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-46.0%
+45.8%
 
 0.1%
 
@@ -665,7 +665,7 @@ D
 
 D
 
-40.6%
+40.8%
 
 0.7%
 
@@ -675,14 +675,14 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3206.webp)Dominance Ice15 of 34](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Dominance Ice16 of 34](https://boostmlbb.ru/en/items/dominance-ice.html)
 -   [![](/images/mlbb/items/2212.webp)Thunder Belt10 of 34](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/3109.webp)Fleeting Time9 of 34](https://boostmlbb.ru/en/items/fleeting-time.html)
 -   [![](/images/mlbb/items/3112.webp)Flask of the Oasis9 of 34](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [![](/images/mlbb/items/3203.webp)Antique Cuirass6 of 34](https://boostmlbb.ru/en/items/antique-cuirass.html)
--   [![](/images/mlbb/items/3212.webp)Chastise Pauldron6 of 34](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+-   [![](/images/mlbb/items/3203.webp)Antique Cuirass7 of 34](https://boostmlbb.ru/en/items/antique-cuirass.html)
+-   [![](/images/mlbb/items/3202.webp)Guardian Helmet5 of 34](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 15 and Revitalize on 9. Tank on 15, Support on 12.
+The three core items of every hero’s most common build. Spell: Flicker on 16 and Revitalize on 8. Tank on 15, Support on 12.
 
 ## Who to pick solo
 
@@ -693,7 +693,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/rafaela.webp)Rafaela54.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 4.  [![](/images/heroes/floryn.webp)Floryn54.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 5.  [![](/images/heroes/atlas.webp)Atlas53.4%](https://boostmlbb.ru/en/heroes/atlas.html)
-6.  [![](/images/heroes/hilda.webp)Hilda53.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+6.  [![](/images/heroes/hilda.webp)Hilda53.3%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Who beats roamers
 
@@ -701,10 +701,10 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/johnson.webp)Johnson7 of 34](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/saber.webp)Saber6 of 34](https://boostmlbb.ru/en/heroes/saber.html)
-3.  [![](/images/heroes/zilong.webp)Zilong6 of 34](https://boostmlbb.ru/en/heroes/zilong.html)
-4.  [![](/images/heroes/alice.webp)Alice5 of 34](https://boostmlbb.ru/en/heroes/alice.html)
-5.  [![](/images/heroes/helcurt.webp)Helcurt5 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
-6.  [![](/images/heroes/silvanna.webp)Silvanna5 of 34](https://boostmlbb.ru/en/heroes/silvanna.html)
+3.  [![](/images/heroes/alice.webp)Alice5 of 34](https://boostmlbb.ru/en/heroes/alice.html)
+4.  [![](/images/heroes/helcurt.webp)Helcurt5 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
+5.  [![](/images/heroes/silvanna.webp)Silvanna5 of 34](https://boostmlbb.ru/en/heroes/silvanna.html)
+6.  [![](/images/heroes/zilong.webp)Zilong5 of 34](https://boostmlbb.ru/en/heroes/zilong.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -714,7 +714,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best roamer in MLBB right now?
 
-Masha: tier S, 58.9% win rate, banned in 64.7% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 2 December 2026.
+Masha: tier S, 59.0% win rate, banned in 64.4% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 4 December 2026.
 
 Which of the roamers should a beginner pick?
 
@@ -722,12 +722,12 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which roamers get banned most?
 
-Marcel (69.3%), Masha (64.7%) and Belerick (57.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Marcel (69.3%), Masha (64.4%) and Belerick (57.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many roamers are there in Mobile Legends?
 
-34 of 133 heroes as of 2 December 2026. The list has every hero that plays roam, according to the game.
+34 of 133 heroes as of 4 December 2026. The list has every hero that plays roam, according to the game.
 
 Which items do roamers build most often?
 
-The most common builds most often include Dominance Ice (15 of 34), Thunder Belt (10 of 34) and Fleeting Time (9 of 34). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Dominance Ice (16 of 34), Thunder Belt (10 of 34) and Fleeting Time (9 of 34). Every hero’s full build is on its page, in the Build tab.

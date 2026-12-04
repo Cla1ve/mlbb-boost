@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 48.97% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 48.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.2%
+1.3%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -219,14 +219,14 @@ Use his skills and Enhanced Basic Attacks for very high jungling efficiency.
 
 ### When strongest
 
-Even through the game, from 49.5% to 51.1%. Pick fights by your items rather than the clock.
+Even through the game, from 48.8% to 50.6%. Pick fights by your items rather than the clock.
 
-1.  **51.1**10–12 min
-2.  **50.0**12–14 min
-3.  **49.5**14–16 min
-4.  **49.9**16–18 min
-5.  **50.3**18–20 min
-6.  **50.8**20+ min
+1.  **49.7**10–12 min
+2.  **49.0**12–14 min
+3.  **48.8**14–16 min
+4.  **49.3**16–18 min
+5.  **49.8**18–20 min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -242,7 +242,7 @@ Passive
 
 ### Invisible Armor
 
-Each time Aamon hits an enemy with a skill, he enters Camouflage, becoming untargetable, recovering HP equal to 25 (+15% Total Magic Power) (+ 3% of his Max HP) every 0.5s, and gaining 80% Movement Speed that rapidly decays over 3s.
+Each time Aamon hits an enemy with a skill, he enters Camouflage, becoming untargetable, recovering HP equal to 25 (+15% Total Magic Power) (+ 3% of his Lost HP) every 0.5s, and gaining 80% Movement Speed that rapidly decays over 3s.
 
 Upon leaving the Camouflage state, Aamon immediately resets his Basic Attack's cooldown and enhances his Basic Attacks for 3s. Each enhanced Basic Attack deals 70 (+100% Total Physical Attack) (+115% Total Magic Power) Magic Damage. The first attack after manually leaving Camouflage instead deals 84 (+120% Total Physical Attack) (+138% Total Magic Power) damage and reduces all skill cooldowns by 1s.
 
@@ -306,10 +306,10 @@ Fixed some issues and reduced his damage against high-HP targets.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gloo.webp)Gloo+1.3%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/grock.webp)Grock+1.2%](https://boostmlbb.ru/en/heroes/grock.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.2%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/akai.webp)Akai+1.1%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.0%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## Aamon skins
 
@@ -361,11 +361,11 @@ Over the last 30 days the toughest opponents are Cici, Marcel, Claude, Bruno and
 
 How do you play Aamon?
 
-Level "Soul Shards" first and take the ultimate whenever it is available. Even through the game, from 49.5% to 51.1%. Pick fights by your items rather than the clock. Teamfight combo: Use 2nd Skill to Camouflage and flank the enemy. Deal damage with his 1st Skill and Basic Attacks, and Ultimate to take out backline heroes.
+Level "Soul Shards" first and take the ultimate whenever it is available. Even through the game, from 48.8% to 50.6%. Pick fights by your items rather than the clock. Teamfight combo: Use 2nd Skill to Camouflage and flank the enemy. Deal damage with his 1st Skill and Basic Attacks, and Ultimate to take out backline heroes.
 
 What is Aamon’s win rate right now?
 
-48.97% at Mythical Glory over the last 7 days and 49.81% across all ranks over 30 days, as of 2 December 2026.
+48.96% at Mythical Glory over the last 7 days and 49.77% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Aamon play?
 
@@ -373,11 +373,11 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #89 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 1.2%) and wins 49.0%.
+Tier D, #89 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 1.3%) and wins 49.0%.
 
 What is the best build for Aamon?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.86% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.73% of matches.
 
 When was Aamon last changed?
 

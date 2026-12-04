@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.14% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -216,14 +216,14 @@ In the laning phase, Tigreal can use his 2nd Skill to charge the enemy target an
 
 ### When strongest
 
-Stronger late: 47.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **43.0**10–12 min
-2.  **44.1**12–14 min
-3.  **45.4**14–16 min
-4.  **46.3**16–18 min
-5.  **47.0**18–20 min
-6.  **47.9**20+ min
+2.  **44.2**12–14 min
+3.  **45.5**14–16 min
+4.  **46.4**16–18 min
+5.  **47.1**18–20 min
+6.  **48.0**20+ min
 
 ### Level-up priority
 
@@ -320,10 +320,10 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+5.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+2.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/aldous.webp)Aldous+2.1%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Tigreal skins
 
@@ -367,11 +367,11 @@ Over the last 30 days the toughest opponents are Estes, Zilong, Lesley, Franco a
 
 How do you play Tigreal?
 
-Level "Attack Wave" first and take the ultimate whenever it is available. Stronger late: 47.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Tigreal should cast his 2nd Skill to charge in and then pull the enemy team towards him with his Ultimate. At the end of his CC, cast his 2nd Skill again to extend it, then use his 1st Skill to deal damage.
+Level "Attack Wave" first and take the ultimate whenever it is available. Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Tigreal should cast his 2nd Skill to charge in and then pull the enemy team towards him with his Ultimate. At the end of his CC, cast his 2nd Skill again to extend it, then use his 1st Skill to deal damage.
 
 What is Tigreal’s win rate right now?
 
-45.14% at Mythical Glory over the last 7 days and 45.41% across all ranks over 30 days, as of 2 December 2026.
+45.13% at Mythical Glory over the last 7 days and 45.43% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -379,11 +379,11 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #98 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.4% of matches (banned in 5.4%) and wins 45.1%.
+Tier D, #98 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.5% of matches (banned in 5.4%) and wins 45.1%.
 
 What is the best build for Tigreal?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.41% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.45% of matches.
 
 When was Tigreal last changed?
 

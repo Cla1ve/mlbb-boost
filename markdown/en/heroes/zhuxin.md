@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -237,13 +237,13 @@ In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow 
 
 ### When strongest
 
-Even through the game, from 46.7% to 49.6%. Pick fights by your items rather than the clock.
+Even through the game, from 47.6% to 49.9%. Pick fights by your items rather than the clock.
 
-1.  **46.7**10–12 min
-2.  **49.2**12–14 min
-3.  **49.6**14–16 min
-4.  **49.3**16–18 min
-5.  **48.0**18–20 min
+1.  **47.6**10–12 min
+2.  **49.7**12–14 min
+3.  **49.9**14–16 min
+4.  **49.6**16–18 min
+5.  **48.1**18–20 min
 6.  **47.8**20+ min
 
 ### Level-up priority
@@ -280,7 +280,7 @@ Cooldown **0.5 s**
 
 **Hold:** Hold the skill button to move the Spirit Lantern. It deals 35 (+30% Total Magic Power) Magic Damage to all enemies in range every 0.33s (Magic Bonus increases to 60% against minions) and applies Soul Snare to enemy heroes hit. When an enemy hero reaches 10 stacks of Soul Snare, the Crimson Butterflies capture them, pulling them airborne for 1s.
 
-**Release:** Throw all captured enemies to the target location, dealing 200 (+150% Total Magic Power) (+ 10% captured target's HP) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
+**Release:** Throw all captured enemies to the target location, dealing 200 (+150% Total Magic Power) (+ 10% captured target's Max HP) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
 
 After a target is captured, Soul Snare cannot stack on them again for 4s. During this time, this skill deals 15% extra damage to that target.
 
@@ -357,20 +357,20 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who counters Zhuxin
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Who Zhuxin counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Zhuxin
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/yve.webp)Yve+11.6%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/valentina.webp)Valentina+11.0%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/kagura.webp)Kagura+10.7%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/odette.webp)Odette+9.7%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/valentina.webp)Valentina+11.8%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve+11.5%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/kagura.webp)Kagura+11.3%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/odette.webp)Odette+9.5%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Zhuxin skins
 
@@ -448,15 +448,15 @@ Her existence was undoubtedly worthy of such a wish.
 
 Who counters Zhuxin in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Hylos and Leomord.
+Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Leomord and Hylos.
 
 How do you play Zhuxin?
 
-Level "Lantern Flare" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 49.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
+Level "Lantern Flare" first and take the ultimate whenever it is available. Even through the game, from 47.6% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
 
 What is Zhuxin’s win rate right now?
 
-49.69% at Mythical Glory over the last 7 days and 49.25% across all ranks over 30 days, as of 2 December 2026.
+49.69% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -464,11 +464,11 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.5%) and wins 49.7%.
+Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.5%) and wins 49.7%.
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.68% of matches.
+A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.53% of matches.
 
 When was Zhuxin last changed?
 

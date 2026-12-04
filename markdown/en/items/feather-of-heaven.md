@@ -51,13 +51,12 @@ Parts cost 1,450, assembly adds 580 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kimmy.webp)Kimmy53.7%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/harith.webp)Harith55.3%](https://boostmlbb.ru/en/heroes/harith.html#build)
--   [![](/images/heroes/aamon.webp)Aamon56.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Julian52.7%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/kimmy.webp)Kimmy53.8%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
+-   [![](/images/heroes/harith.webp)Harith55.2%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/silvanna.webp)Silvanna56.8%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.6%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/natan.webp)Natan54.0%](https://boostmlbb.ru/en/heroes/natan.html#build)
--   [![](/images/heroes/edith.webp)Edith60.5%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/edith.webp)Edith60.2%](https://boostmlbb.ru/en/heroes/edith.html#build)
 
 ## Patch changes
 
@@ -97,4 +96,4 @@ What does Feather of Heaven give?
 
 Which heroes build Feather of Heaven?
 
-It is in the popular ranked builds of 7 heroes, among them Kimmy, Harith, Aamon, Silvanna, Julian and Natan.
+It is in the popular ranked builds of 6 heroes, among them Kimmy, Harith, Silvanna, Julian, Natan and Edith.

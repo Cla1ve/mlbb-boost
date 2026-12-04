@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.06% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.08% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -253,14 +253,14 @@ In the laning phase, use Lapu-Lapu's 1st Skill to poke enemies. When Bravery Ble
 
 ### When strongest
 
-Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.3**10–12 min
-2.  **49.6**12–14 min
-3.  **47.6**14–16 min
-4.  **46.1**16–18 min
-5.  **45.4**18–20 min
-6.  **45.9**20+ min
+1.  **52.1**10–12 min
+2.  **49.4**12–14 min
+3.  **47.5**14–16 min
+4.  **46.0**16–18 min
+5.  **45.3**18–20 min
+6.  **45.8**20+ min
 
 ### Level-up priority
 
@@ -349,10 +349,10 @@ New: Damage Dealt -6%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Bane+1.5%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Lapu-Lapu skins
 
@@ -412,11 +412,11 @@ Over the last 30 days the toughest opponents are Silvanna, Hanabi, Popol and Kup
 
 How do you play Lapu-Lapu?
 
-Level "Justice Blades" first and take the ultimate whenever it is available. Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lapu-Lapu's 1st Skill to wear down the enemies' HP, then follow up with his 2nd Skill to get close and use his Ultimate to initiate. While in Great Sword stance, use his Ultimate again for high burst damage, then use his 2nd Skill to gain Damage Reduction, and finally CC the enemy with his 1st Skill.
+Level "Justice Blades" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lapu-Lapu's 1st Skill to wear down the enemies' HP, then follow up with his 2nd Skill to get close and use his Ultimate to initiate. While in Great Sword stance, use his Ultimate again for high burst damage, then use his 2nd Skill to gain Damage Reduction, and finally CC the enemy with his 1st Skill.
 
 What is Lapu-Lapu’s win rate right now?
 
-47.06% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 2 December 2026.
+47.08% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -428,7 +428,7 @@ Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.75% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.62% of matches.
 
 When was Lapu-Lapu last changed?
 

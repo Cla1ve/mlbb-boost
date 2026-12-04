@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.57% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.53% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.6%
+53.5%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-15.4%
+15.7%
 
 Mythical Glory, 7 days
 
--   [**#54**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -299,12 +299,12 @@ Saber can use his 1st Skill to poke and weaken the enemy, follow with his 2nd Sk
 
 ### When strongest
 
-Stronger early: 59.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 60.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **59.6**10–12 min
-2.  **55.7**12–14 min
-3.  **53.3**14–16 min
-4.  **52.1**16–18 min
+1.  **60.1**10–12 min
+2.  **55.9**12–14 min
+3.  **53.5**14–16 min
+4.  **52.2**16–18 min
 5.  **51.4**18–20 min
 6.  **50.9**20+ min
 
@@ -404,10 +404,10 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.0%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Marcel+4.3%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.6%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.2%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/estes.webp)Estes+3.7%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+3.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+3.1%](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Saber skins
 
@@ -467,11 +467,11 @@ Over the last 30 days the toughest opponents are Ling, Nolan, Natalia, Lunox and
 
 How do you play Saber?
 
-Level "Orbiting Swords" first and take the ultimate whenever it is available. Stronger early: 59.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Saber can use his 1st Skill to poke and weaken the enemy, follow with his 2nd Skill to close in, then use his Ultimate to finish them off.
+Level "Orbiting Swords" first and take the ultimate whenever it is available. Stronger early: 60.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Saber can use his 1st Skill to poke and weaken the enemy, follow with his 2nd Skill to close in, then use his Ultimate to finish them off.
 
 What is Saber’s win rate right now?
 
-53.57% at Mythical Glory over the last 7 days and 51.39% across all ranks over 30 days, as of 2 December 2026.
+53.53% at Mythical Glory over the last 7 days and 51.40% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Saber play?
 
@@ -479,11 +479,11 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #54 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 15.4%) and wins 53.6%.
+Tier C, #53 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 24.7% of matches (banned in 15.7%) and wins 53.5%.
 
 What is the best build for Saber?
 
-A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.66% of matches.
+A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.60% of matches.
 
 When was Saber last changed?
 

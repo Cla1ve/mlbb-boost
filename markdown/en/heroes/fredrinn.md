@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fredrinn[All counters](https://boostmlbb.ru/#draft)
@@ -256,14 +256,14 @@ In the laning phase, Fredrinn can dash to the enemy hero with his 2nd Skill, and
 
 ### When strongest
 
-Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 53.1% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
-2.  **52.0**12–14 min
-3.  **54.4**14–16 min
-4.  **52.8**16–18 min
-5.  **52.9**18–20 min
-6.  **51.5**20+ min
+1.  **47.8**10–12 min
+2.  **52.3**12–14 min
+3.  **54.8**14–16 min
+4.  **53.0**16–18 min
+5.  **53.1**18–20 min
+6.  **51.6**20+ min
 
 ### Level-up priority
 
@@ -281,7 +281,7 @@ Passive
 
 Fredrinn gains 1 Combo Point that lasts 5s each time his skill hits a non-minion enemy, up to 4 Combo Points. His Ultimates cost different numbers of Combo Points.
 
-Fredrinn stores 100% of the damage he receives as Crystal Energy, which decays after 5s at a rate of 10% HP per second.
+Fredrinn stores 100% of the damage he receives as Crystal Energy, which decays after 5s at a rate of 10% Max HP per second.
 
 Fredrinn can convert the stored Crystal Energy into HP by 20% of his damage dealt (10% for damage dealt to minions). Gaining a Combo Point resets the decaying timer.
 
@@ -349,9 +349,9 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.0%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.9%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Granger+3.3%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.6%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/joy.webp)Joy+3.2%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/granger.webp)Granger+3.1%](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/angela.webp)Angela+3.0%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Fredrinn skins
@@ -472,11 +472,11 @@ Over the last 30 days the toughest opponents are Gloo, Alucard, Lunox, Joy and E
 
 How do you play Fredrinn?
 
-Level "Piercing Strike" first and take the ultimate whenever it is available. Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
+Level "Piercing Strike" first and take the ultimate whenever it is available. Stronger late: 53.1% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
 
 What is Fredrinn’s win rate right now?
 
-52.47% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 2 December 2026.
+52.47% at Mythical Glory over the last 7 days and 51.46% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -484,11 +484,11 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 1.3%) and wins 52.5%.
+Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 1.3%) and wins 52.5%.
 
 What is the best build for Fredrinn?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Queen's Wings, Chastise Pauldron and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 61.16% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Queen's Wings, Chastise Pauldron and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 60.89% of matches.
 
 When was Fredrinn last changed?
 

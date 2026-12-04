@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,17% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -268,14 +268,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,0**10–12 мин
-2.  **47,5**12–14 мин
-3.  **48,3**14–16 мин
+1.  **46,3**10–12 мин
+2.  **47,7**12–14 мин
+3.  **48,0**14–16 мин
 4.  **48,0**16–18 мин
 5.  **48,0**18–20 мин
-6.  **49,5**20+ мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -301,7 +301,7 @@ D
 
 Перезарядка **5.5 Mana Cost: 40 с**
 
-Чип таранит землю своим летающим транспортом, нанося магический урон, равный 100 плюс 4% от ОЗ цели, и накладывает "Метку Чипа" на пораженных врагов. Чип получает 300 (+60% общей магической силы) ед. щита при попадании по вражескому герою, который увеличивается на 40% за каждого дополнительного пораженного вражеского героя. Следующая базовая атака Чипа становится дальней и поражает всех ближайших врагов с "Меткой Чипа", взрывая метку для нанесения 150 (+30% общей магической силы) единиц магического урона и оглушая каждую цель на 0.6 сек.
+Чип таранит землю своим летающим транспортом, нанося магический урон, равный 100 плюс 4% от Макс. ОЗ цели, и накладывает "Метку Чипа" на пораженных врагов. Чип получает 300 (+60% общей магической силы) ед. щита при попадании по вражескому герою, который увеличивается на 40% за каждого дополнительного пораженного вражеского героя. Следующая базовая атака Чипа становится дальней и поражает всех ближайших врагов с "Меткой Чипа", взрывая метку для нанесения 150 (+30% общей магической силы) единиц магического урона и оглушая каждую цель на 0.6 сек.
 
 2-й навык
 
@@ -348,20 +348,20 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Чип выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+7,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/arlott.webp)Арлотт+4,8%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+4,8%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/lunox.webp)Люнокс+4,5%](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/floryn.webp)Флорин+9,7%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+5,8%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Одетта+4,7%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+4,5%](https://boostmlbb.ru/heroes/arlott.html)
 
 ## Скины Чипа
 
@@ -425,15 +425,15 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Селена, Валентина и Матильда.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Валентина, Матильда и Селена.
 
 Как играть за Чипа?
 
-В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
+В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
 
 Какой процент побед у Чипа сейчас?
 
-48,17% в Мифической славе за последние 7 дней и 47,68% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+48,23% в Мифической славе за последние 7 дней и 47,70% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -445,7 +445,7 @@ D
 
 Какая сборка на Чипа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,59% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,36% матчей.
 
 Когда последний раз меняли Чипа?
 

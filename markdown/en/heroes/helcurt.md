@@ -78,8 +78,8 @@ Mythical Glory, 7 days
 ### Best teammates for Helcurt
 
 -   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
@@ -221,14 +221,14 @@ In the laning phase, blink to the target using Helcurt's 1st Skill, then stack u
 
 ### When strongest
 
-Stronger late: 50.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.4**10–12 min
-2.  **47.8**12–14 min
+1.  **45.8**10–12 min
+2.  **48.0**12–14 min
 3.  **49.0**14–16 min
-4.  **50.7**16–18 min
+4.  **50.8**16–18 min
 5.  **50.8**18–20 min
-6.  **50.8**20+ min
+6.  **50.7**20+ min
 
 ### Level-up priority
 
@@ -303,8 +303,8 @@ Helcurt has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Helcurt skins
@@ -385,11 +385,11 @@ Over the last 30 days the toughest opponents are X.Borg, Valir, Xavier, Gord and
 
 How do you play Helcurt?
 
-Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
+Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
 
 What is Helcurt’s win rate right now?
 
-46.80% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 2 December 2026.
+46.80% at Mythical Glory over the last 7 days and 47.82% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,8 +397,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 2.5%) and wins 46.8%.
+Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 2.5%) and wins 46.8%.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Demon Hunter Sword first win 51.95% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.88% of matches.

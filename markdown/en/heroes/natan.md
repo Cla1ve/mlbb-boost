@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.24% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -218,13 +218,13 @@ In the laning phase, use Natan's 1st Skill and Basic Attacks to chip away at the
 
 ### When strongest
 
-Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.3**10–12 min
-2.  **52.7**12–14 min
-3.  **48.8**14–16 min
-4.  **47.4**16–18 min
-5.  **47.0**18–20 min
+1.  **60.2**10–12 min
+2.  **52.6**12–14 min
+3.  **48.5**14–16 min
+4.  **47.2**16–18 min
+5.  **46.9**18–20 min
 6.  **48.6**20+ min
 
 ### Level-up priority
@@ -326,10 +326,10 @@ Decreased the hero's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+4.5%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.6%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+4.6%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.2%](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.9%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/faramis.webp)Faramis+1.7%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/saber.webp)Saber+1.5%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Natan skins
 
@@ -413,11 +413,11 @@ Over the last 30 days the toughest opponents are Sun, Gloo, Zhask, Esmeralda and
 
 How do you play Natan?
 
-Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
+Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
 
 What is Natan’s win rate right now?
 
-51.24% at Mythical Glory over the last 7 days and 51.36% across all ranks over 30 days, as of 2 December 2026.
+51.22% at Mythical Glory over the last 7 days and 51.35% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Natan play?
 
@@ -425,11 +425,11 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #103 of 133 heroes and #19 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 51.2%.
+Tier D, #103 of 133 heroes and #19 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.2%.
 
 What is the best build for Natan?
 
-A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.05% of matches.
+A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.03% of matches.
 
 When was Natan last changed?
 

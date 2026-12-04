@@ -1,6 +1,6 @@
 ---
 title: "Grock MLBB guide: build, combos and counters | MLBB Boost"
-description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 46.06% win rate, tier D."
+description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 46.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/grock.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.1%
+46.0%
 
 Pick rate
 
@@ -65,15 +65,15 @@ Mythical Glory, 7 days
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **45.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Grock[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -211,9 +211,9 @@ In small skirmishes,use Grock's 2nd Skill to knock the enemy toward him,then use
 
 Stronger late: 49.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.9**10–12 min
-2.  **45.6**12–14 min
-3.  **47.0**14–16 min
+1.  **44.3**10–12 min
+2.  **45.8**12–14 min
+3.  **47.1**14–16 min
 4.  **47.9**16–18 min
 5.  **48.7**18–20 min
 6.  **49.3**20+ min
@@ -232,7 +232,7 @@ Passive
 
 ### Bastion of Stone
 
-Grock gains a shield equal to 14% HP and empowers the next Basic Attack to deal 4 (+2% Total Physical Defense)% target's HP Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
+Grock gains a shield equal to 14% Max HP and empowers the next Basic Attack to deal 4 (+2% Total Physical Defense)% target's Max HP Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
 
 Grock's skills cannot be interrupted, and he gains 30 (+6 × hero level)% extra Physical Defense while the shield is active.
 
@@ -242,7 +242,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Grock strikes forward with massive force, dealing 240 (+100% Extra Physical Attack) Physical Damage. Enemies with obstacles behind them are knocked back into the obstacle, knocked airborne, and take 4 (+2% Total Physical Defense)% HP extra Physical Damage (capped at 300 (+20 × hero level) against non-hero units). If there are no obstacles behind, enemies are only knocked back slightly.
+Grock strikes forward with massive force, dealing 240 (+100% Extra Physical Attack) Physical Damage. Enemies with obstacles behind them are knocked back into the obstacle, knocked airborne, and take 4 (+2% Total Physical Defense)% Max HP extra Physical Damage (capped at 300 (+20 × hero level) against non-hero units). If there are no obstacles behind, enemies are only knocked back slightly.
 
 Skill 2
 
@@ -292,7 +292,7 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 ### Who counters Grock
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Grock counters
 
@@ -303,8 +303,8 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Grock skins
@@ -349,7 +349,7 @@ Even though Grock did not fully understand, it did not forget its teacher's sayi
 
 Who counters Grock in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Lolita, Yin, Odette and Layla.
+Over the last 30 days the toughest opponents are Johnson, Lolita, Yin, Layla and Odette.
 
 How do you play Grock?
 
@@ -357,7 +357,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-46.06% at Mythical Glory over the last 7 days and 46.67% across all ranks over 30 days, as of 2 December 2026.
+46.05% at Mythical Glory over the last 7 days and 46.68% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Grock play?
 
@@ -365,11 +365,11 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier D, #81 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.5%) and wins 46.1%.
+Tier D, #81 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.5%) and wins 46.0%.
 
 What is the best build for Grock?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Radiant Armor, Guardian Helmet and Chastise Pauldron, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.02% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Radiant Armor, Guardian Helmet and Chastise Pauldron, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 53.24% of matches.
 
 When was Grock last changed?
 

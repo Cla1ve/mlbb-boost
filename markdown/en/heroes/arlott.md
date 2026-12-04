@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 48.02% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 48.03% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -304,12 +304,12 @@ In the laning phase, after Arlott's Passive marks an enemy hero, use his 2nd Ski
 
 Stronger early: 49.3% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **48.8**10–12 min
+1.  **48.9**10–12 min
 2.  **49.3**12–14 min
 3.  **48.8**14–16 min
 4.  **48.0**16–18 min
-5.  **47.0**18–20 min
-6.  **46.9**20+ min
+5.  **47.1**18–20 min
+6.  **46.8**20+ min
 
 ### Level-up priority
 
@@ -396,10 +396,10 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Bane+2.3%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/chip.webp)Chip+4.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Bane+2.4%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/aulus.webp)Aulus+2.3%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Alice+1.9%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+1.8%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Arlott skins
 
@@ -501,7 +501,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-48.02% at Mythical Glory over the last 7 days and 47.49% across all ranks over 30 days, as of 2 December 2026.
+48.03% at Mythical Glory over the last 7 days and 47.50% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Arlott play?
 
@@ -513,7 +513,7 @@ Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the
 
 What is the best build for Arlott?
 
-A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 56.08% of matches.
+A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 56.13% of matches.
 
 When was Arlott last changed?
 

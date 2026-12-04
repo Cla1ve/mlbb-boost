@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.30% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.31% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
@@ -219,13 +219,13 @@ In the laning phase, Irithel should maintain distance from the enemy and use her
 
 ### When strongest
 
-Stronger early: 54.6% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.7% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.5**10–12 min
-2.  **54.6**12–14 min
+1.  **54.3**10–12 min
+2.  **54.7**12–14 min
 3.  **54.5**14–16 min
-4.  **53.5**16–18 min
-5.  **52.4**18–20 min
+4.  **53.7**16–18 min
+5.  **52.5**18–20 min
 6.  **50.9**20+ min
 
 ### Level-up priority
@@ -313,10 +313,10 @@ Decreased Irithel's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.4%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/angela.webp)Angela+1.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/roger.webp)Roger+1.2%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+0.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## Irithel skins
 
@@ -400,11 +400,11 @@ Over the last 30 days the toughest opponents are Wanwan, Yin, Beatrix, Benedetta
 
 How do you play Irithel?
 
-Level "Strafe" first and take the ultimate whenever it is available. Stronger early: 54.6% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Irithel's Ultimate at the start to enhance her Basic Attacks, then use her 1st Skill to reduce the enemies' Defense and use her Basic Attacks to hit multiple enemies. Use her 2nd Skill to slow enemies and prevent them from getting close.
+Level "Strafe" first and take the ultimate whenever it is available. Stronger early: 54.7% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Irithel's Ultimate at the start to enhance her Basic Attacks, then use her 1st Skill to reduce the enemies' Defense and use her Basic Attacks to hit multiple enemies. Use her 2nd Skill to slow enemies and prevent them from getting close.
 
 What is Irithel’s win rate right now?
 
-53.30% at Mythical Glory over the last 7 days and 52.91% across all ranks over 30 days, as of 2 December 2026.
+53.31% at Mythical Glory over the last 7 days and 52.94% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Irithel play?
 
@@ -416,7 +416,7 @@ Tier D, #99 of 133 heroes and #18 among marksmen. In professional games over the
 
 What is the best build for Irithel?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Windtalker, Malefic Gun and Great Dragon Spear, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Sprint. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 58.79% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Windtalker, Malefic Gun and Great Dragon Spear, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Sprint. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 58.72% of matches.
 
 When was Irithel last changed?
 

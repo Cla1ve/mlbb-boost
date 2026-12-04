@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.21% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.23% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
+2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
 
@@ -216,13 +216,13 @@ In the laning phase, use Johnson's 1st Skill to stun enemies, then move in and h
 
 ### When strongest
 
-Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.8**10–12 min
-2.  **49.0**12–14 min
-3.  **51.4**14–16 min
-4.  **51.7**16–18 min
-5.  **51.4**18–20 min
+1.  **46.2**10–12 min
+2.  **49.3**12–14 min
+3.  **51.6**14–16 min
+4.  **52.0**16–18 min
+5.  **51.5**18–20 min
 6.  **50.5**20+ min
 
 ### Level-up priority
@@ -301,16 +301,16 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Best teammates for Johnson
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.8%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.7%](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ## Johnson skins
 
@@ -388,11 +388,11 @@ Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina
 
 How do you play Johnson?
 
-Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
+Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
 
 What is Johnson’s win rate right now?
 
-48.21% at Mythical Glory over the last 7 days and 49.68% across all ranks over 30 days, as of 2 December 2026.
+48.23% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Johnson play?
 
@@ -400,11 +400,11 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #101 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 0.8%) and wins 48.2%.
+Tier D, #101 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.8%) and wins 48.2%.
 
 What is the best build for Johnson?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.00% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.81% of matches.
 
 When was Johnson last changed?
 

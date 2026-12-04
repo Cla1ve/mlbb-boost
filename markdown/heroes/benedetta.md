@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,65% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,62% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,9**10–12 мин
-2.  **53,6**12–14 мин
-3.  **51,1**14–16 мин
-4.  **50,6**16–18 мин
-5.  **50,7**18–20 мин
-6.  **51,4**20+ мин
+1.  **57,2**10–12 мин
+2.  **53,8**12–14 мин
+3.  **51,3**14–16 мин
+4.  **50,7**16–18 мин
+5.  **50,8**18–20 мин
+6.  **51,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,16 +309,16 @@ D
 
 ### Кого контрит Бенедетта
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Бенедетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,1%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+2,0%](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/sun.webp)Сан+2,0%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+1,8%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,2%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+1,9%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,6%](https://boostmlbb.ru/heroes/julian.html)
 
 ## Скины Бенедетты
 
@@ -378,11 +378,11 @@ D
 
 Как играть за Бенедетту?
 
-В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
+В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
 
 Какой процент побед у Бенедетты сейчас?
 
-51,65% в Мифической славе за последние 7 дней и 52,05% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+51,62% в Мифической славе за последние 7 дней и 52,04% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -390,11 +390,11 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 92-е место из 133 героев и 31-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,3%) и выигрывает 51,6%.
+Тир D, 92-е место из 133 героев и 31-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,3%) и выигрывает 51,6%.
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,01% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 53,91% матчей.
 
 Когда последний раз меняли Бенедетту?
 

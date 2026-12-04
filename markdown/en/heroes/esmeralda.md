@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.80% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.78% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **47.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Esmeralda[All counters](https://boostmlbb.ru/#draft)
@@ -283,14 +283,14 @@ In the laning phase, use Esmeralda's 1st Skill to approach the enemy and hit the
 
 ### When strongest
 
-Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 49.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.8**10–12 min
-2.  **48.4**12–14 min
-3.  **47.7**14–16 min
+1.  **49.9**10–12 min
+2.  **48.5**12–14 min
+3.  **47.9**14–16 min
 4.  **46.9**16–18 min
-5.  **46.4**18–20 min
-6.  **47.0**20+ min
+5.  **46.5**18–20 min
+6.  **46.9**20+ min
 
 ### Level-up priority
 
@@ -316,7 +316,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 40 s**
 
-Esmeralda gains a 500 (+150% Total Magic Power) shield and 40% Movement Speed that rapidly decays over 4s. Meanwhile, she gradually transforms the shields of nearby enemies into her own shield, capped at 50% of her HP.
+Esmeralda gains a 500 (+150% Total Magic Power) shield and 40% Movement Speed that rapidly decays over 4s. Meanwhile, she gradually transforms the shields of nearby enemies into her own shield, capped at 50% of her Max HP.
 
 Skill 2
 
@@ -427,11 +427,11 @@ Over the last 30 days the toughest opponents are Lolita, Mathilda, Marcel, Jawhe
 
 How do you play Esmeralda?
 
-Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
+Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 49.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
 
 What is Esmeralda’s win rate right now?
 
-46.80% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 2 December 2026.
+46.78% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -443,7 +443,7 @@ Tier S, #10 of 133 heroes and #4 among tanks. In professional games over the las
 
 What is the best build for Esmeralda?
 
-A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.35% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.26% of matches.
 
 When was Esmeralda last changed?
 

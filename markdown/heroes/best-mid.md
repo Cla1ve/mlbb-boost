@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-30 героев · Обновлено 2 декабря
+30 героев · Обновлено 4 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-50,2%
+50,3%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-32,4%
+32,3%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-50,2%
+50,3%
 
 1,6%
 
-32,4%
+32,3%
 
 35,6%
 
@@ -263,7 +263,7 @@ A
 
 1,8%
 
-3,3%
+3,4%
 
 30,0%
 
@@ -273,7 +273,7 @@ A
 
 A
 
-47,7%
+47,8%
 
 0,5%
 
@@ -291,7 +291,7 @@ B
 
 1,4%
 
-4,8%
+5,0%
 
 27,6%
 
@@ -319,7 +319,7 @@ B
 
 0,6%
 
-33,9%
+34,1%
 
 9,3%
 
@@ -333,7 +333,7 @@ B
 
 0,8%
 
-8,3%
+8,2%
 
 14,7%
 
@@ -343,7 +343,7 @@ B
 
 C
 
-51,9%
+52,0%
 
 0,9%
 
@@ -413,7 +413,7 @@ C
 
 D
 
-48,9%
+49,0%
 
 1,2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-46,8%
+46,9%
 
 0,2%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-51,8%
+51,9%
 
 0,5%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-48,4%
+48,3%
 
 0,5%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-51,7%
+51,6%
 
 0,3%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-46,4%
+46,3%
 
 0,1%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45,4%
+45,3%
 
 0,9%
 
@@ -626,7 +626,7 @@ D
 -   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 30](https://boostmlbb.ru/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/2112.webp)Фонарь желанийу 7 из 30](https://boostmlbb.ru/items/wishing-lantern.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 21 и «Огненный выстрел» у 3. Эмблема мага у 18, эмблема убийцы у 7.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 20 и «Огненный выстрел» у 4. Эмблема мага у 19, эмблема убийцы у 6.
 
 ## Кого брать в соло
 
@@ -637,7 +637,7 @@ D
 3.  [![](/images/heroes/zhask.webp)Заск53,4%](https://boostmlbb.ru/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Горд52,7%](https://boostmlbb.ru/heroes/gord.html)
 5.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
-6.  [![](/images/heroes/zetian.webp)Цзэтянь52,1%](https://boostmlbb.ru/heroes/zetian.html)
+6.  [![](/images/heroes/zetian.webp)Цзэтянь52,0%](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Кто обыгрывает мидеров
 
@@ -658,7 +658,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,7% побед, бан в 0,5% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 2 декабря 2026 года.
+Чжусинь: тир A, 49,7% побед, бан в 0,5% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 4 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -666,11 +666,11 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (33,9%), Эйдора (32,4%) и Рафаэль (8,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (34,1%), Эйдора (32,3%) и Рафаэль (8,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-30 из 133 героев на 2 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+30 из 133 героев на 4 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 

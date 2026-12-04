@@ -1,6 +1,6 @@
 ---
 title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.29% win rate, tier D."
+description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.30% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -296,14 +296,14 @@ In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his en
 
 ### When strongest
 
-Even through the game, from 47.7% to 49.3%. Pick fights by your items rather than the clock.
+Even through the game, from 48.0% to 49.9%. Pick fights by your items rather than the clock.
 
-1.  **47.7**10–12 min
-2.  **49.0**12–14 min
-3.  **49.3**14–16 min
-4.  **49.2**16–18 min
-5.  **47.9**18–20 min
-6.  **47.9**20+ min
+1.  **48.2**10–12 min
+2.  **49.2**12–14 min
+3.  **49.9**14–16 min
+4.  **49.6**16–18 min
+5.  **48.5**18–20 min
+6.  **48.0**20+ min
 
 ### Level-up priority
 
@@ -337,7 +337,7 @@ Skill 2
 
 Cooldown **18 s**
 
-Khaleed protects himself with quicksand, restoring HP equal to 60 + 5% of his Max HP and 10 Desert Power every 0.5s. He also gains 25% Damage Reduction for up to 4s.
+Khaleed protects himself with quicksand, restoring HP equal to 60 + 5% of his Lost HP and 10 Desert Power every 0.5s. He also gains 25% Damage Reduction for up to 4s.
 
 While channeling, quicksand appears beneath him, slowing the enemy by 60%.
 
@@ -374,7 +374,7 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 ### Who counters Khaleed
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Khaleed counters
 
@@ -385,9 +385,9 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+2.4%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+2.0%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.9%](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.8%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Khaleed skins
 
@@ -443,15 +443,15 @@ His old friend, Moskov, had returned.
 
 Who counters Khaleed in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Helcurt, Vale, Hanabi and Johnson.
+Over the last 30 days the toughest opponents are Yin, Helcurt, Hanabi, Vale and Johnson.
 
 How do you play Khaleed?
 
-Level "Desert Tornado" first and take the ultimate whenever it is available. Even through the game, from 47.7% to 49.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his enhanced Basic Attack and continue the attack with his 1st Skill. Once Desert Power is full again, use another Basic Attack. Then use Khaleed's 2nd Skill to recover HP and reduce incoming damage.
+Level "Desert Tornado" first and take the ultimate whenever it is available. Even through the game, from 48.0% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his enhanced Basic Attack and continue the attack with his 1st Skill. Once Desert Power is full again, use another Basic Attack. Then use Khaleed's 2nd Skill to recover HP and reduce incoming damage.
 
 What is Khaleed’s win rate right now?
 
-49.29% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 2 December 2026.
+49.30% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Khaleed play?
 
@@ -463,7 +463,7 @@ Tier D, #102 of 133 heroes and #34 among fighters. In professional games over th
 
 What is the best build for Khaleed?
 
-A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 55.93% of matches.
+A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 56.32% of matches.
 
 When was Khaleed last changed?
 

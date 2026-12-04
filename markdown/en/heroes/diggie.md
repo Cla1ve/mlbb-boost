@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.99% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **55.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
 
@@ -214,14 +214,14 @@ In the laning phase, use Diggie's 2nd Skill to confine the enemy to their locati
 
 ### When strongest
 
-Stronger early: 59.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **59.0**10–12 min
-2.  **56.2**12–14 min
-3.  **54.3**14–16 min
-4.  **52.5**16–18 min
+1.  **59.5**10–12 min
+2.  **56.5**12–14 min
+3.  **54.4**14–16 min
+4.  **52.7**16–18 min
 5.  **52.3**18–20 min
-6.  **50.6**20+ min
+6.  **50.5**20+ min
 
 ### Level-up priority
 
@@ -300,16 +300,16 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who Diggie counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Best teammates for Diggie
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+11.5%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+7.5%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/baxia.webp)Baxia+11.0%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+8.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+7.6%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/ixia.webp)Ixia+7.3%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/saber.webp)Saber+7.0%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Diggie skins
 
@@ -339,11 +339,11 @@ Over the last 30 days the toughest opponents are Alice, Zhuxin, Guinevere, Cici 
 
 How do you play Diggie?
 
-Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 59.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
+Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 59.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
 
 What is Diggie’s win rate right now?
 
-55.99% at Mythical Glory over the last 7 days and 54.62% across all ranks over 30 days, as of 2 December 2026.
+55.96% at Mythical Glory over the last 7 days and 54.64% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Diggie play?
 
@@ -355,7 +355,7 @@ Tier D, #70 of 133 heroes and #10 among supports. In professional games over the
 
 What is the best build for Diggie?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.39% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.54% of matches.
 
 When was Diggie last changed?
 

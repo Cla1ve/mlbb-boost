@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.25% win rate, tier A."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.29% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-33.9%
+33.8%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.2%**![](/images/ranks/Legend.webp)Legend
-3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **55.1%**![](/images/ranks/Legend.webp)Legend
+3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
 
@@ -301,11 +301,11 @@ In the laning phase, Gloo should use his 1st Skill to attack the target enemy an
 
 Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **48.6**10–12 min
-2.  **50.8**12–14 min
-3.  **52.1**14–16 min
+1.  **48.3**10–12 min
+2.  **50.7**12–14 min
+3.  **51.9**14–16 min
 4.  **51.9**16–18 min
-5.  **51.6**18–20 min
+5.  **51.5**18–20 min
 6.  **50.9**20+ min
 
 ### Level-up priority
@@ -336,7 +336,7 @@ Gloo reaches out and slams the ground, dealing 80 (+80% Total Magic Power) Magic
 
 A Goo is left at the end location, which explodes after 3s, dealing 230 (+11% Extra Max HP) Magic Damage to nearby enemies and immobilizing them for 0.6s.
 
-Touching the Goo detonates it immediately and resets this skill's cooldown. Gloo also recovers 2.5% HP if the explosion hits an enemy (doubled if it hits an enemy hero).
+Touching the Goo detonates it immediately and resets this skill's cooldown. Gloo also recovers 2.5% Max HP if the explosion hits an enemy (doubled if it hits an enemy hero).
 
 Skill 2
 
@@ -352,7 +352,7 @@ Ultimate
 
 ### Grab, Grab
 
-Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to the target for up to 9s, recovering 20% HP.
+Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to the target for up to 9s, recovering 20% Max HP.
 
 While attached, Gloo's Basic Attacks deal 30 (+50% Total Magic Power) (+6% Extra Max HP) Magic Damage, and it transfers 60% of the damage it takes (excluding Turret damage) to the host. If the host dies while Gloo is attached, this skill's cooldown is reduced to 5s.
 
@@ -407,14 +407,14 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who Gloo counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ### Best teammates for Gloo
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zilong.webp)Zilong+2.7%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/aldous.webp)Aldous+2.5%](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/natalia.webp)Natalia+2.3%](https://boostmlbb.ru/en/heroes/natalia.html)
 
@@ -496,7 +496,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.25% at Mythical Glory over the last 7 days and 52.47% across all ranks over 30 days, as of 2 December 2026.
+50.29% at Mythical Glory over the last 7 days and 52.38% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Gloo play?
 
@@ -504,11 +504,11 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 41.5% of matches (banned in 33.9%) and wins 50.3%.
+Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 41.4% of matches (banned in 33.8%) and wins 50.3%.
 
 What is the best build for Gloo?
 
-A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.17% of matches.
+A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.28% of matches.
 
 When was Gloo last changed?
 

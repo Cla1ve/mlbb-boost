@@ -50,14 +50,13 @@ Parts cost 1,330, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/freya.webp)Freya60.9%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Aulus54.4%](https://boostmlbb.ru/en/heroes/aulus.html#build)
--   [![](/images/heroes/fanny.webp)Fanny48.0%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth60.9%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Aldous62.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan57.4%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/roger.webp)Roger55.3%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/freya.webp)Freya61.6%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Aulus56.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/fanny.webp)Fanny48.2%](https://boostmlbb.ru/en/heroes/fanny.html#build)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth60.8%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous62.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan57.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.2%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes
@@ -106,4 +105,4 @@ What does Rose Gold Meteor give?
 
 Which heroes build Rose Gold Meteor?
 
-It is in the popular ranked builds of 9 heroes, among them Freya, Aulus, Fanny, Dyrroth, Aldous and Wanwan.
+It is in the popular ranked builds of 8 heroes, among them Freya, Aulus, Fanny, Dyrroth, Aldous and Wanwan.

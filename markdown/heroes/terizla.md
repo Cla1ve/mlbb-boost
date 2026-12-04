@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,97% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -64,15 +64,15 @@ D
 2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тэризлу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -221,8 +221,8 @@ D
 2.  **53,7**12–14 мин
 3.  **51,7**14–16 мин
 4.  **48,9**16–18 мин
-5.  **47,7**18–20 мин
-6.  **47,1**20+ мин
+5.  **47,8**18–20 мин
+6.  **47,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -238,9 +238,9 @@ D
 
 ### Тело кузнеца
 
-Тэризла получает 1% доп. снижения урона (до 20 (+1 × ур. героя)%) за кажд. 2.5% потерянных ОЗ.
+Тэризла получает 1% доп. снижения урона (до 20 (+1\*Уровень героя)%) за кажд. 2.5% потерянных ОЗ.
 
-Он не может получать дополнительную скорость атаки и будет преобразовывать каждый 1% доп. скорости атаки в 1 ед. физ. атака.
+Он не может получать дополнительную скорость атаки и будет преобразовывать каждый 1% доп. скорости атаки в 1 ед. Физическая атака.
 
 1-й навык
 
@@ -299,7 +299,7 @@ D
 
 ### Кто контрит Тэризлу
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Тэризла
 
@@ -309,10 +309,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sun.webp)Сан+2,5%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,5%](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Скины Тэризлы
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Тэризлу в MLBB?
 
-За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Лолита, Пополь и Купа и Тигрил.
+За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Лолита, Тигрил и Пополь и Купа.
 
 Как играть за Тэризлу?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Тэризлы сейчас?
 
-49,97% в Мифической славе за последние 7 дней и 50,62% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+49,96% в Мифической славе за последние 7 дней и 50,61% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 
@@ -404,7 +404,7 @@ D
 
 Какая сборка на Тэризлу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Сияющая броня»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 57,21% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Сияющая броня»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 57,33% матчей.
 
 Когда последний раз меняли Тэризлу?
 

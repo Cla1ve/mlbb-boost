@@ -270,9 +270,9 @@ Stronger early: 54.5% at 10–12 minutes. Push your lane, take objectives and cl
 1.  **54.5**10–12 min
 2.  **51.1**12–14 min
 3.  **49.2**14–16 min
-4.  **47.7**16–18 min
-5.  **47.3**18–20 min
-6.  **47.2**20+ min
+4.  **47.8**16–18 min
+5.  **47.2**18–20 min
+6.  **47.1**20+ min
 
 ### Level-up priority
 
@@ -314,7 +314,7 @@ Ultimate
 
 Cooldown **60 Mana Cost: 120 s**
 
-Vexana summons an Eternal Guard at the target location, dealing 480 (+60% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+40% Total Magic Power) (+ 5% target's HP) Magic Damage and Splash Damage in a large area.
+Vexana summons an Eternal Guard at the target location, dealing 480 (+60% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+40% Total Magic Power) (+ 5% target's Max HP) Magic Damage and Splash Damage in a large area.
 
 ## Vexana patch history
 
@@ -345,10 +345,10 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.3%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.3%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Vexana skins
 
@@ -460,7 +460,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.53% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 2 December 2026.
+48.53% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Vexana play?
 
@@ -472,7 +472,7 @@ Tier D, #79 of 133 heroes and #20 among mages. In professional games over the la
 
 What is the best build for Vexana?
 
-A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.97% of matches.
+A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.87% of matches.
 
 When was Vexana last changed?
 

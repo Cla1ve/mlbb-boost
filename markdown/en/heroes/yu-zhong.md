@@ -1,6 +1,6 @@
 ---
 title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.83% win rate, tier B."
+description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.84% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
 ---
@@ -241,11 +241,11 @@ In the laning phase, use Yu Zhong's 2nd Skill to slow the enemy and leap on them
 Even through the game, from 48.0% to 50.0%. Pick fights by your items rather than the clock.
 
 1.  **48.0**10–12 min
-2.  **49.3**12–14 min
+2.  **49.4**12–14 min
 3.  **50.0**14–16 min
-4.  **49.6**16–18 min
-5.  **49.0**18–20 min
-6.  **48.8**20+ min
+4.  **49.5**16–18 min
+5.  **48.9**18–20 min
+6.  **48.7**20+ min
 
 ### Level-up priority
 
@@ -264,7 +264,7 @@ Passive
 
 Yu Zhong applies Sha Residue to enemy heroes each time he damages them.
 
-Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+20% Extra Physical Attack) (+ 2.5% of target's Max HP) to the target. Each stack consumed recovers 6% of Yu Zhong's Max HP. Yu Zhong also gains 30% Movement Speed for 3s.
+Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+20% Extra Physical Attack) (+ 2.5% of target's Lost HP) to the target. Each stack consumed recovers 6% of Yu Zhong's Lost HP. Yu Zhong also gains 30% Movement Speed for 3s.
 
 Skill 1
 
@@ -300,7 +300,7 @@ Ultimate
 
 Cooldown **85 s**
 
-After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+80% Total Physical Attack) Physical Damage. He also gains 1000 (+200% Extra Physical Attack) HP, becomes immune to control effects, and ignores obstacles in this form.
+After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+80% Total Physical Attack) Physical Damage. He also gains 1000 (+200% Extra Physical Attack) Max HP, becomes immune to control effects, and ignores obstacles in this form.
 
 Upon exiting the Black Dragon Form, Yu Zhong enters Dragonoid Form, gaining increased range on all of his skills for 10s.
 
@@ -338,10 +338,10 @@ Slightly reduced his dominance in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Bane+2.3%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/harith.webp)Harith+1.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.4%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/bane.webp)Bane+2.1%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Yu Zhong skins
 
@@ -403,7 +403,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.83% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 2 December 2026.
+48.84% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -415,7 +415,7 @@ Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the
 
 What is the best build for Yu Zhong?
 
-A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 55.13% of matches.
+A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 55.32% of matches.
 
 When was Yu Zhong last changed?
 

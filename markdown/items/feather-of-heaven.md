@@ -1,6 +1,6 @@
 ---
 title: "Райское перо в MLBB: цена 2030, сборка и эффект | MLBB Boost"
-description: "Райское перо (Feather of Heaven) в Mobile Legends: 2 030 золота, +60 магическая сила, +20% скорость атаки, +10% вампиризм. Собирают Кимми, Харит и Эймон."
+description: "Райское перо (Feather of Heaven) в Mobile Legends: 2 030 золота, +60 магическая сила, +20% скорость атаки, +10% вампиризм. Собирают Кимми, Харит и Сильвана."
 canonical: https://boostmlbb.ru/items/feather-of-heaven.html
 language: ru
 ---
@@ -53,13 +53,12 @@ Feather of Heaven
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/kimmy.webp)Кимми53,7%](https://boostmlbb.ru/heroes/kimmy.html#build)
--   [![](/images/heroes/harith.webp)Харит55,3%](https://boostmlbb.ru/heroes/harith.html#build)
--   [![](/images/heroes/aamon.webp)Эймон56,9%](https://boostmlbb.ru/heroes/aamon.html#build)
--   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Джулиан52,7%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/kimmy.webp)Кимми53,8%](https://boostmlbb.ru/heroes/kimmy.html#build)
+-   [![](/images/heroes/harith.webp)Харит55,2%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/silvanna.webp)Сильвана56,8%](https://boostmlbb.ru/heroes/silvanna.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан52,6%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/natan.webp)Натан54,0%](https://boostmlbb.ru/heroes/natan.html#build)
--   [![](/images/heroes/edith.webp)Эдит60,5%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/edith.webp)Эдит60,2%](https://boostmlbb.ru/heroes/edith.html#build)
 
 ## Изменения в патчах
 
@@ -99,4 +98,4 @@ Feather of Heaven
 
 Каким героям собирать предмет «Райское перо»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Кимми, Харит, Эймон, Сильвана, Джулиан и Натан.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Кимми, Харит, Сильвана, Джулиан, Натан и Эдит.

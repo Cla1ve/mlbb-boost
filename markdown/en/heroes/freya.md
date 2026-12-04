@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.22% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.33% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-12.7%
+12.9%
 
 Mythical Glory, 7 days
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.6%**![](/images/ranks/Epic.webp)Epic
+1.  **47.7%**![](/images/ranks/Epic.webp)Epic
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
@@ -267,14 +267,14 @@ Use Freya's 1st Skill to close the gap on enemies and knock them Airborne while 
 
 ### When strongest
 
-Stronger early: 57.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.1**10–12 min
-2.  **52.0**12–14 min
-3.  **49.4**14–16 min
-4.  **48.9**16–18 min
-5.  **48.1**18–20 min
-6.  **49.0**20+ min
+1.  **57.9**10–12 min
+2.  **52.4**12–14 min
+3.  **49.6**14–16 min
+4.  **49.0**16–18 min
+5.  **48.3**18–20 min
+6.  **49.2**20+ min
 
 ### Level-up priority
 
@@ -428,10 +428,10 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+3.1%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/chip.webp)Chip+2.3%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/harith.webp)Harith+2.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+3.5%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.4%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/chip.webp)Chip+2.4%](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Freya skins
 
@@ -481,23 +481,23 @@ Over the last 30 days the toughest opponents are Masha, Yve, Ling, Lolita and Ka
 
 How do you play Freya?
 
-Level "Valkyrie Slash" first and take the ultimate whenever it is available. Stronger early: 57.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Freya's Ultimate to dive the enemy backline and start dealing Splash Damage. Use her 1st Skill to CC enemies and shield herself, then alternate between her 2nd Skill and AoE Basic Attacks to bring them down.
+Level "Valkyrie Slash" first and take the ultimate whenever it is available. Stronger early: 57.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Freya's Ultimate to dive the enemy backline and start dealing Splash Damage. Use her 1st Skill to CC enemies and shield herself, then alternate between her 2nd Skill and AoE Basic Attacks to bring them down.
 
 What is Freya’s win rate right now?
 
-52.22% at Mythical Glory over the last 7 days and 50.05% across all ranks over 30 days, as of 2 December 2026.
+52.33% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (61%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (62%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 25.9% of matches (banned in 12.7%) and wins 52.2%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.2% of matches (banned in 12.9%) and wins 52.3%.
 
 What is the best build for Freya?
 
-A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immortality, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 59.86% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immortality, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 59.79% of matches.
 
 When was Freya last changed?
 

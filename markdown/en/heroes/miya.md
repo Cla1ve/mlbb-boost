@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.00% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.02% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -345,13 +345,13 @@ When laning, immobilize the opponent with Miya's 2nd Skill and use her 1st Skill
 
 ### When strongest
 
-Stronger late: 53.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 53.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **46.2**10–12 min
-2.  **48.2**12–14 min
-3.  **50.6**14–16 min
-4.  **52.2**16–18 min
-5.  **53.3**18–20 min
+1.  **45.8**10–12 min
+2.  **47.9**12–14 min
+3.  **50.4**14–16 min
+4.  **52.1**16–18 min
+5.  **53.2**18–20 min
 6.  **53.3**20+ min
 
 ### Level-up priority
@@ -473,9 +473,9 @@ Increased her early to mid game mobility and mid to late game damage.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/gloo.webp)Gloo+2.1%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/roger.webp)Roger+1.6%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/belerick.webp)Belerick+1.4%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/roger.webp)Roger+1.5%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.4%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.4%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## Miya skins
 
@@ -561,11 +561,11 @@ Over the last 30 days the toughest opponents are Saber, Obsidia, Harith, Moskov 
 
 How do you play Miya?
 
-Level "Moon Arrow" first and take the ultimate whenever it is available. Stronger late: 53.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Miya's Ultimate first to conceal herself, then find an ideal position to attack the enemy and quickly stack her Passive. Utilize her 2nd Skill to immobilize the enemy and activate her 1st Skill to enhance her Basic Attacks to hit multiple targets at once.
+Level "Moon Arrow" first and take the ultimate whenever it is available. Stronger late: 53.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Miya's Ultimate first to conceal herself, then find an ideal position to attack the enemy and quickly stack her Passive. Utilize her 2nd Skill to immobilize the enemy and activate her 1st Skill to enhance her Basic Attacks to hit multiple targets at once.
 
 What is Miya’s win rate right now?
 
-50.00% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 2 December 2026.
+50.02% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Miya play?
 
@@ -577,7 +577,7 @@ Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the
 
 What is the best build for Miya?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 55.84% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 55.98% of matches.
 
 When was Miya last changed?
 

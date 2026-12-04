@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1348 Reviews
+1350 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1348 published reviews with screenshots
+1350 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,7 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1348 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1350 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
 
 Т
 

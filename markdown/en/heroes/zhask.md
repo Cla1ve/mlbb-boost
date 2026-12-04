@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.69% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.7%
+51.6%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -219,13 +219,13 @@ In the laning phase, Zhask should start with his 1st Skill to summon a Nightmari
 
 ### When strongest
 
-Stronger early: 54.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.7**10–12 min
-2.  **52.7**12–14 min
+1.  **54.8**10–12 min
+2.  **52.8**12–14 min
 3.  **52.5**14–16 min
 4.  **52.4**16–18 min
-5.  **52.9**18–20 min
+5.  **52.7**18–20 min
 6.  **51.7**20+ min
 
 ### Level-up priority
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **13 Mana Cost: 60 s**
 
-Zhask summons a Nightmaric Spawn that inherits 55% of his HP, Hybrid Defense, and Magic Power. It automatically fires Death Ray at nearby enemies, dealing 55 (+ 20%Magic Power) (+ 20% Extra Attack Speed) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
+Zhask summons a Nightmaric Spawn that inherits 55% of his Max HP, Hybrid Defense, and Magic Power. It automatically fires Death Ray at nearby enemies, dealing 55 (+ 20%Magic Power) (+ 20% Extra Attack Speed) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
 
 Death Ray is considered a Basic Attack but cannot Crit.
 
@@ -323,16 +323,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Zhask counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Zhask
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Zhask skins
 
@@ -392,11 +392,11 @@ Over the last 30 days the toughest opponents are Lolita, Diggie, Kaja, Arlott an
 
 How do you play Zhask?
 
-Level "Nightmaric Spawn" first and take the ultimate whenever it is available. Stronger early: 54.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Zhask should start by summoning his Nightmaric Spawn in a suitable location and use his Ultimate to fuse with it, then unleash his enhanced 2nd and 3rd Skill to stun and damage enemies, and follow up with Basic Attacks. If the enemy tries to flee, use his enhanced 1st Skill to blink toward them.
+Level "Nightmaric Spawn" first and take the ultimate whenever it is available. Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Zhask should start by summoning his Nightmaric Spawn in a suitable location and use his Ultimate to fuse with it, then unleash his enhanced 2nd and 3rd Skill to stun and damage enemies, and follow up with Basic Attacks. If the enemy tries to flee, use his enhanced 1st Skill to blink toward them.
 
 What is Zhask’s win rate right now?
 
-51.69% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 2 December 2026.
+51.64% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Zhask play?
 
@@ -404,11 +404,11 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #122 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 51.7%.
+Tier D, #122 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 51.6%.
 
 What is the best build for Zhask?
 
-A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Holy Crystal first win 58.64% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.08% of matches.
 
 When was Zhask last changed?
 

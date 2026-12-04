@@ -1,6 +1,6 @@
 ---
 title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.69% win rate, tier C."
+description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.71% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
 ---
@@ -59,18 +59,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.8%**![](/images/ranks/Epic.webp)Epic
-2.  **45.1%**![](/images/ranks/Legend.webp)Legend
+1.  **45.9%**![](/images/ranks/Epic.webp)Epic
+2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **44.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -312,14 +312,14 @@ In the laning phase, approach the enemy with Harith's 2nd Skill, hit them with a
 
 ### When strongest
 
-Stronger early: 49.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 49.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.2**10–12 min
-2.  **47.8**12–14 min
-3.  **46.2**14–16 min
-4.  **46.2**16–18 min
-5.  **46.4**18–20 min
-6.  **47.4**20+ min
+1.  **49.6**10–12 min
+2.  **48.0**12–14 min
+3.  **46.5**14–16 min
+4.  **46.4**16–18 min
+5.  **46.5**18–20 min
+6.  **47.3**20+ min
 
 ### Level-up priority
 
@@ -416,7 +416,7 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 ### Who counters Harith
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Harith counters
 
@@ -426,10 +426,10 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/beatrix.webp)Beatrix+6.4%](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/ixia.webp)Ixia+5.8%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix+6.7%](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Ixia+5.4%](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/clint.webp)Clint+5.3%](https://boostmlbb.ru/en/heroes/clint.html)
--   [![](/images/heroes/brody.webp)Brody+4.9%](https://boostmlbb.ru/en/heroes/brody.html)
+-   [![](/images/heroes/brody.webp)Brody+4.8%](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## Harith skins
 
@@ -457,15 +457,15 @@ Full of excitement and fervor, Harith also knew that once he is appointed the ti
 
 Who counters Harith in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Johnson, Suyou, Karina and Lapu-Lapu.
+Over the last 30 days the toughest opponents are Lolita, Johnson, Karina, Suyou and Lapu-Lapu.
 
 How do you play Harith?
 
-Level "Synchro Fission" first and take the ultimate whenever it is available. Stronger early: 49.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first use Harith's 2nd Skill to get close to the enemy, then follow up with the Ultimate, and start spamming his 1st and 2nd Skill. Dashing through the Ultimate not only reduces his skill cooldowns, but also allows Harith to get multiple enhanced Basic Attacks from his 2nd Skill.
+Level "Synchro Fission" first and take the ultimate whenever it is available. Stronger early: 49.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first use Harith's 2nd Skill to get close to the enemy, then follow up with the Ultimate, and start spamming his 1st and 2nd Skill. Dashing through the Ultimate not only reduces his skill cooldowns, but also allows Harith to get multiple enhanced Basic Attacks from his 2nd Skill.
 
 What is Harith’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 47.30% across all ranks over 30 days, as of 2 December 2026.
+48.71% at Mythical Glory over the last 7 days and 47.35% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Harith play?
 
@@ -473,11 +473,11 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #50 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.1%) and wins 48.7%.
+Tier C, #50 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.2% of matches (banned in 0.1%) and wins 48.7%.
 
 What is the best build for Harith?
 
-A full build: Magic Boots, Starlium Scythe, Feather of Heaven, Holy Crystal, Divine Glaive and Enchanted Talisman, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Vengeance. Ranked players who build Starlium Scythe, Feather of Heaven and Holy Crystal first win 55.30% of matches.
+A full build: Magic Boots, Starlium Scythe, Feather of Heaven, Holy Crystal, Divine Glaive and Enchanted Talisman, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Vengeance. Ranked players who build Starlium Scythe, Feather of Heaven and Holy Crystal first win 55.18% of matches.
 
 When was Harith last changed?
 

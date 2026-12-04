@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.50% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 49.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-49.5%
+49.7%
 
 Pick rate
 
-0.3%
+0.2%
 
 Ban rate
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **53.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **53.4%**![](/images/ranks/Epic.webp)Epic
+2.  **52.8%**![](/images/ranks/Legend.webp)Legend
+3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -219,14 +219,14 @@ When facing an enemy, use Popol's 1st Skill to slow them, then immediately use h
 
 ### When strongest
 
-Stronger late: 51.8% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **49.1**10–12 min
-2.  **46.3**12–14 min
-3.  **45.6**14–16 min
-4.  **48.1**16–18 min
-5.  **49.7**18–20 min
-6.  **51.8**20+ min
+1.  **51.3**10–12 min
+2.  **47.9**12–14 min
+3.  **46.7**14–16 min
+4.  **48.7**16–18 min
+5.  **50.3**18–20 min
+6.  **51.9**20+ min
 
 ### Level-up priority
 
@@ -383,7 +383,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Popol and Kupa
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Who Popol and Kupa counters
 
@@ -393,10 +393,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/layla.webp)Layla+2.5%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/lesley.webp)Lesley+2.5%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/granger.webp)Granger+2.3%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/wanwan.webp)Wanwan+2.1%](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.4%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/granger.webp)Granger+2.2%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/layla.webp)Layla+2.1%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+2.0%](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Popol and Kupa skins
 
@@ -452,15 +452,15 @@ They travelled the frozen land and together, began a new chapter of adventure.
 
 Who counters Popol and Kupa in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Harley, Chang'e, Lesley and Zilong.
+Over the last 30 days the toughest opponents are Jawhead, Chang'e, Harley, Lesley and Diggie.
 
 How do you play Popol and Kupa?
 
-Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Stronger late: 51.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first go into Mounted State with Skill 2, then pop their Ultimate. Knock the enemies airborne with the enhanced Skill 1, and use Skill 3 to immobilize them, then just focus down the prey with Basic Attacks.
+Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Stronger late: 51.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first go into Mounted State with Skill 2, then pop their Ultimate. Knock the enemies airborne with the enhanced Skill 1, and use Skill 3 to immobilize them, then just focus down the prey with Basic Attacks.
 
 What is Popol and Kupa’s win rate right now?
 
-49.50% at Mythical Glory over the last 7 days and 50.83% across all ranks over 30 days, as of 2 December 2026.
+49.74% at Mythical Glory over the last 7 days and 50.72% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -468,11 +468,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #123 of 133 heroes and #22 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.4%) and wins 49.5%.
+Tier D, #123 of 133 heroes and #22 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 49.7%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 54.84% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 55.07% of matches.
 
 When was Popol and Kupa last changed?
 

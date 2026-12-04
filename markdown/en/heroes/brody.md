@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -298,12 +298,12 @@ Brody can regularly use his 1st Skill and Basic Attacks to clear lanes and poke 
 
 ### When strongest
 
-Stronger early: 58.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.1**10–12 min
+1.  **58.2**10–12 min
 2.  **53.8**12–14 min
 3.  **49.6**14–16 min
-4.  **46.3**16–18 min
+4.  **46.2**16–18 min
 5.  **44.1**18–20 min
 6.  **44.4**20+ min
 
@@ -397,10 +397,10 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+4.9%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+4.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Brody skins
 
@@ -490,11 +490,11 @@ Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Nata
 
 How do you play Brody?
 
-Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 58.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
+Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
 
 What is Brody’s win rate right now?
 
-49.96% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 2 December 2026.
+49.96% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Brody play?
 
@@ -506,7 +506,7 @@ Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the 
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.33% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.35% of matches.
 
 When was Brody last changed?
 

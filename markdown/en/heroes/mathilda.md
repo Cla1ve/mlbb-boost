@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.04% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.0%
+44.2%
 
 Pick rate
 
@@ -61,18 +61,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.4%**![](/images/ranks/Legend.webp)Legend
+2.  **45.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **43.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **44.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -231,14 +231,14 @@ In the laning phase, use Mathilda's 1st Skill in advance and keep moving to gath
 
 ### When strongest
 
-Stronger late: 49.5% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **38.5**10–12 min
-2.  **42.2**12–14 min
+1.  **38.8**10–12 min
+2.  **42.4**12–14 min
 3.  **44.5**14–16 min
-4.  **46.9**16–18 min
-5.  **48.2**18–20 min
-6.  **49.5**20+ min
+4.  **47.1**16–18 min
+5.  **48.4**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -322,20 +322,20 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Mathilda
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+3.9%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.1%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Odette+3.0%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/atlas.webp)Atlas+3.4%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Odette+3.1%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Mathilda skins
 
@@ -391,15 +391,15 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Helcurt.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Helcurt and Benedetta.
 
 How do you play Mathilda?
 
-Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 49.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
+Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
 
 What is Mathilda’s win rate right now?
 
-44.04% at Mythical Glory over the last 7 days and 44.40% across all ranks over 30 days, as of 2 December 2026.
+44.22% at Mythical Glory over the last 7 days and 44.43% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -407,11 +407,11 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #109 of 133 heroes and #23 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.2%) and wins 44.0%.
+Tier D, #109 of 133 heroes and #23 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.2%) and wins 44.2%.
 
 What is the best build for Mathilda?
 
-A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.34% of matches.
+A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.52% of matches.
 
 When was Mathilda last changed?
 

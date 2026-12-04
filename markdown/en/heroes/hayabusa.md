@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.32% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.28% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.4%**![](/images/ranks/Epic.webp)Epic
-2.  **47.8%**![](/images/ranks/Legend.webp)Legend
-3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **47.7%**![](/images/ranks/Legend.webp)Legend
+3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -271,14 +271,14 @@ In the laning phase, use Hayabusa's 2nd Skill to hit the enemy with a phantom, t
 
 ### When strongest
 
-Even through the game, from 47.8% to 49.0%. Pick fights by your items rather than the clock.
+Even through the game, from 47.7% to 49.1%. Pick fights by your items rather than the clock.
 
 1.  **48.9**10–12 min
 2.  **48.3**12–14 min
-3.  **47.8**14–16 min
+3.  **47.7**14–16 min
 4.  **48.0**16–18 min
 5.  **48.3**18–20 min
-6.  **49.0**20+ min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -393,10 +393,10 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.7%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+4.4%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/edith.webp)Edith+1.0%](https://boostmlbb.ru/en/heroes/edith.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda+0.9%](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/edith.webp)Edith+1.1%](https://boostmlbb.ru/en/heroes/edith.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda+1.1%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## Hayabusa skins
 
@@ -464,11 +464,11 @@ Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, Nolan and X
 
 How do you play Hayabusa?
 
-Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.8% to 49.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
+Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.7% to 49.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
 
 What is Hayabusa’s win rate right now?
 
-48.32% at Mythical Glory over the last 7 days and 48.21% across all ranks over 30 days, as of 2 December 2026.
+48.28% at Mythical Glory over the last 7 days and 48.20% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -476,11 +476,11 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.6%) and wins 48.3%.
+Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 48.3%.
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.36% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.40% of matches.
 
 When was Hayabusa last changed?
 

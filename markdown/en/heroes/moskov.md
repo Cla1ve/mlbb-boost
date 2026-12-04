@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.22% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#54**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -281,8 +281,8 @@ In the laning phase, use Moskov's 1st Skill to blink to a position to stun the t
 
 Stronger late: 52.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.3**10–12 min
-2.  **50.0**12–14 min
+1.  **46.4**10–12 min
+2.  **50.1**12–14 min
 3.  **51.5**14–16 min
 4.  **52.8**16–18 min
 5.  **52.7**18–20 min
@@ -372,10 +372,10 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/faramis.webp)Faramis+2.0%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/faramis.webp)Faramis+2.3%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/joy.webp)Joy+1.2%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Moskov skins
 
@@ -457,7 +457,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-51.22% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 2 December 2026.
+51.18% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Moskov play?
 
@@ -465,11 +465,11 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #53 of 133 heroes and #9 among marksmen. In professional games over the last month Moskov is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.2%) and wins 51.2%.
+Tier C, #54 of 133 heroes and #9 among marksmen. In professional games over the last month Moskov is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.2%) and wins 51.2%.
 
 What is the best build for Moskov?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 55.41% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.03% of matches.
 
 When was Moskov last changed?
 

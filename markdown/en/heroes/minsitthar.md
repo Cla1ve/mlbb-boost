@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
@@ -271,11 +271,11 @@ In the laning phase, Minsitthar should use his 1st Skill to pull the enemy to hi
 
 ### When strongest
 
-Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.8**10–12 min
-2.  **54.4**12–14 min
-3.  **53.8**14–16 min
+1.  **54.4**10–12 min
+2.  **54.1**12–14 min
+3.  **53.7**14–16 min
 4.  **53.4**16–18 min
 5.  **52.8**18–20 min
 6.  **51.0**20+ min
@@ -357,16 +357,16 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 ### Who Minsitthar counters
 
-[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Minsitthar
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.4%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Minsitthar skins
 
@@ -456,11 +456,11 @@ Over the last 30 days the toughest opponents are Freya, Phoveus, Harith, Martis 
 
 How do you play Minsitthar?
 
-Level "Shield Assault" first and take the ultimate whenever it is available. Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Minsitthar should use his 1st Skill to pull in multiple enemies before using his Ultimate to restrict their movement, and then use his 2nd Skill's enhanced Basic Attacks to deal AOE damage.
+Level "Shield Assault" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Minsitthar should use his 1st Skill to pull in multiple enemies before using his Ultimate to restrict their movement, and then use his 2nd Skill's enhanced Basic Attacks to deal AOE damage.
 
 What is Minsitthar’s win rate right now?
 
-52.06% at Mythical Glory over the last 7 days and 52.33% across all ranks over 30 days, as of 2 December 2026.
+52.06% at Mythical Glory over the last 7 days and 52.36% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -472,7 +472,7 @@ Tier D, #88 of 133 heroes and #28 among fighters. In professional games over the
 
 What is the best build for Minsitthar?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.79% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.83% of matches.
 
 When was Minsitthar last changed?
 

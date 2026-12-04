@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.17% win rate, tier B."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.21% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
@@ -278,14 +278,14 @@ In the laning phase, use Yve's 2nd Skill to first slow the enemy from afar, then
 
 ### When strongest
 
-Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.2**10–12 min
-2.  **52.7**12–14 min
-3.  **50.1**14–16 min
-4.  **49.5**16–18 min
-5.  **49.3**18–20 min
-6.  **49.4**20+ min
+1.  **56.3**10–12 min
+2.  **52.1**12–14 min
+3.  **49.8**14–16 min
+4.  **49.0**16–18 min
+5.  **49.0**18–20 min
+6.  **48.6**20+ min
 
 ### Level-up priority
 
@@ -376,16 +376,16 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 ### Who Yve counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Yve
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+8.8%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/kalea.webp)Kalea+3.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.5%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+11.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+9.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.9%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/freya.webp)Freya+3.5%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Yve skins
 
@@ -443,11 +443,11 @@ Over the last 30 days the toughest opponents are Lolita, Hylos, Barats, X.Borg a
 
 How do you play Yve?
 
-Level "Void Blast" first and take the ultimate whenever it is available. Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Yve's Ultimate to cover as many enemies as possible and unleash multiple attacks on them. When the enemies run out of Yve's Ultimate, cancel it and use her 2nd Skill to slow them, then finish them off with her 1st Skill.
+Level "Void Blast" first and take the ultimate whenever it is available. Stronger early: 56.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Yve's Ultimate to cover as many enemies as possible and unleash multiple attacks on them. When the enemies run out of Yve's Ultimate, cancel it and use her 2nd Skill to slow them, then finish them off with her 1st Skill.
 
 What is Yve’s win rate right now?
 
-51.17% at Mythical Glory over the last 7 days and 51.84% across all ranks over 30 days, as of 2 December 2026.
+51.21% at Mythical Glory over the last 7 days and 51.79% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Yve play?
 
@@ -459,7 +459,7 @@ Tier B, #46 of 133 heroes and #13 among mages. In professional games over the la
 
 What is the best build for Yve?
 
-A full build: Rapid Boots, Glowing Wand, Ice Queen Wand, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Brute Force Breastplate first win 52.29% of matches.
+A full build: Rapid Boots, Glowing Wand, Ice Queen Wand, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Brute Force Breastplate first win 52.38% of matches.
 
 When was Yve last changed?
 

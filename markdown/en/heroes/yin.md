@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.95% win rate, tier D."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -220,14 +220,14 @@ In the laning phase, Yin should use his 1st Skill to gain Movement Speed, then u
 
 ### When strongest
 
-Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **49.5**10–12 min
-2.  **49.2**12–14 min
+1.  **49.8**10–12 min
+2.  **49.4**12–14 min
 3.  **49.2**14–16 min
-4.  **50.0**16–18 min
-5.  **50.7**18–20 min
-6.  **51.6**20+ min
+4.  **50.1**16–18 min
+5.  **50.5**18–20 min
+6.  **51.4**20+ min
 
 ### Level-up priority
 
@@ -307,16 +307,16 @@ We're optimizing Yin's Ultimate experience by enhancing interaction within his d
 
 ### Who Yin counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Yin
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.2%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.6%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.4%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Yin skins
 
@@ -416,11 +416,11 @@ Over the last 30 days the toughest opponents are Diggie, Minsitthar, Floryn, Ixi
 
 How do you play Yin?
 
-Level "Charged Punch" first and take the ultimate whenever it is available. Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Yin should use his 1st Skill to gain Movement Speed and then his 2nd Skill to get close to a key enemy and hit them with his enhanced Basic Attack before trapping them in his Ultimate. In Lieh form, use his 2nd Skill to stun the enemy and finish them off with his 1st Skill.
+Level "Charged Punch" first and take the ultimate whenever it is available. Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Yin should use his 1st Skill to gain Movement Speed and then his 2nd Skill to get close to a key enemy and hit them with his enhanced Basic Attack before trapping them in his Ultimate. In Lieh form, use his 2nd Skill to stun the enemy and finish them off with his 1st Skill.
 
 What is Yin’s win rate right now?
 
-49.95% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 2 December 2026.
+49.96% at Mythical Glory over the last 7 days and 49.73% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Yin play?
 
@@ -432,7 +432,7 @@ Tier D, #113 of 133 heroes and #39 among fighters. In professional games over th
 
 What is the best build for Yin?
 
-A full build: Rapid Boots, War Axe, Hunter Strike, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Sea Halberd first win 53.71% of matches.
+A full build: Rapid Boots, War Axe, Hunter Strike, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Sea Halberd first win 54.00% of matches.
 
 When was Yin last changed?
 

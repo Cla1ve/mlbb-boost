@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.65% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Jawhead[All counters](https://boostmlbb.ru/#draft)
@@ -218,13 +218,13 @@ In the laning phase, use Jawhead's 2nd Skill to get close to the enemy, then fol
 
 ### When strongest
 
-Even through the game, from 48.6% to 50.2%. Pick fights by your items rather than the clock.
+Even through the game, from 48.6% to 50.3%. Pick fights by your items rather than the clock.
 
 1.  **48.7**10–12 min
-2.  **49.4**12–14 min
-3.  **50.2**14–16 min
+2.  **49.5**12–14 min
+3.  **50.3**14–16 min
 4.  **49.6**16–18 min
-5.  **48.8**18–20 min
+5.  **49.1**18–20 min
 6.  **48.6**20+ min
 
 ### Level-up priority
@@ -307,10 +307,10 @@ Jawhead has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/belerick.webp)Belerick+1.9%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Jawhead skins
 
@@ -342,11 +342,11 @@ Over the last 30 days the toughest opponents are Arlott, Nolan, Saber, Granger a
 
 How do you play Jawhead?
 
-Level "Smart Missiles" first and take the ultimate whenever it is available. Even through the game, from 48.6% to 50.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Jawhead's 2nd Skill for the Movement Speed and start up his 1st Skill then immediately charge into a target using his Ultimate. Finally, use his 2nd Skill to toss the enemy back.
+Level "Smart Missiles" first and take the ultimate whenever it is available. Even through the game, from 48.6% to 50.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Jawhead's 2nd Skill for the Movement Speed and start up his 1st Skill then immediately charge into a target using his Ultimate. Finally, use his 2nd Skill to toss the enemy back.
 
 What is Jawhead’s win rate right now?
 
-47.65% at Mythical Glory over the last 7 days and 47.93% across all ranks over 30 days, as of 2 December 2026.
+47.64% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -358,7 +358,7 @@ Tier D, #125 of 133 heroes and #41 among fighters. In professional games over th
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.02% of matches.
+A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.56% of matches.
 
 When was Jawhead last changed?
 

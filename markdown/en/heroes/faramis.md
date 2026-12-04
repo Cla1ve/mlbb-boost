@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.70% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
@@ -238,14 +238,14 @@ In the laning phase, use Faramis' 1st Skill to get close to the enemy and hit th
 
 ### When strongest
 
-Even through the game, from 50.9% to 52.8%. Pick fights by your items rather than the clock.
+Even through the game, from 50.5% to 52.6%. Pick fights by your items rather than the clock.
 
-1.  **50.9**10–12 min
-2.  **51.7**12–14 min
-3.  **51.6**14–16 min
-4.  **51.5**16–18 min
-5.  **51.9**18–20 min
-6.  **52.8**20+ min
+1.  **50.5**10–12 min
+2.  **51.6**12–14 min
+3.  **51.5**14–16 min
+4.  **51.4**16–18 min
+5.  **51.8**18–20 min
+6.  **52.6**20+ min
 
 ### Level-up priority
 
@@ -342,16 +342,16 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who Faramis counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Faramis
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.5%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/chip.webp)Chip+2.3%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/moskov.webp)Moskov+2.0%](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/chip.webp)Chip+3.0%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.5%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/moskov.webp)Moskov+2.3%](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Faramis skins
 
@@ -419,11 +419,11 @@ Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Kar
 
 How do you play Faramis?
 
-Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 50.9% to 52.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
+Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 50.5% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
 
 What is Faramis’s win rate right now?
 
-50.70% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 2 December 2026.
+50.73% at Mythical Glory over the last 7 days and 50.49% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Faramis play?
 
@@ -431,11 +431,11 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #115 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.4%) and wins 50.7%.
+Tier D, #115 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.4%) and wins 50.7%.
 
 What is the best build for Faramis?
 
-A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.80% of matches.
+A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.36% of matches.
 
 When was Faramis last changed?
 

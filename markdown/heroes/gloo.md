@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,25% побед, тир A."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,29% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-33,9%
+33,8%
 
 Мифическая слава, 7 дней
 
@@ -61,10 +61,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Глу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -301,11 +301,11 @@ A
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,6**10–12 мин
-2.  **50,8**12–14 мин
-3.  **52,1**14–16 мин
+1.  **48,3**10–12 мин
+2.  **50,7**12–14 мин
+3.  **51,9**14–16 мин
 4.  **51,9**16–18 мин
-5.  **51,6**18–20 мин
+5.  **51,5**18–20 мин
 6.  **50,9**20+ мин
 
 ### Приоритет прокачки
@@ -336,7 +336,7 @@ A
 
 В конце дистанции остается Слизь, которая взрывается через 3 сек., нанося ближайшим врагам 230 (+11% доп. макс. ОЗ) единиц магического урона и обездвиживая их на 0.6 сек.
 
-Прикосновение к Слизи мгновенно взрывает ее и сбрасывает перезарядку этого навыка. Глу также восстанавливает 2.5% ОЗ, если взрыв поражает врага (удваивается при попадании по вражескому герою).
+Прикосновение к Слизи мгновенно взрывает ее и сбрасывает перезарядку этого навыка. Глу также восстанавливает 2.5% Макс. ОЗ, если взрыв поражает врага (удваивается при попадании по вражескому герою).
 
 2-й навык
 
@@ -352,7 +352,7 @@ A
 
 ### Поймал, поймал
 
-Разблокируется, когда вражеский герой накапливает максимальное количество зарядов "Липкости". Глу прикрепляется к цели на период до 9 сек., восстанавливая 20% от ОЗ.
+Разблокируется, когда вражеский герой накапливает максимальное количество зарядов "Липкости". Глу прикрепляется к цели на период до 9 сек., восстанавливая 20% от Макс. ОЗ.
 
 Пока Глу прикреплен, его базовые атаки наносят 30 (+50% общей магической силы) (+6% доп. макс. ОЗ) единиц магического урона, и он передает 60% получаемого урона (кроме урона от башен) носителю. Если носитель погибает, пока Глу прикреплен, перезарядка этого навыка сокращается до 5 сек.
 
@@ -407,14 +407,14 @@ A
 
 ### Кого контрит Глу
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ### С кем Глу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zilong.webp)Зилонг+2,7%](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,5%](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/aldous.webp)Алдос+2,5%](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/natalia.webp)Наталья+2,3%](https://boostmlbb.ru/heroes/natalia.html)
 
@@ -496,7 +496,7 @@ A
 
 Какой процент побед у Глу сейчас?
 
-50,25% в Мифической славе за последние 7 дней и 52,47% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+50,29% в Мифической славе за последние 7 дней и 52,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -504,11 +504,11 @@ A
 
 Стоит ли брать Глу в текущей мете?
 
-Тир A, 27-е место из 133 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 41,5% матчей (бан 33,9%) и выигрывает 50,3%.
+Тир A, 27-е место из 133 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 41,4% матчей (бан 33,8%) и выигрывает 50,3%.
 
 Какая сборка на Глу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Проклятый шлем», «Пылающий жезл», «Оракул», «Древняя кираса» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Пылающий жезл» и «Оракул» выигрывают 57,17% матчей.
+Полная сборка: «Сапоги-скороходы», «Проклятый шлем», «Пылающий жезл», «Оракул», «Древняя кираса» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Пылающий жезл» и «Оракул» выигрывают 57,28% матчей.
 
 Когда последний раз меняли Глу?
 

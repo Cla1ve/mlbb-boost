@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.24% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.22% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cici[All counters](https://boostmlbb.ru/#draft)
 
@@ -291,14 +291,14 @@ In the laning phase, use Cici's Basic Attacks to stack some Delight before using
 
 ### When strongest
 
-Even through the game, from 48.6% to 50.1%. Pick fights by your items rather than the clock.
+Even through the game, from 48.3% to 49.9%. Pick fights by your items rather than the clock.
 
-1.  **48.6**10–12 min
-2.  **49.3**12–14 min
-3.  **49.7**14–16 min
-4.  **49.7**16–18 min
-5.  **50.1**18–20 min
-6.  **50.1**20+ min
+1.  **48.3**10–12 min
+2.  **49.0**12–14 min
+3.  **49.5**14–16 min
+4.  **49.5**16–18 min
+5.  **49.7**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -322,7 +322,7 @@ Skill 1
 
 Cooldown **6.5 s**
 
-Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+1.2% Extra Physical Attack)% of the target's HP per hit. Cici can move and use other skills during this attack.
+Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+1.2% Extra Physical Attack)% of the target's Max HP per hit. Cici can move and use other skills during this attack.
 
 If there is no enemy within range, Yoyo will attack Turrets or the Base instead.
 
@@ -415,10 +415,10 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Cici skins
 
@@ -544,11 +544,11 @@ Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Hylos a
 
 How do you play Cici?
 
-Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even through the game, from 48.6% to 50.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
+Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even through the game, from 48.3% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
 
 What is Cici’s win rate right now?
 
-48.24% at Mythical Glory over the last 7 days and 49.15% across all ranks over 30 days, as of 2 December 2026.
+48.22% at Mythical Glory over the last 7 days and 49.13% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Cici play?
 
@@ -556,11 +556,11 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.7%) and wins 48.2%.
 
 What is the best build for Cici?
 
-A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 58.17% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 58.02% of matches.
 
 When was Cici last changed?
 

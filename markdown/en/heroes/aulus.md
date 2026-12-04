@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.29% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.34% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-12.7%
+12.0%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
 
@@ -270,14 +270,14 @@ When ganking in the early game, use Aulus's 1st Skill for Movement Speed and Con
 
 ### When strongest
 
-Stronger late: 50.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.1**10–12 min
-2.  **47.0**12–14 min
-3.  **48.4**14–16 min
-4.  **49.6**16–18 min
-5.  **50.4**18–20 min
-6.  **50.3**20+ min
+1.  **44.6**10–12 min
+2.  **46.5**12–14 min
+3.  **47.8**14–16 min
+4.  **49.3**16–18 min
+5.  **50.0**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -455,9 +455,9 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/arlott.webp)Arlott+2.3%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/chip.webp)Chip+1.7%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere+1.6%](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.5%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/chip.webp)Chip+1.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/freya.webp)Freya+1.5%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Aulus skins
 
@@ -517,11 +517,11 @@ Over the last 30 days the toughest opponents are Gloo, Minsitthar, Tigreal, Nata
 
 How do you play Aulus?
 
-Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 50.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
+Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
 
 What is Aulus’s win rate right now?
 
-53.29% at Mythical Glory over the last 7 days and 53.23% across all ranks over 30 days, as of 2 December 2026.
+53.34% at Mythical Glory over the last 7 days and 53.21% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Aulus play?
 
@@ -529,11 +529,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 19.1% of matches (banned in 12.7%) and wins 53.3%.
+Tier S, #9 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.3% of matches (banned in 12.0%) and wins 53.3%.
 
 What is the best build for Aulus?
 
-A full build: Magic Boots, War Axe, Brute Force Breastplate, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 52.85% of matches.
+A full build: Magic Boots, War Axe, Brute Force Breastplate, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 52.82% of matches.
 
 When was Aulus last changed?
 

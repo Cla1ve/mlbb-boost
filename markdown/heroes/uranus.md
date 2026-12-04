@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 48,80% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 48,84% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -61,8 +61,8 @@ A
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -70,7 +70,7 @@ A
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -248,14 +248,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,0**10–12 мин
-2.  **51,7**12–14 мин
-3.  **50,2**14–16 мин
-4.  **48,5**16–18 мин
-5.  **47,5**18–20 мин
-6.  **46,8**20+ мин
+1.  **53,4**10–12 мин
+2.  **51,9**12–14 мин
+3.  **50,3**14–16 мин
+4.  **48,4**16–18 мин
+5.  **47,2**18–20 мин
+6.  **46,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -330,20 +330,20 @@ A
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Уранус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+3,7%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,8%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,4%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+1,6%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,3%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,4%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Урануса
 
@@ -367,15 +367,15 @@ A
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Заск и Грейнджер.
+За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Заск и Фовиус.
 
 Как играть за Урануса?
 
-В первую очередь качайте «Ионный предел», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Входите в бой вторым навыком, ультом выживайте под атаками и постоянно жмите первый.
+В первую очередь качайте «Ионный предел», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Входите в бой вторым навыком, ультом выживайте под атаками и постоянно жмите первый.
 
 Какой процент побед у Урануса сейчас?
 
-48,80% в Мифической славе за последние 7 дней и 49,45% на всех рангах за 30 дней, данные на 2 декабря 2026 года.
+48,84% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -387,7 +387,7 @@ A
 
 Какая сборка на Урануса лучшая?
 
-Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 58,74% матчей.
+Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Оракул», «Господство льда» и «Наплечник наказания» выигрывают 57,73% матчей.
 
 Когда последний раз меняли Урануса?
 

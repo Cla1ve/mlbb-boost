@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.20% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.14% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-49.2%
+49.1%
 
 Pick rate
 
-1.9%
+2.0%
 
 Ban rate
 
-2.4%
+2.6%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
@@ -254,14 +254,14 @@ Hold-casting Skill 1 in the Bush allows Suyou to attack unexpectedly and control
 
 ### When strongest
 
-Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
-2.  **50.5**12–14 min
-3.  **49.4**14–16 min
-4.  **48.9**16–18 min
-5.  **48.8**18–20 min
-6.  **49.1**20+ min
+1.  **52.8**10–12 min
+2.  **50.4**12–14 min
+3.  **49.3**14–16 min
+4.  **48.8**16–18 min
+5.  **48.6**18–20 min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -349,16 +349,16 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 ### Who Suyou counters
 
-[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Suyou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/freya.webp)Freya+1.4%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/granger.webp)Granger+1.1%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/harith.webp)Harith+1.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Suyou skins
 
@@ -416,11 +416,11 @@ Over the last 30 days the toughest opponents are Natalia, Sun, X.Borg, Balmond a
 
 How do you play Suyou?
 
-Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
+Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
 
 What is Suyou’s win rate right now?
 
-49.20% at Mythical Glory over the last 7 days and 49.60% across all ranks over 30 days, as of 2 December 2026.
+49.14% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Suyou play?
 
@@ -428,11 +428,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #24 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 20.9% of matches (banned in 2.4%) and wins 49.2%.
+Tier A, #24 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 22.3% of matches (banned in 2.6%) and wins 49.1%.
 
 What is the best build for Suyou?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.45% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.35% of matches.
 
 When was Suyou last changed?
 

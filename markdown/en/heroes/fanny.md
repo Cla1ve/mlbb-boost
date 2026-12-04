@@ -64,19 +64,19 @@ Mythical Glory, 7 days
 2.  **43.5%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **43.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
@@ -314,8 +314,8 @@ In the laning phase, use Fanny's 2nd Skill at walls to quickly maneuver around a
 
 Stronger late: 47.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **34.5**10–12 min
-2.  **40.4**12–14 min
+1.  **34.7**10–12 min
+2.  **40.5**12–14 min
 3.  **42.6**14–16 min
 4.  **45.9**16–18 min
 5.  **46.4**18–20 min
@@ -375,7 +375,7 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Who Fanny counters
 
@@ -385,7 +385,7 @@ Fanny has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
@@ -428,7 +428,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Yve, Gloo, Atlas and Clint.
+Over the last 30 days the toughest opponents are Granger, Gloo, Yve, Atlas and Clint.
 
 How do you play Fanny?
 
@@ -436,7 +436,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-43.01% at Mythical Glory over the last 7 days and 42.85% across all ranks over 30 days, as of 2 December 2026.
+43.01% at Mythical Glory over the last 7 days and 42.86% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Fanny play?
 
@@ -448,4 +448,4 @@ Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 47.97% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 48.19% of matches.

@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.07% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.10% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-1.0%
+0.9%
 
 Ban rate
 
-7.4%
+7.3%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.1%**![](/images/ranks/Epic.webp)Epic
-2.  **54.1%**![](/images/ranks/Legend.webp)Legend
+1.  **55.0%**![](/images/ranks/Epic.webp)Epic
+2.  **54.0%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
 
@@ -234,13 +234,13 @@ In the laning phase, use Atlas's 2nd Skill to eject and then get close to the en
 
 ### When strongest
 
-Even through the game, from 49.1% to 50.4%. Pick fights by your items rather than the clock.
+Even through the game, from 49.2% to 50.7%. Pick fights by your items rather than the clock.
 
-1.  **50.4**10–12 min
-2.  **50.1**12–14 min
-3.  **50.0**14–16 min
-4.  **49.5**16–18 min
-5.  **49.1**18–20 min
+1.  **50.7**10–12 min
+2.  **50.4**12–14 min
+3.  **50.3**14–16 min
+4.  **49.6**16–18 min
+5.  **49.2**18–20 min
 6.  **49.5**20+ min
 
 ### Level-up priority
@@ -388,9 +388,9 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+5.2%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+3.9%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+5.6%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.9%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+3.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Atlas skins
@@ -435,11 +435,11 @@ Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Lolita, 
 
 How do you play Atlas?
 
-Level "Annihilate" first and take the ultimate whenever it is available. Even through the game, from 49.1% to 50.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
+Level "Annihilate" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
 
 What is Atlas’s win rate right now?
 
-49.07% at Mythical Glory over the last 7 days and 50.73% across all ranks over 30 days, as of 2 December 2026.
+49.10% at Mythical Glory over the last 7 days and 50.65% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Atlas play?
 
@@ -447,11 +447,11 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 7.4%) and wins 49.1%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.8% of matches (banned in 7.3%) and wins 49.1%.
 
 What is the best build for Atlas?
 
-A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.84% of matches.
+A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.87% of matches.
 
 When was Atlas last changed?
 

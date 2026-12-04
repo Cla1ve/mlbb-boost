@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.59% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.61% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -236,14 +236,14 @@ In the laning phase, use Cecilion's 2nd Skill to pull enemies together, then rep
 
 ### When strongest
 
-Even through the game, from 50.0% to 51.8%. Pick fights by your items rather than the clock.
+Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock.
 
-1.  **51.8**10–12 min
-2.  **50.2**12–14 min
+1.  **51.5**10–12 min
+2.  **50.1**12–14 min
 3.  **50.0**14–16 min
 4.  **50.6**16–18 min
 5.  **51.4**18–20 min
-6.  **50.8**20+ min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -350,10 +350,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.3%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/harith.webp)Harith+1.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## Cecilion skins
 
@@ -405,11 +405,11 @@ Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Phove
 
 How do you play Cecilion?
 
-Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
+Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
 
 What is Cecilion’s win rate right now?
 
-50.59% at Mythical Glory over the last 7 days and 50.71% across all ranks over 30 days, as of 2 December 2026.
+50.61% at Mythical Glory over the last 7 days and 50.69% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -421,7 +421,7 @@ Tier C, #62 of 133 heroes and #17 among mages. In professional games over the la
 
 What is the best build for Cecilion?
 
-A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 55.20% of matches.
+A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 55.12% of matches.
 
 When was Cecilion last changed?
 

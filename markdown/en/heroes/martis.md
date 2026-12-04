@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.6%**![](/images/ranks/Epic.webp)Epic
-2.  **46.6%**![](/images/ranks/Legend.webp)Legend
+1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,10 +69,10 @@ Mythical Glory, 7 days
 ### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -215,14 +215,14 @@ In the laning phase, initiate with Martis' 1st Skill to gather enemies and slow 
 
 ### When strongest
 
-Stronger early: 49.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock.
 
-1.  **49.1**10–12 min
+1.  **49.0**10–12 min
 2.  **48.3**12–14 min
-3.  **48.2**14–16 min
-4.  **47.8**16–18 min
-5.  **47.3**18–20 min
-6.  **47.7**20+ min
+3.  **48.0**14–16 min
+4.  **47.7**16–18 min
+5.  **47.4**18–20 min
+6.  **47.5**20+ min
 
 ### Level-up priority
 
@@ -291,7 +291,7 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who counters Martis
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ### Who Martis counters
 
@@ -302,9 +302,9 @@ Increased Martis's damage in the mid-to-late game.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/estes.webp)Estes+1.3%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.2%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/estes.webp)Estes+1.2%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Martis skins
 
@@ -330,15 +330,15 @@ No one knows how many years passed before Martis reached the final secret world,
 
 Who counters Martis in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Sora and Khufra.
+Over the last 30 days the toughest opponents are Saber, Moskov, Chip, Khufra and Sora.
 
 How do you play Martis?
 
-Level "Asura Aura" first and take the ultimate whenever it is available. Stronger early: 49.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
+Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
 
 What is Martis’s win rate right now?
 
-47.38% at Mythical Glory over the last 7 days and 47.18% across all ranks over 30 days, as of 2 December 2026.
+47.38% at Mythical Glory over the last 7 days and 47.18% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Martis play?
 
@@ -346,11 +346,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #108 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.2%) and wins 47.4%.
+Tier D, #108 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 47.4%.
 
 What is the best build for Martis?
 
-A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.94% of matches.
+A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.91% of matches.
 
 When was Martis last changed?
 

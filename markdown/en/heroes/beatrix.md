@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.39% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -255,13 +255,13 @@ In the laning phase, we recommend using Renner as Beatrix's primary weapon and W
 
 ### When strongest
 
-Even through the game, from 49.3% to 52.7%. Pick fights by your items rather than the clock.
+Even through the game, from 49.2% to 52.8%. Pick fights by your items rather than the clock.
 
-1.  **52.7**10–12 min
-2.  **50.1**12–14 min
-3.  **49.3**14–16 min
-4.  **49.7**16–18 min
-5.  **50.3**18–20 min
+1.  **52.8**10–12 min
+2.  **50.0**12–14 min
+3.  **49.2**14–16 min
+4.  **49.6**16–18 min
+5.  **50.2**18–20 min
 6.  **50.6**20+ min
 
 ### Level-up priority
@@ -351,7 +351,7 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 
 ### Who counters Beatrix
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ### Who Beatrix counters
 
@@ -361,10 +361,10 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+6.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Diggie+4.8%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Baxia+3.5%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+2.4%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/harith.webp)Harith+6.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/diggie.webp)Diggie+5.1%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Baxia+3.3%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+2.5%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Beatrix skins
 
@@ -418,15 +418,15 @@ Responsible for averting a crisis in Eruditio, Beatrix finally earned herself an
 
 Who counters Beatrix in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick and Baxia.
+Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick and Minotaur.
 
 How do you play Beatrix?
 
-Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.3% to 52.7%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
+Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 52.8%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
 
 What is Beatrix’s win rate right now?
 
-50.39% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 2 December 2026.
+50.36% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -438,7 +438,7 @@ Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the
 
 What is the best build for Beatrix?
 
-A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 51.61% of matches.
+A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 51.67% of matches.
 
 When was Beatrix last changed?
 

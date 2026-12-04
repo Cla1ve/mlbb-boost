@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 1.  **43.2%**![](/images/ranks/Epic.webp)Epic
 2.  **41.7%**![](/images/ranks/Legend.webp)Legend
 3.  **41.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
 
@@ -201,11 +201,11 @@ In teamfights, use Granger's Ultimate to poke from a safe distance and continue 
 
 ### When strongest
 
-Stronger early: 47.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 47.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **47.3**10–12 min
-2.  **43.4**12–14 min
-3.  **40.8**14–16 min
+1.  **47.9**10–12 min
+2.  **43.7**12–14 min
+3.  **41.0**14–16 min
 4.  **40.5**16–18 min
 5.  **40.7**18–20 min
 6.  **43.7**20+ min
@@ -283,16 +283,16 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 ### Who Granger counters
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Best teammates for Granger
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+8.6%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Floryn+5.9%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Harith+4.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+3.3%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Baxia+8.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Granger skins
 
@@ -370,11 +370,11 @@ Over the last 30 days the toughest opponents are Karina, Beatrix, Diggie, Ixia a
 
 How do you play Granger?
 
-Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 47.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
+Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 47.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
 
 What is Granger’s win rate right now?
 
-44.02% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 2 December 2026.
+44.02% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Granger play?
 
@@ -386,7 +386,7 @@ Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the
 
 What is the best build for Granger?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.50% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.80% of matches.
 
 When was Granger last changed?
 

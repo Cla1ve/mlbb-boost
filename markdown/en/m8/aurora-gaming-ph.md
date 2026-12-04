@@ -214,11 +214,13 @@ place 4
 
 $15,360
 
-2024-12-06
+2024-12-04
 
 M6 World Championship
 
 place 12
+
+0:2
 
 $16,000
 
