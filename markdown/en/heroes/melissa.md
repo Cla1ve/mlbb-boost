@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.23**November 11, 2026_▲_BuffLast patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#melissa)[**Patch 2.2.23**November 11, 2026_▲_BuffLast patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)
 
 ### More marksmen on this lane
 
@@ -362,6 +362,18 @@ The field will move with Melissa once, when she's about to move out of the bound
 
 ## Melissa patch history
 
+Test servernot in the game yet
+
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#melissa)December 4, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/melissa-1.webp)Skill 1_▲_
+
+-   Cooldown5–3.5s→4–2.5s
+
+#### ![](/images/mlbb/skills/melissa-2.webp)Skill 2_▲_
+
+-   Cooldown9–6s→7.5–6s
+
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)November 11, 2026_▲_Buff
 
 Last patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.
@@ -548,4 +560,4 @@ A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Mal
 
 When was Melissa last changed?
 
-In patch 2.2.23 (November 11, 2026) Melissa was buffed.
+In patch 2.2.23 (November 11, 2026) Melissa was buffed. The test server (2.2.38) already has another buff coming.

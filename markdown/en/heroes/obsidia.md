@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)[**Patch 2.1.95a**August 25, 2026_▲_BuffTo improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking.](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)
+[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#obsidia)[**Patch 2.1.95a**August 25, 2026_▲_BuffTo improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking.](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)
 
 ### More marksmen on this lane
 
@@ -326,6 +326,12 @@ While tethered, Obsidia can move through obstacles and use Basic Attacks while m
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#obsidia)December 4, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
+
+-   Damage275–450 (+80% Total Physical Attack)→275–450 (+70% Total Physical Attack)
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)November 26, 2026_▼_Nerf
 
 #### Attributes_▼_
@@ -522,4 +528,4 @@ A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff,
 
 When was Obsidia last changed?
 
-In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.36) already has another nerf coming.
+In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.38) already has another nerf coming.

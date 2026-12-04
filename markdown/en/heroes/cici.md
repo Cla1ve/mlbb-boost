@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#cici)[**Patch 2.2.16**September 16, 2026_▲_BuffSlightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights.](https://boostmlbb.ru/en/patches/2-2-16.html#cici)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#cici)[**Patch 2.2.16**September 16, 2026_▲_BuffSlightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights.](https://boostmlbb.ru/en/patches/2-2-16.html#cici)
 
 ### More fighters on this lane
 
@@ -350,6 +350,12 @@ During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the 
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#cici)December 4, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/cici-1.webp)Skill 1_▲_
+
+-   Base damage50/56/64/74/86/100→65/70/76/83/91/100
+
 #### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#cici)November 19, 2026_▼_Nerf
 
 #### ![](/images/mlbb/skills/cici-1.webp)Skill 1_◆_
@@ -564,4 +570,4 @@ A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Orac
 
 When was Cici last changed?
 
-In patch 2.2.16 (September 16, 2026) Cici was buffed. The test server (2.2.34) already has another nerf coming.
+In patch 2.2.16 (September 16, 2026) Cici was buffed. The test server (2.2.38) already has another buff coming.

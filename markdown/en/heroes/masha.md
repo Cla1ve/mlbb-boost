@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest serverMasha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)[**Patch 2.2.23**November 11, 2026_▼_NerfTo improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2.](https://boostmlbb.ru/en/patches/2-2-23.html#masha)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverMasha gets stronger early and mid-game combat and slightly weaker late-game performance.](https://boostmlbb.ru/en/patches/test/2-2-38.html#masha)[**Patch 2.2.23**November 11, 2026_▼_NerfTo improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2.](https://boostmlbb.ru/en/patches/2-2-23.html#masha)
 
 ### More tanks on this lane
 
@@ -376,6 +376,22 @@ Masha charges toward an enemy hero, dealing 300 (+50% Extra Max HP) Physical Dam
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#masha)December 4, 2026_▲_Buff
+
+Masha gets stronger early and mid-game combat and slightly weaker late-game performance.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Passive_◆_
+
+-   Damaging creeps no longer grants Feral. Skills can now break the target’s Wound.
+-   Enhanced Basic Attacks after breaking a Wound3→2
+-   Attack Speed boost30%→60%
+-   Enhanced Basic Attack damage2 (+ 0.2 × hero level + 0.5% Extra Physical Attack)% of the target’s Max HP→3.5 (+1% Extra Physical Attack)% of the target’s Max HP
+-   Passive HP recovery from enhanced Basic Attacks(3% + 0.2 × hero level)% of own Max HP→150 + 15 × hero level
+
+#### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▲_
+
+-   Damage60–110→100–175
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)November 26, 2026_▼_Nerf
 
 Masha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.
@@ -497,4 +513,4 @@ A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demo
 
 When was Masha last changed?
 
-In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.36) already has another nerf coming.
+In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.38) already has another buff coming.

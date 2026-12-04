@@ -77,7 +77,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#natalia)
+[**Патч 2.2.38**4 декабря 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#natalia)
 
 ### Другие убийцы этой линии
 
@@ -277,6 +277,24 @@ D
 
 Тестовый серверещё не в игре
 
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#natalia)4 декабря 2026_◆_Изменён
+
+The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
+
+-   Conceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.
+-   Enhanced Basic Attacks now deal 110% damage to creeps.
+
+#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▼_
+
+-   Smoke duration6 с→5 с
+
+#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_◆_
+
+-   Natalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.
+-   Damage per hit110–220 (+85% дополнительной физической атаки)→80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP
+
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#natalia)26 ноября 2026_◆_Изменён
 
 #### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▼_
@@ -401,4 +419,4 @@ D
 
 Когда последний раз меняли Наталью?
 
-На тестовом сервере (2.2.36) уже готовят новые правки.
+На тестовом сервере (2.2.38) уже готовят новые правки.

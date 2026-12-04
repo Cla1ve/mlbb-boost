@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.67**April 22, 2026_▲_BuffSlightly increased the hero's early-game laning capability.](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverWanwan gains more damage in the mid-to-late game.](https://boostmlbb.ru/en/patches/test/2-2-38.html#wanwan)[**Patch 2.1.67**April 22, 2026_▲_BuffSlightly increased the hero's early-game laning capability.](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)
 
 ### More marksmen on this lane
 
@@ -269,6 +269,20 @@ Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit 
 
 ## Wanwan patch history
 
+Test servernot in the game yet
+
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#wanwan)December 4, 2026_▲_Buff
+
+Wanwan gains more damage in the mid-to-late game.
+
+#### ![](/images/mlbb/skills/wanwan-0.webp)Passive_▲_
+
+-   Extra damage for exposing a weakness67 + 3 × hero level→20 (+50% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/wanwan-3.webp)Ultimate_▲_
+
+-   Total Physical Attack bonus35%→40%
+
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)April 22, 2026_▲_Buff
 
 Slightly increased the hero's early-game laning capability.
@@ -360,4 +374,4 @@ A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold
 
 When was Wanwan last changed?
 
-In patch 2.1.67 (April 22, 2026) Wanwan was buffed.
+In patch 2.1.67 (April 22, 2026) Wanwan was buffed. The test server (2.2.38) already has another buff coming.

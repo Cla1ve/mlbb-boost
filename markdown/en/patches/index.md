@@ -7,33 +7,32 @@ language: en
 
 # MLBB patches and updates
 
-Live server 2.2.23 · test server 2.2.36
+Live server 2.2.23 · test server 2.2.38
 
  [![](/images/skins/art/popol-and-kupa/icefield-companions.webp) Live server · current**2.2.23**November 11, 2026Revamp of Popol and Kupa, buffs for Aldous, Freya and Kaja and more, nerfs to Atlas, Gloo and Masha
 
 -   _✦_**1**revamped
 -   _▲_**6**buffs
 -   _▼_**3**nerfs
--   _◆_**4**adjusted](https://boostmlbb.ru/en/patches/2-2-23.html) [![](/images/skins/art/masha/wild-oats-fist.webp) Test server**2.2.36**November 26, 2026New hero Noctis, buffs for Lancelot, Benedetta and Popol and Kupa and more, nerfs to Edith, Esmeralda and Ruby and more
+-   _◆_**4**adjusted](https://boostmlbb.ru/en/patches/2-2-23.html) [![](/images/skins/art/barats/dino-rider.webp) Test server**2.2.38**December 4, 2026Buffs for Masha, Lukas and X.Borg and more, nerfs to Barats, Obsidia and Kalea
 
--   _✦_**1**new heroes
--   _▲_**8**buffs
--   _▼_**10**nerfs
--   _◆_**6**adjusted](https://boostmlbb.ru/en/patches/test/2-2-36.html)
+-   _▲_**9**buffs
+-   _▼_**3**nerfs
+-   _◆_**3**adjusted](https://boostmlbb.ru/en/patches/test/2-2-38.html)
 
 ## Coming in the next patch
 
 [All test server changes](https://boostmlbb.ru/en/patches/test/)
 
-### _▲_Buffs**22**
+### _▲_Buffs**27**
 
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa2.2.36](https://boostmlbb.ru/en/patches/test/#popol-and-kupa)
--   [![](/images/heroes/x-borg.webp)X.Borg2.2.36](https://boostmlbb.ru/en/patches/test/#x-borg)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa2.2.38](https://boostmlbb.ru/en/patches/test/#popol-and-kupa)
+-   [![](/images/heroes/x-borg.webp)X.Borg2.2.38](https://boostmlbb.ru/en/patches/test/#x-borg)
 -   [![](/images/heroes/silvanna.webp)Silvanna2.2.34](https://boostmlbb.ru/en/patches/test/#silvanna)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong2.2.34](https://boostmlbb.ru/en/patches/test/#yu-zhong)
--   [![](/images/heroes/barats.webp)Barats2.2.34](https://boostmlbb.ru/en/patches/test/#barats)
 -   [![](/images/heroes/phoveus.webp)Phoveus2.2.34](https://boostmlbb.ru/en/patches/test/#phoveus)
 -   [![](/images/heroes/arlott.webp)Arlott2.2.34](https://boostmlbb.ru/en/patches/test/#arlott)
+-   [![](/images/heroes/cici.webp)Cici2.2.38](https://boostmlbb.ru/en/patches/test/#cici)
 -   [![](/images/heroes/alice.webp)Alice2.2.34](https://boostmlbb.ru/en/patches/test/#alice)
 -   [![](/images/heroes/zilong.webp)Zilong2.2.34](https://boostmlbb.ru/en/patches/test/#zilong)
 -   [![](/images/heroes/freya.webp)Freya2.2.36](https://boostmlbb.ru/en/patches/test/#freya)
@@ -44,39 +43,42 @@ Live server 2.2.23 · test server 2.2.36
 -   [![](/images/heroes/minsitthar.webp)Minsitthar2.2.34](https://boostmlbb.ru/en/patches/test/#minsitthar)
 -   [![](/images/heroes/guinevere.webp)Guinevere2.2.34](https://boostmlbb.ru/en/patches/test/#guinevere)
 -   [![](/images/heroes/terizla.webp)Terizla2.2.34](https://boostmlbb.ru/en/patches/test/#terizla)
--   [![](/images/heroes/lancelot.webp)Lancelot2.2.36](https://boostmlbb.ru/en/patches/test/#lancelot)
+-   [![](/images/heroes/lancelot.webp)Lancelot2.2.38](https://boostmlbb.ru/en/patches/test/#lancelot)
 -   [![](/images/heroes/benedetta.webp)Benedetta2.2.36](https://boostmlbb.ru/en/patches/test/#benedetta)
+-   [![](/images/heroes/masha.webp)Masha2.2.38](https://boostmlbb.ru/en/patches/test/#masha)
+-   [![](/images/heroes/lukas.webp)Lukas2.2.38](https://boostmlbb.ru/en/patches/test/#lukas)
 -   [![](/images/heroes/mathilda.webp)Mathilda2.2.36](https://boostmlbb.ru/en/patches/test/#mathilda)
 -   [![](/images/heroes/joy.webp)Joy2.2.36](https://boostmlbb.ru/en/patches/test/#joy)
 -   [![](/images/heroes/franco.webp)Franco2.2.36](https://boostmlbb.ru/en/patches/test/#franco)
+-   [![](/images/heroes/melissa.webp)Melissa2.2.38](https://boostmlbb.ru/en/patches/test/#melissa)
+-   [![](/images/heroes/wanwan.webp)Wanwan2.2.38](https://boostmlbb.ru/en/patches/test/#wanwan)
+-   [![](/images/heroes/natan.webp)Natan2.2.38](https://boostmlbb.ru/en/patches/test/#natan)
 
-### _▼_Nerfs**13**
+### _▼_Nerfs**10**
 
--   [![](/images/heroes/ixia.webp)Ixia2.2.36](https://boostmlbb.ru/en/patches/test/#ixia)
 -   [![](/images/heroes/atlas.webp)Atlas2.2.32](https://boostmlbb.ru/en/patches/test/#atlas)
+-   [![](/images/heroes/barats.webp)Barats2.2.38](https://boostmlbb.ru/en/patches/test/#barats)
 -   [![](/images/heroes/paquito.webp)Paquito2.2.34](https://boostmlbb.ru/en/patches/test/#paquito)
 -   [![](/images/heroes/edith.webp)Edith2.2.36](https://boostmlbb.ru/en/patches/test/#edith)
--   [![](/images/heroes/cici.webp)Cici2.2.34](https://boostmlbb.ru/en/patches/test/#cici)
 -   [![](/images/heroes/ruby.webp)Ruby2.2.36](https://boostmlbb.ru/en/patches/test/#ruby)
--   [![](/images/heroes/argus.webp)Argus2.2.36](https://boostmlbb.ru/en/patches/test/#argus)
 -   [![](/images/heroes/jawhead.webp)Jawhead2.2.36](https://boostmlbb.ru/en/patches/test/#jawhead)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda2.2.36](https://boostmlbb.ru/en/patches/test/#esmeralda)
 -   [![](/images/heroes/nolan.webp)Nolan2.2.36](https://boostmlbb.ru/en/patches/test/#nolan)
--   [![](/images/heroes/masha.webp)Masha2.2.36](https://boostmlbb.ru/en/patches/test/#masha)
--   [![](/images/heroes/obsidia.webp)Obsidia2.2.36](https://boostmlbb.ru/en/patches/test/#obsidia)
--   [![](/images/heroes/kalea.webp)Kalea2.2.36](https://boostmlbb.ru/en/patches/test/#kalea)
+-   [![](/images/heroes/obsidia.webp)Obsidia2.2.38](https://boostmlbb.ru/en/patches/test/#obsidia)
+-   [![](/images/heroes/kalea.webp)Kalea2.2.38](https://boostmlbb.ru/en/patches/test/#kalea)
 
-### _◆_Changes**10**
+### _◆_Changes**11**
 
--   [![](/images/heroes/natalia.webp)Natalia2.2.36](https://boostmlbb.ru/en/patches/test/#natalia)
+-   [![](/images/heroes/ixia.webp)Ixia2.2.38](https://boostmlbb.ru/en/patches/test/#ixia)
+-   [![](/images/heroes/natalia.webp)Natalia2.2.38](https://boostmlbb.ru/en/patches/test/#natalia)
 -   [![](/images/patches/heroes/dori.webp)Dori2.2.32](https://boostmlbb.ru/en/patches/test/#dori)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca2.2.32](https://boostmlbb.ru/en/patches/test/#gatotkaca)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth2.2.36](https://boostmlbb.ru/en/patches/test/#dyrroth)
 -   [![](/images/heroes/sora.webp)Sora2.2.34](https://boostmlbb.ru/en/patches/test/#sora)
 -   [![](/images/heroes/sun.webp)Sun2.2.36](https://boostmlbb.ru/en/patches/test/#sun)
 -   [![](/images/heroes/chou.webp)Chou2.2.36](https://boostmlbb.ru/en/patches/test/#chou)
+-   [![](/images/heroes/argus.webp)Argus2.2.38](https://boostmlbb.ru/en/patches/test/#argus)
 -   [![](/images/patches/heroes/noctis.webp)Noctis2.2.36](https://boostmlbb.ru/en/patches/test/#noctis)
--   [![](/images/heroes/lukas.webp)Lukas2.2.36](https://boostmlbb.ru/en/patches/test/#lukas)
 -   [![](/images/heroes/angela.webp)Angela2.2.36](https://boostmlbb.ru/en/patches/test/#angela)
 
 ## All live server patches
@@ -190,7 +192,7 @@ The last patch you playedPatch 2.2.16a · October 14, 2026Patch 2.2.16 · Septem
 
 What is the current MLBB patch?
 
-2.2.23, released on the live server on November 11, 2026. The test server is already on 2.2.36 (November 26, 2026).
+2.2.23, released on the live server on November 11, 2026. The test server is already on 2.2.38 (December 4, 2026).
 
 When is the next patch?
 

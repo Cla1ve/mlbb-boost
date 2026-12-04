@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest serverLancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.](https://boostmlbb.ru/en/patches/test/2-2-36.html#lancelot)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#lancelot)
 
 ### More assassins on this lane
 
@@ -271,6 +271,12 @@ After a short delay, Lancelot performs an executioner's strike in the target dir
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#lancelot)December 4, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▲_
+
+-   Damage bonus applies toSkills only→Skills and Basic Attacks
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lancelot)November 26, 2026_▲_Buff
 
 Lancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.
@@ -407,4 +413,4 @@ A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Que
 
 When was Lancelot last changed?
 
-The test server (2.2.36) already has another buff coming.
+The test server (2.2.38) already has another buff coming.

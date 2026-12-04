@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#kalea)[**Patch 2.2.16a**October 14, 2026_▲_BuffKalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)
+[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#kalea)[**Patch 2.2.16a**October 14, 2026_▲_BuffKalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)
 
 ### More fighters on this lane
 
@@ -316,6 +316,12 @@ Kalea grabs an enemy hero with her tail and slams them down in the Joystick's di
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#kalea)December 4, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
+
+-   HP Regen12% of Max HP→10 (+ 0.2 × hero level)% of Max HP
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#kalea)November 26, 2026_▼_Nerf
 
 #### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
@@ -483,4 +489,4 @@ A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldr
 
 When was Kalea last changed?
 
-In patch 2.2.16a (October 14, 2026) Kalea was buffed. The test server (2.2.36) already has another nerf coming.
+In patch 2.2.16a (October 14, 2026) Kalea was buffed. The test server (2.2.38) already has another nerf coming.

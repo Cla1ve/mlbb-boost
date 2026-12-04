@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#argus)[**Patch 2.2.16**September 16, 2026_▲_BuffBased on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus.](https://boostmlbb.ru/en/patches/2-2-16.html#argus)
+[**Patch 2.2.38**December 4, 2026_◆_Adjustedtest serverSome earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.](https://boostmlbb.ru/en/patches/test/2-2-38.html#argus)[**Patch 2.2.16**September 16, 2026_▲_BuffBased on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus.](https://boostmlbb.ru/en/patches/2-2-16.html#argus)
 
 ### More fighters on this lane
 
@@ -281,6 +281,19 @@ Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+
 ## Argus patch history
 
 Test servernot in the game yet
+
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#argus)December 4, 2026_◆_Adjusted
+
+Some earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_◆_
+
+-   Damage120/132/144/156/168/180 (+100% Total Physical Attack)→130/155/185/220/260/305 (+80% Total Physical Attack)
+-   Attack Speed bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
+
+-   Base damage300/450/600→300/450/700
 
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#argus)November 26, 2026_▼_Nerf
 
@@ -514,4 +527,4 @@ A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker
 
 When was Argus last changed?
 
-In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.36) already has another nerf coming.
+In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.38) already has another adjusted coming.

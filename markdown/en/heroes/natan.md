@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.67**April 22, 2026_▼_NerfAdjusted the hero to align with Marksman attributes and Mana Cost adjustments.](https://boostmlbb.ru/en/patches/2-1-67.html#natan)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverNatan can build stacks more easily when fighting away from minion waves.](https://boostmlbb.ru/en/patches/test/2-2-38.html#natan)[**Patch 2.1.67**April 22, 2026_▼_NerfAdjusted the hero to align with Marksman attributes and Mana Cost adjustments.](https://boostmlbb.ru/en/patches/2-1-67.html#natan)
 
 ### More marksmen on this lane
 
@@ -277,6 +277,16 @@ Each cast reduces other skills' remaining cooldowns by 50%. The Reverse-Clone wi
 
 ## Natan patch history
 
+Test servernot in the game yet
+
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#natan)December 4, 2026_▲_Buff
+
+Natan can build stacks more easily when fighting away from minion waves.
+
+#### ![](/images/mlbb/skills/natan-0.webp)Passive_▲_
+
+-   Skill hits on enemy heroes or summoned units grant 2 stacks of Entanglement.
+
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#natan)April 22, 2026_▼_Nerf
 
 Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
@@ -433,4 +443,4 @@ A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, 
 
 When was Natan last changed?
 
-In patch 2.1.67 (April 22, 2026) Natan was nerfed.
+In patch 2.1.67 (April 22, 2026) Natan was nerfed. The test server (2.2.38) already has another buff coming.

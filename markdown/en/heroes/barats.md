@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#barats)[**Patch 2.1.40**December 25, 2025_▲_BuffThe payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.](https://boostmlbb.ru/en/patches/2-1-40.html#barats)
+[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#barats)[**Patch 2.1.40**December 25, 2025_▲_BuffThe payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.](https://boostmlbb.ru/en/patches/2-1-40.html#barats)
 
 ### More tanks on this lane
 
@@ -296,6 +296,13 @@ If Detona successfully devours an enemy, he immediately gains max stacks of Big 
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#barats)December 4, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/barats-1.webp)Skill 1_▼_
+
+-   Oil base damage60/75/95/120/150/185→60/75/92/112/135/160
+-   Detonation base damage120/150/190/240/300/370→120/150/185/225/270/320
+
 #### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#barats)November 19, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/barats-1.webp)Skill 1_◆_
@@ -421,4 +428,4 @@ A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guard
 
 When was Barats last changed?
 
-In patch 2.1.40 (December 25, 2025) Barats was buffed. The test server (2.2.34) already has another buff coming.
+In patch 2.1.40 (December 25, 2025) Barats was buffed. The test server (2.2.38) already has another nerf coming.

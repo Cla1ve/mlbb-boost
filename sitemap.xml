@@ -5590,11 +5590,11 @@
   </url>
   <url>
     <loc>https://boostmlbb.ru/patches/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://boostmlbb.ru/patches/test/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://boostmlbb.ru/patches/2-2-23.html</loc>
@@ -5773,6 +5773,10 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://boostmlbb.ru/glossary/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://boostmlbb.ru/en/glossary/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://boostmlbb.ru/glossary/"/>
+  </url>
+  <url>
+    <loc>https://boostmlbb.ru/patches/test/2-2-38.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://boostmlbb.ru/news/</loc>

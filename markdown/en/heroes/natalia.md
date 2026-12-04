@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#natalia)
+[**Patch 2.2.38**December 4, 2026_◆_Adjustedtest serverThe revamped Natalia now unlocks bush Conceal with her Ultimate.](https://boostmlbb.ru/en/patches/test/2-2-38.html#natalia)
 
 ### More assassins on this lane
 
@@ -277,6 +277,24 @@ Cooldown **3 s**
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#natalia)December 4, 2026_◆_Adjusted
+
+The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Passive_◆_
+
+-   Conceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.
+-   Enhanced Basic Attacks now deal 110% damage to creeps.
+
+#### ![](/images/mlbb/skills/natalia-2.webp)Skill 2_▼_
+
+-   Smoke duration6s→5s
+
+#### ![](/images/mlbb/skills/natalia-3.webp)Ultimate_◆_
+
+-   Natalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.
+-   Damage per hit110–220 (+85% Extra Physical Attack)→80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#natalia)November 26, 2026_◆_Adjusted
 
 #### ![](/images/mlbb/skills/natalia-0.webp)Passive_▼_
@@ -401,4 +419,4 @@ A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roa
 
 When was Natalia last changed?
 
-The test server (2.2.36) already has another adjusted coming.
+The test server (2.2.38) already has another adjusted coming.

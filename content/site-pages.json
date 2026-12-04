@@ -6786,12 +6786,12 @@
     },
     {
       "pathname": "/patches/",
-      "lastmod": "2026-11-30",
+      "lastmod": "2026-12-04",
       "ruOnly": true
     },
     {
       "pathname": "/patches/test/",
-      "lastmod": "2026-11-30",
+      "lastmod": "2026-12-04",
       "ruOnly": true
     },
     {
@@ -7006,6 +7006,11 @@
     {
       "pathname": "/en/glossary/",
       "lastmod": "2026-12-01"
+    },
+    {
+      "pathname": "/patches/test/2-2-38.html",
+      "lastmod": "2026-12-04",
+      "ruOnly": true
     }
   ]
 }

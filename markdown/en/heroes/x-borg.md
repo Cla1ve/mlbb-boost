@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#x-borg)[**Patch 2.1.88**June 17, 2026_▲_BuffNew: Damage Dealt +4%](https://boostmlbb.ru/en/patches/2-1-88.html#x-borg)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#x-borg)[**Patch 2.1.88**June 17, 2026_▲_BuffNew: Damage Dealt +4%](https://boostmlbb.ru/en/patches/2-1-88.html#x-borg)
 
 ### More fighters on this lane
 
@@ -279,6 +279,12 @@ After 3s, his mecha suit detonates, dealing 300 (+ 15% target's Max HP) True Dam
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#x-borg)December 4, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/x-borg-3.webp)Ultimate_▲_
+
+-   Base damage24/33/48→40/55/80
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#x-borg)November 26, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/x-borg-1.webp)Skill 1_▲_
@@ -412,4 +418,4 @@ A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Ora
 
 When was X.Borg last changed?
 
-In patch 2.1.88 (June 17, 2026) X.Borg was buffed. The test server (2.2.36) already has another buff coming.
+In patch 2.1.88 (June 17, 2026) X.Borg was buffed. The test server (2.2.38) already has another buff coming.

@@ -1,6 +1,6 @@
 ---
-title: "Тестовый сервер MLBB: патч 2.2.36, что изменится в следующем обновлении"
-description: "Изменения тестового сервера Mobile Legends после патча 2.2.23: каких героев усилят и ослабят в следующем обновлении. Последний патч — 2.2.36 от 26 ноября 2026."
+title: "Тестовый сервер MLBB: патч 2.2.38, что изменится в следующем обновлении"
+description: "Изменения тестового сервера Mobile Legends после патча 2.2.23: каких героев усилят и ослабят в следующем обновлении. Последний патч — 2.2.38 от 4 декабря 2026."
 canonical: https://boostmlbb.ru/patches/test/
 language: ru
 ---
@@ -9,26 +9,25 @@ language: ru
 
 # Тестовый сервер MLBB
 
-3 патча после основного 2.2.23
+4 патча после основного 2.2.23
 
- [![](/images/skins/art/masha/wild-oats-fist.webp) Тестовый сервер**2.2.36**26 ноября 2026Новый герой Ноктис; усилены Ланселот, Бенедетта и Пополь и Купа и другие; ослаблены Эдит, Эсмеральда и Руби и другие
+ [![](/images/skins/art/barats/dino-rider.webp) Тестовый сервер**2.2.38**4 декабря 2026Усилены Маша, Лукас и Икс.Борг и другие; ослаблены Бартс, Обсидия и Калеа
 
--   _✦_**1**новый герой
--   _▲_**8**баффов
--   _▼_**10**нерфов
--   _◆_**6**изменений](https://boostmlbb.ru/patches/test/2-2-36.html)
+-   _▲_**9**баффов
+-   _▼_**3**нерфа
+-   _◆_**3**изменения](https://boostmlbb.ru/patches/test/2-2-38.html)
 
 ## Что изменится после 2.2.23
 
-### _▲_Усилят**22**
+### _▲_Усилят**27**
 
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа2.2.36](https://boostmlbb.ru/#popol-and-kupa)
--   [![](/images/heroes/x-borg.webp)Икс.Борг2.2.36](https://boostmlbb.ru/#x-borg)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа2.2.38](https://boostmlbb.ru/#popol-and-kupa)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг2.2.38](https://boostmlbb.ru/#x-borg)
 -   [![](/images/heroes/silvanna.webp)Сильвана2.2.34](https://boostmlbb.ru/#silvanna)
 -   [![](/images/heroes/yu-zhong.webp)Чонг2.2.34](https://boostmlbb.ru/#yu-zhong)
--   [![](/images/heroes/barats.webp)Бартс2.2.34](https://boostmlbb.ru/#barats)
 -   [![](/images/heroes/phoveus.webp)Фовиус2.2.34](https://boostmlbb.ru/#phoveus)
 -   [![](/images/heroes/arlott.webp)Арлотт2.2.34](https://boostmlbb.ru/#arlott)
+-   [![](/images/heroes/cici.webp)Чичи2.2.38](https://boostmlbb.ru/#cici)
 -   [![](/images/heroes/alice.webp)Алиса2.2.34](https://boostmlbb.ru/#alice)
 -   [![](/images/heroes/zilong.webp)Зилонг2.2.34](https://boostmlbb.ru/#zilong)
 -   [![](/images/heroes/freya.webp)Фрейя2.2.36](https://boostmlbb.ru/#freya)
@@ -39,39 +38,42 @@ language: ru
 -   [![](/images/heroes/minsitthar.webp)Минситтар2.2.34](https://boostmlbb.ru/#minsitthar)
 -   [![](/images/heroes/guinevere.webp)Гвиневра2.2.34](https://boostmlbb.ru/#guinevere)
 -   [![](/images/heroes/terizla.webp)Тэризла2.2.34](https://boostmlbb.ru/#terizla)
--   [![](/images/heroes/lancelot.webp)Ланселот2.2.36](https://boostmlbb.ru/#lancelot)
+-   [![](/images/heroes/lancelot.webp)Ланселот2.2.38](https://boostmlbb.ru/#lancelot)
 -   [![](/images/heroes/benedetta.webp)Бенедетта2.2.36](https://boostmlbb.ru/#benedetta)
+-   [![](/images/heroes/masha.webp)Маша2.2.38](https://boostmlbb.ru/#masha)
+-   [![](/images/heroes/lukas.webp)Лукас2.2.38](https://boostmlbb.ru/#lukas)
 -   [![](/images/heroes/mathilda.webp)Матильда2.2.36](https://boostmlbb.ru/#mathilda)
 -   [![](/images/heroes/joy.webp)Джой2.2.36](https://boostmlbb.ru/#joy)
 -   [![](/images/heroes/franco.webp)Франко2.2.36](https://boostmlbb.ru/#franco)
+-   [![](/images/heroes/melissa.webp)Мелисса2.2.38](https://boostmlbb.ru/#melissa)
+-   [![](/images/heroes/wanwan.webp)Ванван2.2.38](https://boostmlbb.ru/#wanwan)
+-   [![](/images/heroes/natan.webp)Натан2.2.38](https://boostmlbb.ru/#natan)
 
-### _▼_Ослабят**13**
+### _▼_Ослабят**10**
 
--   [![](/images/heroes/ixia.webp)Иксия2.2.36](https://boostmlbb.ru/#ixia)
 -   [![](/images/heroes/atlas.webp)Атлас2.2.32](https://boostmlbb.ru/#atlas)
+-   [![](/images/heroes/barats.webp)Бартс2.2.38](https://boostmlbb.ru/#barats)
 -   [![](/images/heroes/paquito.webp)Пакито2.2.34](https://boostmlbb.ru/#paquito)
 -   [![](/images/heroes/edith.webp)Эдит2.2.36](https://boostmlbb.ru/#edith)
--   [![](/images/heroes/cici.webp)Чичи2.2.34](https://boostmlbb.ru/#cici)
 -   [![](/images/heroes/ruby.webp)Руби2.2.36](https://boostmlbb.ru/#ruby)
--   [![](/images/heroes/argus.webp)Аргус2.2.36](https://boostmlbb.ru/#argus)
 -   [![](/images/heroes/jawhead.webp)Кусака2.2.36](https://boostmlbb.ru/#jawhead)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда2.2.36](https://boostmlbb.ru/#esmeralda)
 -   [![](/images/heroes/nolan.webp)Нолан2.2.36](https://boostmlbb.ru/#nolan)
--   [![](/images/heroes/masha.webp)Маша2.2.36](https://boostmlbb.ru/#masha)
--   [![](/images/heroes/obsidia.webp)Обсидия2.2.36](https://boostmlbb.ru/#obsidia)
--   [![](/images/heroes/kalea.webp)Калеа2.2.36](https://boostmlbb.ru/#kalea)
+-   [![](/images/heroes/obsidia.webp)Обсидия2.2.38](https://boostmlbb.ru/#obsidia)
+-   [![](/images/heroes/kalea.webp)Калеа2.2.38](https://boostmlbb.ru/#kalea)
 
-### _◆_Изменят**10**
+### _◆_Изменят**11**
 
--   [![](/images/heroes/natalia.webp)Наталья2.2.36](https://boostmlbb.ru/#natalia)
+-   [![](/images/heroes/ixia.webp)Иксия2.2.38](https://boostmlbb.ru/#ixia)
+-   [![](/images/heroes/natalia.webp)Наталья2.2.38](https://boostmlbb.ru/#natalia)
 -   [![](/images/patches/heroes/dori.webp)Дори2.2.32](https://boostmlbb.ru/#dori)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача2.2.32](https://boostmlbb.ru/#gatotkaca)
 -   [![](/images/heroes/dyrroth.webp)Дариус2.2.36](https://boostmlbb.ru/#dyrroth)
 -   [![](/images/heroes/sora.webp)Сора2.2.34](https://boostmlbb.ru/#sora)
 -   [![](/images/heroes/sun.webp)Сан2.2.36](https://boostmlbb.ru/#sun)
 -   [![](/images/heroes/chou.webp)Чу2.2.36](https://boostmlbb.ru/#chou)
+-   [![](/images/heroes/argus.webp)Аргус2.2.38](https://boostmlbb.ru/#argus)
 -   [![](/images/patches/heroes/noctis.webp)Ноктис2.2.36](https://boostmlbb.ru/#noctis)
--   [![](/images/heroes/lukas.webp)Лукас2.2.36](https://boostmlbb.ru/#lukas)
 -   [![](/images/heroes/angela.webp)Ангела2.2.36](https://boostmlbb.ru/#angela)
 
 Все_▲_Баффы_▼_Нерфы_◆_Изменения
@@ -80,31 +82,260 @@ language: ru
 
 Ничего не нашлось. Выберите «Все» или измените запрос.
 
-![](/images/patches/heroes/noctis.webp)**Ноктис**Новый герой
+[![](/images/heroes/natalia.webp)**Наталья**Убийца](https://boostmlbb.ru/heroes/natalia.html)_◆_Изменён
 
-_✦_Новинка
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#natalia)4 декабря_◆_Изменён
 
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#noctis)26 ноября_✦_Новинка
+The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.
 
-Осколок света приходит на тестовый сервер. Ноктис перелетает через препятствия, сам выбирает место приземления и делает серию прыжков, попадая по врагам.
+#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
 
-#### Пассивный · Неугасимый
+-   Conceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.
+-   Enhanced Basic Attacks now deal 110% damage to creeps.
 
--   Ноктис восстанавливает ОЗ, трижды нанеся урон целям, кроме миньонов.
+#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▼_
 
-#### 1-й навык · Падающая звезда
+-   Smoke duration6 с→5 с
 
--   В полёте Ноктис ускоряется и пересекает препятствия. Он выбирает точку приземления, наносит физический урон по области и получает усиленную базовую атаку. Попадание ею даёт новый полёт — до трёх раз. Если во время «Падающей звезды» он получает смертельный урон, то погибает при приземлении.
+#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_◆_
 
-#### 2-й навык · Погоня за светом
+-   Natalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.
+-   Damage per hit110–220 (+85% дополнительной физической атаки)→80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP
 
--   Ноктис совершает рывок в выбранном направлении. «Погоня за светом» во время «Падающей звезды» продлевает полёт.
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#natalia)26 ноября_◆_Изменён
 
-#### Ультимейт · Туман
+#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▼_
 
--   Расширяющееся кольцо наносит физический урон и замедляет врагов. Ударившись о препятствие, оно один раз возвращается. Усиленная базовая атака по отмеченному вражескому герою снимает метку и даёт ещё один полёт. «Туман» во время «Падающей звезды» продлевает полёт и выпускает кольцо при приземлении.
+-   Наталья больше не получает 15% скорости передвижения при входе в маскировку, а пассивный рывок теряет 125% урона по монстрам.
+
+#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
+
+-   Перезарядка10–6 с→8–6 с
+
+#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_▲_
+
+-   Ультимейт задевает немного большую область.
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#natalia)19 ноября_▲_Бафф
+
+У обновлённой Натальи улучшены эффекты маскировки, переходы навыков и взаимодействие с дымом.
+
+Мы также изменили отображение её состояния во время ультимейта, чтобы она плавнее переходила от невидимости к засаде.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▲_
+
+-   Эффекты: плавнее переходы при входе в маскировку и выходе из неё.
+-   Урон рывка300 + 25 × ур. героя (+80% общей физической атаки)→360 + 30 × ур. героя (+80% общей физической атаки)
+
+#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▼_
+
+-   Урон навыка250–350 (+50% общей физической атаки)→200–300 (+50% общей физической атаки)
+
+#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▲_
+
+-   Новый эффект: Ультимейт теперь расширяет область дыма. Другие навыки расширяют её заметно сильнее.
+-   Перезарядка12–8 с→8 с на всех уровнях
+
+#### ![](/images/mlbb/skills/natalia-3.webp)3-й навык · Охота_▲_
+
+-   Изменение эффекта: Убрана неуязвимость во время ультимейта. Теперь Наталья всё время ультимейта остаётся в маскировке, а после него возвращается в прежнее состояние.
+-   Перезарядка34–26 с→28–16 с
+
+#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#natalia)12 ноября_◆_Изменён
+
+Откатили прошлонедельные изменения пассивного навыка Натальи и изменили урон рывка: базовый урон растёт с уровнем, крит наносит только бонус от физической атаки. Урон по монстрам вырос, 1-й навык наносит доп. урон миньонам.
+
+#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
+
+-   Убран эффект: Каждый 1% шанса крита превращается в 3 физической атаки.
+-   Убран эффект: Каждый 1% крит. урона превращается в 2 физической атаки.
+-   Урон рывка300 (+110% общей физической атаки)→300 (+25 × ур. героя) (+80% общей физической атаки)
+-   Крит. урон наносит только бонус от физической атаки.
+-   Новый эффект: Наносит монстрам 125% урона рывка.
+
+#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
+
+-   Новый эффект: Наносит миньонам 150% доп. урона.
+
+[![](/images/heroes/masha.webp)**Маша**Танк · Боец](https://boostmlbb.ru/heroes/masha.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#masha)4 декабря_▲_Бафф
+
+Masha gets stronger early and mid-game combat and slightly weaker late-game performance.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Пассивный · Первобытный пакт_◆_
+
+-   Damaging creeps no longer grants Feral. Skills can now break the target’s Wound.
+-   Enhanced Basic Attacks after breaking a Wound3→2
+-   Attack Speed boost30%→60%
+-   Урон усиленной базовой атаки2 (+ 0.2 × hero level + 0.5% Extra Physical Attack)% of the target’s Max HP→3.5 (+1% Extra Physical Attack)% of the target’s Max HP
+-   Passive HP recovery from enhanced Basic Attacks(3% + 0.2 × hero level)% of own Max HP→150 + 15 × ур. героя
+
+#### ![](/images/mlbb/skills/masha-2.webp)2-й навык · Взмах когтями_▲_
+
+-   Урон60–110→100–175
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#masha)26 ноября_▼_Нерф
+
+Маша теряет мобильность и контроль. Теперь её навыки наносят «Раны» миньонам, чтобы она быстрее чистила волны.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Пассивный · Первобытный пакт_▲_
+
+-   В «Дикости» Маша теряет бонус к устойчивости.
+-   Бонус скорости передвижения в «Дикости»15% + (1% × ур. героя)→15% на всех уровнях
+-   Бонус скорости атаки в «Дикости»15% + (1% × ур. героя)→30% на всех уровнях
+
+#### ![](/images/mlbb/skills/masha-1.webp)1-й навык · Свирепый взмах_◆_
+
+-   Урон250/290/330/370/410/450 (+55% общей физической атаки)→200/230/270/320/380/450 (+80% общей физической атаки)
+-   Навык теряет доп. урон по миньонам.
+
+#### ![](/images/mlbb/skills/masha-2.webp)2-й навык · Взмах когтями_▼_
+
+-   Потеря полосы ОЗ больше не сбрасывает перезарядку навыков.
+-   Замедление50% на 1 с→30% на 1,5 с
+-   Урон60/96/132/168/204/240 (+40% дополнительной физической атаки)→60/70/80/90/100/110 (+25% дополнительной физической атаки)
+
+#### ![](/images/mlbb/skills/masha-3.webp)Ультимейт · Яростное растерзание_▼_
+
+-   Урон300/450/600 (+50% доп. ОЗ)→200/350/600 (+120% общей физической атаки)
+-   Длительность оглушения1 с→0,5 с
+
+[![](/images/heroes/argus.webp)**Аргус**Боец](https://boostmlbb.ru/heroes/argus.html)_◆_Изменён
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#argus)4 декабря_◆_Изменён
+
+Some earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.
+
+#### ![](/images/mlbb/skills/argus-2.webp)2-й навык · Стремительный меч_◆_
+
+-   Урон120/132/144/156/168/180 (+100% общей физической атаки)→130/155/185/220/260/305 (+80% общей физической атаки)
+-   Attack Speed bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ультимейт · Бесконечное зло_▲_
+
+-   Базовый урон300/450/600→300/450/700
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#argus)26 ноября_▼_Нерф
+
+#### ![](/images/mlbb/skills/argus-0.webp)Пассивный · Милитарист_◆_
+
+-   Шанс крита20–50% в зависимости от уровня героя→30% на всех уровнях
+-   Урон «Демонического удара»6% макс. ОЗ цели→5% макс. ОЗ цели
+-   «Демонический удар» теперь замедляет врагов на 30% на 0,5 с.
+
+#### ![](/images/mlbb/skills/argus-1.webp)1-й навык · Демонический захват_▼_
+
+-   Замедление переходит с этого навыка на «Демонический удар».
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#argus)19 ноября_▲_Бафф
+
+#### ![](/images/mlbb/skills/argus-0.webp)Пассивный · Милитарист_◆_
+
+-   Урон «Демонического удара»90 (+25% общей физической атаки)→6% макс. ОЗ цели
+-   Убран эффект, игнорировавший 30% физической защиты цели.
+-   Шанс крита30% на всех уровнях→20% + 2% × ур. героя
+
+#### ![](/images/mlbb/skills/argus-1.webp)1-й навык · Демонический захват_▲_
+
+-   Замедление40% на 2 с→30% на 3 с
+
+#### ![](/images/mlbb/skills/argus-2.webp)2-й навык · Стремительный меч_◆_
+
+-   Урон120/132/144/156/168/180 (+100% общей физической атаки)→130/155/185/220/260/305 (+80% общей физической атаки)
+-   Бонус скорости атаки30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ультимейт · Бесконечное зло_▲_
+
+-   Базовый урон300/450/600→300/450/700
+
+[![](/images/heroes/barats.webp)**Бартс**Танк · Боец](https://boostmlbb.ru/heroes/barats.html)_▼_Нерф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#barats)4 декабря_▼_Нерф
+
+#### ![](/images/mlbb/skills/barats-1.webp)1-й навык · Командная работа_▼_
+
+-   Oil base damage60/75/95/120/150/185→60/75/92/112/135/160
+-   Detonation base damage120/150/190/240/300/370→120/150/185/225/270/320
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#barats)19 ноября_▲_Бафф
+
+#### ![](/images/mlbb/skills/barats-1.webp)1-й навык · Командная работа_◆_
+
+-   Базовый урон масла60/80/100/120/140/160→60/75/95/120/150/185
+-   Урон детонации120/160/200/240/280/320 (+180% общей физической атаки)→120/150/190/240/300/370 (+150% общей физической атаки)
+
+#### ![](/images/mlbb/skills/barats-3.webp)Ультимейт · Приветствие Детоны_▲_
+
+-   Базовый урон удара120/160/200→120/160/240
+-   Базовый урон взрыва180/240/300→180/240/360
+
+[![](/images/heroes/lukas.webp)**Лукас**Боец](https://boostmlbb.ru/heroes/lukas.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#lukas)4 декабря_▲_Бафф
+
+#### ![](/images/mlbb/skills/lukas-1.webp)1-й навык · Комбовспышка_▲_
+
+-   Урон сокрушения400/464/544/640/752/880→500/540/590/650/720/800
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#lukas)26 ноября_◆_Изменён
+
+#### ![](/images/mlbb/skills/lukas-1.webp)1-й навык · Комбовспышка_◆_
+
+-   Урон сокрушения400/480/560/640/720/800→400/464/544/640/752/880
+
+[![](/images/heroes/x-borg.webp)**Икс.Борг**Боец](https://boostmlbb.ru/heroes/x-borg.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#x-borg)4 декабря_▲_Бафф
+
+#### ![](/images/mlbb/skills/x-borg-3.webp)Ультимейт · Последнее безумие_▲_
+
+-   Базовый урон24/33/48→40/55/80
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#x-borg)26 ноября_▲_Бафф
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)1-й навык · Огненные ракеты_▲_
+
+-   Базовый урон50/65/85/110/140/175→60/75/95/120/150/185
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#x-borg)19 ноября_▲_Бафф
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)1-й навык · Огненные ракеты_▲_
+
+-   Базовый урон25/40/55/70/85/100→50/65/85/110/140/175
+-   Физический бонус60% физической атаки→40% физической атаки
+
+#### ![](/images/mlbb/skills/x-borg-3.webp)Ультимейт · Последнее безумие_◆_
+
+-   Урон каждого огненного удара90/100/110 (+60% дополнительной физической атаки) (+45% магической силы)→24/33/48 (+40% общей физической атаки) (+40% магической силы)
+-   Базовый чистый урон взрыва300/500/700→300/500/800
+
+[![](/images/heroes/cici.webp)**Чичи**Боец](https://boostmlbb.ru/heroes/cici.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#cici)4 декабря_▲_Бафф
+
+#### ![](/images/mlbb/skills/cici-1.webp)1-й навык · Нападение Йо-йо_▲_
+
+-   Базовый урон50/56/64/74/86/100→65/70/76/83/91/100
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#cici)19 ноября_▼_Нерф
+
+#### ![](/images/mlbb/skills/cici-1.webp)1-й навык · Нападение Йо-йо_◆_
+
+-   Базовый урон65/70/75/80/85/90→50/56/64/74/86/100
+-   Урон от макс. ОЗ цели3,5%/3,8%/4,1%/4,4%/4,7%/5%→3%/3,3%/3,7%/4,2%/4,8%/5,5%
+
+#### ![](/images/mlbb/skills/cici-3.webp)Ультимейт · Выход на поклон_▼_
+
+-   Доля урона второго удара (по одной цели)25%/35%/45%→25%/32,5%/45%
 
 [![](/images/heroes/lancelot.webp)**Ланселот**Убийца](https://boostmlbb.ru/heroes/lancelot.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#lancelot)4 декабря_▲_Бафф
+
+#### ![](/images/mlbb/skills/lancelot-0.webp)Пассивный · Порез души_▲_
+
+-   Бонус урона действует наSkills only→Skills and Basic Attacks
 
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#lancelot)26 ноября_▲_Бафф
 
@@ -127,20 +358,124 @@ _✦_Новинка
 -   Перезарядка36–28 с→27–21 с
 -   Базовый урон350–500→300–500
 
-[![](/images/heroes/benedetta.webp)**Бенедетта**Боец · Убийца](https://boostmlbb.ru/heroes/benedetta.html)_▲_Бафф
+[![](/images/heroes/obsidia.webp)**Обсидия**Стрелок](https://boostmlbb.ru/heroes/obsidia.html)_▼_Нерф
 
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#benedetta)26 ноября_▲_Бафф
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#obsidia)4 декабря_▼_Нерф
 
-#### ![](/images/mlbb/skills/benedetta-1.webp)1-й навык · Призрачный удар_▲_
+#### ![](/images/mlbb/skills/obsidia-1.webp)1-й навык · Игла Бездны_▼_
 
--   Урон тени200/240/280/320/360/400→200/240/290/350/420/500
--   Урон удара75/100/125/150/175/200→75/90/110/135/165/200
+-   Урон275–450 (+80% общей физической атаки)→275–450 (+70% общей физической атаки)
 
-#### ![](/images/mlbb/skills/benedetta-3.webp)Ультимейт · Алекто: финальный удар_▲_
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#obsidia)26 ноября_▼_Нерф
 
--   Базовый урон1560/1820/2080→1560/1885/2405
+#### Характеристики_▼_
+
+-   Базовая атака120→112
+
+#### ![](/images/mlbb/skills/obsidia-1.webp)1-й навык · Игла Бездны_▼_
+
+-   Базовый урон325–500→275–450
+
+[![](/images/heroes/melissa.webp)**Мелисса**Стрелок](https://boostmlbb.ru/heroes/melissa.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#melissa)4 декабря_▲_Бафф
+
+#### ![](/images/mlbb/skills/melissa-1.webp)1-й навык · Падаю!_▲_
+
+-   Перезарядка5–3,5 с→4–2,5 с
+
+#### ![](/images/mlbb/skills/melissa-2.webp)2-й навык · Слежу за тобой!_▲_
+
+-   Перезарядка9–6 с→7,5–6 с
+
+[![](/images/heroes/wanwan.webp)**Ванван**Стрелок](https://boostmlbb.ru/heroes/wanwan.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#wanwan)4 декабря_▲_Бафф
+
+Wanwan gains more damage in the mid-to-late game.
+
+#### ![](/images/mlbb/skills/wanwan-0.webp)Пассивный · Шаг тигра_▲_
+
+-   Extra damage for exposing a weakness67 + 3 × ур. героя→20 (+50% общей физической атаки)
+
+#### ![](/images/mlbb/skills/wanwan-3.webp)Ультимейт · Арбалет Тана_▲_
+
+-   Total Physical Attack bonus35%→40%
+
+[![](/images/heroes/natan.webp)**Натан**Стрелок](https://boostmlbb.ru/heroes/natan.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#natan)4 декабря_▲_Бафф
+
+Natan can build stacks more easily when fighting away from minion waves.
+
+#### ![](/images/mlbb/skills/natan-0.webp)Пассивный · "Теория всего"_▲_
+
+-   Skill hits on enemy heroes or summoned units grant 2 stacks of Entanglement.
+
+[![](/images/heroes/kalea.webp)**Калеа**Боец · Поддержка](https://boostmlbb.ru/heroes/kalea.html)_▼_Нерф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#kalea)4 декабря_▼_Нерф
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Пассивный · Всплеск жизни_▼_
+
+-   Восстановление ОЗ12% of макс. ОЗ→10 (+0,2 × ур. героя)% of макс. ОЗ
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#kalea)26 ноября_▼_Нерф
+
+#### ![](/images/mlbb/skills/kalea-0.webp)Пассивный · Всплеск жизни_▼_
+
+-   Базовый урон третьей усиленной базовой атаки120→100
+
+#### ![](/images/mlbb/skills/kalea-1.webp)1-й навык · Волнорез_▼_
+
+-   Базовый урон200–450→150–400
+
+[![](/images/heroes/ixia.webp)**Иксия**Стрелок](https://boostmlbb.ru/heroes/ixia.html)_◆_Изменён
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#ixia)4 декабря_◆_Изменён
+
+The experimental changes to Ixia were reverted.
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#ixia)26 ноября_▼_Нерф
+
+#### ![](/images/mlbb/skills/ixia-1.webp)1-й навык · Двойной луч_◆_
+
+-   Прибавка к скорости передвижения35%→15–40%
+
+#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▼_
+
+-   Каждые 3 ед. скорости передвижения дают 1% скорости атаки.
+-   Предел скорости атаки от преобразования50%→40%
+
+#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#ixia)19 ноября_▼_Нерф
+
+Мы немного снизили характеристики Иксии, чтобы уравновесить прошлонедельные изменения.
+
+#### ![](/images/mlbb/skills/ixia-1.webp)1-й навык · Двойной луч_▼_
+
+-   Скорость передвижения50%→35%
+
+#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▼_
+
+-   Преобразование доп. скорости передвижения в скорость атакиКаждые 2 ед. доп. скорости передвижения дают 1% скорости атаки (до 100%)→Каждые 3 ед. доп. скорости передвижения дают 1% скорости атаки (до 50%)
+
+#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#ixia)12 ноября_▲_Бафф
+
+Во время ультимейта Иксия не может двигаться, поэтому прибавка к скорости передвижения от 1-го навыка почти ничего не давала, и сапоги ей покупали неохотно. Теперь скорость передвижения для неё ценнее.
+
+#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▲_
+
+-   Новый эффект: В состоянии «Полный залп» Иксия превращает каждые 2 ед. доп. скорости передвижения в 1% скорости атаки — до 100%.
 
 [![](/images/heroes/popol-and-kupa.webp)**Пополь и Купа**Стрелок](https://boostmlbb.ru/heroes/popol-and-kupa.html)_▲_Бафф
+
+#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#popol-and-kupa)4 декабря_▲_Бафф
+
+The patch notes say this change is already live on all servers.
+
+#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)1-й навык · Кусай их, Купа!_▲_
+
+-   Базовый урон копья120–180→150–210
 
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#popol-and-kupa)26 ноября_▲_Бафф
 
@@ -170,6 +505,43 @@ _✦_Новинка
 #### ![](/images/mlbb/skills/popol-and-kupa-2.webp)2-й навык · Купа, помоги!_▼_
 
 -   Доп. скорость передвижения250–400→250–355
+
+![](/images/patches/heroes/noctis.webp)**Ноктис**Новый герой
+
+_✦_Новинка
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#noctis)26 ноября_✦_Новинка
+
+Осколок света приходит на тестовый сервер. Ноктис перелетает через препятствия, сам выбирает место приземления и делает серию прыжков, попадая по врагам.
+
+#### Пассивный · Неугасимый
+
+-   Ноктис восстанавливает ОЗ, трижды нанеся урон целям, кроме миньонов.
+
+#### 1-й навык · Падающая звезда
+
+-   В полёте Ноктис ускоряется и пересекает препятствия. Он выбирает точку приземления, наносит физический урон по области и получает усиленную базовую атаку. Попадание ею даёт новый полёт — до трёх раз. Если во время «Падающей звезды» он получает смертельный урон, то погибает при приземлении.
+
+#### 2-й навык · Погоня за светом
+
+-   Ноктис совершает рывок в выбранном направлении. «Погоня за светом» во время «Падающей звезды» продлевает полёт.
+
+#### Ультимейт · Туман
+
+-   Расширяющееся кольцо наносит физический урон и замедляет врагов. Ударившись о препятствие, оно один раз возвращается. Усиленная базовая атака по отмеченному вражескому герою снимает метку и даёт ещё один полёт. «Туман» во время «Падающей звезды» продлевает полёт и выпускает кольцо при приземлении.
+
+[![](/images/heroes/benedetta.webp)**Бенедетта**Боец · Убийца](https://boostmlbb.ru/heroes/benedetta.html)_▲_Бафф
+
+#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#benedetta)26 ноября_▲_Бафф
+
+#### ![](/images/mlbb/skills/benedetta-1.webp)1-й навык · Призрачный удар_▲_
+
+-   Урон тени200/240/280/320/360/400→200/240/290/350/420/500
+-   Урон удара75/100/125/150/175/200→75/90/110/135/165/200
+
+#### ![](/images/mlbb/skills/benedetta-3.webp)Ультимейт · Алекто: финальный удар_▲_
+
+-   Базовый урон1560/1820/2080→1560/1885/2405
 
 [![](/images/heroes/sun.webp)**Сан**Боец](https://boostmlbb.ru/heroes/sun.html)_◆_Изменён
 
@@ -331,26 +703,6 @@ _✦_Новинка
 -   Урон удара с разворота400/500/600 (+200% дополнительной физической атаки)→175/240/350 (+160% общей физической атаки)
 -   Урон преследования480/580/680 (+240% дополнительной физической атаки)→215/280/390 (+200% общей физической атаки)
 
-[![](/images/heroes/x-borg.webp)**Икс.Борг**Боец](https://boostmlbb.ru/heroes/x-borg.html)_▲_Бафф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#x-borg)26 ноября_▲_Бафф
-
-#### ![](/images/mlbb/skills/x-borg-1.webp)1-й навык · Огненные ракеты_▲_
-
--   Базовый урон50/65/85/110/140/175→60/75/95/120/150/185
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#x-borg)19 ноября_▲_Бафф
-
-#### ![](/images/mlbb/skills/x-borg-1.webp)1-й навык · Огненные ракеты_▲_
-
--   Базовый урон25/40/55/70/85/100→50/65/85/110/140/175
--   Физический бонус60% физической атаки→40% физической атаки
-
-#### ![](/images/mlbb/skills/x-borg-3.webp)Ультимейт · Последнее безумие_◆_
-
--   Урон каждого огненного удара90/100/110 (+60% дополнительной физической атаки) (+45% магической силы)→24/33/48 (+40% общей физической атаки) (+40% магической силы)
--   Базовый чистый урон взрыва300/500/700→300/500/800
-
 [![](/images/heroes/dyrroth.webp)**Дариус**Боец](https://boostmlbb.ru/heroes/dyrroth.html)_◆_Изменён
 
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#dyrroth)26 ноября_◆_Изменён
@@ -387,122 +739,6 @@ _✦_Новинка
 
 -   Базовый урон230–480→230–430
 
-[![](/images/heroes/argus.webp)**Аргус**Боец](https://boostmlbb.ru/heroes/argus.html)_▼_Нерф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#argus)26 ноября_▼_Нерф
-
-#### ![](/images/mlbb/skills/argus-0.webp)Пассивный · Милитарист_◆_
-
--   Шанс крита20–50% в зависимости от уровня героя→30% на всех уровнях
--   Урон «Демонического удара»6% макс. ОЗ цели→5% макс. ОЗ цели
--   «Демонический удар» теперь замедляет врагов на 30% на 0,5 с.
-
-#### ![](/images/mlbb/skills/argus-1.webp)1-й навык · Демонический захват_▼_
-
--   Замедление переходит с этого навыка на «Демонический удар».
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#argus)19 ноября_▲_Бафф
-
-#### ![](/images/mlbb/skills/argus-0.webp)Пассивный · Милитарист_◆_
-
--   Урон «Демонического удара»90 (+25% общей физической атаки)→6% макс. ОЗ цели
--   Убран эффект, игнорировавший 30% физической защиты цели.
--   Шанс крита30% на всех уровнях→20% + 2% × ур. героя
-
-#### ![](/images/mlbb/skills/argus-1.webp)1-й навык · Демонический захват_▲_
-
--   Замедление40% на 2 с→30% на 3 с
-
-#### ![](/images/mlbb/skills/argus-2.webp)2-й навык · Стремительный меч_◆_
-
--   Урон120/132/144/156/168/180 (+100% общей физической атаки)→130/155/185/220/260/305 (+80% общей физической атаки)
--   Бонус скорости атаки30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
-
-#### ![](/images/mlbb/skills/argus-3.webp)Ультимейт · Бесконечное зло_▲_
-
--   Базовый урон300/450/600→300/450/700
-
-[![](/images/heroes/masha.webp)**Маша**Танк · Боец](https://boostmlbb.ru/heroes/masha.html)_▼_Нерф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#masha)26 ноября_▼_Нерф
-
-Маша теряет мобильность и контроль. Теперь её навыки наносят «Раны» миньонам, чтобы она быстрее чистила волны.
-
-#### ![](/images/mlbb/skills/masha-0.webp)Пассивный · Первобытный пакт_▲_
-
--   В «Дикости» Маша теряет бонус к устойчивости.
--   Бонус скорости передвижения в «Дикости»15% + (1% × ур. героя)→15% на всех уровнях
--   Бонус скорости атаки в «Дикости»15% + (1% × ур. героя)→30% на всех уровнях
-
-#### ![](/images/mlbb/skills/masha-1.webp)1-й навык · Свирепый взмах_◆_
-
--   Урон250/290/330/370/410/450 (+55% общей физической атаки)→200/230/270/320/380/450 (+80% общей физической атаки)
--   Навык теряет доп. урон по миньонам.
-
-#### ![](/images/mlbb/skills/masha-2.webp)2-й навык · Взмах когтями_▼_
-
--   Потеря полосы ОЗ больше не сбрасывает перезарядку навыков.
--   Замедление50% на 1 с→30% на 1,5 с
--   Урон60/96/132/168/204/240 (+40% дополнительной физической атаки)→60/70/80/90/100/110 (+25% дополнительной физической атаки)
-
-#### ![](/images/mlbb/skills/masha-3.webp)Ультимейт · Яростное растерзание_▼_
-
--   Урон300/450/600 (+50% доп. ОЗ)→200/350/600 (+120% общей физической атаки)
--   Длительность оглушения1 с→0,5 с
-
-[![](/images/heroes/obsidia.webp)**Обсидия**Стрелок](https://boostmlbb.ru/heroes/obsidia.html)_▼_Нерф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#obsidia)26 ноября_▼_Нерф
-
-#### Характеристики_▼_
-
--   Базовая атака120→112
-
-#### ![](/images/mlbb/skills/obsidia-1.webp)1-й навык · Игла Бездны_▼_
-
--   Базовый урон325–500→275–450
-
-[![](/images/heroes/ixia.webp)**Иксия**Стрелок](https://boostmlbb.ru/heroes/ixia.html)_▼_Нерф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#ixia)26 ноября_▼_Нерф
-
-#### ![](/images/mlbb/skills/ixia-1.webp)1-й навык · Двойной луч_◆_
-
--   Прибавка к скорости передвижения35%→15–40%
-
-#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▼_
-
--   Каждые 3 ед. скорости передвижения дают 1% скорости атаки.
--   Предел скорости атаки от преобразования50%→40%
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#ixia)19 ноября_▼_Нерф
-
-Мы немного снизили характеристики Иксии, чтобы уравновесить прошлонедельные изменения.
-
-#### ![](/images/mlbb/skills/ixia-1.webp)1-й навык · Двойной луч_▼_
-
--   Скорость передвижения50%→35%
-
-#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▼_
-
--   Преобразование доп. скорости передвижения в скорость атакиКаждые 2 ед. доп. скорости передвижения дают 1% скорости атаки (до 100%)→Каждые 3 ед. доп. скорости передвижения дают 1% скорости атаки (до 50%)
-
-#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#ixia)12 ноября_▲_Бафф
-
-Во время ультимейта Иксия не может двигаться, поэтому прибавка к скорости передвижения от 1-го навыка почти ничего не давала, и сапоги ей покупали неохотно. Теперь скорость передвижения для неё ценнее.
-
-#### ![](/images/mlbb/skills/ixia-3.webp)3-й навык · Огневой налет_▲_
-
--   Новый эффект: В состоянии «Полный залп» Иксия превращает каждые 2 ед. доп. скорости передвижения в 1% скорости атаки — до 100%.
-
-[![](/images/heroes/lukas.webp)**Лукас**Боец](https://boostmlbb.ru/heroes/lukas.html)_◆_Изменён
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#lukas)26 ноября_◆_Изменён
-
-#### ![](/images/mlbb/skills/lukas-1.webp)1-й навык · Комбовспышка_◆_
-
--   Урон сокрушения400/480/560/640/720/800→400/464/544/640/752/880
-
 [![](/images/heroes/mathilda.webp)**Матильда**Убийца · Поддержка](https://boostmlbb.ru/heroes/mathilda.html)_▲_Бафф
 
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#mathilda)26 ноября_▲_Бафф
@@ -528,63 +764,6 @@ _✦_Новинка
 
 -   Когда Ангела прикрепляется к союзнику, её портрет сразу пропадает с мини-карты, а на портрете союзника появляется метка.
 
-[![](/images/heroes/natalia.webp)**Наталья**Убийца](https://boostmlbb.ru/heroes/natalia.html)_◆_Изменён
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#natalia)26 ноября_◆_Изменён
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▼_
-
--   Наталья больше не получает 15% скорости передвижения при входе в маскировку, а пассивный рывок теряет 125% урона по монстрам.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
-
--   Перезарядка10–6 с→8–6 с
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_▲_
-
--   Ультимейт задевает немного большую область.
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#natalia)19 ноября_▲_Бафф
-
-У обновлённой Натальи улучшены эффекты маскировки, переходы навыков и взаимодействие с дымом.
-
-Мы также изменили отображение её состояния во время ультимейта, чтобы она плавнее переходила от невидимости к засаде.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▲_
-
--   Эффекты: плавнее переходы при входе в маскировку и выходе из неё.
--   Урон рывка300 + 25 × ур. героя (+80% общей физической атаки)→360 + 30 × ур. героя (+80% общей физической атаки)
-
-#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▼_
-
--   Урон навыка250–350 (+50% общей физической атаки)→200–300 (+50% общей физической атаки)
-
-#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▲_
-
--   Новый эффект: Ультимейт теперь расширяет область дыма. Другие навыки расширяют её заметно сильнее.
--   Перезарядка12–8 с→8 с на всех уровнях
-
-#### ![](/images/mlbb/skills/natalia-3.webp)3-й навык · Охота_▲_
-
--   Изменение эффекта: Убрана неуязвимость во время ультимейта. Теперь Наталья всё время ультимейта остаётся в маскировке, а после него возвращается в прежнее состояние.
--   Перезарядка34–26 с→28–16 с
-
-#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#natalia)12 ноября_◆_Изменён
-
-Откатили прошлонедельные изменения пассивного навыка Натальи и изменили урон рывка: базовый урон растёт с уровнем, крит наносит только бонус от физической атаки. Урон по монстрам вырос, 1-й навык наносит доп. урон миньонам.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
-
--   Убран эффект: Каждый 1% шанса крита превращается в 3 физической атаки.
--   Убран эффект: Каждый 1% крит. урона превращается в 2 физической атаки.
--   Урон рывка300 (+110% общей физической атаки)→300 (+25 × ур. героя) (+80% общей физической атаки)
--   Крит. урон наносит только бонус от физической атаки.
--   Новый эффект: Наносит монстрам 125% урона рывка.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
-
--   Новый эффект: Наносит миньонам 150% доп. урона.
-
 [![](/images/heroes/franco.webp)**Франко**Танк](https://boostmlbb.ru/heroes/franco.html)_▲_Бафф
 
 #### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#franco)26 ноября_▲_Бафф
@@ -598,18 +777,6 @@ _✦_Новинка
 
 -   Перезарядка15–11 с→14–10 с
 -   Затраты маны135–160→95–145
-
-[![](/images/heroes/kalea.webp)**Калеа**Боец · Поддержка](https://boostmlbb.ru/heroes/kalea.html)_▼_Нерф
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#kalea)26 ноября_▼_Нерф
-
-#### ![](/images/mlbb/skills/kalea-0.webp)Пассивный · Всплеск жизни_▼_
-
--   Базовый урон третьей усиленной базовой атаки120→100
-
-#### ![](/images/mlbb/skills/kalea-1.webp)1-й навык · Волнорез_▼_
-
--   Базовый урон200–450→150–400
 
 [![](/images/heroes/silvanna.webp)**Сильвана**Боец](https://boostmlbb.ru/heroes/silvanna.html)_▲_Бафф
 
@@ -634,20 +801,6 @@ _✦_Новинка
 #### ![](/images/mlbb/skills/yu-zhong-4.webp)Ультимейт · Форма Черного дракона_▲_
 
 -   Базовая прибавка к макс. ОЗ1 000/1 500/2 000→1 000/1 500/2 250
-
-[![](/images/heroes/barats.webp)**Бартс**Танк · Боец](https://boostmlbb.ru/heroes/barats.html)_▲_Бафф
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#barats)19 ноября_▲_Бафф
-
-#### ![](/images/mlbb/skills/barats-1.webp)1-й навык · Командная работа_◆_
-
--   Базовый урон масла60/80/100/120/140/160→60/75/95/120/150/185
--   Урон детонации120/160/200/240/280/320 (+180% общей физической атаки)→120/150/190/240/300/370 (+150% общей физической атаки)
-
-#### ![](/images/mlbb/skills/barats-3.webp)Ультимейт · Приветствие Детоны_▲_
-
--   Базовый урон удара120/160/200→120/160/240
--   Базовый урон взрыва180/240/300→180/240/360
 
 [![](/images/heroes/paquito.webp)**Пакито**Боец · Убийца](https://boostmlbb.ru/heroes/paquito.html)_▼_Нерф
 
@@ -696,19 +849,6 @@ _✦_Новинка
 #### ![](/images/mlbb/skills/arlott-3.webp)Ультимейт · Последний удар_◆_
 
 -   Урон400/600/800 (+80% общей физической атаки)→325/445/650 (+100% общей физической атаки)
-
-[![](/images/heroes/cici.webp)**Чичи**Боец](https://boostmlbb.ru/heroes/cici.html)_▼_Нерф
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#cici)19 ноября_▼_Нерф
-
-#### ![](/images/mlbb/skills/cici-1.webp)1-й навык · Нападение Йо-йо_◆_
-
--   Базовый урон65/70/75/80/85/90→50/56/64/74/86/100
--   Урон от макс. ОЗ цели3,5%/3,8%/4,1%/4,4%/4,7%/5%→3%/3,3%/3,7%/4,2%/4,8%/5,5%
-
-#### ![](/images/mlbb/skills/cici-3.webp)Ультимейт · Выход на поклон_▼_
-
--   Доля урона второго удара (по одной цели)25%/35%/45%→25%/32,5%/45%
 
 [![](/images/heroes/sora.webp)**Сора**Боец · Убийца](https://boostmlbb.ru/heroes/sora.html)_◆_Изменён
 
@@ -889,7 +1029,14 @@ _◆_Изменён
 
 ### 2026
 
-1.  [**26**ноя**Патч 2.2.36**Новый герой Ноктис; усилены Ланселот, Бенедетта и Пополь и Купа и другие; ослаблены Эдит, Эсмеральда и Руби и другие![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+19**
+1.  [**4**дек**Патч 2.2.38**Усилены Маша, Лукас и Икс.Борг и другие; ослаблены Бартс, Обсидия и Калеа![](/images/heroes/natalia.webp)![](/images/heroes/masha.webp)![](/images/heroes/argus.webp)![](/images/heroes/barats.webp)![](/images/heroes/lukas.webp)![](/images/heroes/x-borg.webp)**+9**
+
+    -   _▲_**9**баффов
+    -   _▼_**3**нерфа
+    -   _◆_**3**изменения
+
+    ](https://boostmlbb.ru/patches/test/2-2-38.html)
+2.  [**26**ноя**Патч 2.2.36**Новый герой Ноктис; усилены Ланселот, Бенедетта и Пополь и Купа и другие; ослаблены Эдит, Эсмеральда и Руби и другие![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+19**
 
     -   _✦_**1**новый герой
     -   _▲_**8**баффов
@@ -897,14 +1044,14 @@ _◆_Изменён
     -   _◆_**6**изменений
 
     ](https://boostmlbb.ru/patches/test/2-2-36.html)
-2.  [**19**ноя**Патч 2.2.34**Усилены Икс.Борг, Сильвана и Чонг и другие; ослаблены Иксия, Пакито и Чичи![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
+3.  [**19**ноя**Патч 2.2.34**Усилены Икс.Борг, Сильвана и Чонг и другие; ослаблены Иксия, Пакито и Чичи![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
 
     -   _▲_**22**баффа
     -   _▼_**3**нерфа
     -   _◆_**4**изменения
 
     ](https://boostmlbb.ru/patches/test/2-2-34.html)
-3.  [**12**ноя**Патч 2.2.32**Усилена Иксия; ослаблены Пополь и Купа и Атлас![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/patches/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
+4.  [**12**ноя**Патч 2.2.32**Усилена Иксия; ослаблены Пополь и Купа и Атлас![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/patches/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
 
     -   _▲_**1**бафф
     -   _▼_**2**нерфа
@@ -924,8 +1071,8 @@ _◆_Изменён
 
 Кого усилят в следующем патче?
 
-По тестовому серверу: Пополь и Купа, Икс.Борг, Сильвана, Чонг, Бартс, Фовиус, Арлотт, Алиса, Зилонг, Фрейя, Лапу-Лапу, Уранус, Алдос, Тамуз, Минситтар, Гвиневра, Тэризла, Ланселот, Бенедетта, Матильда, Джой и Франко.
+По тестовому серверу: Пополь и Купа, Икс.Борг, Сильвана, Чонг, Фовиус, Арлотт, Чичи, Алиса, Зилонг, Фрейя, Лапу-Лапу, Уранус, Алдос, Тамуз, Минситтар, Гвиневра, Тэризла, Ланселот, Бенедетта, Маша, Лукас, Матильда, Джой, Франко, Мелисса, Ванван и Натан.
 
 Кого ослабят в следующем патче?
 
-По тестовому серверу: Иксия, Атлас, Пакито, Эдит, Чичи, Руби, Аргус, Кусака, Эсмеральда, Нолан, Маша, Обсидия и Калеа.
+По тестовому серверу: Атлас, Бартс, Пакито, Эдит, Руби, Кусака, Эсмеральда, Нолан, Обсидия и Калеа.

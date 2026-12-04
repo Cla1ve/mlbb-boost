@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#lukas)[**Patch 2.2.23**November 11, 2026_◆_AdjustedDespite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin.](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#lukas)[**Patch 2.2.23**November 11, 2026_◆_AdjustedDespite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin.](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)
 
 ### More fighters on this lane
 
@@ -352,6 +352,12 @@ Ultimate
 
 Test servernot in the game yet
 
+#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#lukas)December 4, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_▲_
+
+-   Pulverize damage400/464/544/640/752/880→500/540/590/650/720/800
+
 #### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lukas)November 26, 2026_◆_Adjusted
 
 #### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_◆_
@@ -531,4 +537,4 @@ A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Mete
 
 When was Lukas last changed?
 
-In patch 2.2.23 (November 11, 2026) Lukas was adjusted. The test server (2.2.36) already has another adjusted coming.
+In patch 2.2.23 (November 11, 2026) Lukas was adjusted. The test server (2.2.38) already has another buff coming.

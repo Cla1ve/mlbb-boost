@@ -1,7 +1,40 @@
 {
  "source": "https://kazukiofficial.com/patch-notes",
- "checked": "2026-11-29",
+ "checked": "2026-12-04",
  "patches": [
+  {
+   "id": "test-2.2.38",
+   "slug": "2-2-38-advanced",
+   "server": "test",
+   "version": "2.2.38",
+   "released": "2026-12-04",
+   "stats": {
+    "buff": 9,
+    "nerf": 3,
+    "adjust": 6,
+    "rework": 0,
+    "new": 4,
+    "heroes": 15,
+    "total": 26
+   },
+   "heroes": [
+    "Natalia",
+    "Masha",
+    "Argus",
+    "Barats",
+    "Lukas",
+    "X.Borg",
+    "Cici",
+    "Lancelot",
+    "Obsidia",
+    "Melissa",
+    "Wanwan",
+    "Natan",
+    "Kalea",
+    "Ixia",
+    "Popol and Kupa"
+   ]
+  },
   {
    "id": "test-2.2.36",
    "slug": "2-2-36-advanced",

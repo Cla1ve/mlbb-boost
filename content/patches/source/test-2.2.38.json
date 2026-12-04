@@ -1,0 +1,419 @@
+{
+ "server": "test",
+ "version": "2.2.38",
+ "slug": "2-2-38-advanced",
+ "title": "Patch Notes 2.2.38 — Advance Server",
+ "summary": "Natalia’s bush Conceal moves to her Ultimate, Masha gets a stronger early game, and Argus gains more from higher skill levels. The patch adjusts 15 heroes and adds Bounty Lane matchmaking, Hero Namecards and Bang Bang Mode changes.",
+ "released": "2026-12-04",
+ "sourceUpdated": "2026-12-04T19:28:27.644Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-natalia",
+     "title": "Natalia",
+     "type": "adjust",
+     "summary": null,
+     "body": "The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.\n[Passive] (~)\nConceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.\nEnhanced Basic Attacks now deal 110% damage to creeps.\n[Skill 2] (↓)\nSmoke duration: 6s >> 5s\n[Ultimate] (~)\nNatalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.\nDamage per hit: 110–220 (+85% Extra Physical Attack) >> 80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-masha",
+     "title": "Masha",
+     "type": "buff",
+     "summary": null,
+     "body": "Masha gets stronger early and mid-game combat and slightly weaker late-game performance.\n[Passive] (~)\nDamaging creeps no longer grants Feral. Skills can now break the target’s Wound.\nEnhanced Basic Attacks after breaking a Wound: 3 >> 2\nAttack Speed boost: 30% >> 60%\nEnhanced Basic Attack damage: 2 (+ 0.2 × hero level + 0.5% Extra Physical Attack)% of the target’s Max HP >> 3.5 (+1% Extra Physical Attack)% of the target’s Max HP\nPassive HP recovery from enhanced Basic Attacks: (3% + 0.2 × hero level)% of own Max HP >> 150 + 15 × hero level\n[Skill 2] (↑)\nDamage: 60–110 >> 100–175",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-argus",
+     "title": "Argus",
+     "type": "adjust",
+     "summary": null,
+     "body": "Some earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.\n[Skill 2] (~)\nDamage: 120/132/144/156/168/180 (+100% Total Physical Attack) >> 130/155/185/220/260/305 (+80% Total Physical Attack)\nAttack Speed bonus: 30%/35%/40%/45%/50%/55% >> 30%/35%/41%/48%/56%/65%\n[Ultimate] (↑)\nBase damage: 300/450/600 >> 300/450/700",
+     "link": {
+      "type": "hero",
+      "slug": "argus",
+      "name": "Argus"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/f0efa15c-183d-42d5-a4bc-c27d27aca5aa-argus-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-barats",
+     "title": "Barats",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nOil base damage: 60/75/95/120/150/185 >> 60/75/92/112/135/160\nDetonation base damage: 120/150/190/240/300/370 >> 120/150/185/225/270/320",
+     "link": {
+      "type": "hero",
+      "slug": "barats",
+      "name": "Barats"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3236f67a-5a82-4c30-9b17-7b4daade4999-barats-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lukas",
+     "title": "Lukas",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nPulverize damage: 400/464/544/640/752/880 >> 500/540/590/650/720/800",
+     "link": {
+      "type": "hero",
+      "slug": "lukas",
+      "name": "Lukas"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/b0ba49d7-b634-470e-b265-53f42629e627-lukas-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-x-borg",
+     "title": "X.Borg",
+     "type": "buff",
+     "summary": null,
+     "body": "[Ultimate] (↑)\nBase damage: 24/33/48 >> 40/55/80",
+     "link": {
+      "type": "hero",
+      "slug": "x-borg",
+      "name": "X.Borg"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1db44975-7c85-47bb-ac5e-8af283c12367-x-borg-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-cici",
+     "title": "Cici",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nBase damage: 50/56/64/74/86/100 >> 65/70/76/83/91/100",
+     "link": {
+      "type": "hero",
+      "slug": "cici",
+      "name": "Cici"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/0d6ea363-905d-4997-9396-1cf6e6f803fe-cici-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-lancelot",
+     "title": "Lancelot",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nDamage bonus applies to: Skills only >> Skills and Basic Attacks",
+     "link": {
+      "type": "hero",
+      "slug": "lancelot",
+      "name": "Lancelot"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/33f48379-dc0b-45bf-bee6-ccf648a2f35a-lancelot-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-obsidia",
+     "title": "Obsidia",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Skill 1] (↓)\nDamage: 275–450 (+80% Total Physical Attack) >> 275–450 (+70% Total Physical Attack)",
+     "link": {
+      "type": "hero",
+      "slug": "obsidia",
+      "name": "Obsidia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/5c9ea92c-3da7-4bff-9469-064f7cec86d8-obsidia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-melissa",
+     "title": "Melissa",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nCooldown: 5–3.5s >> 4–2.5s\n[Skill 2] (↑)\nCooldown: 9–6s >> 7.5–6s",
+     "link": {
+      "type": "hero",
+      "slug": "melissa",
+      "name": "Melissa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1883b2c3-f669-474f-8d45-7cb23dc67186-melissa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-wanwan",
+     "title": "Wanwan",
+     "type": "buff",
+     "summary": null,
+     "body": "Wanwan gains more damage in the mid-to-late game.\n[Passive] (↑)\nExtra damage for exposing a weakness: 67 + 3 × hero level >> 20 (+50% Total Physical Attack)\n[Ultimate] (↑)\nTotal Physical Attack bonus: 35% >> 40%",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-natan",
+     "title": "Natan",
+     "type": "buff",
+     "summary": null,
+     "body": "Natan can build stacks more easily when fighting away from minion waves.\n[Passive] (↑)\nSkill hits on enemy heroes or summoned units grant 2 stacks of Entanglement.",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nHP Regen: 12% of Max HP >> 10 (+ 0.2 × hero level)% of Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-ixia",
+     "title": "Ixia",
+     "type": "adjust",
+     "summary": null,
+     "body": "The experimental changes to Ixia were reverted.",
+     "link": {
+      "type": "hero",
+      "slug": "ixia",
+      "name": "Ixia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/efc12675-2553-44b5-b605-43dc0bb173f4-ixia-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "buff",
+     "summary": null,
+     "body": "The patch notes say this change is already live on all servers.\n[Skill 1] (↑)\nSpear base damage: 120–180 >> 150–210",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-bounty-lane",
+     "title": "Bounty Lane",
+     "type": "new",
+     "summary": null,
+     "body": "Bounty Lane replaces Needed Lane. The game randomly designates one lane. Queueing for that lane speeds up matchmaking and unlocks higher-level emblems.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-hero-namecard",
+     "title": "Hero Namecard",
+     "type": "new",
+     "summary": null,
+     "body": "Tap a hero portrait in or out of a match to see the hero’s lanes, skills and other details.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-lane-preselection",
+     "title": "Lane preselection",
+     "type": "adjust",
+     "summary": null,
+     "body": "The lane preselection screen groups hero portraits by lane. Tap a portrait to open that hero’s details.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-pick-ban-hero-lists",
+     "title": "Pick & Ban hero lists",
+     "type": "adjust",
+     "summary": null,
+     "body": "Hero lists for each lane during Pick & Ban now match the lane information displayed outside matches.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-lane-filters",
+     "title": "Lane filters",
+     "type": "new",
+     "summary": null,
+     "body": "Filter heroes by lane during non-Draft Pick hero selection, on the Heroes screen, and in the Shop’s Heroes and Skins tabs.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-lane-indicators",
+     "title": "Lane indicators",
+     "type": "new",
+     "summary": null,
+     "body": "Lane indicators guide players to their assigned lanes in Warrior, Elite and Master. Players can turn the indicators off in Settings.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "system-adjustments-popularity-and-agate-gifts",
+     "title": "Popularity and Agate gifts",
+     "type": "adjust",
+     "summary": null,
+     "body": "The game calculates popularity differently and now requires players to reach a specified level before sending the Agate gift.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-mode",
+     "title": "Bang Bang Mode",
+     "type": "adjust",
+     "summary": null,
+     "body": "Matches now contain random Easter eggs.\nDamage cap per hit against the Golem: 500 >> 800\nThe cap applies to heroes and their summons. The Golem’s ranged Basic Attacks deal more damage, and players get slightly less bonus Movement Speed.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-physique",
+     "title": "Bang Bang Physique",
+     "type": "adjust",
+     "summary": null,
+     "body": "All heroes deal slightly less damage. The update revises task targets and improves the descriptions for tasks and potions.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-overdrive",
+     "title": "Bang Bang Overdrive",
+     "type": "adjust",
+     "summary": null,
+     "body": "All heroes deal slightly less damage.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-skill-draft",
+     "title": "Bang Bang Skill Draft",
+     "type": "adjust",
+     "summary": null,
+     "body": "All heroes deal slightly more damage.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  },
+  "masha": {
+   "passive": "Primal Pact",
+   "skill_1": "Feral Swipe",
+   "skill_2": "Claw Strike",
+   "ultimate": "Savage Maul"
+  },
+  "argus": {
+   "passive": "Warmonger",
+   "skill_1": "Demonic Grip",
+   "skill_2": "Meteoric Sword",
+   "ultimate": "Eternal Evil"
+  },
+  "barats": {
+   "passive": "Big Guy",
+   "skill_1": "So-Called Teamwork",
+   "skill_2": "Missile \"Expert\"",
+   "ultimate": "Detona's Welcome"
+  },
+  "lukas": {
+   "passive": "Hero's Resolve",
+   "skill_1": "Flash Combo",
+   "skill_2": "Flash Step",
+   "ultimate": "Unleash the Beast"
+  },
+  "x-borg": {
+   "passive": "Firaga Armor",
+   "skill_1": "Fire Missiles",
+   "skill_2": "Fire Stake",
+   "ultimate": "Last Insanity"
+  },
+  "cici": {
+   "passive": "Performer's Delight",
+   "skill_1": "Yo-Yo Blitz",
+   "skill_2": "Buoyant Bounce",
+   "ultimate": "Curtain Call"
+  },
+  "lancelot": {
+   "passive": "Soul Cutter",
+   "skill_1": "Puncture",
+   "skill_2": "Thorned Rose",
+   "ultimate": "Phantom Execution"
+  },
+  "obsidia": {
+   "passive": "Return to Bone",
+   "skill_1": "Abyssal Bone Needle",
+   "skill_2": "Phantom Shadowmeld",
+   "ultimate": "Hunt of Bone"
+  },
+  "melissa": {
+   "passive": "Doll Buster",
+   "skill_1": "Falling!",
+   "skill_2": "Eyes on You!",
+   "ultimate": "Go Away!"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "ixia": {
+   "passive": "Siphon Starlium",
+   "skill_1": "Dual Beam",
+   "skill_2": "Star Helix",
+   "ultimate": "Full Barrage"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  }
+ }
+}
