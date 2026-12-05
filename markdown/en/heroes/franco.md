@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#franco)[**Patch 2.1.88**June 17, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-1-88.html#franco)
+[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#franco)
 
 ### More tanks on this lane
 
@@ -270,14 +270,11 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 ## Franco patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#franco)November 26, 2026_▲_Buff
+#### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#franco)December 2, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/franco-0.webp)Passive_▲_
 
--   After 5s without taking damage, Franco begins regenerating HP.
--   Max HP restored per second1%→2%
+-   Max HP recovered per second after 5s without taking damage1%→2%
 
 #### ![](/images/mlbb/skills/franco-1.webp)Skill 1_▲_
 
@@ -394,4 +391,4 @@ A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique
 
 When was Franco last changed?
 
-In patch 2.1.88 (June 17, 2026) Franco was buffed. The test server (2.2.36) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Franco was buffed.

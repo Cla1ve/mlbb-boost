@@ -322,16 +322,6 @@ Test servernot in the game yet
 
 -   HP Regen12% of Max HP→10 (+ 0.2 × hero level)% of Max HP
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#kalea)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
-
--   Third enhanced Basic Attack base damage120→100
-
-#### ![](/images/mlbb/skills/kalea-1.webp)Skill 1_▼_
-
--   Base damage200–450→150–400
-
 #### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)October 14, 2026_▲_Buff
 
 Kalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.

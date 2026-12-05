@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#thamuz)[**Patch 2.1.30**November 4, 2025_▲_BuffThamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.](https://boostmlbb.ru/en/patches/2-1-30.html#thamuz)
+[**Patch 2.1.30**November 4, 2025_▲_BuffThamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.](https://boostmlbb.ru/en/patches/2-1-30.html#thamuz)
 
 ### More fighters on this lane
 
@@ -334,26 +334,6 @@ Meanwhile, Thamuz gains 800 (+50% Extra Max HP) Max HP, immediately healing for 
 
 ## Thamuz patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#thamuz)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/thamuz-0.webp)Passive_▲_
-
--   Lava Damage55 (+ 8 \* Hero Level) (+ 60% Total Physical Attack)→60 (+ 10 \* Hero Level) (+ 50% Total Physical Attack)
-
-#### ![](/images/mlbb/skills/thamuz-1.webp)Skill 1_▲_
-
--   Throw Base Damage120/150/180/210/240/270→120/140/165/195/230/270
--   Continuous Base Damage45/52/59/66/73/80→40/48/58/70/84/100
-
-#### ![](/images/mlbb/skills/thamuz-3.webp)Ultimate_▲_
-
--   Burst Base Damage300/390/480→300/425/600
--   Continuous Base Damage30/45/60→30/42/60
--   Max HP Increase800/1,000/1,200→800/1,100/1,600
--   Attack Speed Bonus60%/80%/100%→50%/70%/100%
-
 #### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#thamuz)November 4, 2025_▲_Buff
 
 Thamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.
@@ -454,4 +434,4 @@ A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and 
 
 When was Thamuz last changed?
 
-In patch 2.1.30 (November 4, 2025) Thamuz was buffed. The test server (2.2.34) already has another buff coming.
+In patch 2.1.30 (November 4, 2025) Thamuz was buffed.

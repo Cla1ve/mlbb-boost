@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverThe patch notes say this change is already live on all servers.](https://boostmlbb.ru/en/patches/test/2-2-38.html#popol-and-kupa)[**Patch 2.2.23**November 11, 2026_✦_RevampHero Feature: A marksman who fights alongside Kupa and uses traps to control the battlefield. With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:](https://boostmlbb.ru/en/patches/2-2-23.html#popol-and-kupa)
+[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverThe patch notes say this change is already live on all servers.](https://boostmlbb.ru/en/patches/test/2-2-38.html#popol-and-kupa)[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#popol-and-kupa)
 
 ### More marksmen on this lane
 
@@ -305,34 +305,18 @@ The patch notes say this change is already live on all servers.
 
 -   Spear base damage120–180→150–210
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#popol-and-kupa)November 26, 2026_▲_Buff
+#### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#popol-and-kupa)December 2, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▲_
 
--   Popol loses the Attack Speed bonus on this skill.
--   Spear base damage80–125→120–180
+-   The Attack Speed bonus was removed.
+-   Spear base damage80–125→150–210
 -   Kupa’s bite base damage40–100→100–160
 
 #### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2_▲_
 
 -   Base shield240–330→350 at all levels
--   When Kupa returns, he removes slow effects from Popol.
-
-#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#popol-and-kupa)November 12, 2026_▼_Nerf
-
-Slightly reduced Popol and Kupa's strength as a Jungler.
-
-#### ![](/images/mlbb/skills/popol-and-kupa-0.webp)Passive_▼_
-
--   Kupa's Extra Damage to Creeps77 + 3\*Hero Level→70
-
-#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▼_
-
--   Attack Speed Gained per Mark Stack6%-10%→6%
-
-#### ![](/images/mlbb/skills/popol-and-kupa-2.webp)Skill 2_▼_
-
--   Extra Movement Speed250-400→250-355
+-   When Kupa returns, he removes slows from Popol.
 
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#popol-and-kupa)November 11, 2026_✦_Revamp
 
@@ -484,4 +468,4 @@ A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of D
 
 When was Popol and Kupa last changed?
 
-In patch 2.2.23 (November 11, 2026) Popol and Kupa was revamped. The test server (2.2.38) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Popol and Kupa was buffed. The test server (2.2.38) already has another buff coming.

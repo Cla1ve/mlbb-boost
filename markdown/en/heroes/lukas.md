@@ -358,12 +358,6 @@ Test servernot in the game yet
 
 -   Pulverize damage400/464/544/640/752/880→500/540/590/650/720/800
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lukas)November 26, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_◆_
-
--   Pulverize damage400/480/560/640/720/800→400/464/544/640/752/880
-
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)November 11, 2026_◆_Adjusted
 
 Despite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin. We've increased his base damage and reduced his Physical Attack scaling to make defensive builds more viable and encourage a fighter playstyle.

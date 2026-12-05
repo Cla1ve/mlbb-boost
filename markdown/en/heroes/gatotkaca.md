@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.32**November 12, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-32.html#gatotkaca)[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.](https://boostmlbb.ru/en/patches/2-1-88.html#gatotkaca)
+[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.](https://boostmlbb.ru/en/patches/2-1-88.html#gatotkaca)
 
 ### More tanks on this lane
 
@@ -283,14 +283,6 @@ The camera will move with the skill indicator but won't grant extra sight.
 
 ## Gatotkaca patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#gatotkaca)November 12, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/gatotkaca-3.webp)Ultimate
-
--   We've noticed that keeping the landing area in view is far more important than tracking Gatotkaca's position during his Ultimate. Once he begins casting his Ultimate, the camera now stays on the landing area instead of returning to him. This keeps the entire landing area visible throughout the cast.
-
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#gatotkaca)June 17, 2026_▲_Buff
 
 Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments.
@@ -378,4 +370,4 @@ A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chasti
 
 When was Gatotkaca last changed?
 
-In patch 2.1.88 (June 17, 2026) Gatotkaca was buffed. The test server (2.2.32) already has another adjusted coming.
+In patch 2.1.88 (June 17, 2026) Gatotkaca was buffed.

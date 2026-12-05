@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#mathilda)[**Patch 2.1.88**June 17, 2026_▲_BuffBoosted the hero's mid-to-late game damage and optimized skill mana costs.](https://boostmlbb.ru/en/patches/2-1-88.html#mathilda)
+[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_BuffMathilda deals more damage in early- and mid-game team fights.](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#mathilda)
 
 ### More assassins on this lane
 
@@ -292,9 +292,9 @@ Mathilda gains Control Immunity and a 400 (+180% Total Magic Power) shield for t
 
 ## Mathilda patch history
 
-Test servernot in the game yet
+#### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#mathilda)December 2, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#mathilda)November 26, 2026_▲_Buff
+Mathilda deals more damage in early- and mid-game team fights.
 
 #### ![](/images/mlbb/skills/mathilda-1.webp)Skill 1_▲_
 
@@ -415,4 +415,4 @@ A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, 
 
 When was Mathilda last changed?
 
-In patch 2.1.88 (June 17, 2026) Mathilda was buffed. The test server (2.2.36) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Mathilda was buffed.

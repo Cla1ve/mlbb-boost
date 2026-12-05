@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#joy)
+[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#joy)
 
 ### More assassins on this lane
 
@@ -272,15 +272,11 @@ This skill unlocks when Joy acquires Beat Energy. Casting this skill with 3 Beat
 
 ## Joy patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#joy)November 26, 2026_▲_Buff
+#### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#joy)December 2, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/joy-2.webp)Skill 2_▲_
 
 -   Cooldown8s→7s
-
-Joy has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
 
@@ -419,4 +415,4 @@ A full build: Arcane Boots, Concentrated Energy, Holy Crystal, Divine Glaive, Gl
 
 When was Joy last changed?
 
-The test server (2.2.36) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Joy was buffed.

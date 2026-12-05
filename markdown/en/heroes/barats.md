@@ -303,18 +303,6 @@ Test servernot in the game yet
 -   Oil base damage60/75/95/120/150/185→60/75/92/112/135/160
 -   Detonation base damage120/150/190/240/300/370→120/150/185/225/270/320
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#barats)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/barats-1.webp)Skill 1_◆_
-
--   Oil Base Damage60/80/100/120/140/160→60/75/95/120/150/185
--   Detonation Damage120/160/200/240/280/320 (+ 180% Total Physical Attack)→120/150/190/240/300/370 (+ 150% Total Physical Attack)
-
-#### ![](/images/mlbb/skills/barats-3.webp)Ultimate_▲_
-
--   Impact Base Damage120/160/200→120/160/240
--   Explosion Base Damage180/240/300→180/240/360
-
 #### [Patch 2.1.40](https://boostmlbb.ru/en/patches/2-1-40.html#barats)December 25, 2025_▲_Buff
 
 The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.

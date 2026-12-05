@@ -178,15 +178,32 @@ export function participants(text) {
 
 // ---------- network ----------
 let last = 0;
-async function call(args) {
+// One request, spaced from the previous one. A busy moment on Liquipedia (429, 5xx, a dropped connection, "ratelimited")
+// is retried after a pause instead of failing the whole scheduled run and sending an alert e-mail.
+async function call(args, attempt = 1) {
   const wait = last + 2600 - Date.now();
   if (wait > 0) await new Promise(resolve => setTimeout(resolve, wait));
   last = Date.now();
-  const response = await fetch(`${API}?${new URLSearchParams({ format: 'json', formatversion: '2', ...args })}`, { headers: { 'user-agent': AGENT, 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(45000) });
-  if (!response.ok) throw new Error(`Liquipedia ${response.status}`);
-  const json = await response.json();
-  if (json.error) throw new Error(`Liquipedia error: ${json.error.code}`);
-  return json;
+  let pause = 0;
+  try {
+    const response = await fetch(`${API}?${new URLSearchParams({ format: 'json', formatversion: '2', ...args })}`, { headers: { 'user-agent': AGENT, 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(45000) });
+    if (!response.ok) {
+      if (response.status === 429 || response.status >= 500) pause = Math.min(90, Number(response.headers.get('retry-after')) || 20 * attempt);
+      throw new Error(`Liquipedia ${response.status}`);
+    }
+    const json = await response.json();
+    if (json.error) {
+      if (/rate/i.test(json.error.code || '')) pause = 30 * attempt;
+      throw new Error(`Liquipedia error: ${json.error.code}`);
+    }
+    return json;
+  } catch (error) {
+    if (!pause && error?.name !== 'TimeoutError' && !/fetch failed/i.test(error?.message || '')) throw error;
+    if (attempt >= 3) throw error;
+    console.warn(`m8: ${error.message}, retry ${attempt} of 2`);
+    await new Promise(resolve => setTimeout(resolve, (pause || 15) * 1000));
+    return call(args, attempt + 1);
+  }
 }
 
 async function teamNames(keys) {

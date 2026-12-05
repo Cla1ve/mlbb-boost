@@ -74,9 +74,12 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
-### Patch changes[Full history](https://boostmlbb.ru/#patches)
+### Best teammates for Jawhead
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#jawhead)
+-   [![](/images/heroes/belerick.webp)Belerick+1.9%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### More fighters on this lane
 
@@ -271,24 +274,6 @@ Jawhead charges into the target enemy hero, dealing 350 (+150% Total Physical At
 
 ## Jawhead patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#jawhead)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▼_
-
--   Base damage per hit115/140/170/205/245/290→115/135/160/190/225/265
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#jawhead)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▲_
-
--   Damage Per Hit135/160/185/210/235/260 (+ 30% Total Physical Attack)→115/140/170/205/245/290 (+ 50% Total Physical Attack)
-
-#### ![](/images/mlbb/skills/jawhead-3.webp)Ultimate_▲_
-
--   Base Damage350/475/600→350/480/700
-
 Jawhead has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
@@ -359,7 +344,3 @@ Tier D, #125 of 133 heroes and #41 among fighters. In professional games over th
 What is the best build for Jawhead?
 
 A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.56% of matches.
-
-When was Jawhead last changed?
-
-The test server (2.2.36) already has another nerf coming.

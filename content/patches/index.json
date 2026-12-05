@@ -1,6 +1,6 @@
 {
  "source": "https://kazukiofficial.com/patch-notes",
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "patches": [
   {
    "id": "test-2.2.38",
@@ -33,6 +33,30 @@
     "Kalea",
     "Ixia",
     "Popol and Kupa"
+   ]
+  },
+  {
+   "id": "live-2.2.23 (dec 2)",
+   "slug": "2026-12-02-original",
+   "server": "live",
+   "version": "2.2.23 (Dec 2)",
+   "released": "2026-12-02",
+   "stats": {
+    "buff": 5,
+    "nerf": 0,
+    "adjust": 0,
+    "rework": 0,
+    "new": 0,
+    "heroes": 6,
+    "total": 6
+   },
+   "heroes": [
+    "Freya",
+    "Joy",
+    "Franco",
+    "Mathilda",
+    "Popol and Kupa",
+    "Karrie"
    ]
   },
   {

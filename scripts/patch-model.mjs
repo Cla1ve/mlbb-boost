@@ -84,7 +84,8 @@ export function patchModel(root, { heroes, academy, items, names }) {
   const files = existsSync(dir) ? readdirSync(dir).filter(name => name.endsWith('.json')) : [];
   const all = files.map(file => JSON.parse(readFileSync(path.join(dir, file), 'utf8'))).map(source => {
     const id = `${source.server}-${source.version.toLowerCase()}`;
-    const slug = source.version.toLowerCase().replace(/\./g, '-');
+    // A version can carry a label ("2.2.23 (Dec 2)"): keep the address to letters, digits and dashes.
+    const slug = source.version.toLowerCase().replace(/\./g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const url = source.server === 'live' ? `/patches/${slug}.html` : `/patches/test/${slug}.html`;
     const groups = {};
     const heroChanges = [];

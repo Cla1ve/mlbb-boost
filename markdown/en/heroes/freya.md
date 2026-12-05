@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest serverFreya clears creeps faster. The developers want to strengthen her EXP Lane and jungle play.](https://boostmlbb.ru/en/patches/test/2-2-36.html#freya)[**Patch 2.2.23**November 11, 2026_▲_BuffTo help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it.](https://boostmlbb.ru/en/patches/2-2-23.html#freya)
+[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_BuffThe developers want Freya to be stronger in the EXP Lane and jungle.](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#freya)
 
 ### More fighters on this lane
 
@@ -324,26 +324,13 @@ Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Spee
 
 ## Freya patch history
 
-Test servernot in the game yet
+#### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#freya)December 2, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#freya)November 26, 2026_▲_Buff
-
-Freya clears creeps faster. The developers want to strengthen her EXP Lane and jungle play.
+The developers want Freya to be stronger in the EXP Lane and jungle.
 
 #### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▲_
 
 -   Damage against creeps50%→70%
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#freya)November 19, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▼_
-
--   Base Damage150/180/210/240/270/300→130/155/185/220/260/305
-
-#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▲_
-
--   Base Damage300/425/550→300/425/600
--   Enhanced Basic Attack Damage100/150/200 (+ 70% Total Physical Attack)→100/150/240 (+ 60% Total Physical Attack)
 
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#freya)November 11, 2026_▲_Buff
 
@@ -501,4 +488,4 @@ A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immo
 
 When was Freya last changed?
 
-In patch 2.2.23 (November 11, 2026) Freya was buffed. The test server (2.2.36) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Freya was buffed.

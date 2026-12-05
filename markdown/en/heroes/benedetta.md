@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)[**Patch 2.1.30**November 4, 2025_▲_BuffWhen Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full.](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)
+[**Patch 2.1.30**November 4, 2025_▲_BuffWhen Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full.](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)
 
 ### More fighters on this lane
 
@@ -277,19 +277,6 @@ Benedetta clenches Alecto, dashes forward (Benedetta is untargetable during the 
 
 ## Benedetta patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)November 26, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/benedetta-1.webp)Skill 1_▲_
-
--   Shadow damage200/240/280/320/360/400→200/240/290/350/420/500
--   Slash damage75/100/125/150/175/200→75/90/110/135/165/200
-
-#### ![](/images/mlbb/skills/benedetta-3.webp)Ultimate_▲_
-
--   Base damage1560/1820/2080→1560/1885/2405
-
 #### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)November 4, 2025_▲_Buff
 
 When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash. Therefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness. Additionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage. It now only takes 3 hits from Basic Attacks or skills to fully charge her Sword Intent. We've also fixed an issue where Benedetta would continue charging Swordout Slash after being interrupted by control effects, which could cause her to cast it unintentionally once the control effect ended.
@@ -398,4 +385,4 @@ A full build: Tough Boots, War Axe, Hunter Strike, Blade of the Heptaseas, Malef
 
 When was Benedetta last changed?
 
-In patch 2.1.30 (November 4, 2025) Benedetta was buffed. The test server (2.2.36) already has another buff coming.
+In patch 2.1.30 (November 4, 2025) Benedetta was buffed.

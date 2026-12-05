@@ -279,37 +279,6 @@ Test servernot in the game yet
 
 The experimental changes to Ixia were reverted.
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#ixia)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_◆_
-
--   Movement Speed boost35%→15%–40%
-
-#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▼_
-
--   Every 3 points of Movement Speed grants 1% Attack Speed.
--   Attack Speed cap from conversion50%→40%
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#ixia)November 19, 2026_▼_Nerf
-
-We've reduced some of Ixia's stats to balance last week's adjustments.
-
-#### ![](/images/mlbb/skills/ixia-1.webp)Skill 1_▼_
-
--   Movement Speed50%→35%
-
-#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▼_
-
--   Extra Movement Speed to Attack Speed ConversionEvery 2 points of extra Movement Speed converts to 1% Attack Speed (up to 100%)→Every 3 points of extra Movement Speed converts to 1% Attack Speed (up to 50%)
-
-#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#ixia)November 12, 2026_▲_Buff
-
-Ixia cannot move during her Ultimate, which limits the value of Skill 1's Movement Speed boost. This has also made players less inclined to buy Boots for her. We've therefore made Movement Speed more valuable to her.
-
-#### ![](/images/mlbb/skills/ixia-3.webp)Skill 3_▲_
-
--   New Effect: While in the Full Barrage state, Ixia converts every 2 points of extra Movement Speed into 1% Attack Speed. She can gain up to 100% Attack Speed this way.
-
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)April 22, 2026_◆_Adjusted
 
 To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage.

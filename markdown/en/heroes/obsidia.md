@@ -332,16 +332,6 @@ Test servernot in the game yet
 
 -   Damage275–450 (+80% Total Physical Attack)→275–450 (+70% Total Physical Attack)
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)November 26, 2026_▼_Nerf
-
-#### Attributes_▼_
-
--   Base Attack120→112
-
-#### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
-
--   Base damage325–500→275–450
-
 #### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)August 25, 2026_▲_Buff
 
 To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability.

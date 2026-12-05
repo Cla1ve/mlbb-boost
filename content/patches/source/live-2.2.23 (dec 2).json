@@ -1,0 +1,135 @@
+{
+ "server": "live",
+ "version": "2.2.23 (Dec 2)",
+ "slug": "2026-12-02-original",
+ "title": "Stat Adjustments on 12/02 — Original Server",
+ "summary": "Franco heals faster out of combat and can hook more often. Freya deals more damage to creeps, while Popol and Kupa gain burst damage and a stronger shield. The same update buffs Joy and Mathilda and fixes two issues with Karrie.",
+ "released": "2026-12-02",
+ "sourceUpdated": "2026-12-05T06:46:54.939Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-freya",
+     "title": "Freya",
+     "type": "buff",
+     "summary": null,
+     "body": "The developers want Freya to be stronger in the EXP Lane and jungle.\n[Skill 2] (↑)\nDamage against creeps: 50% >> 70%",
+     "link": {
+      "type": "hero",
+      "slug": "freya",
+      "name": "Freya"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c5e59e1d-6b29-45ea-8570-4fa9e575760d-freya-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-joy",
+     "title": "Joy",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 2] (↑)\nCooldown: 8s >> 7s",
+     "link": {
+      "type": "hero",
+      "slug": "joy",
+      "name": "Joy"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3f23fa87-1182-4c5b-8044-77821dcef5da-joy-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-franco",
+     "title": "Franco",
+     "type": "buff",
+     "summary": null,
+     "body": "[Passive] (↑)\nMax HP recovered per second after 5s without taking damage: 1% >> 2%\n[Skill 1] (↑)\nCooldown: 15–11s >> 14–10s\nMana cost: 135–160 >> 95–145",
+     "link": {
+      "type": "hero",
+      "slug": "franco",
+      "name": "Franco"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/bbbffbd1-1e8a-4041-bc44-59a35dda989d-franco-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-mathilda",
+     "title": "Mathilda",
+     "type": "buff",
+     "summary": null,
+     "body": "Mathilda deals more damage in early- and mid-game team fights.\n[Skill 1] (↑)\nBase damage: 275–500 >> 365–665\nDecay ratio: 40% >> 30%",
+     "link": {
+      "type": "hero",
+      "slug": "mathilda",
+      "name": "Mathilda"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/d6680e58-8ec4-4ab1-9ba3-ec75eac07c8b-mathilda-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-popol-and-kupa",
+     "title": "Popol and Kupa",
+     "type": "buff",
+     "summary": null,
+     "body": "[Skill 1] (↑)\nThe Attack Speed bonus was removed.\nSpear base damage: 80–125 >> 150–210\nKupa’s bite base damage: 40–100 >> 100–160\n[Skill 2] (↑)\nBase shield: 240–330 >> 350 at all levels\nWhen Kupa returns, he removes slows from Popol.",
+     "link": {
+      "type": "hero",
+      "slug": "popol-and-kupa",
+      "name": "Popol and Kupa"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/8c1f072e-4313-4f16-a9b6-fd26c64dfde3-popol-and-kupa-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-karrie",
+     "title": "Karrie",
+     "type": "fix",
+     "summary": null,
+     "body": "[Skill 2]\nFixed a bug that could prevent damage from scaling with level.\n[Passive]\nCorrected the values in the skill description.",
+     "link": {
+      "type": "hero",
+      "slug": "karrie",
+      "name": "Karrie"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/fa73d311-f5dd-45cd-bada-a7a870ce6831-karrie-head-icon-1242-1.png"
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "freya": {
+   "passive": "Power of Einherjar",
+   "skill_1": "Leap of Faith",
+   "skill_2": "Valkyrie Slash",
+   "ultimate": "Valkyrie Descent"
+  },
+  "joy": {
+   "passive": "Humph, Joy's Angry!",
+   "skill_1": "Look, Leonin Crystal!",
+   "skill_2": "Meow, Rhythm of Joy!",
+   "ultimate": "Ha, Electrifying Beats!"
+  },
+  "franco": {
+   "passive": "Wasteland Force",
+   "skill_1": "Iron Hook",
+   "skill_2": "Fury Shock",
+   "ultimate": "Bloody Hunt"
+  },
+  "mathilda": {
+   "passive": "Ancestral Guidance",
+   "skill_1": "Soul Bloom",
+   "skill_2": "Guiding Wind",
+   "ultimate": "Circling Eagle"
+  },
+  "popol-and-kupa": {
+   "passive": "We Are Friends",
+   "skill_1": "Bite 'em, Kupa!",
+   "skill_2": "Kupa, Help!",
+   "ultimate": "Popol's Surprise",
+   "skill_4": "We Are Angry!"
+  },
+  "karrie": {
+   "passive": "Lightwheel Mark",
+   "skill_1": "Spinning Lightwheel",
+   "skill_2": "Phantom Step",
+   "ultimate": "Speedy Lightwheel"
+  }
+ }
+}

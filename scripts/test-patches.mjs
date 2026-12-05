@@ -35,6 +35,8 @@ assert(model.live.length >= 10 && model.current, 'live patches are loaded');
 assert.equal(model.current.server, 'live');
 for (const patch of model.published) {
   for (const change of patch.heroChanges) assert(change.hero.slug && change.hero.ru, `${patch.id}: hero change without a hero`);
+  // A version label such as "2.2.23 (Dec 2)" must not leak spaces or brackets into the page address.
+  assert(/^\/patches\/(test\/)?[a-z0-9-]+\.html$/.test(patch.url), `${patch.id}: odd page address ${patch.url}`);
   // Mode-only tweaks (Brawl) never count as a hero's balance change.
   for (const [group, records] of Object.entries(patch.groups)) for (const record of records) assert(!/brawl/i.test(record.title) || group !== 'heroes', `${patch.id}: Brawl entry in heroes`);
 }

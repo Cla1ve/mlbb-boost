@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.32**November 12, 2026_▼_Nerftest serverPartially reverted the previous increase to Atlas's durability.](https://boostmlbb.ru/en/patches/test/2-2-32.html#atlas)[**Patch 2.2.23**November 11, 2026_▼_NerfAtlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown.](https://boostmlbb.ru/en/patches/2-2-23.html#atlas)
+[**Patch 2.2.23**November 11, 2026_▼_NerfAtlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown.](https://boostmlbb.ru/en/patches/2-2-23.html#atlas)
 
 ### More tanks on this lane
 
@@ -295,16 +295,6 @@ Atlas hurls chains around and starts to channel (can only be interrupted by Supp
 
 ## Atlas patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#atlas)November 12, 2026_▼_Nerf
-
-Partially reverted the previous increase to Atlas's durability.
-
-#### ![](/images/mlbb/skills/atlas-0.webp)Passive_▼_
-
--   Physical & Magic Defense Gained During Frigid Breath25 (+0.8% Extra HP)→20 (+0.7% Extra HP)
-
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#atlas)November 11, 2026_▼_Nerf
 
 Atlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown. To compensate, we've increased his Physical and Magic Defense bonuses to help him withstand more damage after engaging.
@@ -455,4 +445,4 @@ A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, At
 
 When was Atlas last changed?
 
-In patch 2.2.23 (November 11, 2026) Atlas was nerfed. The test server (2.2.32) already has another nerf coming.
+In patch 2.2.23 (November 11, 2026) Atlas was nerfed.

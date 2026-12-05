@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#sun)[**Patch 2.2.16**September 16, 2026_◆_AdjustedWe've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience.](https://boostmlbb.ru/en/patches/2-2-16.html#sun)
+[**Patch 2.2.16**September 16, 2026_◆_AdjustedWe've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience.](https://boostmlbb.ru/en/patches/2-2-16.html#sun)
 
 ### More fighters on this lane
 
@@ -288,40 +288,6 @@ Sun summons a Doppelganger that inherits his attributes, deals 80% damage, and t
 
 ## Sun patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#sun)November 26, 2026_◆_Adjusted
-
-#### Attributes_▲_
-
--   Base Physical Attack114→121
--   Max HP2500→2600
-
-#### Skill 1 & 2_▼_
-
--   Damage taken by doppelgangers150%→170%
-
-#### ![](/images/mlbb/skills/sun-3.webp)Skill 3_▼_
-
--   Damage270–300 (+100% Total Physical Attack)→270–320 (+60% Total Physical Attack)
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#sun)November 19, 2026_◆_Adjusted
-
-Adjusted Sun's skill level scaling to balance the benefits he gains from EXP.
-
-#### Skill 1 & 2_◆_
-
--   Doppelganger Damage60%→35%/39%/44%/50%/57%/65%
--   Cast Range5→4.5
-
-#### ![](/images/mlbb/skills/sun-3.webp)Skill 3_▲_
-
--   Attack Bonus40%/43%/46%/49%/52%/55%→100%
-
-#### ![](/images/mlbb/skills/sun-4.webp)Ultimate_▼_
-
--   Doppelganger Damage80%/90%/100%→50%/70%/100%
-
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#sun)September 16, 2026_◆_Adjusted
 
 We've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience. We've therefore made targeted adjustments to rein in his roaming build while minimizing the impact on his performance in other lanes.
@@ -495,4 +461,4 @@ A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, S
 
 When was Sun last changed?
 
-In patch 2.2.16 (September 16, 2026) Sun was adjusted. The test server (2.2.36) already has another adjusted coming.
+In patch 2.2.16 (September 16, 2026) Sun was adjusted.

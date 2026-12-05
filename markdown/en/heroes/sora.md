@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)[**Patch 2.1.67**April 22, 2026_▼_NerfAlthough slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.](https://boostmlbb.ru/en/patches/2-1-67.html#sora)
+[**Patch 2.1.67**April 22, 2026_▼_NerfAlthough slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.](https://boostmlbb.ru/en/patches/2-1-67.html#sora)
 
 ### More fighters on this lane
 
@@ -281,22 +281,6 @@ Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a
 
 ## Sora patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)November 19, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/sora-1.webp)Skill 1_◆_
-
--   Strike's Base Damage140/156/172/188/204/220→130/150/175/205/240/280
--   Lunge's Base Damage240/280/320/360/400/440→220/260/308/364/428/500
-
-#### ![](/images/mlbb/skills/sora-3.webp)Ultimate_◆_
-
--   Base Damage per Hit When Ascending Into Thunder140/170/200→120/165/240
--   Strike Damage Per Hit (Thunder Form)60/80/100 (+ 40% Total Physical Attack)→88/121/176 (+ 30% Total Physical Attack)
--   Base Damage per Hit When Ascending Into Torrent250/350/450→250/350/500
--   Strike Damage Per Hit (Torrent Form)100/125/150 (+ 6% Total HP)→120/165/240 (+ 5% Total HP)
-
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#sora)April 22, 2026_▼_Nerf
 
 Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.
@@ -466,4 +450,4 @@ A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Quee
 
 When was Sora last changed?
 
-In patch 2.1.67 (April 22, 2026) Sora was nerfed. The test server (2.2.34) already has another adjusted coming.
+In patch 2.1.67 (April 22, 2026) Sora was nerfed.
