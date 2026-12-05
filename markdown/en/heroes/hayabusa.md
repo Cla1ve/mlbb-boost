@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.28% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.3%
+48.2%
 
 Pick rate
 
@@ -387,7 +387,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who Hayabusa counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Best teammates for Hayabusa
 
@@ -468,7 +468,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-48.28% at Mythical Glory over the last 7 days and 48.20% across all ranks over 30 days, as of 4 December 2026.
+48.21% at Mythical Glory over the last 7 days and 48.18% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -476,7 +476,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 48.3%.
+Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 48.2%.
 
 What is the best build for Hayabusa?
 

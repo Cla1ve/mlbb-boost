@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.3%
+7.2%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **55.0%**![](/images/ranks/Epic.webp)Epic
 2.  **54.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
@@ -382,7 +382,7 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Atlas
 
@@ -439,7 +439,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-49.10% at Mythical Glory over the last 7 days and 50.65% across all ranks over 30 days, as of 4 December 2026.
+49.10% at Mythical Glory over the last 7 days and 50.58% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Atlas play?
 
@@ -447,7 +447,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.8% of matches (banned in 7.3%) and wins 49.1%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.7% of matches (banned in 7.2%) and wins 49.1%.
 
 What is the best build for Atlas?
 

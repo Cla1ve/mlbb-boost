@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,54% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,55% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -357,7 +357,7 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Фовиус выигрывает чаще
 
@@ -450,7 +450,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,54% в Мифической славе за последние 7 дней и 48,29% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,55% в Мифической славе за последние 7 дней и 48,31% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 

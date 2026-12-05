@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.22% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.26% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.2%
+51.3%
 
 Pick rate
 
@@ -427,7 +427,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-51.22% at Mythical Glory over the last 7 days and 51.35% across all ranks over 30 days, as of 4 December 2026.
+51.26% at Mythical Glory over the last 7 days and 51.34% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Natan play?
 
@@ -435,7 +435,7 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #103 of 133 heroes and #19 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.2%.
+Tier D, #103 of 133 heroes and #19 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.3%.
 
 What is the best build for Natan?
 

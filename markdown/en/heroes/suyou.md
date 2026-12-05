@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.14% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.08% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -21,15 +21,15 @@ Win rate
 
 Pick rate
 
-2.0%
+2.1%
 
 Ban rate
 
-2.6%
+2.8%
 
 Mythical Glory, 7 days
 
--   [**#24**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -345,7 +345,7 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 ### Who counters Suyou
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Suyou counters
 
@@ -412,7 +412,7 @@ The world always assumes that those who take on great responsibilities must carr
 
 Who counters Suyou in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Sun, X.Borg, Balmond and Yin.
+Over the last 30 days the toughest opponents are Natalia, Sun, X.Borg, Balmond and Lapu-Lapu.
 
 How do you play Suyou?
 
@@ -420,7 +420,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.14% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 4 December 2026.
+49.08% at Mythical Glory over the last 7 days and 49.55% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Suyou play?
 
@@ -428,7 +428,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #24 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 22.3% of matches (banned in 2.6%) and wins 49.1%.
+Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 23.6% of matches (banned in 2.8%) and wins 49.1%.
 
 What is the best build for Suyou?
 

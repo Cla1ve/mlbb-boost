@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 48.68% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 48.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.7%
+48.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.8%
+4.9%
 
 Mythical Glory, 7 days
 
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -429,7 +429,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-48.68% at Mythical Glory over the last 7 days and 51.11% across all ranks over 30 days, as of 4 December 2026.
+48.76% at Mythical Glory over the last 7 days and 51.12% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hilda play?
 
@@ -437,7 +437,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #73 of 133 heroes and #14 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 4.8%) and wins 48.7%.
+Tier C, #73 of 133 heroes and #14 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 4.9%) and wins 48.8%.
 
 What is the best build for Hilda?
 

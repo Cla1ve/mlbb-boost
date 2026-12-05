@@ -1,6 +1,6 @@
 ---
 title: "Helcurt MLBB guide: build, combos and counters | MLBB Boost"
-description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.80% win rate, tier D."
+description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/helcurt.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -296,7 +296,7 @@ Helcurt has not changed on the live server since November 4, 2025.
 
 ### Who Helcurt counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Best teammates for Helcurt
 
@@ -389,7 +389,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.80% at Mythical Glory over the last 7 days and 47.82% across all ranks over 30 days, as of 4 December 2026.
+46.79% at Mythical Glory over the last 7 days and 47.83% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,7 +397,7 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 2.5%) and wins 46.8%.
+Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 2.5%) and wins 46.8%.
 
 What is the best build for Helcurt?
 

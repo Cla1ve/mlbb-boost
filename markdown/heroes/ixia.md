@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,51% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,49% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -352,7 +352,7 @@ The experimental changes to Ixia were reverted.
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Иксия
 
@@ -441,7 +441,7 @@ The experimental changes to Ixia were reverted.
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Циклоп и Рафаэль.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Циклоп, Ив и Рафаэль.
 
 Как играть за Иксию?
 
@@ -449,7 +449,7 @@ The experimental changes to Ixia were reverted.
 
 Какой процент побед у Иксии сейчас?
 
-50,51% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,49% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 

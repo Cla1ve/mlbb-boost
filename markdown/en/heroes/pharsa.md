@@ -391,7 +391,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.86% at Mythical Glory over the last 7 days and 47.10% across all ranks over 30 days, as of 4 December 2026.
+46.86% at Mythical Glory over the last 7 days and 47.09% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Pharsa play?
 

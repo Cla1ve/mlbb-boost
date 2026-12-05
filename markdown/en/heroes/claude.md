@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.16% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.11% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.2%
+48.1%
 
 Pick rate
 
@@ -384,7 +384,7 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 ### Who Claude counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ### Best teammates for Claude
 
@@ -457,7 +457,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-48.16% at Mythical Glory over the last 7 days and 48.76% across all ranks over 30 days, as of 4 December 2026.
+48.11% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Claude play?
 
@@ -465,7 +465,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.5% of matches (banned in 0.1%) and wins 48.2%.
+Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.1%) and wins 48.1%.
 
 What is the best build for Claude?
 

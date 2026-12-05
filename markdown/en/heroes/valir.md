@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.38% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.39% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.0%
+5.1%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.2%**![](/images/ranks/Epic.webp)Epic
+1.  **54.1%**![](/images/ranks/Epic.webp)Epic
 2.  **54.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -402,7 +402,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.38% at Mythical Glory over the last 7 days and 53.90% across all ranks over 30 days, as of 4 December 2026.
+53.39% at Mythical Glory over the last 7 days and 53.89% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Valir play?
 
@@ -410,7 +410,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.8% of matches (banned in 5.0%) and wins 53.4%.
+Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.9% of matches (banned in 5.1%) and wins 53.4%.
 
 What is the best build for Valir?
 

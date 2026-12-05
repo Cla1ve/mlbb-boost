@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 48.03% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 48.00% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.0%
+1.1%
 
 Mythical Glory, 7 days
 
@@ -501,7 +501,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-48.03% at Mythical Glory over the last 7 days and 47.50% across all ranks over 30 days, as of 4 December 2026.
+48.00% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Arlott play?
 
@@ -509,7 +509,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.0%) and wins 48.0%.
+Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 1.1%) and wins 48.0%.
 
 What is the best build for Arlott?
 

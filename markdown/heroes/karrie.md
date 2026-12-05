@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,79% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,8%
+49,7%
 
 Выбор
 
@@ -68,10 +68,10 @@ D
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -394,7 +394,7 @@ D
 
 ### Кто контрит Кэрри
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Кого контрит Кэрри
 
@@ -433,7 +433,7 @@ D
 
 Кто контрит Кэрри в MLBB?
 
-За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Эсмеральда, Баксий, Бальмонд и Хилос.
+За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Баксий, Эсмеральда, Хилос и Бальмонд.
 
 Как играть за Кэрри?
 
@@ -441,7 +441,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,79% в Мифической славе за последние 7 дней и 49,08% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,74% в Мифической славе за последние 7 дней и 49,12% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -449,7 +449,7 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 74-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,7%) и выигрывает 49,8%.
+Тир D, 74-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Кэрри лучшая?
 

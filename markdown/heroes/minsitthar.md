@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,06% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,12% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -59,11 +59,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -357,7 +357,7 @@ D
 
 ### Кого контрит Минситтар
 
-[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Минситтар выигрывает чаще
 
@@ -460,7 +460,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,06% в Мифической славе за последние 7 дней и 52,36% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+52,12% в Мифической славе за последние 7 дней и 52,40% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 

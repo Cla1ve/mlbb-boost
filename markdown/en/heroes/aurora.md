@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.33% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aurora[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
--   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 ### Who counters Aurora
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Best teammates for Aurora
 
@@ -495,7 +495,7 @@ She shall grant you snow, ice and warmth, in Her embrace, your essence shall res
 
 Who counters Aurora in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Eudora and Estes.
+Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Eudora and Fredrinn.
 
 How do you play Aurora?
 
@@ -503,7 +503,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 48.70% across all ranks over 30 days, as of 4 December 2026.
+48.32% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Aurora play?
 
@@ -511,7 +511,7 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #104 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.1%) and wins 48.3%.
+Tier D, #104 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.1%) and wins 48.3%.
 
 What is the best build for Aurora?
 

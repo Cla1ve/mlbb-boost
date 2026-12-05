@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.04% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -413,7 +413,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.04% at Mythical Glory over the last 7 days and 49.10% across all ranks over 30 days, as of 4 December 2026.
+49.03% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Ruby play?
 

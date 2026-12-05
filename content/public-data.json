@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T03:18:18.390Z",
+  "checkedAt": "2026-12-05T10:52:47.447Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -283,11 +283,63 @@
     }
   ],
   "reviewStats": {
-    "count": 1350,
+    "count": 1355,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2412,
+      "rating": 5,
+      "text": "До последнего не хотел тк казалось что акк могут прибрать к рукам, но потом решил довериться клайву и заказал ап, в итоге не пожалел совсем, всё быстро и очень качественно, у меня на такое ушло бы несколько дней, а тут меньше суток",
+      "messageLink": "https://t.me/Cla1ve_boost/2353",
+      "boostType": "standard",
+      "rankFrom": "Мифическая слава, 78⭐",
+      "rankTo": "Мифический бессмертный, 100⭐",
+      "hero": null,
+      "duration": "15ч 51м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-05"
+    },
+    {
+      "id": 2410,
+      "rating": 5,
+      "text": "Сделал все быстро, красава",
+      "messageLink": "https://t.me/Cla1ve_boost/2351",
+      "boostType": "standard",
+      "rankFrom": "Мифик, 22⭐",
+      "rankTo": "Мифическая честь, 27⭐",
+      "hero": null,
+      "duration": "2ч 40м после оплаты",
+      "booster": "Терпение",
+      "published": "2026-12-04"
+    },
+    {
+      "id": 2408,
+      "rating": 5,
+      "text": "Все шикарно, очень быстро и четко",
+      "messageLink": "https://t.me/Cla1ve_boost/2350",
+      "boostType": "standard",
+      "rankFrom": "Мифический бессмертный, 557⭐",
+      "rankTo": "Мифический бессмертный, 570⭐",
+      "hero": null,
+      "duration": "7ч 13м после оплаты",
+      "booster": "Izy",
+      "published": "2026-12-04"
+    },
+    {
+      "id": 2407,
+      "rating": 5,
+      "text": "Крутоооооой🥹🫶🏻",
+      "messageLink": "https://t.me/Cla1ve_boost/2349",
+      "boostType": "role",
+      "rankFrom": "Мифическая честь, 41⭐",
+      "rankTo": "Мифическая слава, 55⭐",
+      "hero": null,
+      "duration": "17ч 40м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-04"
+    },
     {
       "id": 2403,
       "rating": 5,
@@ -1015,58 +1067,6 @@
       "duration": "8ч 30м после оплаты",
       "booster": "valetace",
       "published": "2026-11-11"
-    },
-    {
-      "id": 2298,
-      "rating": 5,
-      "text": "Прекрасный бустер, поддерживает связь с заказчиком.\nОтвечает на все вопросы.\nЦена дороговато но  - качество супер. Поэтому соразмерно.\nРекомендую.",
-      "messageLink": "https://t.me/Cla1ve_boost/2208",
-      "boostType": "hero",
-      "rankFrom": "Мифическая слава, 50⭐",
-      "rankTo": "Мифический бессмертный, 100⭐",
-      "hero": "люнокс",
-      "duration": "2д 16ч 8м после оплаты",
-      "booster": "Дайтона",
-      "published": "2026-11-11"
-    },
-    {
-      "id": 2296,
-      "rating": 5,
-      "text": "Спасибо за быстрый буст",
-      "messageLink": "https://t.me/Cla1ve_boost/2204",
-      "boostType": "hero",
-      "rankFrom": "Мифик, 0⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": "Иксия",
-      "duration": "1д 9ч 39м после оплаты",
-      "booster": "Yandigo",
-      "published": "2026-11-11"
-    },
-    {
-      "id": 2295,
-      "rating": 5,
-      "text": "Заказывала впервые, немного переживала, но всё прошло хорошо 😊Несмотря на пару неудачных игр, бустер не оставил это без внимания и даже докинул 2 звёздочки бесплатно. Спасибо за старания и хорошее отношение! 🥰",
-      "messageLink": "https://t.me/Cla1ve_boost/2203",
-      "boostType": "standard",
-      "rankFrom": "Мифическая слава, 78⭐",
-      "rankTo": "Мифическая слава, 83⭐",
-      "hero": null,
-      "duration": "5ч 31м после оплаты",
-      "booster": "Мутант990",
-      "published": "2026-11-11"
-    },
-    {
-      "id": 2294,
-      "rating": 5,
-      "text": "быстро и четко, спасибо брат))",
-      "messageLink": "https://t.me/Cla1ve_boost/2202",
-      "boostType": "standard",
-      "rankFrom": "Легенда II, 4⭐",
-      "rankTo": "Мифик, 15⭐",
-      "hero": null,
-      "duration": "5ч 26м после оплаты",
-      "booster": "Терпение",
-      "published": "2026-11-10"
     }
   ]
 }

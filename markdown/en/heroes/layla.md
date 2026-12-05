@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.34% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -388,7 +388,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.34% at Mythical Glory over the last 7 days and 49.48% across all ranks over 30 days, as of 4 December 2026.
+48.32% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Layla play?
 

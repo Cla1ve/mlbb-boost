@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,33% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 50,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -25,14 +25,14 @@ D
 
 Баны
 
-1,2%
+1,3%
 
 Мифическая слава, 7 дней
 
--   [**№118**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№119**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№32**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№30**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№31**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Наталью[Все контрпики](https://boostmlbb.ru/#draft)
@@ -362,7 +362,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 ### Кого контрит Наталья
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### С кем Наталья выигрывает чаще
 
@@ -403,7 +403,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Какой процент побед у Натальи сейчас?
 
-50,33% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,28% в Мифической славе за последние 7 дней и 51,23% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -411,7 +411,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 118-е место из 133 героев и 27-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 1,2%) и выигрывает 50,3%.
+Тир D, 119-е место из 133 героев и 27-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 1,3%) и выигрывает 50,3%.
 
 Какая сборка на Наталью лучшая?
 

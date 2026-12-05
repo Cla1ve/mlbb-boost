@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.13% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.1%
+45.2%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
+2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -396,7 +396,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.13% at Mythical Glory over the last 7 days and 46.49% across all ranks over 30 days, as of 4 December 2026.
+45.17% at Mythical Glory over the last 7 days and 46.48% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Balmond play?
 
@@ -404,7 +404,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #130 of 133 heroes and #43 among fighters. In professional games over the last month Balmond is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 45.1%.
+Tier D, #130 of 133 heroes and #43 among fighters. In professional games over the last month Balmond is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 45.2%.
 
 What is the best build for Balmond?
 

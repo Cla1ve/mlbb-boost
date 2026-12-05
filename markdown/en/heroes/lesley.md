@@ -375,7 +375,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.67% at Mythical Glory over the last 7 days and 48.34% across all ranks over 30 days, as of 4 December 2026.
+48.67% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Lesley play?
 
@@ -383,7 +383,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.3% of matches (banned in 6.3%) and wins 48.7%.
+Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.4% of matches (banned in 6.3%) and wins 48.7%.
 
 What is the best build for Lesley?
 

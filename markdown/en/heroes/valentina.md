@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.49% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.48% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **42.5%**![](/images/ranks/Epic.webp)Epic
-2.  **42.2%**![](/images/ranks/Legend.webp)Legend
+2.  **42.3%**![](/images/ranks/Legend.webp)Legend
 3.  **42.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -307,7 +307,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Valentina
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ### Who Valentina counters
 
@@ -390,7 +390,7 @@ Since then, Valentina had been hiding among the shadows, silently waiting for th
 
 Who counters Valentina in MLBB?
 
-Over the last 30 days the toughest opponents are Carmilla, Atlas, X.Borg, Lukas and Lolita.
+Over the last 30 days the toughest opponents are Carmilla, Atlas, X.Borg, Lolita and Lukas.
 
 How do you play Valentina?
 
@@ -398,7 +398,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-44.49% at Mythical Glory over the last 7 days and 44.41% across all ranks over 30 days, as of 4 December 2026.
+44.48% at Mythical Glory over the last 7 days and 44.38% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Valentina play?
 

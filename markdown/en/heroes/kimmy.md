@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.05% win rate, tier A."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.00% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -363,7 +363,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who Kimmy counters
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Best teammates for Kimmy
 
@@ -432,7 +432,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.05% at Mythical Glory over the last 7 days and 48.33% across all ranks over 30 days, as of 4 December 2026.
+48.00% at Mythical Glory over the last 7 days and 48.29% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -440,7 +440,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.5%) and wins 48.0%.
+Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.5%) and wins 48.0%.
 
 What is the best build for Kimmy?
 

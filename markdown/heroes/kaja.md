@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,61% побед, тир C."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,60% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -25,12 +25,12 @@ C
 
 Баны
 
-28,7%
+28,4%
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№14**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -352,7 +352,7 @@ C
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Кого контрит Кайя
 
@@ -439,7 +439,7 @@ C
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Беатрис и Глу.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Беатрис.
 
 Как играть за Кайю?
 
@@ -447,7 +447,7 @@ C
 
 Какой процент побед у Кайи сейчас?
 
-49,61% в Мифической славе за последние 7 дней и 49,65% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,60% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -455,7 +455,7 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 47-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 37,1% матчей (бан 28,7%) и выигрывает 49,6%.
+Тир C, 48-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 36,8% матчей (бан 28,4%) и выигрывает 49,6%.
 
 Какая сборка на Кайю лучшая?
 

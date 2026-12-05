@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.37% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.36% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -467,7 +467,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.37% at Mythical Glory over the last 7 days and 49.17% across all ranks over 30 days, as of 4 December 2026.
+48.36% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Novaria play?
 

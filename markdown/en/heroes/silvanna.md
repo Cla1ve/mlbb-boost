@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.50% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.53% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#94**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#92**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ Silvanna has not changed on the live server since November 4, 2025.
 
 ### Who counters Silvanna
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Who Silvanna counters
 
@@ -348,7 +348,7 @@ With power, courage, and royalty in her blood, she took over as the Princess of 
 
 Who counters Silvanna in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Floryn, Valentina, Angela and Rafaela.
+Over the last 30 days the toughest opponents are Aamon, Floryn, Valentina, Angela and Sun.
 
 How do you play Silvanna?
 
@@ -356,7 +356,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.50% at Mythical Glory over the last 7 days and 51.47% across all ranks over 30 days, as of 4 December 2026.
+50.53% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -364,7 +364,7 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.8%) and wins 50.5%.
+Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.8%) and wins 50.5%.
 
 What is the best build for Silvanna?
 

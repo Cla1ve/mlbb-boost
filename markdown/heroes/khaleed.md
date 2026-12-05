@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -374,11 +374,7 @@ D
 
 ### Кто контрит Халида
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
-
-### Кого контрит Халид
-
-[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### С кем Халид выигрывает чаще
 
@@ -443,7 +439,7 @@ D
 
 Кто контрит Халида в MLBB?
 
-За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Ханаби, Вэйл и Джонсон.
+За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Вэйл, Ханаби и Джонсон.
 
 Как играть за Халида?
 
@@ -451,7 +447,7 @@ D
 
 Какой процент побед у Халида сейчас?
 
-49,30% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,30% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Халида?
 

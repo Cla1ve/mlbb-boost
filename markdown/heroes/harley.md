@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,69% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,66% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -71,8 +71,8 @@ B
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -408,7 +408,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Кого контрит Харли
 
@@ -513,7 +513,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Мелисса, Джой и Горд.
+За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Джой, Мелисса и Горд.
 
 Как играть за Харли?
 
@@ -521,7 +521,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,69% в Мифической славе за последние 7 дней и 48,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,66% в Мифической славе за последние 7 дней и 48,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Харли?
 

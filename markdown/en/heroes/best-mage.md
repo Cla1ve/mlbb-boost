@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-8.0%
+7.9%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-50.2%
+50.1%
 
 0.9%
 
-8.0%
+7.9%
 
 57.1%
 
@@ -263,7 +263,7 @@ A
 
 1.6%
 
-32.3%
+32.2%
 
 35.6%
 
@@ -275,9 +275,9 @@ A
 
 48.4%
 
-1.4%
+1.3%
 
-3.1%
+3.0%
 
 36.2%
 
@@ -319,7 +319,7 @@ B
 
 1.4%
 
-5.0%
+5.1%
 
 27.6%
 
@@ -389,7 +389,7 @@ C
 
 2.0%
 
-1.8%
+1.9%
 
 4.8%
 
@@ -457,7 +457,7 @@ D
 
 50.6%
 
-1.1%
+1.0%
 
 1.5%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49.1%
+49.2%
 
 0.3%
 
@@ -590,20 +590,6 @@ D
 —
 
 29
-
-[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
-
-D
-
-51.6%
-
-0.3%
-
-0.1%
-
-—
-
-30
 
 [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 
@@ -617,13 +603,27 @@ D
 
 —
 
+30
+
+[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+
+D
+
+51.6%
+
+0.3%
+
+0.1%
+
+—
+
 31
 
 [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 D
 
-46.3%
+46.2%
 
 0.1%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-45.3%
+45.4%
 
 0.9%
 
@@ -660,7 +660,7 @@ The three core items of every hero’s most common build. Spell: Flicker on 21 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/valir.webp)Valir54.3%](https://boostmlbb.ru/en/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Valir54.2%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Gord52.7%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
@@ -676,7 +676,7 @@ How many heroes of this list it beats, by official counters.
 3.  [![](/images/heroes/alice.webp)Alice5 of 32](https://boostmlbb.ru/en/heroes/alice.html)
 4.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
 5.  [![](/images/heroes/barats.webp)Barats5 of 32](https://boostmlbb.ru/en/heroes/barats.html)
-6.  [![](/images/heroes/odette.webp)Odette5 of 32](https://boostmlbb.ru/en/heroes/odette.html)
+6.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -694,7 +694,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (32.3%), Alice (8.0%) and Valir (5.0%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (32.2%), Alice (7.9%) and Valir (5.1%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 

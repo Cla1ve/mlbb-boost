@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.23% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **51.6%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -297,7 +297,7 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Johnson counters
 
@@ -384,7 +384,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Franco.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
 
 How do you play Johnson?
 
@@ -392,7 +392,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-48.23% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 4 December 2026.
+48.22% at Mythical Glory over the last 7 days and 49.76% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Johnson play?
 

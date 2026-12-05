@@ -49,8 +49,8 @@ Fleeting Time
 -   [![](/images/heroes/atlas.webp)Атлас52,4%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь56,7%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/estes.webp)Эстес58,7%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/kaja.webp)Кайя55,7%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/angela.webp)Ангела55,5%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя55,7%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин53,8%](https://boostmlbb.ru/heroes/floryn.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/tigreal.webp)Тигрил48,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
@@ -87,4 +87,4 @@ Fleeting Time
 
 Каким героям собирать предмет «Мимолетное время»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Цзэтянь, Эстес, Кайя и Ангела.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Цзэтянь, Эстес, Ангела и Кайя.

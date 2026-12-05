@@ -60,10 +60,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **47,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ A
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -357,7 +357,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Кого контрит Чжусинь
 
@@ -448,7 +448,7 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Леоморд и Хилос.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Хилос и Леоморд.
 
 Как играть за Чжусинь?
 
@@ -456,7 +456,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,69% в Мифической славе за последние 7 дней и 49,23% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,69% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 

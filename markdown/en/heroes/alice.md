@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.20% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.0%
+7.9%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
@@ -420,7 +420,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 50.40% across all ranks over 30 days, as of 4 December 2026.
+50.15% at Mythical Glory over the last 7 days and 50.36% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Alice play?
 
@@ -428,7 +428,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.7% of matches (banned in 8.0%) and wins 50.2%.
+Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 7.9%) and wins 50.1%.
 
 What is the best build for Alice?
 

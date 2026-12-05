@@ -59,8 +59,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава

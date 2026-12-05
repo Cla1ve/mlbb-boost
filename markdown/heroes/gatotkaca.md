@@ -62,7 +62,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **46,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -319,7 +319,7 @@ B
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Гатоткача выигрывает чаще
 
@@ -362,7 +362,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,22% в Мифической славе за последние 7 дней и 45,46% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+44,22% в Мифической славе за последние 7 дней и 45,47% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 

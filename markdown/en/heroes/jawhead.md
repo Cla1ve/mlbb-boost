@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.64% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.66% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.6%
+47.7%
 
 Pick rate
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Jawhead[All counters](https://boostmlbb.ru/#draft)
 
@@ -346,7 +346,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.64% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 4 December 2026.
+47.66% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -354,7 +354,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #125 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 47.6%.
+Tier D, #125 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 47.7%.
 
 What is the best build for Jawhead?
 

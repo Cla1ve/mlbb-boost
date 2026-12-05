@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,40% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,37% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **57,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -511,7 +511,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,40% в Мифической славе за последние 7 дней и 57,03% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+57,37% в Мифической славе за последние 7 дней и 57,04% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 

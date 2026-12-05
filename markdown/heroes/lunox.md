@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,95% побед, тир C."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,96% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -60,17 +60,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
@@ -376,7 +376,7 @@ C
 
 ### Кто контрит Люнокс
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Люнокс
 
@@ -417,7 +417,7 @@ C
 
 Кто контрит Люнокс в MLBB?
 
-За последние 30 дней Люнокс чаще всего обыгрывают Глу, Кайя, Ванван, Карина и Эсмеральда.
+За последние 30 дней Люнокс чаще всего обыгрывают Глу, Ванван, Кайя, Карина и Эсмеральда.
 
 Как играть за Люнокс?
 
@@ -425,7 +425,7 @@ C
 
 Какой процент побед у Люнокс сейчас?
 
-51,95% в Мифической славе за последние 7 дней и 51,60% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+51,96% в Мифической славе за последние 7 дней и 51,65% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
@@ -433,7 +433,7 @@ C
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир C, 45-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 2,0%) и выигрывает 52,0%.
+Тир C, 45-е место из 133 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 2,0%) и выигрывает 52,0%.
 
 Какая сборка на Люнокс лучшая?
 

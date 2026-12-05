@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
+1.  **53.7%**![](/images/ranks/Epic.webp)Epic
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory

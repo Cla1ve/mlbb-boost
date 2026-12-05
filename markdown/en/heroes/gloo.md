@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.29% win rate, tier A."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.35% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.3%
+50.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-33.8%
+33.7%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.1%**![](/images/ranks/Legend.webp)Legend
-3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+2.  **55.0%**![](/images/ranks/Legend.webp)Legend
+3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
@@ -407,7 +407,7 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who Gloo counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Best teammates for Gloo
 
@@ -496,7 +496,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.29% at Mythical Glory over the last 7 days and 52.38% across all ranks over 30 days, as of 4 December 2026.
+50.35% at Mythical Glory over the last 7 days and 52.29% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Gloo play?
 
@@ -504,7 +504,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 41.4% of matches (banned in 33.8%) and wins 50.3%.
+Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 41.3% of matches (banned in 33.7%) and wins 50.4%.
 
 What is the best build for Gloo?
 

@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.27% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.29% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -440,7 +440,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.27% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 4 December 2026.
+51.29% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Dyrroth play?
 

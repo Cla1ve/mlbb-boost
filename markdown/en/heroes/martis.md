@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.38% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.42% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#109**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+1.  **46.6%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -338,7 +338,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.38% at Mythical Glory over the last 7 days and 47.18% across all ranks over 30 days, as of 4 December 2026.
+47.42% at Mythical Glory over the last 7 days and 47.18% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Martis play?
 
@@ -346,7 +346,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #108 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 47.4%.
+Tier D, #109 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 47.4%.
 
 What is the best build for Martis?
 

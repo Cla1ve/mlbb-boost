@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.58% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.59% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
@@ -400,7 +400,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-50.58% at Mythical Glory over the last 7 days and 50.75% across all ranks over 30 days, as of 4 December 2026.
+50.59% at Mythical Glory over the last 7 days and 50.73% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Kagura play?
 
@@ -408,7 +408,7 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 1.5%) and wins 50.6%.
+Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 1.5%) and wins 50.6%.
 
 What is the best build for Kagura?
 

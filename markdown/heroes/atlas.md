@@ -25,7 +25,7 @@ S
 
 Баны
 
-7,3%
+7,2%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ S
 
 1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
@@ -382,7 +382,7 @@ S
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Атлас выигрывает чаще
 
@@ -439,7 +439,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-49,10% в Мифической славе за последние 7 дней и 50,65% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,10% в Мифической славе за последние 7 дней и 50,58% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -447,7 +447,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 16,8% матчей (бан 7,3%) и выигрывает 49,1%.
+Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 16,7% матчей (бан 7,2%) и выигрывает 49,1%.
 
 Какая сборка на Атласа лучшая?
 

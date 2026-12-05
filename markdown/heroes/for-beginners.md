@@ -135,11 +135,11 @@ S
 
 Победы, Эпик
 
-53,7%
+53,6%
 
 Победы, Легенда
 
-56,9%
+56,8%
 
 Сложность
 
@@ -186,15 +186,15 @@ S
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
 1.  [![](/images/heroes/belerick.webp)Белерик55,3%](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Маша55,3%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Маша55,2%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша55,3%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша55,2%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Минситтар53,4%](https://boostmlbb.ru/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Минситтар53,5%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
@@ -268,9 +268,9 @@ S
 
 30
 
-53,7%
+53,6%
 
-56,9%
+56,8%
 
 0,5%
 
@@ -286,29 +286,29 @@ S
 
 1,0%
 
-[![](/images/heroes/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
-
-танк, поддержка
-
-30
-
-53,8%
-
-54,9%
-
-1,0%
-
 [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 стрелок
 
 10
 
-54,4%
+54,5%
 
-54,1%
+54,2%
 
 2,4%
+
+[![](/images/heroes/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+
+танк, поддержка
+
+30
+
+53,7%
+
+54,8%
+
+1,0%
 
 [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
@@ -318,7 +318,7 @@ S
 
 54,8%
 
-53,6%
+53,7%
 
 0,6%
 
@@ -340,7 +340,7 @@ S
 
 20
 
-54,2%
+54,1%
 
 54,1%
 
@@ -364,7 +364,7 @@ S
 
 30
 
-53,8%
+53,9%
 
 53,0%
 
@@ -404,7 +404,7 @@ S
 
 52,5%
 
-2,1%
+2,0%
 
 [![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
 
@@ -414,7 +414,7 @@ S
 
 51,1%
 
-51,9%
+51,8%
 
 0,6%
 
@@ -462,7 +462,7 @@ S
 
 51,4%
 
-51,3%
+51,2%
 
 0,3%
 
@@ -484,7 +484,7 @@ S
 
 30
 
-51,0%
+50,9%
 
 51,4%
 
@@ -496,7 +496,7 @@ S
 
 30
 
-51,6%
+51,7%
 
 50,4%
 
@@ -508,7 +508,7 @@ S
 
 30
 
-50,1%
+50,2%
 
 51,9%
 
@@ -522,7 +522,7 @@ S
 
 50,8%
 
-50,3%
+50,2%
 
 1,8%
 
@@ -532,7 +532,7 @@ S
 
 30
 
-50,3%
+50,2%
 
 50,7%
 
@@ -568,7 +568,7 @@ S
 
 20
 
-49,9%
+49,8%
 
 50,0%
 
@@ -628,7 +628,7 @@ S
 
 20
 
-49,8%
+49,9%
 
 48,5%
 
@@ -642,7 +642,7 @@ S
 
 48,2%
 
-49,9%
+49,8%
 
 1,1%
 

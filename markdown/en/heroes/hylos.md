@@ -1,6 +1,6 @@
 ---
 title: "Hylos MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.93% win rate, tier D."
+description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 46.99% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hylos.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.9%
+47.0%
 
 Pick rate
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
 
@@ -369,7 +369,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-46.93% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 4 December 2026.
+46.99% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hylos play?
 
@@ -377,7 +377,7 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Hylos strong in the current meta?
 
-Tier D, #72 of 133 heroes and #13 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 46.9%.
+Tier D, #72 of 133 heroes and #13 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 47.0%.
 
 What is the best build for Hylos?
 

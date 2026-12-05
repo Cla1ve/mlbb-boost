@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.7%
+1.8%
 
 Mythical Glory, 7 days
 
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.4%**![](/images/ranks/Epic.webp)Epic
-2.  **54.1%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.5%**![](/images/ranks/Epic.webp)Epic
+2.  **54.2%**![](/images/ranks/Legend.webp)Legend
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
 
@@ -478,7 +478,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.52% at Mythical Glory over the last 7 days and 52.83% across all ranks over 30 days, as of 4 December 2026.
+51.52% at Mythical Glory over the last 7 days and 52.84% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -486,7 +486,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.5% of matches (banned in 1.7%) and wins 51.5%.
+Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.6% of matches (banned in 1.8%) and wins 51.5%.
 
 What is the best build for Hanabi?
 

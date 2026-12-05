@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.48% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.49% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -450,7 +450,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.48% at Mythical Glory over the last 7 days and 49.48% across all ranks over 30 days, as of 4 December 2026.
+49.49% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Sora play?
 

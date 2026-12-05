@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,03% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,07% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,0%
+50,1%
 
 Выбор
 
@@ -60,7 +60,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -325,7 +325,7 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Леоморд
 
@@ -432,7 +432,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Пополь и Купа и Наталья.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Наталья и Пополь и Купа.
 
 Как играть за Леоморда?
 
@@ -440,7 +440,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,03% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,07% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -448,7 +448,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 50,0%.
+Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 50,1%.
 
 Какая сборка на Леоморда лучшая?
 

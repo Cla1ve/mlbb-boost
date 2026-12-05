@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,49% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,48% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -61,7 +61,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **42,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -307,7 +307,7 @@ B
 
 ### Кто контрит Валентину
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ### Кого контрит Валентина
 
@@ -390,7 +390,7 @@ B
 
 Кто контрит Валентину в MLBB?
 
-За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Икс.Борг, Лукас и Лолита.
+За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Икс.Борг, Лолита и Лукас.
 
 Как играть за Валентину?
 
@@ -398,7 +398,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,49% в Мифической славе за последние 7 дней и 44,41% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+44,48% в Мифической славе за последние 7 дней и 44,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 

@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,86% побед, тир D."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -62,8 +62,8 @@ D
 
 1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Горда[Все контрпики](https://boostmlbb.ru/#draft)
@@ -359,7 +359,7 @@ D
 
 Какой процент побед у Горда сейчас?
 
-51,86% в Мифической славе за последние 7 дней и 52,41% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+51,87% в Мифической славе за последние 7 дней и 52,39% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Горда?
 

@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -433,7 +433,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.89% at Mythical Glory over the last 7 days and 52.38% across all ranks over 30 days, as of 4 December 2026.
+52.89% at Mythical Glory over the last 7 days and 52.42% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Xavier play?
 
@@ -441,7 +441,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #49 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 21.7% of matches (banned in 1.8%) and wins 52.9%.
+Tier C, #49 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 21.9% of matches (banned in 1.9%) and wins 52.9%.
 
 What is the best build for Xavier?
 

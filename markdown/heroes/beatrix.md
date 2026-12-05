@@ -63,7 +63,7 @@ D
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Беатрис[Все контрпики](https://boostmlbb.ru/#draft)
 

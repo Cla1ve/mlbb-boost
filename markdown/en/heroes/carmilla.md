@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-36.8%
+36.6%
 
 Mythical Glory, 7 days
 
@@ -404,7 +404,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.25% at Mythical Glory over the last 7 days and 53.01% across all ranks over 30 days, as of 4 December 2026.
+52.25% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -412,7 +412,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 52.8% of matches (banned in 36.8%) and wins 52.3%.
+Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 52.5% of matches (banned in 36.6%) and wins 52.3%.
 
 What is the best build for Carmilla?
 

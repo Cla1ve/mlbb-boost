@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 40,84% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 41,15% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,8%
+41,1%
 
 Выбор
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **44,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **44,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **42,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **42,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **41,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **40,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **41,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **40,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -311,7 +311,7 @@ D
 
 ### Кого контрит Франко
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Франко выигрывает чаще
 
@@ -378,7 +378,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-40,84% в Мифической славе за последние 7 дней и 41,69% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+41,15% в Мифической славе за последние 7 дней и 41,75% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -386,7 +386,7 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 1,8%) и выигрывает 40,8%.
+Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 1,8%) и выигрывает 41,1%.
 
 Какая сборка на Франко лучшая?
 

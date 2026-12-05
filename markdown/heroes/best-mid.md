@@ -143,7 +143,7 @@ A
 
 Баны
 
-32,3%
+32,2%
 
 [
 
@@ -235,7 +235,7 @@ A
 
 1,6%
 
-32,3%
+32,2%
 
 35,6%
 
@@ -247,9 +247,9 @@ A
 
 48,4%
 
-1,4%
+1,3%
 
-3,1%
+3,0%
 
 36,2%
 
@@ -291,7 +291,7 @@ B
 
 1,4%
 
-5,0%
+5,1%
 
 27,6%
 
@@ -315,11 +315,11 @@ B
 
 B
 
-52,6%
+52,5%
 
 0,6%
 
-34,1%
+34,3%
 
 9,3%
 
@@ -333,7 +333,7 @@ B
 
 0,8%
 
-8,2%
+8,1%
 
 14,7%
 
@@ -375,7 +375,7 @@ C
 
 2,0%
 
-1,8%
+1,9%
 
 4,8%
 
@@ -443,7 +443,7 @@ D
 
 50,6%
 
-1,1%
+1,0%
 
 1,5%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49,1%
+49,2%
 
 0,3%
 
@@ -562,20 +562,6 @@ D
 —
 
 27
-
-[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
-
-D
-
-51,6%
-
-0,3%
-
-0,1%
-
-—
-
-28
 
 [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
@@ -589,13 +575,27 @@ D
 
 —
 
+28
+
+[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+
+D
+
+51,6%
+
+0,3%
+
+0,1%
+
+—
+
 29
 
 [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 D
 
-46,3%
+46,2%
 
 0,1%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45,3%
+45,4%
 
 0,9%
 
@@ -633,7 +633,7 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/rafaela.webp)Рафаэль54,6%](https://boostmlbb.ru/heroes/rafaela.html)
-2.  [![](/images/heroes/valir.webp)Валир54,3%](https://boostmlbb.ru/heroes/valir.html)
+2.  [![](/images/heroes/valir.webp)Валир54,2%](https://boostmlbb.ru/heroes/valir.html)
 3.  [![](/images/heroes/zhask.webp)Заск53,4%](https://boostmlbb.ru/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Горд52,7%](https://boostmlbb.ru/heroes/gord.html)
 5.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
@@ -645,10 +645,10 @@ D
 
 1.  [![](/images/heroes/lolita.webp)Лолита13 из 30](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/alice.webp)Алиса5 из 30](https://boostmlbb.ru/heroes/alice.html)
-3.  [![](/images/heroes/gloo.webp)Глу5 из 30](https://boostmlbb.ru/heroes/gloo.html)
-4.  [![](/images/heroes/hylos.webp)Хилос5 из 30](https://boostmlbb.ru/heroes/hylos.html)
-5.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
-6.  [![](/images/heroes/valir.webp)Валир5 из 30](https://boostmlbb.ru/heroes/valir.html)
+3.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 30](https://boostmlbb.ru/heroes/fredrinn.html)
+4.  [![](/images/heroes/gloo.webp)Глу5 из 30](https://boostmlbb.ru/heroes/gloo.html)
+5.  [![](/images/heroes/hylos.webp)Хилос5 из 30](https://boostmlbb.ru/heroes/hylos.html)
+6.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
 
 **Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
@@ -666,7 +666,7 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (34,1%), Эйдора (32,3%) и Рафаэль (8,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (34,3%), Эйдора (32,2%) и Рафаэль (8,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 

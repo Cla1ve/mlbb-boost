@@ -135,7 +135,7 @@ A
 
 Победы
 
-50,2%
+50,1%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-8,0%
+7,9%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-50,2%
+50,1%
 
 0,9%
 
-8,0%
+7,9%
 
 57,1%
 
@@ -263,7 +263,7 @@ A
 
 1,6%
 
-32,3%
+32,2%
 
 35,6%
 
@@ -275,9 +275,9 @@ A
 
 48,4%
 
-1,4%
+1,3%
 
-3,1%
+3,0%
 
 36,2%
 
@@ -319,7 +319,7 @@ B
 
 1,4%
 
-5,0%
+5,1%
 
 27,6%
 
@@ -389,7 +389,7 @@ C
 
 2,0%
 
-1,8%
+1,9%
 
 4,8%
 
@@ -457,7 +457,7 @@ D
 
 50,6%
 
-1,1%
+1,0%
 
 1,5%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49,1%
+49,2%
 
 0,3%
 
@@ -590,20 +590,6 @@ D
 —
 
 29
-
-[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
-
-D
-
-51,6%
-
-0,3%
-
-0,1%
-
-—
-
-30
 
 [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
@@ -617,13 +603,27 @@ D
 
 —
 
+30
+
+[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+
+D
+
+51,6%
+
+0,3%
+
+0,1%
+
+—
+
 31
 
 [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 D
 
-46,3%
+46,2%
 
 0,1%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-45,3%
+45,4%
 
 0,9%
 
@@ -660,7 +660,7 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/valir.webp)Валир54,3%](https://boostmlbb.ru/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Валир54,2%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Заск53,4%](https://boostmlbb.ru/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Горд52,7%](https://boostmlbb.ru/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
@@ -676,7 +676,7 @@ D
 3.  [![](/images/heroes/alice.webp)Алиса5 из 32](https://boostmlbb.ru/heroes/alice.html)
 4.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
 5.  [![](/images/heroes/barats.webp)Бартс5 из 32](https://boostmlbb.ru/heroes/barats.html)
-6.  [![](/images/heroes/odette.webp)Одетта5 из 32](https://boostmlbb.ru/heroes/odette.html)
+6.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
 
 **Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
 
@@ -694,7 +694,7 @@ D
 
 Каких магов чаще всего банят?
 
-Эйдора (32,3%), Алиса (8,0%) и Валир (5,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эйдора (32,2%), Алиса (7,9%) и Валир (5,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 

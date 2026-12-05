@@ -1,6 +1,6 @@
 ---
 title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,54% побед, тир D."
+description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,53% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
 ---
@@ -63,9 +63,9 @@ D
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Роджера[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -353,7 +353,7 @@ D
 
 Какой процент побед у Роджера сейчас?
 
-46,54% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+46,53% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Роджера?
 

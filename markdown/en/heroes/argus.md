@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.40% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.4%**![](/images/ranks/Epic.webp)Epic
+1.  **55.3%**![](/images/ranks/Epic.webp)Epic
 2.  **56.7%**![](/images/ranks/Legend.webp)Legend
 3.  **57.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **57.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
@@ -511,7 +511,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.40% at Mythical Glory over the last 7 days and 57.03% across all ranks over 30 days, as of 4 December 2026.
+57.37% at Mythical Glory over the last 7 days and 57.04% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Argus play?
 

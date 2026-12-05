@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,96% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 49,98% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№107**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ D
 
 ### Кто контрит Тэризлу
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Кого контрит Тэризла
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Тэризлу в MLBB?
 
-За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Лолита, Тигрил и Пополь и Купа.
+За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Лолита, Тигрил и Одетта.
 
 Как играть за Тэризлу?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Тэризлы сейчас?
 
-49,96% в Мифической славе за последние 7 дней и 50,61% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,98% в Мифической славе за последние 7 дней и 50,61% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир D, 106-е место из 133 героев и 19-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 50,0%.
+Тир D, 107-е место из 133 героев и 19-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 50,0%.
 
 Какая сборка на Тэризлу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.73% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#116**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#29**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#30**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#25**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -423,7 +423,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.73% at Mythical Glory over the last 7 days and 50.49% across all ranks over 30 days, as of 4 December 2026.
+50.71% at Mythical Glory over the last 7 days and 50.47% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Faramis play?
 
@@ -431,7 +431,7 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #115 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.4%) and wins 50.7%.
+Tier D, #116 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.4%) and wins 50.7%.
 
 What is the best build for Faramis?
 

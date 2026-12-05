@@ -21,11 +21,11 @@ S
 
 Выбор
 
-2,2%
+2,1%
 
 Баны
 
-45,0%
+45,2%
 
 Мифическая слава, 7 дней
 
@@ -70,9 +70,9 @@ S
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -393,7 +393,7 @@ S
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Кого контрит Нолан
 
@@ -512,7 +512,7 @@ S
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Ив, Икс.Борг, Чжусинь и Баксий.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Ив, Баксий, Икс.Борг и Чжусинь.
 
 Как играть за Нолана?
 
@@ -520,7 +520,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,67% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,67% в Мифической славе за последние 7 дней и 49,88% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -528,7 +528,7 @@ S
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 66,7% матчей (бан 45,0%) и выигрывает 50,7%.
+Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 66,6% матчей (бан 45,2%) и выигрывает 50,7%.
 
 Какая сборка на Нолана лучшая?
 

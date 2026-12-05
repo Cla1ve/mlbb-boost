@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.08% win rate, tier A."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.07% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#23**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#5**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -446,7 +446,7 @@ Level "Phoenix Strike" first and take the ultimate whenever it is available. Eve
 
 What is Zetian’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 4 December 2026.
+50.07% at Mythical Glory over the last 7 days and 50.79% across all ranks over 30 days, as of 4 December 2026.
 
 What role and lane does Zetian play?
 
@@ -454,7 +454,7 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier A, #23 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.6% of matches (banned in 3.4%) and wins 50.1%.
+Tier A, #24 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.6% of matches (banned in 3.4%) and wins 50.1%.
 
 What is the best build for Zetian?
 

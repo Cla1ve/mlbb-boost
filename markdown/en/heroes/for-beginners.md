@@ -135,11 +135,11 @@ S
 
 Win, Epic
 
-53.7%
+53.6%
 
 Win, Legend
 
-56.9%
+56.8%
 
 Difficulty
 
@@ -186,15 +186,15 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
 1.  [![](/images/heroes/belerick.webp)Belerick55.3%](https://boostmlbb.ru/en/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Masha55.3%](https://boostmlbb.ru/en/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Masha55.2%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Hilda54.2%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha55.3%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha55.2%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Hilda54.2%](https://boostmlbb.ru/en/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.4%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.5%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Silvanna52.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
@@ -268,9 +268,9 @@ tank, fighter
 
 30
 
-53.7%
+53.6%
 
-56.9%
+56.8%
 
 0.5%
 
@@ -286,29 +286,29 @@ support
 
 1.0%
 
-[![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
-
-tank, support
-
-30
-
-53.8%
-
-54.9%
-
-1.0%
-
 [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 marksman
 
 10
 
-54.4%
+54.5%
 
-54.1%
+54.2%
 
 2.4%
+
+[![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+
+tank, support
+
+30
+
+53.7%
+
+54.8%
+
+1.0%
 
 [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -318,7 +318,7 @@ tank, fighter
 
 54.8%
 
-53.6%
+53.7%
 
 0.6%
 
@@ -340,7 +340,7 @@ mage
 
 20
 
-54.2%
+54.1%
 
 54.1%
 
@@ -364,7 +364,7 @@ fighter
 
 30
 
-53.8%
+53.9%
 
 53.0%
 
@@ -404,7 +404,7 @@ marksman
 
 52.5%
 
-2.1%
+2.0%
 
 [![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
 
@@ -414,7 +414,7 @@ fighter
 
 51.1%
 
-51.9%
+51.8%
 
 0.6%
 
@@ -462,7 +462,7 @@ tank
 
 51.4%
 
-51.3%
+51.2%
 
 0.3%
 
@@ -484,7 +484,7 @@ support
 
 30
 
-51.0%
+50.9%
 
 51.4%
 
@@ -496,7 +496,7 @@ fighter
 
 30
 
-51.6%
+51.7%
 
 50.4%
 
@@ -508,7 +508,7 @@ marksman
 
 30
 
-50.1%
+50.2%
 
 51.9%
 
@@ -522,7 +522,7 @@ marksman
 
 50.8%
 
-50.3%
+50.2%
 
 1.8%
 
@@ -532,7 +532,7 @@ fighter
 
 30
 
-50.3%
+50.2%
 
 50.7%
 
@@ -568,7 +568,7 @@ fighter
 
 20
 
-49.9%
+49.8%
 
 50.0%
 
@@ -628,7 +628,7 @@ mage
 
 20
 
-49.8%
+49.9%
 
 48.5%
 
@@ -642,7 +642,7 @@ assassin
 
 48.2%
 
-49.9%
+49.8%
 
 1.1%
 
