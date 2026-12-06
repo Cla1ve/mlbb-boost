@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.14% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 51.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -233,6 +233,7 @@ What MPL players bought in recent games.
 
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
     -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
     -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
@@ -250,10 +251,26 @@ What MPL players bought in recent games.
     -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
     -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
 
     **1.5**KDA
+
+-   **Keven**TLID
+
+    MPL Indonesia Season 18October 2, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **3.0**KDA
 
 
 ## How to play Moskov
@@ -457,7 +474,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-51.14% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 4 December 2026.
+51.08% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Moskov play?
 

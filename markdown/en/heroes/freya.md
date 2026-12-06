@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.44% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.53% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.4%
+52.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-13.2%
+13.4%
 
 Mythical Glory, 7 days
 
@@ -59,18 +59,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.7%**![](/images/ranks/Epic.webp)Epic
+1.  **47.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -197,6 +197,21 @@ Retribution
 
 What MPL players bought in recent games.
 
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **8.0**KDA
+
 -   **Zeonn**NAVI
 
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
@@ -206,6 +221,7 @@ What MPL players bought in recent games.
     -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
 
@@ -219,6 +235,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
     -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
@@ -234,6 +251,7 @@ What MPL players bought in recent games.
     -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
 
@@ -405,7 +423,7 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 ### Who counters Freya
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
 ### Who Freya counters
 
@@ -464,7 +482,7 @@ There, she would find all the answers she sought, and she would protect her home
 
 Who counters Freya in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Yve, Ling, Lolita and Kagura.
+Over the last 30 days the toughest opponents are Masha, Yve, Lolita, Ling and Kagura.
 
 How do you play Freya?
 
@@ -472,7 +490,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-52.44% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 4 December 2026.
+52.53% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Freya play?
 
@@ -480,7 +498,7 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.3% of matches (banned in 13.2%) and wins 52.4%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 13.4%) and wins 52.5%.
 
 What is the best build for Freya?
 

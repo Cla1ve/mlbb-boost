@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#20**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -343,7 +343,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.01% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 4 December 2026.
+51.01% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -351,7 +351,7 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #87 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.6%) and wins 51.0%.
+Tier D, #90 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.6%) and wins 51.0%.
 
 What is the best build for Cyclops?
 

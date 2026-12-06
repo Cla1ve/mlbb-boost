@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.17% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Balmond[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -309,11 +309,11 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who counters Balmond
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Balmond counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Balmond
 
@@ -388,7 +388,7 @@ Only beasts can see through the masks people don, and crush their conspirators t
 
 Who counters Balmond in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Lukas, Barats, Phoveus and Chip.
+Over the last 30 days the toughest opponents are Saber, Lukas, Barats, Chip and Phoveus.
 
 How do you play Balmond?
 
@@ -396,7 +396,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.17% at Mythical Glory over the last 7 days and 46.48% across all ranks over 30 days, as of 4 December 2026.
+45.22% at Mythical Glory over the last 7 days and 46.46% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Balmond play?
 

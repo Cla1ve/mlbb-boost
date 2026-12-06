@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.03% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+49.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -199,7 +199,7 @@ What MPL players bought in recent games.
 
 -   **Jowm**TNC Pro Team
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
@@ -211,6 +211,20 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
     **1.3**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18October 11, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **9.0**KDA
 
 -   **Sanford**Team Liquid PH
 
@@ -226,6 +240,21 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
     **1.8**KDA
+
+-   **Said**RRQ
+
+    MPL Indonesia Season 18September 6, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Dreadnaught Armor](/images/mlbb/items/2205.webp "Dreadnaught Armor")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
+
+    **1.7**KDA
 
 
 ## How to play Ruby
@@ -385,7 +414,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.03% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 4 December 2026.
+49.07% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Ruby play?
 
@@ -393,7 +422,7 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier D, #90 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.1%) and wins 49.0%.
+Tier D, #89 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.1%) and wins 49.1%.
 
 What is the best build for Ruby?
 

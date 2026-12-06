@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.94% win rate, tier D."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 ### Who counters Yin[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
@@ -303,11 +303,11 @@ We're optimizing Yin's Ultimate experience by enhancing interaction within his d
 
 ### Who counters Yin
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Who Yin counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Yin
 
@@ -412,7 +412,7 @@ As so, the youngster left Floral Falls alone in seeking a way to rid himself of 
 
 Who counters Yin in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Minsitthar, Floryn, Ixia and Estes.
+Over the last 30 days the toughest opponents are Minsitthar, Diggie, Floryn, Ixia and Estes.
 
 How do you play Yin?
 
@@ -420,7 +420,7 @@ Level "Charged Punch" first and take the ultimate whenever it is available. Stro
 
 What is Yin’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 49.75% across all ranks over 30 days, as of 4 December 2026.
+49.93% at Mythical Glory over the last 7 days and 49.75% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Yin play?
 

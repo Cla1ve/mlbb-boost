@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -203,6 +203,7 @@ What MPL players bought in recent games.
 
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
@@ -210,6 +211,35 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
 
     **8.5**KDA
+
+-   **Shogun**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **10.0**KDA
+
+-   **Aran**TLID
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **1.0**KDA
 
 
 ## How to play Yu Zhong
@@ -391,7 +421,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.83% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 4 December 2026.
+48.83% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Yu Zhong play?
 

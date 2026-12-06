@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.08% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.1%
+51.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#24**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.2%**![](/images/ranks/Epic.webp)Epic
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Odette[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -313,7 +313,7 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who counters Odette
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### Who Odette counters
 
@@ -384,7 +384,7 @@ She would follow the traces Lancelot left behind and search for the love of her 
 
 Who counters Odette in MLBB?
 
-Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafaela and Chip.
+Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Chip and Rafaela.
 
 How do you play Odette?
 
@@ -392,7 +392,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-51.08% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 4 December 2026.
+51.03% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Odette play?
 
@@ -400,7 +400,7 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #111 of 133 heroes and #26 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.1%) and wins 51.1%.
+Tier D, #108 of 133 heroes and #26 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.1%) and wins 51.0%.
 
 What is the best build for Odette?
 

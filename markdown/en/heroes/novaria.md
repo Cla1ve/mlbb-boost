@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.36% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.33% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.4%
+48.3%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -200,12 +200,28 @@ What MPL players bought in recent games.
 
 -   **Morenooo**BTR
 
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **17.0**KDA
+
+-   **Morenooo**BTR
+
     MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
 
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
     -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
     -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
 
     ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
@@ -225,6 +241,21 @@ What MPL players bought in recent games.
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
 
     **3.0**KDA
+
+-   **Drichel**TLID
+
+    MPL Indonesia Season 18September 20, 2026
+
+    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **2.0**KDA
 
 -   **Sanji**Team Liquid PH
 
@@ -467,7 +498,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.36% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 4 December 2026.
+48.33% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Novaria play?
 
@@ -475,7 +506,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 2.1%) and wins 48.4%.
+Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 2.1%) and wins 48.3%.
 
 What is the best build for Novaria?
 

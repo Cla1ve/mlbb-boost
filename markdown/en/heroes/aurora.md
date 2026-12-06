@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.32% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.30% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#104**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#23**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -200,7 +200,7 @@ What MPL players bought in recent games.
 
 -   **Sanji**Team Liquid PH
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -503,7 +503,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.32% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 4 December 2026.
+48.30% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Aurora play?
 
@@ -511,7 +511,7 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #104 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.1%) and wins 48.3%.
+Tier D, #99 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.2% of matches (banned in 0.1%) and wins 48.3%.
 
 What is the best build for Aurora?
 

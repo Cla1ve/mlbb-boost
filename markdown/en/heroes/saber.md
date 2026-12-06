@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.49% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.47% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-16.0%
+16.3%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.2%**![](/images/ranks/Epic.webp)Epic
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -194,7 +194,7 @@ What MPL players bought in recent games.
 
 -   **Kyle**Team Falcons
 
-    MPL Philippines Season 18October 25, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
 
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
@@ -214,6 +214,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -228,6 +229,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -242,6 +244,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -270,6 +273,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -471,7 +475,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.49% at Mythical Glory over the last 7 days and 51.41% across all ranks over 30 days, as of 4 December 2026.
+53.47% at Mythical Glory over the last 7 days and 51.43% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Saber play?
 
@@ -479,7 +483,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #53 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.0% of matches (banned in 16.0%) and wins 53.5%.
+Tier C, #53 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 16.3%) and wins 53.5%.
 
 What is the best build for Saber?
 

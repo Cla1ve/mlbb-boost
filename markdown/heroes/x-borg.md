@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,82% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№81**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -299,7 +299,7 @@ D
 
 ### Кого контрит Икс.Борг
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ### С кем Икс.Борг выигрывает чаще
 
@@ -384,7 +384,7 @@ D
 
 Какой процент побед у Икс.Борга сейчас?
 
-48,82% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,84% в Мифической славе за последние 7 дней и 49,88% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -392,7 +392,7 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 82-е место из 133 героев и 25-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 1,0%) и выигрывает 48,8%.
+Тир D, 81-е место из 133 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 1,0%) и выигрывает 48,8%.
 
 Какая сборка на Икс.Борга лучшая?
 

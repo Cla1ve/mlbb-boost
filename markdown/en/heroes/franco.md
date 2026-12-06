@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 41.15% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 41.47% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.1%
+41.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **44.3%**![](/images/ranks/Epic.webp)Epic
 2.  **42.4%**![](/images/ranks/Legend.webp)Legend
-3.  **42.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **40.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **42.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **40.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -375,7 +375,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-41.15% at Mythical Glory over the last 7 days and 41.75% across all ranks over 30 days, as of 4 December 2026.
+41.47% at Mythical Glory over the last 7 days and 41.82% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Franco play?
 
@@ -383,7 +383,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 1.8%) and wins 41.1%.
+Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 1.9%) and wins 41.5%.
 
 What is the best build for Franco?
 

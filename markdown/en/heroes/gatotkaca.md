@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.22% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.21% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **46.3%**![](/images/ranks/Legend.webp)Legend
 3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **44.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
 
@@ -172,6 +172,7 @@ What MPL players bought in recent games.
     -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
     -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
     -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
 
     ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
 
@@ -193,7 +194,7 @@ What MPL players bought in recent games.
 
 -   **Light**Aurora Gaming
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
@@ -354,7 +355,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.22% at Mythical Glory over the last 7 days and 45.47% across all ranks over 30 days, as of 4 December 2026.
+44.21% at Mythical Glory over the last 7 days and 45.49% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Gatotkaca play?
 

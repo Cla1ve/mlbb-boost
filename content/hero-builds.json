@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
@@ -432,6 +432,33 @@
      "published": "2026-06-22"
     },
     {
+     "id": "de3e352c-0cdc-42c9-9b28-0a59b6b70912",
+     "title": "High Burst damage",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10720,
+     "items": [
+      "tough-boots",
+      "blade-of-the-heptaseas",
+      "endless-battle",
+      "sky-piercer",
+      "war-axe",
+      "immortality"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "quantum-charge"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-03"
+    },
+    {
      "id": "39a1b6a0-2e72-4446-9781-142949196a75",
      "title": "Burst Pickoff",
      "lane": "EXP",
@@ -788,6 +815,7 @@
       "oracle",
       "guardian-helmet",
       "tough-boots",
+      "expert-gloves",
       "brute-force-breastplate",
       "dominance-ice"
      ],
@@ -809,6 +837,7 @@
       "oracle",
       "brute-force-breastplate",
       "magic-boots",
+      "chastise-pauldron",
       "radiant-armor"
      ],
      "emblem": "tank",
@@ -850,6 +879,7 @@
      "items": [
       "oracle",
       "tough-boots",
+      "chastise-pauldron",
       "radiant-armor",
       "winter-crown"
      ],
@@ -872,6 +902,7 @@
       "oracle",
       "radiant-armor",
       "brute-force-breastplate",
+      "chastise-pauldron",
       "ares-belt"
      ],
      "emblem": "tank",
@@ -1074,6 +1105,7 @@
       "steel-legplates",
       "ice-hunters-tough-boots",
       "brute-force-breastplate",
+      "war-axe",
       "winter-crown",
       "queens-wings"
      ],
@@ -1095,6 +1127,7 @@
       "sea-halberd",
       "blade-of-despair",
       "brute-force-breastplate",
+      "war-axe",
       "queens-wings",
       "rose-gold-meteor"
      ],
@@ -1113,8 +1146,10 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-18",
      "items": [
+      "expert-gloves",
       "heros-ring",
       "ice-hunters-tough-boots",
+      "war-axe",
       "queens-wings",
       "brute-force-breastplate"
      ],
@@ -1133,8 +1168,10 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-17",
      "items": [
+      "chastise-pauldron",
       "brute-force-breastplate",
       "ice-hunters-tough-boots",
+      "war-axe",
       "winter-crown",
       "queens-wings"
      ],
@@ -1155,6 +1192,7 @@
      "items": [
       "flame-hunters-warrior-boots",
       "athenas-shield",
+      "war-axe",
       "queens-wings",
       "winter-crown"
      ],
@@ -1172,8 +1210,10 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-11",
      "items": [
+      "chastise-pauldron",
       "ice-hunters-tough-boots",
       "malefic-roar",
+      "war-axe",
       "queens-wings",
       "magic-blade"
      ],
@@ -1195,6 +1235,7 @@
       "radiant-armor",
       "windtalker",
       "ice-hunters-tough-boots",
+      "war-axe",
       "queens-wings",
       "winter-crown"
      ],
@@ -1216,6 +1257,7 @@
       "ice-hunters-tough-boots",
       "fury-hammer",
       "winter-crown",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "fighter",
@@ -2528,7 +2570,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 3,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "war-axe",
@@ -2549,7 +2591,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 2,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "war-axe",
@@ -2576,7 +2618,8 @@
      "items": [
       "warrior-boots",
       "dreadnaught-armor",
-      "ares-belt"
+      "ares-belt",
+      "war-axe"
      ],
      "emblem": "tank",
      "talents": [
@@ -2596,7 +2639,8 @@
       "winter-crown",
       "rose-gold-meteor",
       "oracle",
-      "tough-boots"
+      "tough-boots",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -2615,6 +2659,7 @@
      "items": [
       "radiant-armor",
       "tough-boots",
+      "war-axe",
       "oracle",
       "antique-cuirass",
       "ares-belt"
@@ -2656,6 +2701,7 @@
      "date": "2026-10-03",
      "items": [
       "tough-boots",
+      "war-axe",
       "oracle",
       "queens-wings"
      ],
@@ -2678,7 +2724,8 @@
       "immortality",
       "blade-armor",
       "oracle",
-      "dominance-ice"
+      "dominance-ice",
+      "chastise-pauldron"
      ],
      "emblem": "fighter",
      "talents": [
@@ -2821,6 +2868,7 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-conceal",
       "antique-cuirass",
       "dominance-ice",
@@ -2864,6 +2912,7 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-conceal",
       "antique-cuirass",
       "black-ice-shield",
@@ -2929,6 +2978,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Finals",
      "date": "2026-11-07",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-conceal",
       "vitality-crystal",
       "dominance-ice",
@@ -3208,6 +3258,7 @@
       "malefic-roar",
       "immortality",
       "rose-gold-meteor",
+      "war-axe",
       "queens-wings",
       "brute-force-breastplate"
      ],
@@ -3229,6 +3280,7 @@
       "rose-gold-meteor",
       "blade-of-despair",
       "flame-hunters-tough-boots",
+      "war-axe",
       "queens-wings",
       "brute-force-breastplate"
      ],
@@ -3249,6 +3301,7 @@
      "items": [
       "flame-hunters-magic-boots",
       "endless-battle",
+      "war-axe",
       "queens-wings",
       "legion-sword"
      ],
@@ -3270,6 +3323,7 @@
       "ares-belt",
       "rose-gold-meteor",
       "flame-hunters-warrior-boots",
+      "war-axe",
       "queens-wings",
       "heros-ring"
      ],
@@ -3291,6 +3345,7 @@
       "blade-of-despair",
       "flame-hunters-warrior-boots",
       "endless-battle",
+      "war-axe",
       "queens-wings",
       "malefic-roar"
      ],
@@ -3312,6 +3367,7 @@
       "dagger",
       "dagger",
       "flame-hunters-magic-boots",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "fighter",
@@ -3330,6 +3386,7 @@
      "date": "2026-11-06",
      "items": [
       "flame-hunters-magic-boots",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "fighter",
@@ -3350,7 +3407,9 @@
       "immortality",
       "rose-gold-meteor",
       "endless-battle",
-      "queens-wings"
+      "war-axe",
+      "queens-wings",
+      "chastise-pauldron"
      ],
      "emblem": "fighter",
      "talents": [
@@ -3490,7 +3549,7 @@
      "player": "Sanji",
      "team": "Team Liquid PH",
      "kda": 10,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "rapid-boots",
@@ -3780,6 +3839,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Semi Finals",
      "date": "2026-11-06",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-conceal",
       "ares-belt",
       "thunder-belt",
@@ -3822,6 +3882,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-18",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-conceal",
       "thunder-belt",
       "immortality",
@@ -3907,6 +3968,7 @@
       "leather-jerkin",
       "rapid-boots",
       "thunder-belt",
+      "chastise-pauldron",
       "oracle",
       "black-ice-shield"
      ],
@@ -4464,6 +4526,7 @@
       "tough-boots",
       "antique-cuirass",
       "silence-robe",
+      "chastise-pauldron",
       "winter-crown"
      ],
      "emblem": "tank",
@@ -4478,7 +4541,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 9,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -4500,7 +4563,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 4.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -4521,7 +4584,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 1.83,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "warrior-boots",
@@ -4542,7 +4605,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 7,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "warrior-boots",
@@ -4564,7 +4627,7 @@
      "player": "Louis",
      "team": "Smart Omega",
      "kda": 6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "tough-boots",
@@ -5112,6 +5175,7 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "chastise-pauldron",
       "antique-cuirass",
       "tough-boots",
       "ares-belt",
@@ -5157,6 +5221,7 @@
       "vitality-crystal",
       "tough-boots-conceal",
       "antique-cuirass",
+      "chastise-pauldron",
       "radiant-armor"
      ],
      "emblem": "tank",
@@ -5175,6 +5240,7 @@
      "date": "2026-11-06",
      "items": [
       "ares-belt",
+      "chastise-pauldron",
       "tough-boots",
       "blade-armor",
       "vitality-crystal",
@@ -5234,7 +5300,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 2.33,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "tough-boots-conceal",
@@ -5256,7 +5322,7 @@
      "player": "Jaypee",
      "team": "Team Liquid PH",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "tough-boots-conceal",
@@ -5584,6 +5650,7 @@
      "date": "2026-11-08",
      "items": [
       "berserkers-fury",
+      "malefic-gun",
       "haass-claws",
       "rose-gold-meteor",
       "sea-halberd",
@@ -5606,6 +5673,7 @@
      "items": [
       "warrior-boots",
       "rose-gold-meteor",
+      "malefic-gun",
       "blade-of-the-heptaseas",
       "wind-of-nature"
      ],
@@ -5855,6 +5923,7 @@
      "date": "2026-11-08",
      "items": [
       "warrior-boots",
+      "malefic-gun",
       "haass-claws",
       "windtalker",
       "berserkers-fury",
@@ -5876,6 +5945,7 @@
      "date": "2026-11-06",
      "items": [
       "great-dragon-spear",
+      "malefic-gun",
       "haass-claws",
       "windtalker",
       "berserkers-fury",
@@ -5896,6 +5966,7 @@
      "event": "MPL Indonesia Season 18 · Round 2 Match 2",
      "date": "2026-11-05",
      "items": [
+      "malefic-gun",
       "wind-of-nature",
       "haass-claws",
       "demon-boots",
@@ -5914,7 +5985,7 @@
      "player": "Savero",
      "team": "ONIC PH",
      "kda": 1,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "haass-claws",
@@ -5936,7 +6007,7 @@
      "player": "Cull",
      "team": "Smart Omega",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "haass-claws",
@@ -5958,7 +6029,7 @@
      "player": "Cull",
      "team": "Smart Omega",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "haass-claws",
@@ -5986,6 +6057,7 @@
       "demon-boots",
       "haass-claws",
       "windtalker",
+      "malefic-gun",
       "berserkers-fury"
      ],
      "emblem": "fighter",
@@ -6194,6 +6266,7 @@
      "date": "2026-11-06",
      "items": [
       "immortality",
+      "chastise-pauldron",
       "tough-boots",
       "blade-armor",
       "dominance-ice",
@@ -6237,6 +6310,7 @@
      "items": [
       "leather-jerkin",
       "tough-boots",
+      "chastise-pauldron",
       "black-ice-shield",
       "radiant-armor",
       "magic-resist-cloak"
@@ -6257,6 +6331,7 @@
      "date": "2026-11-04",
      "items": [
       "rapid-boots",
+      "chastise-pauldron",
       "radiant-armor"
      ],
      "emblem": "tank",
@@ -6271,7 +6346,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 2.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "tough-boots",
@@ -6293,7 +6368,7 @@
      "player": "Brusko",
      "team": "ONIC PH",
      "kda": 1,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "tough-boots-conceal",
@@ -6503,7 +6578,7 @@
      "player": "SuperFrince",
      "team": "ONIC PH",
      "kda": 2.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "demon-boots",
@@ -6531,6 +6606,7 @@
       "demon-boots",
       "divine-glaive",
       "glowing-wand",
+      "wishing-lantern",
       "winter-crown"
      ],
      "emblem": "mage",
@@ -6563,6 +6639,28 @@
     },
     {
      "region": "id",
+     "player": "Hajirin",
+     "team": "RRQ",
+     "kda": 4,
+     "event": "MPL Indonesia Season 18",
+     "date": "2026-10-11",
+     "items": [
+      "divine-glaive",
+      "elegant-gem",
+      "demon-boots",
+      "glowing-wand",
+      "magic-wand",
+      "wishing-lantern"
+     ],
+     "emblem": "mage",
+     "talents": [
+      "impure-rage",
+      "rupture",
+      "wilderness-blessing"
+     ]
+    },
+    {
+     "region": "id",
      "player": "Ryzaa",
      "team": "EVOS",
      "kda": 6.5,
@@ -6585,28 +6683,6 @@
     },
     {
      "region": "id",
-     "player": "Hajirin",
-     "team": "RRQ",
-     "kda": 5.33,
-     "event": "MPL Indonesia Season 18",
-     "date": "2026-10-09",
-     "items": [
-      "divine-glaive",
-      "magic-wand",
-      "demon-boots",
-      "glowing-wand",
-      "elegant-gem",
-      "winter-crown"
-     ],
-     "emblem": "mage",
-     "talents": [
-      "rupture",
-      "wilderness-blessing",
-      "impure-rage"
-     ]
-    },
-    {
-     "region": "id",
      "player": "Hijumee",
      "team": "AE",
      "kda": 7,
@@ -6617,6 +6693,7 @@
       "demon-boots",
       "ares-belt",
       "glowing-wand",
+      "wishing-lantern",
       "vitality-crystal"
      ],
      "emblem": "common",
@@ -6636,6 +6713,7 @@
      "items": [
       "elegant-gem",
       "demon-boots",
+      "expert-gloves",
       "glowing-wand",
       "blood-wings",
       "lightning-truncheon"
@@ -6973,7 +7051,8 @@
       "tough-boots-conceal",
       "athenas-shield",
       "dominance-ice",
-      "fleeting-time"
+      "fleeting-time",
+      "chastise-pauldron"
      ],
      "emblem": "tank",
      "talents": [
@@ -7162,6 +7241,7 @@
       "brute-force-breastplate",
       "immortality",
       "rose-gold-meteor",
+      "war-axe",
       "malefic-roar",
       "endless-battle"
      ],
@@ -7183,6 +7263,7 @@
       "sea-halberd",
       "tough-boots",
       "legion-sword",
+      "war-axe",
       "brute-force-breastplate",
       "endless-battle"
      ],
@@ -7204,6 +7285,7 @@
       "warrior-boots",
       "legion-sword",
       "sea-halberd",
+      "war-axe",
       "endless-battle",
       "brute-force-breastplate"
      ],
@@ -7225,6 +7307,7 @@
       "rapid-boots",
       "malefic-roar",
       "sea-halberd",
+      "war-axe",
       "endless-battle",
       "brute-force-breastplate"
      ],
@@ -7246,6 +7329,7 @@
       "warrior-boots",
       "legion-sword",
       "dagger",
+      "war-axe",
       "brute-force-breastplate",
       "endless-battle"
      ],
@@ -7261,7 +7345,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 19,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "warrior-boots",
@@ -7282,7 +7366,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "warrior-boots",
@@ -7304,7 +7388,7 @@
      "player": "SuperMarco",
      "team": "Team Falcons",
      "kda": 3,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "warrior-boots",
@@ -7457,6 +7541,7 @@
      "items": [
       "hunter-strike",
       "winter-crown",
+      "war-axe",
       "malefic-roar",
       "brute-force-breastplate",
       "sea-halberd"
@@ -7477,6 +7562,7 @@
      "date": "2026-11-07",
      "items": [
       "rapid-boots",
+      "war-axe",
       "hunter-strike",
       "malefic-roar",
       "brute-force-breastplate"
@@ -7499,6 +7585,7 @@
       "malefic-roar",
       "oracle",
       "rapid-boots",
+      "war-axe",
       "brute-force-breastplate",
       "hunter-strike"
      ],
@@ -7519,6 +7606,7 @@
      "items": [
       "malefic-roar",
       "rapid-boots",
+      "war-axe",
       "rose-gold-meteor",
       "hunter-strike",
       "brute-force-breastplate"
@@ -7542,6 +7630,7 @@
       "heros-ring",
       "malefic-roar",
       "warrior-boots",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "fighter",
@@ -7561,6 +7650,8 @@
      "items": [
       "malefic-roar",
       "tough-boots",
+      "expert-gloves",
+      "war-axe",
       "brute-force-breastplate",
       "hunter-strike"
      ],
@@ -7582,6 +7673,7 @@
       "malefic-roar",
       "tough-boots",
       "hunter-strike",
+      "war-axe",
       "oracle",
       "brute-force-breastplate"
      ],
@@ -7597,7 +7689,7 @@
      "player": "SuperMarco",
      "team": "Team Falcons",
      "kda": 14,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "warrior-boots",
@@ -7725,7 +7817,8 @@
       "golden-staff",
       "magic-blade",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -7811,7 +7904,8 @@
       "golden-staff",
       "rose-gold-meteor",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -7825,7 +7919,7 @@
      "player": "SuperMarco",
      "team": "Team Falcons",
      "kda": 10,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "demon-hunter-sword",
@@ -7847,7 +7941,7 @@
      "player": "SuperMarco",
      "team": "Team Falcons",
      "kda": 2,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "demon-hunter-sword",
@@ -7868,7 +7962,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 14,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "malefic-gun",
@@ -8145,6 +8239,7 @@
      "items": [
       "tough-boots",
       "dagger",
+      "malefic-gun",
       "endless-battle",
       "berserkers-fury",
       "sea-halberd"
@@ -8165,6 +8260,7 @@
      "date": "2026-11-07",
      "items": [
       "tough-boots",
+      "malefic-gun",
       "blade-of-despair",
       "berserkers-fury",
       "endless-battle",
@@ -8185,6 +8281,7 @@
      "event": "MPL Indonesia Season 18 · Round 2 Match 1",
      "date": "2026-11-05",
      "items": [
+      "malefic-gun",
       "endless-battle",
       "immortality",
       "blade-of-despair",
@@ -8210,6 +8307,7 @@
       "endless-battle",
       "blade-of-despair",
       "legion-sword",
+      "malefic-gun",
       "wind-of-nature"
      ],
      "emblem": "fighter",
@@ -8224,7 +8322,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 12,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "endless-battle",
@@ -8246,7 +8344,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "endless-battle",
@@ -8683,7 +8781,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 2.25,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "warrior-boots",
@@ -8710,6 +8808,7 @@
      "items": [
       "dreadnaught-armor",
       "tough-boots",
+      "chastise-pauldron",
       "radiant-armor",
       "winter-crown"
      ],
@@ -8750,6 +8849,7 @@
      "date": "2026-10-04",
      "items": [
       "fury-hammer",
+      "war-axe",
       "tough-boots",
       "silence-robe",
       "antique-cuirass"
@@ -8773,6 +8873,7 @@
       "fury-hammer",
       "antique-cuirass",
       "radiant-armor",
+      "war-axe",
       "dominance-ice"
      ],
      "emblem": "fighter",
@@ -9157,6 +9258,7 @@
      "date": "2026-11-08",
      "items": [
       "warrior-boots",
+      "chastise-pauldron",
       "oracle",
       "enchanted-talisman",
       "dominance-ice",
@@ -9201,6 +9303,7 @@
      "items": [
       "black-ice-shield",
       "tough-boots",
+      "chastise-pauldron",
       "radiant-armor"
      ],
      "emblem": "support",
@@ -9300,7 +9403,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "tough-boots",
@@ -9511,6 +9614,7 @@
       "rapid-boots",
       "enchanted-talisman",
       "flask-of-the-oasis",
+      "expert-gloves",
       "vitality-crystal"
      ],
      "emblem": "support",
@@ -9544,7 +9648,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 9,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "flask-of-the-oasis",
@@ -9565,7 +9669,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 3.4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "tough-boots-favor",
@@ -9750,6 +9854,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Semi Finals",
      "date": "2026-11-06",
      "items": [
+      "wishing-lantern",
       "genius-wand",
       "rapid-boots",
       "glowing-wand",
@@ -9790,7 +9895,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 2,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -9812,7 +9917,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 3.67,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "arcane-boots",
@@ -9834,7 +9939,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 3.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "rapid-boots",
@@ -9856,7 +9961,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 3.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "rapid-boots",
@@ -10128,7 +10233,7 @@
      "player": "K1NGKONG",
      "team": "ONIC PH",
      "kda": 0.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "flame-hunters-tough-boots",
@@ -10150,7 +10255,7 @@
      "player": "Raizen",
      "team": "Smart Omega",
      "kda": 2.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "flame-hunters-tough-boots",
@@ -10179,6 +10284,7 @@
       "malefic-roar",
       "blade-of-the-heptaseas",
       "sea-halberd",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "fighter",
@@ -10200,7 +10306,8 @@
       "flame-hunters-tough-boots",
       "hunter-strike",
       "blade-of-the-heptaseas",
-      "sea-halberd"
+      "sea-halberd",
+      "war-axe"
      ],
      "emblem": "assassin",
      "talents": [
@@ -10921,6 +11028,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-09-19",
      "items": [
+      "chastise-pauldron",
       "ice-hunters-tough-boots",
       "dreadnaught-armor",
       "brute-force-breastplate",
@@ -10945,7 +11053,8 @@
       "ice-hunters-tough-boots",
       "immortality",
       "brute-force-breastplate",
-      "oracle"
+      "oracle",
+      "chastise-pauldron"
      ],
      "emblem": "support",
      "talents": [
@@ -11184,6 +11293,7 @@
      "date": "2026-11-08",
      "items": [
       "warrior-boots",
+      "war-axe",
       "corrosion-scythe",
       "magic-blade",
       "golden-staff",
@@ -11208,7 +11318,8 @@
       "malefic-roar",
       "golden-staff",
       "endless-battle",
-      "corrosion-scythe"
+      "corrosion-scythe",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -11228,6 +11339,7 @@
       "malefic-roar",
       "corrosion-scythe",
       "golden-staff",
+      "war-axe",
       "sea-halberd"
      ],
      "emblem": "fighter",
@@ -11249,7 +11361,8 @@
       "malefic-roar",
       "golden-staff",
       "corrosion-scythe",
-      "endless-battle"
+      "endless-battle",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -11267,7 +11380,8 @@
      "items": [
       "golden-staff",
       "antique-cuirass",
-      "corrosion-scythe"
+      "corrosion-scythe",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -11287,7 +11401,8 @@
       "ares-belt",
       "golden-staff",
       "antique-cuirass",
-      "corrosion-scythe"
+      "corrosion-scythe",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -11305,7 +11420,8 @@
      "items": [
       "golden-staff",
       "tough-boots",
-      "corrosion-scythe"
+      "corrosion-scythe",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -11325,6 +11441,7 @@
       "tough-boots",
       "dagger",
       "dagger",
+      "war-axe",
       "corrosion-scythe"
      ],
      "emblem": "fighter",
@@ -11444,7 +11561,8 @@
       "rapid-boots-conceal",
       "immortality",
       "dominance-ice",
-      "radiant-armor"
+      "radiant-armor",
+      "chastise-pauldron"
      ],
      "emblem": "tank",
      "talents": [
@@ -11527,6 +11645,7 @@
       "leather-jerkin",
       "tough-boots-conceal",
       "black-ice-shield",
+      "chastise-pauldron",
       "radiant-armor",
       "magic-resist-cloak"
      ],
@@ -11542,7 +11661,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 0.88,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "rapid-boots",
@@ -11564,7 +11683,7 @@
      "player": "Jaypee",
      "team": "Team Liquid PH",
      "kda": 0,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "tough-boots-conceal",
@@ -11585,7 +11704,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 2.6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "tough-boots-conceal",
@@ -11814,7 +11933,7 @@
      "player": "Brusko",
      "team": "ONIC PH",
      "kda": 0.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "tough-boots-conceal",
@@ -11834,7 +11953,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 3.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "tough-boots-conceal",
@@ -12280,9 +12399,11 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-09-12",
      "items": [
+      "sky-piercer",
       "immortality",
       "hunter-strike",
       "malefic-roar",
+      "war-axe",
       "sea-halberd"
      ],
      "emblem": "assassin",
@@ -13020,7 +13141,8 @@
       "regular-spear",
       "corrosion-scythe",
       "golden-staff",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -13037,6 +13159,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-09-19",
      "items": [
+      "malefic-gun",
       "golden-staff",
       "rose-gold-meteor",
       "corrosion-scythe",
@@ -13128,7 +13251,8 @@
       "rose-gold-meteor",
       "golden-staff",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -13559,7 +13683,7 @@
      "player": "Teddy",
      "team": "Team Liquid PH",
      "kda": 12,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "holy-crystal",
@@ -13581,7 +13705,7 @@
      "player": "Teddy",
      "team": "Team Liquid PH",
      "kda": 8,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "holy-crystal",
@@ -13603,7 +13727,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "holy-crystal",
@@ -13624,7 +13748,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "holy-crystal",
@@ -13774,7 +13898,8 @@
       "holy-crystal",
       "genius-wand",
       "divine-glaive",
-      "lightning-truncheon"
+      "lightning-truncheon",
+      "expert-gloves"
      ],
      "emblem": "mage",
      "talents": [
@@ -13810,7 +13935,7 @@
      "player": "KarlTzy",
      "team": "Team Liquid PH",
      "kda": 0.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "flame-hunters-magic-boots",
@@ -13832,7 +13957,7 @@
      "player": "KarlTzy",
      "team": "Team Liquid PH",
      "kda": 6.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "flame-hunters-magic-boots",
@@ -13854,7 +13979,7 @@
      "player": "Raizen",
      "team": "Smart Omega",
      "kda": 7,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "flame-hunters-magic-boots",
@@ -14074,7 +14199,8 @@
       "flame-hunters-magic-boots",
       "legion-sword",
       "malefic-roar",
-      "hunter-strike"
+      "hunter-strike",
+      "war-axe"
      ],
      "emblem": "assassin",
      "talents": [
@@ -14115,6 +14241,7 @@
       "blade-of-despair",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "legion-sword"
      ],
      "emblem": "assassin",
@@ -14135,7 +14262,8 @@
       "dagger",
       "dagger",
       "malefic-roar",
-      "hunter-strike"
+      "hunter-strike",
+      "war-axe"
      ],
      "emblem": "assassin",
      "talents": [
@@ -14197,6 +14325,7 @@
       "malefic-roar",
       "blade-of-despair",
       "hunter-strike",
+      "war-axe",
       "rose-gold-meteor"
      ],
      "emblem": "assassin",
@@ -14541,6 +14670,7 @@
       "dreadnaught-armor",
       "tough-boots-conceal",
       "blade-armor",
+      "chastise-pauldron",
       "radiant-armor"
      ],
      "emblem": "tank",
@@ -14606,6 +14736,7 @@
       "tough-boots",
       "ares-belt",
       "radiant-armor",
+      "chastise-pauldron",
       "blade-of-the-heptaseas"
      ],
      "emblem": "tank",
@@ -14646,6 +14777,7 @@
       "blade-of-the-heptaseas",
       "immortality",
       "rapid-boots",
+      "chastise-pauldron",
       "radiant-armor",
       "dominance-ice"
      ],
@@ -14932,6 +15064,7 @@
       "blade-of-despair",
       "legion-sword",
       "hunter-strike",
+      "war-axe",
       "sea-halberd"
      ],
      "emblem": "assassin",
@@ -14953,6 +15086,7 @@
       "blade-of-despair",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "assassin",
@@ -14974,6 +15108,7 @@
       "immortality",
       "flame-hunters-magic-boots",
       "hunter-strike",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "assassin",
@@ -14995,6 +15130,7 @@
       "blade-of-despair",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "assassin",
@@ -15012,6 +15148,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Finals",
      "date": "2026-11-07",
      "items": [
+      "war-axe",
       "malefic-roar",
       "flame-hunters-magic-boots",
       "hunter-strike",
@@ -15037,6 +15174,7 @@
       "blade-of-despair",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "winter-crown"
      ],
      "emblem": "assassin",
@@ -15058,6 +15196,7 @@
       "malefic-roar",
       "sea-halberd",
       "hunter-strike",
+      "war-axe",
       "brute-force-breastplate"
      ],
      "emblem": "assassin",
@@ -15079,6 +15218,7 @@
       "ares-belt",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "heros-ring"
      ],
      "emblem": "assassin",
@@ -15330,7 +15470,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "elegant-gem",
@@ -15352,7 +15492,7 @@
      "player": "Flap",
      "team": "Team Falcons",
      "kda": 2.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "elegant-gem",
@@ -15373,7 +15513,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 0.4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "tough-boots-encourage",
@@ -15393,7 +15533,7 @@
      "player": "Kirk",
      "team": "ONIC PH",
      "kda": 1.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "elegant-gem",
@@ -15415,7 +15555,7 @@
      "player": "Brusko",
      "team": "ONIC PH",
      "kda": 0.4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "tough-boots-encourage",
@@ -15436,7 +15576,7 @@
      "player": "Zehn",
      "team": "TNC Pro Team",
      "kda": 1.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "rapid-boots-encourage",
@@ -15458,7 +15598,7 @@
      "player": "Louis",
      "team": "Smart Omega",
      "kda": 0.83,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "elegant-gem",
@@ -15708,8 +15848,10 @@
      "date": "2026-08-16",
      "items": [
       "rose-gold-meteor",
+      "sky-piercer",
       "sea-halberd",
       "corrosion-scythe",
+      "malefic-gun",
       "immortality"
      ],
      "emblem": "fighter",
@@ -16904,6 +17046,7 @@
       "rapid-boots-conceal",
       "fleeting-time",
       "athenas-shield",
+      "chastise-pauldron",
       "brute-force-breastplate"
      ],
      "emblem": "support",
@@ -16923,6 +17066,7 @@
      "items": [
       "rapid-boots-conceal",
       "fleeting-time",
+      "chastise-pauldron",
       "silence-robe"
      ],
      "emblem": "support",
@@ -17154,6 +17298,7 @@
       "rapid-boots",
       "vitality-crystal",
       "dominance-ice",
+      "chastise-pauldron",
       "blade-armor"
      ],
      "emblem": "tank",
@@ -17273,7 +17418,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 3.67,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "tough-boots-conceal",
@@ -17631,6 +17776,7 @@
       "golden-staff",
       "corrosion-scythe",
       "wind-of-nature",
+      "malefic-gun",
       "demon-hunter-sword"
      ],
      "emblem": "fighter",
@@ -17923,7 +18069,7 @@
      "player": "Light",
      "team": "Aurora Gaming",
      "kda": 3.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "tough-boots-conceal",
@@ -17949,6 +18095,7 @@
      "date": "2026-10-03",
      "items": [
       "rapid-boots-conceal",
+      "chastise-pauldron",
       "radiant-armor",
       "immortality"
      ],
@@ -17988,6 +18135,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-09-06",
      "items": [
+      "chastise-pauldron",
       "tough-boots-conceal",
       "thunder-belt",
       "silence-robe"
@@ -18453,6 +18601,7 @@
      "event": "MPL Indonesia Season 18 · Upper Bracket Finals",
      "date": "2026-11-06",
      "items": [
+      "sky-piercer",
       "divine-glaive",
       "rapid-boots",
       "glowing-wand",
@@ -18496,6 +18645,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Semi Finals",
      "date": "2026-11-06",
      "items": [
+      "sky-piercer",
       "swift-crossbow",
       "rapid-boots",
       "glowing-wand"
@@ -18515,6 +18665,7 @@
      "event": "MPL Indonesia Season 18 · Round 2 Match 1",
      "date": "2026-11-05",
      "items": [
+      "sky-piercer",
       "knife",
       "warrior-boots",
       "glowing-wand",
@@ -18637,6 +18788,7 @@
      "items": [
       "legion-sword",
       "bloody-hunters-tough-boots",
+      "war-axe",
       "brute-force-breastplate",
       "endless-battle"
      ],
@@ -18781,7 +18933,7 @@
      "player": "Kirk",
      "team": "ONIC PH",
      "kda": 0.6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "war-axe",
@@ -18850,7 +19002,9 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-08-15",
      "items": [
+      "chastise-pauldron",
       "tough-boots",
+      "war-axe",
       "oracle",
       "queens-wings",
       "dominance-ice"
@@ -19245,6 +19399,7 @@
       "iron-hunting-bow",
       "azure-blade",
       "flame-hunters-tough-boots",
+      "war-axe",
       "brute-force-breastplate",
       "ogre-tomahawk"
      ],
@@ -19266,6 +19421,7 @@
       "dagger",
       "flame-hunters-tough-boots",
       "endless-battle",
+      "war-axe",
       "queens-wings",
       "brute-force-breastplate"
      ],
@@ -19288,6 +19444,7 @@
       "ares-belt",
       "hunter-strike",
       "flame-hunters-tough-boots",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "fighter",
@@ -19306,7 +19463,9 @@
      "date": "2026-10-03",
      "items": [
       "endless-battle",
+      "war-axe",
       "flame-hunters-warrior-boots",
+      "chastise-pauldron",
       "brute-force-breastplate",
       "immortality"
      ],
@@ -19478,6 +19637,7 @@
       "swift-boots",
       "rose-gold-meteor",
       "berserkers-fury",
+      "malefic-gun",
       "blade-of-despair",
       "endless-battle"
      ],
@@ -19499,6 +19659,7 @@
       "rose-gold-meteor",
       "blade-of-despair",
       "berserkers-fury",
+      "malefic-gun",
       "wind-of-nature",
       "endless-battle"
      ],
@@ -19520,6 +19681,7 @@
       "dagger",
       "berserkers-fury",
       "rapid-boots",
+      "malefic-gun",
       "blade-of-despair",
       "endless-battle"
      ],
@@ -19954,7 +20116,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 0.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "war-axe",
@@ -19976,7 +20138,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "war-axe",
@@ -19998,7 +20160,7 @@
      "player": "Kirk",
      "team": "ONIC PH",
      "kda": 1,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "chastise-pauldron",
@@ -20025,6 +20187,7 @@
      "items": [
       "oracle",
       "tough-boots",
+      "war-axe",
       "queens-wings",
       "brute-force-breastplate"
      ],
@@ -20045,6 +20208,7 @@
      "items": [
       "oracle",
       "tough-boots",
+      "war-axe",
       "ares-belt",
       "queens-wings",
       "heros-ring"
@@ -20068,6 +20232,7 @@
       "rose-gold-meteor",
       "hunter-strike",
       "flame-hunters-warrior-boots",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -20108,6 +20273,7 @@
      "items": [
       "heros-ring",
       "tough-boots",
+      "war-axe",
       "queens-wings",
       "sea-halberd"
      ],
@@ -20305,6 +20471,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-03",
      "items": [
+      "sky-piercer",
       "divine-glaive",
       "arcane-boots",
       "glowing-wand",
@@ -20630,6 +20797,7 @@
      "date": "2026-11-08",
      "items": [
       "divine-glaive",
+      "wishing-lantern",
       "ice-queen-wand",
       "magic-boots",
       "glowing-wand",
@@ -20651,6 +20819,7 @@
      "date": "2026-11-08",
      "items": [
       "magic-boots",
+      "wishing-lantern",
       "mystic-container",
       "divine-glaive",
       "glowing-wand",
@@ -20697,6 +20866,7 @@
       "divine-glaive",
       "mystic-container",
       "glowing-wand",
+      "wishing-lantern",
       "mystery-codex"
      ],
      "emblem": "mage",
@@ -20738,7 +20908,8 @@
      "items": [
       "magic-wand",
       "magic-boots",
-      "glowing-wand"
+      "glowing-wand",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -20951,6 +21122,7 @@
      "event": "MPL Indonesia Season 18 · Upper Bracket Finals",
      "date": "2026-11-06",
      "items": [
+      "chastise-pauldron",
       "rapid-boots-encourage",
       "ares-belt",
       "thunder-belt",
@@ -21039,6 +21211,7 @@
      "date": "2026-11-05",
      "items": [
       "rapid-boots-conceal",
+      "chastise-pauldron",
       "thunder-belt",
       "flask-of-the-oasis"
      ],
@@ -21054,7 +21227,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots-conceal",
@@ -21076,7 +21249,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 2.33,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots-conceal",
@@ -21734,7 +21907,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 5.33,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots-favor",
@@ -21756,7 +21929,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "rapid-boots-favor",
@@ -21785,7 +21958,8 @@
       "heros-ring",
       "blood-wings",
       "flask-of-the-oasis",
-      "enchanted-talisman"
+      "enchanted-talisman",
+      "expert-gloves"
      ],
      "emblem": "support",
      "talents": [
@@ -22337,7 +22511,7 @@
      "player": "Jaypee",
      "team": "Team Liquid PH",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "tough-boots-favor",
@@ -22358,7 +22532,7 @@
      "player": "Jaypee",
      "team": "Team Liquid PH",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "tough-boots-favor",
@@ -22380,7 +22554,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 2,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "antique-cuirass",
@@ -22933,7 +23107,7 @@
      "player": "SuperMarco",
      "team": "Team Falcons",
      "kda": 0,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "warrior-boots",
@@ -22955,7 +23129,7 @@
      "player": "Jowm",
      "team": "TNC Pro Team",
      "kda": 7,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "warrior-boots",
@@ -22976,7 +23150,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 3,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "rapid-boots",
@@ -23092,7 +23266,8 @@
       "golden-staff",
       "demon-hunter-sword",
       "rose-gold-meteor",
-      "corrosion-scythe"
+      "corrosion-scythe",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -23356,6 +23531,7 @@
      "items": [
       "warrior-boots",
       "golden-staff",
+      "malefic-gun",
       "corrosion-scythe",
       "wind-of-nature",
       "demon-hunter-sword"
@@ -23379,7 +23555,8 @@
       "golden-staff",
       "wind-of-nature",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -23420,6 +23597,7 @@
       "regular-spear",
       "golden-staff",
       "corrosion-scythe",
+      "malefic-gun",
       "demon-hunter-sword"
      ],
      "emblem": "fighter",
@@ -24277,7 +24455,8 @@
       "mystery-codex",
       "divine-glaive",
       "glowing-wand",
-      "lightning-truncheon"
+      "lightning-truncheon",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -24298,6 +24477,7 @@
       "divine-glaive",
       "holy-crystal",
       "glowing-wand",
+      "wishing-lantern",
       "lightning-truncheon"
      ],
      "emblem": "mage",
@@ -24383,6 +24563,7 @@
       "divine-glaive",
       "arcane-boots",
       "glowing-wand",
+      "wishing-lantern",
       "magic-wand"
      ],
      "emblem": "mage",
@@ -24578,7 +24759,8 @@
       "golden-staff",
       "wind-of-nature",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -24599,7 +24781,8 @@
       "wind-of-nature",
       "corrosion-scythe",
       "golden-staff",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -24637,7 +24820,9 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Finals",
      "date": "2026-11-07",
      "items": [
+      "sky-piercer",
       "wind-of-nature",
+      "malefic-gun",
       "corrosion-scythe",
       "golden-staff",
       "demon-hunter-sword"
@@ -24658,6 +24843,8 @@
      "date": "2026-11-06",
      "items": [
       "warrior-boots",
+      "sky-piercer",
+      "malefic-gun",
       "corrosion-scythe",
       "golden-staff",
       "demon-hunter-sword"
@@ -24681,7 +24868,8 @@
       "golden-staff",
       "wind-of-nature",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -24698,9 +24886,11 @@
      "event": "MPL Indonesia Season 18 · Round 1 Match 1",
      "date": "2026-11-04",
      "items": [
+      "sky-piercer",
       "golden-staff",
       "corrosion-scythe",
-      "demon-hunter-sword"
+      "demon-hunter-sword",
+      "malefic-gun"
      ],
      "emblem": "fighter",
      "talents": [
@@ -25126,7 +25316,9 @@
       "warrior-boots",
       "sea-halberd",
       "hunter-strike",
-      "malefic-roar"
+      "malefic-roar",
+      "war-axe",
+      "expert-gloves"
      ],
      "emblem": "fighter",
      "talents": [
@@ -25147,6 +25339,7 @@
       "blade-of-despair",
       "ice-hunters-tough-boots",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -25167,6 +25360,7 @@
       "ares-belt",
       "flame-hunters-tough-boots",
       "hunter-strike",
+      "war-axe",
       "winter-crown"
      ],
      "emblem": "assassin",
@@ -25186,6 +25380,7 @@
       "oracle",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "magic-blade",
       "queens-wings"
      ],
@@ -25205,7 +25400,8 @@
      "date": "2026-11-06",
      "items": [
       "magic-boots",
-      "hunter-strike"
+      "hunter-strike",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -25246,7 +25442,8 @@
       "heros-ring",
       "warrior-boots",
       "ares-belt",
-      "hunter-strike"
+      "hunter-strike",
+      "war-axe"
      ],
      "emblem": "fighter",
      "talents": [
@@ -25266,6 +25463,7 @@
       "malefic-roar",
       "ares-belt",
       "hunter-strike",
+      "war-axe",
       "heros-ring"
      ],
      "emblem": "fighter",
@@ -25379,7 +25577,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 5.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -25401,7 +25599,7 @@
      "player": "Sanji",
      "team": "Team Liquid PH",
      "kda": 9,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "rapid-boots",
@@ -25423,7 +25621,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 15,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "rapid-boots",
@@ -25445,7 +25643,7 @@
      "player": "SuperFrince",
      "team": "ONIC PH",
      "kda": 4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "rapid-boots",
@@ -25713,6 +25911,7 @@
       "tough-boots",
       "antique-cuirass",
       "radiant-armor",
+      "chastise-pauldron",
       "queens-wings"
      ],
      "emblem": "tank",
@@ -25751,6 +25950,7 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "chastise-pauldron",
       "rapid-boots",
       "antique-cuirass",
       "dominance-ice",
@@ -25774,6 +25974,7 @@
      "items": [
       "ares-belt",
       "tough-boots",
+      "chastise-pauldron",
       "dominance-ice",
       "winter-crown"
      ],
@@ -25789,7 +25990,7 @@
      "player": "Kirk",
      "team": "ONIC PH",
      "kda": 1,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "antique-cuirass",
@@ -25810,7 +26011,7 @@
      "player": "Ryota",
      "team": "TNC Pro Team",
      "kda": 0.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "tough-boots",
@@ -25857,6 +26058,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-17",
      "items": [
+      "chastise-pauldron",
       "silence-robe",
       "tough-boots",
       "dominance-ice"
@@ -26112,7 +26314,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 0.33,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "magic-boots",
@@ -26131,7 +26333,7 @@
      "player": "Hadji",
      "team": "Team Falcons",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "rapid-boots",
@@ -26152,7 +26354,7 @@
      "player": "Owgwen",
      "team": "Team Falcons",
      "kda": 6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "demon-boots-favor",
@@ -26220,6 +26422,8 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-09",
      "items": [
+      "expert-gloves",
+      "chastise-pauldron",
       "flask-of-the-oasis",
       "brute-force-breastplate"
      ],
@@ -26517,7 +26721,7 @@
      "player": "Jowm",
      "team": "TNC Pro Team",
      "kda": 1.25,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "warrior-boots",
@@ -26544,6 +26748,7 @@
      "items": [
       "tough-boots",
       "brute-force-breastplate",
+      "war-axe",
       "sea-halberd",
       "queens-wings"
      ],
@@ -26564,6 +26769,7 @@
      "items": [
       "tough-boots",
       "regular-spear",
+      "war-axe",
       "legion-sword",
       "queens-wings"
      ],
@@ -26647,6 +26853,7 @@
      "date": "2026-09-06",
      "items": [
       "tough-boots-conceal",
+      "chastise-pauldron",
       "dreadnaught-armor",
       "radiant-armor",
       "dominance-ice",
@@ -26668,6 +26875,7 @@
      "date": "2026-09-05",
      "items": [
       "tough-boots",
+      "war-axe",
       "oracle",
       "queens-wings"
      ],
@@ -26866,7 +27074,7 @@
      "player": "Kyle",
      "team": "Team Falcons",
      "kda": 4,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "flame-hunters-magic-boots",
@@ -26893,6 +27101,7 @@
       "malefic-roar",
       "rose-gold-meteor",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -26913,6 +27122,7 @@
       "malefic-roar",
       "hunter-strike",
       "rose-gold-meteor",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -26933,6 +27143,7 @@
       "malefic-roar",
       "flame-hunters-tough-boots",
       "hunter-strike",
+      "war-axe",
       "endless-battle"
      ],
      "emblem": "fighter",
@@ -26950,8 +27161,10 @@
      "date": "2026-10-11",
      "items": [
       "flame-hunters-magic-boots",
+      "expert-gloves",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "heros-ring"
      ],
      "emblem": "fighter",
@@ -26992,6 +27205,7 @@
       "malefic-roar",
       "hunter-strike",
       "immortality",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -27012,6 +27226,7 @@
       "dagger",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -27177,7 +27392,8 @@
      "items": [
       "divine-glaive",
       "arcane-boots",
-      "glowing-wand"
+      "glowing-wand",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -27212,7 +27428,7 @@
      "player": "SuperFrince",
      "team": "ONIC PH",
      "kda": 1.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-23",
      "items": [
       "magic-boots",
@@ -27241,7 +27457,8 @@
       "lightning-truncheon",
       "arcane-boots",
       "glowing-wand",
-      "mystery-codex"
+      "mystery-codex",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -27304,7 +27521,8 @@
       "arcane-boots",
       "magic-necklace",
       "glowing-wand",
-      "magic-wand"
+      "magic-wand",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -27628,6 +27846,7 @@
      "items": [
       "queens-wings",
       "ares-belt",
+      "war-axe",
       "dreadnaught-armor",
       "tough-boots",
       "winter-crown"
@@ -27649,6 +27868,8 @@
      "items": [
       "dreadnaught-armor",
       "tough-boots",
+      "war-axe",
+      "chastise-pauldron",
       "silence-robe",
       "ares-belt"
      ],
@@ -27668,7 +27889,9 @@
      "date": "2026-11-08",
      "items": [
       "winter-crown",
+      "chastise-pauldron",
       "tough-boots",
+      "war-axe",
       "dominance-ice",
       "queens-wings"
      ],
@@ -27708,6 +27931,7 @@
      "event": "MPL Indonesia Season 18 · Round 2 Match 1",
      "date": "2026-11-05",
      "items": [
+      "chastise-pauldron",
       "tough-boots",
       "antique-cuirass",
       "radiant-armor",
@@ -27752,7 +27976,8 @@
       "silence-robe",
       "vitality-crystal",
       "antique-cuirass",
-      "warrior-boots"
+      "warrior-boots",
+      "war-axe"
      ],
      "emblem": "tank",
      "talents": [
@@ -27766,7 +27991,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 0.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "warrior-boots",
@@ -28253,8 +28478,10 @@
      "items": [
       "malefic-roar",
       "ares-belt",
+      "sky-piercer",
       "flame-hunters-tough-boots",
-      "hunter-strike"
+      "hunter-strike",
+      "war-axe"
      ],
      "emblem": "assassin",
      "talents": [
@@ -28275,6 +28502,7 @@
       "legion-sword",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "marksman",
@@ -28296,6 +28524,7 @@
       "blade-of-despair",
       "flame-hunters-magic-boots",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -28317,6 +28546,7 @@
       "blade-of-despair",
       "legion-sword",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "marksman",
@@ -28338,6 +28568,7 @@
       "legion-sword",
       "malefic-roar",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -28355,9 +28586,11 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Semi Finals",
      "date": "2026-11-06",
      "items": [
+      "expert-gloves",
       "ares-belt",
       "flame-hunters-magic-boots",
       "hunter-strike",
+      "war-axe",
       "heros-ring"
      ],
      "emblem": "marksman",
@@ -28379,6 +28612,7 @@
       "malefic-roar",
       "flame-hunters-magic-boots",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "marksman",
@@ -28400,6 +28634,7 @@
       "malefic-roar",
       "flame-hunters-tough-boots",
       "hunter-strike",
+      "war-axe",
       "queens-wings"
      ],
      "emblem": "assassin",
@@ -28518,6 +28753,7 @@
      "items": [
       "warrior-boots",
       "dreadnaught-armor",
+      "war-axe",
       "vitality-crystal",
       "queens-wings"
      ],
@@ -28537,6 +28773,8 @@
      "date": "2026-10-11",
      "items": [
       "warrior-boots",
+      "expert-gloves",
+      "war-axe",
       "antique-cuirass",
       "queens-wings"
      ],
@@ -28555,8 +28793,10 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-10-03",
      "items": [
+      "chastise-pauldron",
       "warrior-boots",
       "ares-belt",
+      "war-axe",
       "queens-wings",
       "vitality-crystal"
      ],
@@ -28579,7 +28819,8 @@
       "warrior-boots",
       "heros-ring",
       "queens-wings",
-      "radiant-armor"
+      "radiant-armor",
+      "war-axe"
      ],
      "emblem": "tank",
      "talents": [
@@ -28962,7 +29203,7 @@
      "player": "Domeng",
      "team": "Aurora Gaming",
      "kda": 3.67,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "warrior-boots",
@@ -29252,6 +29493,7 @@
       "athenas-shield",
       "warrior-boots",
       "antique-cuirass",
+      "chastise-pauldron",
       "oracle",
       "brute-force-breastplate"
      ],
@@ -29314,7 +29556,8 @@
      "items": [
       "vitality-crystal",
       "tough-boots",
-      "oracle"
+      "oracle",
+      "chastise-pauldron"
      ],
      "emblem": "common",
      "talents": [
@@ -29328,7 +29571,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 2.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "warrior-boots",
@@ -29348,7 +29591,7 @@
      "player": "Sanford",
      "team": "Team Liquid PH",
      "kda": 0.67,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "antique-cuirass",
@@ -29587,7 +29830,7 @@
      "player": "Sanji",
      "team": "Team Liquid PH",
      "kda": 14,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "magic-boots",
@@ -29609,7 +29852,7 @@
      "player": "Sanji",
      "team": "Team Liquid PH",
      "kda": 1,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "magic-boots",
@@ -29630,7 +29873,7 @@
      "player": "SuperFrince",
      "team": "ONIC PH",
      "kda": 0.75,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "magic-boots",
@@ -29651,7 +29894,7 @@
      "player": "Vinnn",
      "team": "TNC Pro Team",
      "kda": 2.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "magic-boots",
@@ -29698,7 +29941,8 @@
       "oracle",
       "ares-belt",
       "tough-boots",
-      "glowing-wand"
+      "glowing-wand",
+      "wishing-lantern"
      ],
      "emblem": "common",
      "talents": [
@@ -29719,6 +29963,7 @@
       "oracle",
       "magic-boots",
       "glowing-wand",
+      "expert-gloves",
       "queens-wings"
      ],
      "emblem": "common",
@@ -29883,7 +30128,8 @@
       "ice-queen-wand",
       "divine-glaive",
       "glowing-wand",
-      "heros-ring"
+      "heros-ring",
+      "wishing-lantern"
      ],
      "emblem": "common",
      "talents": [
@@ -29925,7 +30171,8 @@
       "blood-wings",
       "rapid-boots",
       "glowing-wand",
-      "ice-queen-wand"
+      "ice-queen-wand",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -29968,7 +30215,8 @@
       "divine-glaive",
       "rapid-boots",
       "glowing-wand",
-      "ice-queen-wand"
+      "ice-queen-wand",
+      "chastise-pauldron"
      ],
      "emblem": "common",
      "talents": [
@@ -30376,6 +30624,7 @@
      "date": "2026-10-17",
      "items": [
       "windtalker",
+      "malefic-gun",
       "corrosion-scythe",
       "haass-claws",
       "berserkers-fury"
@@ -30397,6 +30646,7 @@
      "items": [
       "haass-claws",
       "windtalker",
+      "malefic-gun",
       "corrosion-scythe",
       "regular-spear",
       "berserkers-fury"
@@ -30571,6 +30821,7 @@
      "items": [
       "ares-belt",
       "oracle",
+      "war-axe",
       "vitality-crystal",
       "rapid-boots",
       "brute-force-breastplate"
@@ -30976,6 +31227,7 @@
      "items": [
       "dagger",
       "vitality-crystal",
+      "sky-piercer",
       "flame-hunters-magic-boots",
       "hunter-strike"
      ],
@@ -31016,6 +31268,7 @@
      "event": "MPL Indonesia Season 18",
      "date": "2026-09-20",
      "items": [
+      "war-axe",
       "blade-of-despair",
       "flame-hunters-warrior-boots",
       "hunter-strike",
@@ -31353,6 +31606,7 @@
      "items": [
       "tough-boots",
       "rose-gold-meteor",
+      "war-axe",
       "hunter-strike",
       "malefic-roar",
       "queens-wings"
@@ -31372,6 +31626,8 @@
      "date": "2026-11-07",
      "items": [
       "magic-boots",
+      "chastise-pauldron",
+      "war-axe",
       "heros-ring",
       "hunter-strike",
       "queens-wings"
@@ -31390,7 +31646,9 @@
      "event": "MPL Indonesia Season 18 · Upper Bracket Finals",
      "date": "2026-11-06",
      "items": [
+      "chastise-pauldron",
       "magic-boots",
+      "war-axe",
       "oracle",
       "blade-armor"
      ],
@@ -31410,6 +31668,7 @@
      "items": [
       "ares-belt",
       "magic-boots",
+      "war-axe",
       "heros-ring"
      ],
      "emblem": "fighter",
@@ -31428,6 +31687,7 @@
      "date": "2026-11-05",
      "items": [
       "magic-boots",
+      "war-axe",
       "oracle",
       "fury-hammer",
       "queens-wings"
@@ -31444,7 +31704,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 9,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "war-axe",
@@ -31465,7 +31725,7 @@
      "player": "Nathzz",
      "team": "Aurora Gaming",
      "kda": 2,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "war-axe",
@@ -31490,6 +31750,7 @@
      "items": [
       "tough-boots",
       "vitality-crystal",
+      "war-axe",
       "steel-legplates",
       "queens-wings"
      ],
@@ -31610,7 +31871,9 @@
       "divine-glaive",
       "heros-ring",
       "rapid-boots",
-      "glowing-wand"
+      "glowing-wand",
+      "expert-gloves",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -31631,7 +31894,8 @@
       "lightning-truncheon",
       "rapid-boots",
       "glowing-wand",
-      "brute-force-breastplate"
+      "brute-force-breastplate",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -31652,7 +31916,8 @@
       "holy-crystal",
       "divine-glaive",
       "ares-belt",
-      "glowing-wand"
+      "glowing-wand",
+      "wishing-lantern"
      ],
      "emblem": "mage",
      "talents": [
@@ -31666,7 +31931,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 4.25,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -31686,7 +31951,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 6,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "rapid-boots",
@@ -31708,7 +31973,7 @@
      "player": "SuperFrince",
      "team": "ONIC PH",
      "kda": 3,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "magic-boots",
@@ -31729,7 +31994,7 @@
      "player": "Minguin",
      "team": "Smart Omega",
      "kda": 10,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "demon-boots",
@@ -31751,7 +32016,7 @@
      "player": "Minguin",
      "team": "Smart Omega",
      "kda": 5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-21",
      "items": [
       "demon-boots",
@@ -31965,7 +32230,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 4.5,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-25",
      "items": [
       "rapid-boots",
@@ -31986,7 +32251,7 @@
      "player": "Yue",
      "team": "Aurora Gaming",
      "kda": 16,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-24",
      "items": [
       "rapid-boots",
@@ -32008,7 +32273,7 @@
      "player": "Sanji",
      "team": "Team Liquid PH",
      "kda": 11,
-     "event": "MPL Philippines Season 18",
+     "event": "MPL Philippines Season 18 · Playoffs",
      "date": "2026-10-22",
      "items": [
       "rapid-boots",
@@ -32295,6 +32560,7 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "sky-piercer",
       "clock-of-destiny",
       "glowing-wand",
       "rapid-boots",
@@ -32337,6 +32603,8 @@
      "event": "MPL Indonesia Season 18 · Grand Finals",
      "date": "2026-11-08",
      "items": [
+      "sky-piercer",
+      "chastise-pauldron",
       "clock-of-destiny",
       "lightning-truncheon",
       "glowing-wand",
@@ -32357,6 +32625,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Finals",
      "date": "2026-11-07",
      "items": [
+      "chastise-pauldron",
       "clock-of-destiny",
       "ares-belt",
       "rapid-boots",
@@ -32398,6 +32667,7 @@
      "event": "MPL Indonesia Season 18 · Lower Bracket Semi Finals",
      "date": "2026-11-06",
      "items": [
+      "chastise-pauldron",
       "elegant-gem",
       "rapid-boots",
       "magic-wand",

@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.99% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.01% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+1.  **47.1%**![](/images/ranks/Epic.webp)Epic
 2.  **46.8%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **45.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zilong[All counters](https://boostmlbb.ru/#draft)
@@ -380,7 +380,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.99% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 4 December 2026.
+45.01% at Mythical Glory over the last 7 days and 46.28% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Zilong play?
 
@@ -388,7 +388,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.3%) and wins 45.0%.
+Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.3%) and wins 45.0%.
 
 What is the best build for Zilong?
 

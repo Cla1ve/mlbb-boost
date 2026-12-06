@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.17% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-4.6%
+4.7%
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#17**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.6%**![](/images/ranks/Legend.webp)Legend
+2.  **54.7%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -328,7 +328,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who counters Khufra
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Khufra counters
 
@@ -375,7 +375,7 @@ However, hundreds of years later, a cataclysmic event occurred in the Western De
 
 Who counters Khufra in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Natalia and Mathilda.
+Over the last 30 days the toughest opponents are Silvanna, Alucard, Natalia, Wanwan and Mathilda.
 
 How do you play Khufra?
 
@@ -383,7 +383,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.17% at Mythical Glory over the last 7 days and 54.90% across all ranks over 30 days, as of 4 December 2026.
+55.21% at Mythical Glory over the last 7 days and 54.92% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Khufra play?
 
@@ -391,7 +391,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #64 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.6%) and wins 55.2%.
+Tier C, #66 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.7%) and wins 55.2%.
 
 What is the best build for Khufra?
 

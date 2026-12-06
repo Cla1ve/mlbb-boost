@@ -75,8 +75,8 @@ Glowing Wand
 -   [![](/images/heroes/odette.webp)Одетта56,0%](https://boostmlbb.ru/heroes/odette.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис57,4%](https://boostmlbb.ru/heroes/faramis.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл55,1%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/zhask.webp)Заск58,1%](https://boostmlbb.ru/heroes/zhask.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э54,4%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи48,9%](https://boostmlbb.ru/heroes/luo-yi.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 

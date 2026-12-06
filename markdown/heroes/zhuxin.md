@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,69% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,75% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,7%
+49,8%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-0,5%
+0,4%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -213,6 +213,50 @@ A
 
     **14,0**KDA
 
+-   **Morenooo**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Часы судьбы](/images/mlbb/items/3113.webp "Часы судьбы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **10,0**KDA
+
+-   **Morenooo**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Часы судьбы](/images/mlbb/items/3113.webp "Часы судьбы")
+    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **8,0**KDA
+
+-   **Drichel**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Часы судьбы](/images/mlbb/items/3113.webp "Часы судьбы")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
+
+    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **17,0**KDA
+
 
 ## Как играть за Чжусинь
 
@@ -361,7 +405,7 @@ A
 
 ### Кого контрит Чжусинь
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### С кем Чжусинь выигрывает чаще
 
@@ -456,7 +500,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,69% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,75% в Мифической славе за последние 7 дней и 49,18% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -464,7 +508,7 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,5%) и выигрывает 49,7%.
+Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,4%) и выигрывает 49,8%.
 
 Какая сборка на Чжусинь лучшая?
 

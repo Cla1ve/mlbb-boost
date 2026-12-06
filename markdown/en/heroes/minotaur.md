@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.73% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.76% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.7%
+53.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-10.7%
+10.8%
 
 Mythical Glory, 7 days
 
@@ -199,7 +199,7 @@ What MPL players bought in recent games.
 
 -   **Jaypee**Team Liquid PH
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Dreadnaught Armor](/images/mlbb/items/2205.webp "Dreadnaught Armor")
@@ -214,7 +214,7 @@ What MPL players bought in recent games.
 
 -   **Nathzz**Aurora Gaming
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
@@ -364,10 +364,6 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
-### Who Minotaur counters
-
-[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
-
 ### Best teammates for Minotaur
 
 Win rate gain with this hero on the team, 30 days.
@@ -443,7 +439,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.73% at Mythical Glory over the last 7 days and 53.89% across all ranks over 30 days, as of 4 December 2026.
+53.76% at Mythical Glory over the last 7 days and 53.90% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -451,7 +447,7 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.7% of matches (banned in 10.7%) and wins 53.7%.
+Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.7% of matches (banned in 10.8%) and wins 53.8%.
 
 What is the best build for Minotaur?
 

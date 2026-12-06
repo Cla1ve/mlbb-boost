@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,71% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,70% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -59,11 +59,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **45,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -244,7 +244,7 @@ C
 
 -   **Teddy**Team Liquid PH
 
-    MPL Филиппины, сезон 1824 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
 
     -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
@@ -259,7 +259,7 @@ C
 
 -   **Teddy**Team Liquid PH
 
-    MPL Филиппины, сезон 1824 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
 
     -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
     -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
@@ -274,7 +274,7 @@ C
 
 -   **Domeng**Aurora Gaming
 
-    MPL Филиппины, сезон 1822 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
 
     -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
@@ -420,7 +420,7 @@ C
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
@@ -465,7 +465,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-48,71% в Мифической славе за последние 7 дней и 47,41% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,70% в Мифической славе за последние 7 дней и 47,48% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -473,7 +473,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 50-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,1%) и выигрывает 48,7%.
+Тир C, 50-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 48,7%.
 
 Какая сборка на Харита лучшая?
 

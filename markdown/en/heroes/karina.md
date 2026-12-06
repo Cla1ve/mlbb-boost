@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 48.93% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.9%
+49.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.6%
+6.8%
 
 Mythical Glory, 7 days
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **50.4%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
 
@@ -380,7 +380,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-48.93% at Mythical Glory over the last 7 days and 49.08% across all ranks over 30 days, as of 4 December 2026.
+49.02% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Karina play?
 
@@ -388,7 +388,7 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.7% of matches (banned in 6.6%) and wins 48.9%.
+Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.9% of matches (banned in 6.8%) and wins 49.0%.
 
 What is the best build for Karina?
 

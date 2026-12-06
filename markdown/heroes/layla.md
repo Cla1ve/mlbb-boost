@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -307,7 +307,7 @@ D
 
 ### Кто контрит Лейлу
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### Кого контрит Лейла
 
@@ -380,7 +380,7 @@ D
 
 Кто контрит Лейлу в MLBB?
 
-За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Рафаэль, Фовиус, Бруно и Эдит.
+За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Рафаэль, Бруно, Фовиус и Эдит.
 
 Как играть за Лейлу?
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,32% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,32% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -396,7 +396,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 83-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,6%) и выигрывает 48,3%.
+Тир D, 84-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,8% матчей (бан 0,6%) и выигрывает 48,3%.
 
 Какая сборка на Лейлу лучшая?
 

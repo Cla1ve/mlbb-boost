@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,19% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,21% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -62,7 +62,7 @@ C
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гвиневру[Все контрпики](https://boostmlbb.ru/#draft)
@@ -312,7 +312,7 @@ C
 
 ### Кого контрит Гвиневра
 
-[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### С кем Гвиневра выигрывает чаще
 
@@ -359,7 +359,7 @@ C
 
 Какой процент побед у Гвиневры сейчас?
 
-51,19% в Мифической славе за последние 7 дней и 51,16% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+51,21% в Мифической славе за последние 7 дней и 51,15% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -367,7 +367,7 @@ C
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 69-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 12,7% матчей (бан 1,4%) и выигрывает 51,2%.
+Тир C, 69-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 12,8% матчей (бан 1,4%) и выигрывает 51,2%.
 
 Какая сборка на Гвиневру лучшая?
 

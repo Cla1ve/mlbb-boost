@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 48,00% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,95% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ C
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -236,7 +236,7 @@ C
 
 -   **Sanford**Team Liquid PH
 
-    MPL Филиппины, сезон 1822 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
 
     -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
@@ -246,6 +246,35 @@ C
     -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
 
     ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **2,0**KDA
+
+-   **QINN**DEWA
+
+    MPL Индонезия, сезон 1811 октября 2026
+
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **2,7**KDA
+
+-   **MarceL**GEEK
+
+    MPL Индонезия, сезон 1811 октября 2026
+
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
 
     **2,0**KDA
 
@@ -272,6 +301,7 @@ C
     -   ![Шипованная броня](/images/mlbb/items/2207.webp "Шипованная броня")
     -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
     -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
 
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
 
@@ -373,7 +403,7 @@ C
 
 ### Кто контрит Арлотта
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Арлотт
 
@@ -480,7 +510,7 @@ C
 
 Кто контрит Арлотта в MLBB?
 
-За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Натан, Чжусинь и Кимми.
+За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Чжусинь, Натан и Кимми.
 
 Как играть за Арлотта?
 
@@ -488,7 +518,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-48,00% в Мифической славе за последние 7 дней и 47,51% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+47,95% в Мифической славе за последние 7 дней и 47,51% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 

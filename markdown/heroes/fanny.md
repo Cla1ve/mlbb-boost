@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,99% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,97% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -71,8 +71,8 @@ A
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+-   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### С кем Фанни выигрывает чаще
 
@@ -233,7 +233,7 @@ A
 
 -   **Raizen**Smart Omega
 
-    MPL Филиппины, сезон 1821 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
 
     -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
     -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
@@ -254,6 +254,7 @@ A
     -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
     -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
     -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
 
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
@@ -269,6 +270,7 @@ A
     -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
     -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
     -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
 
     ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
 
@@ -375,7 +377,7 @@ A
 
 ### Кто контрит Фанни
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Фанни
 
@@ -428,7 +430,7 @@ A
 
 Кто контрит Фанни в MLBB?
 
-За последние 30 дней Фанни чаще всего обыгрывают Грейнджер, Глу, Ив, Кимми и Клинт.
+За последние 30 дней Фанни чаще всего обыгрывают Грейнджер, Глу, Ив, Клинт и Кимми.
 
 Как играть за Фанни?
 
@@ -436,7 +438,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-42,99% в Мифической славе за последние 7 дней и 42,87% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+42,97% в Мифической славе за последние 7 дней и 42,87% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 

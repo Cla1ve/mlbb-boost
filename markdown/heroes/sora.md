@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,49% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,50% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -194,6 +194,40 @@ B
 
 Вспышка
 
+### Сборки профи на Сору
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Karss**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **2,8**KDA
+
+-   **Nino**AE
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
+
+    **0,7**KDA
+
+
 ## Как играть за Сору
 
 ### Комбо Соры
@@ -339,10 +373,6 @@ B
 
 [![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
-### Кого контрит Сора
-
-[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
-
 ### С кем Сора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -434,7 +464,7 @@ B
 
 Какой процент побед у Соры сейчас?
 
-49,49% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,50% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Соры?
 

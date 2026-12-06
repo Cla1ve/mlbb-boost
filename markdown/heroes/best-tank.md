@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие танки MLBB
 
-25 героев · Обновлено 4 декабря
+25 героев · Обновлено 5 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,0% побед и бан в 64,0% матчей Мифической славы за 7 дней. В списке 25 героев, из них 9 в тире S или A.
+Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,0% побед и бан в 63,6% матчей Мифической славы за 7 дней. В списке 25 героев, из них 9 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-64,0%
+63,6%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-36,6%
+36,5%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-7,2%
+7,1%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,6%
 
-64,0%
+63,6%
 
 98,6%
 
@@ -221,7 +221,7 @@ S
 
 1,6%
 
-36,6%
+36,5%
 
 66,3%
 
@@ -235,7 +235,7 @@ S
 
 0,9%
 
-7,2%
+7,1%
 
 77,8%
 
@@ -245,7 +245,7 @@ S
 
 S
 
-46,8%
+46,7%
 
 0,9%
 
@@ -259,11 +259,11 @@ S
 
 S
 
-50,5%
+50,6%
 
 1,7%
 
-57,2%
+57,3%
 
 46,0%
 
@@ -275,7 +275,7 @@ A
 
 50,1%
 
-0,9%
+0,8%
 
 7,9%
 
@@ -287,7 +287,7 @@ A
 
 A
 
-48,9%
+49,0%
 
 0,3%
 
@@ -301,7 +301,7 @@ A
 
 A
 
-51,9%
+52,0%
 
 0,6%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-53,7%
+53,8%
 
 1,3%
 
-10,7%
+10,8%
 
 26,7%
 
@@ -333,7 +333,7 @@ A
 
 0,8%
 
-33,7%
+33,5%
 
 25,9%
 
@@ -361,7 +361,7 @@ C
 
 0,6%
 
-4,6%
+4,7%
 
 2,6%
 
@@ -371,7 +371,7 @@ C
 
 D
 
-47,0%
+47,1%
 
 0,3%
 
@@ -389,7 +389,7 @@ C
 
 0,4%
 
-4,9%
+5,0%
 
 1,5%
 
@@ -431,7 +431,7 @@ D
 
 1,7%
 
-5,5%
+5,6%
 
 0,2%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-49,5%
+49,6%
 
 0,3%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45,5%
+45,4%
 
 0,1%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48,3%
+48,2%
 
 0,1%
 
@@ -539,11 +539,11 @@ D
 
 D
 
-41,1%
+41,5%
 
 0,7%
 
-1,8%
+1,9%
 
 0,0%
 
@@ -564,9 +564,9 @@ D
 
 1.  [![](/images/heroes/minotaur.webp)Минотавр54,9%](https://boostmlbb.ru/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
-3.  [![](/images/heroes/edith.webp)Эдит53,9%](https://boostmlbb.ru/heroes/edith.html)
+3.  [![](/images/heroes/edith.webp)Эдит54,0%](https://boostmlbb.ru/heroes/edith.html)
 4.  [![](/images/heroes/hilda.webp)Хильда53,3%](https://boostmlbb.ru/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Атлас53,3%](https://boostmlbb.ru/heroes/atlas.html)
+5.  [![](/images/heroes/atlas.webp)Атлас53,2%](https://boostmlbb.ru/heroes/atlas.html)
 6.  [![](/images/heroes/terizla.webp)Тэризла51,6%](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Кто обыгрывает танков
@@ -588,7 +588,7 @@ D
 
 Кто лучший танк в MLBB сейчас?
 
-Маша: тир S, 59,0% побед, бан в 64,0% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 4 декабря 2026 года.
+Маша: тир S, 59,0% побед, бан в 63,6% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 5 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 
@@ -596,11 +596,11 @@ D
 
 Каких танков чаще всего банят?
 
-Маша (64,0%), Белерик (57,2%) и Кармилла (36,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Маша (63,6%), Белерик (57,3%) и Кармилла (36,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько танков в Mobile Legends?
 
-25 из 133 героев на 4 декабря 2026 года. В списке все герои роли «Танк».
+25 из 133 героев на 5 декабря 2026 года. В списке все герои роли «Танк».
 
 Какие предметы чаще всего собирают на танках?
 

@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 48.00% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.95% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.7%**![](/images/ranks/Epic.webp)Epic
-2.  **46.4%**![](/images/ranks/Legend.webp)Legend
+1.  **46.8%**![](/images/ranks/Epic.webp)Epic
+2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **46.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
--   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -236,7 +236,7 @@ What MPL players bought in recent games.
 
 -   **Sanford**Team Liquid PH
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
@@ -246,6 +246,35 @@ What MPL players bought in recent games.
     -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
 
     ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **2.0**KDA
+
+-   **QINN**DEWA
+
+    MPL Indonesia Season 18October 11, 2026
+
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **2.7**KDA
+
+-   **MarceL**GEEK
+
+    MPL Indonesia Season 18October 11, 2026
+
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
+    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
 
     **2.0**KDA
 
@@ -272,6 +301,7 @@ What MPL players bought in recent games.
     -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
     -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
     -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
 
@@ -373,7 +403,7 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 ### Who counters Arlott
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Who Arlott counters
 
@@ -480,7 +510,7 @@ The starlight reflected off of his pikes. He stroked the necklace that she had g
 
 Who counters Arlott in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Cici, Natan, Zhuxin and Kimmy.
+Over the last 30 days the toughest opponents are X.Borg, Cici, Zhuxin, Natan and Kimmy.
 
 How do you play Arlott?
 
@@ -488,7 +518,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-48.00% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 4 December 2026.
+47.95% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Arlott play?
 

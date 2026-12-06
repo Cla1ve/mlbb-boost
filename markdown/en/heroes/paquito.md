@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-9.3%
+9.2%
 
 Mythical Glory, 7 days
 
@@ -199,6 +199,21 @@ Flicker
 
 What MPL players bought in recent games.
 
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **5.0**KDA
+
 -   **Joshuaa**NAVI
 
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
@@ -207,11 +222,42 @@ What MPL players bought in recent games.
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
     **4.5**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **4.0**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **2.0**KDA
 
 
 ## How to play Paquito
@@ -423,7 +469,7 @@ Level "Jab" first and take the ultimate whenever it is available. Stronger early
 
 What is Paquito’s win rate right now?
 
-50.13% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 4 December 2026.
+50.13% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Paquito play?
 
@@ -431,7 +477,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.5% of matches (banned in 9.3%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.3% of matches (banned in 9.2%) and wins 50.1%.
 
 What is the best build for Paquito?
 

@@ -1,6 +1,6 @@
 ---
 title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,44% побед, тир S."
+description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 52,53% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-52,4%
+52,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-13,2%
+13,4%
 
 Мифическая слава, 7 дней
 
@@ -59,18 +59,18 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **47,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -197,6 +197,21 @@ S
 
 Что собирали игроки MPL в недавних матчах.
 
+-   **EMANN**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
+
+    **8,0**KDA
+
 -   **Zeonn**NAVI
 
     MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
@@ -206,6 +221,7 @@ S
     -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
     -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
     -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
 
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
 
@@ -219,6 +235,7 @@ S
     -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
     -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
     -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
 
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
@@ -234,6 +251,7 @@ S
     -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
     -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
     -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
 
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
 
@@ -405,7 +423,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 ### Кто контрит Фрейю
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### Кого контрит Фрейя
 
@@ -464,7 +482,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Кто контрит Фрейю в MLBB?
 
-За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Линг, Лолита и Кагура.
+За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Лолита, Линг и Кагура.
 
 Как играть за Фрейю?
 
@@ -472,7 +490,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Какой процент побед у Фрейи сейчас?
 
-52,44% в Мифической славе за последние 7 дней и 50,20% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+52,53% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
@@ -480,7 +498,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 26,3% матчей (бан 13,2%) и выигрывает 52,4%.
+Тир S, 5-е место из 133 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 26,4% матчей (бан 13,4%) и выигрывает 52,5%.
 
 Какая сборка на Фрейю лучшая?
 

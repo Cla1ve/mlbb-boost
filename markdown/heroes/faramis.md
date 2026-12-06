@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,71% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,7%
+50,8%
 
 Выбор
 
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -342,7 +342,7 @@ D
 
 ### Кого контрит Фарамис
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фарамис выигрывает чаще
 
@@ -423,7 +423,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-50,71% в Мифической славе за последние 7 дней и 50,47% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,79% в Мифической славе за последние 7 дней и 50,48% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -431,7 +431,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 116-е место из 133 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,4%) и выигрывает 50,7%.
+Тир D, 116-е место из 133 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,4%) и выигрывает 50,8%.
 
 Какая сборка на Фарамиса лучшая?
 

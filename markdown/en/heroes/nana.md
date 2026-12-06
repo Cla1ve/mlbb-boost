@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.36% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nana[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
@@ -314,7 +314,7 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 ### Who counters Nana
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Who Nana counters
 
@@ -391,7 +391,7 @@ Those who have never forgotten will always survive in another way; those who hav
 
 Who counters Nana in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Saber, Lolita, Dyrroth and Freya.
+Over the last 30 days the toughest opponents are Odette, Lolita, Saber, Dyrroth and Freya.
 
 How do you play Nana?
 
@@ -399,7 +399,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.36% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 4 December 2026.
+45.40% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Nana play?
 

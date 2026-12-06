@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.07% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.10% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -193,6 +193,41 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
+
+### Pro Leomord builds
+
+What MPL players bought in recent games.
+
+-   **Yazukee**AE
+
+    MPL Indonesia Season 18October 16, 2026
+
+    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **8.0**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Indonesia Season 18October 3, 2026
+
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+
+    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **6.5**KDA
+
 
 ## How to play Leomord
 
@@ -325,7 +360,7 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who counters Leomord
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Leomord counters
 
@@ -432,7 +467,7 @@ From that day a hundred years ago, his life no longer belonged to himself, but t
 
 Who counters Leomord in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Natalia and Popol and Kupa.
+Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Popol and Kupa and Natalia.
 
 How do you play Leomord?
 
@@ -440,7 +475,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.07% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 4 December 2026.
+50.10% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Leomord play?
 
@@ -448,7 +483,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 50.1%.
 
 What is the best build for Leomord?
 

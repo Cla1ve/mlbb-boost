@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.18% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.2%
+49.3%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Vale[All counters](https://boostmlbb.ru/#draft)
@@ -344,7 +344,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-49.18% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 4 December 2026.
+49.28% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Vale play?
 
@@ -352,7 +352,7 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier D, #120 of 133 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 49.2%.
+Tier D, #120 of 133 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 49.3%.
 
 What is the best build for Vale?
 

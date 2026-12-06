@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.43% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.4%
+44.6%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#26**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.5%**![](/images/ranks/Legend.webp)Legend
+2.  **45.6%**![](/images/ranks/Legend.webp)Legend
 3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -194,7 +194,7 @@ What MPL players bought in recent games.
 
 -   **Owgwen**Team Falcons
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
@@ -399,7 +399,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-44.43% at Mythical Glory over the last 7 days and 44.45% across all ranks over 30 days, as of 4 December 2026.
+44.64% at Mythical Glory over the last 7 days and 44.49% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -407,7 +407,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #110 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.2%) and wins 44.4%.
+Tier D, #111 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.2%) and wins 44.6%.
 
 What is the best build for Mathilda?
 

@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 43.99% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.2%**![](/images/ranks/Epic.webp)Epic
+1.  **43.3%**![](/images/ranks/Epic.webp)Epic
 2.  **41.7%**![](/images/ranks/Legend.webp)Legend
 3.  **41.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -160,6 +160,21 @@ Purify
 ### Pro Granger builds
 
 What MPL players bought in recent games.
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18September 12, 2026
+
+    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **4.5**KDA
 
 -   **Domeng**Aurora Gaming
 
@@ -279,7 +294,7 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 ### Who counters Granger
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Granger counters
 
@@ -366,7 +381,7 @@ As the "Ave Maria" reached its finale, the demon hunter's death sonata was about
 
 Who counters Granger in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Beatrix, Diggie, Yve and Ixia.
+Over the last 30 days the toughest opponents are Karina, Beatrix, Diggie, Ixia and Yve.
 
 How do you play Granger?
 
@@ -374,7 +389,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-43.99% at Mythical Glory over the last 7 days and 42.86% across all ranks over 30 days, as of 4 December 2026.
+44.02% at Mythical Glory over the last 7 days and 42.86% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Granger play?
 
@@ -382,7 +397,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #65 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.3% of matches (banned in 1.1%) and wins 44.0%.
+Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 1.1%) and wins 44.0%.
 
 What is the best build for Granger?
 

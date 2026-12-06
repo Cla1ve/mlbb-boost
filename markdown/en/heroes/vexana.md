@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.54% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.55% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -460,7 +460,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.54% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 4 December 2026.
+48.55% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Vexana play?
 

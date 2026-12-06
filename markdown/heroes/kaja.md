@@ -25,7 +25,7 @@ C
 
 Баны
 
-28,4%
+28,1%
 
 Мифическая слава, 7 дней
 
@@ -59,7 +59,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -211,6 +211,20 @@ C
     ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
     **0,7**KDA
+
+-   **AudyTzy**GEEK
+
+    MPL Индонезия, сезон 1816 августа 2026
+
+    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
+    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
+    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
+
+    **3,0**KDA
 
 
 ## Как играть за Кайю
@@ -352,11 +366,11 @@ C
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кайя
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Кайя выигрывает чаще
 
@@ -439,7 +453,7 @@ C
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Беатрис.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Глу.
 
 Как играть за Кайю?
 
@@ -447,7 +461,7 @@ C
 
 Какой процент побед у Кайи сейчас?
 
-49,60% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,60% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -455,7 +469,7 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 48-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 36,8% матчей (бан 28,4%) и выигрывает 49,6%.
+Тир C, 48-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 36,5% матчей (бан 28,1%) и выигрывает 49,6%.
 
 Какая сборка на Кайю лучшая?
 

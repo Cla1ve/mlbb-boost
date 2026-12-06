@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,17% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -64,15 +64,15 @@ D
 2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **45,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бальмонда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,11 +309,11 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Бальмонд
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Бальмонд выигрывает чаще
 
@@ -388,7 +388,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Лукас, Бартс, Фовиус и Чип.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Лукас, Бартс, Чип и Фовиус.
 
 Как играть за Бальмонда?
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,17% в Мифической славе за последние 7 дней и 46,48% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+45,22% в Мифической славе за последние 7 дней и 46,46% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 

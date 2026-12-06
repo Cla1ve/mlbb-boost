@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,74% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,73% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -63,15 +63,15 @@ D
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -211,6 +211,21 @@ D
     ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
 
     **4,0**KDA
+
+-   **Arfy**AE
+
+    MPL Индонезия, сезон 1820 сентября 2026
+
+    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
+    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **0,6**KDA
 
 -   **Teddy**Team Liquid PH
 
@@ -394,7 +409,7 @@ D
 
 ### Кто контрит Кэрри
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Кого контрит Кэрри
 
@@ -433,7 +448,7 @@ D
 
 Кто контрит Кэрри в MLBB?
 
-За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Баксий, Эсмеральда, Хилос и Бальмонд.
+За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Баксий, Эсмеральда, Бальмонд и Хилос.
 
 Как играть за Кэрри?
 
@@ -441,7 +456,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,74% в Мифической славе за последние 7 дней и 49,12% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,73% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 

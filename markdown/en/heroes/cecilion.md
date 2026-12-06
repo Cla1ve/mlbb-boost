@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -197,6 +197,20 @@ Flicker
 ### Pro Cecilion builds
 
 What MPL players bought in recent games.
+
+-   **Aboyy**GEEK
+
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
+
+    **1.8**KDA
 
 -   **Yue**Aurora Gaming
 
@@ -344,7 +358,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Best teammates for Cecilion
 
@@ -401,7 +415,7 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Phoveus and Hylos.
+Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Hylos and Phoveus.
 
 How do you play Cecilion?
 
@@ -409,7 +423,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.60% at Mythical Glory over the last 7 days and 50.67% across all ranks over 30 days, as of 4 December 2026.
+50.60% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Cecilion play?
 

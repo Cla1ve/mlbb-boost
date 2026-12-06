@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,71% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,70% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-69,1%
+68,9%
 
 Мифическая слава, 7 дней
 
@@ -59,11 +59,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **55,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **57,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **57,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ S
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -229,7 +229,7 @@ S
 
 -   **Owgwen**Team Falcons
 
-    MPL Филиппины, сезон 1825 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф25 октября 2026
 
     -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
     -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
@@ -419,11 +419,11 @@ S
 
 ### Кто контрит Марселя
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### С кем Марсель выигрывает чаще
 
@@ -530,7 +530,7 @@ S
 
 Кто контрит Марселя в MLBB?
 
-За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Пополь и Купа и Джонсон.
+За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Пополь и Купа и Чип.
 
 Как играть за Марселя?
 
@@ -538,7 +538,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,71% в Мифической славе за последние 7 дней и 57,19% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+56,70% в Мифической славе за последние 7 дней и 57,18% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -546,7 +546,7 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 72,6% матчей (бан 69,1%) и выигрывает 56,7%.
+Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 72,4% матчей (бан 68,9%) и выигрывает 56,7%.
 
 Какая сборка на Марселя лучшая?
 

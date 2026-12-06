@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.39% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.40% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.1%
+5.3%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.1%**![](/images/ranks/Epic.webp)Epic
+1.  **54.2%**![](/images/ranks/Epic.webp)Epic
 2.  **54.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valir[All counters](https://boostmlbb.ru/#draft)
 
@@ -213,6 +213,21 @@ What MPL players bought in recent games.
 
     **3.0**KDA
 
+-   **Drichel**TLID
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **2.0**KDA
+
 -   **Morenooo**BTR
 
     MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
@@ -222,10 +237,26 @@ What MPL players bought in recent games.
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
     -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
 
     ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
 
     **10.0**KDA
+
+-   **Hijumee**AE
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Tome of Evil](/images/mlbb/items/2102.webp "Tome of Evil")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+
+    ![Common](/images/mlbb/emblems/20001.webp "Common")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **0.7**KDA
 
 
 ## How to play Valir
@@ -402,7 +433,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.39% at Mythical Glory over the last 7 days and 53.89% across all ranks over 30 days, as of 4 December 2026.
+53.40% at Mythical Glory over the last 7 days and 53.87% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Valir play?
 
@@ -410,7 +441,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.9% of matches (banned in 5.1%) and wins 53.4%.
+Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.2% of matches (banned in 5.3%) and wins 53.4%.
 
 What is the best build for Valir?
 

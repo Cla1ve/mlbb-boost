@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.71% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.70% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-69.1%
+68.9%
 
 Mythical Glory, 7 days
 
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.2%**![](/images/ranks/Epic.webp)Epic
-2.  **56.7%**![](/images/ranks/Legend.webp)Legend
-3.  **57.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **57.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **55.3%**![](/images/ranks/Epic.webp)Epic
+2.  **56.6%**![](/images/ranks/Legend.webp)Legend
+3.  **57.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **57.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -229,7 +229,7 @@ What MPL players bought in recent games.
 
 -   **Owgwen**Team Falcons
 
-    MPL Philippines Season 18October 25, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
@@ -419,11 +419,11 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Marcel counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Best teammates for Marcel
 
@@ -530,7 +530,7 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Johnson.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Chip.
 
 How do you play Marcel?
 
@@ -538,7 +538,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-56.71% at Mythical Glory over the last 7 days and 57.19% across all ranks over 30 days, as of 4 December 2026.
+56.70% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Marcel play?
 
@@ -546,7 +546,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.6% of matches (banned in 69.1%) and wins 56.7%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.4% of matches (banned in 68.9%) and wins 56.7%.
 
 What is the best build for Marcel?
 

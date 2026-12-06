@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.74% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karrie[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -211,6 +211,21 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
 
     **4.0**KDA
+
+-   **Arfy**AE
+
+    MPL Indonesia Season 18September 20, 2026
+
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **0.6**KDA
 
 -   **Teddy**Team Liquid PH
 
@@ -394,7 +409,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Karrie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Who Karrie counters
 
@@ -433,7 +448,7 @@ Alaghat is a mysterious technique empire. There lives a strange humanoid race - 
 
 Who counters Karrie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Baxia, Esmeralda, Hylos and Balmond.
+Over the last 30 days the toughest opponents are Alice, Baxia, Esmeralda, Balmond and Hylos.
 
 How do you play Karrie?
 
@@ -441,7 +456,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.74% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 4 December 2026.
+49.73% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Karrie play?
 

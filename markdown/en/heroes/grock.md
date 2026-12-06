@@ -1,6 +1,6 @@
 ---
 title: "Grock MLBB guide: build, combos and counters | MLBB Boost"
-description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 46.03% win rate, tier D."
+description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.98% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/grock.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#82**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#21**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Grock[All counters](https://boostmlbb.ru/#draft)
@@ -357,7 +357,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-46.03% at Mythical Glory over the last 7 days and 46.70% across all ranks over 30 days, as of 4 December 2026.
+45.98% at Mythical Glory over the last 7 days and 46.71% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Grock play?
 
@@ -365,7 +365,7 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier D, #81 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.5%) and wins 46.0%.
+Tier D, #82 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.5%) and wins 46.0%.
 
 What is the best build for Grock?
 

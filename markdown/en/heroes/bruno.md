@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.92% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.96% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-54.9%
+55.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.8%
 
 Mythical Glory, 7 days
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+1.  **52.6%**![](/images/ranks/Epic.webp)Epic
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -202,6 +202,7 @@ What MPL players bought in recent games.
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
     -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
@@ -216,6 +217,7 @@ What MPL players bought in recent games.
     MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
 
     -   ![Great Dragon Spear](/images/mlbb/items/3014.webp "Great Dragon Spear")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
     -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
@@ -225,9 +227,24 @@ What MPL players bought in recent games.
 
     **7.0**KDA
 
+-   **Keven**TLID
+
+    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
+
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
+    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Rogue Meteor](/images/mlbb/items/2003.webp "Rogue Meteor")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Fatal](/images/mlbb/talents/1211.webp "Fatal")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **3.5**KDA
+
 -   **Savero**ONIC PH
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
@@ -242,7 +259,7 @@ What MPL players bought in recent games.
 
 -   **Cull**Smart Omega
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Great Dragon Spear](/images/mlbb/items/3014.webp "Great Dragon Spear")
@@ -257,7 +274,7 @@ What MPL players bought in recent games.
 
 -   **Cull**Smart Omega
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
@@ -269,21 +286,6 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Fatal](/images/mlbb/talents/1211.webp "Fatal")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
 
     **5.0**KDA
-
--   **Teddy**Team Liquid PH
-
-    MPL Philippines Season 18September 20, 2026
-
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Fatal](/images/mlbb/talents/1211.webp "Fatal")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **7.0**KDA
 
 
 ## How to play Bruno
@@ -502,7 +504,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-54.92% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 4 December 2026.
+54.96% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Bruno play?
 
@@ -510,7 +512,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.2% of matches (banned in 0.7%) and wins 54.9%.
+Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 0.8%) and wins 55.0%.
 
 What is the best build for Bruno?
 

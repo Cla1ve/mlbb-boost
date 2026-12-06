@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,48% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,46% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -62,9 +62,9 @@ B
 
 1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **42,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -311,7 +311,7 @@ B
 
 ### Кого контрит Валентина
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### С кем Валентина выигрывает чаще
 
@@ -398,7 +398,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,48% в Мифической славе за последние 7 дней и 44,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+44,46% в Мифической славе за последние 7 дней и 44,35% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 
@@ -406,7 +406,7 @@ B
 
 Стоит ли брать Валентину в текущей мете?
 
-Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,1%) и выигрывает 44,5%.
+Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 44,5%.
 
 Какая сборка на Валентину лучшая?
 

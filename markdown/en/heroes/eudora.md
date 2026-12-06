@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.31% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.37% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.3%
+50.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-32.2%
+32.0%
 
 Mythical Glory, 7 days
 
@@ -202,6 +202,7 @@ What MPL players bought in recent games.
 
     MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
 
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
     -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -229,7 +230,7 @@ What MPL players bought in recent games.
 
 -   **Hadji**Team Falcons
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -244,7 +245,7 @@ What MPL players bought in recent games.
 
 -   **Yue**Aurora Gaming
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -259,7 +260,7 @@ What MPL players bought in recent games.
 
 -   **Yue**Aurora Gaming
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -521,7 +522,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.31% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 4 December 2026.
+50.37% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Eudora play?
 
@@ -529,7 +530,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.5% of matches (banned in 32.2%) and wins 50.3%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.3% of matches (banned in 32.0%) and wins 50.4%.
 
 What is the best build for Eudora?
 

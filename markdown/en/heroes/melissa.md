@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.10% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.04% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.1%
+52.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#43**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
@@ -445,7 +445,7 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who counters Melissa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
 ### Who Melissa counters
 
@@ -536,7 +536,7 @@ If you also find yourself in trouble in the Lumina City, just go to Melissa's Ta
 
 Who counters Melissa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Joy, Popol and Kupa, Leomord and Ling.
+Over the last 30 days the toughest opponents are Lolita, Popol and Kupa, Joy, Leomord and Ling.
 
 How do you play Melissa?
 
@@ -544,7 +544,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-52.10% at Mythical Glory over the last 7 days and 50.91% across all ranks over 30 days, as of 4 December 2026.
+52.04% at Mythical Glory over the last 7 days and 50.96% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Melissa play?
 
@@ -552,7 +552,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #44 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.5%) and wins 52.1%.
+Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.5%) and wins 52.0%.
 
 What is the best build for Melissa?
 

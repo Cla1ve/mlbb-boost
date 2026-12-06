@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 4 December
+25 heroes · Updated 5 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 64.0% of them. The list has 25 heroes, 9 of them in tier S or A.
+Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 63.6% of them. The list has 25 heroes, 9 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-64.0%
+63.6%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-36.6%
+36.5%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-7.2%
+7.1%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0.6%
 
-64.0%
+63.6%
 
 98.6%
 
@@ -221,7 +221,7 @@ S
 
 1.6%
 
-36.6%
+36.5%
 
 66.3%
 
@@ -235,7 +235,7 @@ S
 
 0.9%
 
-7.2%
+7.1%
 
 77.8%
 
@@ -245,7 +245,7 @@ S
 
 S
 
-46.8%
+46.7%
 
 0.9%
 
@@ -259,11 +259,11 @@ S
 
 S
 
-50.5%
+50.6%
 
 1.7%
 
-57.2%
+57.3%
 
 46.0%
 
@@ -275,7 +275,7 @@ A
 
 50.1%
 
-0.9%
+0.8%
 
 7.9%
 
@@ -287,7 +287,7 @@ A
 
 A
 
-48.9%
+49.0%
 
 0.3%
 
@@ -301,7 +301,7 @@ A
 
 A
 
-51.9%
+52.0%
 
 0.6%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-53.7%
+53.8%
 
 1.3%
 
-10.7%
+10.8%
 
 26.7%
 
@@ -333,7 +333,7 @@ A
 
 0.8%
 
-33.7%
+33.5%
 
 25.9%
 
@@ -361,7 +361,7 @@ C
 
 0.6%
 
-4.6%
+4.7%
 
 2.6%
 
@@ -371,7 +371,7 @@ C
 
 D
 
-47.0%
+47.1%
 
 0.3%
 
@@ -389,7 +389,7 @@ C
 
 0.4%
 
-4.9%
+5.0%
 
 1.5%
 
@@ -431,7 +431,7 @@ D
 
 1.7%
 
-5.5%
+5.6%
 
 0.2%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-49.5%
+49.6%
 
 0.3%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45.5%
+45.4%
 
 0.1%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48.3%
+48.2%
 
 0.1%
 
@@ -539,11 +539,11 @@ D
 
 D
 
-41.1%
+41.5%
 
 0.7%
 
-1.8%
+1.9%
 
 0.0%
 
@@ -564,9 +564,9 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur54.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
-3.  [![](/images/heroes/edith.webp)Edith53.9%](https://boostmlbb.ru/en/heroes/edith.html)
+3.  [![](/images/heroes/edith.webp)Edith54.0%](https://boostmlbb.ru/en/heroes/edith.html)
 4.  [![](/images/heroes/hilda.webp)Hilda53.3%](https://boostmlbb.ru/en/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Atlas53.3%](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/atlas.webp)Atlas53.2%](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/terizla.webp)Terizla51.6%](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## Who beats tanks
@@ -588,7 +588,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Masha: tier S, 59.0% win rate, banned in 64.0% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 4 December 2026.
+Masha: tier S, 59.0% win rate, banned in 63.6% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 5 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -596,11 +596,11 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which tanks get banned most?
 
-Masha (64.0%), Belerick (57.2%) and Carmilla (36.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Masha (63.6%), Belerick (57.3%) and Carmilla (36.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many tanks are there in Mobile Legends?
 
-25 of 133 heroes as of 4 December 2026. The list has every hero with the Tank role.
+25 of 133 heroes as of 5 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 

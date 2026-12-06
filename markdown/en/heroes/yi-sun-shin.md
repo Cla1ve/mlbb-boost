@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.47% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.48% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -248,6 +248,7 @@ What MPL players bought in recent games.
 
     MPL Indonesia Season 18September 20, 2026
 
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
@@ -388,7 +389,7 @@ Yi Sun-shin can trigger his Control Immunity too often and for too long, making 
 
 ### Who counters Yi Sun-shin
 
-[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Best teammates for Yi Sun-shin
 
@@ -445,7 +446,7 @@ The pirates of the two sea areas were devastated in this battle and were incapab
 
 Who counters Yi Sun-shin in MLBB?
 
-Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Melissa and Nana.
+Over the last 30 days the toughest opponents are Khufra, Thamuz, Melissa, Benedetta and Nana.
 
 How do you play Yi Sun-shin?
 
@@ -453,7 +454,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 4 December 2026.
+48.48% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -461,7 +462,7 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #66 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 1.4%) and wins 48.5%.
+Tier C, #65 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 1.4%) and wins 48.5%.
 
 What is the best build for Yi Sun-shin?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,95% побед, тир B."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,93% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,0%
+50,9%
 
 Выбор
 
@@ -25,11 +25,11 @@ B
 
 Баны
 
-21,9%
+21,0%
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№44**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№11**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -61,17 +61,17 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лукаса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -200,7 +200,7 @@ B
 
 -   **Sanford**Team Liquid PH
 
-    MPL Филиппины, сезон 1824 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
 
     -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
@@ -215,7 +215,7 @@ B
 
 -   **Sanford**Team Liquid PH
 
-    MPL Филиппины, сезон 1823 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф23 октября 2026
 
     -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
@@ -228,6 +228,20 @@ B
 
     **5,0**KDA
 
+-   **QINN**DEWA
+
+    MPL Индонезия, сезон 1817 октября 2026
+
+    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Прочность](/images/mlbb/talents/711.webp "Прочность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
+
+    **1,0**KDA
+
 -   **Kevinn**TLID
 
     MPL Индонезия, сезон 189 октября 2026
@@ -236,6 +250,7 @@ B
     -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
     -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
     -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
     ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
@@ -420,7 +435,7 @@ B
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Кого контрит Лукас
 
@@ -507,7 +522,7 @@ B
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Хелкарт, Арлотт и Фанни.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Арлотт, Хелкарт и Фанни.
 
 Как играть за Лукаса?
 
@@ -515,7 +530,7 @@ B
 
 Какой процент побед у Лукаса сейчас?
 
-50,95% в Мифической славе за последние 7 дней и 51,24% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,93% в Мифической славе за последние 7 дней и 51,18% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -523,7 +538,7 @@ B
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир B, 43-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 30,0% матчей (бан 21,9%) и выигрывает 51,0%.
+Тир B, 44-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 29,0% матчей (бан 21,0%) и выигрывает 50,9%.
 
 Какая сборка на Лукаса лучшая?
 

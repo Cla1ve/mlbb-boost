@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.20% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
 
@@ -415,7 +415,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.20% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 4 December 2026.
+49.16% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Julian play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.30% win rate, tier D."
+description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.3%
+49.4%
 
 Pick rate
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **52.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khaleed[All counters](https://boostmlbb.ru/#draft)
 
@@ -229,7 +229,7 @@ What MPL players bought in recent games.
 
 -   **Light**Aurora Gaming
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
@@ -376,6 +376,10 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 [![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
+### Who Khaleed counters
+
+[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+
 ### Best teammates for Khaleed
 
 Win rate gain with this hero on the team, 30 days.
@@ -447,7 +451,7 @@ Level "Desert Tornado" first and take the ultimate whenever it is available. Eve
 
 What is Khaleed’s win rate right now?
 
-49.30% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 4 December 2026.
+49.35% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Khaleed play?
 
@@ -455,7 +459,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Khaleed strong in the current meta?
 
-Tier D, #102 of 133 heroes and #34 among fighters. In professional games over the last month Khaleed is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.1%) and wins 49.3%.
+Tier D, #102 of 133 heroes and #34 among fighters. In professional games over the last month Khaleed is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.1%) and wins 49.4%.
 
 What is the best build for Khaleed?
 

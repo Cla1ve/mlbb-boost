@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,00% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,96% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -64,8 +64,8 @@ A
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ A
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -232,6 +232,7 @@ A
 
     MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
 
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
     -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
     -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
@@ -256,6 +257,21 @@ A
     ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
 
     **7,0**KDA
+
+-   **Hijumee**AE
+
+    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
+
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Нож](/images/mlbb/items/1002.webp "Нож")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
+    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **5,0**KDA
 
 
 ## Как играть за Кимми
@@ -359,7 +375,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Кого контрит Кимми
 
@@ -424,7 +440,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Хилос, Атлас, Уранус и Ханзо.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Хилос, Атлас, Уранус и Хильда.
 
 Как играть за Кимми?
 
@@ -432,7 +448,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-48,00% в Мифической славе за последние 7 дней и 48,29% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+47,96% в Мифической славе за последние 7 дней и 48,25% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 

@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,07% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,10% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -193,6 +193,41 @@ C
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Сборки профи на Леоморда
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **Yazukee**AE
+
+    MPL Индонезия, сезон 1816 октября 2026
+
+    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **8,0**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Индонезия, сезон 183 октября 2026
+
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **6,5**KDA
+
 
 ## Как играть за Леоморда
 
@@ -325,7 +360,7 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Леоморд
 
@@ -432,7 +467,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Наталья и Пополь и Купа.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Пополь и Купа и Наталья.
 
 Как играть за Леоморда?
 
@@ -440,7 +475,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,07% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+50,10% в Мифической славе за последние 7 дней и 49,93% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -448,7 +483,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 50,1%.
+Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 50,1%.
 
 Какая сборка на Леоморда лучшая?
 

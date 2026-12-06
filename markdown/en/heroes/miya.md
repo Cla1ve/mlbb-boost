@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.05% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.0%
+50.1%
 
 Pick rate
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -235,7 +235,7 @@ What MPL players bought in recent games.
 
 -   **Jowm**TNC Pro Team
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
@@ -249,7 +249,7 @@ What MPL players bought in recent games.
 
 -   **Domeng**Aurora Gaming
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
@@ -565,7 +565,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-50.05% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 4 December 2026.
+50.08% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Miya play?
 
@@ -573,7 +573,7 @@ Marksman, played in the Gold Lane.
 
 Is Miya strong in the current meta?
 
-Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 1.7%) and wins 50.0%.
+Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 1.7%) and wins 50.1%.
 
 What is the best build for Miya?
 

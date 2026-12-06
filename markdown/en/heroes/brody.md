@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.00% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.03% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -202,6 +202,7 @@ What MPL players bought in recent games.
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
     -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
@@ -210,6 +211,20 @@ What MPL players bought in recent games.
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
 
     **8.0**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
+    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
+
+    **3.0**KDA
 
 -   **Shizou**AP BREN
 
@@ -494,7 +509,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.00% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 4 December 2026.
+50.03% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Brody play?
 

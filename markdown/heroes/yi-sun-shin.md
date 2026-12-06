@@ -1,6 +1,6 @@
 ---
 title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,47% побед, тир C."
+description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,48% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -64,15 +64,15 @@ C
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ли Сун-Сина[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -248,6 +248,7 @@ C
 
     MPL Индонезия, сезон 1820 сентября 2026
 
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
     -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
     -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
@@ -388,7 +389,7 @@ C
 
 ### Кто контрит Ли Сун-Сина
 
-[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### С кем Ли Сун-Син выигрывает чаще
 
@@ -447,7 +448,7 @@ C
 
 Кто контрит Ли Сун-Сина в MLBB?
 
-За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Хуфра, Тамуз, Бенедетта, Мелисса и Нана.
+За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Хуфра, Тамуз, Мелисса, Бенедетта и Нана.
 
 Как играть за Ли Сун-Сина?
 
@@ -455,7 +456,7 @@ C
 
 Какой процент побед у Ли Сун-Сина сейчас?
 
-48,47% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,48% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Ли Сун-Сина?
 
@@ -463,7 +464,7 @@ C
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир C, 66-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,5%.
+Тир C, 65-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,5%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 

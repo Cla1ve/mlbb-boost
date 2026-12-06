@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 46,99% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,0%
+47,1%
 
 Выбор
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -200,7 +200,7 @@ D
 
 -   **Louis**Smart Omega
 
-    MPL Филиппины, сезон 1821 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
 
     -   ![Элегантный самоцвет](/images/mlbb/items/2105.webp "Элегантный самоцвет")
     -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
@@ -322,7 +322,7 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Хилос
 
@@ -361,7 +361,7 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Вэйл, Нана, Сильвана и Инь.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Вэйл, Нана, Инь и Сильвана.
 
 Как играть за Хилоса?
 
@@ -369,7 +369,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-46,99% в Мифической славе за последние 7 дней и 48,52% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+47,06% в Мифической славе за последние 7 дней и 48,53% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -377,7 +377,7 @@ D
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 72-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,0%.
+Тир D, 72-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,1%.
 
 Какая сборка на Хилоса лучшая?
 

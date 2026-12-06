@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.95% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.93% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.0%
+50.9%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-21.9%
+21.0%
 
 Mythical Glory, 7 days
 
--   [**#43**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#44**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lukas[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -200,7 +200,7 @@ What MPL players bought in recent games.
 
 -   **Sanford**Team Liquid PH
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
@@ -215,7 +215,7 @@ What MPL players bought in recent games.
 
 -   **Sanford**Team Liquid PH
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
@@ -228,6 +228,20 @@ What MPL players bought in recent games.
 
     **5.0**KDA
 
+-   **QINN**DEWA
+
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **1.0**KDA
+
 -   **Kevinn**TLID
 
     MPL Indonesia Season 18October 9, 2026
@@ -236,6 +250,7 @@ What MPL players bought in recent games.
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -420,7 +435,7 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 ### Who counters Lukas
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Who Lukas counters
 
@@ -507,7 +522,7 @@ In front of the emblem of the sun and sword was a golden-horned beast with its h
 
 Who counters Lukas in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Natalia, Helcurt, Arlott and Fanny.
+Over the last 30 days the toughest opponents are Ling, Natalia, Arlott, Helcurt and Fanny.
 
 How do you play Lukas?
 
@@ -515,7 +530,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-50.95% at Mythical Glory over the last 7 days and 51.24% across all ranks over 30 days, as of 4 December 2026.
+50.93% at Mythical Glory over the last 7 days and 51.18% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Lukas play?
 
@@ -523,7 +538,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #43 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 30.0% of matches (banned in 21.9%) and wins 51.0%.
+Tier B, #44 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 29.0% of matches (banned in 21.0%) and wins 50.9%.
 
 What is the best build for Lukas?
 

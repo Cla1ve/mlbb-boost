@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.11% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.06% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
 
@@ -197,6 +197,21 @@ Flicker
 
 What MPL players bought in recent games.
 
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
+
+    **1.5**KDA
+
 -   **EMANN**BTR
 
     MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
@@ -220,6 +235,7 @@ What MPL players bought in recent games.
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
     -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
 
@@ -227,7 +243,7 @@ What MPL players bought in recent games.
 
 -   **SuperMarco**Team Falcons
 
-    MPL Philippines Season 18October 25, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
 
     -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
@@ -242,7 +258,7 @@ What MPL players bought in recent games.
 
 -   **Domeng**Aurora Gaming
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
@@ -457,7 +473,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-48.11% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 4 December 2026.
+48.06% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Claude play?
 

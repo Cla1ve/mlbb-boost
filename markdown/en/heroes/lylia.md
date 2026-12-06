@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.76% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.74% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-47.8%
+47.7%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -203,6 +203,7 @@ What MPL players bought in recent games.
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
 
     -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
     -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -211,6 +212,21 @@ What MPL players bought in recent games.
     ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
 
     **10.0**KDA
+
+-   **Jiizee**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
+    -   ![Mystic Container](/images/mlbb/items/1105.webp "Mystic Container")
+    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
+
+    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+
+    **1.0**KDA
 
 -   **Drichel**TLID
 
@@ -367,7 +383,11 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 ### Who counters Lylia
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+
+### Who Lylia counters
+
+[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Lylia
 
@@ -416,7 +436,7 @@ Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fu
 
 Who counters Lylia in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Hanabi, Alpha, Barats and Alice.
+Over the last 30 days the toughest opponents are Johnson, Hanabi, Alpha, Baxia and Barats.
 
 How do you play Lylia?
 
@@ -424,7 +444,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.76% at Mythical Glory over the last 7 days and 48.93% across all ranks over 30 days, as of 4 December 2026.
+47.74% at Mythical Glory over the last 7 days and 48.91% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Lylia play?
 
@@ -432,7 +452,7 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.2%) and wins 47.8%.
+Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.6% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Lylia?
 

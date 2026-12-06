@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,10% побед, тир C."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,04% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-52,1%
+52,0%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№44**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№43**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -68,8 +68,8 @@ C
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
@@ -445,7 +445,7 @@ C
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ### Кого контрит Мелисса
 
@@ -536,7 +536,7 @@ C
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Пополь и Купа, Леоморд и Линг.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Пополь и Купа, Джой, Леоморд и Линг.
 
 Как играть за Мелиссу?
 
@@ -544,7 +544,7 @@ C
 
 Какой процент побед у Мелиссы сейчас?
 
-52,10% в Мифической славе за последние 7 дней и 50,91% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+52,04% в Мифической славе за последние 7 дней и 50,96% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -552,7 +552,7 @@ C
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 44-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,5%) и выигрывает 52,1%.
+Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,5%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 

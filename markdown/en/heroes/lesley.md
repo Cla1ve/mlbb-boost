@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.67% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.66% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.3%
+6.5%
 
 Mythical Glory, 7 days
 
@@ -201,6 +201,7 @@ What MPL players bought in recent games.
     -   ![Swift Boots](/images/mlbb/items/2305.webp "Swift Boots")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
@@ -215,12 +216,28 @@ What MPL players bought in recent games.
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
     -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")
 
     **16.0**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18October 2, 2026
+
+    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Fatal](/images/mlbb/talents/1211.webp "Fatal")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+
+    **4.5**KDA
 
 
 ## How to play Lesley
@@ -375,7 +392,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.67% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 4 December 2026.
+48.66% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Lesley play?
 
@@ -383,7 +400,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.4% of matches (banned in 6.3%) and wins 48.7%.
+Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.7% of matches (banned in 6.5%) and wins 48.7%.
 
 What is the best build for Lesley?
 

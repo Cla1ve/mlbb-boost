@@ -25,7 +25,7 @@ D
 
 Баны
 
-2,5%
+2,6%
 
 Мифическая слава, 7 дней
 
@@ -64,7 +64,7 @@ D
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хелкарта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Хелкарт
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Хелкарт выигрывает чаще
 
@@ -389,7 +389,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-46,79% в Мифической славе за последние 7 дней и 47,83% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+46,79% в Мифической славе за последние 7 дней и 47,85% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -397,7 +397,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 95-е место из 133 героев и 21-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 2,5%) и выигрывает 46,8%.
+Тир D, 95-е место из 133 героев и 21-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 2,6%) и выигрывает 46,8%.
 
 Какая сборка на Хелкарта лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,76% побед, тир A."
+description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,74% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-47,8%
+47,7%
 
 Выбор
 
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ A
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -203,6 +203,7 @@ A
     MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
     -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
     -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
@@ -211,6 +212,21 @@ A
     ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
 
     **10,0**KDA
+
+-   **Jiizee**NAVI
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
+
+    **1,0**KDA
 
 -   **Drichel**TLID
 
@@ -367,7 +383,11 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+
+### Кого контрит Лилия
+
+[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Лилия выигрывает чаще
 
@@ -416,7 +436,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Ханаби, Альфа, Бартс и Алиса.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Ханаби, Альфа, Баксий и Бартс.
 
 Как играть за Лилию?
 
@@ -424,7 +444,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,76% в Мифической славе за последние 7 дней и 48,93% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+47,74% в Мифической славе за последние 7 дней и 48,91% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -432,7 +452,7 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 26-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,2%) и выигрывает 47,8%.
+Тир A, 26-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,2%) и выигрывает 47,7%.
 
 Какая сборка на Лилию лучшая?
 

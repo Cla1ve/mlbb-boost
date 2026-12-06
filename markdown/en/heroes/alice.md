@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.15% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.11% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
 
@@ -221,12 +221,56 @@ What MPL players bought in recent games.
     -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
     -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
     -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
 
     ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
     **16.0**KDA
+
+-   **Aran**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **5.5**KDA
+
+-   **Shogun**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
+
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **12.0**KDA
+
+-   **Kevinn**TLID
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
+    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
+    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
+
+    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **0.8**KDA
 
 
 ## How to play Alice
@@ -407,7 +451,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.15% at Mythical Glory over the last 7 days and 50.36% across all ranks over 30 days, as of 4 December 2026.
+50.11% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Alice play?
 
@@ -415,7 +459,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 7.9%) and wins 50.1%.
+Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.4% of matches (banned in 7.9%) and wins 50.1%.
 
 What is the best build for Alice?
 

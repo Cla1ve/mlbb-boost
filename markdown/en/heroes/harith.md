@@ -1,6 +1,6 @@
 ---
 title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.71% win rate, tier C."
+description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.70% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
 ---
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.9%**![](/images/ranks/Epic.webp)Epic
-2.  **45.2%**![](/images/ranks/Legend.webp)Legend
+1.  **46.0%**![](/images/ranks/Epic.webp)Epic
+2.  **45.3%**![](/images/ranks/Legend.webp)Legend
 3.  **44.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
 
@@ -244,7 +244,7 @@ What MPL players bought in recent games.
 
 -   **Teddy**Team Liquid PH
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
@@ -259,7 +259,7 @@ What MPL players bought in recent games.
 
 -   **Teddy**Team Liquid PH
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
     -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
@@ -274,7 +274,7 @@ What MPL players bought in recent games.
 
 -   **Domeng**Aurora Gaming
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
@@ -420,7 +420,7 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 ### Who Harith counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Harith
 
@@ -465,7 +465,7 @@ Level "Synchro Fission" first and take the ultimate whenever it is available. St
 
 What is Harith’s win rate right now?
 
-48.71% at Mythical Glory over the last 7 days and 47.41% across all ranks over 30 days, as of 4 December 2026.
+48.70% at Mythical Glory over the last 7 days and 47.48% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Harith play?
 
@@ -473,7 +473,7 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #50 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.2% of matches (banned in 0.1%) and wins 48.7%.
+Tier C, #50 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 48.7%.
 
 What is the best build for Harith?
 

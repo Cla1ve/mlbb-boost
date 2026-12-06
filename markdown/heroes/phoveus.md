@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,55% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,57% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,5%
+48,6%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№40**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -201,6 +201,22 @@ B
 
     MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
 
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
+    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
+
+    **2,3**KDA
+
+-   **Shogun**BTR
+
+    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
+
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
     -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
     -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
     -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
@@ -337,7 +353,7 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Фовиус выигрывает чаще
 
@@ -430,7 +446,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,55% в Мифической славе за последние 7 дней и 48,31% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,57% в Мифической славе за последние 7 дней и 48,33% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -438,7 +454,7 @@ B
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 41-е место из 133 героев и 13-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 18,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,5%) и выигрывает 48,5%.
+Тир B, 40-е место из 133 героев и 13-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 18,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,5%) и выигрывает 48,6%.
 
 Какая сборка на Фовиуса лучшая?
 

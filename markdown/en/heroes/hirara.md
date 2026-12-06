@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.61% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.65% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-83.9%
+83.8%
 
 Mythical Glory, 7 days
 
@@ -198,6 +198,21 @@ Retribution
 
 What MPL players bought in recent games.
 
+-   **Joshuaa**NAVI
+
+    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
+
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
+    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+
+    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
+
+    **12.0**KDA
+
 -   **Nnael**BTR
 
     MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
@@ -206,6 +221,7 @@ What MPL players bought in recent games.
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -220,6 +236,7 @@ What MPL players bought in recent games.
     -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -234,6 +251,7 @@ What MPL players bought in recent games.
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
@@ -244,6 +262,7 @@ What MPL players bought in recent games.
 
     MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
 
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
@@ -262,25 +281,12 @@ What MPL players bought in recent games.
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
 
     **14.0**KDA
-
--   **Yazukee**AE
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
-
-    **1.0**KDA
 
 
 ## How to play Hirara
@@ -449,7 +455,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.61% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 4 December 2026.
+49.65% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Hirara play?
 
@@ -457,7 +463,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.5% of matches (banned in 83.9%) and wins 49.6%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.4% of matches (banned in 83.8%) and wins 49.6%.
 
 What is the best build for Hirara?
 

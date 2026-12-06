@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.66% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.65% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.7%
+48.6%
 
 Pick rate
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
@@ -208,6 +208,7 @@ What MPL players bought in recent games.
     -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
     -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
     -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
+    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
 
     ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
 
@@ -230,7 +231,7 @@ What MPL players bought in recent games.
 
 -   **KarlTzy**Team Liquid PH
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
@@ -245,7 +246,7 @@ What MPL players bought in recent games.
 
 -   **KarlTzy**Team Liquid PH
 
-    MPL Philippines Season 18October 22, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
 
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
@@ -260,7 +261,7 @@ What MPL players bought in recent games.
 
 -   **Raizen**Smart Omega
 
-    MPL Philippines Season 18October 21, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
 
     -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
     -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
@@ -521,7 +522,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.66% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 4 December 2026.
+48.65% at Mythical Glory over the last 7 days and 48.39% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Harley play?
 
@@ -529,7 +530,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.9%) and wins 48.7%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.9%) and wins 48.6%.
 
 What is the best build for Harley?
 

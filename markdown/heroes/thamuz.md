@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,46% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,47% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,6%
+0,5%
 
 Баны
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№20**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -236,7 +236,7 @@ D
 
 -   **Domeng**Aurora Gaming
 
-    MPL Филиппины, сезон 1824 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
 
     -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
     -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
@@ -349,7 +349,7 @@ D
 
 ### Кто контрит Тамуза
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Кого контрит Тамуз
 
@@ -410,7 +410,7 @@ D
 
 Кто контрит Тамуза в MLBB?
 
-За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Одетта, Сабер и Дигги.
+За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Одетта, Сабер и Фарамис.
 
 Как играть за Тамуза?
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Тамуза сейчас?
 
-48,46% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+48,47% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -426,7 +426,7 @@ D
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир D, 84-е место из 133 героев и 26-е среди бойцов. В турнирах за последний месяц Тамуза берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 0,5%) и выигрывает 48,5%.
+Тир D, 83-е место из 133 героев и 26-е среди бойцов. В турнирах за последний месяц Тамуза берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,9% матчей (бан 0,5%) и выигрывает 48,5%.
 
 Какая сборка на Тамуза лучшая?
 

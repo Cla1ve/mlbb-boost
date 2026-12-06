@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
 2.  **45.3%**![](/images/ranks/Legend.webp)Legend
-3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -205,12 +205,43 @@ What MPL players bought in recent games.
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
     -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
 
     **6.0**KDA
+
+-   **EMANN**BTR
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **0.4**KDA
+
+-   **Zeonn**NAVI
+
+    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
+    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
+
+    **0.7**KDA
 
 -   **Zeonn**NAVI
 
@@ -219,6 +250,7 @@ What MPL players bought in recent games.
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
@@ -228,7 +260,7 @@ What MPL players bought in recent games.
 
 -   **Domeng**Aurora Gaming
 
-    MPL Philippines Season 18October 25, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
 
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
@@ -388,7 +420,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.59% at Mythical Glory over the last 7 days and 44.99% across all ranks over 30 days, as of 4 December 2026.
+44.59% at Mythical Glory over the last 7 days and 44.98% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Chou play?
 
@@ -396,7 +428,7 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.4% of matches (banned in 2.0%) and wins 44.6%.
+Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.4% of matches (banned in 2.1%) and wins 44.6%.
 
 What is the best build for Chou?
 

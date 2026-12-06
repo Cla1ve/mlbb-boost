@@ -1,6 +1,6 @@
 ---
 title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,08% побед, тир A."
+description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,01% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-49,1%
+49,0%
 
 Выбор
 
-2,1%
+2,2%
 
 Баны
 
-2,8%
+3,1%
 
 Мифическая слава, 7 дней
 
@@ -63,7 +63,7 @@ A
 
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,8 +72,8 @@ A
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -199,6 +199,36 @@ A
 
 Что собирали игроки MPL в недавних матчах.
 
+-   **Kevinn**TLID
+
+    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
+
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
+    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **12,0**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
+
+    **14,0**KDA
+
 -   **Yazukee**AE
 
     MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
@@ -207,11 +237,42 @@ A
     -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
     -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
     ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")
 
     **4,0**KDA
+
+-   **Joshuaa**NAVI
+
+    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
+    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **2,5**KDA
+
+-   **Yazukee**AE
+
+    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
+
+    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
+    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
+    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
+    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+
+    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **0,2**KDA
 
 -   **Alberttt**EVOS
 
@@ -221,6 +282,7 @@ A
     -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
     -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
 
     ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
@@ -345,7 +407,7 @@ A
 
 ### Кто контрит Су Ё
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Су Ё
 
@@ -412,7 +474,7 @@ A
 
 Кто контрит Су Ё в MLBB?
 
-За последние 30 дней Су Ё чаще всего обыгрывают Наталья, Сан, Икс.Борг, Бальмонд и Лапу-Лапу.
+За последние 30 дней Су Ё чаще всего обыгрывают Наталья, Сан, Икс.Борг, Лапу-Лапу и Инь.
 
 Как играть за Су Ё?
 
@@ -420,7 +482,7 @@ A
 
 Какой процент побед у Су Ё сейчас?
 
-49,08% в Мифической славе за последние 7 дней и 49,55% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+49,01% в Мифической славе за последние 7 дней и 49,52% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Су Ё?
 
@@ -428,7 +490,7 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 23-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 23,6% матчей (бан 2,8%) и выигрывает 49,1%.
+Тир A, 23-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 25,0% матчей (бан 3,1%) и выигрывает 49,0%.
 
 Какая сборка на Су Ё лучшая?
 

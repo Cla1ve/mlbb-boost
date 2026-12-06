@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,40% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,43% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-11,3%
+10,6%
 
 Мифическая слава, 7 дней
 
--   [**№9**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№10**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№3**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -63,7 +63,7 @@ S
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аулуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -205,6 +205,7 @@ S
     -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
     -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
     -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
     -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
 
@@ -219,6 +220,7 @@ S
     -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
     -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
     -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
     -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
 
@@ -233,12 +235,28 @@ S
     -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
     -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
     -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
     -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
     -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
 
     ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
 
     **3,0**KDA
+
+-   **Kairi**ONIC
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
+
+    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
+    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
+    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
+    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
+    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
+    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
+
+    **11,0**KDA
 
 
 ## Как играть за Аулуса
@@ -448,7 +466,7 @@ S
 
 ### Кто контрит Аулуса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### С кем Аулус выигрывает чаще
 
@@ -513,7 +531,7 @@ S
 
 Кто контрит Аулуса в MLBB?
 
-За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Тигрил, Наталья и Лолита.
+За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Тигрил, Наталья и Сан.
 
 Как играть за Аулуса?
 
@@ -521,7 +539,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-53,40% в Мифической славе за последние 7 дней и 53,19% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+53,43% в Мифической славе за последние 7 дней и 53,17% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -529,7 +547,7 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 9-е место из 133 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 72,4% игр; в Мифической славе за 7 дней герой попадает в драфт 17,4% матчей (бан 11,3%) и выигрывает 53,4%.
+Тир S, 10-е место из 133 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 72,4% игр; в Мифической славе за 7 дней герой попадает в драфт 16,5% матчей (бан 10,6%) и выигрывает 53,4%.
 
 Какая сборка на Аулуса лучшая?
 

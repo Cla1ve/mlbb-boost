@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.91% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -234,6 +234,21 @@ Vengeance
 
 What MPL players bought in recent games.
 
+-   **Alberttt**EVOS
+
+    MPL Indonesia Season 18October 18, 2026
+
+    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **10.0**KDA
+
 -   **Nnael**BTR
 
     MPL Indonesia Season 18October 18, 2026
@@ -241,6 +256,7 @@ What MPL players bought in recent games.
     -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
 
@@ -250,11 +266,56 @@ What MPL players bought in recent games.
 
 -   **Faviannn**RRQ
 
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **4.0**KDA
+
+-   **Kairi**ONIC
+
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **1.0**KDA
+
+-   **Nnael**BTR
+
+    MPL Indonesia Season 18October 11, 2026
+
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
+
+    **2.4**KDA
+
+-   **Faviannn**RRQ
+
     MPL Indonesia Season 18October 11, 2026
 
     -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
     -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
     -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
 
@@ -465,7 +526,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-47.91% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 4 December 2026.
+47.93% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Alpha play?
 

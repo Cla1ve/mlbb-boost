@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,11% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,13% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -193,6 +193,40 @@ D
 
 Вдохновение
 
+### Сборки профи на Ванван
+
+Что собирали игроки MPL в недавних матчах.
+
+-   **KennzySkie**GEEK
+
+    MPL Индонезия, сезон 1817 октября 2026
+
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
+
+    **5,3**KDA
+
+-   **KennzySkie**GEEK
+
+    MPL Индонезия, сезон 1811 октября 2026
+
+    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
+    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
+    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
+    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
+    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
+    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
+
+    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
+
+    **15,0**KDA
+
+
 ## Как играть за Ванван
 
 ### Комбо Ванван
@@ -307,7 +341,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 ### Кто контрит Ванван
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Кого контрит Ванван
 
@@ -350,7 +384,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Кто контрит Ванван в MLBB?
 
-За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Гвиневра.
+За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Ханаби.
 
 Как играть за Ванван?
 
@@ -358,7 +392,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Какой процент побед у Ванван сейчас?
 
-47,11% в Мифической славе за последние 7 дней и 47,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+47,13% в Мифической славе за последние 7 дней и 47,38% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 

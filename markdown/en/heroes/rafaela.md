@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.49% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.46% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-8.1%
+8.0%
 
 Mythical Glory, 7 days
 
--   [**#40**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#41**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#10**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
 
@@ -200,7 +200,7 @@ What MPL players bought in recent games.
 
 -   **Owgwen**Team Falcons
 
-    MPL Philippines Season 18October 23, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
 
     -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
     -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
@@ -364,7 +364,7 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 ### Who Rafaela counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Best teammates for Rafaela
 
@@ -449,7 +449,7 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.49% at Mythical Glory over the last 7 days and 54.06% across all ranks over 30 days, as of 4 December 2026.
+53.46% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Rafaela play?
 
@@ -457,7 +457,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Rafaela strong in the current meta?
 
-Tier B, #40 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 8.1%) and wins 53.5%.
+Tier B, #41 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 8.0%) and wins 53.5%.
 
 What is the best build for Rafaela?
 

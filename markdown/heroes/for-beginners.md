@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 4 декабря
+34 героя · Обновлено 5 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Новичку проще начинать с героев, у которых в игре сложность от 10 до 30 из 100. Таких героев 43, и у 34 из них в Эпике и Легенде не меньше 49% побед. Лучше всех выигрывают Марсель, Белерик и Маша.
+Новичку проще начинать с героев, у которых в игре сложность от 10 до 30 из 100. Таких героев 43, и у 34 из них в Эпике и Легенде не меньше 49% побед. Лучше всех выигрывают Марсель, Белерик и Флорин.
 
 ## Три героя для старта
 
@@ -27,11 +27,11 @@ S
 
 Победы, Эпик
 
-55,2%
+55,3%
 
 Победы, Легенда
 
-56,7%
+56,6%
 
 Сложность
 
@@ -85,7 +85,7 @@ S
 
 Победы, Легенда
 
-54,8%
+54,9%
 
 Сложность
 
@@ -125,21 +125,21 @@ S
 
 Месть
 
-[![](/images/heroes/art/masha.webp)](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/floryn.webp)](https://boostmlbb.ru/heroes/floryn.html)
 
 3
 
-### [Маша](https://boostmlbb.ru/heroes/masha.html)
+### [Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
-S
+C
 
 Победы, Эпик
 
-53,6%
+55,7%
 
 Победы, Легенда
 
-56,8%
+54,5%
 
 Сложность
 
@@ -147,37 +147,37 @@ S
 
 [
 
-![](/images/mlbb/items/2212.webp)
+![](/images/mlbb/items/10001.webp)
 
-Штормовой пояс
-
-
-
-](https://boostmlbb.ru/items/thunder-belt.html)[
-
-![](/images/mlbb/items/2008.webp)
-
-Коса коррозии
+Фонарь надежды
 
 
 
-](https://boostmlbb.ru/items/corrosion-scythe.html)[
+](https://boostmlbb.ru/items/lantern-of-hope.html)[
 
-![](/images/mlbb/items/3202.webp)
+![](/images/mlbb/items/3112.webp)
 
-Защитный шлем
+Фляга Оазиса
 
 
 
-](https://boostmlbb.ru/items/guardian-helmet.html)
+](https://boostmlbb.ru/items/flask-of-the-oasis.html)[
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/items/3109.webp)
 
-Эмблема танка
+Мимолетное время
 
-![](/images/mlbb/spells/20070.webp)
 
-Оцепенение
+
+](https://boostmlbb.ru/items/fleeting-time.html)
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Простые герои по ролям
 
@@ -185,21 +185,21 @@ S
 
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
-1.  [![](/images/heroes/belerick.webp)Белерик55,3%](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Маша55,2%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
+2.  [![](/images/heroes/masha.webp)Маша55,1%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша55,2%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша55,1%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
 3.  [![](/images/heroes/minsitthar.webp)Минситтар53,5%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
 
-1.  [![](/images/heroes/saber.webp)Сабер49,0%](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/alucard.webp)Алукард49,0%](https://boostmlbb.ru/heroes/alucard.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Простые маги
 
@@ -244,9 +244,9 @@ S
 
 30
 
-55,2%
+55,3%
 
-56,7%
+56,6%
 
 0,3%
 
@@ -258,21 +258,9 @@ S
 
 55,9%
 
-54,8%
+54,9%
 
-1,7%
-
-[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
-
-танк, боец
-
-30
-
-53,6%
-
-56,8%
-
-0,5%
+1,6%
 
 [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
@@ -280,11 +268,23 @@ S
 
 30
 
-55,6%
+55,7%
 
 54,5%
 
 1,0%
+
+[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+
+танк, боец
+
+30
+
+53,5%
+
+56,6%
+
+0,5%
 
 [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
@@ -340,7 +340,7 @@ S
 
 20
 
-54,1%
+54,2%
 
 54,1%
 
@@ -352,7 +352,7 @@ S
 
 30
 
-53,9%
+54,0%
 
 53,4%
 
@@ -366,7 +366,7 @@ S
 
 53,9%
 
-53,0%
+53,1%
 
 0,6%
 
@@ -400,23 +400,11 @@ S
 
 30
 
-51,6%
+51,7%
 
 52,5%
 
 2,0%
-
-[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
-
-боец
-
-20
-
-51,1%
-
-51,8%
-
-0,6%
 
 [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
@@ -429,6 +417,18 @@ S
 51,1%
 
 0,3%
+
+[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
+
+боец
+
+20
+
+51,1%
+
+51,8%
+
+0,6%
 
 [![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -448,7 +448,7 @@ S
 
 20
 
-51,1%
+51,0%
 
 51,6%
 
@@ -460,9 +460,9 @@ S
 
 30
 
-51,4%
+51,3%
 
-51,2%
+51,3%
 
 0,3%
 
@@ -474,7 +474,7 @@ S
 
 51,5%
 
-50,9%
+51,0%
 
 0,5%
 
@@ -484,7 +484,7 @@ S
 
 30
 
-50,9%
+51,0%
 
 51,4%
 
@@ -524,7 +524,7 @@ S
 
 50,2%
 
-1,8%
+1,7%
 
 [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
@@ -534,7 +534,7 @@ S
 
 50,2%
 
-50,7%
+50,6%
 
 0,7%
 
@@ -544,7 +544,7 @@ S
 
 30
 
-50,2%
+50,3%
 
 50,5%
 
@@ -634,17 +634,17 @@ S
 
 1,6%
 
-[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
-убийца
+боец, убийца
 
 30
 
-48,2%
+48,9%
 
-49,8%
+49,1%
 
-1,1%
+0,5%
 
 ## Какие роли проще
 
@@ -717,7 +717,7 @@ S
 
 Какой герой самый простой в Mobile Legends?
 
-Сложность 10 из 100 у 11 героев. Среди простых лучше всех выигрывают в Эпике и Легенде Марсель, Белерик и Маша.
+Сложность 10 из 100 у 11 героев. Среди простых лучше всех выигрывают в Эпике и Легенде Марсель, Белерик и Флорин.
 
 Какая роль проще для новичка?
 

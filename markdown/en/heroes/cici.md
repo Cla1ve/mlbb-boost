@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.19% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.16% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -203,6 +203,7 @@ What MPL players bought in recent games.
 
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
     -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
@@ -211,6 +212,20 @@ What MPL players bought in recent games.
 
     **2.7**KDA
 
+-   **Keven**TLID
+
+    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
+
+    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **11.0**KDA
+
 -   **EMANN**BTR
 
     MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
@@ -218,6 +233,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
 
@@ -231,6 +247,7 @@ What MPL players bought in recent games.
 
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
@@ -239,6 +256,21 @@ What MPL players bought in recent games.
 
     **14.0**KDA
 
+-   **Rendyyy**EVOS
+
+    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
+
+    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
+    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
+    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
+
+    **12.0**KDA
+
 -   **Nino**AE
 
     MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
@@ -246,27 +278,13 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
     -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
     ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
 
     **0.6**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Philippines Season 18October 25, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **14.0**KDA
 
 
 ## How to play Cici
@@ -543,7 +561,7 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even t
 
 What is Cici’s win rate right now?
 
-48.19% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 4 December 2026.
+48.16% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Cici play?
 
@@ -551,7 +569,7 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.7%) and wins 48.2%.
 
 What is the best build for Cici?
 

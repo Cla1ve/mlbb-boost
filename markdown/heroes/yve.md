@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,21% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,20% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -61,16 +61,16 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
@@ -207,14 +207,30 @@ B
     -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
     -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
 
     ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
 
     **4,0**KDA
 
+-   **Killuaa**ONIC
+
+    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
+
+    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
+    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
+    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
+    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
+    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
+    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
+
+    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
+
+    **6,5**KDA
+
 -   **SuperFrince**ONIC PH
 
-    MPL Филиппины, сезон 1822 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
 
     -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
@@ -228,7 +244,7 @@ B
 
 -   **Minguin**Smart Omega
 
-    MPL Филиппины, сезон 1821 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
 
     -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
@@ -243,7 +259,7 @@ B
 
 -   **Minguin**Smart Omega
 
-    MPL Филиппины, сезон 1821 октября 2026
+    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
 
     -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
     -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
@@ -372,7 +388,7 @@ B
 
 ### Кто контрит Ив
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Ив
 
@@ -439,7 +455,7 @@ B
 
 Кто контрит Ив в MLBB?
 
-За последние 30 дней Ив чаще всего обыгрывают Лолита, Хилос, Бартс, Икс.Борг и Алиса.
+За последние 30 дней Ив чаще всего обыгрывают Лолита, Бартс, Хилос, Икс.Борг и Алиса.
 
 Как играть за Ив?
 
@@ -447,7 +463,7 @@ B
 
 Какой процент побед у Ив сейчас?
 
-51,21% в Мифической славе за последние 7 дней и 51,74% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+51,20% в Мифической славе за последние 7 дней и 51,71% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Ив?
 

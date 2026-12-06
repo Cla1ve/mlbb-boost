@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.00% win rate, tier A."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 47.96% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -64,8 +64,8 @@ Mythical Glory, 7 days
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -232,6 +232,7 @@ What MPL players bought in recent games.
 
     MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
 
+    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
     -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -256,6 +257,21 @@ What MPL players bought in recent games.
     ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
 
     **7.0**KDA
+
+-   **Hijumee**AE
+
+    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
+
+    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
+    -   ![Knife](/images/mlbb/items/1002.webp "Knife")
+    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
+    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
+    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
+    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Agility](/images/mlbb/talents/811.webp "Agility")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **5.0**KDA
 
 
 ## How to play Kimmy
@@ -359,7 +375,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### Who Kimmy counters
 
@@ -424,7 +440,7 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Hylos, Atlas, Uranus and Hanzo.
+Over the last 30 days the toughest opponents are Sun, Hylos, Atlas, Uranus and Hilda.
 
 How do you play Kimmy?
 
@@ -432,7 +448,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.00% at Mythical Glory over the last 7 days and 48.29% across all ranks over 30 days, as of 4 December 2026.
+47.96% at Mythical Glory over the last 7 days and 48.25% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Kimmy play?
 

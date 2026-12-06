@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.40% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.43% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-11.3%
+10.6%
 
 Mythical Glory, 7 days
 
--   [**#9**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#10**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -205,6 +205,7 @@ What MPL players bought in recent games.
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
     -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
@@ -219,6 +220,7 @@ What MPL players bought in recent games.
     -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
     -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
 
@@ -233,12 +235,28 @@ What MPL players bought in recent games.
     -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
     -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
     -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
     -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
     -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
 
     ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
 
     **3.0**KDA
+
+-   **Kairi**ONIC
+
+    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
+
+    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
+    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
+    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
+    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
+    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
+    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
+
+    **11.0**KDA
 
 
 ## How to play Aulus
@@ -448,7 +466,7 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 
 ### Who counters Aulus
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Best teammates for Aulus
 
@@ -513,7 +531,7 @@ On the road, Brody asked for my name. I thumped my chest and answered with a roa
 
 Who counters Aulus in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Minsitthar, Tigreal, Natalia and Lolita.
+Over the last 30 days the toughest opponents are Gloo, Minsitthar, Tigreal, Natalia and Sun.
 
 How do you play Aulus?
 
@@ -521,7 +539,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.40% at Mythical Glory over the last 7 days and 53.19% across all ranks over 30 days, as of 4 December 2026.
+53.43% at Mythical Glory over the last 7 days and 53.17% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Aulus play?
 
@@ -529,7 +547,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 17.4% of matches (banned in 11.3%) and wins 53.4%.
+Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 10.6%) and wins 53.4%.
 
 What is the best build for Aulus?
 

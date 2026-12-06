@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.53% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.57% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.5%
+50.6%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
 3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
 
@@ -347,7 +347,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.53% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 4 December 2026.
+50.57% at Mythical Glory over the last 7 days and 51.49% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -355,7 +355,7 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.8%) and wins 50.5%.
+Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.8%) and wins 50.6%.
 
 What is the best build for Silvanna?
 

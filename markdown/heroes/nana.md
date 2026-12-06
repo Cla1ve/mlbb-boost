@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,36% побед, тир D."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,40% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -62,15 +62,15 @@ D
 
 1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нану[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
@@ -314,7 +314,7 @@ D
 
 ### Кто контрит Нану
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### Кого контрит Нана
 
@@ -391,7 +391,7 @@ D
 
 Кто контрит Нану в MLBB?
 
-За последние 30 дней Нану чаще всего обыгрывают Одетта, Сабер, Лолита, Дариус и Фрейя.
+За последние 30 дней Нану чаще всего обыгрывают Одетта, Лолита, Сабер, Дариус и Фрейя.
 
 Как играть за Нану?
 
@@ -399,7 +399,7 @@ D
 
 Какой процент побед у Наны сейчас?
 
-45,36% в Мифической славе за последние 7 дней и 47,14% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+45,40% в Мифической славе за последние 7 дней и 47,14% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Наны?
 

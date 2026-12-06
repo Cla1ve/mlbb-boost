@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.87% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.91% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -359,7 +359,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.87% at Mythical Glory over the last 7 days and 52.39% across all ranks over 30 days, as of 4 December 2026.
+51.91% at Mythical Glory over the last 7 days and 52.38% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Gord play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,75% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,73% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,8%
+51,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,7%
+0,8%
 
 Мифическая слава, 7 дней
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -324,7 +324,7 @@ D
 
 ### Кого контрит Линг
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Линг выигрывает чаще
 
@@ -379,7 +379,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,75% в Мифической славе за последние 7 дней и 52,38% на всех рангах за 30 дней, данные на 4 декабря 2026 года.
+51,73% в Мифической славе за последние 7 дней и 52,36% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -387,7 +387,7 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 80-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,7%) и выигрывает 51,8%.
+Тир D, 80-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 0,8%) и выигрывает 51,7%.
 
 Какая сборка на Линга лучшая?
 

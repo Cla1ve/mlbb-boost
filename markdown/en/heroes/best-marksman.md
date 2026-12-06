@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB marksmen
 
-23 heroes · Updated 4 December
+23 heroes · Updated 5 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Obsidia, Kimmy and Bruno lead the marksmen right now. Obsidia wins 52.4% of Mythical Glory games over 7 days and is banned in 66.6% of them. The list has 23 heroes, 3 of them in tier S or A.
+Obsidia, Kimmy and Bruno lead the marksmen right now. Obsidia wins 52.4% of Mythical Glory games over 7 days and is banned in 66.7% of them. The list has 23 heroes, 3 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -31,11 +31,11 @@ Win rate
 
 Pick rate
 
-2.3%
+2.2%
 
 Ban rate
 
-66.6%
+66.7%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-54.9%
+55.0%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.8%
 
 [
 
@@ -205,9 +205,9 @@ S
 
 52.4%
 
-2.3%
+2.2%
 
-66.6%
+66.7%
 
 45.0%
 
@@ -231,11 +231,11 @@ A
 
 A
 
-54.9%
+55.0%
 
 1.1%
 
-0.7%
+0.8%
 
 39.1%
 
@@ -287,7 +287,7 @@ B
 
 C
 
-52.1%
+52.0%
 
 0.4%
 
@@ -333,7 +333,7 @@ C
 
 2.1%
 
-6.3%
+6.5%
 
 2.1%
 
@@ -343,7 +343,7 @@ C
 
 C
 
-50.0%
+50.1%
 
 1.4%
 
@@ -437,6 +437,20 @@ D
 
 18
 
+[![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+
+D
+
+51.2%
+
+0.4%
+
+0.1%
+
+0.5%
+
+19
+
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
 D
@@ -448,20 +462,6 @@ D
 0.1%
 
 0.1%
-
-19
-
-[![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
-
-D
-
-51.3%
-
-0.4%
-
-0.1%
-
-0.5%
 
 20
 
@@ -497,7 +497,7 @@ D
 
 D
 
-50.0%
+50.4%
 
 0.2%
 
@@ -534,11 +534,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 12 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/edith.webp)Edith53.9%](https://boostmlbb.ru/en/heroes/edith.html)
-2.  [![](/images/heroes/hanabi.webp)Hanabi53.9%](https://boostmlbb.ru/en/heroes/hanabi.html)
-3.  [![](/images/heroes/irithel.webp)Irithel52.5%](https://boostmlbb.ru/en/heroes/irithel.html)
+1.  [![](/images/heroes/edith.webp)Edith54.0%](https://boostmlbb.ru/en/heroes/edith.html)
+2.  [![](/images/heroes/hanabi.webp)Hanabi54.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
+3.  [![](/images/heroes/irithel.webp)Irithel52.6%](https://boostmlbb.ru/en/heroes/irithel.html)
 4.  [![](/images/heroes/bruno.webp)Bruno52.4%](https://boostmlbb.ru/en/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/natan.webp)Natan50.8%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Who beats marksmen
@@ -550,7 +550,7 @@ How many heroes of this list it beats, by official counters.
 3.  [![](/images/heroes/benedetta.webp)Benedetta4 of 23](https://boostmlbb.ru/en/heroes/benedetta.html)
 4.  [![](/images/heroes/yin.webp)Yin4 of 23](https://boostmlbb.ru/en/heroes/yin.html)
 5.  [![](/images/heroes/atlas.webp)Atlas3 of 23](https://boostmlbb.ru/en/heroes/atlas.html)
-6.  [![](/images/heroes/beatrix.webp)Beatrix3 of 23](https://boostmlbb.ru/en/heroes/beatrix.html)
+6.  [![](/images/heroes/baxia.webp)Baxia3 of 23](https://boostmlbb.ru/en/heroes/baxia.html)
 
 **How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
 
@@ -560,7 +560,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best marksman in MLBB right now?
 
-Obsidia: tier S, 52.4% win rate, banned in 66.6% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 4 December 2026.
+Obsidia: tier S, 52.4% win rate, banned in 66.7% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 5 December 2026.
 
 Which of the marksmen should a beginner pick?
 
@@ -568,11 +568,11 @@ Hanabi, Miya and Layla are the easiest to play: their difficulty on the in-game 
 
 Which marksmen get banned most?
 
-Obsidia (66.6%), Lesley (6.3%) and Hanabi (1.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Obsidia (66.7%), Lesley (6.5%) and Hanabi (1.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many marksmen are there in Mobile Legends?
 
-23 of 133 heroes as of 4 December 2026. The list has every hero with the Marksman role.
+23 of 133 heroes as of 5 December 2026. The list has every hero with the Marksman role.
 
 Which items do marksmen build most often?
 

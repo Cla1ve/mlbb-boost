@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.11% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -193,6 +193,40 @@ Marksman
 
 Inspire
 
+### Pro Wanwan builds
+
+What MPL players bought in recent games.
+
+-   **KennzySkie**GEEK
+
+    MPL Indonesia Season 18October 17, 2026
+
+    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
+
+    **5.3**KDA
+
+-   **KennzySkie**GEEK
+
+    MPL Indonesia Season 18October 11, 2026
+
+    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
+    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
+    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
+    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
+    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
+    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
+
+    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
+
+    **15.0**KDA
+
+
 ## How to play Wanwan
 
 ### Wanwan combos
@@ -307,7 +341,7 @@ Slightly increased the hero's early-game laning capability.
 
 ### Who counters Wanwan
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Who Wanwan counters
 
@@ -350,7 +384,7 @@ At the beginning of her journey, Wanwan heard a piece of astonishing news - The 
 
 Who counters Wanwan in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Gloo and Guinevere.
+Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Gloo and Hanabi.
 
 How do you play Wanwan?
 
@@ -358,7 +392,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-47.11% at Mythical Glory over the last 7 days and 47.38% across all ranks over 30 days, as of 4 December 2026.
+47.13% at Mythical Glory over the last 7 days and 47.38% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Wanwan play?
 

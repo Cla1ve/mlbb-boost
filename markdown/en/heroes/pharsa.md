@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.86% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.9%
+46.8%
 
 Pick rate
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Pharsa[All counters](https://boostmlbb.ru/#draft)
 
@@ -200,7 +200,7 @@ What MPL players bought in recent games.
 
 -   **Hadji**Team Falcons
 
-    MPL Philippines Season 18October 25, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
@@ -215,7 +215,7 @@ What MPL players bought in recent games.
 
 -   **Sanji**Team Liquid PH
 
-    MPL Philippines Season 18October 24, 2026
+    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
 
     -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
     -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
@@ -391,7 +391,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.86% at Mythical Glory over the last 7 days and 47.09% across all ranks over 30 days, as of 4 December 2026.
+46.84% at Mythical Glory over the last 7 days and 47.07% across all ranks over 30 days, as of 5 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -399,7 +399,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
+Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.8%.
 
 What is the best build for Pharsa?
 
