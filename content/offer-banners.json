@@ -1,6 +1,6 @@
 {
   "note": "Offers on the site (scripts/offer-banners.mjs). heroes: the splash art from images/skins/art/<hero>/ for the price offer on that hero (most colourful non-collab skin, no logos), the face focus fx/fy (0..1, default .5/.25) and the hero name in the prepositional case. pool: arts for pages without a hero. world: the world title offer before the season, shown until hide (Moscow date) by js/offers.js.",
-  "world": {"start": "2026-12-17", "hide": "2026-12-24", "price": 18000, "clients": ["vexana", "phoveus", "cici"]},
+  "world": {"start": "2026-12-16", "hide": "2026-12-24", "price": 18000, "clients": ["vexana", "phoveus", "cici"]},
   "pool": [
     {"hero": "benedetta", "art": "phantom-mirage", "fx": 0.47, "fy": 0.2},
     {"hero": "hirara", "art": "fallen-scarlet", "fx": 0.44, "fy": 0.16},

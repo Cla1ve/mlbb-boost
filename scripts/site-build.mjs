@@ -14,7 +14,7 @@ import { heroGuides, rateHeroes } from './hero-pages.mjs';
 import { itemGuides, itemIndex } from './item-pages.mjs';
 import { skinGuides } from './skin-pages.mjs';
 import { patchModel } from './patch-model.mjs';
-import { patchGuides } from './patch-pages.mjs';
+import { patchGuides, ruVersionLabels } from './patch-pages.mjs';
 import { m8Guides } from './m8-section.mjs';
 import { offerKit } from './offer-banners.mjs';
 
@@ -24,7 +24,8 @@ const read = file => readFile(path.join(root, file), 'utf8');
 async function save(file, text) {
   const filename = path.join(root, file);
   await mkdir(path.dirname(filename), { recursive: true });
-  const normalized = text.replace(/\r\n/g, '\n');
+  const lf = text.replace(/\r\n/g, '\n');
+  const normalized = !file.startsWith('en/') && /\.(?:html|xml)$/.test(file) ? ruVersionLabels(lf) : lf;
   const next = file.endsWith('.html') ? normalized.replace(/[\t ]+$/gm, '') : normalized;
   let old = '';
   try { old = await readFile(filename, 'utf8'); } catch {}

@@ -12,6 +12,15 @@ const MONTHS_SHORT_RU = ['янв', 'фев', 'мар', 'апр', 'мая', 'ию
 const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MONTHS_SHORT_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const PRICE = '/order.html?type=standard';
+
+// Russian pages: the English date label of a version ("2.2.23 (Dec 2)") reads "2.2.23 (2 декабря)",
+// and disappears where the same date already follows ("2.2.23 от 2 декабря 2026"). Addresses keep the English slug.
+export function ruVersionLabels(text) {
+  return text
+    .replace(/(\b\d+\.\d+\.\d+[a-z]?) \((Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\)/g,
+      (_, version, month, day) => `${version} (${Number(day)} ${MONTHS_RU[MONTHS_SHORT_EN.indexOf(month)]})`)
+    .replace(/(\b\d+\.\d+\.\d+[a-z]?) \((\d{1,2} [а-я]+)\)( от \2)/g, '$1$3');
+}
 const ROLE_RU = { Tank: 'Танк', Fighter: 'Боец', Assassin: 'Убийца', Mage: 'Маг', Marksman: 'Стрелок', Support: 'Поддержка' };
 const ROLE_ICON = { Tank: 'tank', Fighter: 'fighter', Assassin: 'assassin', Mage: 'mage', Marksman: 'marksman', Support: 'support' };
 
