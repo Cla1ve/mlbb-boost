@@ -45,10 +45,6 @@ Released
 
 [![](/images/skins/cards/uranus/mech-protector.webp)Mech ProtectorUranus · 2019](https://boostmlbb.ru/en/skins/uranus/mech-protector.html)
 
-**How much is a rank boost on Lolita?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Starwatcher skin for Lolita?

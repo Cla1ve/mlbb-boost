@@ -51,10 +51,6 @@ S.T.U.N. Chou
 
 [![](/images/skins/cards/selena/s-t-u-n-selena.webp)Селена S.T.U.N.Селена · 2021](https://boostmlbb.ru/skins/selena/s-t-u-n-selena.html)[![](/images/skins/cards/brody/s-t-u-n-brody.webp)Броуди S.T.U.N.Броуди · 2021](https://boostmlbb.ru/skins/brody/s-t-u-n-brody.html)
 
-**Сколько стоит буст на герое Чу?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Чу S.T.U.N.» на Чу?

@@ -29,10 +29,6 @@ MSCОграниченный
 
 [![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Эгида чести](https://boostmlbb.ru/skins/baxia/aegis-of-honor.html)
 
-**Сколько стоит буст на герое Баксий?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Эгида чести» на Баксия?

@@ -429,10 +429,6 @@ After muttering to himself for a while, Sun settled back on the same rock. This 
 
 Sometimes, Sun would still get lost in thought, not realizing whether a few moments had slipped by, or ten millennia.
 
-**How much is a boost on Sun?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Sun in MLBB?

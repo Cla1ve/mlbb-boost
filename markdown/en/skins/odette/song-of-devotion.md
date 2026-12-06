@@ -47,10 +47,6 @@ Released
 
 [![](/images/skins/cards/lancelot/blade-of-devotion.webp)Blade of DevotionLancelot · 2026](https://boostmlbb.ru/en/skins/lancelot/blade-of-devotion.html)
 
-**How much is a rank boost on Odette?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Song of Devotion skin for Odette?

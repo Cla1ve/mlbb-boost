@@ -510,10 +510,6 @@ Alpha did not give up hope on his revenge. Yet he believed that the secrets to t
 
 When the raging storm finally cleared, Alpha was staggering with Beta in his arms, calculation results flickering wildly throughout his core: the soul, is power. I must find my soul!
 
-**How much is a boost on Alpha?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Alpha in MLBB?

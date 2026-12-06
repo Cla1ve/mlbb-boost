@@ -422,10 +422,6 @@ With her outstanding performance in the garrison, Fanny finally obtained the qua
 
 Travelers on the Land of Dawn, if you see a person flying by in the mountains and forests like a free bird, you must have seen Fanny's graceful and swift figure.
 
-**How much is a boost on Fanny?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Fanny in MLBB?

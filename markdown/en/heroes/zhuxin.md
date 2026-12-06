@@ -484,10 +484,6 @@ Although Zhuxin has yet to find her own wish, she understood now that it must be
 
 Her existence was undoubtedly worthy of such a wish.
 
-**How much is a boost on Zhuxin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Zhuxin in MLBB?

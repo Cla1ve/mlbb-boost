@@ -432,10 +432,6 @@ As Kimmy evacuated the prisoners, an older officer, slowed due to his injuries, 
 
 New missions awaited on the horizon. Kimmy looked to the sky, knowing that her wings now carried her father's expectations. She was bound for even greater heights.
 
-**How much is a boost on Kimmy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Kimmy in MLBB?

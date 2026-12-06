@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/grock/v-e-n-o-m-monitor-lizard.webp)V.E.N.O.M. Monitor LizardGrock · 2019](https://boostmlbb.ru/en/skins/grock/v-e-n-o-m-monitor-lizard.html)[![](/images/skins/cards/hanabi/v-e-n-o-m-nephila.webp)V.E.N.O.M. NephilaHanabi · 2019](https://boostmlbb.ru/en/skins/hanabi/v-e-n-o-m-nephila.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)V.E.N.O.M. Emperor ScorpionGusion · 2019](https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)V.E.N.O.M. VespidAngela · 2019](https://boostmlbb.ru/en/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/harley/v-e-n-o-m-octopus.webp)V.E.N.O.M. OctopusHarley · 2019](https://boostmlbb.ru/en/skins/harley/v-e-n-o-m-octopus.html)
 
-**How much is a rank boost on Dyrroth?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the V.E.N.O.M. Cobra skin for Dyrroth?

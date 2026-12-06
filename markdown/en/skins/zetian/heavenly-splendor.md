@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/zetian/elysian-luminance.webp)Elysian Luminance2026](https://boostmlbb.ru/en/skins/zetian/elysian-luminance.html)[![](/images/skins/cards/zetian/heavenly-splendor.webp)Heavenly SplendorCommon · 2025](https://boostmlbb.ru/en/skins/zetian/heavenly-splendor.html)
 
-**How much is a rank boost on Zetian?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Heavenly Splendor skin for Zetian?

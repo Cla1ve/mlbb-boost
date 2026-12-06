@@ -402,10 +402,6 @@ His pride would not allow him to forget that promise—
 
 I will become the new sun of the Abyss, and my blood will ensure that the lava burns eternal!
 
-**How much is a boost on Thamuz?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Thamuz in MLBB?

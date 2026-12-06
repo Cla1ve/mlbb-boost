@@ -245,10 +245,6 @@ The patch notes say this change is already live on all servers.
 
     ](https://boostmlbb.ru/en/patches/test/2-2-32.html)
 
-**Did the patch shake up the meta?**A booster can climb for you while you get used to the changes. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=standard)
-
 ## Frequently asked questions
 
 When do test server changes reach the game?

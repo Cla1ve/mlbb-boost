@@ -49,10 +49,6 @@ Dragon Armor
 
 [![](/images/skins/cards/kimmy/frost-wing.webp)Морозное крылоКимми · 2025](https://boostmlbb.ru/skins/kimmy/frost-wing.html)[![](/images/skins/cards/ling/night-shade.webp)Ночная теньЛинг · 2024](https://boostmlbb.ru/skins/ling/night-shade.html)[![](/images/skins/cards/lancelot/empyrean-flame.webp)Небесное пламяЛанселот · 2021](https://boostmlbb.ru/skins/lancelot/empyrean-flame.html)[![](/images/skins/cards/valir/draconic-flame.webp)Драконье пламяВалир · 2019](https://boostmlbb.ru/skins/valir/draconic-flame.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Ротанговый драконЭстес · 2017](https://boostmlbb.ru/skins/estes/rattan-dragon.html)
 
-**Сколько стоит буст на герое Маша?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Драконья броня» на Машу?

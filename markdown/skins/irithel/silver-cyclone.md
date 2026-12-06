@@ -41,10 +41,6 @@ Silver Cyclone
 
 [![](/images/skins/cards/irithel/checkered-knight.webp)Клетчатый рыцарьИсключительный · 2025](https://boostmlbb.ru/skins/irithel/checkered-knight.html)[![](/images/skins/cards/irithel/monster-sp-rider.webp)Гонщица на Monster SPГрандиозный · 2023](https://boostmlbb.ru/skins/irithel/monster-sp-rider.html)[![](/images/skins/cards/irithel/astral-wanderer.webp)Астральный странникИзысканный · 2019](https://boostmlbb.ru/skins/irithel/astral-wanderer.html)[![](/images/skins/cards/irithel/sagittarius.webp)СтрелецДелюкс · 2018](https://boostmlbb.ru/skins/irithel/sagittarius.html)[![](/images/skins/cards/irithel/nightarrow.webp)Ночная стрелаИсключительный · 2018](https://boostmlbb.ru/skins/irithel/nightarrow.html)[![](/images/skins/cards/irithel/hellfire.webp)Адское пламяДелюкс · 2017](https://boostmlbb.ru/skins/irithel/hellfire.html)[![](/images/skins/cards/irithel/silver-cyclone.webp)Серебряный циклонОбычный · 2017](https://boostmlbb.ru/skins/irithel/silver-cyclone.html)
 
-**Сколько стоит буст на герое Иритель?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Серебряный циклон» на Иритель?

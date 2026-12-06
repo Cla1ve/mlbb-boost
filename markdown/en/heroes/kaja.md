@@ -445,10 +445,6 @@ But what did that matter?
 
 Then, like a bolt of lightning tearing across the sky, Kaja began his new journey without hesitation.
 
-**How much is a boost on Kaja?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Kaja in MLBB?

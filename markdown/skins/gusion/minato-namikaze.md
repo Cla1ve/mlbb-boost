@@ -33,10 +33,6 @@ Naruto ShippudenОграниченный
 
 [![](/images/skins/cards/julian/itachi-uchiha.webp)Итачи УчихаДжулиан](https://boostmlbb.ru/skins/julian/itachi-uchiha.html)
 
-**Сколько стоит буст на герое Госсен?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Минато Намикадзе» на Госсена?

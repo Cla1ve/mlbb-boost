@@ -376,10 +376,6 @@ Johnson, at this time, had just arrived on a strange new world. To him, this jus
 
 The roar of his engine echoed throughout Eruditio.
 
-**How much is a boost on Johnson?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Johnson in MLBB?

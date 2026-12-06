@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/hirara/gilded-embers.webp)Gilded EmbersCommon · 2026](https://boostmlbb.ru/en/skins/hirara/gilded-embers.html)
 
-**How much is a rank boost on Hirara?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Hirara have?

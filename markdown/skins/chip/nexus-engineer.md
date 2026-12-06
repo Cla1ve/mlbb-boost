@@ -41,10 +41,6 @@ Nexus Engineer
 
 [![](/images/skins/cards/chip/nexus-engineer.webp)Инженер нексусаОбычный · 2024](https://boostmlbb.ru/skins/chip/nexus-engineer.html)[![](/images/skins/cards/chip/badlands-hiatus.webp)Привал в пустошахОбычный · 2024](https://boostmlbb.ru/skins/chip/badlands-hiatus.html)
 
-**Сколько стоит буст на герое Чип?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Инженер нексуса» на Чипа?

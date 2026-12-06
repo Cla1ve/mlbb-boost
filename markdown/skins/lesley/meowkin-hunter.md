@@ -48,10 +48,6 @@ Meowkin Hunter
 
 [![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДжулиан · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/silvanna/meowkin-warden.webp)Стражница МяукиновСильвана · 2025](https://boostmlbb.ru/skins/silvanna/meowkin-warden.html)
 
-**Сколько стоит буст на герое Лесли?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Охотница из Мяукинов» на Лесли?

@@ -417,10 +417,6 @@ The young Xavier back then had no other choice, but now? "Should I arrest them, 
 
 Xavier said to himself, "This time, the choice is mine."
 
-**How much is a boost on Xavier?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Xavier in MLBB?

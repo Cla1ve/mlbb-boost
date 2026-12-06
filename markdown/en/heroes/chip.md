@@ -418,10 +418,6 @@ Although it will only reply that it's off duty.
 
 \- Your good friend, Chip
 
-**How much is a boost on Chip?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Chip in MLBB?

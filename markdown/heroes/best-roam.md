@@ -706,10 +706,6 @@ D
 5.  [![](/images/heroes/silvanna.webp)Сильвана5 из 34](https://boostmlbb.ru/heroes/silvanna.html)
 6.  [![](/images/heroes/yin.webp)Инь5 из 34](https://boostmlbb.ru/heroes/yin.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший роумер в MLBB сейчас?

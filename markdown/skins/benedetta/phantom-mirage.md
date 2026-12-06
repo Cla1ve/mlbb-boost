@@ -48,10 +48,6 @@ Phantom Mirage
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Призрачное весельеЛилия · 2026](https://boostmlbb.ru/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/natan/sanguine-steward.webp)Кровавый распоря­дительНатан · 2026](https://boostmlbb.ru/skins/natan/sanguine-steward.html)[![](/images/skins/cards/eudora/midnight-s-allure.webp)Чары полуночиЭйдора · 2026](https://boostmlbb.ru/skins/eudora/midnight-s-allure.html)[![](/images/skins/cards/lesley/duchess-of-tides.webp)Герцогиня приливовЛесли · 2025](https://boostmlbb.ru/skins/lesley/duchess-of-tides.html)
 
-**Сколько стоит буст на герое Бенедетта?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Призрачный мираж» на Бенедетту?

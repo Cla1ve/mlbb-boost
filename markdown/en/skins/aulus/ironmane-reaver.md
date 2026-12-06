@@ -38,10 +38,6 @@ Released
 
 [![](/images/skins/cards/aulus/ironmane-reaver.webp)Ironmane ReaverCommon · 2024](https://boostmlbb.ru/en/skins/aulus/ironmane-reaver.html)[![](/images/skins/cards/aulus/war-lion.webp)War LionExceptional · 2023](https://boostmlbb.ru/en/skins/aulus/war-lion.html)[![](/images/skins/cards/aulus/barren-pioneer.webp)Barren PioneerCommon · 2022](https://boostmlbb.ru/en/skins/aulus/barren-pioneer.html)[![](/images/skins/cards/aulus/berserker.webp)BerserkerCommon · 2021](https://boostmlbb.ru/en/skins/aulus/berserker.html)
 
-**How much is a rank boost on Aulus?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Ironmane Reaver skin for Aulus?

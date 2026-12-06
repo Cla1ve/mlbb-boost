@@ -846,10 +846,6 @@ D
 5.  [![](/images/heroes/x-borg.webp)Икс.Борг7 из 44](https://boostmlbb.ru/heroes/x-borg.html)
 6.  [![](/images/heroes/odette.webp)Одетта6 из 44](https://boostmlbb.ru/heroes/odette.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший боец в MLBB сейчас?

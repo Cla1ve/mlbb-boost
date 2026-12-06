@@ -383,10 +383,6 @@ She no longer feared losing love... Instead, she would use her life to protect t
 
 "I! AM! JOY!"
 
-**How much is a boost on Joy?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Joy in MLBB?

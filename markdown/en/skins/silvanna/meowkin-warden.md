@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerJulian · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/lesley/meowkin-hunter.webp)Meowkin HunterLesley · 2025](https://boostmlbb.ru/en/skins/lesley/meowkin-hunter.html)
 
-**How much is a rank boost on Silvanna?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Meowkin Warden skin for Silvanna?

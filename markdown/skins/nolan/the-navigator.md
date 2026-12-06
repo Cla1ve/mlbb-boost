@@ -51,10 +51,6 @@ The Navigator
 
 [![](/images/skins/cards/wanwan/flying-swallow.webp)Летящая ласточкаВанван · 2024](https://boostmlbb.ru/skins/wanwan/flying-swallow.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Странник измеренийГоссен · 2023](https://boostmlbb.ru/skins/gusion/dimension-walker.html)[![](/images/skins/cards/hayabusa/shura.webp)ШураХаябуса · 2021](https://boostmlbb.ru/skins/hayabusa/shura.html)[![](/images/skins/cards/x-borg/tesla-maniac.webp)Маньяк ТеслыИкс.Борг · 2020](https://boostmlbb.ru/skins/x-borg/tesla-maniac.html)
 
-**Сколько стоит буст на герое Нолан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Навигатор» на Нолана?

@@ -364,10 +364,6 @@ With that, Karina left the Shadow Swamp to roam the Land of Despair. She was reb
 
 All the while, she held on to that belief: that, one day, she would finally be able to take Selena home again.
 
-**How much is a boost on Karina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Karina in MLBB?

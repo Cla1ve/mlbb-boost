@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/karina/keyforged-champion.webp)Keyforged ChampionKarina · 2025](https://boostmlbb.ru/en/skins/karina/keyforged-champion.html)
 
-**How much is a rank boost on X.Borg?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Pecados Rioter skin for X.Borg?

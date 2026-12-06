@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/pharsa/neobeast-pharsa.webp)Neobeast PharsaPharsa · 2025](https://boostmlbb.ru/en/skins/pharsa/neobeast-pharsa.html)[![](/images/skins/cards/brody/neobeast-brody.webp)Neobeast BrodyBrody · 2025](https://boostmlbb.ru/en/skins/brody/neobeast-brody.html)
 
-**How much is a rank boost on Ling?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Neobeast Ling skin for Ling?

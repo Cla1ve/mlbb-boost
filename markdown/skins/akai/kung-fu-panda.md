@@ -51,10 +51,6 @@ Kung Fu Panda
 
 [![](/images/skins/cards/thamuz/general-kai.webp)Генерал КайТамуз · 2023](https://boostmlbb.ru/skins/thamuz/general-kai.html)[![](/images/skins/cards/ling/lord-shen.webp)Лорд ШэньЛинг · 2022](https://boostmlbb.ru/skins/ling/lord-shen.html)
 
-**Сколько стоит буст на герое Акай?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Кунг-фу Панда» на Акая?

@@ -405,10 +405,6 @@ Luo Yi stares madly at the black dragon flying in the sky. She knows that her lo
 
 \[The world will only remember the name of whoever is strong, and won’t query his original intention\] He will conquer every land of Cadia Riverlands and wait for the ultimate duel with the Great Dragon.
 
-**How much is a boost on Yu Zhong?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Yu Zhong in MLBB?

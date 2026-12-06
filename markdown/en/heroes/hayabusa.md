@@ -468,10 +468,6 @@ Just then, lit up by a blinding flash of lightning, Hayabusa caught sight of Han
 
 "I must become the Akakage!"
 
-**How much is a boost on Hayabusa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Hayabusa in MLBB?

@@ -349,10 +349,6 @@ The situation didn't allow Aamon to hesitate any longer, so he made the decision
 
 The young Duke Paxley let out a sigh and decided to do it himself—to find the root of the dark-mark curse and save his brother, while putting an end to the fetters of tragedies that had confined their family for centuries.
 
-**How much is a boost on Aamon?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Aamon in MLBB?

@@ -552,10 +552,6 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/atlas.webp)Atlas3 of 23](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/baxia.webp)Baxia3 of 23](https://boostmlbb.ru/en/heroes/baxia.html)
 
-**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
-
 ## Frequently asked questions
 
 Who is the best marksman in MLBB right now?

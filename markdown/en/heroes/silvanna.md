@@ -331,10 +331,6 @@ But that wasn't necessary, Silvanna's determination impressed the God of Light a
 
 With power, courage, and royalty in her blood, she took over as the Princess of the Moniyan Empire and perhaps… also as its protector.
 
-**How much is a boost on Silvanna?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Silvanna in MLBB?

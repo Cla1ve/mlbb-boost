@@ -41,10 +41,6 @@ Ardent Roar
 
 [![](/images/skins/cards/lukas/naruto-uzumaki.webp)Наруто УзумакиГрандиозный · 2025](https://boostmlbb.ru/skins/lukas/naruto-uzumaki.html)[![](/images/skins/cards/lukas/ardent-roar.webp)Пылкий рёвОбычный · 2024](https://boostmlbb.ru/skins/lukas/ardent-roar.html)
 
-**Сколько стоит буст на герое Лукас?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Пылкий рёв» на Лукаса?

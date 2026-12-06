@@ -523,10 +523,6 @@ Later, the border squad arrived to check on Aulus. He sat down against a charred
 
 On the road, Brody asked for my name. I thumped my chest and answered with a roar: Aulus! No, I wasn't trying to be him. That was the name I had given myself that night, when the roaring flame saved a scared cub. Aulus was a hero's name.
 
-**How much is a boost on Aulus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Aulus in MLBB?

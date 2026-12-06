@@ -50,10 +50,6 @@ Released
 
 [![](/images/skins/cards/floryn/herald-of-autumn.webp)Herald of AutumnFloryn · 2026](https://boostmlbb.ru/en/skins/floryn/herald-of-autumn.html)
 
-**How much is a rank boost on Miya?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Arrow of Springs skin for Miya?

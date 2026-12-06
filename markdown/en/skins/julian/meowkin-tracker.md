@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/lesley/meowkin-hunter.webp)Meowkin HunterLesley · 2025](https://boostmlbb.ru/en/skins/lesley/meowkin-hunter.html)[![](/images/skins/cards/silvanna/meowkin-warden.webp)Meowkin WardenSilvanna · 2025](https://boostmlbb.ru/en/skins/silvanna/meowkin-warden.html)
 
-**How much is a rank boost on Julian?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Meowkin Tracker skin for Julian?

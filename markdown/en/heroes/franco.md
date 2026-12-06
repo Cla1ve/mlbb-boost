@@ -359,10 +359,6 @@ Out of respect for Franco's glorious achievements, the people of the Northern Va
 
 The battle between them is only just beginning.
 
-**How much is a boost on Franco?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Franco in MLBB?

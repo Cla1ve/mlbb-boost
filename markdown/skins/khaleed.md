@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/khaleed/desert-salamander.webp)Пустынная саламандраОбычный · 2025](https://boostmlbb.ru/skins/khaleed/desert-salamander.html)[![](/images/skins/cards/khaleed/wave-strider.webp)Покоритель волнДелюкс · 2024](https://boostmlbb.ru/skins/khaleed/wave-strider.html)[![](/images/skins/cards/khaleed/crescent-scimitar.webp)Скимитар полумесяцаОбычный · 2021](https://boostmlbb.ru/skins/khaleed/crescent-scimitar.html)[![](/images/skins/cards/khaleed/prince-of-sand.webp)Принц песковОбычный · 2020](https://boostmlbb.ru/skins/khaleed/prince-of-sand.html)
 
-**Сколько стоит буст на герое Халид?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Халида?

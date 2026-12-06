@@ -51,10 +51,6 @@ Diavel V4 Rider
 
 [![](/images/skins/cards/benedetta/panigale-v4s-rider.webp)Гонщица на Panigale V4SБенедетта · 2023](https://boostmlbb.ru/skins/benedetta/panigale-v4s-rider.html)[![](/images/skins/cards/irithel/monster-sp-rider.webp)Гонщица на Monster SPИритель · 2023](https://boostmlbb.ru/skins/irithel/monster-sp-rider.html)
 
-**Сколько стоит буст на герое Леоморд?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Гонщик на Diavel V4» на Леоморда?

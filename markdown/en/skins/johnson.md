@@ -33,10 +33,6 @@ AllSupremeGrandExquisiteDeluxeExceptionalCommon
 
 [![](/images/skins/cards/johnson/sovereign-of-realms.webp)Sovereign of RealmsSupreme · 2025](https://boostmlbb.ru/en/skins/johnson/sovereign-of-realms.html)[![](/images/skins/cards/johnson/optimus-prime.webp)Optimus PrimeGrand · 2023](https://boostmlbb.ru/en/skins/johnson/optimus-prime.html)[![](/images/skins/cards/johnson/starblazer.webp)StarblazerExceptional · 2023](https://boostmlbb.ru/en/skins/johnson/starblazer.html)[![](/images/skins/cards/johnson/death-ride.webp)Death RideExceptional · 2021](https://boostmlbb.ru/en/skins/johnson/death-ride.html)[![](/images/skins/cards/johnson/wreck-king.webp)Wreck KingExquisite · 2019](https://boostmlbb.ru/en/skins/johnson/wreck-king.html)[![](/images/skins/cards/johnson/jeepney-racer.webp)Jeepney RacerCommon · 2018](https://boostmlbb.ru/en/skins/johnson/jeepney-racer.html)[![](/images/skins/cards/johnson/s-a-b-e-r-automata.webp)S.A.B.E.R. AutomataDeluxe · 2018](https://boostmlbb.ru/en/skins/johnson/s-a-b-e-r-automata.html)[![](/images/skins/cards/johnson/fire-chief.webp)Fire ChiefCommon · 2017](https://boostmlbb.ru/en/skins/johnson/fire-chief.html)
 
-**How much is a rank boost on Johnson?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Johnson have?

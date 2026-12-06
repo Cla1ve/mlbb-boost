@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/cecilion/hisoka.webp)HisokaCecilion · 2025](https://boostmlbb.ru/en/skins/cecilion/hisoka.html)[![](/images/skins/cards/dyrroth/gon.webp)GonDyrroth · 2025](https://boostmlbb.ru/en/skins/dyrroth/gon.html)[![](/images/skins/cards/harith/killua.webp)KilluaHarith · 2025](https://boostmlbb.ru/en/skins/harith/killua.html)
 
-**How much is a rank boost on Julian?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Kurapika skin for Julian?

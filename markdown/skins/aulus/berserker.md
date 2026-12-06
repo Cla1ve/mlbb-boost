@@ -41,10 +41,6 @@ Berserker
 
 [![](/images/skins/cards/aulus/ironmane-reaver.webp)Разоритель Железная ГриваОбычный · 2024](https://boostmlbb.ru/skins/aulus/ironmane-reaver.html)[![](/images/skins/cards/aulus/war-lion.webp)Боевой левИсключительный · 2023](https://boostmlbb.ru/skins/aulus/war-lion.html)[![](/images/skins/cards/aulus/barren-pioneer.webp)Первоп­роходец пустошейОбычный · 2022](https://boostmlbb.ru/skins/aulus/barren-pioneer.html)[![](/images/skins/cards/aulus/berserker.webp)БерсеркОбычный · 2021](https://boostmlbb.ru/skins/aulus/berserker.html)
 
-**Сколько стоит буст на герое Аулус?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Берсерк» на Аулуса?

@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)P.ACE CiciCici · 2025](https://boostmlbb.ru/en/skins/cici/p-ace-cici.html)[![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)P.ACE ZhuxinZhuxin · 2025](https://boostmlbb.ru/en/skins/zhuxin/p-ace-zhuxin.html)
 
-**How much is a rank boost on Fanny?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the P.ACE Fanny skin for Fanny?

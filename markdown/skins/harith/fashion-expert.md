@@ -44,10 +44,6 @@ Fashion Expert
 
 [![](/images/skins/cards/zilong/storm-rider.webp)Всадник буриЗилонг · 2022](https://boostmlbb.ru/skins/zilong/storm-rider.html)
 
-**Сколько стоит буст на герое Харит?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Знаток моды» на Харита?

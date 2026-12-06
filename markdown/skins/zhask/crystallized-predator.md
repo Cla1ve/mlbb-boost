@@ -41,10 +41,6 @@ Crystallized Predator
 
 [![](/images/skins/cards/zhask/death-s-shadow.webp)Тень смертиИсключительный · 2024](https://boostmlbb.ru/skins/zhask/death-s-shadow.html)[![](/images/skins/cards/zhask/extraterrestrial.webp)ПришелецИсключительный · 2020](https://boostmlbb.ru/skins/zhask/extraterrestrial.html)[![](/images/skins/cards/zhask/cancer.webp)РакДелюкс · 2019](https://boostmlbb.ru/skins/zhask/cancer.html)[![](/images/skins/cards/zhask/bone-flamen.webp)Костяной жрецИзысканный · 2018](https://boostmlbb.ru/skins/zhask/bone-flamen.html)[![](/images/skins/cards/zhask/crystallized-predator.webp)Крис­тальный хищникОбычный · 2017](https://boostmlbb.ru/skins/zhask/crystallized-predator.html)
 
-**Сколько стоит буст на герое Заск?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Кристальный хищник» на Заска?

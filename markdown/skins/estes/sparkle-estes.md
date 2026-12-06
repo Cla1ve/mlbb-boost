@@ -48,10 +48,6 @@ SPARKLE Estes
 
 [![](/images/skins/cards/fredrinn/sparkle-fredrinn.webp)Фредрин SPARKLEФредрин · 2024](https://boostmlbb.ru/skins/fredrinn/sparkle-fredrinn.html)[![](/images/skins/cards/melissa/sparkle-melissa.webp)Мелисса SPARKLEМелисса · 2024](https://boostmlbb.ru/skins/melissa/sparkle-melissa.html)
 
-**Сколько стоит буст на герое Эстес?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Эстес SPARKLE» на Эстеса?

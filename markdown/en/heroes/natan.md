@@ -411,10 +411,6 @@ The end of the world loomed before him, and at his back shone the hope of all ot
 
 The future had to change. Even if it meant a lifetime spent searching the sprawling expanses of time and space, Natan would never give up hope, for such hope didn't belong to him alone. It was the hope of everyone in Moniyan. Just as long as he kept going, and never gave up, there was still a chance for the Land of Dawn's survival.
 
-**How much is a boost on Natan?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Natan in MLBB?

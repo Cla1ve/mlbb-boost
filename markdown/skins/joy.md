@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/joy/exostar-scout.webp)Разведчица ЭкзостарИсключительный · 2025](https://boostmlbb.ru/skins/joy/exostar-scout.html)[![](/images/skins/cards/joy/royal-protector.webp)Коро­левская защитницаОбычный · 2023](https://boostmlbb.ru/skins/joy/royal-protector.html)[![](/images/skins/cards/joy/feline-ranger.webp)Кошачий рейнджерОбычный · 2022](https://boostmlbb.ru/skins/joy/feline-ranger.html)
 
-**Сколько стоит буст на герое Джой?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Джой?

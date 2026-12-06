@@ -51,10 +51,6 @@ Heartstring
 
 [![](/images/skins/cards/floryn/fluffy-dream.webp)Пушистая мечтаФлорин · 2022](https://boostmlbb.ru/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/change/moon-artist.webp)Лунная художницаЧан'Э · 2022](https://boostmlbb.ru/skins/change/moon-artist.html)[![](/images/skins/cards/claude/bad-bro.webp)Плохой броКлауд · 2020](https://boostmlbb.ru/skins/claude/bad-bro.html)
 
-**Сколько стоит буст на герое Ангела?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Струны сердца» на Ангелу?

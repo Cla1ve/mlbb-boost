@@ -51,10 +51,6 @@ Monster SP Rider
 
 [![](/images/skins/cards/benedetta/panigale-v4s-rider.webp)Гонщица на Panigale V4SБенедетта · 2023](https://boostmlbb.ru/skins/benedetta/panigale-v4s-rider.html)[![](/images/skins/cards/leomord/diavel-v4-rider.webp)Гонщик на Diavel V4Леоморд · 2023](https://boostmlbb.ru/skins/leomord/diavel-v4-rider.html)
 
-**Сколько стоит буст на герое Иритель?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Гонщица на Monster SP» на Иритель?

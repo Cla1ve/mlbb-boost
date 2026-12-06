@@ -41,10 +41,6 @@ King of War
 
 [![](/images/skins/cards/minsitthar/symbol-of-valor.webp)Символ доблестиОбычный · 2024](https://boostmlbb.ru/skins/minsitthar/symbol-of-valor.html)[![](/images/skins/cards/minsitthar/sol-invictus.webp)Непобе­димое солнцеИзысканный · 2024](https://boostmlbb.ru/skins/minsitthar/sol-invictus.html)[![](/images/skins/cards/minsitthar/war-lion.webp)Боевой левИсключительный · 2023](https://boostmlbb.ru/skins/minsitthar/war-lion.html)[![](/images/skins/cards/minsitthar/king-of-war.webp)Король войныОбычный · 2022](https://boostmlbb.ru/skins/minsitthar/king-of-war.html)[![](/images/skins/cards/minsitthar/gilded-king.webp)Позоло­ченный корольОбычный · 2018](https://boostmlbb.ru/skins/minsitthar/gilded-king.html)
 
-**Сколько стоит буст на герое Минситтар?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Король войны» на Минситтара?

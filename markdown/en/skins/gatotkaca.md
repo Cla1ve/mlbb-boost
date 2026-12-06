@@ -33,10 +33,6 @@ AllExquisiteDeluxeExceptionalCommon
 
 [![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Solar Spark](https://boostmlbb.ru/en/skins/gatotkaca/solar-spark.html)
 
-**How much is a rank boost on Gatotkaca?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Gatotkaca have?

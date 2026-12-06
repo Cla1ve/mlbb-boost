@@ -400,10 +400,6 @@ What would his future be like? Gusion had never thought about it. He felt a heav
 
 Aamon thought to himself as he watched Gusion walk away: "What I can do is to give back your freedom..."
 
-**How much is a boost on Gusion?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Gusion in MLBB?

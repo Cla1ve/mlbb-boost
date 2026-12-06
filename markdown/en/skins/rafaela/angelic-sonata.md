@@ -43,10 +43,6 @@ Released
 
 [![](/images/skins/cards/harith/christmas-carnival.webp)Christmas CarnivalHarith · 2025](https://boostmlbb.ru/en/skins/harith/christmas-carnival.html)[![](/images/skins/cards/claude/christmas-carnival.webp)Christmas CarnivalClaude · 2024](https://boostmlbb.ru/en/skins/claude/christmas-carnival.html)[![](/images/skins/cards/fanny/christmas-carnival.webp)Christmas CarnivalFanny · 2020](https://boostmlbb.ru/en/skins/fanny/christmas-carnival.html)[![](/images/skins/cards/lancelot/christmas-carnival.webp)Christmas CarnivalLancelot · 2018](https://boostmlbb.ru/en/skins/lancelot/christmas-carnival.html)[![](/images/skins/cards/odette/christmas-carnival.webp)Christmas CarnivalOdette · 2018](https://boostmlbb.ru/en/skins/odette/christmas-carnival.html)[![](/images/skins/cards/freya/christmas-carnival.webp)Christmas CarnivalFreya · 2018](https://boostmlbb.ru/en/skins/freya/christmas-carnival.html)[![](/images/skins/cards/zilong/christmas-carnival.webp)Christmas CarnivalZilong · 2018](https://boostmlbb.ru/en/skins/zilong/christmas-carnival.html)[![](/images/skins/cards/gord/christmas-carnival.webp)Christmas CarnivalGord · 2016](https://boostmlbb.ru/en/skins/gord/christmas-carnival.html)
 
-**How much is a rank boost on Rafaela?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Angelic Sonata skin for Rafaela?

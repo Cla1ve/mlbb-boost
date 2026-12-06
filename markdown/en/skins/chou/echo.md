@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/harith/evos-legends.webp)EVOS LegendsHarith · 2025](https://boostmlbb.ru/en/skins/harith/evos-legends.html)[![](/images/skins/cards/brody/apbren.webp)APBrenBrody · 2024](https://boostmlbb.ru/en/skins/brody/apbren.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalEstes · 2024](https://boostmlbb.ru/en/skins/estes/blacklist-international.html)[![](/images/skins/cards/lancelot/bren-esports.webp)Bren EsportsLancelot · 2020](https://boostmlbb.ru/en/skins/lancelot/bren-esports.html)
 
-**How much is a rank boost on Chou?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the ECHO skin for Chou?

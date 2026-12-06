@@ -33,10 +33,6 @@ language: ru
 
 [![](/images/skins/cards/roger/grimlock.webp)ГримлокГрандиозный · 2022](https://boostmlbb.ru/skins/roger/grimlock.html)[![](/images/skins/cards/roger/phantom-ranger.webp)Призрачный рейнджерДелюкс · 2021](https://boostmlbb.ru/skins/roger/phantom-ranger.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Охотник на нечистьГрандиозный · 2021](https://boostmlbb.ru/skins/roger/fiend-hunter.html)[![](/images/skins/cards/roger/cyborg-werewolf.webp)Киборг-оборотеньДелюкс · 2021](https://boostmlbb.ru/skins/roger/cyborg-werewolf.html)[![](/images/skins/cards/roger/phantom-hunter.webp)Призрачный охотникДелюкс · 2018](https://boostmlbb.ru/skins/roger/phantom-hunter.html)[![](/images/skins/cards/roger/anubis.webp)АнубисИсключительный · 2018](https://boostmlbb.ru/skins/roger/anubis.html)[![](/images/skins/cards/roger/dr-beast.webp)Доктор ЗверьИзысканный · 2017](https://boostmlbb.ru/skins/roger/dr-beast.html)[![](/images/skins/cards/roger/dark-gent.webp)Тёмный джентльменОбычный · 2017](https://boostmlbb.ru/skins/roger/dark-gent.html)
 
-**Сколько стоит буст на герое Роджер?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Роджера?

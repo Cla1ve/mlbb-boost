@@ -449,10 +449,6 @@ Harith arrived at the Moniyan Empire, where he joined armies to fight off the in
 
 Full of excitement and fervor, Harith also knew that once he is appointed the title of Master of Magic that he will become a target of public criticism. Committed to his dream of becoming his people's leader in magic, Harith fearlessly marched forward alone. Over time, Harith discovered that his life was consumed by his mission and by the empire. Harith slowly grew lonely and reclusive. Even when he met his fellow Leonin, Nana, he was unable to maintain a normal conversation. Despite Nana showing signs of affection towards him, he could not express his feelings, believing that the best way to protect her from criticism was for him be alone. After all, whenever the empire needed magical assistance, the Master of Magic was on the job to seal away the dangers of evil.
 
-**How much is a boost on Harith?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Harith in MLBB?

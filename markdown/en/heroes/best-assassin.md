@@ -636,10 +636,6 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/atlas.webp)Atlas4 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/benedetta.webp)Benedetta4 of 29](https://boostmlbb.ru/en/heroes/benedetta.html)
 
-**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
-
 ## Frequently asked questions
 
 Who is the best assassin in MLBB right now?

@@ -51,10 +51,6 @@ Exorcist Granger
 
 [![](/images/skins/cards/hayabusa/exorcist-hayabusa.webp)Экзорцист ХаябусаХаябуса · 2024](https://boostmlbb.ru/skins/hayabusa/exorcist-hayabusa.html)[![](/images/skins/cards/yu-zhong/exorcist-yu-zhong.webp)Экзорцист ЧонгЧонг · 2022](https://boostmlbb.ru/skins/yu-zhong/exorcist-yu-zhong.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Экзор­цистка КагураКагура · 2022](https://boostmlbb.ru/skins/kagura/exorcist-kagura.html)
 
-**Сколько стоит буст на герое Грейнджер?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Экзорцист Грейнджер» на Грейнджера?

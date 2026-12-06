@@ -43,10 +43,6 @@ Released
 
 [![](/images/skins/cards/bruno/halo-striker.webp)Halo StrikerBruno · 2022](https://boostmlbb.ru/en/skins/bruno/halo-striker.html)
 
-**How much is a rank boost on Bruno?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Neymar Jr skin for Bruno?

@@ -51,10 +51,6 @@ Gon
 
 [![](/images/skins/cards/cecilion/hisoka.webp)ХисокаСесилион · 2025](https://boostmlbb.ru/skins/cecilion/hisoka.html)[![](/images/skins/cards/harith/killua.webp)КиллуаХарит · 2025](https://boostmlbb.ru/skins/harith/killua.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаДжулиан · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)
 
-**Сколько стоит буст на герое Дариус?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Гон» на Дариуса?

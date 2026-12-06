@@ -51,10 +51,6 @@ Empyrean Flame
 
 [![](/images/skins/cards/kimmy/frost-wing.webp)Морозное крылоКимми · 2025](https://boostmlbb.ru/skins/kimmy/frost-wing.html)[![](/images/skins/cards/ling/night-shade.webp)Ночная теньЛинг · 2024](https://boostmlbb.ru/skins/ling/night-shade.html)[![](/images/skins/cards/masha/dragon-armor.webp)Драконья броняМаша · 2020](https://boostmlbb.ru/skins/masha/dragon-armor.html)[![](/images/skins/cards/valir/draconic-flame.webp)Драконье пламяВалир · 2019](https://boostmlbb.ru/skins/valir/draconic-flame.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Ротанговый драконЭстес · 2017](https://boostmlbb.ru/skins/estes/rattan-dragon.html)
 
-**Сколько стоит буст на герое Ланселот?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Небесное пламя» на Ланселота?

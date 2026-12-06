@@ -49,10 +49,6 @@ April 2021
 
 [![](/images/skins/cards/selena/s-t-u-n-selena.webp)S.T.U.N. SelenaSelena · 2021](https://boostmlbb.ru/en/skins/selena/s-t-u-n-selena.html)[![](/images/skins/cards/brody/s-t-u-n-brody.webp)S.T.U.N. BrodyBrody · 2021](https://boostmlbb.ru/en/skins/brody/s-t-u-n-brody.html)
 
-**How much is a rank boost on Chou?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the S.T.U.N. Chou skin for Chou?

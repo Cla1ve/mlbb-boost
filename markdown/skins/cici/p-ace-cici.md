@@ -52,10 +52,6 @@ P.ACE Cici
 
 [![](/images/skins/cards/fanny/p-ace-fanny.webp)Фанни P.ACEФанни · 2025](https://boostmlbb.ru/skins/fanny/p-ace-fanny.html)[![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)Чжусинь P.ACEЧжусинь · 2025](https://boostmlbb.ru/skins/zhuxin/p-ace-zhuxin.html)
 
-**Сколько стоит буст на герое Чичи?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Чичи P.ACE» на Чичи?

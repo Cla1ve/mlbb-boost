@@ -45,10 +45,6 @@ Released
 
 [![](/images/skins/cards/brody/s-t-u-n-brody.webp)S.T.U.N. BrodyBrody · 2021](https://boostmlbb.ru/en/skins/brody/s-t-u-n-brody.html)[![](/images/skins/cards/chou/s-t-u-n-chou.webp)S.T.U.N. ChouChou · 2021](https://boostmlbb.ru/en/skins/chou/s-t-u-n-chou.html)
 
-**How much is a rank boost on Selena?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the S.T.U.N. Selena skin for Selena?

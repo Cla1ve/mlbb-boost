@@ -51,10 +51,6 @@ Neobeast Lylia
 
 [![](/images/skins/cards/fredrinn/neobeast-fredrinn.webp)Фредрин NeobeastФредрин · 2023](https://boostmlbb.ru/skins/fredrinn/neobeast-fredrinn.html)
 
-**Сколько стоит буст на герое Лилия?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Лилия Neobeast» на Лилию?

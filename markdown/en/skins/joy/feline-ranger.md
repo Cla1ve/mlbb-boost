@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/joy/exostar-scout.webp)Exostar ScoutExceptional · 2025](https://boostmlbb.ru/en/skins/joy/exostar-scout.html)[![](/images/skins/cards/joy/royal-protector.webp)Royal ProtectorCommon · 2023](https://boostmlbb.ru/en/skins/joy/royal-protector.html)[![](/images/skins/cards/joy/feline-ranger.webp)Feline RangerCommon · 2022](https://boostmlbb.ru/en/skins/joy/feline-ranger.html)
 
-**How much is a rank boost on Joy?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Feline Ranger skin for Joy?

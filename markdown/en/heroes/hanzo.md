@@ -455,10 +455,6 @@ And with that, Hanzo swung the blade at his former comrade Kurēn. "Gaining infl
 
 After devouring Kurēn, Hanzo left the forbidden grounds. He knew his path as a ninja of the Shadow Sect was forever severed. But what of it? This Akuma shall carve out the rot from within the Scarlet Shadow once and for all.
 
-**How much is a boost on Hanzo?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Hanzo in MLBB?

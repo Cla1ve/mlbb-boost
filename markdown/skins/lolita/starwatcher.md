@@ -47,10 +47,6 @@ Starwatcher
 
 [![](/images/skins/cards/uranus/mech-protector.webp)Механи­ческий защитникУранус · 2019](https://boostmlbb.ru/skins/uranus/mech-protector.html)
 
-**Сколько стоит буст на герое Лолита?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Звездочёт» на Лолиту?

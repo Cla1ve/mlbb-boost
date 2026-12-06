@@ -430,10 +430,6 @@ The cage burst into pieces to reveal Phoveus, covered in chains and pulsing with
 
 The monolith now imprisoned two souls, yet Phoveus had never felt more liberated, for he had finally obtained the power to save his people.
 
-**How much is a boost on Phoveus?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Phoveus in MLBB?

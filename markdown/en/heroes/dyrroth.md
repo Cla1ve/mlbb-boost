@@ -415,10 +415,6 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 "I awoke from the Abyss to extinguish the Light."
 
-**How much is a boost on Dyrroth?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Dyrroth in MLBB?

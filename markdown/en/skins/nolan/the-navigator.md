@@ -49,10 +49,6 @@ November 2024
 
 [![](/images/skins/cards/wanwan/flying-swallow.webp)Flying SwallowWanwan · 2024](https://boostmlbb.ru/en/skins/wanwan/flying-swallow.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGusion · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/hayabusa/shura.webp)ShuraHayabusa · 2021](https://boostmlbb.ru/en/skins/hayabusa/shura.html)[![](/images/skins/cards/x-borg/tesla-maniac.webp)Tesla ManiacX.Borg · 2020](https://boostmlbb.ru/en/skins/x-borg/tesla-maniac.html)
 
-**How much is a rank boost on Nolan?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the The Navigator skin for Nolan?

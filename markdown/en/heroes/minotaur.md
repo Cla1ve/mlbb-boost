@@ -423,10 +423,6 @@ With his father's final entrustment still fresh in his mind, the prince vowed to
 
 In the boundless sands, a set of hoof-prints extended into the horizon...
 
-**How much is a boost on Minotaur?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Minotaur in MLBB?

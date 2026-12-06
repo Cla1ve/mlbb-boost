@@ -31,10 +31,6 @@ Floryn shares it with allies; it takes no slot. Every 6s a skill or Basic Attack
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 What does Flower of Hope give?

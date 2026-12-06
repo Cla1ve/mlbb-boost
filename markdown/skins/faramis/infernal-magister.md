@@ -46,10 +46,6 @@ Infernal Magister
 
 [![](/images/skins/cards/faramis/enigmatic-wayfarer.webp)Загадочный путникОбычный · 2025](https://boostmlbb.ru/skins/faramis/enigmatic-wayfarer.html)[![](/images/skins/cards/faramis/dark-necro.webp)Тёмный некромантОбычный · 2019](https://boostmlbb.ru/skins/faramis/dark-necro.html)[![](/images/skins/cards/faramis/infernal-magister.webp)Адский магистрДелюкс · 2018](https://boostmlbb.ru/skins/faramis/infernal-magister.html)[![](/images/skins/cards/faramis/summer-sparks.webp)Летние искрыИсключительный · 2018](https://boostmlbb.ru/skins/faramis/summer-sparks.html)[![](/images/skins/cards/faramis/royal-magus.webp)Коро­левский магОбычный · 2018](https://boostmlbb.ru/skins/faramis/royal-magus.html)
 
-**Сколько стоит буст на герое Фарамис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Адский магистр» на Фарамиса?

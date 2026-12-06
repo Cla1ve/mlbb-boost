@@ -51,10 +51,6 @@ Blazing Axe
 
 [![](/images/skins/cards/claude/blazing-trace.webp)Пылающий следКлауд · 2024](https://boostmlbb.ru/skins/claude/blazing-trace.html)[![](/images/skins/cards/esmeralda/blazing-shadow.webp)Пылающая теньЭсмеральда · 2020](https://boostmlbb.ru/skins/esmeralda/blazing-shadow.html)[![](/images/skins/cards/layla/blazing-gun.webp)Пылающее орудиеЛейла · 2020](https://boostmlbb.ru/skins/layla/blazing-gun.html)[![](/images/skins/cards/aldous/blazing-force.webp)Пылающая силаАлдос · 2020](https://boostmlbb.ru/skins/aldous/blazing-force.html)
 
-**Сколько стоит буст на герое Франко?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Пылающий топор» на Франко?

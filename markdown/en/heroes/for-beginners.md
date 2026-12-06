@@ -709,10 +709,6 @@ Difficulty 80 out of 100 or higher.
 11.  [![](/images/heroes/wanwan.webp)Wanwan80](https://boostmlbb.ru/en/heroes/wanwan.html)
 12.  [![](/images/heroes/luo-yi.webp)Luo Yi80](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
-**Do not want to lose stars while learning?**In party boost you play together with the booster and keep your account
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=party)
-
 ## Frequently asked questions
 
 Which hero is the easiest in Mobile Legends?

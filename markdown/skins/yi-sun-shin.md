@@ -33,10 +33,6 @@ language: ru
 
 [![](/images/skins/cards/yi-sun-shin/wavebreaker.webp)ВолнорезИсключительный · 2025](https://boostmlbb.ru/skins/yi-sun-shin/wavebreaker.html)[![](/images/skins/cards/yi-sun-shin/surging-torrent.webp)Бурный потокОбычный · 2023](https://boostmlbb.ru/skins/yi-sun-shin/surging-torrent.html)[![](/images/skins/cards/yi-sun-shin/azure-sentry.webp)Лазурный часовойИсключительный · 2021](https://boostmlbb.ru/skins/yi-sun-shin/azure-sentry.html)[![](/images/skins/cards/yi-sun-shin/astral-wanderer.webp)Астральный странникИзысканный · 2019](https://boostmlbb.ru/skins/yi-sun-shin/astral-wanderer.html)[![](/images/skins/cards/yi-sun-shin/fleet-warden.webp)Страж флотаДелюкс · 2017](https://boostmlbb.ru/skins/yi-sun-shin/fleet-warden.html)[![](/images/skins/cards/yi-sun-shin/roguish-ranger.webp)Плутоватый рейнджерОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/roguish-ranger.html)[![](/images/skins/cards/yi-sun-shin/apocalypse-agent.webp)Агент апока­липсисаОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/apocalypse-agent.html)[![](/images/skins/cards/yi-sun-shin/major-general.webp)Генерал-майорОбычный · 2017](https://boostmlbb.ru/skins/yi-sun-shin/major-general.html)
 
-**Сколько стоит буст на герое Ли Сун-Син?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Ли Сун-Сина?

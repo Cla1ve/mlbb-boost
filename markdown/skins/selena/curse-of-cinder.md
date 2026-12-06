@@ -50,10 +50,6 @@ Curse of Cinder
 
 [![](/images/skins/cards/vexana/twisted-fairytale.webp)Искажённая сказкаВексана · 2024](https://boostmlbb.ru/skins/vexana/twisted-fairytale.html)
 
-**Сколько стоит буст на герое Селена?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Пепельное проклятие» на Селену?

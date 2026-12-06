@@ -328,10 +328,6 @@ As Vale fell further into nostalgia, he remembered the day they met at a royal p
 
 As time went on, the day of The pact was coming soon. Vale's magical abilities to control winds had grown more sophisticated over the years. In fact, he was the only member of his family who could change the winds with magic. Yet, Vale had never shown his magic to anyone before. Vale waited and waited for the day of The pact to come. On that day, he would put on a spectacular display of wind magic for Valir. Vale believes that Valir will see his magic, remember the precious times they had together, and return how things were in their youth.
 
-**How much is a boost on Vale?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Vale in MLBB?

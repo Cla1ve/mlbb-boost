@@ -45,10 +45,6 @@ Released
 
 [![](/images/skins/cards/yin/m-world-yin.webp)M-World YinYin · 2022](https://boostmlbb.ru/en/skins/yin/m-world-yin.html)[![](/images/skins/cards/wanwan/m-world-wanwan.webp)M-World WanwanWanwan · 2022](https://boostmlbb.ru/en/skins/wanwan/m-world-wanwan.html)
 
-**How much is a rank boost on Ling?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the M-World Ling skin for Ling?

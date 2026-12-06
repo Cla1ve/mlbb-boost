@@ -430,10 +430,6 @@ The Will of the Heavens and the people's hearts became one. With her great work 
 
 By Heaven's decree, Empress Zetian ascends her throne.
 
-**How much is a boost on Zetian?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Zetian in MLBB?

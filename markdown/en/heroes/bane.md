@@ -356,10 +356,6 @@ On the Northern Vale's shores, the coming and going merchant ships were busily l
 
 The game was only just beginning.
 
-**How much is a boost on Bane?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Bane in MLBB?

@@ -51,10 +51,6 @@ Breath of Naraka
 
 [![](/images/skins/cards/angela/strings-of-fate.webp)Нити судьбыАнгела · 2025](https://boostmlbb.ru/skins/angela/strings-of-fate.html)[![](/images/skins/cards/lancelot/guardian-of-the-shrine.webp)Страж святилищаЛанселот · 2025](https://boostmlbb.ru/skins/lancelot/guardian-of-the-shrine.html)
 
-**Сколько стоит буст на герое Кэрри?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Дыхание Нараки» на Кэрри?

@@ -48,10 +48,6 @@ Beyond the Clouds Kagura
 
 [![](/images/skins/cards/xavier/beyond-the-clouds-xavier.webp)Ксавьер «За облаками»Ксавьер · 2024](https://boostmlbb.ru/skins/xavier/beyond-the-clouds-xavier.html)[![](/images/skins/cards/edith/beyond-the-clouds-edith.webp)Эдит «За облаками»Эдит · 2024](https://boostmlbb.ru/skins/edith/beyond-the-clouds-edith.html)
 
-**Сколько стоит буст на герое Кагура?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Кагура «За облаками»» на Кагуру?

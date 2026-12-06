@@ -50,10 +50,6 @@ Released
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)P.ACE CiciCici · 2025](https://boostmlbb.ru/en/skins/cici/p-ace-cici.html)[![](/images/skins/cards/fanny/p-ace-fanny.webp)P.ACE FannyFanny · 2025](https://boostmlbb.ru/en/skins/fanny/p-ace-fanny.html)
 
-**How much is a rank boost on Zhuxin?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the P.ACE Zhuxin skin for Zhuxin?

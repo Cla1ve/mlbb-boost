@@ -528,10 +528,6 @@ Not long after she opened the shop, even the nobles begin to talk about it—"Ha
 
 If you also find yourself in trouble in the Lumina City, just go to Melissa's Tailor and find its owner, Melissa...
 
-**How much is a boost on Melissa?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Melissa in MLBB?

@@ -221,7 +221,7 @@
         const link = entry.target.querySelector('a[href*="order.html"]');
         if (link) measure('rank_offer_view', {
           offer_id: identifyOffer(link),
-          offer_position: entry.target.matches('.rank-cta') ? 'article' : entry.target.matches('.hero-cta') ? 'profile' : 'other'
+          offer_position: entry.target.dataset.offerPosition || (entry.target.matches('.rank-cta') ? 'article' : entry.target.matches('.hero-cta') ? 'profile' : 'other')
         });
         observer.unobserve(entry.target);
       }
@@ -242,7 +242,7 @@
     if (link.origin === location.origin && link.pathname.endsWith('/order.html'))
       measure('calculator_link_click', {
         offer_id: identifyOffer(link),
-        offer_position: link.closest('.rank-cta') ? 'article' : link.closest('.hero-cta') ? 'profile' : 'other'
+        offer_position: link.closest('[data-offer-position]')?.dataset.offerPosition || (link.closest('.rank-cta') ? 'article' : link.closest('.hero-cta') ? 'profile' : 'other')
       });
   }, true);
   if (isCalculator) {

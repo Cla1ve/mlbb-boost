@@ -388,10 +388,6 @@ Irithel watched the hunters flee in panic as she gently put her hand on her cros
 
 Leo leaned against her, the feeling warm and familiar. Beneath her fingers, her crossbow gave the same warmth—as though the years between had never passed, and her mother was still there beside them.
 
-**How much is a boost on Irithel?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Irithel in MLBB?

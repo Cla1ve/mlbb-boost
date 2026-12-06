@@ -48,10 +48,6 @@ The same skin in other colours. A painted version needs the skin itself.
 
 [![](/images/skins/cards/claude/heart-aflame.webp)Heart AflameClaude · 2024](https://boostmlbb.ru/en/skins/claude/heart-aflame.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Alluring EnigmaGranger · 2024](https://boostmlbb.ru/en/skins/granger/alluring-enigma.html)[![](/images/skins/cards/silvanna/alluring-mystique.webp)Alluring MystiqueSilvanna · 2024](https://boostmlbb.ru/en/skins/silvanna/alluring-mystique.html)[![](/images/skins/cards/fanny/heart-afloat.webp)Heart AfloatFanny · 2022](https://boostmlbb.ru/en/skins/fanny/heart-afloat.html)[![](/images/skins/cards/carmilla/phantom-countess.webp)Phantom CountessCarmilla · 2021](https://boostmlbb.ru/en/skins/carmilla/phantom-countess.html)[![](/images/skins/cards/cecilion/phantom-count.webp)Phantom CountCecilion · 2021](https://boostmlbb.ru/en/skins/cecilion/phantom-count.html)[![](/images/skins/cards/esmeralda/lady-thief.webp)Lady ThiefEsmeralda · 2020](https://boostmlbb.ru/en/skins/esmeralda/lady-thief.html)[![](/images/skins/cards/lesley/dangerous-love.webp)Dangerous LoveLesley · 2019](https://boostmlbb.ru/en/skins/lesley/dangerous-love.html)
 
-**How much is a rank boost on Khufra?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Gentleman Thief skin for Khufra?

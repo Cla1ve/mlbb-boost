@@ -373,10 +373,6 @@ He was born a traitor.
 
 He had always been a traitor.
 
-**How much is a boost on Helcurt?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Helcurt in MLBB?

@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/fredrinn/royal-marshal.webp)Коро­левский маршалИсключительный · 2025](https://boostmlbb.ru/skins/fredrinn/royal-marshal.html)[![](/images/skins/cards/fredrinn/sparkle-fredrinn.webp)Фредрин SPARKLEДелюкс · 2024](https://boostmlbb.ru/skins/fredrinn/sparkle-fredrinn.html)[![](/images/skins/cards/fredrinn/neobeast-fredrinn.webp)Фредрин NeobeastГрандиозный · 2023](https://boostmlbb.ru/skins/fredrinn/neobeast-fredrinn.html)[![](/images/skins/cards/fredrinn/jewel-connoisseur.webp)Знаток драгоцен­ностейОбычный · 2023](https://boostmlbb.ru/skins/fredrinn/jewel-connoisseur.html)[![](/images/skins/cards/fredrinn/regal-renegade.webp)Царственный отступникОбычный · 2022](https://boostmlbb.ru/skins/fredrinn/regal-renegade.html)
 
-**Сколько стоит буст на герое Фредрин?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Фредрина?

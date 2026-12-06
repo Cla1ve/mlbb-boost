@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/sora/azure-cloud.webp)Лазурное облакоОбычный · 2025](https://boostmlbb.ru/skins/sora/azure-cloud.html)
 
-**Сколько стоит буст на герое Сора?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Соры?

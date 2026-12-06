@@ -422,10 +422,6 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 "You have to make your own way, just like the ever-shifting sands."
 
-**How much is a boost on Ixia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Ixia in MLBB?

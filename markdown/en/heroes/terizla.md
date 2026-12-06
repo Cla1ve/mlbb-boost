@@ -363,10 +363,6 @@ Anyone unfortunate enough to find themselves in Terizla's unholy forge would fin
 
 "I will take revenge!"
 
-**How much is a boost on Terizla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Terizla in MLBB?

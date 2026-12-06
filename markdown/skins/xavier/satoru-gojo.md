@@ -51,10 +51,6 @@ Satoru Gojo
 
 [![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроДжулиан · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/melissa/nobara-kugisaki.webp)Нобара КугисакиМелисса · 2023](https://boostmlbb.ru/skins/melissa/nobara-kugisaki.html)[![](/images/skins/cards/yin/yuji-itadori.webp)Юдзи ИтадориИнь · 2023](https://boostmlbb.ru/skins/yin/yuji-itadori.html)
 
-**Сколько стоит буст на герое Ксавьер?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Сатору Годжо» на Ксавьера?

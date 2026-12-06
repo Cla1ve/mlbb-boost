@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/faramis/enigmatic-wayfarer.webp)Enigmatic WayfarerCommon · 2025](https://boostmlbb.ru/en/skins/faramis/enigmatic-wayfarer.html)[![](/images/skins/cards/faramis/dark-necro.webp)Dark NecroCommon · 2019](https://boostmlbb.ru/en/skins/faramis/dark-necro.html)[![](/images/skins/cards/faramis/infernal-magister.webp)Infernal MagisterDeluxe · 2018](https://boostmlbb.ru/en/skins/faramis/infernal-magister.html)[![](/images/skins/cards/faramis/summer-sparks.webp)Summer SparksExceptional · 2018](https://boostmlbb.ru/en/skins/faramis/summer-sparks.html)[![](/images/skins/cards/faramis/royal-magus.webp)Royal MagusCommon · 2018](https://boostmlbb.ru/en/skins/faramis/royal-magus.html)
 
-**How much is a rank boost on Faramis?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Faramis have?

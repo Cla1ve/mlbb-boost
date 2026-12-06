@@ -48,10 +48,6 @@ SPARKLE Fredrinn
 
 [![](/images/skins/cards/melissa/sparkle-melissa.webp)Мелисса SPARKLEМелисса · 2024](https://boostmlbb.ru/skins/melissa/sparkle-melissa.html)[![](/images/skins/cards/estes/sparkle-estes.webp)Эстес SPARKLEЭстес · 2024](https://boostmlbb.ru/skins/estes/sparkle-estes.html)
 
-**Сколько стоит буст на герое Фредрин?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Фредрин SPARKLE» на Фредрина?

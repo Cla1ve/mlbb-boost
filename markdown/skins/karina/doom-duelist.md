@@ -47,10 +47,6 @@ Doom Duelist
 
 [![](/images/skins/cards/guinevere/lady-crane.webp)Леди-журавльГвиневра · 2025](https://boostmlbb.ru/skins/guinevere/lady-crane.html)[![](/images/skins/cards/lunox/butterfly-seraphim.webp)Серафим-бабочкаЛюнокс · 2025](https://boostmlbb.ru/skins/lunox/butterfly-seraphim.html)[![](/images/skins/cards/claude/mecha-dragon.webp)МехадраконКлауд · 2025](https://boostmlbb.ru/skins/claude/mecha-dragon.html)[![](/images/skins/cards/change/lunar-magic.webp)Лунная магияЧан'Э · 2020](https://boostmlbb.ru/skins/change/lunar-magic.html)[![](/images/skins/cards/selena/thunder-flash.webp)Громовая вспышкаСелена · 2020](https://boostmlbb.ru/skins/selena/thunder-flash.html)[![](/images/skins/cards/hanabi/rakshesha.webp)РакшасаХанаби · 2020](https://boostmlbb.ru/skins/hanabi/rakshesha.html)[![](/images/skins/cards/uranus/video-game-dominator.webp)Повелитель видеоигрУранус · 2020](https://boostmlbb.ru/skins/uranus/video-game-dominator.html)[![](/images/skins/cards/martis/god-of-war.webp)Бог войныМартис · 2020](https://boostmlbb.ru/skins/martis/god-of-war.html)
 
-**Сколько стоит буст на герое Карина?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Роковая дуэлянтка» на Карину?

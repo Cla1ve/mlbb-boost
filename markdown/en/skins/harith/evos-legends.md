@@ -43,10 +43,6 @@ Released
 
 [![](/images/skins/cards/brody/apbren.webp)APBrenBrody · 2024](https://boostmlbb.ru/en/skins/brody/apbren.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalEstes · 2024](https://boostmlbb.ru/en/skins/estes/blacklist-international.html)[![](/images/skins/cards/chou/echo.webp)ECHOChou · 2023](https://boostmlbb.ru/en/skins/chou/echo.html)[![](/images/skins/cards/lancelot/bren-esports.webp)Bren EsportsLancelot · 2020](https://boostmlbb.ru/en/skins/lancelot/bren-esports.html)
 
-**How much is a rank boost on Harith?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the EVOS Legends skin for Harith?

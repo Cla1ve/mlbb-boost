@@ -709,10 +709,6 @@ C
 11.  [![](/images/heroes/wanwan.webp)Ванван80](https://boostmlbb.ru/heroes/wanwan.html)
 12.  [![](/images/heroes/luo-yi.webp)Ло Йи80](https://boostmlbb.ru/heroes/luo-yi.html)
 
-**Не хотите терять звёзды на обучении?**В пати-бусте вы играете вместе с бустером, аккаунт остаётся у вас
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=party)
-
 ## Частые вопросы
 
 Какой герой самый простой в Mobile Legends?

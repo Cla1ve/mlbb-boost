@@ -41,10 +41,6 @@ Unrestrained Delight
 
 [![](/images/skins/cards/mathilda/arcane-verdict.webp)Тайный вердиктИсключительный · 2026](https://boostmlbb.ru/skins/mathilda/arcane-verdict.html)[![](/images/skins/cards/mathilda/dreambound-pixie.webp)Пикси сновиденийДелюкс · 2025](https://boostmlbb.ru/skins/mathilda/dreambound-pixie.html)[![](/images/skins/cards/mathilda/dream-groove.webp)Ритм мечтыИсключительный · 2022](https://boostmlbb.ru/skins/mathilda/dream-groove.html)[![](/images/skins/cards/mathilda/floral-crown.webp)Цветочная коронаОбычный · 2021](https://boostmlbb.ru/skins/mathilda/floral-crown.html)[![](/images/skins/cards/mathilda/unrestrained-delight.webp)Безу­держный восторгОбычный · 2020](https://boostmlbb.ru/skins/mathilda/unrestrained-delight.html)
 
-**Сколько стоит буст на герое Матильда?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Безудержный восторг» на Матильду?

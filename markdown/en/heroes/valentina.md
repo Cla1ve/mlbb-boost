@@ -382,10 +382,6 @@ To prevent Kalon's return, Valentina left a prophecy informing her descendants t
 
 Since then, Valentina had been hiding among the shadows, silently waiting for the appearance of the Heart of Anima, for the day her loved one's soul could be retrieved …
 
-**How much is a boost on Valentina?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Valentina in MLBB?

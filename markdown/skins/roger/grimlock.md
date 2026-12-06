@@ -49,10 +49,6 @@ Grimlock
 
 [![](/images/skins/cards/x-borg/bumblebee.webp)БамблбиИкс.Борг · 2025](https://boostmlbb.ru/skins/x-borg/bumblebee.html)[![](/images/skins/cards/johnson/optimus-prime.webp)Оптимус ПраймДжонсон · 2023](https://boostmlbb.ru/skins/johnson/optimus-prime.html)[![](/images/skins/cards/granger/megatron.webp)МегатронГрейнджер · 2023](https://boostmlbb.ru/skins/granger/megatron.html)[![](/images/skins/cards/popol-and-kupa/soundwave-ravage.webp)Саундвейв и РэвиджПополь и Купа · 2022](https://boostmlbb.ru/skins/popol-and-kupa/soundwave-ravage.html)[![](/images/skins/cards/aldous/starscream.webp)СтарскримАлдос · 2022](https://boostmlbb.ru/skins/aldous/starscream.html)
 
-**Сколько стоит буст на герое Роджер?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Гримлок» на Роджера?

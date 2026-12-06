@@ -83,10 +83,6 @@ language: ru
 
 Другие серии[Легендарные](https://boostmlbb.ru/skins/legend.html)[Аспиранты](https://boostmlbb.ru/skins/aspirants.html)[Зодиак](https://boostmlbb.ru/skins/zodiac.html)[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)[Как получить скины](https://boostmlbb.ru/skins/how-to-get.html)
 
-**Поднимем ранг, пока вы заняты**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Какой следующий коллекционный скин в MLBB?

@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/argus/raiden-maru.webp)Raiden MaruExquisite · 2026](https://boostmlbb.ru/en/skins/argus/raiden-maru.html)[![](/images/skins/cards/argus/darth-vader.webp)Darth VaderGrand · 2021](https://boostmlbb.ru/en/skins/argus/darth-vader.html)[![](/images/skins/cards/argus/winged-nightmare.webp)Winged NightmareCommon · 2019](https://boostmlbb.ru/en/skins/argus/winged-nightmare.html)[![](/images/skins/cards/argus/catastrophe.webp)CatastropheCommon · 2018](https://boostmlbb.ru/en/skins/argus/catastrophe.html)[![](/images/skins/cards/argus/dark-draconic.webp)Dark DraconicExceptional · 2017](https://boostmlbb.ru/en/skins/argus/dark-draconic.html)[![](/images/skins/cards/argus/light-of-dawn.webp)Light of DawnCommon · 2017](https://boostmlbb.ru/en/skins/argus/light-of-dawn.html)
 
-**How much is a rank boost on Argus?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Light of Dawn skin for Argus?

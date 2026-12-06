@@ -73,10 +73,6 @@ Alpha (Revenant of Roses), Guinevere (Psion of Tomorrow), Granger (Starfall Knig
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How do you get a Legend skin in MLBB?

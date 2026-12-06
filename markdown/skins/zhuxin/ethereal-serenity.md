@@ -41,10 +41,6 @@ Ethereal Serenity
 
 [![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)Чжусинь P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/zhuxin/p-ace-zhuxin.html)[![](/images/skins/cards/zhuxin/emberwisp-mystic.webp)Мистик тлеющего огонькаИсключительный · 2025](https://boostmlbb.ru/skins/zhuxin/emberwisp-mystic.html)[![](/images/skins/cards/zhuxin/ethereal-serenity.webp)Неземная безмя­тежностьОбычный · 2024](https://boostmlbb.ru/skins/zhuxin/ethereal-serenity.html)
 
-**Сколько стоит буст на герое Чжусинь?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Неземная безмятежность» на Чжусинь?

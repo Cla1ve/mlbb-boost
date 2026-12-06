@@ -49,10 +49,6 @@ May 2024
 
 [![](/images/skins/cards/granger/exorcist-granger.webp)Exorcist GrangerGranger · 2023](https://boostmlbb.ru/en/skins/granger/exorcist-granger.html)[![](/images/skins/cards/yu-zhong/exorcist-yu-zhong.webp)Exorcist Yu ZhongYu Zhong · 2022](https://boostmlbb.ru/en/skins/yu-zhong/exorcist-yu-zhong.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraKagura · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)
 
-**How much is a rank boost on Hayabusa?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Exorcist Hayabusa skin for Hayabusa?

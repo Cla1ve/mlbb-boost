@@ -49,10 +49,6 @@ Stellar Briliance
 
 [![](/images/skins/cards/claude/cosmic-blaze.webp)Косми­ческое пламяКлауд · 2024](https://boostmlbb.ru/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/yu-zhong/cosmic-dragon.webp)Косми­ческий драконЧонг · 2023](https://boostmlbb.ru/skins/yu-zhong/cosmic-dragon.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Охотник на нечистьРоджер · 2021](https://boostmlbb.ru/skins/roger/fiend-hunter.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Косми­ческий финалГрейнджер](https://boostmlbb.ru/skins/granger/cosmic-finality.html)
 
-**Сколько стоит буст на герое Беатрис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Звёздный блеск» на Беатрис?

@@ -205,10 +205,6 @@ vs
 
 [![](/images/heroes/masha.webp)**Маша**99% · тир S](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/freya.webp)**Фрейя**90% · тир S](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**86% · тир S](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/kalea.webp)**Калеа**80% · тир S](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/atlas.webp)**Атлас**78% · тир S](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/nolan.webp)**Нолан**76% · тир S](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/esmeralda.webp)**Эсмеральда**75% · тир S](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/aulus.webp)**Аулус**72% · тир S](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**71% · тир S](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**69% · тир A](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/paquito.webp)**Пакито**68% · тир S](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/carmilla.webp)**Кармилла**66% · тир S](https://boostmlbb.ru/heroes/carmilla.html)
 
-**Сколько стоит дойти до Бессмертного?**Укажите ранг сейчас — калькулятор сразу покажет цену.
-
-[![](/images/ranks/Mythical_Immortal.webp)Рассчитать цену](https://boostmlbb.ru/order.html?type=standard&to=immortal&ts=100)
-
 ## Частые вопросы
 
 Когда начинается M8 по MLBB?

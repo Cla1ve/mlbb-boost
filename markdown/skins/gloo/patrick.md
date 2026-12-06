@@ -49,10 +49,6 @@ Patrick
 
 [![](/images/skins/cards/cyclops/spongebob.webp)Губка БобЦиклоп · 2025](https://boostmlbb.ru/skins/cyclops/spongebob.html)
 
-**Сколько стоит буст на герое Глу?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Патрик» на Глу?

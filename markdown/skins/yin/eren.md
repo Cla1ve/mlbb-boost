@@ -51,10 +51,6 @@ Eren
 
 [![](/images/skins/cards/martis/levi.webp)ЛевиМартис · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/fanny/mikasa.webp)МикасаФанни · 2023](https://boostmlbb.ru/skins/fanny/mikasa.html)
 
-**Сколько стоит буст на герое Инь?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Эрен» на Иня?

@@ -37,10 +37,6 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 What does Lantern of Hope give?

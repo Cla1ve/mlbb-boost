@@ -479,10 +479,6 @@ While she was unsure exactly how to proceed, she also knew she no longer needed 
 
 She raised her head and looked up at the night sky. The moon was beautiful tonight.
 
-**How much is a boost on Hanabi?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Hanabi in MLBB?

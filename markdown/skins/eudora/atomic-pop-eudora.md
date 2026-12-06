@@ -48,10 +48,6 @@ Atomic Pop Eudora
 
 [![](/images/skins/cards/miya/atomic-pop-miya.webp)Мия Atomic PopМия · 2023](https://boostmlbb.ru/skins/miya/atomic-pop-miya.html)
 
-**Сколько стоит буст на герое Эйдора?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Эйдора Atomic Pop» на Эйдору?

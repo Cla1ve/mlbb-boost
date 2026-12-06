@@ -474,10 +474,6 @@ As Captain Bane and his Black Shark Pirates rose, the world of Northern Vale shi
 
 There, she would find all the answers she sought, and she would protect her homeland at all cost as a Valkyrie of Northern Vale.
 
-**How much is a boost on Freya?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Freya in MLBB?

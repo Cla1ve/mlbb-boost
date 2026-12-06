@@ -47,10 +47,6 @@ M-World Yin
 
 [![](/images/skins/cards/ling/m-world-ling.webp)Линг M-WorldЛинг · 2022](https://boostmlbb.ru/skins/ling/m-world-ling.html)[![](/images/skins/cards/wanwan/m-world-wanwan.webp)Ванван M-WorldВанван · 2022](https://boostmlbb.ru/skins/wanwan/m-world-wanwan.html)
 
-**Сколько стоит буст на герое Инь?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Инь M-World» на Иня?

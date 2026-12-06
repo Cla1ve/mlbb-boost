@@ -482,10 +482,6 @@ As the night faded, the stars could only reply with silence.
 
 Novaria shook off the star fragments and walked towards the dawn.
 
-**How much is a boost on Novaria?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Novaria in MLBB?

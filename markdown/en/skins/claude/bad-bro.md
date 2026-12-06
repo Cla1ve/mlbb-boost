@@ -45,10 +45,6 @@ Released
 
 [![](/images/skins/cards/floryn/fluffy-dream.webp)Fluffy DreamFloryn · 2022](https://boostmlbb.ru/en/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/change/moon-artist.webp)Moon ArtistChang'e · 2022](https://boostmlbb.ru/en/skins/change/moon-artist.html)[![](/images/skins/cards/angela/heartstring.webp)HeartstringAngela · 2022](https://boostmlbb.ru/en/skins/angela/heartstring.html)
 
-**How much is a rank boost on Claude?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Bad Bro skin for Claude?

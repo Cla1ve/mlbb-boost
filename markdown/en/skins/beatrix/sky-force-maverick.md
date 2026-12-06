@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/paquito/fist-of-glory.webp)Fist of GloryPaquito · 2024](https://boostmlbb.ru/en/skins/paquito/fist-of-glory.html)
 
-**How much is a rank boost on Beatrix?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Sky Force Maverick skin for Beatrix?

@@ -45,10 +45,6 @@ Released
 
 [![](/images/skins/cards/lancelot/swordmaster.webp)SwordmasterLancelot · 2024](https://boostmlbb.ru/en/skins/lancelot/swordmaster.html)[![](/images/skins/cards/vale/blizzard-storm.webp)Blizzard StormVale · 2023](https://boostmlbb.ru/en/skins/vale/blizzard-storm.html)[![](/images/skins/cards/chou/thunderfist.webp)Thun­derfistChou · 2021](https://boostmlbb.ru/en/skins/chou/thunderfist.html)[![](/images/skins/cards/bruno/firebolt.webp)FireboltBruno · 2020](https://boostmlbb.ru/en/skins/bruno/firebolt.html)
 
-**How much is a rank boost on Esmeralda?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the The Foreseer skin for Esmeralda?

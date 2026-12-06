@@ -2566,4 +2566,4 @@ Mid Season Cup
 
 Звать команду на действие: «колю лорда» — идём на лорда. От английского call.
 
-[![](/images/mlbb/filters/jungle.webp)**Гайд для новичков MLBB**Роли, первые герои, режимы и ранги по порядку](https://boostmlbb.ru/news/mlbb-beginner-guide/)[![](/images/ranks/Mythical_Immortal.webp)**Сколько стоит поднять ранг?**Укажите текущий ранг и цель, цена появится на сайтеРассчитать цену](https://boostmlbb.ru/order.html?type=standard)
+[![](/images/mlbb/filters/jungle.webp)**Гайд для новичков MLBB**Роли, первые герои, режимы и ранги по порядку](https://boostmlbb.ru/news/mlbb-beginner-guide/)

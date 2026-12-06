@@ -650,10 +650,6 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
 6.  [![](/images/heroes/valir.webp)Valir5 of 30](https://boostmlbb.ru/en/heroes/valir.html)
 
-**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
-
 ## Frequently asked questions
 
 Who is the best mid laner in MLBB right now?

@@ -51,10 +51,6 @@ Vessel of Deceit
 
 [![](/images/skins/cards/hanabi/vessel-of-rage.webp)Сосуд яростиХанаби · 2023](https://boostmlbb.ru/skins/hanabi/vessel-of-rage.html)
 
-**Сколько стоит буст на герое Эймон?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Сосуд обмана» на Эймона?

@@ -51,10 +51,6 @@ Panigale V4S Rider
 
 [![](/images/skins/cards/irithel/monster-sp-rider.webp)Гонщица на Monster SPИритель · 2023](https://boostmlbb.ru/skins/irithel/monster-sp-rider.html)[![](/images/skins/cards/leomord/diavel-v4-rider.webp)Гонщик на Diavel V4Леоморд · 2023](https://boostmlbb.ru/skins/leomord/diavel-v4-rider.html)
 
-**Сколько стоит буст на герое Бенедетта?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Гонщица на Panigale V4S» на Бенедетту?

@@ -461,10 +461,6 @@ Standing in front of a wall of clues, Fredrinn stared at the magic compass in hi
 
 "As long as the pointer's still spinning, I will not give up."
 
-**How much is a boost on Fredrinn?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Fredrinn in MLBB?

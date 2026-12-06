@@ -41,10 +41,6 @@ Shifting Sand
 
 [![](/images/skins/cards/ixia/dynamic-streak.webp)Динамичная полосаИсключительный · 2024](https://boostmlbb.ru/skins/ixia/dynamic-streak.html)[![](/images/skins/cards/ixia/shifting-sand.webp)Зыбучий песокОбычный · 2023](https://boostmlbb.ru/skins/ixia/shifting-sand.html)
 
-**Сколько стоит буст на герое Иксия?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Зыбучий песок» на Иксию?

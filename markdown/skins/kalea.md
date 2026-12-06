@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/kalea/tideborn-sailor.webp)Морячка, рождённая приливом2026](https://boostmlbb.ru/skins/kalea/tideborn-sailor.html)[![](/images/skins/cards/kalea/sakura-haruno.webp)Сакура ХаруноГрандиозный · 2025](https://boostmlbb.ru/skins/kalea/sakura-haruno.html)[![](/images/skins/cards/kalea/shimmering-waves.webp)Мерцающие волныОбычный · 2025](https://boostmlbb.ru/skins/kalea/shimmering-waves.html)
 
-**Сколько стоит буст на герое Калеа?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Калеа?

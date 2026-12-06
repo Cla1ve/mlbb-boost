@@ -52,10 +52,6 @@ The same skin in other colours. A painted version needs the skin itself.
 
 [![](/images/skins/cards/miya/honor.webp)HonorMiya · 2017](https://boostmlbb.ru/en/skins/miya/honor.html)
 
-**How much is a rank boost on Eudora?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Vivo Selfie Goddess skin for Eudora?

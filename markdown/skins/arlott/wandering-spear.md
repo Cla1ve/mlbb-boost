@@ -41,10 +41,6 @@ Wandering Spear
 
 [![](/images/skins/cards/arlott/aeon-of-twilight.webp)Эон сумерекИзысканный · 2025](https://boostmlbb.ru/skins/arlott/aeon-of-twilight.html)[![](/images/skins/cards/arlott/fury-of-the-deep.webp)Ярость глубинИсключительный · 2023](https://boostmlbb.ru/skins/arlott/fury-of-the-deep.html)[![](/images/skins/cards/arlott/wandering-spear.webp)Странствующее копьёОбычный · 2023](https://boostmlbb.ru/skins/arlott/wandering-spear.html)
 
-**Сколько стоит буст на герое Арлотт?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Странствующее копьё» на Арлотта?

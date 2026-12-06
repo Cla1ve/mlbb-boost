@@ -403,10 +403,6 @@ That's no longer important.
 
 Because her courage and gentleness have become stronger than steel, forever protecting the city.
 
-**How much is a boost on Lolita?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Lolita in MLBB?

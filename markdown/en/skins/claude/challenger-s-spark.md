@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/claude/mecha-dragon.webp)Mecha DragonExquisite · 2025](https://boostmlbb.ru/en/skins/claude/mecha-dragon.html)[![](/images/skins/cards/claude/cosmic-blaze.webp)Cosmic BlazeGrand · 2024](https://boostmlbb.ru/en/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/claude/challenger-s-spark.webp)Challenger's SparkDeluxe · 2024](https://boostmlbb.ru/en/skins/claude/challenger-s-spark.html)[![](/images/skins/cards/claude/heart-aflame.webp)Heart AflameDeluxe · 2024](https://boostmlbb.ru/en/skins/claude/heart-aflame.html)[![](/images/skins/cards/claude/blazing-trace.webp)Blazing TraceDeluxe · 2024](https://boostmlbb.ru/en/skins/claude/blazing-trace.html)[![](/images/skins/cards/claude/earth-s-mightiest.webp)Earth's MightiestExceptional · 2024](https://boostmlbb.ru/en/skins/claude/earth-s-mightiest.html)[![](/images/skins/cards/claude/christmas-carnival.webp)Christmas CarnivalExceptional · 2024](https://boostmlbb.ru/en/skins/claude/christmas-carnival.html)[![](/images/skins/cards/claude/lifeguard.webp)LifeguardExceptional · 2024](https://boostmlbb.ru/en/skins/claude/lifeguard.html)[![](/images/skins/cards/claude/golden-bullet.webp)Golden BulletCommon · 2022](https://boostmlbb.ru/en/skins/claude/golden-bullet.html)[![](/images/skins/cards/claude/bad-bro.webp)Bad BroGrand · 2020](https://boostmlbb.ru/en/skins/claude/bad-bro.html)[![](/images/skins/cards/claude/plunderous-pirate.webp)Plunderous PirateExceptional · 2018](https://boostmlbb.ru/en/skins/claude/plunderous-pirate.html)
 
-**How much is a rank boost on Claude?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Challenger's Spark skin for Claude?

@@ -51,10 +51,6 @@ Neobeast Fredrinn
 
 [![](/images/skins/cards/lylia/neobeast-lylia.webp)Лилия NeobeastЛилия · 2023](https://boostmlbb.ru/skins/lylia/neobeast-lylia.html)
 
-**Сколько стоит буст на герое Фредрин?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Фредрин Neobeast» на Фредрина?

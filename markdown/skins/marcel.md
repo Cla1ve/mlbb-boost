@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/marcel/split-shadows.webp)Расколотые тениОбычный · 2026](https://boostmlbb.ru/skins/marcel/split-shadows.html)
 
-**Сколько стоит буст на герое Марсель?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Марселя?

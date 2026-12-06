@@ -44,10 +44,6 @@ Locomotive
 
 [![](/images/skins/cards/estes/white-crane.webp)Белый журавльЭстес · 2018](https://boostmlbb.ru/skins/estes/white-crane.html)
 
-**Сколько стоит буст на герое Франко?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Локомотив» на Франко?

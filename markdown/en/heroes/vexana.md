@@ -444,10 +444,6 @@ Vexana firmly believed that one day, she would find a way to revert the curse…
 
 These are the southern lands blessed by the old gods, where rainstorms come and go, and silvery grass bathes in the moonlight's glow.
 
-**How much is a boost on Vexana?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Vexana in MLBB?

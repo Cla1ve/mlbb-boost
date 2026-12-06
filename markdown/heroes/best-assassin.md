@@ -636,10 +636,6 @@ D
 5.  [![](/images/heroes/atlas.webp)Атлас4 из 29](https://boostmlbb.ru/heroes/atlas.html)
 6.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший убийца в MLBB сейчас?

@@ -153,10 +153,6 @@ Live server 2.2.23 (Dec 2) · test server 2.2.38
 
 The last patch you playedPatch 2.2.23 · November 11, 2026Patch 2.2.16a · October 14, 2026Patch 2.2.16 · September 16, 2026Patch 2.1.95a · August 25, 2026Patch 2.1.95 · August 4, 2026Patch 2.1.90 · July 2, 2026Patch 2.1.88 · June 17, 2026Patch 2.1.67a · May 14, 2026Patch 2.1.67 · April 22, 2026Patch 2.1.61 · March 11, 2026Patch 2.1.47 · January 28, 2026Patch 2.1.40 · December 25, 2025Patch 2.1.30 · November 4, 2025
 
-**Did the patch shake up the meta?**A booster can climb for you while you get used to the changes. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=standard)
-
 ## Frequently asked questions
 
 What is the current MLBB patch?

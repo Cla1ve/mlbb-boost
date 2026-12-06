@@ -399,10 +399,6 @@ Despite having faced a battalion of demons, the Demon Queen herself, and unwitti
 
 He finally found himself and learned to smile genuinely again.
 
-**How much is a boost on Julian?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Julian in MLBB?

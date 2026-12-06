@@ -31,10 +31,6 @@ Released in the Naruto Shippuden event. Limited skins come back in event draws f
 
 [![](/images/skins/cards/gusion/minato-namikaze.webp)Minato NamikazeGusion](https://boostmlbb.ru/en/skins/gusion/minato-namikaze.html)
 
-**How much is a rank boost on Julian?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Itachi Uchiha skin for Julian?

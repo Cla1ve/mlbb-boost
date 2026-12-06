@@ -448,10 +448,6 @@ Now Sora carries clouds that will never fade in his palms, as eternal as the det
 
 "Ninety-nine oases crossed, ninety-nine sandstorms weathered..."
 
-**How much is a boost on Sora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Sora in MLBB?

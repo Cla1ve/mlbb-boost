@@ -50,10 +50,6 @@ Mistbender Nana
 
 [![](/images/skins/cards/aldous/mistbender-aldous.webp)Алдос, закли­натель туманаАлдос · 2023](https://boostmlbb.ru/skins/aldous/mistbender-aldous.html)
 
-**Сколько стоит буст на герое Нана?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Нана, заклинательница тумана» на Нану?

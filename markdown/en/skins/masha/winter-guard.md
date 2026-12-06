@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/masha/mai-shiranui.webp)Mai ShiranuiGrand · 2024](https://boostmlbb.ru/en/skins/masha/mai-shiranui.html)[![](/images/skins/cards/masha/rogue-talon.webp)Rogue TalonExceptional · 2022](https://boostmlbb.ru/en/skins/masha/rogue-talon.html)[![](/images/skins/cards/masha/spirited-gauntlet.webp)Spirited GauntletCommon · 2020](https://boostmlbb.ru/en/skins/masha/spirited-gauntlet.html)[![](/images/skins/cards/masha/dragon-armor.webp)Dragon ArmorDeluxe · 2020](https://boostmlbb.ru/en/skins/masha/dragon-armor.html)[![](/images/skins/cards/masha/combat-maiden.webp)Combat MaidenExceptional · 2020](https://boostmlbb.ru/en/skins/masha/combat-maiden.html)[![](/images/skins/cards/masha/winter-guard.webp)Winter GuardCommon · 2019](https://boostmlbb.ru/en/skins/masha/winter-guard.html)
 
-**How much is a rank boost on Masha?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Winter Guard skin for Masha?

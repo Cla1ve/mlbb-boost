@@ -47,10 +47,6 @@ M-World Ling
 
 [![](/images/skins/cards/yin/m-world-yin.webp)Инь M-WorldИнь · 2022](https://boostmlbb.ru/skins/yin/m-world-yin.html)[![](/images/skins/cards/wanwan/m-world-wanwan.webp)Ванван M-WorldВанван · 2022](https://boostmlbb.ru/skins/wanwan/m-world-wanwan.html)
 
-**Сколько стоит буст на герое Линг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Линг M-World» на Линга?

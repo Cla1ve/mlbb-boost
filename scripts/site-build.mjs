@@ -16,6 +16,7 @@ import { skinGuides } from './skin-pages.mjs';
 import { patchModel } from './patch-model.mjs';
 import { patchGuides } from './patch-pages.mjs';
 import { m8Guides } from './m8-section.mjs';
+import { offerKit } from './offer-banners.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://boostmlbb.ru';
@@ -93,6 +94,75 @@ config.guides.push({
   en: ['MLBB nickname and font generator | MLBB Boost', 'Create a Mobile Legends nickname by name, hero or style. Preview fonts and copy your favorite.', '']
 });
 const data = JSON.parse(await read('content/public-data.json'));
+// The two offers (scripts/offer-banners.mjs): the boost price and the world title before the season.
+const offerData = JSON.parse(await read('content/offer-banners.json'));
+const offers = offerKit({ publicData: data, offers: offerData });
+const heroBySlug = Object.fromEntries(heroesData.heroes.map(hero => [hero.slug, hero]));
+// Both offers on every catalog page and on the main pages (owner, 06.12.2026). The world title sits near the top:
+// a strip under a profile head, or the full block after the first part of a hub. The boost price takes the place of
+// the old price block, or closes the content. Pages that already are the price (calculator, prices, landings) get the world title only.
+function placeOffers(document, file, guide, lang) {
+  const main = document.querySelector('main');
+  if (!main) return;
+  const make = html => { const box = document.createElement('div'); box.innerHTML = html; return box.firstElementChild; };
+  const parts = file.split('/');
+  const section = parts[0];
+  const slug = parts[1]?.replace(/\.html$/, '');
+  const hero = ['heroes', 'skins'].includes(section) && heroBySlug[slug] && offerData.heroes[slug] ? slug : null;
+  const names = hero && { en: heroBySlug[hero].en };
+  const world = strip => make(offers.world({ lang, hero, names, strip }));
+  const generated = node => { node.setAttribute('data-seo-generated', 'offers'); return node; };
+  // Some pages stack full-width sections, each with its own .container: an offer placed between them gets one too.
+  const contained = node => {
+    if (!node.parentElement.closest('.container')) { const box = document.createElement('div'); box.className = 'container'; node.replaceWith(box); box.append(node); }
+    return node;
+  };
+  if (!guide) {
+    // Main pages are their own source: their offers carry data-seo-generated and are rebuilt every time.
+    if (file === 'index.html') {
+      const band = document.createElement('section'); band.className = 'offers-band';
+      const inner = document.createElement('div'); inner.className = 'container'; inner.append(world(false)); band.append(inner);
+      main.querySelector(':scope > section.hero')?.after(generated(band));
+    }
+    if (['prices.html', 'services.html'].includes(file)) main.querySelector(':scope > div.container')?.append(generated(world(false)));
+    return;
+  }
+  if (guide.kind === 'service') { main.querySelector('.lp-body')?.append(world(false)); return; }
+  const article = main.querySelector('article');
+  if (!article) return;
+  // 1. The price: every old price block becomes the new one, with the same link and title. A hero page names the hero.
+  const titleHtml = hero && (lang === 'en' ? `How much is a boost <em>on ${escape(heroBySlug[hero].en)}</em>?` : `Сколько стоит буст <em>на ${escape(offerData.heroes[hero].prep)}</em>?`);
+  const price = (href, title, offer = 'profile') => make(offers.price({ lang, title, titleHtml, href, hero, seed: file, offer, position: 'profile' }));
+  let priced = false;
+  for (const node of article.querySelectorAll('aside.hero-cta')) {
+    const href = node.querySelector('a[href*="order.html"]')?.getAttribute('href') || '/order.html?type=standard';
+    node.replaceWith(price(href, node.querySelector('strong')?.textContent.trim()));
+    priced = true;
+  }
+  // The glossary and the nickname tool end with two cards (a guide, the price): the price card becomes the full offer under them.
+  for (const card of main.querySelectorAll('.nickname-guide a[data-rank-offer]')) {
+    const block = price(card.getAttribute('href'), card.querySelector('strong')?.textContent.trim(), card.dataset.rankOffer);
+    card.closest('.nickname-guide').after(block);
+    contained(block);
+    card.remove();
+    priced = true;
+  }
+  if (!priced) {
+    const faq = article.querySelector(':scope > section.seo-faq');
+    const block = price('/order.html?type=standard', lang === 'en' ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?');
+    if (faq) faq.before(block); else article.append(block);
+    contained(block);
+  }
+  // 2. The world title.
+  const after = (selector, strip = false) => { const anchor = main.querySelector(selector); if (anchor) { const block = world(strip); anchor.after(block); contained(block); } return Boolean(anchor); };
+  if (file === 'heroes/index.html') after('details.tier-method');
+  else if (article.querySelector('.list-page')) after('.list-page > section');
+  else if (['patches/index.html', 'patches/test/index.html'].includes(file)) after('.pt-servers');
+  else if (file === 'm8/index.html') after('#m8-live');
+  // The nickname tool: nothing between the tool and its results (owner, 29.11); both offers close the page.
+  else if (guide.kind === 'tool') { const block = world(false); main.querySelector('.bo').parentElement.after(block); contained(block); }
+  else after('article > header', true);
+}
 const changedDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(data.checkedAt));
 const context = vm.createContext({ window: { MLBB_DICT: {} } });
 for (const file of ['i18n-dict', 'i18n-reviews', 'i18n-legal', 'i18n-legal-body']) vm.runInContext(await read(`js/${file}.js`), context);
@@ -521,6 +591,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const title = fullTitle.length > 70 ? fullTitle.replace(/\s+\|\s+MLBB Boost(?: - boostmlbb\.ru)?$/, '') : fullTitle;
     const description = metadata?.[1] || (lang === 'en' ? translate(document.querySelector('meta[name="description"]')?.content || '', file) : document.querySelector('meta[name="description"]')?.content || '');
     if (guide) document.querySelector('main').innerHTML = guideArticle(guide, lang);
+    placeOffers(document, file, guide, lang);
     if (guide?.kind === 'tool' || guide?.kind === 'glossary') {
       for (const href of ['/styles/arena.css?v=9','/styles/journal.css?v=7','/styles/nicknames.css?v=9', ...(guide.kind === 'glossary' ? ['/styles/glossary.css?v=1'] : [])]) {
         const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style);
@@ -631,6 +702,11 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const font = document.createElement('link'); font.rel = 'preload'; font.href = '/fonts/golos-cyrillic.woff2'; font.setAttribute('as', 'font'); font.type = 'font/woff2'; font.setAttribute('crossorigin', '');
       document.querySelector('link[rel="stylesheet"]')?.before(font);
     }
+    document.querySelectorAll('link[href*="/styles/offers.css"], script[src*="/js/offers.js"]').forEach(node => node.remove());
+    if (document.querySelector('main .bo, main .wo')) {
+      const offerStyle = document.createElement('link'); offerStyle.rel = 'stylesheet'; offerStyle.href = '/styles/offers.css?v=1'; document.head.append(offerStyle);
+      const offerScript = document.createElement('script'); offerScript.src = '/js/offers.js?v=1'; offerScript.setAttribute('defer', ''); document.head.append(offerScript);
+    }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();
     const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=40'; document.head.append(interfaceStyle);
     document.querySelector('script[src*="/js/ui.js"]')?.remove();
@@ -643,7 +719,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '33' : asset.pathname === '/js/consent.js' ? '36' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '37' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '33' : asset.pathname === '/js/consent.js' ? '37' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }
@@ -742,7 +818,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const output = lang === 'en' ? 'en/' + file : file;
     await save(output, '<!DOCTYPE html>\n' + document.documentElement.outerHTML + '\n');
     const mainCopy = main.cloneNode(true);
-    mainCopy.querySelectorAll('script, style, .loader, #particles-js, .hero-gradient-overlay, .hero-character, .effects-toggle, .price-format-bar').forEach(el => el.remove());
+    mainCopy.querySelectorAll('script, style, .loader, #particles-js, .hero-gradient-overlay, .hero-character, .effects-toggle, .price-format-bar, .bo, .wo, .offers-band').forEach(el => el.remove());
     for (const anchor of mainCopy.querySelectorAll('a[href]')) anchor.href = new URL(anchor.getAttribute('href'), origin).href;
     const text = markdown.turndown(mainCopy.innerHTML).replace(/[\t ]+$/gm, '');
     await save(mdPath.slice(1), `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\ncanonical: ${canonical}\nlanguage: ${lang}\n---\n\n${text}\n`);

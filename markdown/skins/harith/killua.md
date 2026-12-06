@@ -51,10 +51,6 @@ Killua
 
 [![](/images/skins/cards/cecilion/hisoka.webp)ХисокаСесилион · 2025](https://boostmlbb.ru/skins/cecilion/hisoka.html)[![](/images/skins/cards/dyrroth/gon.webp)ГонДариус · 2025](https://boostmlbb.ru/skins/dyrroth/gon.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаДжулиан · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)
 
-**Сколько стоит буст на герое Харит?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Киллуа» на Харита?

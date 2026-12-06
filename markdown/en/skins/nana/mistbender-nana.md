@@ -48,10 +48,6 @@ Released
 
 [![](/images/skins/cards/aldous/mistbender-aldous.webp)Mistbender AldousAldous · 2023](https://boostmlbb.ru/en/skins/aldous/mistbender-aldous.html)
 
-**How much is a rank boost on Nana?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Mistbender Nana skin for Nana?

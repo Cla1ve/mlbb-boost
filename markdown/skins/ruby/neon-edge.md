@@ -44,10 +44,6 @@ Neon Edge
 
 [![](/images/skins/cards/hanabi/twin-crescent.webp)Двойной полумесяцХанаби · 2026](https://boostmlbb.ru/skins/hanabi/twin-crescent.html)[![](/images/skins/cards/ruby/crescent-dervish.webp)Дервиш полумесяцаРуби · 2025](https://boostmlbb.ru/skins/ruby/crescent-dervish.html)
 
-**Сколько стоит буст на герое Руби?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Неоновый клинок» на Руби?

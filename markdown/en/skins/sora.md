@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/sora/azure-cloud.webp)Azure CloudCommon · 2025](https://boostmlbb.ru/en/skins/sora/azure-cloud.html)
 
-**How much is a rank boost on Sora?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Sora have?

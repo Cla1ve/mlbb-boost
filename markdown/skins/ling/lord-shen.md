@@ -51,10 +51,6 @@ Lord Shen
 
 [![](/images/skins/cards/thamuz/general-kai.webp)Генерал КайТамуз · 2023](https://boostmlbb.ru/skins/thamuz/general-kai.html)[![](/images/skins/cards/akai/kung-fu-panda.webp)Кунг-фу ПандаАкай · 2022](https://boostmlbb.ru/skins/akai/kung-fu-panda.html)
 
-**Сколько стоит буст на герое Линг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Лорд Шэнь» на Линга?

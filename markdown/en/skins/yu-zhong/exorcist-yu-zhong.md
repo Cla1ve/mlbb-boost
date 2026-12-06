@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/hayabusa/exorcist-hayabusa.webp)Exorcist HayabusaHayabusa · 2024](https://boostmlbb.ru/en/skins/hayabusa/exorcist-hayabusa.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Exorcist GrangerGranger · 2023](https://boostmlbb.ru/en/skins/granger/exorcist-granger.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraKagura · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)
 
-**How much is a rank boost on Yu Zhong?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Exorcist Yu Zhong skin for Yu Zhong?

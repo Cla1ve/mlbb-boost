@@ -650,10 +650,6 @@ D
 5.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
 6.  [![](/images/heroes/valir.webp)Валир5 из 30](https://boostmlbb.ru/heroes/valir.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший мидер в MLBB сейчас?

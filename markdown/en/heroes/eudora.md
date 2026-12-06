@@ -506,10 +506,6 @@ She now knew herself, and had finally learned to face herself with peace in her 
 
 Eudora cut her long hair, which she had been growing for many years, and raised her Elven ears high and proud. She vowed to return to Ulturia School and tell all those who could not accept her: I know who I am, and you will one day find out who I am going to become.
 
-**How much is a boost on Eudora?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Eudora in MLBB?

@@ -44,10 +44,6 @@ Released
 
 [![](/images/skins/cards/helcurt/scorpio.webp)ScorpioHelcurt · 2019](https://boostmlbb.ru/en/skins/helcurt/scorpio.html)[![](/images/skins/cards/lunox/libra.webp)LibraLunox · 2019](https://boostmlbb.ru/en/skins/lunox/libra.html)[![](/images/skins/cards/badang/leo.webp)LeoBadang · 2019](https://boostmlbb.ru/en/skins/badang/leo.html)[![](/images/skins/cards/zhask/cancer.webp)CancerZhask · 2019](https://boostmlbb.ru/en/skins/zhask/cancer.html)[![](/images/skins/cards/selena/gemini-shadow.webp)Gemini - ShadowSelena · 2019](https://boostmlbb.ru/en/skins/selena/gemini-shadow.html)[![](/images/skins/cards/karina/gemini-halo.webp)Gemini - HaloKarina · 2019](https://boostmlbb.ru/en/skins/karina/gemini-halo.html)[![](/images/skins/cards/minotaur/taurus.webp)TaurusMinotaur · 2019](https://boostmlbb.ru/en/skins/minotaur/taurus.html)[![](/images/skins/cards/hilda/aries.webp)AriesHilda · 2019](https://boostmlbb.ru/en/skins/hilda/aries.html)
 
-**How much is a rank boost on Martis?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Capricorn skin for Martis?

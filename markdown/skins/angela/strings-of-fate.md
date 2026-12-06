@@ -51,10 +51,6 @@ Strings of Fate
 
 [![](/images/skins/cards/lancelot/guardian-of-the-shrine.webp)Страж святилищаЛанселот · 2025](https://boostmlbb.ru/skins/lancelot/guardian-of-the-shrine.html)[![](/images/skins/cards/karrie/breath-of-naraka.webp)Дыхание НаракиКэрри · 2025](https://boostmlbb.ru/skins/karrie/breath-of-naraka.html)
 
-**Сколько стоит буст на герое Ангела?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Нити судьбы» на Ангелу?

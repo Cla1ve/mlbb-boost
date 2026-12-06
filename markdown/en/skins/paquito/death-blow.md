@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/paquito/fist-of-glory.webp)Fist of GloryDeluxe · 2024](https://boostmlbb.ru/en/skins/paquito/fist-of-glory.html)[![](/images/skins/cards/paquito/terry-bogard.webp)Terry BogardGrand · 2024](https://boostmlbb.ru/en/skins/paquito/terry-bogard.html)[![](/images/skins/cards/paquito/blazing-tiger.webp)Blazing TigerExquisite · 2023](https://boostmlbb.ru/en/skins/paquito/blazing-tiger.html)[![](/images/skins/cards/paquito/fist-of-light.webp)Fist of LightExceptional · 2022](https://boostmlbb.ru/en/skins/paquito/fist-of-light.html)[![](/images/skins/cards/paquito/fulgent-punch.webp)Fulgent PunchExceptional · 2022](https://boostmlbb.ru/en/skins/paquito/fulgent-punch.html)[![](/images/skins/cards/paquito/underground-boxer.webp)Underground BoxerExceptional · 2021](https://boostmlbb.ru/en/skins/paquito/underground-boxer.html)[![](/images/skins/cards/paquito/manny-pacquiao.webp)Manny PacquiaoDeluxe · 2021](https://boostmlbb.ru/en/skins/paquito/manny-pacquiao.html)[![](/images/skins/cards/paquito/death-blow.webp)Death BlowCommon · 2021](https://boostmlbb.ru/en/skins/paquito/death-blow.html)
 
-**How much is a rank boost on Paquito?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Death Blow skin for Paquito?

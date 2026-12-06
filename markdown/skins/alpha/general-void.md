@@ -47,10 +47,6 @@ General Void
 
 [![](/images/skins/cards/moskov/doom-incarnate.webp)Воплощение рокаМосков · 2023](https://boostmlbb.ru/skins/moskov/doom-incarnate.html)[![](/images/skins/cards/leomord/shadow-knight.webp)Рыцарь тениЛеоморд · 2023](https://boostmlbb.ru/skins/leomord/shadow-knight.html)[![](/images/skins/cards/selena/lady-vengeance.webp)Леди МестьСелена · 2021](https://boostmlbb.ru/skins/selena/lady-vengeance.html)
 
-**Сколько стоит буст на герое Альфа?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Генерал Пустота» на Альфу?

@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroJulian · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/xavier/satoru-gojo.webp)Satoru GojoXavier · 2023](https://boostmlbb.ru/en/skins/xavier/satoru-gojo.html)[![](/images/skins/cards/yin/yuji-itadori.webp)Yuji ItadoriYin · 2023](https://boostmlbb.ru/en/skins/yin/yuji-itadori.html)
 
-**How much is a rank boost on Melissa?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Nobara Kugisaki skin for Melissa?

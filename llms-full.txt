@@ -3700,10 +3700,6 @@ Collector skins are limited: after their month they come back only in later coll
 
 Other series[Legend](https://boostmlbb.ru/en/skins/legend.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 What is the next Collector skin in MLBB?
@@ -3792,10 +3788,6 @@ Alpha (Revenant of Roses), Guinevere (Psion of Tomorrow), Granger (Starfall Knig
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How do you get a Legend skin in MLBB?
@@ -3871,10 +3863,6 @@ After the event
 The skins leave the game shop and come back only in later Aspirants events.
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[Legend](https://boostmlbb.ru/en/skins/legend.html)[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
-
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 
 ## Frequently asked questions
 
@@ -3990,10 +3978,6 @@ The draw follows the zodiac sign of the month, so each skin returns about once a
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[Legend](https://boostmlbb.ru/en/skins/legend.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How does the Zodiac Summon work?
@@ -4087,10 +4071,6 @@ In the returning-friends event you can let a friend use your skins: link account
 ## Skin series
 
 [![](/images/skins/cards/bruno/the-purifier.webp)**Collector**63 skins](https://boostmlbb.ru/en/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Legend**16 skins](https://boostmlbb.ru/en/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**The Aspirants**10 skins](https://boostmlbb.ru/en/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Zodiac**13 skins](https://boostmlbb.ru/en/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**StarLight**117 skins](https://boostmlbb.ru/en/news/mlbb-starlight/)
-
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
 
 ## Frequently asked questions
 
@@ -4259,10 +4239,6 @@ Live server 2.2.23 (Dec 2) · test server 2.2.38
 ## Been away?
 
 The last patch you playedPatch 2.2.23 · November 11, 2026Patch 2.2.16a · October 14, 2026Patch 2.2.16 · September 16, 2026Patch 2.1.95a · August 25, 2026Patch 2.1.95 · August 4, 2026Patch 2.1.90 · July 2, 2026Patch 2.1.88 · June 17, 2026Patch 2.1.67a · May 14, 2026Patch 2.1.67 · April 22, 2026Patch 2.1.61 · March 11, 2026Patch 2.1.47 · January 28, 2026Patch 2.1.40 · December 25, 2025Patch 2.1.30 · November 4, 2025
-
-**Did the patch shake up the meta?**A booster can climb for you while you get used to the changes. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=standard)
 
 ## Frequently asked questions
 
@@ -4528,10 +4504,6 @@ The patch notes say this change is already live on all servers.
 
     ](https://boostmlbb.ru/en/patches/test/2-2-32.html)
 
-**Did the patch shake up the meta?**A booster can climb for you while you get used to the changes. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=standard)
-
 ## Frequently asked questions
 
 When do test server changes reach the game?
@@ -4752,10 +4724,6 @@ Match details
 Picked or banned by professional teams: share of 1042 tournament games over 30 days. [Tier list](https://boostmlbb.ru/en/heroes/)
 
 [![](/images/heroes/masha.webp)**Masha**99% · tier S](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/freya.webp)**Freya**90% · tier S](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**86% · tier S](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/kalea.webp)**Kalea**80% · tier S](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/atlas.webp)**Atlas**78% · tier S](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/nolan.webp)**Nolan**76% · tier S](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/esmeralda.webp)**Esmeralda**75% · tier S](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/aulus.webp)**Aulus**72% · tier S](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**71% · tier S](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**69% · tier A](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/paquito.webp)**Paquito**68% · tier S](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/carmilla.webp)**Carmilla**66% · tier S](https://boostmlbb.ru/en/heroes/carmilla.html)
-
-**How much is a boost to Immortal?**Pick your rank now: the calculator shows the price right away.
-
-[![](/images/ranks/Mythical_Immortal.webp)Calculate price](https://boostmlbb.ru/en/order.html?type=standard&to=immortal&ts=100)
 
 ## Frequently asked questions
 
@@ -7204,7 +7172,7 @@ What is joki in MLBB?
 
 Indonesian slang for a paid rank boost where someone plays your account. In the Philippines that player is often called a pilot.
 
-[![](/images/mlbb/filters/jungle.webp)**MLBB beginner guide**Roles, first heroes, modes and ranks in one route](https://boostmlbb.ru/en/news/mlbb-beginner-guide/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the siteCalculate price](https://boostmlbb.ru/en/order.html?type=standard)
+[![](/images/mlbb/filters/jungle.webp)**MLBB beginner guide**Roles, first heroes, modes and ranks in one route](https://boostmlbb.ru/en/news/mlbb-beginner-guide/)
 
 ---
 
@@ -7267,4 +7235,4 @@ Copy name
 
 Check the name in the rename field before buying a card: the game tells you right away if a character is not allowed.
 
-[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)[![](/images/ranks/Mythical_Immortal.webp)**How much does a rank boost cost?**Pick your current rank and target, the price shows up on the siteCalculate price](https://boostmlbb.ru/en/order.html?type=standard)
+[📖**How to change your nickname in MLBB**Where to find the rename option and what a Rename Card costs](https://boostmlbb.ru/en/news/mlbb-change-nickname/)

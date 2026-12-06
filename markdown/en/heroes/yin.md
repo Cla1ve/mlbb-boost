@@ -404,10 +404,6 @@ With a final glance at the place where he'd lived for seventeen years, Yin said 
 
 As so, the youngster left Floral Falls alone in seeking a way to rid himself of the Evil God …
 
-**How much is a boost on Yin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Yin in MLBB?

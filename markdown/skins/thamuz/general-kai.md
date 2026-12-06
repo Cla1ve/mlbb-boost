@@ -51,10 +51,6 @@ General Kai
 
 [![](/images/skins/cards/ling/lord-shen.webp)Лорд ШэньЛинг · 2022](https://boostmlbb.ru/skins/ling/lord-shen.html)[![](/images/skins/cards/akai/kung-fu-panda.webp)Кунг-фу ПандаАкай · 2022](https://boostmlbb.ru/skins/akai/kung-fu-panda.html)
 
-**Сколько стоит буст на герое Тамуз?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Генерал Кай» на Тамуза?

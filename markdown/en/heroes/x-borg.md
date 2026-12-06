@@ -368,10 +368,6 @@ Shut up, Rooney! Stop buzzing my ear! It's too late for your lies. Look, it's al
 
 Ah, a crimson morning.
 
-**How much is a boost on X.Borg?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters X.Borg in MLBB?

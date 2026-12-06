@@ -506,10 +506,6 @@ He told Lesley to step down, and then he hired some other aides.
 
 "The plan has changed. Our next plan will revolve around Harley..."
 
-**How much is a boost on Harley?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Harley in MLBB?

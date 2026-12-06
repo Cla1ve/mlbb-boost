@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/nolan/the-navigator.webp)НавигаторГрандиозный · 2024](https://boostmlbb.ru/skins/nolan/the-navigator.html)[![](/images/skins/cards/nolan/fashion-mogul.webp)Магнат модыИсключительный · 2024](https://boostmlbb.ru/skins/nolan/fashion-mogul.html)[![](/images/skins/cards/nolan/voidwalker.webp)Странник пустотыОбычный · 2023](https://boostmlbb.ru/skins/nolan/voidwalker.html)
 
-**Сколько стоит буст на герое Нолан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Нолана?

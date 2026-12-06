@@ -48,10 +48,6 @@ Midnight's Allure
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Призрачное весельеЛилия · 2026](https://boostmlbb.ru/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/natan/sanguine-steward.webp)Кровавый распоря­дительНатан · 2026](https://boostmlbb.ru/skins/natan/sanguine-steward.html)[![](/images/skins/cards/benedetta/phantom-mirage.webp)Призрачный миражБенедетта · 2025](https://boostmlbb.ru/skins/benedetta/phantom-mirage.html)[![](/images/skins/cards/lesley/duchess-of-tides.webp)Герцогиня приливовЛесли · 2025](https://boostmlbb.ru/skins/lesley/duchess-of-tides.html)
 
-**Сколько стоит буст на герое Эйдора?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Чары полуночи» на Эйдору?

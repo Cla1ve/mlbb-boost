@@ -51,10 +51,6 @@ Kakashi Hatake
 
 [![](/images/skins/cards/kalea/sakura-haruno.webp)Сакура ХаруноКалеа · 2025](https://boostmlbb.ru/skins/kalea/sakura-haruno.html)[![](/images/skins/cards/lukas/naruto-uzumaki.webp)Наруто УзумакиЛукас · 2025](https://boostmlbb.ru/skins/lukas/naruto-uzumaki.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаСу Ё · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/vale/gaara.webp)ГаараВэйл · 2025](https://boostmlbb.ru/skins/vale/gaara.html)
 
-**Сколько стоит буст на герое Хаябуса?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Какаши Хатаке» на Хаябусу?

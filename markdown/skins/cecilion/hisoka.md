@@ -51,10 +51,6 @@ Hisoka
 
 [![](/images/skins/cards/dyrroth/gon.webp)ГонДариус · 2025](https://boostmlbb.ru/skins/dyrroth/gon.html)[![](/images/skins/cards/harith/killua.webp)КиллуаХарит · 2025](https://boostmlbb.ru/skins/harith/killua.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаДжулиан · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)
 
-**Сколько стоит буст на герое Сесилион?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Хисока» на Сесилиона?

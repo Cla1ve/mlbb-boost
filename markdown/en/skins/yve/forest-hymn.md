@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/yve/flame-lotus.webp)Flame LotusExceptional · 2025](https://boostmlbb.ru/en/skins/yve/flame-lotus.html)[![](/images/skins/cards/yve/ruin-protectress.webp)Ruin Pro­tectressCommon · 2022](https://boostmlbb.ru/en/skins/yve/ruin-protectress.html)[![](/images/skins/cards/yve/forest-hymn.webp)Forest HymnCommon · 2021](https://boostmlbb.ru/en/skins/yve/forest-hymn.html)
 
-**How much is a rank boost on Yve?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Forest Hymn skin for Yve?

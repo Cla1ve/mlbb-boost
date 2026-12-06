@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Imperatrix ArashiGrand · 2026](https://boostmlbb.ru/en/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/obsidia/magitech-wraith.webp)Magitech Wraith2026](https://boostmlbb.ru/en/skins/obsidia/magitech-wraith.html)[![](/images/skins/cards/obsidia/undying-remnants.webp)Undying RemnantsCommon · 2025](https://boostmlbb.ru/en/skins/obsidia/undying-remnants.html)
 
-**How much is a rank boost on Obsidia?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Undying Remnants skin for Obsidia?

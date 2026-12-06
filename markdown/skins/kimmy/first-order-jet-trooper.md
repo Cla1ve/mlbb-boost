@@ -51,10 +51,6 @@ First Order Jet Trooper
 
 [![](/images/skins/cards/argus/darth-vader.webp)Дарт ВейдерАргус · 2021](https://boostmlbb.ru/skins/argus/darth-vader.html)[![](/images/skins/cards/cyclops/master-yoda.webp)Мастер ЙодаЦиклоп · 2021](https://boostmlbb.ru/skins/cyclops/master-yoda.html)[![](/images/skins/cards/alucard/obi-wan-kenobi.webp)Оби-Ван КенобиАлукард · 2021](https://boostmlbb.ru/skins/alucard/obi-wan-kenobi.html)
 
-**Сколько стоит буст на герое Кимми?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Реактивный штурмовик Первого ордена» на Кимми?

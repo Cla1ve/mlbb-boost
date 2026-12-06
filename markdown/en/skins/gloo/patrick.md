@@ -47,10 +47,6 @@ Released
 
 [![](/images/skins/cards/cyclops/spongebob.webp)SpongeBobCyclops · 2025](https://boostmlbb.ru/en/skins/cyclops/spongebob.html)
 
-**How much is a rank boost on Gloo?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Patrick skin for Gloo?

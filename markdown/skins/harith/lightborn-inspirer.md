@@ -49,10 +49,6 @@ Lightborn - Inspirer
 
 [![](/images/skins/cards/granger/lightborn-overrider.webp)Рождённый светом: ПодавительГрейнджер · 2024](https://boostmlbb.ru/skins/granger/lightborn-overrider.html)[![](/images/skins/cards/fanny/lightborn-ranger.webp)Рождённая светом: РейнджерФанни · 2019](https://boostmlbb.ru/skins/fanny/lightborn-ranger.html)[![](/images/skins/cards/alucard/lightborn-striker.webp)Рождённый светом: УдарникАлукард · 2019](https://boostmlbb.ru/skins/alucard/lightborn-striker.html)[![](/images/skins/cards/tigreal/lightborn-defender.webp)Рождённый светом: ЗащитникТигрил · 2019](https://boostmlbb.ru/skins/tigreal/lightborn-defender.html)
 
-**Сколько стоит буст на герое Харит?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Рождённый светом: Вдохновитель» на Харита?

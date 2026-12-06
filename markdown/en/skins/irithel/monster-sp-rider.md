@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/benedetta/panigale-v4s-rider.webp)Panigale V4S RiderBenedetta · 2023](https://boostmlbb.ru/en/skins/benedetta/panigale-v4s-rider.html)[![](/images/skins/cards/leomord/diavel-v4-rider.webp)Diavel V4 RiderLeomord · 2023](https://boostmlbb.ru/en/skins/leomord/diavel-v4-rider.html)
 
-**How much is a rank boost on Irithel?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Monster SP Rider skin for Irithel?

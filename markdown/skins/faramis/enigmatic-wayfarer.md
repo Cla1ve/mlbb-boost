@@ -44,10 +44,6 @@ Enigmatic Wayfarer
 
 [![](/images/skins/cards/valentina/grand-gala.webp)Большой гала-вечерВалентина · 2025](https://boostmlbb.ru/skins/valentina/grand-gala.html)
 
-**Сколько стоит буст на герое Фарамис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Загадочный путник» на Фарамиса?

@@ -44,10 +44,6 @@ language: ru
 
 [![](/images/skins/cards/harith/evos-legends.webp)EVOS LegendsХарит · 2025](https://boostmlbb.ru/skins/harith/evos-legends.html)[![](/images/skins/cards/brody/apbren.webp)APBrenБроуди · 2024](https://boostmlbb.ru/skins/brody/apbren.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalЭстес · 2024](https://boostmlbb.ru/skins/estes/blacklist-international.html)[![](/images/skins/cards/chou/echo.webp)ECHOЧу · 2023](https://boostmlbb.ru/skins/chou/echo.html)
 
-**Сколько стоит буст на герое Ланселот?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Bren Esports» на Ланселота?

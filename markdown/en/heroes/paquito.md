@@ -453,10 +453,6 @@ It was then that Paquito shouldered his pack and prepared to hit the road once m
 
 He'd rely on his two fists. With them, he'd fight for the hopes and dreams of all who needed him.
 
-**How much is a boost on Paquito?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Paquito in MLBB?

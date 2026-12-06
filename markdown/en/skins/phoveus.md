@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/phoveus/matrix-maverick.webp)Matrix MaverickExceptional · 2025](https://boostmlbb.ru/en/skins/phoveus/matrix-maverick.html)[![](/images/skins/cards/phoveus/monolith-watcher.webp)Monolith WatcherCommon · 2021](https://boostmlbb.ru/en/skins/phoveus/monolith-watcher.html)
 
-**How much is a rank boost on Phoveus?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Phoveus have?

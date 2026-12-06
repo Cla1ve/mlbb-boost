@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/hayabusa/kakashi-hatake.webp)Kakashi HatakeHayabusa · 2025](https://boostmlbb.ru/en/skins/hayabusa/kakashi-hatake.html)[![](/images/skins/cards/kalea/sakura-haruno.webp)Sakura HarunoKalea · 2025](https://boostmlbb.ru/en/skins/kalea/sakura-haruno.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaSuyou · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/vale/gaara.webp)GaaraVale · 2025](https://boostmlbb.ru/en/skins/vale/gaara.html)
 
-**How much is a rank boost on Lukas?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Naruto Uzumaki skin for Lukas?

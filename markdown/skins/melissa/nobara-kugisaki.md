@@ -51,10 +51,6 @@ Nobara Kugisaki
 
 [![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроДжулиан · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/xavier/satoru-gojo.webp)Сатору ГоджоКсавьер · 2023](https://boostmlbb.ru/skins/xavier/satoru-gojo.html)[![](/images/skins/cards/yin/yuji-itadori.webp)Юдзи ИтадориИнь · 2023](https://boostmlbb.ru/skins/yin/yuji-itadori.html)
 
-**Сколько стоит буст на герое Мелисса?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Нобара Кугисаки» на Мелиссу?

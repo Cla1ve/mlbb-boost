@@ -491,10 +491,6 @@ But Clint only smiled and didn’t answer. That night, Clint rode on his old don
 
 He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
-**How much is a boost on Clint?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Clint in MLBB?

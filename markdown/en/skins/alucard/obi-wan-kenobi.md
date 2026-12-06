@@ -47,10 +47,6 @@ Released
 
 [![](/images/skins/cards/kimmy/first-order-jet-trooper.webp)First Order Jet TrooperKimmy · 2023](https://boostmlbb.ru/en/skins/kimmy/first-order-jet-trooper.html)[![](/images/skins/cards/argus/darth-vader.webp)Darth VaderArgus · 2021](https://boostmlbb.ru/en/skins/argus/darth-vader.html)[![](/images/skins/cards/cyclops/master-yoda.webp)Master YodaCyclops · 2021](https://boostmlbb.ru/en/skins/cyclops/master-yoda.html)
 
-**How much is a rank boost on Alucard?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Obi-Wan Kenobi skin for Alucard?

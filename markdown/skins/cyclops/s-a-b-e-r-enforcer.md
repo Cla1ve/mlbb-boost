@@ -51,10 +51,6 @@ S.A.B.E.R. Enforcer
 
 [![](/images/skins/cards/freya/s-a-b-e-r-manhunter.webp)Ловчая S.A.B.E.R.Фрейя · 2022](https://boostmlbb.ru/skins/freya/s-a-b-e-r-manhunter.html)[![](/images/skins/cards/johnson/s-a-b-e-r-automata.webp)Автомат S.A.B.E.R.Джонсон · 2018](https://boostmlbb.ru/skins/johnson/s-a-b-e-r-automata.html)[![](/images/skins/cards/layla/s-a-b-e-r-breacher.webp)Штурмовик S.A.B.E.R.Лейла · 2018](https://boostmlbb.ru/skins/layla/s-a-b-e-r-breacher.html)[![](/images/skins/cards/saber/s-a-b-e-r-regulator.webp)Регулятор S.A.B.E.R.Сабер · 2018](https://boostmlbb.ru/skins/saber/s-a-b-e-r-regulator.html)[![](/images/skins/cards/rafaela/s-a-b-e-r-savior.webp)Спаси­тельница S.A.B.E.R.Рафаэль · 2017](https://boostmlbb.ru/skins/rafaela/s-a-b-e-r-savior.html)
 
-**Сколько стоит буст на герое Циклоп?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Каратель S.A.B.E.R.» на Циклопа?

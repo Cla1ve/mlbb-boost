@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/harith/fashion-expert.webp)Fashion ExpertHarith · 2021](https://boostmlbb.ru/en/skins/harith/fashion-expert.html)
 
-**How much is a rank boost on Zilong?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Storm Rider skin for Zilong?

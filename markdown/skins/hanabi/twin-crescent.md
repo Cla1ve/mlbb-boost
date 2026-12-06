@@ -44,10 +44,6 @@ Twin Crescent
 
 [![](/images/skins/cards/ruby/neon-edge.webp)Неоновый клинокРуби · 2025](https://boostmlbb.ru/skins/ruby/neon-edge.html)[![](/images/skins/cards/ruby/crescent-dervish.webp)Дервиш полумесяцаРуби · 2025](https://boostmlbb.ru/skins/ruby/crescent-dervish.html)
 
-**Сколько стоит буст на герое Ханаби?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Двойной полумесяц» на Ханаби?

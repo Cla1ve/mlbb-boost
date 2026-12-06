@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/eudora/atomic-pop-eudora.webp)Atomic Pop EudoraEudora · 2023](https://boostmlbb.ru/en/skins/eudora/atomic-pop-eudora.html)
 
-**How much is a rank boost on Miya?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Atomic Pop Miya skin for Miya?

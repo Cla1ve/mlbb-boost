@@ -49,10 +49,6 @@ Song of Devotion
 
 [![](/images/skins/cards/lancelot/blade-of-devotion.webp)Клинок предан­ностиЛанселот · 2026](https://boostmlbb.ru/skins/lancelot/blade-of-devotion.html)
 
-**Сколько стоит буст на герое Одетта?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Песнь преданности» на Одетту?

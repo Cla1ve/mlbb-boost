@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)P.ACE CiciDeluxe · 2025](https://boostmlbb.ru/en/skins/cici/p-ace-cici.html)[![](/images/skins/cards/cici/circus-reverie.webp)Circus ReverieExceptional · 2025](https://boostmlbb.ru/en/skins/cici/circus-reverie.html)[![](/images/skins/cards/cici/whimsical-carnival.webp)Whimsical CarnivalCommon · 2023](https://boostmlbb.ru/en/skins/cici/whimsical-carnival.html)
 
-**How much is a rank boost on Cici?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Whimsical Carnival skin for Cici?

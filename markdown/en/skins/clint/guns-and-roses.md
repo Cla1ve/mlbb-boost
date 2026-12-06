@@ -43,10 +43,6 @@ Released
 
 [![](/images/skins/cards/claude/heart-aflame.webp)Heart AflameClaude · 2024](https://boostmlbb.ru/en/skins/claude/heart-aflame.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Alluring EnigmaGranger · 2024](https://boostmlbb.ru/en/skins/granger/alluring-enigma.html)[![](/images/skins/cards/silvanna/alluring-mystique.webp)Alluring MystiqueSilvanna · 2024](https://boostmlbb.ru/en/skins/silvanna/alluring-mystique.html)[![](/images/skins/cards/khufra/gentleman-thief.webp)Gentleman ThiefKhufra · 2023](https://boostmlbb.ru/en/skins/khufra/gentleman-thief.html)[![](/images/skins/cards/fanny/heart-afloat.webp)Heart AfloatFanny · 2022](https://boostmlbb.ru/en/skins/fanny/heart-afloat.html)[![](/images/skins/cards/carmilla/phantom-countess.webp)Phantom CountessCarmilla · 2021](https://boostmlbb.ru/en/skins/carmilla/phantom-countess.html)[![](/images/skins/cards/cecilion/phantom-count.webp)Phantom CountCecilion · 2021](https://boostmlbb.ru/en/skins/cecilion/phantom-count.html)[![](/images/skins/cards/esmeralda/lady-thief.webp)Lady ThiefEsmeralda · 2020](https://boostmlbb.ru/en/skins/esmeralda/lady-thief.html)
 
-**How much is a rank boost on Clint?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Guns and Roses skin for Clint?

@@ -33,10 +33,6 @@ language: ru
 
 [![](/images/skins/cards/odette/song-of-devotion.webp)Песнь предан­ностиИзысканный · 2026](https://boostmlbb.ru/skins/odette/song-of-devotion.html)[![](/images/skins/cards/odette/wisdom-of-the-stars.webp)Мудрость звёздИсключительный · 2024](https://boostmlbb.ru/skins/odette/wisdom-of-the-stars.html)[![](/images/skins/cards/odette/sage-of-the-currents.webp)Мудрица теченийДелюкс · 2020](https://boostmlbb.ru/skins/odette/sage-of-the-currents.html)[![](/images/skins/cards/odette/auspicious-charm.webp)Благая удачаИсключительный · 2019](https://boostmlbb.ru/skins/odette/auspicious-charm.html)[![](/images/skins/cards/odette/virgo.webp)ДеваДелюкс · 2019](https://boostmlbb.ru/skins/odette/virgo.html)[![](/images/skins/cards/odette/mermaid-princess.webp)Принцесса-русалкаИзысканный · 2018](https://boostmlbb.ru/skins/odette/mermaid-princess.html)[![](/images/skins/cards/odette/butterfly-goddess.webp)Богиня-бабочкаИсключительный · 2018](https://boostmlbb.ru/skins/odette/butterfly-goddess.html)[![](/images/skins/cards/odette/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2018](https://boostmlbb.ru/skins/odette/christmas-carnival.html)[![](/images/skins/cards/odette/black-swan.webp)Чёрный лебедьОбычный · 2017](https://boostmlbb.ru/skins/odette/black-swan.html)
 
-**Сколько стоит буст на герое Одетта?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Одетты?

@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/beatrix/sky-force-maverick.webp)Sky Force MaverickDeluxe · 2025](https://boostmlbb.ru/en/skins/beatrix/sky-force-maverick.html)[![](/images/skins/cards/beatrix/vibrant-fiesta.webp)Vibrant FiestaExceptional · 2023](https://boostmlbb.ru/en/skins/beatrix/vibrant-fiesta.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Stellar BrilianceGrand · 2022](https://boostmlbb.ru/en/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/beatrix/light-chaser.webp)Light ChaserDeluxe · 2022](https://boostmlbb.ru/en/skins/beatrix/light-chaser.html)[![](/images/skins/cards/beatrix/space-agent.webp)Space AgentExceptional · 2022](https://boostmlbb.ru/en/skins/beatrix/space-agent.html)[![](/images/skins/cards/beatrix/blitz-attack.webp)Blitz AttackCommon · 2021](https://boostmlbb.ru/en/skins/beatrix/blitz-attack.html)[![](/images/skins/cards/beatrix/x-factor.webp)X FactorCommon · 2021](https://boostmlbb.ru/en/skins/beatrix/x-factor.html)
 
-**How much is a rank boost on Beatrix?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the X Factor skin for Beatrix?

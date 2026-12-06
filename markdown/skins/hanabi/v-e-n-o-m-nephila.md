@@ -50,10 +50,6 @@ V.E.N.O.M. Nephila
 
 [![](/images/skins/cards/dyrroth/v-e-n-o-m-cobra.webp)Кобра V.E.N.O.M.Дариус · 2022](https://boostmlbb.ru/skins/dyrroth/v-e-n-o-m-cobra.html)[![](/images/skins/cards/grock/v-e-n-o-m-monitor-lizard.webp)Варан V.E.N.O.M.Грок · 2019](https://boostmlbb.ru/skins/grock/v-e-n-o-m-monitor-lizard.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)Импера­торский скорпион V.E.N.O.M.Госсен · 2019](https://boostmlbb.ru/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)Оса V.E.N.O.M.Ангела · 2019](https://boostmlbb.ru/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/harley/v-e-n-o-m-octopus.webp)Осьминог V.E.N.O.M.Харли · 2019](https://boostmlbb.ru/skins/harley/v-e-n-o-m-octopus.html)
 
-**Сколько стоит буст на герое Ханаби?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Нефила V.E.N.O.M.» на Ханаби?

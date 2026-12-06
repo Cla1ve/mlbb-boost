@@ -48,10 +48,6 @@ Released
 
 [![](/images/skins/cards/vexana/twisted-fairytale.webp)Twisted FairytaleVexana · 2024](https://boostmlbb.ru/en/skins/vexana/twisted-fairytale.html)
 
-**How much is a rank boost on Selena?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Curse of Cinder skin for Selena?

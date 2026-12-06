@@ -206,10 +206,6 @@ Picked or banned by professional teams: share of 1042 tournament games over 30 d
 
 [![](/images/heroes/masha.webp)**Masha**99% · tier S](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/freya.webp)**Freya**90% · tier S](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**86% · tier S](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/kalea.webp)**Kalea**80% · tier S](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/atlas.webp)**Atlas**78% · tier S](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/nolan.webp)**Nolan**76% · tier S](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/esmeralda.webp)**Esmeralda**75% · tier S](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/aulus.webp)**Aulus**72% · tier S](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**71% · tier S](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**69% · tier A](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/paquito.webp)**Paquito**68% · tier S](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/carmilla.webp)**Carmilla**66% · tier S](https://boostmlbb.ru/en/heroes/carmilla.html)
 
-**How much is a boost to Immortal?**Pick your rank now: the calculator shows the price right away.
-
-[![](/images/ranks/Mythical_Immortal.webp)Calculate price](https://boostmlbb.ru/en/order.html?type=standard&to=immortal&ts=100)
-
 ## Frequently asked questions
 
 When is M8 MLBB?

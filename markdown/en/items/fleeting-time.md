@@ -69,10 +69,6 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Fleeting Time cost and what does it build from?

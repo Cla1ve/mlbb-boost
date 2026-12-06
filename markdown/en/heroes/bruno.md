@@ -488,10 +488,6 @@ That is where the story ends.
 
 Bruno is no longer traveling these days, but he has never strayed from the path to true freedom.
 
-**How much is a boost on Bruno?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Bruno in MLBB?

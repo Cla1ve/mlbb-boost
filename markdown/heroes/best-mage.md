@@ -678,10 +678,6 @@ D
 5.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
 6.  [![](/images/heroes/odette.webp)Одетта5 из 32](https://boostmlbb.ru/heroes/odette.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?

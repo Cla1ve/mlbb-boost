@@ -44,10 +44,6 @@ Keyforged Champion
 
 [![](/images/skins/cards/x-borg/pecados-rioter.webp)Бунтарь ПекадосИкс.Борг · 2025](https://boostmlbb.ru/skins/x-borg/pecados-rioter.html)
 
-**Сколько стоит буст на герое Карина?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Чемпионка ключа» на Карину?

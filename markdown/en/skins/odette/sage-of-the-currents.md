@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/zilong/ascendant-of-flame.webp)Ascendant of FlameZilong · 2026](https://boostmlbb.ru/en/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/luo-yi/starborne-matron.webp)Starborne MatronLuo Yi · 2025](https://boostmlbb.ru/en/skins/luo-yi/starborne-matron.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaKadita · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/granger/hellbringer.webp)HellbringerGranger · 2023](https://boostmlbb.ru/en/skins/granger/hellbringer.html)[![](/images/skins/cards/natalia/cyber-spectre.webp)Cyber SpectreNatalia · 2020](https://boostmlbb.ru/en/skins/natalia/cyber-spectre.html)
 
-**How much is a rank boost on Odette?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Sage of the Currents skin for Odette?

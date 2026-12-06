@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/melissa/umbra-bloom.webp)Umbra BloomExquisite · 2025](https://boostmlbb.ru/en/skins/melissa/umbra-bloom.html)[![](/images/skins/cards/melissa/sparkle-melissa.webp)SPARKLE MelissaDeluxe · 2024](https://boostmlbb.ru/en/skins/melissa/sparkle-melissa.html)[![](/images/skins/cards/melissa/nightwalker.webp)NightwalkerExceptional · 2023](https://boostmlbb.ru/en/skins/melissa/nightwalker.html)[![](/images/skins/cards/melissa/nobara-kugisaki.webp)Nobara KugisakiGrand · 2023](https://boostmlbb.ru/en/skins/melissa/nobara-kugisaki.html)[![](/images/skins/cards/melissa/twinge-weaver.webp)Twinge WeaverCommon · 2022](https://boostmlbb.ru/en/skins/melissa/twinge-weaver.html)
 
-**How much is a rank boost on Melissa?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Melissa have?

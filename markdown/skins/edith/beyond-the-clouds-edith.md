@@ -48,10 +48,6 @@ Beyond the Clouds Edith
 
 [![](/images/skins/cards/xavier/beyond-the-clouds-xavier.webp)Ксавьер «За облаками»Ксавьер · 2024](https://boostmlbb.ru/skins/xavier/beyond-the-clouds-xavier.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Кагура «За облаками»Кагура · 2023](https://boostmlbb.ru/skins/kagura/beyond-the-clouds-kagura.html)
 
-**Сколько стоит буст на герое Эдит?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Эдит «За облаками»» на Эдит?

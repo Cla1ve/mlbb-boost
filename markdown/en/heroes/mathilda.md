@@ -383,10 +383,6 @@ The tribe restored the peace it had held in the past and Mathilda was summoned b
 
 For Mathilda, a great adventure had only just begun. In the setting sun, she bid farewell to her family and chose to go on the road with Clint, because she firmly believed that in this world, there were even more oppressed people out there waiting for justice to come, and she would do all she could to help them get it.
 
-**How much is a boost on Mathilda?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Mathilda in MLBB?

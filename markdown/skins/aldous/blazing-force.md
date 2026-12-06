@@ -51,10 +51,6 @@ Blazing Force
 
 [![](/images/skins/cards/claude/blazing-trace.webp)Пылающий следКлауд · 2024](https://boostmlbb.ru/skins/claude/blazing-trace.html)[![](/images/skins/cards/esmeralda/blazing-shadow.webp)Пылающая теньЭсмеральда · 2020](https://boostmlbb.ru/skins/esmeralda/blazing-shadow.html)[![](/images/skins/cards/layla/blazing-gun.webp)Пылающее орудиеЛейла · 2020](https://boostmlbb.ru/skins/layla/blazing-gun.html)[![](/images/skins/cards/franco/blazing-axe.webp)Пылающий топорФранко · 2020](https://boostmlbb.ru/skins/franco/blazing-axe.html)
 
-**Сколько стоит буст на герое Алдос?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Пылающая сила» на Алдоса?

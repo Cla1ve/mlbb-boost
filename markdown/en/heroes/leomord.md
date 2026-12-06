@@ -459,10 +459,6 @@ Leomord could sometimes be seen standing on one of its towers, gazing far into t
 
 From that day a hundred years ago, his life no longer belonged to himself, but to Ridgeburg. As long as there was still one soul in the city, he would guard them until his last breath.
 
-**How much is a boost on Leomord?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Leomord in MLBB?

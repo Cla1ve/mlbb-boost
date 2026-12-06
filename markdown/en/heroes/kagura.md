@@ -384,10 +384,6 @@ On the street of the Scarlet Shadow, Kagura stopped Hayabusa just after he left 
 
 As Hayabusa's name left her mouth, the young girl that needed the big brother's help was no more. Whether the oblivious Hayabusa had realized it or not, Kagura had become an all-new person to travel the world with him...
 
-**How much is a boost on Kagura?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Kagura in MLBB?

@@ -380,10 +380,6 @@ Enemies once called the Orcs 'beasts,' out of fear and loathing. But were they w
 
 Only beasts can see through the masks people don, and crush their conspirators to dust. After all, for 'beasts,' survival itself is their truest conviction.
 
-**How much is a boost on Balmond?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Balmond in MLBB?

@@ -245,10 +245,6 @@ The patch notes say this change is already live on all servers.
 
     ](https://boostmlbb.ru/patches/test/2-2-32.html)
 
-**Патч поменял расклад сил?**Бустер поднимет ранг, пока вы привыкаете к изменениям. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=standard)
-
 ## Частые вопросы
 
 Когда изменения с тестового сервера придут в игру?

@@ -83,10 +83,6 @@ In the returning-friends event you can let a friend use your skins: link account
 
 [![](/images/skins/cards/bruno/the-purifier.webp)**Collector**63 skins](https://boostmlbb.ru/en/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Legend**16 skins](https://boostmlbb.ru/en/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**The Aspirants**10 skins](https://boostmlbb.ru/en/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Zodiac**13 skins](https://boostmlbb.ru/en/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**StarLight**117 skins](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How much does a skin cost in MLBB?

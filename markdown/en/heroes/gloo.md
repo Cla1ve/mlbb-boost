@@ -480,10 +480,6 @@ Eudora was by no means unaware of Goo’s predicament. At the end of the Moniyan
 
 When the fates of all the peoples become interlinked together, where will the gentle Gloo head to next?
 
-**How much is a boost on Gloo?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Gloo in MLBB?

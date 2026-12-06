@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/popol-and-kupa/proto-hunter.webp)Протоо­хотникИсключительный · 2025](https://boostmlbb.ru/skins/popol-and-kupa/proto-hunter.html)[![](/images/skins/cards/popol-and-kupa/spirit-of-the-brush.webp)Дух кистиИзысканный · 2023](https://boostmlbb.ru/skins/popol-and-kupa/spirit-of-the-brush.html)[![](/images/skins/cards/popol-and-kupa/trouble-makers.webp)Возму­тители спо­койствияИсключительный · 2022](https://boostmlbb.ru/skins/popol-and-kupa/trouble-makers.html)[![](/images/skins/cards/popol-and-kupa/soundwave-ravage.webp)Саундвейв и РэвиджГрандиозный · 2022](https://boostmlbb.ru/skins/popol-and-kupa/soundwave-ravage.html)[![](/images/skins/cards/popol-and-kupa/tribal-howl.webp)Вой племениОбычный · 2020](https://boostmlbb.ru/skins/popol-and-kupa/tribal-howl.html)[![](/images/skins/cards/popol-and-kupa/hunting-pals.webp)Друзья-охотникиОбычный · 2020](https://boostmlbb.ru/skins/popol-and-kupa/hunting-pals.html)
 
-**Сколько стоит буст на герое Пополь и Купа?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Пополя и Купы?

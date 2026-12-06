@@ -1,0 +1,176 @@
+/* The two site offers (scripts/offer-banners.mjs), approved by the owner on 06.12.2026.
+   .bo  boost price: hero art, rating, title, "from N per star", one button to the calculator (the whole block is the link).
+   .wo  world title before the season: client cards on a pedestal, countdown, title, proof, price, one button to the owner's chat.
+   Both share one skeleton (picture, label, title, price, button with a note) and differ by accent: mint for the price, gold for the season.
+   Each block lays itself out by its own width (container queries): picture on top on a phone, on the right from 640/700px.
+   Selectors carry the block class twice where page styles (.article-content a, img, p) would otherwise win. */
+@font-face { font-family: 'Exo 2'; font-style: normal; font-weight: 500 700; font-display: swap; src: url('/fonts/exo2-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Exo 2'; font-style: normal; font-weight: 500 700; font-display: swap; src: url('/fonts/exo2-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* ---------- Shared ---------- */
+.bo, .wo {
+  --ink: #f2f6fa; --soft: #b9c7d4; --muted: #8fa2b4; --mint: #00ff9d; --mint-ink: #04271b;
+  --gold: #f0c35a; --gold-ink: #2a1a00;
+  position: relative; isolation: isolate; overflow: hidden; box-sizing: border-box; clear: both;
+  font-family: 'Golos Text', 'Segoe UI', system-ui, sans-serif; font-size: 1rem; line-height: 1.35; color: var(--ink); text-align: left;
+  border-radius: 16px; margin: 48px 0;
+}
+.bo *, .wo * { box-sizing: border-box; }
+.bo .bo__in, .wo .wo__in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); }
+.bo .bo__body, .wo .wo__body { z-index: 1; display: grid; justify-items: start; align-content: start; }
+.bo .bo__pill, .wo .wo__when { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; font-size: .8125rem; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.bo .bo__title, .wo .wo__title { margin: 0; font-family: 'Exo 2', 'Golos Text', sans-serif; font-weight: 700; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; color: var(--ink); }
+.bo .bo__title em, .wo .wo__title em { font-style: normal; }
+.bo .bo__price, .wo .wo__price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 8px; margin: 0; color: var(--soft); font-size: 1rem; line-height: 1.1; }
+.bo .bo__price b, .wo .wo__price b { font-family: 'Exo 2', sans-serif; font-weight: 700; font-size: 2rem; letter-spacing: -.01em; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bo .bo__price b i, .wo .wo__price b i { font-family: 'Golos Text', sans-serif; font-style: normal; font-weight: 600; font-size: .72em; margin-left: .2em; }
+.bo .bo__act, .wo .wo__act { display: grid; justify-items: center; gap: 10px; width: 100%; margin-top: 4px; }
+.bo .bo__note, .wo .wo__note { color: var(--muted); font-size: .8125rem; line-height: 1.3; }
+.bo a.bo__btn, .wo a.wo__btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 54px; padding: 0 26px; border: 0; border-radius: 12px;
+  font-family: 'Golos Text', 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 1.0625rem; line-height: 1.2; text-decoration: none; white-space: nowrap;
+  /* A light band waits off the left edge; it crosses the button once, the first time the block is on screen. */
+  background-image: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.6) 50%, transparent 65%); background-repeat: no-repeat; background-size: 60% 100%; background-position: -150% 0;
+  transition: background-color .18s, transform .18s cubic-bezier(.2,.8,.2,1); }
+.bo a.bo__btn svg, .wo a.wo__btn svg { width: 20px; height: 20px; flex: none; }
+@keyframes of-shine { from { background-position: -150% 0; } to { background-position: 250% 0; } }
+.bo.is-seen a.bo__btn, .wo.is-seen a.wo__btn { animation: of-shine 1.1s cubic-bezier(.4,0,.2,1) .45s 1 both; }
+
+/* ---------- 1. Boost price ---------- */
+.bo { container: bo / inline-size; background: #0e2c2c; border: 1px solid rgba(0,255,157,.5); transition: border-color .2s; }
+.bo:hover { border-color: var(--mint); }
+/* Phone: the art fills the top, cropped to the hero's face; it fades into the block under the text. */
+.bo .bo__art { --zoom: 1.6; --tx: 0%; position: relative; z-index: 0; margin: 0; padding: 0; overflow: hidden; height: clamp(160px, 46cqi, 220px); border: 0; border-radius: 0;
+  -webkit-mask-image: linear-gradient(180deg, #000 50%, transparent 100%); mask-image: linear-gradient(180deg, #000 50%, transparent 100%); }
+/* The art covers its frame, then grows around the face, so no edge is ever left empty. */
+.bo .bo__art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; margin: 0; border-radius: 0; box-shadow: none; object-fit: cover;
+  object-position: calc(var(--fx, .5) * 100%) calc(var(--fy, .25) * 100%);
+  transform-origin: calc(var(--fx, .5) * 100%) calc(var(--fy, .25) * 100%);
+  transform: translateX(var(--tx)) scale(var(--zoom)); transition: transform .7s cubic-bezier(.2,.8,.2,1); }
+.bo:hover .bo__art img { transform: translateX(var(--tx)) scale(calc(var(--zoom) * 1.03)); }
+.bo .bo__body { gap: 10px; padding: 0 16px 16px; margin-top: -46px; }
+.bo .bo__pill { padding: 5px 12px; background: rgba(6,26,30,.8); border: 1px solid rgba(255,255,255,.14); color: var(--soft);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.bo .bo__pill b { color: var(--ink); font-weight: 700; }
+.bo .bo__stars { color: #ffc94d; letter-spacing: 1px; font-size: .75rem; }
+.bo .bo__title { font-size: clamp(1.4375rem, 3.3cqi, 2rem); text-shadow: 0 2px 14px rgba(8,32,34,.9); }
+.bo .bo__title em { color: var(--mint); }
+.bo img.bo__rk { display: inline-block; width: 1.3em; height: 1.3em; max-width: none; margin: 0 .08em 0 0; vertical-align: -.3em; object-fit: contain; border-radius: 0; box-shadow: none; }
+.bo .bo__note strong { color: var(--mint); font-weight: 700; }
+.bo a.bo__btn { background-color: var(--mint); color: var(--mint-ink); }
+/* The button's link covers the whole block: a tap on the art or the price opens the calculator too.
+   The button itself must stay unpositioned and untransformed for this to work. */
+.bo a.bo__btn::before { content: ""; position: absolute; inset: 0; z-index: 2; }
+.bo:hover a.bo__btn, .bo a.bo__btn:focus-visible { background-color: #5cf0b6; color: var(--mint-ink); }
+.bo a.bo__btn:active { background-color: #00e08b; }
+.bo a.bo__btn:focus-visible { outline: 2px solid #a0f7cd; outline-offset: 3px; }
+
+/* Article column and wider: text on the left, the art on the right, its face moved toward the middle of the art. */
+@container bo (min-width: 640px) {
+  .bo .bo__in { min-height: 244px; }
+  .bo .bo__art { --zoom: 1.12; --tx: clamp(0%, calc((.6 - var(--fx, .5)) * 100%), 12%);
+    position: absolute; inset: 0 0 0 auto; width: 52%; height: auto;
+    -webkit-mask-image: linear-gradient(90deg, transparent 12%, #000 52%); mask-image: linear-gradient(90deg, transparent 12%, #000 52%); }
+  .bo .bo__body { align-content: center; max-width: 60%; margin: 0; padding: 26px 8px 26px 28px; gap: 12px; }
+  .bo .bo__title { text-shadow: none; }
+  .bo .bo__price b { font-size: 2.25rem; }
+  .bo .bo__act { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px; width: auto; }
+  .bo a.bo__btn { width: auto; }
+  .bo .bo__note { font-size: .875rem; }
+}
+/* Main column. */
+@container bo (min-width: 1000px) {
+  .bo .bo__in { min-height: 268px; }
+  .bo .bo__art { --zoom: 1.2; width: 56%; }
+  .bo .bo__body { max-width: 52%; padding: 30px 8px 30px 36px; gap: 14px; }
+}
+
+/* ---------- 2. World title before the season ---------- */
+.wo { container: wo / inline-size; background: #050f1c; border: 1px solid rgba(240,195,90,.38); }
+/* The hall picture is 2172 x 724; the pedestal top centre is at 74.1% across and 62.6% down. Phone: the hall on top, the cards in its middle. */
+.wo .wo__scene { position: relative; margin: 0; padding: 0; border: 0; z-index: 0; width: min(190%, 760px); aspect-ratio: 2172 / 724; left: 52%; transform: translateX(-74.1%);
+  background: url('/images/offers/world-hall.webp') center / cover no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%); mask-image: linear-gradient(180deg, #000 72%, transparent 100%); }
+.wo .wo__stand { position: absolute; left: 74.1%; bottom: 35%; width: 0; height: 56%; }
+.wo .wo__stand img { position: absolute; bottom: 0; left: 0; display: block; height: 100%; width: auto; max-width: none; margin: 0; aspect-ratio: 300 / 547; object-fit: cover; border-radius: 5px;
+  box-shadow: 0 14px 30px rgba(0,0,0,.6), 0 0 0 1px rgba(240,195,90,.35); transform-origin: 50% 100%; }
+.wo .wo__stand:not(.wo__stand--badge) img:nth-child(1) { transform: translateX(-118%) rotate(-9deg) scale(.84); filter: brightness(.78); }
+.wo .wo__stand:not(.wo__stand--badge) img:nth-child(2) { transform: translateX(18%) rotate(9deg) scale(.84); filter: brightness(.78); }
+.wo .wo__stand:not(.wo__stand--badge) img:nth-child(3) { transform: translateX(-50%); z-index: 2; }
+.wo .wo__stand--badge img { aspect-ratio: 405 / 314; transform: translateX(-50%); box-shadow: none; border-radius: 0; filter: drop-shadow(0 10px 22px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(240,195,90,.35)); }
+.wo .wo__body { gap: 10px; padding: 0 16px 16px; margin-top: -50px; }
+.wo .wo__when { gap: 10px; padding: 5px 12px; background: rgba(240,195,90,.12); border: 1px solid rgba(240,195,90,.35); color: #f7dfa6; font-size: .875rem; }
+.wo .wo__when--count { padding-left: 5px; }
+.wo .wo__days { display: grid; place-items: center; min-width: 32px; height: 28px; padding: 0 8px; border-radius: 999px; background: var(--gold); color: var(--gold-ink);
+  font-family: 'Exo 2', sans-serif; font-weight: 700; font-size: 1.0625rem; font-variant-numeric: tabular-nums; }
+.wo .wo__days[hidden] { display: none; }
+.wo .wo__when--live::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); animation: wo-live 2s ease-out infinite; }
+@keyframes wo-live { 0% { box-shadow: 0 0 0 0 rgba(240,195,90,.55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(240,195,90,0); } }
+.wo .wo__title { font-size: clamp(1.5rem, 3.2cqi, 2.125rem); margin-top: 2px; }
+.wo .wo__title em { color: var(--gold); }
+.wo .wo__lead { margin: 0; color: var(--soft); font-size: .9375rem; line-height: 1.45; max-width: 34em; text-wrap: pretty; }
+.wo .wo__price { margin-top: 2px; }
+.wo a.wo__btn { position: relative; background-color: var(--gold); color: var(--gold-ink); }
+.wo a.wo__btn:hover, .wo a.wo__btn:focus-visible { background-color: #ffd577; color: var(--gold-ink); transform: translateY(-1px); }
+.wo a.wo__btn:active { transform: translateY(0) scale(.98); }
+.wo a.wo__btn:focus-visible { outline: 2px solid #ffe7ad; outline-offset: 3px; }
+
+/* A wide stacked block (tablet column) is wider than the hall picture: fade its right edge into the block. */
+@container wo (min-width: 400px) {
+  .wo:not(.wo--strip) .wo__scene::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 12%; background: linear-gradient(90deg, transparent, #050f1c); }
+}
+/* Side by side: text on the left, the hall with the client cards on the right, larger than the text block needs so the cards are big.
+   Up to 940px the pedestal is pinned at 79% of the block (the picture still reaches the right edge); wider, the picture is pinned to the right edge. */
+@container wo (min-width: 700px) {
+  .wo:not(.wo--strip) .wo__in { min-height: 300px; }
+  .wo:not(.wo--strip) .wo__scene { position: absolute; top: -8%; left: 79%; width: auto; height: 124%; transform: translateX(-74.1%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 30%); mask-image: linear-gradient(90deg, transparent 0%, #000 30%); }
+  .wo:not(.wo--strip) .wo__scene::after { content: none; }
+  .wo:not(.wo--strip) .wo__stand { height: 46%; bottom: 37.4%; }
+  .wo:not(.wo--strip) .wo__body { align-content: center; max-width: 55%; margin: 0; padding: 28px 8px 28px 28px; gap: 12px; }
+  .wo:not(.wo--strip) .wo__lead { font-size: 1rem; }
+  .wo:not(.wo--strip) .wo__price b { font-size: 2.25rem; }
+  .wo:not(.wo--strip) .wo__act { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px; width: auto; }
+  .wo:not(.wo--strip) a.wo__btn { width: auto; }
+  .wo:not(.wo--strip) .wo__note { font-size: .875rem; }
+}
+@container wo (min-width: 940px) {
+  .wo:not(.wo--strip) .wo__scene { left: auto; right: -2%; transform: none; }
+  .wo:not(.wo--strip) .wo__stand { height: 50%; }
+  .wo:not(.wo--strip) .wo__body { max-width: 54%; padding: 30px 8px 30px 36px; }
+}
+
+/* Compact strip under the page head (profiles): the world badge on the pedestal, the title, the countdown and the price, the button. */
+.wo.wo--strip { margin: 24px 0; }
+.wo--strip .wo__in { grid-template-columns: 92px minmax(0, 1fr); align-items: center; }
+.wo--strip .wo__scene { position: absolute; top: -14px; left: 46px; width: auto; height: 128px; transform: translateX(-74.1%); z-index: -1;
+  -webkit-mask-image: linear-gradient(90deg, #000 78%, transparent 89%); mask-image: linear-gradient(90deg, #000 78%, transparent 89%); }
+.wo--strip .wo__stand--badge { height: 36%; bottom: 37.4%; }
+.wo--strip .wo__body { grid-column: 2; grid-row: 1; margin: 0; padding: 14px 14px 10px 4px; gap: 6px; }
+.wo--strip .wo__title { font-size: clamp(1.1875rem, 2cqi, 1.5rem); margin: 0; }
+.wo--strip .wo__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; color: var(--soft); font-size: .8125rem; }
+.wo--strip .wo__meta b { font-family: 'Exo 2', sans-serif; color: var(--ink); font-size: 1.0625rem; }
+.wo--strip .wo__when { padding: 3px 10px; font-size: .8125rem; }
+.wo--strip .wo__when--count { padding-left: 3px; }
+.wo--strip .wo__days { height: 24px; min-width: 28px; font-size: .9375rem; }
+.wo--strip a.wo__btn { grid-column: 1 / -1; grid-row: 2; width: auto; margin: 0 14px 14px; min-height: 48px; }
+@container wo (min-width: 480px) {
+  .wo--strip a.wo__btn { grid-column: 2; justify-self: start; margin-left: 4px; }
+}
+@container wo (min-width: 740px) {
+  .wo--strip .wo__in { grid-template-columns: 196px minmax(0, 1fr) auto; min-height: 112px; }
+  .wo--strip .wo__scene { top: -46%; left: 98px; height: 190%; }
+  .wo--strip .wo__stand--badge { height: 34%; }
+  .wo--strip .wo__body { padding: 18px 8px; gap: 8px; }
+  .wo--strip .wo__meta { gap: 8px 14px; font-size: .9375rem; }
+  .wo--strip a.wo__btn { grid-column: 3; grid-row: 1; justify-self: auto; margin: 0 24px 0 0; min-height: 52px; }
+}
+
+/* A section-wide band on the home page: the world offer in the page container. */
+.offers-band { padding: 8px 0; }
+.offers-band .wo { margin: 24px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bo.is-seen a.bo__btn, .wo.is-seen a.wo__btn { animation: none; }
+  .wo .wo__when--live::before { animation: none; }
+  .bo .bo__art img { transition: none; }
+}

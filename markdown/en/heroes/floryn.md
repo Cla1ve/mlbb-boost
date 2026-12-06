@@ -371,10 +371,6 @@ The changes in the environment brought light back to the villagers' eyes. The yo
 
 Now, thanks to Floryn and Dew's unremitting efforts, the Oasis is expanding at a considerable speed. And this greenery will eventually spread across the entire desert, dispersing all desolation and despair.
 
-**How much is a boost on Floryn?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Floryn in MLBB?

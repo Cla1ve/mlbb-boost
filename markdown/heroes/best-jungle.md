@@ -734,10 +734,6 @@ D
 5.  [![](/images/heroes/gloo.webp)Глу5 из 36](https://boostmlbb.ru/heroes/gloo.html)
 6.  [![](/images/heroes/sun.webp)Сан5 из 36](https://boostmlbb.ru/heroes/sun.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший лесник в MLBB сейчас?

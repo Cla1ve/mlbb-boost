@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/ixia/dynamic-streak.webp)Dynamic StreakExceptional · 2024](https://boostmlbb.ru/en/skins/ixia/dynamic-streak.html)[![](/images/skins/cards/ixia/shifting-sand.webp)Shifting SandCommon · 2023](https://boostmlbb.ru/en/skins/ixia/shifting-sand.html)
 
-**How much is a rank boost on Ixia?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Ixia have?

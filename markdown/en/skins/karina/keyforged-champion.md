@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/x-borg/pecados-rioter.webp)Pecados RioterX.Borg · 2025](https://boostmlbb.ru/en/skins/x-borg/pecados-rioter.html)
 
-**How much is a rank boost on Karina?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Keyforged Champion skin for Karina?

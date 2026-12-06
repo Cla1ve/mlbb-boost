@@ -37,10 +37,6 @@ Parts cost 220, assembly adds 410 gold.
 
 [All items](https://boostmlbb.ru/en/items/#defense)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Steel Legplates cost and what does it build from?

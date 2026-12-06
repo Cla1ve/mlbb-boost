@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/chip/nexus-engineer.webp)Nexus EngineerCommon · 2024](https://boostmlbb.ru/en/skins/chip/nexus-engineer.html)[![](/images/skins/cards/chip/badlands-hiatus.webp)Badlands HiatusCommon · 2024](https://boostmlbb.ru/en/skins/chip/badlands-hiatus.html)
 
-**How much is a rank boost on Chip?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Chip have?

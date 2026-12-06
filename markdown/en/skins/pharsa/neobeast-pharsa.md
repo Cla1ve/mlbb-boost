@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/ling/neobeast-ling.webp)Neobeast LingLing · 2025](https://boostmlbb.ru/en/skins/ling/neobeast-ling.html)[![](/images/skins/cards/brody/neobeast-brody.webp)Neobeast BrodyBrody · 2025](https://boostmlbb.ru/en/skins/brody/neobeast-brody.html)
 
-**How much is a rank boost on Pharsa?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Neobeast Pharsa skin for Pharsa?

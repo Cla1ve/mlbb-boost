@@ -39,10 +39,6 @@ Parts cost 550, assembly adds 100 gold.
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Ogre Tomahawk cost and what does it build from?

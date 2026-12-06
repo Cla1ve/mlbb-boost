@@ -50,10 +50,6 @@ Halo Striker
 
 [![](/images/skins/cards/bruno/neymar-jr.webp)Неймар-младшийБруно · 2022](https://boostmlbb.ru/skins/bruno/neymar-jr.html)
 
-**Сколько стоит буст на герое Бруно?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Нападающий Halo» на Бруно?

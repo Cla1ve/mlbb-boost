@@ -51,10 +51,6 @@ Flying Swallow
 
 [![](/images/skins/cards/nolan/the-navigator.webp)НавигаторНолан · 2024](https://boostmlbb.ru/skins/nolan/the-navigator.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Странник измеренийГоссен · 2023](https://boostmlbb.ru/skins/gusion/dimension-walker.html)[![](/images/skins/cards/hayabusa/shura.webp)ШураХаябуса · 2021](https://boostmlbb.ru/skins/hayabusa/shura.html)[![](/images/skins/cards/x-borg/tesla-maniac.webp)Маньяк ТеслыИкс.Борг · 2020](https://boostmlbb.ru/skins/x-borg/tesla-maniac.html)
 
-**Сколько стоит буст на герое Ванван?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Летящая ласточка» на Ванван?

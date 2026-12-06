@@ -48,10 +48,6 @@ P.ACE Fanny
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)Чичи P.ACEЧичи · 2025](https://boostmlbb.ru/skins/cici/p-ace-cici.html)[![](/images/skins/cards/zhuxin/p-ace-zhuxin.webp)Чжусинь P.ACEЧжусинь · 2025](https://boostmlbb.ru/skins/zhuxin/p-ace-zhuxin.html)
 
-**Сколько стоит буст на герое Фанни?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Фанни P.ACE» на Фанни?

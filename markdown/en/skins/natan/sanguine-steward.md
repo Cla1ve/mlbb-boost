@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Phantasmal RevelryLylia · 2026](https://boostmlbb.ru/en/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/eudora/midnight-s-allure.webp)Midnight's AllureEudora · 2026](https://boostmlbb.ru/en/skins/eudora/midnight-s-allure.html)[![](/images/skins/cards/benedetta/phantom-mirage.webp)Phantom MirageBenedetta · 2025](https://boostmlbb.ru/en/skins/benedetta/phantom-mirage.html)[![](/images/skins/cards/lesley/duchess-of-tides.webp)Duchess of TidesLesley · 2025](https://boostmlbb.ru/en/skins/lesley/duchess-of-tides.html)
 
-**How much is a rank boost on Natan?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Sanguine Steward skin for Natan?

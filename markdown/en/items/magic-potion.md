@@ -25,10 +25,6 @@ Unique passive
 
 Upon purchase, grants 30 Magic Power and 10% Cooldown Reduction for 120s.
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Magic Potion cost?

@@ -458,10 +458,6 @@ Burn! A vengeful soul burns the brightest. Return to the battlefield once more. 
 
 Go! Embrace the darkness and silence this desert for eternity.
 
-**How much is a boost on Moskov?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Moskov in MLBB?

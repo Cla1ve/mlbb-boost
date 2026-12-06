@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/yve/flame-lotus.webp)Огненный лотосИсключительный · 2025](https://boostmlbb.ru/skins/yve/flame-lotus.html)[![](/images/skins/cards/yve/ruin-protectress.webp)Защитница руинОбычный · 2022](https://boostmlbb.ru/skins/yve/ruin-protectress.html)[![](/images/skins/cards/yve/forest-hymn.webp)Лесной гимнОбычный · 2021](https://boostmlbb.ru/skins/yve/forest-hymn.html)
 
-**Сколько стоит буст на герое Ив?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Ив?

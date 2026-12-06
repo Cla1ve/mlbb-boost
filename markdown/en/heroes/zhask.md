@@ -380,10 +380,6 @@ This was the first time that Zhask had been badly hurt by anyone other than Yve.
 
 Zhask went to ground, waiting for the right opportunity. But the situation was a bit tricky: Aurora, who in order to avenge her lover, guarded the Frozen Ocean and never left sight. Meanwhile, the unusual yet familiar time and space fluctuations in the universe only meant to Zhask of Yve’s imminent arrival. A battle of astronomic proportions was soon to happen in the Land of Dawn that could decide the fates of countless many in the universe…
 
-**How much is a boost on Zhask?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Zhask in MLBB?

@@ -337,10 +337,6 @@ Returning to his home, Roger's suspicions were soon confirmed, as the ancient ma
 
 The time soon arrived. When the gleam of the full moon illuminated the vast meadows around the Black Forest, Roger could do nothing but look on in horror as his body slowly shifted in shape, turning into a spitting image of Whitefang himself. Fearing that he would hurt those he swore to protect, he had no choice but to leave his home, embarking on a lone journey of his own.
 
-**How much is a boost on Roger?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Roger in MLBB?

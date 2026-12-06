@@ -48,10 +48,6 @@ Sky Force Maverick
 
 [![](/images/skins/cards/paquito/fist-of-glory.webp)Кулак славыПакито · 2024](https://boostmlbb.ru/skins/paquito/fist-of-glory.html)
 
-**Сколько стоит буст на герое Беатрис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Небесный ас» на Беатрис?

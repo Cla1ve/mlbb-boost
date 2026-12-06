@@ -92,10 +92,6 @@ Updated the icon for War Axe. Carrying on Aulus' spirit, the War Axe has been re
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does War Axe cost and what does it build from?

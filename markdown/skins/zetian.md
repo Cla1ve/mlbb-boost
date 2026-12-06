@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/zetian/elysian-luminance.webp)Элизийское сияние2026](https://boostmlbb.ru/skins/zetian/elysian-luminance.html)[![](/images/skins/cards/zetian/heavenly-splendor.webp)Небесное велико­лепиеОбычный · 2025](https://boostmlbb.ru/skins/zetian/heavenly-splendor.html)
 
-**Сколько стоит буст на герое Цзэтянь?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Цзэтянь?

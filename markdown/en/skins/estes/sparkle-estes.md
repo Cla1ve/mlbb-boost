@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/fredrinn/sparkle-fredrinn.webp)SPARKLE FredrinnFredrinn · 2024](https://boostmlbb.ru/en/skins/fredrinn/sparkle-fredrinn.html)[![](/images/skins/cards/melissa/sparkle-melissa.webp)SPARKLE MelissaMelissa · 2024](https://boostmlbb.ru/en/skins/melissa/sparkle-melissa.html)
 
-**How much is a rank boost on Estes?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the SPARKLE Estes skin for Estes?

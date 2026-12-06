@@ -48,10 +48,6 @@ SPARKLE Melissa
 
 [![](/images/skins/cards/fredrinn/sparkle-fredrinn.webp)Фредрин SPARKLEФредрин · 2024](https://boostmlbb.ru/skins/fredrinn/sparkle-fredrinn.html)[![](/images/skins/cards/estes/sparkle-estes.webp)Эстес SPARKLEЭстес · 2024](https://boostmlbb.ru/skins/estes/sparkle-estes.html)
 
-**Сколько стоит буст на герое Мелисса?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Мелисса SPARKLE» на Мелиссу?

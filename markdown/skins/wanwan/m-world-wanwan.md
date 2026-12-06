@@ -47,10 +47,6 @@ M-World Wanwan
 
 [![](/images/skins/cards/yin/m-world-yin.webp)Инь M-WorldИнь · 2022](https://boostmlbb.ru/skins/yin/m-world-yin.html)[![](/images/skins/cards/ling/m-world-ling.webp)Линг M-WorldЛинг · 2022](https://boostmlbb.ru/skins/ling/m-world-ling.html)
 
-**Сколько стоит буст на герое Ванван?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Ванван M-World» на Ванван?

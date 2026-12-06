@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/ruby/neon-edge.webp)Neon EdgeRuby · 2025](https://boostmlbb.ru/en/skins/ruby/neon-edge.html)[![](/images/skins/cards/ruby/crescent-dervish.webp)Crescent DervishRuby · 2025](https://boostmlbb.ru/en/skins/ruby/crescent-dervish.html)
 
-**How much is a rank boost on Hanabi?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Twin Crescent skin for Hanabi?

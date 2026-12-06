@@ -407,10 +407,6 @@ Faramis let go of the protection of his staff, finally basking in the blight of 
 
 This time, it was his turn to pull Vexana out of the misery she was in.
 
-**How much is a boost on Faramis?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Faramis in MLBB?

@@ -48,10 +48,6 @@ Meowkin Tracker
 
 [![](/images/skins/cards/lesley/meowkin-hunter.webp)Охотница из МяукиновЛесли · 2025](https://boostmlbb.ru/skins/lesley/meowkin-hunter.html)[![](/images/skins/cards/silvanna/meowkin-warden.webp)Стражница МяукиновСильвана · 2025](https://boostmlbb.ru/skins/silvanna/meowkin-warden.html)
 
-**Сколько стоит буст на герое Джулиан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Следопыт Мяукинов» на Джулиана?

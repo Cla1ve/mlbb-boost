@@ -47,10 +47,6 @@ Cancer
 
 [![](/images/skins/cards/martis/capricorn.webp)КозерогМартис · 2022](https://boostmlbb.ru/skins/martis/capricorn.html)[![](/images/skins/cards/helcurt/scorpio.webp)СкорпионХелкарт · 2019](https://boostmlbb.ru/skins/helcurt/scorpio.html)[![](/images/skins/cards/lunox/libra.webp)ВесыЛюнокс · 2019](https://boostmlbb.ru/skins/lunox/libra.html)[![](/images/skins/cards/badang/leo.webp)ЛевБаданг · 2019](https://boostmlbb.ru/skins/badang/leo.html)[![](/images/skins/cards/selena/gemini-shadow.webp)Близнецы: ТеньСелена · 2019](https://boostmlbb.ru/skins/selena/gemini-shadow.html)[![](/images/skins/cards/karina/gemini-halo.webp)Близнецы: СияниеКарина · 2019](https://boostmlbb.ru/skins/karina/gemini-halo.html)[![](/images/skins/cards/minotaur/taurus.webp)ТелецМинотавр · 2019](https://boostmlbb.ru/skins/minotaur/taurus.html)[![](/images/skins/cards/hilda/aries.webp)ОвенХильда · 2019](https://boostmlbb.ru/skins/hilda/aries.html)
 
-**Сколько стоит буст на герое Заск?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Рак» на Заска?

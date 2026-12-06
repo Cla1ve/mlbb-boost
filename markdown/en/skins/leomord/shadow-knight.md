@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/moskov/doom-incarnate.webp)Doom IncarnateMoskov · 2023](https://boostmlbb.ru/en/skins/moskov/doom-incarnate.html)[![](/images/skins/cards/alpha/general-void.webp)General VoidAlpha · 2023](https://boostmlbb.ru/en/skins/alpha/general-void.html)[![](/images/skins/cards/selena/lady-vengeance.webp)Lady VengeanceSelena · 2021](https://boostmlbb.ru/en/skins/selena/lady-vengeance.html)
 
-**How much is a rank boost on Leomord?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Shadow Knight skin for Leomord?

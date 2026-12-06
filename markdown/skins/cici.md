@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)Чичи P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/cici/p-ace-cici.html)[![](/images/skins/cards/cici/circus-reverie.webp)Цирковая грезаИсключительный · 2025](https://boostmlbb.ru/skins/cici/circus-reverie.html)[![](/images/skins/cards/cici/whimsical-carnival.webp)Причуд­ливый карнавалОбычный · 2023](https://boostmlbb.ru/skins/cici/whimsical-carnival.html)
 
-**Сколько стоит буст на герое Чичи?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Чичи?

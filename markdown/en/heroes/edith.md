@@ -462,10 +462,6 @@ Later, a lot of people across the Land of Dawn would claim that they had seen a 
 
 In between battles, the girl would detach from "Phylax" and gaze at the far distant northeast. Across the horizon, mountains, rivers and seas, on the remote island, an old man would also be looking longingly at the direction of his daughter...
 
-**How much is a boost on Edith?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Edith in MLBB?

@@ -48,10 +48,6 @@ Pecados Rioter
 
 [![](/images/skins/cards/karina/keyforged-champion.webp)Чемпионка ключаКарина · 2025](https://boostmlbb.ru/skins/karina/keyforged-champion.html)
 
-**Сколько стоит буст на герое Икс.Борг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Бунтарь Пекадос» на Икс.Борга?

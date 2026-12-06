@@ -51,10 +51,6 @@ Mecha Maiden
 
 [![](/images/skins/cards/selena/silverbolt-raiko.webp)Райко Серебряная МолнияСелена · 2026](https://boostmlbb.ru/skins/selena/silverbolt-raiko.html)[![](/images/skins/cards/obsidia/imperatrix-arashi.webp)Импе­ратрица АрасиОбсидия · 2026](https://boostmlbb.ru/skins/obsidia/imperatrix-arashi.html)[![](/images/skins/cards/guinevere/daybreak-halo.webp)Сияние рассветаГвиневра · 2025](https://boostmlbb.ru/skins/guinevere/daybreak-halo.html)[![](/images/skins/cards/vexana/twilight-star.webp)Сумеречная звездаВексана · 2025](https://boostmlbb.ru/skins/vexana/twilight-star.html)[![](/images/skins/cards/change/tech-tensai.webp)Техни­ческий генийЧан'Э · 2024](https://boostmlbb.ru/skins/change/tech-tensai.html)[![](/images/skins/cards/lesley/deadeye-spectre.webp)Меткий призракЛесли · 2024](https://boostmlbb.ru/skins/lesley/deadeye-spectre.html)[![](/images/skins/cards/fanny/blade-of-kibou.webp)Клинок надеждыФанни · 2022](https://boostmlbb.ru/skins/fanny/blade-of-kibou.html)[![](/images/skins/cards/layla/miss-hikari.webp)Мисс ХикариЛейла · 2022](https://boostmlbb.ru/skins/layla/miss-hikari.html)
 
-**Сколько стоит буст на герое Руби?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Меха-дева» на Руби?

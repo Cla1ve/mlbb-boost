@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { renderM8, m8Toc } from './m8-page.mjs';
+import { offerKit } from './offer-banners.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const SITE_ROOT = path.resolve(SCRIPT_DIR, '..');
@@ -23,6 +24,12 @@ let M8_DATA = null;
 try { M8_DATA = JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'm8.json'), 'utf8')); } catch { /* the article still builds without it */ }
 let HEROES = [];
 try { HEROES = JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'heroes.json'), 'utf8')).heroes; } catch { /* drafts show without hero icons */ }
+// The two offers of the site (scripts/offer-banners.mjs): the boost price closes the article (and sits in the middle of
+// long reads), the world title before the season stands between them.
+const OFFERS = offerKit({
+  publicData: JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'public-data.json'), 'utf8')),
+  offers: JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'offer-banners.json'), 'utf8'))
+});
 const TOOLS = {
   m8: {
     css: '/styles/m8.css?v=7',
@@ -1534,12 +1541,14 @@ function renderCommonHead(locale = 'ru') {
   <link rel="stylesheet" href="/styles/icons.css?v=30">
   <link rel="stylesheet" href="/styles/ui.css?v=40">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
-  <link rel="stylesheet" href="/styles/journal.css?v=7">`;
+  <link rel="stylesheet" href="/styles/journal.css?v=7">
+  <link rel="stylesheet" href="/styles/offers.css?v=1">`;
 }
 
 function renderScripts() {
   return `
-  <script defer src="/js/consent.js?v=36"></script>
+  <script defer src="/js/consent.js?v=37"></script>
+  <script defer src="/js/offers.js?v=1"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>`;
 }
@@ -1681,6 +1690,7 @@ ${GENERATED_MARKER}
   ${renderNavigation('news', locale, languageTargets)}
   <main id="main-content">
     <header class="container journal-heading"><h1>${escapeHtml(indexCopy.heroLine)}</h1></header>
+    <div class="container">${OFFERS.world({ lang: locale, strip: true })}</div>
     <section class="news-feed-section" id="latest" data-news-feed data-page-size="${pageSize}">
       <div class="container">
         <div class="news-section-heading">
@@ -1708,6 +1718,7 @@ ${GENERATED_MARKER}
             <span>${escapeHtml(indexCopy.next)}</span><span aria-hidden="true">→</span>
           </button>
         </nav>
+        ${OFFERS.price({ lang: locale, title: locale === 'en' ? 'How much does a rank boost cost?' : 'Сколько стоит поднять ранг?', href: siteHref('/order.html?type=standard', locale), seed: 'news', offer: 'other', position: 'other' })}
       </div>
     </section>
 
@@ -2040,24 +2051,15 @@ function renderBlock(block, locale = 'ru') {
         <small>${escapeHtml(block.description)}</small>
         ${block.href.startsWith(SITE_ORIGIN + '/') ? '' : '<b aria-hidden="true">↗</b>'}
       </a>`;
-    case 'cta': {
-      // A mid-article offer is a quiet aside: its title is not a section heading of the article.
-      const titleTag = block.placement ? 'p' : 'h2';
-      const ranks = (block.ranks || []).map(rank => `<img src="/images/ranks/${escapeHtml(rank)}.webp" width="48" height="48" alt="" loading="lazy" decoding="async">`).join('');
-      return `
-      <aside class="rank-cta${block.placement ? ' rank-cta--reader' : ''}${ranks ? ' rank-cta--ranks' : ''}" data-rank-offer="${block.offerId || 'article-end'}" aria-labelledby="${escapeHtml(block.id)}">
-        ${ranks ? `<span class="rank-cta__ranks" aria-hidden="true">${ranks}</span>` : ''}
-        <div class="rank-cta__copy">
-          <${titleTag} class="rank-cta__title" id="${escapeHtml(block.id)}">${escapeHtml(block.title)}</${titleTag}>
-          <span>${escapeHtml(block.text)}</span>
-        </div>
-        <div class="rank-cta__action">
-          <a href="${escapeHtml(siteHref(block.href, locale))}" data-news-cta data-cta-position="${escapeHtml(block.position)}">
-            <span class="rank-cta__button-label">${escapeHtml(block.placement ? block.button : (locale === 'en' ? 'Check my rank boost price' : 'Узнать цену для моего ранга'))}</span>
-          </a>
-        </div>
-      </aside>`;
-    }
+    case 'cta':
+      // The price offer (scripts/offer-banners.mjs), at the end and in the middle of long reads. Its title is not a section heading.
+      return OFFERS.price({
+        lang: locale, title: block.title, href: siteHref(block.href, locale), seed: block.seed || block.id, id: block.id,
+        offer: block.offerId || 'article-end', position: 'article',
+        linkAttrs: `data-news-cta data-cta-position="${escapeHtml(block.position)}"`
+      });
+    case 'world':
+      return OFFERS.world({ lang: locale });
     default:
       throw new Error(`Неизвестный тип контент-блока: ${block.type}`);
   }
@@ -2124,7 +2126,7 @@ function renderArticle(post, { preview = false, locale = 'ru', related = [] } = 
   const primary = articleRoutes[post.slug];
   const contents = post.blocks.filter(block => block.type !== 'cta');
   const callToAction = post.blocks.find(block => block.type === 'cta');
-  let footerOffer = callToAction && { ...callToAction, position: 'end-of-article' };
+  let footerOffer = callToAction && { ...callToAction, position: 'end-of-article', seed: post.slug };
   const inline = INLINE_OFFERS[post.slug];
   if (inline && callToAction) {
     const next = contents.findIndex(block => block.id === inline.before);
@@ -2135,10 +2137,22 @@ function renderArticle(post, { preview = false, locale = 'ru', related = [] } = 
         id: inline.replaceEnd ? callToAction.id : `${callToAction.id}-inline`,
         href: inline.href || callToAction.href,
         ranks: inline.ranks,
-        position: `before-${inline.before}`, placement: 'inline', offerId: inline.offerId || 'article-inline'
+        position: `before-${inline.before}`, placement: 'inline', offerId: inline.offerId || 'article-inline', seed: `${post.slug}:inline`
       });
       if (inline.replaceEnd) footerOffer = null;
     }
+  }
+  // The world title before the season: before a section heading near the middle, as far as possible from the price offers
+  // (two blocks at least), so the two never share a screen. Not before the first section when there is a choice.
+  {
+    const offerAt = contents.map((block, index) => block.type === 'cta' ? index : -1).filter(index => index >= 0).concat(contents.length);
+    const distance = index => Math.min(...offerAt.map(at => index <= at ? at - index : index - at - 1));
+    const headings = contents.map((block, index) => block.type === 'heading' ? index : -1).filter(index => index > 0);
+    const later = headings.length > 1 ? headings.slice(1) : headings;
+    const middle = contents.length / 2;
+    const best = later.filter(index => distance(index) >= 2)
+      .sort((a, b) => distance(b) - distance(a) || Math.abs(a - middle) - Math.abs(b - middle))[0];
+    contents.splice(best ?? Math.max(1, Math.floor(middle)), 0, { type: 'world', id: 'world-offer' });
   }
   const tool = TOOLS[post.tool] || null;
   const toc = [...(tool ? tool.toc(locale) : []), ...post.blocks.filter((block) => block.type === 'heading')];

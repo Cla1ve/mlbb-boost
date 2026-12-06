@@ -357,10 +357,6 @@ During the second War of the Planes, Zilong received orders to assist the wise r
 
 Even then, the Great Dragon felt compelled to give Chang'e, his precious Crescent Moon to protect her. Letting Chang'e off, brought peace to the Great Dragon, but not happiness. He hoped that she would not consider him to have been too cold and hate him ever forward. However, Chang'e was excited to venture into the Land of Dawn, which she considered to be a place filled with lots and lots of new stuff. Mostly though, she was eager to see her big brother, Zilong, again.
 
-**How much is a boost on Chang'e?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Chang'e in MLBB?

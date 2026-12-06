@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/jawhead/proto-guardian.webp)Proto GuardianDeluxe · 2025](https://boostmlbb.ru/en/skins/jawhead/proto-guardian.html)[![](/images/skins/cards/jawhead/victory-loader.webp)Victory LoaderCommon · 2024](https://boostmlbb.ru/en/skins/jawhead/victory-loader.html)[![](/images/skins/cards/jawhead/cyber-ranger.webp)Cyber RangerExceptional · 2023](https://boostmlbb.ru/en/skins/jawhead/cyber-ranger.html)[![](/images/skins/cards/jawhead/candy-bear.webp)Candy BearExceptional · 2021](https://boostmlbb.ru/en/skins/jawhead/candy-bear.html)[![](/images/skins/cards/jawhead/samurai-mech.webp)Samurai MechExquisite · 2020](https://boostmlbb.ru/en/skins/jawhead/samurai-mech.html)[![](/images/skins/cards/jawhead/foo-quarterback.webp)Foo Quar­terbackCommon · 2019](https://boostmlbb.ru/en/skins/jawhead/foo-quarterback.html)[![](/images/skins/cards/jawhead/the-nutcracker.webp)The NutcrackerExceptional · 2019](https://boostmlbb.ru/en/skins/jawhead/the-nutcracker.html)[![](/images/skins/cards/jawhead/space-explorer.webp)Space ExplorerExceptional · 2018](https://boostmlbb.ru/en/skins/jawhead/space-explorer.html)[![](/images/skins/cards/jawhead/girl-scout.webp)Girl ScoutCommon · 2018](https://boostmlbb.ru/en/skins/jawhead/girl-scout.html)
 
-**How much is a rank boost on Jawhead?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Girl Scout skin for Jawhead?

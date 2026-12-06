@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/marcel/split-shadows.webp)Split ShadowsCommon · 2026](https://boostmlbb.ru/en/skins/marcel/split-shadows.html)
 
-**How much is a rank boost on Marcel?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Marcel have?

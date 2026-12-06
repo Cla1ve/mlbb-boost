@@ -48,10 +48,6 @@ Meowkin Warden
 
 [![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДжулиан · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/lesley/meowkin-hunter.webp)Охотница из МяукиновЛесли · 2025](https://boostmlbb.ru/skins/lesley/meowkin-hunter.html)
 
-**Сколько стоит буст на герое Сильвана?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Стражница Мяукинов» на Сильвану?

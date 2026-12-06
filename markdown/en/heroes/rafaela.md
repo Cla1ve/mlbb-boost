@@ -433,10 +433,6 @@ From then on he would only fall further into the darkness of the Abyss. Constant
 
 Time passes, never to return. No matter human or angel, none can turn back the hands of time.
 
-**How much is a boost on Rafaela?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Rafaela in MLBB?

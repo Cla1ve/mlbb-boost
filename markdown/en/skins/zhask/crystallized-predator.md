@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/zhask/death-s-shadow.webp)Death's ShadowExceptional · 2024](https://boostmlbb.ru/en/skins/zhask/death-s-shadow.html)[![](/images/skins/cards/zhask/extraterrestrial.webp)Extrater­restrialExceptional · 2020](https://boostmlbb.ru/en/skins/zhask/extraterrestrial.html)[![](/images/skins/cards/zhask/cancer.webp)CancerDeluxe · 2019](https://boostmlbb.ru/en/skins/zhask/cancer.html)[![](/images/skins/cards/zhask/bone-flamen.webp)Bone FlamenExquisite · 2018](https://boostmlbb.ru/en/skins/zhask/bone-flamen.html)[![](/images/skins/cards/zhask/crystallized-predator.webp)Crystal­lized PredatorCommon · 2017](https://boostmlbb.ru/en/skins/zhask/crystallized-predator.html)
 
-**How much is a rank boost on Zhask?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Crystallized Predator skin for Zhask?

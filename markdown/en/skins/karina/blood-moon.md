@@ -36,10 +36,6 @@ Released
 
 [![](/images/skins/cards/karina/keyforged-champion.webp)Keyforged ChampionCommon · 2025](https://boostmlbb.ru/en/skins/karina/keyforged-champion.html)[![](/images/skins/cards/karina/blood-moon.webp)Blood MoonCommon · 2020](https://boostmlbb.ru/en/skins/karina/blood-moon.html)[![](/images/skins/cards/karina/gemini-halo.webp)Gemini - HaloDeluxe · 2019](https://boostmlbb.ru/en/skins/karina/gemini-halo.html)[![](/images/skins/cards/karina/leona.webp)LeonaGrand · 2019](https://boostmlbb.ru/en/skins/karina/leona.html)[![](/images/skins/cards/karina/doom-duelist.webp)Doom DuelistExquisite · 2018](https://boostmlbb.ru/en/skins/karina/doom-duelist.html)[![](/images/skins/cards/karina/spider-lily.webp)Spider LilyCommon · 2018](https://boostmlbb.ru/en/skins/karina/spider-lily.html)[![](/images/skins/cards/karina/black-pearl.webp)Black PearlExceptional · 2017](https://boostmlbb.ru/en/skins/karina/black-pearl.html)[![](/images/skins/cards/karina/christmas-carnival.webp)Christmas CarnivalExceptional · 2016](https://boostmlbb.ru/en/skins/karina/christmas-carnival.html)[![](/images/skins/cards/karina/phantom-blade.webp)Phantom BladeCommon · 2016](https://boostmlbb.ru/en/skins/karina/phantom-blade.html)
 
-**How much is a rank boost on Karina?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Blood Moon skin for Karina?

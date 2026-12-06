@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/xavier/beyond-the-clouds-xavier.webp)Beyond the Clouds XavierXavier · 2024](https://boostmlbb.ru/en/skins/xavier/beyond-the-clouds-xavier.html)[![](/images/skins/cards/edith/beyond-the-clouds-edith.webp)Beyond the Clouds EdithEdith · 2024](https://boostmlbb.ru/en/skins/edith/beyond-the-clouds-edith.html)
 
-**How much is a rank boost on Kagura?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Beyond the Clouds Kagura skin for Kagura?

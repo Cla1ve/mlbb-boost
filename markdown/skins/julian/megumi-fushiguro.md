@@ -51,10 +51,6 @@ Megumi Fushiguro
 
 [![](/images/skins/cards/xavier/satoru-gojo.webp)Сатору ГоджоКсавьер · 2023](https://boostmlbb.ru/skins/xavier/satoru-gojo.html)[![](/images/skins/cards/melissa/nobara-kugisaki.webp)Нобара КугисакиМелисса · 2023](https://boostmlbb.ru/skins/melissa/nobara-kugisaki.html)[![](/images/skins/cards/yin/yuji-itadori.webp)Юдзи ИтадориИнь · 2023](https://boostmlbb.ru/skins/yin/yuji-itadori.html)
 
-**Сколько стоит буст на герое Джулиан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Мегуми Фушигуро» на Джулиана?

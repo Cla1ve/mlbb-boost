@@ -40,10 +40,6 @@ Underwood Steward
 
 [![](/images/skins/cards/diggie/underwood-steward.webp)Хранитель подлескаОбычный · 2024](https://boostmlbb.ru/skins/diggie/underwood-steward.html)[![](/images/skins/cards/diggie/fairytaler.webp)СказочникДелюкс · 2022](https://boostmlbb.ru/skins/diggie/fairytaler.html)[![](/images/skins/cards/diggie/circus-clown.webp)Цирковой клоунОбычный · 2021](https://boostmlbb.ru/skins/diggie/circus-clown.html)[![](/images/skins/cards/diggie/constellation.webp)СозвездиеИсключительный · 2019](https://boostmlbb.ru/skins/diggie/constellation.html)[![](/images/skins/cards/diggie/pigeoneer.webp)ГолубятникОбычный · 2017](https://boostmlbb.ru/skins/diggie/pigeoneer.html)
 
-**Сколько стоит буст на герое Дигги?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Хранитель подлеска» на Дигги?

@@ -49,10 +49,6 @@ V.E.N.O.M. Vespid
 
 [![](/images/skins/cards/dyrroth/v-e-n-o-m-cobra.webp)Кобра V.E.N.O.M.Дариус · 2022](https://boostmlbb.ru/skins/dyrroth/v-e-n-o-m-cobra.html)[![](/images/skins/cards/grock/v-e-n-o-m-monitor-lizard.webp)Варан V.E.N.O.M.Грок · 2019](https://boostmlbb.ru/skins/grock/v-e-n-o-m-monitor-lizard.html)[![](/images/skins/cards/hanabi/v-e-n-o-m-nephila.webp)Нефила V.E.N.O.M.Ханаби · 2019](https://boostmlbb.ru/skins/hanabi/v-e-n-o-m-nephila.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)Импера­торский скорпион V.E.N.O.M.Госсен · 2019](https://boostmlbb.ru/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/harley/v-e-n-o-m-octopus.webp)Осьминог V.E.N.O.M.Харли · 2019](https://boostmlbb.ru/skins/harley/v-e-n-o-m-octopus.html)
 
-**Сколько стоит буст на герое Ангела?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Оса V.E.N.O.M.» на Ангелу?

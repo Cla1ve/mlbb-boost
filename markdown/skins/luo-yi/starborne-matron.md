@@ -52,10 +52,6 @@ Starborne Matron
 
 [![](/images/skins/cards/zilong/ascendant-of-flame.webp)Восходящий пламениЗилонг · 2026](https://boostmlbb.ru/skins/zilong/ascendant-of-flame.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряКадита · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/granger/hellbringer.webp)Вестник адаГрейнджер · 2023](https://boostmlbb.ru/skins/granger/hellbringer.html)[![](/images/skins/cards/odette/sage-of-the-currents.webp)Мудрица теченийОдетта · 2020](https://boostmlbb.ru/skins/odette/sage-of-the-currents.html)[![](/images/skins/cards/natalia/cyber-spectre.webp)Кибер-призракНаталья · 2020](https://boostmlbb.ru/skins/natalia/cyber-spectre.html)
 
-**Сколько стоит буст на герое Ло Йи?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Звёздная матрона» на Ло Йи?

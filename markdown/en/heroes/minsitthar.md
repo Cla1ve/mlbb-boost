@@ -432,10 +432,6 @@ I offer him the cup of wine, he looks down, there's loneliness in his eyes.
 
 But the bright sun still shines upon the unvarying land of Mahar Pura as always.
 
-**How much is a boost on Minsitthar?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Minsitthar in MLBB?

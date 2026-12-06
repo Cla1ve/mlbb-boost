@@ -47,10 +47,6 @@ Released
 
 [![](/images/skins/cards/angela/avatar-of-time.webp)Avatar of TimeAngela · 2023](https://boostmlbb.ru/en/skins/angela/avatar-of-time.html)[![](/images/skins/cards/lesley/hawk-eyed-sniper.webp)Hawk-eyed SniperLesley · 2021](https://boostmlbb.ru/en/skins/lesley/hawk-eyed-sniper.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyKagura · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/karrie/neon-lightwheel.webp)Neon LightwheelKarrie · 2020](https://boostmlbb.ru/en/skins/karrie/neon-lightwheel.html)[![](/images/skins/cards/gord/no-1-controller.webp)No.1 ControllerGord · 2019](https://boostmlbb.ru/en/skins/gord/no-1-controller.html)[![](/images/skins/cards/hayabusa/experiment-21.webp)Experiment 21Hayabusa · 2018](https://boostmlbb.ru/en/skins/hayabusa/experiment-21.html)
 
-**How much is a rank boost on Vale?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Concerto of Light skin for Vale?

@@ -447,10 +447,6 @@ The hunters of Mithlora won't allow every destroyer of harmony in the universe t
 
 She knows that she and her destined nemesis will fight their final battle here.
 
-**How much is a boost on Yve?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Yve in MLBB?

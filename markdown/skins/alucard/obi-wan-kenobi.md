@@ -49,10 +49,6 @@ Obi-Wan Kenobi
 
 [![](/images/skins/cards/kimmy/first-order-jet-trooper.webp)Реактивный штурмовик Первого орденаКимми · 2023](https://boostmlbb.ru/skins/kimmy/first-order-jet-trooper.html)[![](/images/skins/cards/argus/darth-vader.webp)Дарт ВейдерАргус · 2021](https://boostmlbb.ru/skins/argus/darth-vader.html)[![](/images/skins/cards/cyclops/master-yoda.webp)Мастер ЙодаЦиклоп · 2021](https://boostmlbb.ru/skins/cyclops/master-yoda.html)
 
-**Сколько стоит буст на герое Алукард?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Оби-Ван Кеноби» на Алукарда?

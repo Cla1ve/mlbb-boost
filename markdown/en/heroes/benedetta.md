@@ -353,10 +353,6 @@ Meanwhile, Benedetta had another greater ambition: she would eliminate the monst
 
 This is not just a battle between her and the Abyss, it is also a war between her and the Empire.
 
-**How much is a boost on Benedetta?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Benedetta in MLBB?

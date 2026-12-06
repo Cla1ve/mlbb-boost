@@ -580,10 +580,6 @@ D
 5.  [![](/images/heroes/saber.webp)Сабер5 из 25](https://boostmlbb.ru/heroes/saber.html)
 6.  [![](/images/heroes/yin.webp)Инь5 из 25](https://boostmlbb.ru/heroes/yin.html)
 
-**Сколько стоит буст на роли?**Бустер играет только на выбранной роли, её статистика не портится. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=role)
-
 ## Частые вопросы
 
 Кто лучший танк в MLBB сейчас?

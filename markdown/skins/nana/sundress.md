@@ -49,10 +49,6 @@ Sundress
 
 [![](/images/skins/cards/wanwan/summer-splash.webp)Летние брызгиВанван · 2025](https://boostmlbb.ru/skins/wanwan/summer-splash.html)[![](/images/skins/cards/floryn/yatai-waitress.webp)Официантка ятайФлорин · 2024](https://boostmlbb.ru/skins/floryn/yatai-waitress.html)[![](/images/skins/cards/guinevere/summer-breeze.webp)Летний бризГвиневра · 2024](https://boostmlbb.ru/skins/guinevere/summer-breeze.html)[![](/images/skins/cards/claude/lifeguard.webp)Спаса­тельницаКлауд · 2024](https://boostmlbb.ru/skins/claude/lifeguard.html)[![](/images/skins/cards/zilong/summer-waves.webp)Летние волныЗилонг · 2020](https://boostmlbb.ru/skins/zilong/summer-waves.html)[![](/images/skins/cards/angela/summer-vibes.webp)Летнее настроениеАнгела · 2019](https://boostmlbb.ru/skins/angela/summer-vibes.html)[![](/images/skins/cards/kagura/summer-festival.webp)Летний фестивальКагура · 2019](https://boostmlbb.ru/skins/kagura/summer-festival.html)[![](/images/skins/cards/hayabusa/sushi-master.webp)Мастер сушиХаябуса · 2019](https://boostmlbb.ru/skins/hayabusa/sushi-master.html)
 
-**Сколько стоит буст на герое Нана?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Летнее платье» на Нану?

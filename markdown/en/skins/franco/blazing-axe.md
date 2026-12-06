@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/claude/blazing-trace.webp)Blazing TraceClaude · 2024](https://boostmlbb.ru/en/skins/claude/blazing-trace.html)[![](/images/skins/cards/esmeralda/blazing-shadow.webp)Blazing ShadowEsmeralda · 2020](https://boostmlbb.ru/en/skins/esmeralda/blazing-shadow.html)[![](/images/skins/cards/layla/blazing-gun.webp)Blazing GunLayla · 2020](https://boostmlbb.ru/en/skins/layla/blazing-gun.html)[![](/images/skins/cards/aldous/blazing-force.webp)Blazing ForceAldous · 2020](https://boostmlbb.ru/en/skins/aldous/blazing-force.html)
 
-**How much is a rank boost on Franco?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Blazing Axe skin for Franco?

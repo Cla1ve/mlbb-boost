@@ -327,10 +327,6 @@ However, Cyclops was obsessed with stars and skies since he was little. He would
 
 One day, during one of Cyclops's space travels, he arrived at the Land of Dawn and found, much to his surprise, that there were many strong opponents, waiting for him to defeat. Cyclops believed that where he went and what he saw, he would conquer. With the powerful magical powers of planetary motion, by his side, Cyclops ventured into the Land of Dawn, deciding that he'd bring down his name as one of the greatest heroes, that there ever was.
 
-**How much is a boost on Cyclops?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Cyclops in MLBB?

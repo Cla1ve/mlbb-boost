@@ -48,10 +48,6 @@ Released
 
 [![](/images/skins/cards/valir/phoenix-ikki.webp)Phoenix IkkiValir · 2022](https://boostmlbb.ru/en/skins/valir/phoenix-ikki.html)[![](/images/skins/cards/chou/dragon-shiryu.webp)Dragon ShiryuChou · 2022](https://boostmlbb.ru/en/skins/chou/dragon-shiryu.html)[![](/images/skins/cards/chou/libra-shiryu.webp)Libra ShiryuChou · 2022](https://boostmlbb.ru/en/skins/chou/libra-shiryu.html)[![](/images/skins/cards/badang/sagittarius-seiya.webp)Sagit­tarius SeiyaBadang · 2022](https://boostmlbb.ru/en/skins/badang/sagittarius-seiya.html)[![](/images/skins/cards/badang/pegasus-seiya.webp)Pegasus SeiyaBadang · 2022](https://boostmlbb.ru/en/skins/badang/pegasus-seiya.html)
 
-**How much is a rank boost on Valir?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Leo Ikki skin for Valir?

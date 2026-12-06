@@ -43,10 +43,6 @@ Released
 
 [![](/images/skins/cards/nolan/the-navigator.webp)The NavigatorNolan · 2024](https://boostmlbb.ru/en/skins/nolan/the-navigator.html)[![](/images/skins/cards/wanwan/flying-swallow.webp)Flying SwallowWanwan · 2024](https://boostmlbb.ru/en/skins/wanwan/flying-swallow.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGusion · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/hayabusa/shura.webp)ShuraHayabusa · 2021](https://boostmlbb.ru/en/skins/hayabusa/shura.html)
 
-**How much is a rank boost on X.Borg?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Tesla Maniac skin for X.Borg?

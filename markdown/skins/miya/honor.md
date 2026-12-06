@@ -41,10 +41,6 @@ Honor
 
 [![](/images/skins/cards/eudora/vivo-selfie-goddess.webp)Богиня селфи VivoЭйдора · 2017](https://boostmlbb.ru/skins/eudora/vivo-selfie-goddess.html)
 
-**Сколько стоит буст на герое Мия?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Честь» на Мию?

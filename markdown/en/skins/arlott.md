@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/arlott/aeon-of-twilight.webp)Aeon of TwilightExquisite · 2025](https://boostmlbb.ru/en/skins/arlott/aeon-of-twilight.html)[![](/images/skins/cards/arlott/fury-of-the-deep.webp)Fury of the DeepExceptional · 2023](https://boostmlbb.ru/en/skins/arlott/fury-of-the-deep.html)[![](/images/skins/cards/arlott/wandering-spear.webp)Wandering SpearCommon · 2023](https://boostmlbb.ru/en/skins/arlott/wandering-spear.html)
 
-**How much is a rank boost on Arlott?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Arlott have?

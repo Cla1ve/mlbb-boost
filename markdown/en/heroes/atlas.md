@@ -444,10 +444,6 @@ Atlas felt strange and curious about this world. He visited everywhere seas can 
 
 Now, Atlas has not only a hard armor, but also a plan. He will break the Injunction between the Abysmal Sea and the world, save his kind from the eternal imprisonment. There is a secret treasure only the pirates believe that hidden somewhere in the sea of Northern Vale. It has the power to regenerate, powerful enough to change the ecology of an entire ocean. Atlas wants it, from the first time he learned the story.
 
-**How much is a boost on Atlas?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Atlas in MLBB?

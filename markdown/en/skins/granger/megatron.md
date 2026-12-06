@@ -46,10 +46,6 @@ Released
 
 [![](/images/skins/cards/x-borg/bumblebee.webp)BumblebeeX.Borg · 2025](https://boostmlbb.ru/en/skins/x-borg/bumblebee.html)[![](/images/skins/cards/johnson/optimus-prime.webp)Optimus PrimeJohnson · 2023](https://boostmlbb.ru/en/skins/johnson/optimus-prime.html)[![](/images/skins/cards/popol-and-kupa/soundwave-ravage.webp)Soundwave & RavagePopol and Kupa · 2022](https://boostmlbb.ru/en/skins/popol-and-kupa/soundwave-ravage.html)[![](/images/skins/cards/aldous/starscream.webp)StarscreamAldous · 2022](https://boostmlbb.ru/en/skins/aldous/starscream.html)[![](/images/skins/cards/roger/grimlock.webp)GrimlockRoger · 2022](https://boostmlbb.ru/en/skins/roger/grimlock.html)
 
-**How much is a rank boost on Granger?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Megatron skin for Granger?

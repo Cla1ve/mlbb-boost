@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/terizla/soulblight-tyrant.webp)Soulblight TyrantExquisite · 2025](https://boostmlbb.ru/en/skins/terizla/soulblight-tyrant.html)[![](/images/skins/cards/terizla/flames-of-judgement.webp)Flames of JudgementDeluxe · 2024](https://boostmlbb.ru/en/skins/terizla/flames-of-judgement.html)[![](/images/skins/cards/terizla/rustwreck.webp)RustwreckCommon · 2023](https://boostmlbb.ru/en/skins/terizla/rustwreck.html)[![](/images/skins/cards/terizla/flare.webp)FlareCommon · 2023](https://boostmlbb.ru/en/skins/terizla/flare.html)[![](/images/skins/cards/terizla/hammer-giant.webp)Hammer GiantExceptional · 2020](https://boostmlbb.ru/en/skins/terizla/hammer-giant.html)[![](/images/skins/cards/terizla/abyss-guard.webp)Abyss GuardCommon · 2019](https://boostmlbb.ru/en/skins/terizla/abyss-guard.html)
 
-**How much is a rank boost on Terizla?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Terizla have?

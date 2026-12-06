@@ -103,10 +103,6 @@ The draw follows the zodiac sign of the month, so each skin returns about once a
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[Legend](https://boostmlbb.ru/en/skins/legend.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
-**We rank up while you are busy**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How does the Zodiac Summon work?

@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/zilong/storm-rider.webp)Storm RiderZilong · 2022](https://boostmlbb.ru/en/skins/zilong/storm-rider.html)
 
-**How much is a rank boost on Harith?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Fashion Expert skin for Harith?

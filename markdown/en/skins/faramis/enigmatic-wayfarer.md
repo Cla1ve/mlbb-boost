@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/valentina/grand-gala.webp)Grand GalaValentina · 2025](https://boostmlbb.ru/en/skins/valentina/grand-gala.html)
 
-**How much is a rank boost on Faramis?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Enigmatic Wayfarer skin for Faramis?

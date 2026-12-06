@@ -47,10 +47,6 @@ S.T.U.N. Brody
 
 [![](/images/skins/cards/selena/s-t-u-n-selena.webp)Селена S.T.U.N.Селена · 2021](https://boostmlbb.ru/skins/selena/s-t-u-n-selena.html)[![](/images/skins/cards/chou/s-t-u-n-chou.webp)Чу S.T.U.N.Чу · 2021](https://boostmlbb.ru/skins/chou/s-t-u-n-chou.html)
 
-**Сколько стоит буст на герое Броуди?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Броуди S.T.U.N.» на Броуди?

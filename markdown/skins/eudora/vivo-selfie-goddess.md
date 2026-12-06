@@ -54,10 +54,6 @@ Vivo Selfie Goddess
 
 [![](/images/skins/cards/miya/honor.webp)ЧестьМия · 2017](https://boostmlbb.ru/skins/miya/honor.html)
 
-**Сколько стоит буст на герое Эйдора?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Богиня селфи Vivo» на Эйдору?

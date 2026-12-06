@@ -48,10 +48,6 @@ Released
 
 [![](/images/skins/cards/aamon/vessel-of-deceit.webp)Vessel of DeceitAamon · 2023](https://boostmlbb.ru/en/skins/aamon/vessel-of-deceit.html)
 
-**How much is a rank boost on Hanabi?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Vessel of Rage skin for Hanabi?

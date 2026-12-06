@@ -44,10 +44,6 @@ Mech Protector
 
 [![](/images/skins/cards/lolita/starwatcher.webp)ЗвездочётЛолита · 2024](https://boostmlbb.ru/skins/lolita/starwatcher.html)
 
-**Сколько стоит буст на герое Уранус?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Механический защитник» на Урануса?

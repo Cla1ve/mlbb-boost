@@ -392,10 +392,6 @@ Until one day, a god came from the heavens to punish these lands. The powers of 
 
 When Aldous awoke from his daze, he found his people's kingdom all gone and the mysterious maze was now sealed by some unknown force. The remaining minotaurs decided that Aldous would stay to defend the maze, while the others travel across the Land of Dawn to find answers. News of a mysterious force sealing the Minoan Maze spread quickly to the Abyssal Kingdom. To gather this strange energy, Selena decided to bring her Abyssal Demons with her to the entrance of the Minoan Maze―A huge battle was about to begin.
 
-**How much is a boost on Aldous?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Aldous in MLBB?

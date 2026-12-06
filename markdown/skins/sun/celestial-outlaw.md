@@ -37,10 +37,6 @@ Celestial Outlaw
 
 [![](/images/skins/cards/sun/celestial-rebel.webp)Небесный бунтарьИзысканный · 2026](https://boostmlbb.ru/skins/sun/celestial-rebel.html)[![](/images/skins/cards/sun/wicked-flames.webp)Злое пламяИзысканный · 2022](https://boostmlbb.ru/skins/sun/wicked-flames.html)[![](/images/skins/cards/sun/spring-blessings.webp)Весенние благос­ловенияДелюкс · 2022](https://boostmlbb.ru/skins/sun/spring-blessings.html)[![](/images/skins/cards/sun/simian-curse.webp)Обезьянье проклятиеИсключительный · 2021](https://boostmlbb.ru/skins/sun/simian-curse.html)[![](/images/skins/cards/sun/celestial-outlaw.webp)Небесный изгойОбычный · 2020](https://boostmlbb.ru/skins/sun/celestial-outlaw.html)[![](/images/skins/cards/sun/street-legend.webp)Уличная легендаИсключительный · 2018](https://boostmlbb.ru/skins/sun/street-legend.html)[![](/images/skins/cards/sun/battle-buddha.webp)Боевой БуддаОбычный · 2017](https://boostmlbb.ru/skins/sun/battle-buddha.html)[![](/images/skins/cards/sun/rock-star.webp)Рок-звездаИсключительный · 2017](https://boostmlbb.ru/skins/sun/rock-star.html)
 
-**Сколько стоит буст на герое Сан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Небесный изгой» на Сана?

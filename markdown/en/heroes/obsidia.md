@@ -533,10 +533,6 @@ With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths.
 
 "I, am the Abyss."
 
-**How much is a boost on Obsidia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Obsidia in MLBB?

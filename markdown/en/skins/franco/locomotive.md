@@ -42,10 +42,6 @@ Released
 
 [![](/images/skins/cards/estes/white-crane.webp)White CraneEstes · 2018](https://boostmlbb.ru/en/skins/estes/white-crane.html)
 
-**How much is a rank boost on Franco?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Locomotive skin for Franco?

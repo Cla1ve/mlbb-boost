@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/thamuz/general-kai.webp)General KaiThamuz · 2023](https://boostmlbb.ru/en/skins/thamuz/general-kai.html)[![](/images/skins/cards/ling/lord-shen.webp)Lord ShenLing · 2022](https://boostmlbb.ru/en/skins/ling/lord-shen.html)
 
-**How much is a rank boost on Akai?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Kung Fu Panda skin for Akai?

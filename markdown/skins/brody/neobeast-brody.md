@@ -51,10 +51,6 @@ Neobeast Brody
 
 [![](/images/skins/cards/ling/neobeast-ling.webp)Линг NeobeastЛинг · 2025](https://boostmlbb.ru/skins/ling/neobeast-ling.html)[![](/images/skins/cards/pharsa/neobeast-pharsa.webp)Фаша NeobeastФаша · 2025](https://boostmlbb.ru/skins/pharsa/neobeast-pharsa.html)
 
-**Сколько стоит буст на герое Броуди?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Броуди Neobeast» на Броуди?

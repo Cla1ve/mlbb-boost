@@ -545,10 +545,6 @@ What a most splendid night it was for Cici!
 
 And so the curtain falls.
 
-**How much is a boost on Cici?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Cici in MLBB?

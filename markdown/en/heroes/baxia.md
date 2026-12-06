@@ -327,10 +327,6 @@ In a hundred-mile radius, the stone land is fringed by a cloud forest with an en
 
 Now Black Dragon has assigned his best assassins to kill the Great Dragon. Baxia doesn't want this to happen. Baxia feels conflicted with his choice, saving his master who he is indebted to by confronting someone who was once his closest brother. Baxia tries to force the assassins' leader to tell him where Black Dragon is, but these assassins refuse to say anything and commit suicide by taking poison. Baxia wants to go back to the Hidden Land of Dragons as soon as possible to assist his master and make up for the errors of his ways.
 
-**How much is a boost on Baxia?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Baxia in MLBB?

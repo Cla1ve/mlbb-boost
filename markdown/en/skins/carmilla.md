@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/carmilla/astral-arcana.webp)Astral ArcanaDeluxe · 2024](https://boostmlbb.ru/en/skins/carmilla/astral-arcana.html)[![](/images/skins/cards/carmilla/phantom-countess.webp)Phantom CountessExceptional · 2021](https://boostmlbb.ru/en/skins/carmilla/phantom-countess.html)[![](/images/skins/cards/carmilla/magician-girl.webp)Magician GirlCommon · 2020](https://boostmlbb.ru/en/skins/carmilla/magician-girl.html)[![](/images/skins/cards/carmilla/wisteria-countess.webp)Wisteria CountessCommon · 2020](https://boostmlbb.ru/en/skins/carmilla/wisteria-countess.html)
 
-**How much is a rank boost on Carmilla?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Carmilla have?

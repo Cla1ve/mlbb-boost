@@ -407,10 +407,6 @@ After that day, the people of Castle Aberleen never saw Cecilion or Carmilla aga
 
 When the night came, Carmilla nestled in Cecilion's arms above the top tower of Castle Aberleen, as if time had stood still.
 
-**How much is a boost on Cecilion?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Cecilion in MLBB?

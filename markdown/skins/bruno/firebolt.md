@@ -47,10 +47,6 @@ Firebolt
 
 [![](/images/skins/cards/lancelot/swordmaster.webp)Мастер мечаЛанселот · 2024](https://boostmlbb.ru/skins/lancelot/swordmaster.html)[![](/images/skins/cards/vale/blizzard-storm.webp)Снежная буряВэйл · 2023](https://boostmlbb.ru/skins/vale/blizzard-storm.html)[![](/images/skins/cards/esmeralda/the-foreseer.webp)Прорица­тельницаЭсмеральда · 2023](https://boostmlbb.ru/skins/esmeralda/the-foreseer.html)[![](/images/skins/cards/chou/thunderfist.webp)Громовой кулакЧу · 2021](https://boostmlbb.ru/skins/chou/thunderfist.html)
 
-**Сколько стоит буст на герое Бруно?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Огненный разряд» на Бруно?

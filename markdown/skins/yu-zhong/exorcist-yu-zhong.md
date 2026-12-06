@@ -51,10 +51,6 @@ Exorcist Yu Zhong
 
 [![](/images/skins/cards/hayabusa/exorcist-hayabusa.webp)Экзорцист ХаябусаХаябуса · 2024](https://boostmlbb.ru/skins/hayabusa/exorcist-hayabusa.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Экзорцист ГрейнджерГрейнджер · 2023](https://boostmlbb.ru/skins/granger/exorcist-granger.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Экзор­цистка КагураКагура · 2022](https://boostmlbb.ru/skins/kagura/exorcist-kagura.html)
 
-**Сколько стоит буст на герое Чонг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Экзорцист Чонг» на Чонга?

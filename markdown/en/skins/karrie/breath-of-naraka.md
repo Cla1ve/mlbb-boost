@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/angela/strings-of-fate.webp)Strings of FateAngela · 2025](https://boostmlbb.ru/en/skins/angela/strings-of-fate.html)[![](/images/skins/cards/lancelot/guardian-of-the-shrine.webp)Guardian of the ShrineLancelot · 2025](https://boostmlbb.ru/en/skins/lancelot/guardian-of-the-shrine.html)
 
-**How much is a rank boost on Karrie?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Breath of Naraka skin for Karrie?

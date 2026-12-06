@@ -39,10 +39,6 @@ Released
 
 [![](/images/skins/cards/eudora/vivo-selfie-goddess.webp)Vivo Selfie GoddessEudora · 2017](https://boostmlbb.ru/en/skins/eudora/vivo-selfie-goddess.html)
 
-**How much is a rank boost on Miya?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Honor skin for Miya?

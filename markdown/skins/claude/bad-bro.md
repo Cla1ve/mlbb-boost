@@ -47,10 +47,6 @@ Bad Bro
 
 [![](/images/skins/cards/floryn/fluffy-dream.webp)Пушистая мечтаФлорин · 2022](https://boostmlbb.ru/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/change/moon-artist.webp)Лунная художницаЧан'Э · 2022](https://boostmlbb.ru/skins/change/moon-artist.html)[![](/images/skins/cards/angela/heartstring.webp)Струны сердцаАнгела · 2022](https://boostmlbb.ru/skins/angela/heartstring.html)
 
-**Сколько стоит буст на герое Клауд?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Плохой бро» на Клауда?

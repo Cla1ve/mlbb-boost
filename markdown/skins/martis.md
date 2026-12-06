@@ -33,10 +33,6 @@ language: ru
 
 [![](/images/skins/cards/martis/warlord-king.webp)Король-воена­чальникОбычный · 2025](https://boostmlbb.ru/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Ужас тёмных водИсключительный · 2024](https://boostmlbb.ru/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)ЛевиГрандиозный · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)КозерогДелюкс · 2022](https://boostmlbb.ru/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)ДэтрокИсключительный · 2022](https://boostmlbb.ru/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)Бог войныИзысканный · 2020](https://boostmlbb.ru/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Обжигающая пастьИсключительный · 2018](https://boostmlbb.ru/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)ТиранОбычный · 2018](https://boostmlbb.ru/skins/martis/tyrant.html)[![](/images/skins/cards/martis/wild-renegade.webp)Дикий отступник](https://boostmlbb.ru/skins/martis/wild-renegade.html)
 
-**Сколько стоит буст на герое Мартис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Мартиса?

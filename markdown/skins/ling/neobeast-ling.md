@@ -51,10 +51,6 @@ Neobeast Ling
 
 [![](/images/skins/cards/pharsa/neobeast-pharsa.webp)Фаша NeobeastФаша · 2025](https://boostmlbb.ru/skins/pharsa/neobeast-pharsa.html)[![](/images/skins/cards/brody/neobeast-brody.webp)Броуди NeobeastБроуди · 2025](https://boostmlbb.ru/skins/brody/neobeast-brody.html)
 
-**Сколько стоит буст на герое Линг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Линг Neobeast» на Линга?

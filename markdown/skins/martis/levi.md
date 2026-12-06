@@ -51,10 +51,6 @@ Levi
 
 [![](/images/skins/cards/fanny/mikasa.webp)МикасаФанни · 2023](https://boostmlbb.ru/skins/fanny/mikasa.html)[![](/images/skins/cards/yin/eren.webp)ЭренИнь · 2023](https://boostmlbb.ru/skins/yin/eren.html)
 
-**Сколько стоит буст на герое Мартис?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Леви» на Мартиса?

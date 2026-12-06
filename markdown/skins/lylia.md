@@ -33,10 +33,6 @@ language: ru
 
 [![](/images/skins/cards/lylia/phantasmal-revelry.webp)Призрачное весельеДелюкс · 2026](https://boostmlbb.ru/skins/lylia/phantasmal-revelry.html)[![](/images/skins/cards/lylia/magitech-arsenal.webp)Магитех­нический арсеналИсключительный · 2024](https://boostmlbb.ru/skins/lylia/magitech-arsenal.html)[![](/images/skins/cards/lylia/neobeast-lylia.webp)Лилия NeobeastГрандиозный · 2023](https://boostmlbb.ru/skins/lylia/neobeast-lylia.html)[![](/images/skins/cards/lylia/haunted-doll.webp)Проклятая куклаИсключительный · 2020](https://boostmlbb.ru/skins/lylia/haunted-doll.html)[![](/images/skins/cards/lylia/future-star.webp)Звезда будущегоИсключительный · 2020](https://boostmlbb.ru/skins/lylia/future-star.html)[![](/images/skins/cards/lylia/star-student.webp)Звёздная ученицаОбычный · 2020](https://boostmlbb.ru/skins/lylia/star-student.html)[![](/images/skins/cards/lylia/school-idol.webp)Школьный кумирОбычный · 2019](https://boostmlbb.ru/skins/lylia/school-idol.html)
 
-**Сколько стоит буст на герое Лилия?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Лилии?

@@ -51,10 +51,6 @@ Neobeast Pharsa
 
 [![](/images/skins/cards/ling/neobeast-ling.webp)Линг NeobeastЛинг · 2025](https://boostmlbb.ru/skins/ling/neobeast-ling.html)[![](/images/skins/cards/brody/neobeast-brody.webp)Броуди NeobeastБроуди · 2025](https://boostmlbb.ru/skins/brody/neobeast-brody.html)
 
-**Сколько стоит буст на герое Фаша?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Фаша Neobeast» на Фашу?

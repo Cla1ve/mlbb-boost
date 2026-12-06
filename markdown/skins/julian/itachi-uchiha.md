@@ -33,10 +33,6 @@ Naruto ShippudenОграниченный
 
 [![](/images/skins/cards/gusion/minato-namikaze.webp)Минато НамикадзеГоссен](https://boostmlbb.ru/skins/gusion/minato-namikaze.html)
 
-**Сколько стоит буст на герое Джулиан?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Итачи Учиха» на Джулиана?

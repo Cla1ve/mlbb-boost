@@ -51,10 +51,6 @@ Guardian of the Shrine
 
 [![](/images/skins/cards/angela/strings-of-fate.webp)Нити судьбыАнгела · 2025](https://boostmlbb.ru/skins/angela/strings-of-fate.html)[![](/images/skins/cards/karrie/breath-of-naraka.webp)Дыхание НаракиКэрри · 2025](https://boostmlbb.ru/skins/karrie/breath-of-naraka.html)
 
-**Сколько стоит буст на герое Ланселот?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Страж святилища» на Ланселота?

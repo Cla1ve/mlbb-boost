@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/hirara/gilded-embers.webp)Позоло­ченные углиОбычный · 2026](https://boostmlbb.ru/skins/hirara/gilded-embers.html)
 
-**Сколько стоит буст на герое Хирара?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Хирары?

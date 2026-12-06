@@ -48,10 +48,6 @@ Released
 
 [![](/images/skins/cards/claude/cosmic-blaze.webp)Cosmic BlazeClaude · 2024](https://boostmlbb.ru/en/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Stellar BrilianceBeatrix · 2022](https://boostmlbb.ru/en/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Fiend HunterRoger · 2021](https://boostmlbb.ru/en/skins/roger/fiend-hunter.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Cosmic FinalityGranger](https://boostmlbb.ru/en/skins/granger/cosmic-finality.html)
 
-**How much is a rank boost on Yu Zhong?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Cosmic Dragon skin for Yu Zhong?

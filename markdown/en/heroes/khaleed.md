@@ -435,10 +435,6 @@ However, deep in the shadow, a familiar figure lurked and spied on Khaleed’s e
 
 His old friend, Moskov, had returned.
 
-**How much is a boost on Khaleed?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Khaleed in MLBB?

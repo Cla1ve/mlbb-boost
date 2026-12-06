@@ -678,10 +678,6 @@ How many heroes of this list it beats, by official counters.
 5.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
 6.  [![](/images/heroes/odette.webp)Odette5 of 32](https://boostmlbb.ru/en/heroes/odette.html)
 
-**How much is a role boost?**The booster plays only your chosen role, so its stats stay clean. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=role)
-
 ## Frequently asked questions
 
 Who is the best mage in MLBB right now?

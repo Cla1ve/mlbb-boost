@@ -315,10 +315,6 @@ Professor Henry and his wife worked for the Dawn Council, known for its research
 
 After ordering their Prototype One to destroy all of the experiment's data, the Henrys mysteriously disappeared. To this day, little Ailee has no knowledge of these events. All she knows and cares about is that this special robot has always been there to protect and accompany her, and that he calls her "Honey" like her father once did, while she affectionately calls him "Jawhead" in return. The only clue left behind by her parents was a pocket watch she carries with her wherever she goes. Eventually, Ailee decides to journey with her robot friend to track down her parents' whereabouts...
 
-**How much is a boost on Jawhead?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Jawhead in MLBB?

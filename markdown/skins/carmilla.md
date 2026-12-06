@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/carmilla/astral-arcana.webp)Астральный арканДелюкс · 2024](https://boostmlbb.ru/skins/carmilla/astral-arcana.html)[![](/images/skins/cards/carmilla/phantom-countess.webp)Призрачная графиняИсключительный · 2021](https://boostmlbb.ru/skins/carmilla/phantom-countess.html)[![](/images/skins/cards/carmilla/magician-girl.webp)Девочка-волшебницаОбычный · 2020](https://boostmlbb.ru/skins/carmilla/magician-girl.html)[![](/images/skins/cards/carmilla/wisteria-countess.webp)Графиня глицинииОбычный · 2020](https://boostmlbb.ru/skins/carmilla/wisteria-countess.html)
 
-**Сколько стоит буст на герое Кармилла?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Кармиллы?

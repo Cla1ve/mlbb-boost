@@ -51,10 +51,6 @@ Twisted Fairytale
 
 [![](/images/skins/cards/selena/curse-of-cinder.webp)Пепельное проклятиеСелена · 2025](https://boostmlbb.ru/skins/selena/curse-of-cinder.html)
 
-**Сколько стоит буст на герое Вексана?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Искажённая сказка» на Вексану?

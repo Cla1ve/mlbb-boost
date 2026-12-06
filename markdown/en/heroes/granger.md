@@ -373,10 +373,6 @@ He crouched down and gently placed a few coins in front of the child.
 
 As the "Ave Maria" reached its finale, the demon hunter's death sonata was about to begin.
 
-**How much is a boost on Granger?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Granger in MLBB?

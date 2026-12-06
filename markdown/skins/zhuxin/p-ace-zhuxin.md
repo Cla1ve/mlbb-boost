@@ -52,10 +52,6 @@ P.ACE Zhuxin
 
 [![](/images/skins/cards/cici/p-ace-cici.webp)Чичи P.ACEЧичи · 2025](https://boostmlbb.ru/skins/cici/p-ace-cici.html)[![](/images/skins/cards/fanny/p-ace-fanny.webp)Фанни P.ACEФанни · 2025](https://boostmlbb.ru/skins/fanny/p-ace-fanny.html)
 
-**Сколько стоит буст на герое Чжусинь?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Чжусинь P.ACE» на Чжусинь?

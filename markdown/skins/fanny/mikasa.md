@@ -51,10 +51,6 @@ Mikasa
 
 [![](/images/skins/cards/martis/levi.webp)ЛевиМартис · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/yin/eren.webp)ЭренИнь · 2023](https://boostmlbb.ru/skins/yin/eren.html)
 
-**Сколько стоит буст на герое Фанни?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Микаса» на Фанни?

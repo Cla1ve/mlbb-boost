@@ -39,10 +39,6 @@ Parts cost 530, assembly adds 70 gold.
 
 [All items](https://boostmlbb.ru/en/items/#attack)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Regular Spear cost and what does it build from?

@@ -398,10 +398,6 @@ Pale Tusk was never defeated before, but this time it came in the severest way. 
 
 Ruby gradually regained consciousness after Pale Tusk left, but unfortunately, she lost one of her eye, in the battle. Now, whenever she hears the wolves howl, her eye becomes engulfed with rage and pain.
 
-**How much is a boost on Ruby?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Ruby in MLBB?

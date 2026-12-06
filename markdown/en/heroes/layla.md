@@ -372,10 +372,6 @@ Thomas handed Layla the gun he had locked away in the cabinet—a prototype gun 
 
 With the malefic gun in Layla's hands, no evil stands a chance in front of her, as if the stars would always guide her. Whenever Layla is holding her gun, she felt that Lillian is just beside her. Even that nameless man, too, is there for her.
 
-**How much is a boost on Layla?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Layla in MLBB?

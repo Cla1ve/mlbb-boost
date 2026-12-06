@@ -462,10 +462,6 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Теперь он — Аргус, единственный Тёмный ангел в этом мире.
 
-**Сколько стоит буст на герое «Аргус»?**Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Кто контрит Аргуса в MLBB?

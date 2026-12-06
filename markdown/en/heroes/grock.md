@@ -341,10 +341,6 @@ Even though Grock did not fully understand, it did not forget its teacher's sayi
 
 "For time stands on the stones' side."
 
-**How much is a boost on Grock?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Grock in MLBB?

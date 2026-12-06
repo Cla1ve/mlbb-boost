@@ -51,10 +51,6 @@ Sakura Haruno
 
 [![](/images/skins/cards/hayabusa/kakashi-hatake.webp)Какаши ХатакеХаябуса · 2025](https://boostmlbb.ru/skins/hayabusa/kakashi-hatake.html)[![](/images/skins/cards/lukas/naruto-uzumaki.webp)Наруто УзумакиЛукас · 2025](https://boostmlbb.ru/skins/lukas/naruto-uzumaki.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаСу Ё · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/vale/gaara.webp)ГаараВэйл · 2025](https://boostmlbb.ru/skins/vale/gaara.html)
 
-**Сколько стоит буст на герое Калеа?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Сакура Харуно» на Калеа?

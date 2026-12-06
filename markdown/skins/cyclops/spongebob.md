@@ -49,10 +49,6 @@ SpongeBob
 
 [![](/images/skins/cards/gloo/patrick.webp)ПатрикГлу · 2025](https://boostmlbb.ru/skins/gloo/patrick.html)
 
-**Сколько стоит буст на герое Циклоп?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Губка Боб» на Циклопа?

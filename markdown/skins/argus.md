@@ -31,10 +31,6 @@ language: ru
 
 [![](/images/skins/cards/argus/raiden-maru.webp)Райден-маруИзысканный · 2026](https://boostmlbb.ru/skins/argus/raiden-maru.html)[![](/images/skins/cards/argus/darth-vader.webp)Дарт ВейдерГрандиозный · 2021](https://boostmlbb.ru/skins/argus/darth-vader.html)[![](/images/skins/cards/argus/winged-nightmare.webp)Крылатый кошмарОбычный · 2019](https://boostmlbb.ru/skins/argus/winged-nightmare.html)[![](/images/skins/cards/argus/catastrophe.webp)КатастрофаОбычный · 2018](https://boostmlbb.ru/skins/argus/catastrophe.html)[![](/images/skins/cards/argus/dark-draconic.webp)Тёмный драконИсключительный · 2017](https://boostmlbb.ru/skins/argus/dark-draconic.html)[![](/images/skins/cards/argus/light-of-dawn.webp)Свет зариОбычный · 2017](https://boostmlbb.ru/skins/argus/light-of-dawn.html)
 
-**Сколько стоит буст на герое Аргус?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Сколько скинов у Аргуса?

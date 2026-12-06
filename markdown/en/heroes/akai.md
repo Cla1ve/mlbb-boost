@@ -432,10 +432,6 @@ Before Akai could even apologize to his master, the Frog Immortal leaped high an
 
 Once the threat was settled and done, the master and disciple fish together by the creek of Stream Valley, Akai dividing the earthworms: One for fish, one for Master, another for fish, another for Master…
 
-**How much is a boost on Akai?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Akai in MLBB?

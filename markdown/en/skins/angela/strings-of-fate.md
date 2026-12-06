@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/lancelot/guardian-of-the-shrine.webp)Guardian of the ShrineLancelot · 2025](https://boostmlbb.ru/en/skins/lancelot/guardian-of-the-shrine.html)[![](/images/skins/cards/karrie/breath-of-naraka.webp)Breath of NarakaKarrie · 2025](https://boostmlbb.ru/en/skins/karrie/breath-of-naraka.html)
 
-**How much is a rank boost on Angela?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Strings of Fate skin for Angela?

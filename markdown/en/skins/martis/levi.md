@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/fanny/mikasa.webp)MikasaFanny · 2023](https://boostmlbb.ru/en/skins/fanny/mikasa.html)[![](/images/skins/cards/yin/eren.webp)ErenYin · 2023](https://boostmlbb.ru/en/skins/yin/eren.html)
 
-**How much is a rank boost on Martis?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Levi skin for Martis?

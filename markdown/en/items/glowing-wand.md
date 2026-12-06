@@ -105,10 +105,6 @@ Slightly increased its Magic Power bonus and reduced its HP bonus. Adjusted pric
 
 [All items](https://boostmlbb.ru/en/items/#magic)
 
-**How much does a rank boost cost?**Choose your current and target ranks to see the price on the site.
-
-[Calculate price](https://boostmlbb.ru/en/order.html)
-
 ## Frequently asked questions
 
 How much does Glowing Wand cost and what does it build from?

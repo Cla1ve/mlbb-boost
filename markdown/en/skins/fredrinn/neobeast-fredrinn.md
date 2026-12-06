@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/lylia/neobeast-lylia.webp)Neobeast LyliaLylia · 2023](https://boostmlbb.ru/en/skins/lylia/neobeast-lylia.html)
 
-**How much is a rank boost on Fredrinn?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Neobeast Fredrinn skin for Fredrinn?

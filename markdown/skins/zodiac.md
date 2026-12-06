@@ -129,10 +129,6 @@ language: ru
 
 Другие серии[Коллекционные](https://boostmlbb.ru/skins/collector.html)[Легендарные](https://boostmlbb.ru/skins/legend.html)[Аспиранты](https://boostmlbb.ru/skins/aspirants.html)[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)[Как получить скины](https://boostmlbb.ru/skins/how-to-get.html)
 
-**Поднимем ранг, пока вы заняты**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как работает розыгрыш «Зодиак»?

@@ -44,10 +44,6 @@ Storm Rider
 
 [![](/images/skins/cards/harith/fashion-expert.webp)Знаток модыХарит · 2021](https://boostmlbb.ru/skins/harith/fashion-expert.html)
 
-**Сколько стоит буст на герое Зилонг?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Всадник бури» на Зилонга?

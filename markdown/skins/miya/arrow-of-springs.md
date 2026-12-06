@@ -52,10 +52,6 @@ Arrow of Springs
 
 [![](/images/skins/cards/floryn/herald-of-autumn.webp)Вестница осениФлорин · 2026](https://boostmlbb.ru/skins/floryn/herald-of-autumn.html)
 
-**Сколько стоит буст на герое Мия?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Стрела весны» на Мию?

@@ -493,10 +493,6 @@ But fortunately, he still has someone to protect.
 
 Brody will fight on for his second homeland.
 
-**How much is a boost on Brody?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Brody in MLBB?

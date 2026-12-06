@@ -49,10 +49,6 @@ Released
 
 [![](/images/skins/cards/angela/strings-of-fate.webp)Strings of FateAngela · 2025](https://boostmlbb.ru/en/skins/angela/strings-of-fate.html)[![](/images/skins/cards/karrie/breath-of-naraka.webp)Breath of NarakaKarrie · 2025](https://boostmlbb.ru/en/skins/karrie/breath-of-naraka.html)
 
-**How much is a rank boost on Lancelot?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How to get the Guardian of the Shrine skin for Lancelot?

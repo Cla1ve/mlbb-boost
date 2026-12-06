@@ -49,10 +49,6 @@ Phoenix Ikki
 
 [![](/images/skins/cards/chou/dragon-shiryu.webp)Дракон СирюЧу · 2022](https://boostmlbb.ru/skins/chou/dragon-shiryu.html)[![](/images/skins/cards/chou/libra-shiryu.webp)Весы СирюЧу · 2022](https://boostmlbb.ru/skins/chou/libra-shiryu.html)[![](/images/skins/cards/badang/sagittarius-seiya.webp)Стрелец СэйяБаданг · 2022](https://boostmlbb.ru/skins/badang/sagittarius-seiya.html)[![](/images/skins/cards/badang/pegasus-seiya.webp)Пегас СэйяБаданг · 2022](https://boostmlbb.ru/skins/badang/pegasus-seiya.html)[![](/images/skins/cards/valir/leo-ikki.webp)Лев ИккиВалир · 2022](https://boostmlbb.ru/skins/valir/leo-ikki.html)
 
-**Сколько стоит буст на герое Валир?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Феникс Икки» на Валира?

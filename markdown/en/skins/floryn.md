@@ -31,10 +31,6 @@ Latest
 
 [![](/images/skins/cards/floryn/herald-of-autumn.webp)Herald of AutumnGrand · 2026](https://boostmlbb.ru/en/skins/floryn/herald-of-autumn.html)[![](/images/skins/cards/floryn/melody-of-light.webp)Melody of LightExquisite · 2025](https://boostmlbb.ru/en/skins/floryn/melody-of-light.html)[![](/images/skins/cards/floryn/yatai-waitress.webp)Yatai WaitressExceptional · 2024](https://boostmlbb.ru/en/skins/floryn/yatai-waitress.html)[![](/images/skins/cards/floryn/paw-power.webp)Paw PowerCommon · 2023](https://boostmlbb.ru/en/skins/floryn/paw-power.html)[![](/images/skins/cards/floryn/fluffy-dream.webp)Fluffy DreamGrand · 2022](https://boostmlbb.ru/en/skins/floryn/fluffy-dream.html)[![](/images/skins/cards/floryn/springtide.webp)SpringtideCommon · 2021](https://boostmlbb.ru/en/skins/floryn/springtide.html)
 
-**How much is a rank boost on Floryn?**Choose your current and target ranks to see the price here.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 How many skins does Floryn have?

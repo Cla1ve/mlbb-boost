@@ -438,10 +438,6 @@ When the coalition of pirates was at their doorstep, Yi Sun-shin led this new fl
 
 The pirates of the two sea areas were devastated in this battle and were incapable of invading the City of the Dragon for the next couple of years. As for Yi Sun-shin, he rebuilt the Paenlong Fleet for the City of the Dragon and kept watching over the sea.
 
-**How much is a boost on Yi Sun-shin?**A booster can raise the hero's rating for the server top. The calculator shows the price.
-
-[Calculate price](https://boostmlbb.ru/en/order.html?type=hero)
-
 ## Frequently asked questions
 
 Who counters Yi Sun-shin in MLBB?

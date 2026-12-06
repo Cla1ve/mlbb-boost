@@ -42,10 +42,6 @@ Grand Gala
 
 [![](/images/skins/cards/faramis/enigmatic-wayfarer.webp)Загадочный путникФарамис · 2025](https://boostmlbb.ru/skins/faramis/enigmatic-wayfarer.html)
 
-**Сколько стоит буст на герое Валентина?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Большой гала-вечер» на Валентину?

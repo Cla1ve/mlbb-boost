@@ -45,10 +45,6 @@ language: ru
 
 [![](/images/skins/cards/harith/evos-legends.webp)EVOS LegendsХарит · 2025](https://boostmlbb.ru/skins/harith/evos-legends.html)[![](/images/skins/cards/brody/apbren.webp)APBrenБроуди · 2024](https://boostmlbb.ru/skins/brody/apbren.html)[![](/images/skins/cards/chou/echo.webp)ECHOЧу · 2023](https://boostmlbb.ru/skins/chou/echo.html)[![](/images/skins/cards/lancelot/bren-esports.webp)Bren EsportsЛанселот · 2020](https://boostmlbb.ru/skins/lancelot/bren-esports.html)
 
-**Сколько стоит буст на герое Эстес?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Blacklist International» на Эстеса?

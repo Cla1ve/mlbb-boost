@@ -40,10 +40,6 @@ Crow Magician
 
 [![](/images/skins/cards/kaja/inferno-taskmaster.webp)Адский надсмотрщикДелюкс · 2023](https://boostmlbb.ru/skins/kaja/inferno-taskmaster.html)[![](/images/skins/cards/kaja/crow-magician.webp)Ворон-магОбычный · 2020](https://boostmlbb.ru/skins/kaja/crow-magician.html)[![](/images/skins/cards/kaja/skyblocker.webp)Небесный заслонИзысканный · 2019](https://boostmlbb.ru/skins/kaja/skyblocker.html)[![](/images/skins/cards/kaja/horror-whiplash.webp)Хлыст ужасаОбычный · 2019](https://boostmlbb.ru/skins/kaja/horror-whiplash.html)[![](/images/skins/cards/kaja/kaminari.webp)КаминариИсключительный · 2019](https://boostmlbb.ru/skins/kaja/kaminari.html)[![](/images/skins/cards/kaja/commandment.webp)ЗаповедьОбычный · 2018](https://boostmlbb.ru/skins/kaja/commandment.html)
 
-**Сколько стоит буст на герое Кайя?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Ворон-маг» на Кайю?

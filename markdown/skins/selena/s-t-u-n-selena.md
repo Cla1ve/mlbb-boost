@@ -47,10 +47,6 @@ S.T.U.N. Selena
 
 [![](/images/skins/cards/brody/s-t-u-n-brody.webp)Броуди S.T.U.N.Броуди · 2021](https://boostmlbb.ru/skins/brody/s-t-u-n-brody.html)[![](/images/skins/cards/chou/s-t-u-n-chou.webp)Чу S.T.U.N.Чу · 2021](https://boostmlbb.ru/skins/chou/s-t-u-n-chou.html)
 
-**Сколько стоит буст на герое Селена?**Выберите текущий и желаемый ранг. Стоимость появится на сайте.
-
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=hero)
-
 ## Частые вопросы
 
 Как получить скин «Селена S.T.U.N.» на Селену?
