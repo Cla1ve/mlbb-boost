@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.10% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.16% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.1%
+50.2%
 
 Pick rate
 
@@ -277,7 +277,7 @@ Passive
 
 ### The Oath Keeper
 
-Leomord's Basic Attacks and skills grant him 25 Oath Keeper energy each time they deal damage to targets. When the energy reaches 100, his next Basic Attack deals 200% Crit Damage and restores 100 (+10 × hero level) (+15% Extra Max HP) HP.
+Leomord's Basic Attacks and skills grant him 25 Oath Keeper energy each time they deal damage to targets. When the energy reaches 100, his next Basic Attack deals 200% Crit Damage and restores 100 (+10 × hero level) (+0.15 Extra Max HP) HP.
 
 Leomord's Basic Attacks cannot normally Crit, and every 1% Crit Chance is converted into 1% Crit Damage.
 
@@ -289,7 +289,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Leomord begins channeling, slowing enemies in the target direction by 25%. When the channeling is complete or interrupted, he thrusts his sword in the same direction, dealing up to 500 (+180% Total Physical Attack) Physical Damage to enemies hit (scales with channeling time; increased to 140% against creeps except the Turtle and Lord) and slowing them by 40% for 1s.
+Leomord begins channeling, slowing enemies in the target direction by 25%. When the channeling is complete or interrupted, he thrusts his sword in the same direction, dealing up to 500 (+1.8 Total Physical Attack) Physical Damage to enemies hit (scales with channeling time; increased to 140% against creeps except the Turtle and Lord) and slowing them by 40% for 1s.
 
 **Use Again:** Cast the skill again to cancel the channeling and immediately perform the thrust.
 
@@ -299,7 +299,7 @@ Skill 2
 
 Cooldown **12 s**
 
-Leomord charges in a designated direction, dealing 300 (+50% Total Physical Attack) Physical Damage to enemies along the way and slowing them by 30% for 1s.
+Leomord charges in a designated direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemies along the way and slowing them by 30% for 1s.
 
 Ultimate
 
@@ -307,7 +307,7 @@ Ultimate
 
 Cooldown **30 s**
 
-Leomord summons Barbiel to rush to him, knocking back and dealing 100 (+40% Total Physical Attack) Physical Damage to all enemies in its path.
+Leomord summons Barbiel to rush to him, knocking back and dealing 100 (+0.4 Total Physical Attack) Physical Damage to all enemies in its path.
 
 If Barbiel comes in contact with Leomord, they will enter the Mounted State, gaining 50% Movement Speed that decays over 2s.
 
@@ -370,7 +370,7 @@ To balance this, we've removed the shield granted in skill 1.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+4.1%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/kaja.webp)Kaja+1.0%](https://boostmlbb.ru/en/heroes/kaja.html)
@@ -471,7 +471,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.10% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 5 December 2026.
+50.16% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Leomord play?
 
@@ -479,11 +479,11 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #61 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 50.2%.
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.25% of matches.
+A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.27% of matches.
 
 When was Leomord last changed?
 

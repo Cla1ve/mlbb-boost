@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.31% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -242,7 +242,7 @@ Passive
 
 ### Jungle Heart
 
-Irithel and Leo's immaculate teamwork allows her to shoot while moving. Each Basic Attack will shoot 2 crossbow bolt(s) (but takes longer to refill) that deal (+55% Total Physical Attack) Physical Damage per bolt (inherits a portion of Attack Effects).
+Irithel and Leo's immaculate teamwork allows her to shoot while moving. Each Basic Attack will shoot 2 crossbow bolt(s) (but takes longer to refill) that deal (+0.55 Total Physical Attack) Physical Damage per bolt (inherits a portion of Attack Effects).
 
 Moving will build up Jungle Heart, up to a maximum of 10 units, and cause the next Basic Attack to unleash 1 additional bolt(s).
 
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Irithel launches a volley of arrows on the target area, dealing 330 (+60% Total Physical Attack) Physical Damage to enemies within and reducing their Physical Defense by 15 for 3s.
+Irithel launches a volley of arrows on the target area, dealing 330 (+0.6 Total Physical Attack) Physical Damage to enemies within and reducing their Physical Defense by 15 for 3s.
 
 Skill 2
 
@@ -260,7 +260,7 @@ Skill 2
 
 Cooldown **10 s**
 
-Leo lets out a piercing roar, dealing 200 (+60% Total Physical Attack) Physical Damage to nearby enemies and slowing them by 40% for 2s.
+Leo lets out a piercing roar, dealing 200 (+0.6 Total Physical Attack) Physical Damage to nearby enemies and slowing them by 40% for 2s.
 
 Ultimate
 
@@ -270,7 +270,7 @@ Cooldown **30 s**
 
 Irithel commands Leo to leap in the target direction and empowers her crossbow for 10s.
 
-During this time, she gains 30 Movement Speed, generates Jungle Heart faster, and fires heavy bolts with her Basic Attacks, dealing 100 (+65% Total Physical Attack) Physical Damage to the target and nearby units.
+During this time, she gains 30 Movement Speed, generates Jungle Heart faster, and fires heavy bolts with her Basic Attacks, dealing 100 (+0.65 Total Physical Attack) Physical Damage to the target and nearby units.
 
 ## Irithel patch history
 
@@ -313,10 +313,10 @@ Decreased Irithel's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Roger+1.4%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+2.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/angela.webp)Angela+1.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ## Irithel skins
 
@@ -400,7 +400,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.31% at Mythical Glory over the last 7 days and 53.00% across all ranks over 30 days, as of 5 December 2026.
+53.32% at Mythical Glory over the last 7 days and 53.02% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Irithel play?
 
@@ -412,7 +412,7 @@ Tier D, #104 of 133 heroes and #19 among marksmen. In professional games over th
 
 What is the best build for Irithel?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Windtalker, Malefic Gun and Great Dragon Spear, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Sprint. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 58.72% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Windtalker, Malefic Gun and Great Dragon Spear, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Sprint. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 58.69% of matches.
 
 When was Irithel last changed?
 

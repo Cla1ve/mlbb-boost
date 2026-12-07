@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.97% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.96% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.5%
+2.4%
 
 Mythical Glory, 7 days
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Barats[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
@@ -260,7 +260,7 @@ Passive
 
 ### Big Guy
 
-Detona gains a stack of Big Guy for 12s each time it or Barats damages an enemy with their skills (up to 10 stacks). Each stack of Big Guy increases Detona's size and grants 4 - 10 Hybrid Defense (scales with the level of Detona's Welcome). At max stacks, Detona gains 20% extra Resilience, and its Basic Attacks are replaced with Trample, which deals (+140% Total Physical Attack) (+3.5% Max HP) Physical Damage to enemies in a circular area, slows them by 40% for 0.2s, and refreshes the duration of Big Guy with each hit.
+Detona gains a stack of Big Guy for 12s each time it or Barats damages an enemy with their skills (up to 10 stacks). Each stack of Big Guy increases Detona's size and grants 4 - 10 Hybrid Defense (scales with the level of Detona's Welcome). At max stacks, Detona gains 20% extra Resilience, and its Basic Attacks are replaced with Trample, which deals (+1.4 Total Physical Attack) (+0.035 Max HP) Physical Damage to enemies in a circular area, slows them by 40% for 0.2s, and refreshes the duration of Big Guy with each hit.
 
 Skill 1
 
@@ -268,7 +268,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 25 s**
 
-Detona spits contaminated oil in the target direction, dealing 60 (+7% Max HP) Physical Damage to enemies in a fan-shaped area. Barats then ignites the oil with a firecracker, dealing 120 (+180% Total Physical Attack) Physical Damage to enemies in the area (only 50% damage to Creeps).
+Detona spits contaminated oil in the target direction, dealing 60 (+0.07 Max HP) Physical Damage to enemies in a fan-shaped area. Barats then ignites the oil with a firecracker, dealing 120 (+1.8 Total Physical Attack) Physical Damage to enemies in the area (only 50% damage to Creeps).
 
 The area of effect of So-Called Teamwork increases with the number of Big Guy stacks.
 
@@ -278,7 +278,7 @@ Skill 2
 
 Cooldown **11 Mana Cost: 70 s**
 
-Barats fires two missiles at the target location, dealing 100 (+75% Total Physical Attack) Physical Damage and slowing enemies by 40% for 1s. The missiles expel fumes from their exhausts upon landing, dealing 100 (+75% Total Physical Attack) Physical Damage to enemies in a rectangular area and pushing them toward Barats.
+Barats fires two missiles at the target location, dealing 100 (+0.75 Total Physical Attack) Physical Damage and slowing enemies by 40% for 1s. The missiles expel fumes from their exhausts upon landing, dealing 100 (+0.75 Total Physical Attack) Physical Damage to enemies in a rectangular area and pushing them toward Barats.
 
 Ultimate
 
@@ -286,7 +286,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 100 s**
 
-After a short delay, Detona charges in the target direction, dealing 120 (+70% Total Physical Attack) (+1.2% Max HP) Physical Damage to the first enemy hit, devouring and suppressing them for 1.2s, then spitting them out. If the spat‑out target hits an enemy hero or a wall, it triggers an explosion. The target and nearby enemies take an additional 180 (+105% Total Physical Attack) (+5% Max HP) Physical Damage and are stunned for 1s.
+After a short delay, Detona charges in the target direction, dealing 120 (+0.7 Total Physical Attack) (+0.012 Max HP) Physical Damage to the first enemy hit, devouring and suppressing them for 1.2s, then spitting them out. If the spat‑out target hits an enemy hero or a wall, it triggers an explosion. The target and nearby enemies take an additional 180 (+1.05 Total Physical Attack) (+0.05 Max HP) Physical Damage and are stunned for 1s.
 
 During the skill, Barats becomes immune to control effects. If the cast is canceled or the skill misses, 50% of the skill cooldown is refunded.
 
@@ -321,7 +321,7 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 ### Who counters Barats
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Who Barats counters
 
@@ -333,8 +333,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/angela.webp)Angela+1.5%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Barats skins
 
@@ -388,7 +388,7 @@ In the next couple of years, Barats and Detona traveled between Los Pecados and 
 
 Who counters Barats in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Phoveus, Argus, Alucard and Eudora.
+Over the last 30 days the toughest opponents are Silvanna, Argus, Phoveus, Alucard and Eudora.
 
 How do you play Barats?
 
@@ -396,7 +396,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-51.97% at Mythical Glory over the last 7 days and 51.64% across all ranks over 30 days, as of 5 December 2026.
+51.96% at Mythical Glory over the last 7 days and 51.65% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Barats play?
 
@@ -404,11 +404,11 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.5%) and wins 52.0%.
+Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 2.4%) and wins 52.0%.
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Queen's Wings and Brute Force Breastplate first win 59.18% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Queen's Wings and Brute Force Breastplate first win 59.33% of matches.
 
 When was Barats last changed?
 

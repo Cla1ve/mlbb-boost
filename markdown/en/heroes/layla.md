@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.32% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.30% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -247,7 +247,7 @@ Skill 1
 
 Cooldown **6 Mana Cost: 35 s**
 
-Layla fires a Malefic Bomb in the target direction, dealing 200 (+80% Total Physical Attack) Physical Damage to the first enemy hit (can Crit).
+Layla fires a Malefic Bomb in the target direction, dealing 200 (+0.8 Total Physical Attack) Physical Damage to the first enemy hit (can Crit).
 
 If Malefic Bomb hits an enemy, Layla's Basic Attacks and Void Projectile gain extra range for 3s. She also gains 60% Movement Speed that decays over 1.2s. The Movement Speed boost lasts twice as long if an enemy hero is hit.
 
@@ -257,9 +257,9 @@ Skill 2
 
 Cooldown **7.5 Mana Cost: 70 s**
 
-Layla fires an orb of Malefic Energy at the target, dealing 170 (+65% Total Physical Attack) Physical Damage to the target and nearby enemies and applying a Magic Mark to the target for 3s.
+Layla fires an orb of Malefic Energy at the target, dealing 170 (+0.65 Total Physical Attack) Physical Damage to the target and nearby enemies and applying a Magic Mark to the target for 3s.
 
-When Layla hits an enemy with a Magic Mark, she deals 100 (+35% Total Physical Attack) Physical Damage to the target and nearby enemies, stunning them for 0.25s.
+When Layla hits an enemy with a Magic Mark, she deals 100 (+0.35 Total Physical Attack) Physical Damage to the target and nearby enemies, stunning them for 0.25s.
 
 Ultimate
 
@@ -269,7 +269,7 @@ Cooldown **37 Mana Cost: 130 s**
 
 **Passive:** The range of Void Projectile and Basic Attacks is increased by 0.6 units. Layla's sight range is slightly increased each time this skill is upgraded.
 
-**Active:** Layla fires a blast of Malefic Energy in the target direction, dealing 500 (+150% Total Physical Attack) Physical Damage to enemies in a line.
+**Active:** Layla fires a blast of Malefic Energy in the target direction, dealing 500 (+1.5 Total Physical Attack) Physical Damage to enemies in a line.
 
 ## Layla patch history
 
@@ -317,10 +317,10 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/roger.webp)Roger+2.2%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+2.3%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/franco.webp)Franco+1.5%](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/franco.webp)Franco+1.4%](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## Layla skins
 
@@ -384,7 +384,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.32% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 5 December 2026.
+48.30% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Layla play?
 
@@ -396,7 +396,7 @@ Tier D, #84 of 133 heroes and #16 among marksmen. In professional games over the
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Roar and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.66% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Roar and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.56% of matches.
 
 When was Layla last changed?
 

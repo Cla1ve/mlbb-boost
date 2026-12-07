@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.03% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.05% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -336,7 +336,7 @@ Passive
 
 ### Abyss Corrosion
 
-With his Basic Attacks resonated with the Abyss Power within his body, Brody is able to move while winding up his Basic Attacks (which will be interrupted when casting skills), at the cost of having longer Basic Attack Animation and lower Attack Speed Bonus. Each Basic Attack deals (+140% Total Physical Attack) (+45 × hero level) Physical Damage (of which the damage scaling with level cannot be critical), increases Movement Speed by 30% (which will decay rapidly in 1.2s), and applies 1 stack of Abyss Mark on the enemy, capped at 4 stacks.
+With his Basic Attacks resonated with the Abyss Power within his body, Brody is able to move while winding up his Basic Attacks (which will be interrupted when casting skills), at the cost of having longer Basic Attack Animation and lower Attack Speed Bonus. Each Basic Attack deals (+1.4 Total Physical Attack) (+45 × hero level) Physical Damage (of which the damage scaling with level cannot be critical), increases Movement Speed by 30% (which will decay rapidly in 1.2s), and applies 1 stack of Abyss Mark on the enemy, capped at 4 stacks.
 
 Each stack of Abyss Mark increases Brody's damage against the target by 5% and his Movement Speed by 5%.
 
@@ -346,7 +346,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 50 s**
 
-Brody launches a shockwave in the target direction, dealing 200 (+170% Total Physical Attack) Physical Damage and slowing enemies by 30% for 1.2s while applying one stack of Abyss Mark.
+Brody launches a shockwave in the target direction, dealing 200 (+1.7 Total Physical Attack) Physical Damage and slowing enemies by 30% for 1.2s while applying one stack of Abyss Mark.
 
 For each enemy hit by the shockwave, they take an extra 5% slow and one extra Abyss Mark stack (capped at 45% slow and 4 stacks).
 
@@ -356,7 +356,7 @@ Skill 2
 
 Cooldown **8 Mana Cost: 90 s**
 
-Brody dashes to an enemy, dealing 200 (+70% Total Physical Attack) Physical Damage to the target, stunning the target for 0.8s, and applying 1 stack of Abyss Mark on the target.
+Brody dashes to an enemy, dealing 200 (+0.7 Total Physical Attack) Physical Damage to the target, stunning the target for 0.8s, and applying 1 stack of Abyss Mark on the target.
 
 Upon hitting the target, he is able to move one more time in the movement direction, gaining 45% Movement Speed that will decay rapidly in 1.2s.
 
@@ -366,9 +366,9 @@ Ultimate
 
 Cooldown **32 Mana Cost: 120 s**
 
-Brody locks onto all enemies within 8 unit(s), dealing 216 (+165% Extra Physical Attack) Physical Damage to them.
+Brody locks onto all enemies within 8 unit(s), dealing 216 (+1.65 Extra Physical Attack) Physical Damage to them.
 
-For each target with Abyss Mark stacks, all stacks are consumed, dealing additional Physical Damage equal to 94 (+72% Extra Physical Attack) (+ 4% of the target's lost HP) per stack.
+For each target with Abyss Mark stacks, all stacks are consumed, dealing additional Physical Damage equal to 94 (+0.72 Extra Physical Attack) (+ 4% of the target's lost HP) per stack.
 
 ## Brody patch history
 
@@ -406,15 +406,15 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 ### Who counters Brody
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Best teammates for Brody
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+4.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+4.0%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.6%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Brody skins
@@ -497,7 +497,7 @@ Brody will fight on for his second homeland.
 
 Who counters Brody in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Joy.
+Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Helcurt.
 
 How do you play Brody?
 
@@ -505,7 +505,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.03% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 5 December 2026.
+50.05% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Brody play?
 
@@ -513,11 +513,11 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 1.0%) and wins 50.0%.
+Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 1.0%) and wins 50.0%.
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.35% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 53.39% of matches.
 
 When was Brody last changed?
 

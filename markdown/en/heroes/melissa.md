@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.04% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.97% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
 
@@ -346,7 +346,7 @@ Cooldown **9 Mana Cost: 70 s**
 
 "I pierce the bad guys while Giggles hits Muddles to give them a beating too! Hee, fantastic!"
 
-(Muddles deals 175 (+50% Total Physical Attack) Physical Damage on the first hit and links nearby enemies for up to 6s. Linked enemies are slowed by 60%, decaying over 1.5s. They can break the link by moving out of range. Muddles returns to Melissa early if no enemies are nearby, or immediately if Melissa moves too far away. When Muddles is present, attack it directly. Attacking it this way cannot trigger multi-hit damage. Giggles only hits Muddles when Melissa has a Basic Attack target. Each hit on Muddles deals 50% of that damage to linked enemies.)
+(Muddles deals 175 (+0.5 Total Physical Attack) Physical Damage on the first hit and links nearby enemies for up to 6s. Linked enemies are slowed by 60%, decaying over 1.5s. They can break the link by moving out of range. Muddles returns to Melissa early if no enemies are nearby, or immediately if Melissa moves too far away. When Muddles is present, attack it directly. Attacking it this way cannot trigger multi-hit damage. Giggles only hits Muddles when Melissa has a Basic Attack target. Each hit on Muddles deals 50% of that damage to linked enemies.)
 
 Ultimate
 
@@ -356,7 +356,7 @@ Cooldown **50 Mana Cost: 120 s**
 
 "Cuddles, protect me! For 4 seconds, let no bad guys come close. Unless I say otherwise!"
 
-(Upon activation, Melissa gains a 300 (+200% Extra Physical Attack) shield and knocks back enemies in the area, dealing 500 (+100% Total Magic Power) Magic Damage. Enemies attempting to enter the field are knocked back, taking 50 (+10% Total Magic Power) Magic Damage and slowed briefly. Movement skills are interrupted unless the target has Control Immunity.
+(Upon activation, Melissa gains a 300 (+2 Extra Physical Attack) shield and knocks back enemies in the area, dealing 500 (+1 Total Magic Power) Magic Damage. Enemies attempting to enter the field are knocked back, taking 50 (+0.1 Total Magic Power) Magic Damage and slowed briefly. Movement skills are interrupted unless the target has Control Immunity.
 
 The field will move with Melissa once, when she's about to move out of the boundary.)
 
@@ -449,16 +449,16 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who Melissa counters
 
-[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Melissa
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.7%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/fanny.webp)Fanny+1.5%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.5%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/chip.webp)Chip+1.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/joy.webp)Joy+1.4%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Melissa skins
 
@@ -540,7 +540,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-52.04% at Mythical Glory over the last 7 days and 50.96% across all ranks over 30 days, as of 5 December 2026.
+51.97% at Mythical Glory over the last 7 days and 51.02% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Melissa play?
 
@@ -548,11 +548,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.5%) and wins 52.0%.
+Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.5%) and wins 52.0%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.60% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 54.15% of matches.
 
 When was Melissa last changed?
 

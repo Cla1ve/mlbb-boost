@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.11% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.09% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.9%
+7.8%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
@@ -322,7 +322,7 @@ Passive
 
 Alice gains 1 stack(s) of Crimson each time her skill hits an enemy, lasting 4s (up to 2 stacks). Blood Banquet activates at max stacks.
 
-**Blood Banquet:** Every 0.5s, Alice deals 25 (+30% Total Magic Power) (+ 0.5% - 2.5% target's Max HP, scaling with level) Magic Damage to nearby enemies. She also recovers 10 (+3% Extra Max HP) HP and gains 8% Movement Speed. Its duration is refreshed when her skills hit an enemy hero.
+**Blood Banquet:** Every 0.5s, Alice deals 25 (+0.3 Total Magic Power) (+ 0.5% - 2.5% target's Max HP, scaling with level) Magic Damage to nearby enemies. She also recovers 10 (+0.03 Extra Max HP) HP and gains 8% Movement Speed. Its duration is refreshed when her skills hit an enemy hero.
 
 Damage to creeps is capped at 70 (+10 × hero level) Magic Damage.
 
@@ -332,7 +332,7 @@ Skill 1
 
 Cooldown **12 s**
 
-Alice shoots Blood Energy forward, dealing 100 (+50% Total Magic Power) Magic Damage to enemies.
+Alice shoots Blood Energy forward, dealing 100 (+0.5 Total Magic Power) Magic Damage to enemies.
 
 **Use Again:** Before Blood Energy dissipates, Alice can recast this skill as Scarlet Shadow to blink to its location.
 
@@ -342,7 +342,7 @@ Skill 2
 
 Cooldown **4 s**
 
-Alice performs a deadly dance, dealing 350 (+130% Total Magic Power) Magic Damage to nearby enemies and slowing them by 70% for 1s.
+Alice performs a deadly dance, dealing 350 (+1.3 Total Magic Power) Magic Damage to nearby enemies and slowing them by 70% for 1s.
 
 If Blood Banquet is active, the skill also scorches enemies, dealing 300% of Blood Banquet's damage and recovering the same amount of HP.
 
@@ -354,7 +354,7 @@ Cooldown **60 s**
 
 Alice surrounds herself with blood, gaining Control Immunity and 50% Damage Reduction while slowing herself by 50%.
 
-After 1.5s, she descends from above, dealing 500 (+200% Total Magic Power) (+20% Extra Max HP) Magic Damage to all enemies in range and immobilizing them for 1s.
+After 1.5s, she descends from above, dealing 500 (+2 Total Magic Power) (+0.20 Extra Max HP) Magic Damage to all enemies in range and immobilizing them for 1s.
 
 While charging her Ultimate, Alice cannot use any hero skills other than Scarlet Shadow.
 
@@ -374,16 +374,16 @@ New: Damage Dealt -6%
 
 ### Who Alice counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Best teammates for Alice
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cici.webp)Cici+2.5%](https://boostmlbb.ru/en/heroes/cici.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+2.2%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/argus.webp)Argus+2.2%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+2.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.3%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/argus.webp)Argus+2.3%](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Alice skins
 
@@ -447,7 +447,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 5 December 2026.
+50.09% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Alice play?
 
@@ -455,11 +455,11 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.4% of matches (banned in 7.9%) and wins 50.1%.
+Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 7.8%) and wins 50.1%.
 
 What is the best build for Alice?
 
-A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Brute Force Breastplate, Oracle and Concentrated Energy first win 57.62% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 57.17% of matches.
 
 When was Alice last changed?
 

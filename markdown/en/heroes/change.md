@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.23% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#126**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#28**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,18 +60,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chang'e[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -248,7 +248,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 60 s**
 
-Chang'e sends an energy sphere in the target direction, dealing 350 (+130% Total Magic Power) Magic Damage to enemies in its path and slowing them by 10% for 1.5s.
+Chang'e sends an energy sphere in the target direction, dealing 350 (+1.3 Total Magic Power) Magic Damage to enemies in its path and slowing them by 10% for 1.5s.
 
 **Crescent Moon:** The Crescent Moon sends 4 extra energy spheres along with Chang'e's, each dealing 20% damage and slowing enemies hit. The slow effect can stack (up to 20%).
 
@@ -258,9 +258,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 60 s**
 
-Chang'e summons the Crescent Moon, gaining a permanent 300 (+150% Total Magic Power) shield and 10% Movement Speed until the shield is broken. Each time she casts a skill, she gains an extra 50% Movement Speed that decays over 2.5s.
+Chang'e summons the Crescent Moon, gaining a permanent 300 (+1.5 Total Magic Power) shield and 10% Movement Speed until the shield is broken. Each time she casts a skill, she gains an extra 50% Movement Speed that decays over 2.5s.
 
-**Crescent Moon:** Enhances her Basic Attacks to deal 20 (+35% Total Magic Power) extra Magic Damage 2 times.
+**Crescent Moon:** Enhances her Basic Attacks to deal 20 (+0.35 Total Magic Power) extra Magic Damage 2 times.
 
 Each time Chang'e deals Magic Damage with her Basic Attacks or skills, this skill's cooldown is reduced by 0.2s.
 
@@ -270,7 +270,7 @@ Ultimate
 
 Cooldown **24 Mana Cost: 120 s**
 
-Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors in the target direction, each dealing 60 (+21% Total Magic Power) Magic Damage to the first enemy hit. This skill deals 100% extra damage to minions and creeps.
+Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors in the target direction, each dealing 60 (+0.21 Total Magic Power) Magic Damage to the first enemy hit. This skill deals 100% extra damage to minions and creeps.
 
 **Crescent Moon:** Fires meteors alongside Chang'e, each dealing 33% damage.
 
@@ -318,7 +318,7 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 ### Who counters Chang'e
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Chang'e counters
 
@@ -330,8 +330,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harley.webp)Harley+1.9%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/franco.webp)Franco+1.6%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.5%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/franco.webp)Franco+1.5%](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## Chang'e skins
 
@@ -361,7 +361,7 @@ Even then, the Great Dragon felt compelled to give Chang'e, his precious Crescen
 
 Who counters Chang'e in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Balmond, Gatotkaca, Martis and X.Borg.
+Over the last 30 days the toughest opponents are Diggie, Balmond, Martis, Gatotkaca and X.Borg.
 
 How do you play Chang'e?
 
@@ -369,7 +369,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.23% at Mythical Glory over the last 7 days and 48.18% across all ranks over 30 days, as of 5 December 2026.
+46.17% at Mythical Glory over the last 7 days and 48.18% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Chang'e play?
 
@@ -377,11 +377,11 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier D, #124 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.2%.
+Tier D, #126 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 46.2%.
 
 What is the best build for Chang'e?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.38% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.35% of matches.
 
 When was Chang'e last changed?
 

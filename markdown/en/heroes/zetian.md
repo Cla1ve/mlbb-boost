@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.08% win rate, tier A."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.09% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -277,7 +277,7 @@ Passive
 
 **Phoenix Crown:** When Zetian hits enemy heroes with Phoenix Strike or Phoenix Descent, she gains 1% Spell Vamp for 5s (up to 10 stacks).
 
-**Celestial Robe:** The power of the Phoenix periodically protects Zetian, knocking back and stunning any enemy hero who approaches her, dealing 90 (+10 × hero level) (+50% Total Magic Power) Magic Damage. She also gains a 300 (+20 × hero level) (+50% Total Magic Power) shield for 3s. Cooldown: 120s.
+**Celestial Robe:** The power of the Phoenix periodically protects Zetian, knocking back and stunning any enemy hero who approaches her, dealing 90 (+10 × hero level) (+0.5 Total Magic Power) Magic Damage. She also gains a 300 (+20 × hero level) (+0.5 Total Magic Power) shield for 3s. Cooldown: 120s.
 
 Skill 1
 
@@ -287,7 +287,7 @@ Cooldown **5 Mana Cost: 60 s**
 
 Zetian unleashes a Phoenix Wave in the target direction. If it hits an enemy, she automatically casts another wave (up to 3 times). Zetian can cast other skills during this time.
 
-The waves deal 150 (+50% Total Magic Power), 150 (+50% Total Magic Power), and 360 (+120% Total Magic Power) Magic Damage, respectively. The 3rd wave has a larger area and pulls enemies toward the cast direction (not considered a control effect).
+The waves deal 150 (+0.5 Total Magic Power), 150 (+0.5 Total Magic Power), and 360 (+1.2 Total Magic Power) Magic Damage, respectively. The 3rd wave has a larger area and pulls enemies toward the cast direction (not considered a control effect).
 
 The Spell Vamp ratio against minions is only 65%.
 
@@ -297,9 +297,9 @@ Skill 2
 
 Cooldown **15 Mana Cost: 80 s**
 
-Zetian summons a Phoenix Spirit at the target location, dealing 150 (+45% Total Magic Power) Magic Damage and applying a brief 50% slow effect to enemies in the area. The Phoenix Spirit hovers at the location for 3s, dealing 20 (+10% Total Magic Power) Magic Damage every 0.5s and reducing enemies' Magic Defense by 10% while revealing their surrounding area.
+Zetian summons a Phoenix Spirit at the target location, dealing 150 (+0.45 Total Magic Power) Magic Damage and applying a brief 50% slow effect to enemies in the area. The Phoenix Spirit hovers at the location for 3s, dealing 20 (+0.1 Total Magic Power) Magic Damage every 0.5s and reducing enemies' Magic Defense by 10% while revealing their surrounding area.
 
-While the Phoenix Spirit is active, Zetian can use this skill again to command it to charge toward a designated location, dealing 150 (+45% Total Magic Power) Magic Damage and applying a brief 50% slow effect upon arrival.
+While the Phoenix Spirit is active, Zetian can use this skill again to command it to charge toward a designated location, dealing 150 (+0.45 Total Magic Power) Magic Damage and applying a brief 50% slow effect upon arrival.
 
 Ultimate
 
@@ -307,7 +307,7 @@ Ultimate
 
 Cooldown **90 Mana Cost: 150 s**
 
-Zetian calls upon her divine mandate and the hearts of her people, granting all allied heroes 40% Movement Speed that gradually decays over 3s, while bringing divine retribution upon all enemy heroes, dealing 400 (+100% Total Magic Power) Magic Damage and stunning them for 0.8s. Zetian gains vision of all enemy heroes during this time.
+Zetian calls upon her divine mandate and the hearts of her people, granting all allied heroes 40% Movement Speed that gradually decays over 3s, while bringing divine retribution upon all enemy heroes, dealing 400 (+1 Total Magic Power) Magic Damage and stunning them for 0.8s. Zetian gains vision of all enemy heroes during this time.
 
 Zetian can cast other skills while channeling this skill.
 
@@ -351,10 +351,10 @@ Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage out
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+2.0%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+2.1%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Zetian skins
 
@@ -442,7 +442,7 @@ Level "Phoenix Strike" first and take the ultimate whenever it is available. Eve
 
 What is Zetian’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 50.78% across all ranks over 30 days, as of 5 December 2026.
+50.09% at Mythical Glory over the last 7 days and 50.77% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Zetian play?
 
@@ -454,7 +454,7 @@ Tier A, #24 of 133 heroes and #7 among mages. In professional games over the las
 
 What is the best build for Zetian?
 
-A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.64% of matches.
+A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.65% of matches.
 
 When was Zetian last changed?
 

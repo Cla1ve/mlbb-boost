@@ -45,19 +45,18 @@ Parts cost 1,430, assembly adds 740 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla57.1%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Atlas55.9%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca50.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla57.0%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca50.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/badang.webp)Badang57.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/khufra.webp)Khufra59.4%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/diggie.webp)Diggie58.6%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/grock.webp)Grock53.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra59.5%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie58.4%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.3%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson56.8%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed54.2%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/baxia.webp)Baxia52.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Chip52.4%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Franco44.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia51.9%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Chip52.7%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Franco44.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Patch changes
 
@@ -93,4 +92,4 @@ What does Antique Cuirass give?
 
 Which heroes build Antique Cuirass?
 
-It is in the popular ranked builds of 13 heroes, among them Carmilla, Atlas, Gatotkaca, Phoveus, Badang and Khufra.
+It is in the popular ranked builds of 12 heroes, among them Carmilla, Atlas, Gatotkaca, Phoveus, Badang and Khufra.

@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.38% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.40% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -337,11 +337,11 @@ Passive
 
 Obsidia gains Bone Energy whenever she deals damage. Basic Attacks grant 1 Energy against non-hero units and 2 against hero units or Turrets. Skills grant Energy equal to 3 times the amount granted by Basic Attacks against the same unit type. No Energy is gained from hitting creeps.
 
-When Bone Energy reaches 30, it forms a Bone Shard, up to 25 shards. When Obsidia uses Basic Attacks, all Bone Shards strike the target, each dealing (+6% Total Physical Attack) Physical Damage and inheriting 6% Attack Effects.
+When Bone Energy reaches 30, it forms a Bone Shard, up to 25 shards. When Obsidia uses Basic Attacks, all Bone Shards strike the target, each dealing (+0.06 Total Physical Attack) Physical Damage and inheriting 6% Attack Effects.
 
 Killing an enemy hero directly grants 1 Bone Shard(s).
 
-Obsidia's Basic Attacks deal 70 (+70% Total Physical Attack) Physical Damage, inheriting 100% Attack Effects.
+Obsidia's Basic Attacks deal 70 (+0.7 Total Physical Attack) Physical Damage, inheriting 100% Attack Effects.
 
 Skill 1
 
@@ -349,7 +349,7 @@ Skill 1
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Obsidia launches an Abyssal Bone Needle, dealing 325 (+80% Total Physical Attack) Physical Damage to enemies hit and triggering Return to Bone on the first enemy hero struck.
+Obsidia launches an Abyssal Bone Needle, dealing 325 (+0.8 Total Physical Attack) Physical Damage to enemies hit and triggering Return to Bone on the first enemy hero struck.
 
 Skill 2
 
@@ -365,7 +365,7 @@ Ultimate
 
 Cooldown **40 Mana Cost: 100 s**
 
-Obsidia shoots Bones of Wrath in the target direction, dealing 125 (+60% Extra Physical Attack) Physical Damage and briefly stunning the first enemy hero hit before pulling herself to the target. The Bones of Wrath tethers Obsidia to the enemy, preventing her from moving more than 4 units away. While tethered, the enemy cannot use mobility skills, and their movement drags Obsidia along. Obsidia also gains 5 temporary Bone Shards stacks and a shield equal to 200 (+ 25 per Bone Shard stack). This effect lasts 3s.
+Obsidia shoots Bones of Wrath in the target direction, dealing 125 (+0.6 Extra Physical Attack) Physical Damage and briefly stunning the first enemy hero hit before pulling herself to the target. The Bones of Wrath tethers Obsidia to the enemy, preventing her from moving more than 4 units away. While tethered, the enemy cannot use mobility skills, and their movement drags Obsidia along. Obsidia also gains 5 temporary Bone Shards stacks and a shield equal to 200 (+ 25 per Bone Shard stack). This effect lasts 3s.
 
 While tethered, Obsidia can move through obstacles and use Basic Attacks while moving. Phantom Shadowmeld is also enhanced: its duration increases to 1s, and its cooldown is reduced to 33%.
 
@@ -466,9 +466,9 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/fanny.webp)Fanny+0.8%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/harith.webp)Harith+3.9%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Fanny+0.7%](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/odette.webp)Odette+0.7%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Obsidia skins
@@ -545,7 +545,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.38% at Mythical Glory over the last 7 days and 52.95% across all ranks over 30 days, as of 5 December 2026.
+52.40% at Mythical Glory over the last 7 days and 52.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -553,11 +553,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.1% of matches (banned in 66.7%) and wins 52.4%.
+Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 89.0% of matches (banned in 66.7%) and wins 52.4%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Windtalker, Haas's Claws and Sky Piercer first win 55.14% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Windtalker, Haas's Claws and Sky Piercer first win 55.27% of matches.
 
 When was Obsidia last changed?
 

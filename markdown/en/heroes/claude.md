@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.06% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.98% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.1%
+48.0%
 
 Pick rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
@@ -318,7 +318,7 @@ Passive
 
 ### Battle Side-by-side
 
-Dexter assists Claude on each of his Basic Attacks, dealing 25 (+25% Total Physical Attack) Physical Damage to the same target (inherits a portion of Attack Effects).
+Dexter assists Claude on each of his Basic Attacks, dealing 25 (+0.25 Total Physical Attack) Physical Damage to the same target (inherits a portion of Attack Effects).
 
 Skill 1
 
@@ -326,7 +326,7 @@ Skill 1
 
 Cooldown **5 Mana Cost: 35 s**
 
-Claude emits a disruption wave in the target direction, dealing 250 (+40% Total Physical Attack) Physical Damage to enemies in a fan-shaped area, reducing their Movement Speed by 20% and Attack Speed by 10%.
+Claude emits a disruption wave in the target direction, dealing 250 (+0.4 Total Physical Attack) Physical Damage to enemies in a fan-shaped area, reducing their Movement Speed by 20% and Attack Speed by 10%.
 
 For each enemy hit, he gains 4% Movement and Attack Speed (doubled if hitting enemy heroes) for 6s (up to 5 stacks).
 
@@ -336,7 +336,7 @@ Skill 2
 
 Cooldown **13 Mana Cost: 90 s**
 
-Claude conjures a mirror image of Dexter at the target location that automatically attacks nearby enemies for 5.5s. The mirror image's Basic Attacks deal 25 (+25% Total Physical Attack) Physical Damage and trigger Claude's Attack Effects.
+Claude conjures a mirror image of Dexter at the target location that automatically attacks nearby enemies for 5.5s. The mirror image's Basic Attacks deal 25 (+0.25 Total Physical Attack) Physical Damage and trigger Claude's Attack Effects.
 
 **Use Again:** Claude switches places with the mirror image.
 
@@ -346,7 +346,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 100 s**
 
-Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+40% Total Physical Attack) Physical Damage to up to two enemies with each shot (counts as Basic Attack Damage). Claude also gains a 20 (+3% Total Physical Attack) shield each time the Ultimate deals damage to an enemy.
+Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+0.4 Total Physical Attack) Physical Damage to up to two enemies with each shot (counts as Basic Attack Damage). Claude also gains a 20 (+0.03 Total Physical Attack) shield each time the Ultimate deals damage to an enemy.
 
 ## Claude patch history
 
@@ -406,10 +406,10 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/saber.webp)Saber+1.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/harith.webp)Harith+2.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.4%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/roger.webp)Roger+1.2%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/saber.webp)Saber+1.0%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Claude skins
 
@@ -469,7 +469,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-48.06% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 5 December 2026.
+47.98% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Claude play?
 
@@ -477,11 +477,11 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.1%) and wins 48.1%.
+Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.1%) and wins 48.0%.
 
 What is the best build for Claude?
 
-A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.33% of matches.
+A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.27% of matches.
 
 When was Claude last changed?
 

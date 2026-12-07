@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#126**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Roger
 
--   [![](/images/heroes/ixia.webp)Ixia+2.3%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.5%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.2%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### More fighters on this lane
 
@@ -260,7 +260,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 50 s**
 
-Roger fires two quick shots in the target direction, dealing a total of 250 (+125% Total Physical Attack) Physical Damage to the enemy hit.
+Roger fires two quick shots in the target direction, dealing a total of 250 (+1.25 Total Physical Attack) Physical Damage to the enemy hit.
 
 The first shot is a hunter net that slows the enemy by 80% for 1.5s.
 
@@ -280,7 +280,7 @@ Ultimate
 
 Cooldown **7.5 s**
 
-Roger lunges in the target direction and turns into wolf form, dealing 150 (+100% Extra Physical Attack) Physical Damage to enemies hit and slowing them by 90% for 0.8s.
+Roger lunges in the target direction and turns into wolf form, dealing 150 (+1 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 90% for 0.8s.
 
 **Passive:** In wolf form, Roger gains 20 Hybrid Defense and 25 Movement Speed.
 
@@ -300,10 +300,10 @@ Roger has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/ixia.webp)Ixia+2.3%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Layla+2.2%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.5%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+2.3%](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.2%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## Roger skins
 
@@ -349,7 +349,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.49% at Mythical Glory over the last 7 days and 48.23% across all ranks over 30 days, as of 5 December 2026.
+46.49% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Roger play?
 
@@ -357,8 +357,8 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #126 of 133 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.5%.
+Tier D, #125 of 133 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.5%.
 
 What is the best build for Roger?
 
-A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.19% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.08% of matches.

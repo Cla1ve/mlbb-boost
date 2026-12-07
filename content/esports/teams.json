@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:36:42Z",
+ "updated": "2026-12-07T11:49:14Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -7059,58 +7059,79 @@
    "start": "wildcard",
    "route": "MLBB_Continental_Championships/Season_8",
    "place": 2,
+   "page": "Aurevia Team",
+   "location": "Russia",
+   "region": "CIS",
+   "created": "2026-08-25",
+   "telegram": "Aurevia_MLBB",
    "roster": [
     {
      "nick": "BadKot",
      "page": "BadKot",
-     "country": "",
-     "name": "",
+     "country": "RU",
+     "name": "Denis Bogomolov",
      "position": "EXP Lane",
-     "joined": ""
+     "joined": "2026-08-25"
     },
     {
      "nick": "Magistor",
      "page": "Magistor",
-     "country": "",
-     "name": "",
+     "country": "RU",
+     "name": "Eduard Rukosuev",
      "position": "Jungler",
-     "joined": ""
+     "joined": "2026-08-25"
+    },
+    {
+     "nick": "ONESHOT",
+     "page": "ONESHOT",
+     "country": "RU",
+     "name": "Alexander Sharkov",
+     "position": "Jungler (Stand-in)",
+     "joined": "2026-11-02"
     },
     {
      "nick": "Bober",
      "page": "Bober",
-     "country": "",
-     "name": "",
+     "country": "RU",
+     "name": "Dmitry Belyaev",
      "position": "Middle",
-     "joined": ""
+     "joined": "2026-08-25"
     },
     {
      "nick": "Super Egorka",
      "page": "Super Egorka",
-     "country": "",
-     "name": "",
+     "country": "RU",
+     "name": "Egor Bugaev",
      "position": "Gold Lane",
-     "joined": ""
+     "joined": "2026-08-25"
     },
     {
      "nick": "Fangor",
      "page": "Fangor",
-     "country": "",
-     "name": "",
-     "position": "Roamer",
-     "joined": ""
-    },
-    {
-     "nick": "orb1t",
-     "page": "orb1t",
      "country": "RU",
-     "name": "",
-     "position": "Jungler",
-     "joined": "",
-     "sub": true
+     "name": "Stanislav Sergeevich Gorin",
+     "position": "Roamer",
+     "joined": "2026-08-25"
     }
    ],
-   "rosterFrom": "MLBB_Continental_Championships/Season_8",
+   "achievements": [
+    {
+     "date": "2026-11-15",
+     "place": "2nd",
+     "tier": "B",
+     "tournament": "BetBoom Rise of Legends Season 11",
+     "result": "0:4",
+     "prize": ""
+    },
+    {
+     "date": "2026-10-31",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MLBB Continental Championships Season 8",
+     "result": "0:4",
+     "prize": "$7,000"
+    }
+   ],
    "qualifier": {
     "games": 56,
     "wins": 30,

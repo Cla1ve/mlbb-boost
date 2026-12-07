@@ -48,33 +48,34 @@ War Axe
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/hirara.webp)Хирара56,1%](https://boostmlbb.ru/heroes/hirara.html#build)
--   [![](/images/heroes/freya.webp)Фрейя59,8%](https://boostmlbb.ru/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Аулус52,8%](https://boostmlbb.ru/heroes/aulus.html#build)
--   [![](/images/heroes/barats.webp)Бартс59,2%](https://boostmlbb.ru/heroes/barats.html#build)
--   [![](/images/heroes/suyou.webp)Су Ё53,4%](https://boostmlbb.ru/heroes/suyou.html#build)
--   [![](/images/heroes/cici.webp)Чичи58,0%](https://boostmlbb.ru/heroes/cici.html#build)
+-   [![](/images/heroes/hirara.webp)Хирара56,0%](https://boostmlbb.ru/heroes/hirara.html#build)
+-   [![](/images/heroes/freya.webp)Фрейя60,1%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Аулус52,9%](https://boostmlbb.ru/heroes/aulus.html#build)
+-   [![](/images/heroes/barats.webp)Бартс59,3%](https://boostmlbb.ru/heroes/barats.html#build)
+-   [![](/images/heroes/fanny.webp)Фанни45,4%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/suyou.webp)Су Ё53,3%](https://boostmlbb.ru/heroes/suyou.html#build)
+-   [![](/images/heroes/cici.webp)Чичи57,9%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Сора53,4%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/yu-zhong.webp)Чонг55,3%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус57,2%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Чонг55,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус57,1%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас54,7%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/saber.webp)Сабер59,6%](https://boostmlbb.ru/heroes/saber.html#build)
--   [![](/images/heroes/dyrroth.webp)Дариус55,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/saber.webp)Сабер59,7%](https://boostmlbb.ru/heroes/saber.html#build)
+-   [![](/images/heroes/dyrroth.webp)Дариус56,0%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,3%](https://boostmlbb.ru/heroes/leomord.html#build)
--   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син53,2%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син53,1%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,4%](https://boostmlbb.ru/heroes/hayabusa.html#build)
--   [![](/images/heroes/alpha.webp)Альфа55,0%](https://boostmlbb.ru/heroes/alpha.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг54,9%](https://boostmlbb.ru/heroes/x-borg.html#build)
--   [![](/images/heroes/thamuz.webp)Тамуз55,4%](https://boostmlbb.ru/heroes/thamuz.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,6%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/alpha.webp)Альфа55,1%](https://boostmlbb.ru/heroes/alpha.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг54,7%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/thamuz.webp)Тамуз55,3%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/ruby.webp)Руби56,7%](https://boostmlbb.ru/heroes/ruby.html#build)
--   [![](/images/heroes/bane.webp)Бэйн51,0%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/terizla.webp)Тэризла57,3%](https://boostmlbb.ru/heroes/terizla.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,3%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн51,2%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/terizla.webp)Тэризла57,4%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/martis.webp)Мартис56,9%](https://boostmlbb.ru/heroes/martis.html#build)
--   [![](/images/heroes/yin.webp)Инь53,1%](https://boostmlbb.ru/heroes/yin.html#build)
--   [![](/images/heroes/alucard.webp)Алукард59,6%](https://boostmlbb.ru/heroes/alucard.html#build)
--   [![](/images/heroes/lancelot.webp)Ланселот44,3%](https://boostmlbb.ru/heroes/lancelot.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд53,4%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/yin.webp)Инь53,2%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард59,8%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/lancelot.webp)Ланселот44,4%](https://boostmlbb.ru/heroes/lancelot.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд53,5%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## Изменения в патчах
 
@@ -106,4 +107,4 @@ War Axe
 
 Каким героям собирать предмет «Топор войны»?
 
-Предмет есть в популярных сборках 27 героев в рейтинге, среди них Хирара, Фрейя, Аулус, Бартс, Су Ё и Чичи.
+Предмет есть в популярных сборках 28 героев в рейтинге, среди них Хирара, Фрейя, Аулус, Бартс, Фанни и Су Ё.

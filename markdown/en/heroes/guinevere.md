@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.21% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -69,16 +69,16 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Guinevere
 
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/thamuz.webp)Thamuz+1.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/masha.webp)Masha+1.6%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ### More fighters on this lane
 
@@ -262,9 +262,9 @@ Passive
 
 ### Super Magic
 
-Guinevere deals 25% extra damage to airborne enemies. Her Basic Attacks also deal (+80% Total Physical Attack) (+60% Total Magic Power) Magic Damage.
+Guinevere deals 25% extra damage to airborne enemies. Her Basic Attacks also deal (+0.8 Total Physical Attack) (+0.6 Total Magic Power) Magic Damage.
 
-Guinevere gains Super Magic stacks each time she deals damage. At max stacks, her next Basic Attack becomes a guided attack, dealing 80 (+100% Total Physical Attack) (+90% Total Magic Power) Magic Damage and recovering 80 (+ 8% of her Lost HP).
+Guinevere gains Super Magic stacks each time she deals damage. At max stacks, her next Basic Attack becomes a guided attack, dealing 80 (+1 Total Physical Attack) (+0.9 Total Magic Power) Magic Damage and recovering 80 (+ 8% of her Lost HP).
 
 Enemies hit by Guinevere's skills or enhanced Basic Attack are marked for 5s. Enemies with 3 marks are knocked airborne when hit by Violet Requiem.
 
@@ -274,7 +274,7 @@ Skill 1
 
 Cooldown **4 s**
 
-Guinevere releases an energy orb in the target direction, dealing 300 (+125% Total Magic Power) Magic Damage and slowing enemies by 25% for 1.2s.
+Guinevere releases an energy orb in the target direction, dealing 300 (+1.25 Total Magic Power) Magic Damage and slowing enemies by 25% for 1.2s.
 
 Successfully hitting an enemy reduces all her skill cooldowns by 1s.
 
@@ -284,9 +284,9 @@ Skill 2
 
 Cooldown **17 s**
 
-Guinevere leaps to the target location, dealing 250 (+80% Total Magic Power) Magic Damage. Enemy heroes and Creeps hit will be knocked airborne for 1s and take 125 (+50% Total Magic Power) additional Magic Damage.
+Guinevere leaps to the target location, dealing 250 (+0.8 Total Magic Power) Magic Damage. Enemy heroes and Creeps hit will be knocked airborne for 1s and take 125 (+0.5 Total Magic Power) additional Magic Damage.
 
-**Use Again:** Guinevere blinks toward the target direction and leaves an illusion behind. If the illusion takes damage by hero, it restores Super Magic for Guinevere and explodes after 1.5s, dealing 100 (+30% Total Magic Power) Magic Damage to nearby enemies.
+**Use Again:** Guinevere blinks toward the target direction and leaves an illusion behind. If the illusion takes damage by hero, it restores Super Magic for Guinevere and explodes after 1.5s, dealing 100 (+0.3 Total Magic Power) Magic Damage to nearby enemies.
 
 Ultimate
 
@@ -294,7 +294,7 @@ Ultimate
 
 Cooldown **52 s**
 
-Guinevere creates a force field around her, gaining Control Immunity while attacking nearby enemies 11 times within 2s, dealing 880 (+385% Total Magic Power) Magic Damage in total.
+Guinevere creates a force field around her, gaining Control Immunity while attacking nearby enemies 11 times within 2s, dealing 880 (+3.85 Total Magic Power) Magic Damage in total.
 
 Airborne enemies hit will be knocked airborne again, up to 8 additional times.
 
@@ -308,20 +308,20 @@ Guinevere has not changed on the live server since November 4, 2025.
 
 ### Who counters Guinevere
 
-[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Guinevere counters
 
-[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Guinevere
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/thamuz.webp)Thamuz+1.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/masha.webp)Masha+1.6%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Guinevere skins
 
@@ -345,7 +345,7 @@ Recently, something has been plaguing Guinevere, making her uneasy. It is said t
 
 Who counters Guinevere in MLBB?
 
-Over the last 30 days the toughest opponents are Lunox, Julian, Karrie, Esmeralda and Yve.
+Over the last 30 days the toughest opponents are Lunox, Julian, Esmeralda, Karrie and Yve.
 
 How do you play Guinevere?
 
@@ -353,7 +353,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.21% at Mythical Glory over the last 7 days and 51.15% across all ranks over 30 days, as of 5 December 2026.
+51.18% at Mythical Glory over the last 7 days and 51.14% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -361,8 +361,8 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.4%) and wins 51.2%.
+Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 1.4%) and wins 51.2%.
 
 What is the best build for Guinevere?
 
-A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.14% of matches.
+A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.26% of matches.

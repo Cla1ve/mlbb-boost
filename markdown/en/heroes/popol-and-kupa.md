@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 50.35% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 50.54% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-50.4%
+50.5%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **53.0%**![](/images/ranks/Epic.webp)Epic
+2.  **52.4%**![](/images/ranks/Legend.webp)Legend
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
@@ -255,11 +255,11 @@ Skill 1
 
 Cooldown **7 Mana Cost: 50 s**
 
-Popol throws a spear at the target, signaling Kupa to attack and dealing 80 (+70% Total Physical Attack) Physical Damage. Kupa then bites the target, dealing 40 (+40% Total Physical Attack) Physical Damage and slowing them by 99% for 0.75s.
+Popol throws a spear at the target, signaling Kupa to attack and dealing 80 (+0.7 Total Physical Attack) Physical Damage. Kupa then bites the target, dealing 40 (+0.4 Total Physical Attack) Physical Damage and slowing them by 99% for 0.75s.
 
 While marked by the spear, whenever Popol or Kupa hits the target with a Basic Attack, both gain 7% Attack Speed and 3% Movement Speed for 4s (up to 3 stacks).
 
-**Alpha Wolf Form:** Kupa strikes fiercely, dealing 120 (+140% Total Physical Attack) Physical Damage to the target and nearby enemies and knocking them airborne for 0.5s.
+**Alpha Wolf Form:** Kupa strikes fiercely, dealing 120 (+1.4 Total Physical Attack) Physical Damage to the target and nearby enemies and knocking them airborne for 0.5s.
 
 Skill 2
 
@@ -267,7 +267,7 @@ Skill 2
 
 Cooldown **10 Mana Cost: 50 s**
 
-Popol calls Kupa back and gains a 240 (+200% Extra Physical Attack) shield. He can then ride Kupa for 1.5s, gaining 250 Movement Speed while mounted. Kupa also continuously recovers 20% of its Max HP.
+Popol calls Kupa back and gains a 240 (+2.0 Extra Physical Attack) shield. He can then ride Kupa for 1.5s, gaining 250 Movement Speed while mounted. Kupa also continuously recovers 20% of its Max HP.
 
 Popol can use a Basic Attack to end the Mounted state early. After returning, Kupa follows Popol until Popol attacks an enemy.
 
@@ -387,8 +387,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/lesley.webp)Lesley+2.4%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/granger.webp)Granger+2.2%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/layla.webp)Layla+2.1%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/wanwan.webp)Wanwan+2.0%](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/layla.webp)Layla+2.0%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/brody.webp)Brody+1.9%](https://boostmlbb.ru/en/heroes/brody.html)
 
 ## Popol and Kupa skins
 
@@ -448,7 +448,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-50.35% at Mythical Glory over the last 7 days and 50.51% across all ranks over 30 days, as of 5 December 2026.
+50.54% at Mythical Glory over the last 7 days and 50.40% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -456,11 +456,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #123 of 133 heroes and #22 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.3%) and wins 50.4%.
+Tier D, #123 of 133 heroes and #22 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.3%) and wins 50.5%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Sea Halberd, Windtalker and Blade of Despair first win 55.07% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 53.30% of matches.
 
 When was Popol and Kupa last changed?
 

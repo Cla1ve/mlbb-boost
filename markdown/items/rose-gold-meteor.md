@@ -52,13 +52,13 @@ Rose Gold Meteor
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/freya.webp)Фрейя61,6%](https://boostmlbb.ru/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Аулус56,9%](https://boostmlbb.ru/heroes/aulus.html#build)
--   [![](/images/heroes/fanny.webp)Фанни48,2%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/freya.webp)Фрейя62,0%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Аулус56,7%](https://boostmlbb.ru/heroes/aulus.html#build)
+-   [![](/images/heroes/fanny.webp)Фанни48,5%](https://boostmlbb.ru/heroes/fanny.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус60,8%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Алдос62,0%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван57,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,2%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос61,8%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван58,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,1%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,9%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## Изменения в патчах

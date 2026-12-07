@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-63.6%
+63.1%
 
 Mythical Glory, 7 days
 
@@ -61,18 +61,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **58.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **60.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **59.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+3.  **58.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **59.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **59.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
--   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -342,7 +342,7 @@ Passive
 
 **Power of Wildness:** When Masha's skills damage an enemy hero, a Wound appears on a random side of the target. Breaking a Wound with a Basic Attack puts her into the Feral state.
 
-**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.5% Extra Physical Attack) (+0.2 × hero level)% Max HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
+**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.005 Extra Physical Attack) (+0.2 × hero level)% Max HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
 
 Breaking another Wound during the Feral state refreshes the state's duration. Up to 6 claw strikes can be stored.
 
@@ -352,7 +352,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Masha releases energy forward, dealing 250 (+55% Total Physical Attack) Physical Damage to enemies in its path. It deals 150% damage to minions.
+Masha releases energy forward, dealing 250 (+0.55 Total Physical Attack) Physical Damage to enemies in its path. It deals 150% damage to minions.
 
 Skill 2
 
@@ -360,7 +360,7 @@ Skill 2
 
 Cooldown **9 s**
 
-Masha dashes in the target direction, dealing 120 (+80% Extra Physical Attack) Physical Damage and reducing enemy heroes' Movement Speed by 50% for 1s on hit.
+Masha dashes in the target direction, dealing 120 (+0.8 Extra Physical Attack) Physical Damage and reducing enemy heroes' Movement Speed by 50% for 1s on hit.
 
 Whenever an HP bar is depleted, the cooldown of Claw Strike resets.
 
@@ -370,7 +370,7 @@ Ultimate
 
 Cooldown **42 s**
 
-Masha charges toward an enemy hero, dealing 300 (+50% Extra Max HP) Physical Damage and stunning them for 1s while knocking back nearby enemies.
+Masha charges toward an enemy hero, dealing 300 (+0.5 Extra Max HP) Physical Damage and stunning them for 1s while knocking back nearby enemies.
 
 ## Masha patch history
 
@@ -420,7 +420,7 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who counters Masha
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Who Masha counters
 
@@ -433,7 +433,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/x-borg.webp)X.Borg+2.0%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/xavier.webp)Xavier+2.0%](https://boostmlbb.ru/en/heroes/xavier.html)
 -   [![](/images/heroes/saber.webp)Saber+1.8%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Masha skins
 
@@ -459,7 +459,7 @@ She used her own cloth to bind the wounds sustained by the bears and placed them
 
 Who counters Masha in MLBB?
 
-Over the last 30 days the toughest opponents are Lesley, Eudora, Gloo, Aamon and Cici.
+Over the last 30 days the toughest opponents are Lesley, Eudora, Aamon, Gloo and Cici.
 
 How do you play Masha?
 
@@ -467,7 +467,7 @@ Level "Claw Strike" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-58.97% at Mythical Glory over the last 7 days and 59.25% across all ranks over 30 days, as of 5 December 2026.
+58.97% at Mythical Glory over the last 7 days and 59.14% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Masha play?
 
@@ -475,11 +475,11 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 69.9% of matches (banned in 63.6%) and wins 59.0%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 69.3% of matches (banned in 63.1%) and wins 59.0%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.37% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.65% of matches.
 
 When was Masha last changed?
 

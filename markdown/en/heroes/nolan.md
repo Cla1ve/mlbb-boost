@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.68% win rate, tier S."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.65% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-50.7%
+50.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-45.5%
+45.8%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -337,9 +337,9 @@ Passive
 
 ### Dimensional Rift
 
-Nolan's skills will leave a Rift. When a rift comes into contact with another rift, they will activate and pull enemies to their center and deal 240 (+140% Extra Physical Attack) Physical Damage after a short delay. Each time a rift activation hits an enemy, Nolan will gain 25 Energy. If an enemy is hit by multiple rift activations, the damage after the first hit will be reduced by 40%.
+Nolan's skills will leave a Rift. When a rift comes into contact with another rift, they will activate and pull enemies to their center and deal 240 (+1.4 Extra Physical Attack) Physical Damage after a short delay. Each time a rift activation hits an enemy, Nolan will gain 25 Energy. If an enemy is hit by multiple rift activations, the damage after the first hit will be reduced by 40%.
 
-**Cosmic Leap:** If Nolan does not deal or take damage for 5s, he enhances his next Basic Attack to dash to the target, dealing (+120% Total Physical Attack) Physical Damage and leaving a Rift. (Damage to and from Minions or Creeps will not prevent Nolan from getting this effect.)
+**Cosmic Leap:** If Nolan does not deal or take damage for 5s, he enhances his next Basic Attack to dash to the target, dealing (+1.2 Total Physical Attack) Physical Damage and leaving a Rift. (Damage to and from Minions or Creeps will not prevent Nolan from getting this effect.)
 
 Skill 1
 
@@ -347,7 +347,7 @@ Skill 1
 
 Cooldown **2.5 Energy Cost: 25 s**
 
-Nolan cuts a rectangular area in front of him with his cosmic gauge, dealing 230 (+40% Total Physical Attack) Physical Damage and leaving a Rift at the first enemy hit.
+Nolan cuts a rectangular area in front of him with his cosmic gauge, dealing 230 (+0.4 Total Physical Attack) Physical Damage and leaving a Rift at the first enemy hit.
 
 Skill 2
 
@@ -355,7 +355,7 @@ Skill 2
 
 Cooldown **2.5 Energy Cost: 25 s**
 
-Nolan charges in the target direction and slashes with his cosmic gauge, dealing 70 (+13% Total Physical Attack) Physical Damage to enemies in his path and leaving a Rift.
+Nolan charges in the target direction and slashes with his cosmic gauge, dealing 70 (+0.13 Total Physical Attack) Physical Damage to enemies in his path and leaving a Rift.
 
 Ultimate
 
@@ -363,7 +363,7 @@ Ultimate
 
 Cooldown **21 s**
 
-Nolan slashes at the target location 3 times, dealing 120 (+50% Extra Physical Attack) Physical Damage with each slash while leaving 3 rifts and slowing the target hit by 30% for 0.5s. The rifts will be activated automatically while Nolan dashes backward.
+Nolan slashes at the target location 3 times, dealing 120 (+0.5 Extra Physical Attack) Physical Damage with each slash while leaving 3 rifts and slowing the target hit by 30% for 0.5s. The rifts will be activated automatically while Nolan dashes backward.
 
 ## Nolan patch history
 
@@ -393,8 +393,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+1.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+1.9%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/yve.webp)Yve+1.8%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.6%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Nolan skins
 
@@ -504,7 +504,7 @@ Level "Expansion" first and take the ultimate whenever it is available. Stronger
 
 What is Nolan’s win rate right now?
 
-50.68% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 5 December 2026.
+50.65% at Mythical Glory over the last 7 days and 49.91% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Nolan play?
 
@@ -512,7 +512,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 66.6% of matches (banned in 45.5%) and wins 50.7%.
+Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 66.5% of matches (banned in 45.8%) and wins 50.6%.
 
 What is the best build for Nolan?
 

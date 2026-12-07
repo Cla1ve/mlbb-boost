@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.15% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -298,7 +298,7 @@ Passive
 
 ### Overload
 
-After each skill cast, Edith and Phylax become Overloaded for 3s, during which all Basic Attacks will trigger chain lightning, dealing (+20% Total Magic Power) (+ 3 (+0.2 × hero level)% target's Max HP) extra Magic Damage to up to 4 enemies.
+After each skill cast, Edith and Phylax become Overloaded for 3s, during which all Basic Attacks will trigger chain lightning, dealing (+0.2 Total Magic Power) (+ 3 (+0.2 × hero level)% target's Max HP) extra Magic Damage to up to 4 enemies.
 
 Chain lightning damage against minions is increased to 150%.
 
@@ -308,7 +308,7 @@ Skill 1
 
 Cooldown **8.5 s**
 
-After a 0.75s delay, Edith controls Phylax to launch an earth-shattering blow in a designated direction, dealing 225 (+10% Max HP) Physical Damage to enemies hit (deals 120% damage to minions) and knocking them airborne for 0.8s.
+After a 0.75s delay, Edith controls Phylax to launch an earth-shattering blow in a designated direction, dealing 225 (+0.1 Max HP) Physical Damage to enemies hit (deals 120% damage to minions) and knocking them airborne for 0.8s.
 
 This skill can only be interrupted by Suppression.
 
@@ -318,9 +318,9 @@ Skill 2
 
 Cooldown **10 s**
 
-Edith controls Phylax to charge in the target direction, dealing 90 (+3% Max HP) Physical Damage to enemies along the way.
+Edith controls Phylax to charge in the target direction, dealing 90 (+0.03 Max HP) Physical Damage to enemies along the way.
 
-If Phylax hits an enemy hero during the charge, it will stop immediately and throw them over its shoulder, dealing 108 (+5% Max HP) Physical Damage.
+If Phylax hits an enemy hero during the charge, it will stop immediately and throw them over its shoulder, dealing 108 (+0.05 Max HP) Physical Damage.
 
 Ultimate
 
@@ -330,7 +330,7 @@ Cooldown **40 s**
 
 **Passive:** When inside Phylax, Edith accumulates Wrath by dealing skill damage to enemies and taking damage (calculated before damage reduction).
 
-**Active:** Edith ejects herself forward from Phylax, knocking back nearby enemies and taking flight for up to 8s (gaining 30 Movement Speed). During this time, she gains new skills and can perform ranged Basic Attacks, each dealing 35 (+75% Total Physical Attack) (+25% Total Magic Power) Magic Damage. She also gains 350 (+5% Max HP) - 350 (+20% Max HP) extra shield, 50% - 150% extra Attack Speed, and 5% - 20% Hybrid Lifesteal based on accumulated Wrath, and converts each point of Extra Physical Defense and Extra Magic Defense into 3.5 Magic Power.
+**Active:** Edith ejects herself forward from Phylax, knocking back nearby enemies and taking flight for up to 8s (gaining 30 Movement Speed). During this time, she gains new skills and can perform ranged Basic Attacks, each dealing 35 (+0.75 Total Physical Attack) (+0.25 Total Magic Power) Magic Damage. She also gains 350 (+0.05 Max HP) - 350 (+0.2 Max HP) extra shield, 50% - 150% extra Attack Speed, and 5% - 20% Hybrid Lifesteal based on accumulated Wrath, and converts each point of Extra Physical Defense and Extra Magic Defense into 3.5 Magic Power.
 
 ## Edith patch history
 
@@ -373,10 +373,10 @@ Slightly increased the hero's mid-to-late game mobility.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Sun+1.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/saber.webp)Saber+1.4%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/saber.webp)Saber+1.3%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Edith skins
 
@@ -474,7 +474,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.15% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 5 December 2026.
+52.13% at Mythical Glory over the last 7 days and 53.01% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Edith play?
 
@@ -486,7 +486,7 @@ Tier D, #121 of 133 heroes and #23 among tanks. In professional games over the l
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 60.21% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 60.11% of matches.
 
 When was Edith last changed?
 

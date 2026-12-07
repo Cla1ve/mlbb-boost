@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.15% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Luo Yi[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -240,9 +240,9 @@ Passive
 
 Luo Yi's skills can create Sigils of Yin/Yang on the battlefield. Each Sigil lasts up to 6s.
 
-Sigils of opposite attributes will trigger Yin-Yang Reaction when they are within a certain distance, dealing 300 (+25 × hero level) (+190% Total Magic Power) Magic Damage to the marked enemies, stunning them for 0.3s, and pulling them toward each other.
+Sigils of opposite attributes will trigger Yin-Yang Reaction when they are within a certain distance, dealing 300 (+25 × hero level) (+1.9 Total Magic Power) Magic Damage to the marked enemies, stunning them for 0.3s, and pulling them toward each other.
 
-Each time Luo Yi applies a new Sigil to a marked enemy, she gains a 300 (+10 × hero level) (+150% Total Magic Power) shield (up to 3 stacks) and 50% extra Movement Speed that decays over 2s.
+Each time Luo Yi applies a new Sigil to a marked enemy, she gains a 300 (+10 × hero level) (+1.5 Total Magic Power) shield (up to 3 stacks) and 50% extra Movement Speed that decays over 2s.
 
 Skill 1
 
@@ -250,7 +250,7 @@ Skill 1
 
 Cooldown **1.2 Mana Cost: 50 s**
 
-Luo Yi casts the energy of Yin/Yang in the target direction, dealing 285 (+135% Total Magic Power) Magic Damage to the first enemy hit and those behind them in a fan-shaped area. Enemy heroes hit are marked with a Sigil of Yin/Yang.
+Luo Yi casts the energy of Yin/Yang in the target direction, dealing 285 (+1.35 Total Magic Power) Magic Damage to the first enemy hit and those behind them in a fan-shaped area. Enemy heroes hit are marked with a Sigil of Yin/Yang.
 
 Luo Yi stores up to 4 Dispersion charges and gains 1 charge every 8s. She also immediately gains 1 charge each time Yin-Yang Reaction is triggered.
 
@@ -262,9 +262,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 75 s**
 
-Luo Yi summons Fire of Yang / Aqua of Yin at the target location, dealing 250 (+50% Total Magic Power) Magic Damage to enemies hit and slowing them by 60% for 0.5s.
+Luo Yi summons Fire of Yang / Aqua of Yin at the target location, dealing 250 (+0.5 Total Magic Power) Magic Damage to enemies hit and slowing them by 60% for 0.5s.
 
-Fire of Yang / Aqua of Yin then remains at the location for 6s, dealing 50 (+10% Total Magic Power) Magic Damage every 0.7s to nearby enemies. It can also trigger Yin-Yang Reaction with Sigils of opposite attributes.
+Fire of Yang / Aqua of Yin then remains at the location for 6s, dealing 50 (+0.1 Total Magic Power) Magic Damage every 0.7s to nearby enemies. It can also trigger Yin-Yang Reaction with Sigils of opposite attributes.
 
 The state of this skill changes on each cast.
 
@@ -309,7 +309,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Luo Yi
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Luo Yi counters
 
@@ -319,10 +319,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.1%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Luo Yi skins
 
@@ -376,7 +376,7 @@ Since then, Luo Yi has closely connected her life with Yu Zhong. No matter where
 
 Who counters Luo Yi in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Chip, Faramis, Fredrinn and Uranus.
+Over the last 30 days the toughest opponents are Estes, Chip, Faramis, Uranus and Fredrinn.
 
 How do you play Luo Yi?
 
@@ -384,7 +384,7 @@ Level "Dispersion" first and take the ultimate whenever it is available. Stronge
 
 What is Luo Yi’s win rate right now?
 
-46.15% at Mythical Glory over the last 7 days and 46.96% across all ranks over 30 days, as of 5 December 2026.
+46.07% at Mythical Glory over the last 7 days and 46.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Luo Yi play?
 

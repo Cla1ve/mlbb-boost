@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -294,7 +294,7 @@ Passive
 
 Yu Zhong applies Sha Residue to enemy heroes each time he damages them.
 
-Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+20% Extra Physical Attack) (+ 2.5% of target's Lost HP) to the target. Each stack consumed recovers 6% of Yu Zhong's Lost HP. Yu Zhong also gains 30% Movement Speed for 3s.
+Sha Residue erupts upon reaching 5 stacks on a target. Then it begins consuming 1 stack every 0.4s to deal Physical Damage equal to 20 (+0.2 Extra Physical Attack) (+ 2.5% of target's Lost HP) to the target. Each stack consumed recovers 6% of Yu Zhong's Lost HP. Yu Zhong also gains 30% Movement Speed for 3s.
 
 Skill 1
 
@@ -302,7 +302,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Yu Zhong infuses his power into his cloak and turns it into a weapon, which starts to attack nearby enemies after a short delay. The inner area of the cloak deals 220 (+100% Extra Physical Attack) Physical Damage, whereas the sharpened edge deals 275% damage and applies 2 stacks of Sha Residue.
+Yu Zhong infuses his power into his cloak and turns it into a weapon, which starts to attack nearby enemies after a short delay. The inner area of the cloak deals 220 (+1 Extra Physical Attack) Physical Damage, whereas the sharpened edge deals 275% damage and applies 2 stacks of Sha Residue.
 
 Skill 2
 
@@ -310,9 +310,9 @@ Skill 2
 
 Cooldown **12 s**
 
-Yu Zhong unleashes the Dragon Soul, dealing 150 (+120% Extra Physical Attack) Physical Damage to all enemies in front and slowing them by 60% for 1s.
+Yu Zhong unleashes the Dragon Soul, dealing 150 (+1.2 Extra Physical Attack) Physical Damage to all enemies in front and slowing them by 60% for 1s.
 
-Upon hitting an enemy, Yu Zhong's next Basic Attack will be enhanced, dealing 108 (+100% Total Physical Attack) Physical Damage. Upon hitting multiple enemies, the enhanced Basic Attack will apply multiple stacks of Sha Residue and deal up to 200% damage.
+Upon hitting an enemy, Yu Zhong's next Basic Attack will be enhanced, dealing 108 (+1.0 Total Physical Attack) Physical Damage. Upon hitting multiple enemies, the enhanced Basic Attack will apply multiple stacks of Sha Residue and deal up to 200% damage.
 
 Skill 3
 
@@ -320,9 +320,9 @@ Skill 3
 
 Cooldown **14 s**
 
-Yu Zhong leaps towards the designated area with his full strength, dealing 180 (+90% Extra Physical Attack) Physical Damage. He is able to dash one more time in the movement direction.
+Yu Zhong leaps towards the designated area with his full strength, dealing 180 (+0.9 Extra Physical Attack) Physical Damage. He is able to dash one more time in the movement direction.
 
-After a short delay, enemies within the area of effect will be knocked airborne for 0.6s and take 180 (+90% Extra Physical Attack) additional Physical Damage.
+After a short delay, enemies within the area of effect will be knocked airborne for 0.6s and take 180 (+0.9 Extra Physical Attack) additional Physical Damage.
 
 Ultimate
 
@@ -330,7 +330,7 @@ Ultimate
 
 Cooldown **85 s**
 
-After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+80% Total Physical Attack) Physical Damage. He also gains 1000 (+200% Extra Physical Attack) Max HP, becomes immune to control effects, and ignores obstacles in this form.
+After channeling for 0.6s, Yu Zhong transforms into his Black Dragon Form. For up to 7s, he cannot use other skills but can move freely and will knock back enemy heroes in his path while dealing 180 (+0.8 Total Physical Attack) Physical Damage. He also gains 1000 (+2.0 Extra Physical Attack) Max HP, becomes immune to control effects, and ignores obstacles in this form.
 
 Upon exiting the Black Dragon Form, Yu Zhong enters Dragonoid Form, gaining increased range on all of his skills for 10s.
 
@@ -356,10 +356,10 @@ Slightly reduced his dominance in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.4%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Bane+2.1%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Yu Zhong skins
 
@@ -417,7 +417,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.83% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 5 December 2026.
+48.83% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -429,7 +429,7 @@ Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the
 
 What is the best build for Yu Zhong?
 
-A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 55.32% of matches.
+A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Queen's Wings and Oracle first win 55.15% of matches.
 
 When was Yu Zhong last changed?
 

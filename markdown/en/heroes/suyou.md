@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.01% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 48.93% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-49.0%
+48.9%
 
 Pick rate
 
-2.2%
+2.3%
 
 Ban rate
 
-3.1%
+3.4%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
@@ -349,9 +349,9 @@ Skill 1
 
 ### Blade Surge
 
-**Tap:** Suyou throws his weapon in the target direction, dealing 250 (+100% Extra Physical Attack) Physical Damage to enemies in its path. Suyou then blinks to the weapon's location, catches it, and performs a slash in the opposite direction, dealing 375 (+150% Extra Physical Attack) Physical Damage.
+**Tap:** Suyou throws his weapon in the target direction, dealing 250 (+1 Extra Physical Attack) Physical Damage to enemies in its path. Suyou then blinks to the weapon's location, catches it, and performs a slash in the opposite direction, dealing 375 (+1.5 Extra Physical Attack) Physical Damage.
 
-**Hold:** Suyou channels the Immortal's power and charges in the target direction, dealing 250 (+100% Extra Physical Attack) Physical Damage to enemies along the path. When hitting an enemy hero, he stops and stuns enemies in a rectangular area in front for 0.6s. The charge distance increases with the hold time.
+**Hold:** Suyou channels the Immortal's power and charges in the target direction, dealing 250 (+1 Extra Physical Attack) Physical Damage to enemies along the path. When hitting an enemy hero, he stops and stuns enemies in a rectangular area in front for 0.6s. The charge distance increases with the hold time.
 
 Suyou can be controlled while charging, but the skill cannot be interrupted.
 
@@ -359,17 +359,17 @@ Skill 2
 
 ### Soul Sever
 
-**Tap:** Suyou performs a sweeping attack with his weapon, dealing Physical Damage equal to 280 (+200% Extra Physical Attack) (+ 15% of target's lost HP) to enemies in a fan-shaped area.
+**Tap:** Suyou performs a sweeping attack with his weapon, dealing Physical Damage equal to 280 (+2 Extra Physical Attack) (+ 15% of target's lost HP) to enemies in a fan-shaped area.
 
-**Hold:** Suyou channels the power of the Immortal to perform 3 cleaves in a fan-shaped area. The first two strikes deal 225 (+80% Extra Physical Attack) Physical Damage each, while the final strike deals 360 (+128% Extra Physical Attack) Physical Damage and recovers 150 (+50% Extra Physical Attack) HP for himself.
+**Hold:** Suyou channels the power of the Immortal to perform 3 cleaves in a fan-shaped area. The first two strikes deal 225 (+0.8 Extra Physical Attack) Physical Damage each, while the final strike deals 360 (+1.28 Extra Physical Attack) Physical Damage and recovers 150 (+0.5 Extra Physical Attack) HP for himself.
 
 Ultimate
 
 ### Evil Queller
 
-**Tap:** Suyou glides backward and swings his weapon in the target direction, dealing 420 (+120% Extra Physical Attack) Physical Damage to enemies in a rectangular area and on his path backward, and reducing their Movement Speed by 30% for 1.5s.
+**Tap:** Suyou glides backward and swings his weapon in the target direction, dealing 420 (+1.2 Extra Physical Attack) Physical Damage to enemies in a rectangular area and on his path backward, and reducing their Movement Speed by 30% for 1.5s.
 
-**Hold:** Suyou uses the Immortal's power to shoot a deadly arrow in the target direction, dealing 580 (+165% Extra Physical Attack) Physical Damage to the target hit. The range increases with the hold time.
+**Hold:** Suyou uses the Immortal's power to shoot a deadly arrow in the target direction, dealing 580 (+1.65 Extra Physical Attack) Physical Damage to the target hit. The range increases with the hold time.
 
 Suyou can be controlled while charging, but the skill cannot be interrupted.
 
@@ -417,10 +417,10 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/freya.webp)Freya+1.4%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/harith.webp)Harith+1.1%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/granger.webp)Granger+1.1%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Suyou skins
 
@@ -478,7 +478,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.01% at Mythical Glory over the last 7 days and 49.52% across all ranks over 30 days, as of 5 December 2026.
+48.93% at Mythical Glory over the last 7 days and 49.48% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Suyou play?
 
@@ -486,11 +486,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.0% of matches (banned in 3.1%) and wins 49.0%.
+Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 26.3% of matches (banned in 3.4%) and wins 48.9%.
 
 What is the best build for Suyou?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.35% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.25% of matches.
 
 When was Suyou last changed?
 

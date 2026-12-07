@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.73% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -345,7 +345,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 65 s**
 
-Karrie releases a sphere of surging energy in the target direction, dealing 250 (+20% Total Physical Attack) Physical Damage to enemies in its path. The sphere will stop upon hitting an enemy hero or reaching its max travel distance, continuously dealing 150 (+10% Total Physical Attack) Physical Damage to nearby enemies and slowing them by 80% for 1s.
+Karrie releases a sphere of surging energy in the target direction, dealing 250 (+0.2 Total Physical Attack) Physical Damage to enemies in its path. The sphere will stop upon hitting an enemy hero or reaching its max travel distance, continuously dealing 150 (+0.1 Total Physical Attack) Physical Damage to nearby enemies and slowing them by 80% for 1s.
 
 Skill 2
 
@@ -353,7 +353,7 @@ Skill 2
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Karrie dashes in the target direction while throwing a lightwheel at the nearest enemy, dealing 150 (+70% Total Physical Attack) Physical Damage and applying a stack of Lightwheel Mark on them.
+Karrie dashes in the target direction while throwing a lightwheel at the nearest enemy, dealing 150 (+0.7 Total Physical Attack) Physical Damage and applying a stack of Lightwheel Mark on them.
 
 When in Dual Wield state, Karrie throws two lightwheels instead.
 
@@ -363,7 +363,7 @@ Ultimate
 
 Cooldown **35 Mana Cost: 100 s**
 
-Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic Attack deals 50 (+50% Total Physical Attack) Physical Damage and throws 2 lightwheels that inherit a portion of Attack Effects.
+Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic Attack deals 50 (+0.5 Total Physical Attack) Physical Damage and throws 2 lightwheels that inherit a portion of Attack Effects.
 
 ## Karrie patch history
 
@@ -419,10 +419,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+1.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/harith.webp)Harith+1.9%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.0%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/gord.webp)Gord+1.0%](https://boostmlbb.ru/en/heroes/gord.html)
 
 ## Karrie skins
 
@@ -452,7 +452,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.73% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 5 December 2026.
+49.71% at Mythical Glory over the last 7 days and 49.18% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Karrie play?
 
@@ -464,7 +464,7 @@ Tier D, #74 of 133 heroes and #14 among marksmen. In professional games over the
 
 What is the best build for Karrie?
 
-A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.13% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.36% of matches.
 
 When was Karrie last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 50.26% win rate, tier D."
+description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 50.27% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
 ---
@@ -239,7 +239,7 @@ Passive
 
 ### Assassin Instinct
 
-If Natalia stays in a bush without taking damage for 1s, she will enter Camouflage state and gain 15% Movement Speed. In this state, Natalia's next Basic Attack will teleport her behind her target and deal 200 (+110% Total Physical Attack) Physical Damage while silencing the target for 0.25s.
+If Natalia stays in a bush without taking damage for 1s, she will enter Camouflage state and gain 15% Movement Speed. In this state, Natalia's next Basic Attack will teleport her behind her target and deal 200 (+1.1 Total Physical Attack) Physical Damage while silencing the target for 0.25s.
 
 Dealing damage, taking damage or using skills will immediately end the Camouflage state, but her next Basic Attack will remain enhanced for another 1s.
 
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Natalia dashes in the target direction, dealing 250 (+50% Total Physical Attack) Physical Damage to enemies in her path.
+Natalia dashes in the target direction, dealing 250 (+0.5 Total Physical Attack) Physical Damage to enemies in her path.
 
 **Use Again:** Hitting an enemy allows Natalia to recast this skill within 5s.
 
@@ -313,10 +313,10 @@ Natalia has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+3.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/khufra.webp)Khufra+3.6%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/hylos.webp)Hylos+3.2%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Akai+3.1%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/khufra.webp)Khufra+3.5%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.3%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Natalia skins
 
@@ -344,7 +344,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-50.26% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 5 December 2026.
+50.27% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Natalia play?
 
@@ -356,7 +356,7 @@ Tier D, #119 of 133 heroes and #27 among assassins. In professional games over t
 
 What is the best build for Natalia?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 60.71% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 60.83% of matches.
 
 When was Natalia last changed?
 

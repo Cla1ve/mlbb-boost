@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.47% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.42% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.5%
+53.4%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-16.3%
+16.6%
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#52**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -334,9 +334,9 @@ Skill 1
 
 Cooldown **10 Mana Cost: 60 s**
 
-Saber releases 5 swords that orbit around him and deal 75 (+25% Extra Physical Attack) Physical Damage to nearby enemies on hit. The swords will retract back to him after the duration.
+Saber releases 5 swords that orbit around him and deal 75 (+0.25 Extra Physical Attack) Physical Damage to nearby enemies on hit. The swords will retract back to him after the duration.
 
-While active, Sword attacks deal 200 (+50% Extra Physical Attack) Physical Damage to the target and 50% damage to enemies along the path (damage reduced to 50% against minions). Each sword attack reduces the cooldowns of Orbiting Swords by 0.5s and Charge by 1s.
+While active, Sword attacks deal 200 (+0.5 Extra Physical Attack) Physical Damage to the target and 50% damage to enemies along the path (damage reduced to 50% against minions). Each sword attack reduces the cooldowns of Orbiting Swords by 0.5s and Charge by 1s.
 
 Skill 2
 
@@ -344,9 +344,9 @@ Skill 2
 
 Cooldown **7 Mana Cost: 40 s**
 
-Saber dashes in the target direction, dealing 75 (+50% Extra Physical Attack) Physical Damage to enemies along the path.
+Saber dashes in the target direction, dealing 75 (+0.5 Extra Physical Attack) Physical Damage to enemies along the path.
 
-After the dash, he gains an Enhanced Basic Attack that allows him to charge at the target, dealing 75 (+120% Total Physical Attack) Physical Damage and slowing them by 60% for 1s.
+After the dash, he gains an Enhanced Basic Attack that allows him to charge at the target, dealing 75 (+1.2 Total Physical Attack) Physical Damage and slowing them by 60% for 1s.
 
 Ultimate
 
@@ -354,7 +354,7 @@ Ultimate
 
 Cooldown **44 Mana Cost: 100 s**
 
-Saber charges at the target enemy hero, knocking them airborne for 1.2s (unaffected by Resilience). He strikes them 3 times over the duration, dealing 120 (+80% Extra Physical Attack) Physical Damage with the first 2 strikes and 240 (+160% Extra Physical Attack) Physical Damage with the third.
+Saber charges at the target enemy hero, knocking them airborne for 1.2s (unaffected by Resilience). He strikes them 3 times over the duration, dealing 120 (+0.8 Extra Physical Attack) Physical Damage with the first 2 strikes and 240 (+1.6 Extra Physical Attack) Physical Damage with the third.
 
 ## Saber patch history
 
@@ -408,10 +408,10 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.6%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Marcel+4.2%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Estes+3.7%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+3.1%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.9%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.3%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Estes+3.8%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Saber skins
 
@@ -471,7 +471,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.47% at Mythical Glory over the last 7 days and 51.43% across all ranks over 30 days, as of 5 December 2026.
+53.42% at Mythical Glory over the last 7 days and 51.45% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Saber play?
 
@@ -479,11 +479,11 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #53 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 16.3%) and wins 53.5%.
+Tier C, #52 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.6% of matches (banned in 16.6%) and wins 53.4%.
 
 What is the best build for Saber?
 
-A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.60% of matches.
+A full build: Magic Boots, War Axe, Hunter Strike, Malefic Roar, Endless Battle and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.67% of matches.
 
 When was Saber last changed?
 

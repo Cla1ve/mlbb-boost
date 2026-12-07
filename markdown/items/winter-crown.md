@@ -46,7 +46,7 @@ Winter Crown
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/odette.webp)Одетта52,3%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/franco.webp)Франко44,3%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/franco.webp)Франко44,6%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 

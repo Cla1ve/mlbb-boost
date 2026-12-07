@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 41,47% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 41,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-41,5%
+41,8%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-1,9%
+2,0%
 
 Мифическая слава, 7 дней
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **44,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **42,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **41,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **40,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **44,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **42,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **41,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **40,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Франко
 
@@ -250,7 +250,7 @@ D
 
 Перезарядка **15 Mana Cost: 135 с**
 
-Франко бросает "Железный крюк" в указанном направлении, нанося 400 (+100% общей физической атаки) единиц физического урона первому пораженному врагу и притягивая его к себе.
+Франко бросает "Железный крюк" в указанном направлении, нанося 400 (+1 общей физической атаки) единиц физического урона первому пораженному врагу и притягивая его к себе.
 
 2-й навык
 
@@ -266,7 +266,7 @@ D
 
 Перезарядка **62 Mana Cost: 110 с**
 
-Франко подавляет указанного вражеского героя в течение 1.8 сек. и бьет его 6 раз, каждым ударом нанося 50 (+70% общей физической атаки) единиц физического урона.
+Франко подавляет указанного вражеского героя в течение 1.8 сек. и бьет его 6 раз, каждым ударом нанося 50 (+0.7 общей физической атаки) единиц физического урона.
 
 ## Изменения Франко в патчах
 
@@ -308,16 +308,16 @@ D
 
 ### Кого контрит Франко
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Франко выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hanabi.webp)Ханаби+2,2%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+2,1%](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана+1,8%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/change.webp)Чан'Э+1,6%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/layla.webp)Лейла+1,5%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/layla.webp)Лейла+1,4%](https://boostmlbb.ru/heroes/layla.html)
 
 ## Скины Франко
 
@@ -371,7 +371,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-41,47% в Мифической славе за последние 7 дней и 41,82% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+41,82% в Мифической славе за последние 7 дней и 41,92% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -379,11 +379,11 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 1,9%) и выигрывает 41,5%.
+Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 2,0%) и выигрывает 41,8%.
 
 Какая сборка на Франко лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Щит валькирии», «Древняя кираса» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Древняя кираса» выигрывают 44,29% матчей.
+Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Щит валькирии», «Древняя кираса» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Древняя кираса» выигрывают 44,56% матчей.
 
 Когда последний раз меняли Франко?
 

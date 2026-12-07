@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.95% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.94% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.0%
+47.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.1%
+1.2%
 
 Mythical Glory, 7 days
 
@@ -365,7 +365,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Arlott swings his lance forward, dealing 200 (+60% Total Physical Attack) Physical Damage and briefly stunning targets in an area. Targets hit by the farther part of the AOE will be stunned for 1s instead.
+Arlott swings his lance forward, dealing 200 (+0.6 Total Physical Attack) Physical Damage and briefly stunning targets in an area. Targets hit by the farther part of the AOE will be stunned for 1s instead.
 
 Skill 2
 
@@ -373,9 +373,9 @@ Skill 2
 
 Cooldown **10 s**
 
-Arlott charges at an enemy, dealing 135 (+60% Total Physical Attack) Physical Damage (this skill cannot be interrupted during movement).
+Arlott charges at an enemy, dealing 135 (+0.6 Total Physical Attack) Physical Damage (this skill cannot be interrupted during movement).
 
-If Arlott's target is Marked, he gains a brief burst of Movement Speed, and this skill will deal double damage, immediately refresh its cooldown, and recover 70 (+60% Total Physical Attack) HP to Arlott (only restores 50% of that amount when used on a non-hero unit).
+If Arlott's target is Marked, he gains a brief burst of Movement Speed, and this skill will deal double damage, immediately refresh its cooldown, and recover 70 (+0.6 Total Physical Attack) HP to Arlott (only restores 50% of that amount when used on a non-hero unit).
 
 Ultimate
 
@@ -385,7 +385,7 @@ Cooldown **24 s**
 
 **Passive:** Each level-up reduces Demon Gaze's interval by 1s.
 
-**Active:** Arlott cleaves forward, dealing 400 (+80% Total Physical Attack) Physical Damage to enemies in the area, knocking them back to the edge of the swing, and briefly revealing their location (can only be interrupted by Suppression).
+**Active:** Arlott cleaves forward, dealing 400 (+0.8 Total Physical Attack) Physical Damage to enemies in the area, knocking them back to the edge of the swing, and briefly revealing their location (can only be interrupted by Suppression).
 
 ## Arlott patch history
 
@@ -413,10 +413,10 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+4.1%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/bane.webp)Bane+2.4%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/aulus.webp)Aulus+2.3%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Alice+1.8%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+1.9%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Arlott skins
 
@@ -514,7 +514,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-47.95% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 5 December 2026.
+47.94% at Mythical Glory over the last 7 days and 47.52% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Arlott play?
 
@@ -522,11 +522,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 1.1%) and wins 48.0%.
+Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 1.2%) and wins 47.9%.
 
 What is the best build for Arlott?
 
-A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 56.13% of matches.
+A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.21% of matches.
 
 When was Arlott last changed?
 

@@ -46,21 +46,22 @@ Genius Wand
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/eudora.webp)Эйдора54,3%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Харли49,4%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/lunox.webp)Люнокс54,3%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора54,4%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/harley.webp)Харли49,7%](https://boostmlbb.ru/heroes/harley.html#build)
+-   [![](/images/heroes/lunox.webp)Люнокс54,6%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/yve.webp)Ив52,4%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/gusion.webp)Госсен54,4%](https://boostmlbb.ru/heroes/gusion.html#build)
--   [![](/images/heroes/kadita.webp)Кадита56,6%](https://boostmlbb.ru/heroes/kadita.html#build)
--   [![](/images/heroes/kagura.webp)Кагура55,5%](https://boostmlbb.ru/heroes/kagura.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер52,8%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/gusion.webp)Госсен54,5%](https://boostmlbb.ru/heroes/gusion.html#build)
+-   [![](/images/heroes/kadita.webp)Кадита56,7%](https://boostmlbb.ru/heroes/kadita.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура55,7%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,7%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана56,8%](https://boostmlbb.ru/heroes/silvanna.html#build)
--   [![](/images/heroes/joy.webp)Джой54,8%](https://boostmlbb.ru/heroes/joy.html#build)
+-   [![](/images/heroes/joy.webp)Джой55,5%](https://boostmlbb.ru/heroes/joy.html#build)
 -   [![](/images/heroes/odette.webp)Одетта52,3%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис57,4%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Вэйл55,1%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/zhask.webp)Заск58,8%](https://boostmlbb.ru/heroes/zhask.html#build)
--   [![](/images/heroes/luo-yi.webp)Ло Йи49,7%](https://boostmlbb.ru/heroes/luo-yi.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис57,5%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Вэйл55,3%](https://boostmlbb.ru/heroes/vale.html#build)
+-   [![](/images/heroes/zhask.webp)Заск59,0%](https://boostmlbb.ru/heroes/zhask.html#build)
+-   [![](/images/heroes/luo-yi.webp)Ло Йи49,5%](https://boostmlbb.ru/heroes/luo-yi.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
@@ -87,4 +88,4 @@ Genius Wand
 
 Каким героям собирать предмет «Палочка гения»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Эйдора, Харли, Люнокс, Ив, Госсен и Кадита.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Эйдора, Харли, Люнокс, Ив, Ксавьер и Госсен.

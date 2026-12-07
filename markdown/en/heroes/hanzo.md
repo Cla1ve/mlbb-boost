@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.45% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.49% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -297,7 +297,7 @@ Skill 1
 
 The skill can only be used on targets with max stacks of Dark Ninjutsu. When targeting a creep, Hanzo will immediately devour it and digest it over a period of time to recover 20% HP.
 
-When targeting the Turtle, Lord, or enemy heroes, he deals 600 (+120% Extra Physical Attack) Physical Damage, recovers 150 (+80% Total Physical Attack) HP, and reduces this skill's cooldown by 60%.
+When targeting the Turtle, Lord, or enemy heroes, he deals 600 (+1.2 Extra Physical Attack) Physical Damage, recovers 150 (+0.8 Total Physical Attack) HP, and reduces this skill's cooldown by 60%.
 
 Skill 2
 
@@ -305,7 +305,7 @@ Skill 2
 
 Cooldown **10 s**
 
-Hanzo dashes in the target direction, leaving dark mist in front that deals 90 (+45% Extra Physical Attack) Physical Damage to enemies in the area every 0.5s, up to 5 times (this damage counts as Basic Attack damage but cannot Crit).
+Hanzo dashes in the target direction, leaving dark mist in front that deals 90 (+0.45 Extra Physical Attack) Physical Damage to enemies in the area every 0.5s, up to 5 times (this damage counts as Basic Attack damage but cannot Crit).
 
 The dark mist slows enemies in the area by 40% and grants Hanzo 20% Movement Speed.
 
@@ -319,7 +319,7 @@ Hanzo charges into battle as Hanekage, consuming 170 Energy per second. He gains
 
 While in Hanekage form, Hanzo's body is invincible, while Hanekage ignores obstacles and gains 50% Movement Speed and 30% Attack Speed.
 
-**Use Again or Upon Death:** Hanekage returns to Hanzo's body, recovering 360 (+100% Extra Physical Attack) HP and becoming untargetable during the return. If Hanekage is killed, Hanzo will be slowed by 50% and revealed for 6s, and the skill's cooldown will be doubled.
+**Use Again or Upon Death:** Hanekage returns to Hanzo's body, recovering 360 (+1 Extra Physical Attack) HP and becoming untargetable during the return. If Hanekage is killed, Hanzo will be slowed by 50% and revealed for 6s, and the skill's cooldown will be doubled.
 
 ## Hanzo patch history
 
@@ -398,10 +398,10 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.6%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/valir.webp)Valir+1.4%](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.5%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/valir.webp)Valir+1.5%](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## Hanzo skins
 
@@ -467,7 +467,7 @@ Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is availab
 
 What is Hanzo’s win rate right now?
 
-49.45% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 5 December 2026.
+49.49% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -479,7 +479,7 @@ Tier D, #94 of 133 heroes and #20 among assassins. In professional games over th
 
 What is the best build for Hanzo?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sky Piercer and Malefic Roar, the Support emblem with Inspire, Wilderness Blessing and Killing Spree and Retribution. Ranked players who build Thunder Belt, Golden Staff and Brute Force Breastplate first win 53.88% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sky Piercer and Malefic Roar, the Support emblem with Inspire, Wilderness Blessing and Killing Spree and Retribution. Ranked players who build Sky Piercer, Golden Staff and Corrosion Scythe first win 54.37% of matches.
 
 When was Hanzo last changed?
 

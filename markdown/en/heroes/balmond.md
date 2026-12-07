@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.22% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.26% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.2%
+45.3%
 
 Pick rate
 
@@ -248,7 +248,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Balmond charges in the target direction, dealing 150 (+60% Total Physical Attack) Physical Damage to enemies along the way.
+Balmond charges in the target direction, dealing 150 (+0.6 Total Physical Attack) Physical Damage to enemies along the way.
 
 He stops upon hitting an enemy hero, knocking them back and slowing them by 40% for 3s.
 
@@ -258,7 +258,7 @@ Skill 2
 
 Cooldown **6 s**
 
-Balmond gains 15% Movement Speed and spins with his axe for 3s, dealing 30 (+1.3% Max HP) (+25% Total Physical Attack) Physical Damage per hit to nearby enemies up to 14 times.
+Balmond gains 15% Movement Speed and spins with his axe for 3s, dealing 30 (+0.013 Max HP) (+0.25 Total Physical Attack) Physical Damage per hit to nearby enemies up to 14 times.
 
 Each hit reduces the target's Physical Defense by 5% (up to 40%).
 
@@ -268,7 +268,7 @@ Ultimate
 
 Cooldown **34 s**
 
-Balmond unleashes a powerful strike in a target direction, dealing 150 (+70% Total Physical Attack) (+ 30% of the target's lost HP) as True Damage. This skill can only be interrupted by Suppression.
+Balmond unleashes a powerful strike in a target direction, dealing 150 (+0.7 Total Physical Attack) (+ 30% of the target's lost HP) as True Damage. This skill can only be interrupted by Suppression.
 
 Damage dealt to non-hero units is capped at 1000 True Damage.
 
@@ -313,7 +313,7 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who Balmond counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Balmond
 
@@ -392,7 +392,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.22% at Mythical Glory over the last 7 days and 46.46% across all ranks over 30 days, as of 5 December 2026.
+45.26% at Mythical Glory over the last 7 days and 46.45% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Balmond play?
 
@@ -400,11 +400,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #130 of 133 heroes and #43 among fighters. In professional games over the last month Balmond is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 45.2%.
+Tier D, #130 of 133 heroes and #43 among fighters. In professional games over the last month Balmond is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 45.3%.
 
 What is the best build for Balmond?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 52.32% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 52.30% of matches.
 
 When was Balmond last changed?
 

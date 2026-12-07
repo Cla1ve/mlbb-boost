@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,57% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,62% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -60,10 +60,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -300,9 +300,9 @@ B
 
 Перезарядка **6 с**
 
-Фовиус ударяет по земле монолитом, нанося 200 (+120% общей физической атаки) единиц физического урона врагам в области и замедляя их на 70% на 0.5 сек. Если этот навык попадает по врагу, следующее применение "Демонического натиска" оставит позади "Глаз Астароса".
+Фовиус ударяет по земле монолитом, нанося 200 (+1.2 общей физической атаки) единиц физического урона врагам в области и замедляя их на 70% на 0.5 сек. Если этот навык попадает по врагу, следующее применение "Демонического натиска" оставит позади "Глаз Астароса".
 
-**Глаз Астароса:** взрывается после небольшой задержки, нанося врагам 100 (+60% общей физической атаки) единиц магического урона.
+**Глаз Астароса:** взрывается после небольшой задержки, нанося врагам 100 (+0.6 общей физической атаки) единиц магического урона.
 
 2-й навык
 
@@ -310,7 +310,7 @@ B
 
 Перезарядка **10 с**
 
-Фовиус обрушивает монолит и высвобождает свою демоническую силу в указанном направлении, подбрасывая врагов, утягивая их за собой и нанося 250 (+100% дополнительной физической атаки) единиц магического урона.
+Фовиус обрушивает монолит и высвобождает свою демоническую силу в указанном направлении, подбрасывая врагов, утягивая их за собой и нанося 250 (+1 дополнительной физической атаки) единиц магического урона.
 
 Ультимейт
 
@@ -318,7 +318,7 @@ B
 
 **Пассивный:** при попадании по вражескому герою "Демоническая сила", "Глаз Астароса" и "Темная волна" накладывают метку грешника.
 
-**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+100% общей физической атаки) (+ 5% от Макс. ОЗ цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его Потерянные ОЗ).
+**Активный:** Фовиус прыгает и обрушивает свой монолит на вражеского героя с меткой грешника, нанося 250 (+1 общей физической атаки) (+ 5% от Макс. ОЗ цели) единиц физического урона врагам в зоне поражения и восстанавливая 50 (+6% от его Потерянные ОЗ).
 
 "Адскую погоню" можно использовать, только если рядом есть враги с меткой грешника. Восстановление ОЗ уменьшается на 80% при попадании по нескольким врагам.
 
@@ -353,16 +353,16 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### С кем Фовиус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,1%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/lukas.webp)Лукас+1,6%](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/saber.webp)Сабер+1,5%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/badang.webp)Баданг+1,5%](https://boostmlbb.ru/heroes/badang.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,4%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/sun.webp)Сан+1,4%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Фовиуса
 
@@ -442,7 +442,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,57% в Мифической славе за последние 7 дней и 48,33% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+48,62% в Мифической славе за последние 7 дней и 48,36% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -454,7 +454,7 @@ B
 
 Какая сборка на Фовиуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,23% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,13% матчей.
 
 Когда последний раз меняли Фовиуса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,93% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,5%
+0,6%
 
 Мифическая слава, 7 дней
 
@@ -63,7 +63,7 @@ D
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -253,7 +253,7 @@ D
 
 Инь получает 60% дополнительной скорости передвижения (спадает в течение 3 сек.).
 
-В это время его следующая базовая атака будет усилена и нанесет 25 (+100% общей физической атаки) единиц физического урона. Если усиленная базовая атака попадет по врагу, Инь совершит заряженный удар вперед, нанося 360 (+200% дополнительной физической атаки) единиц физического урона врагам на пути.
+В это время его следующая базовая атака будет усилена и нанесет 25 (+1.0 общей физической атаки) единиц физического урона. Если усиленная базовая атака попадет по врагу, Инь совершит заряженный удар вперед, нанося 360 (+2.0 дополнительной физической атаки) единиц физического урона врагам на пути.
 
 Успешное применение заряженного удара сократит перезарядку навыка на 35%.
 
@@ -263,9 +263,9 @@ D
 
 Перезарядка **12 с**
 
-Инь устремляется вперед, оставляя золотое кольцо позади, в то же время нанося 75 (+35% дополнительной физической атаки) единиц физического урона врагам на своем пути. Он получит дополнительно 30% к снижению урона на 4 сек. при попадании по вражескому герою.
+Инь устремляется вперед, оставляя золотое кольцо позади, в то же время нанося 75 (+0.35 дополнительной физической атаки) единиц физического урона врагам на своем пути. Он получит дополнительно 30% к снижению урона на 4 сек. при попадании по вражескому герою.
 
-Через 1 сек. золотое кольцо догонит Иня, нанесет 150 (+70% дополнительной физической атаки) единиц физического урона врагам, через которых пройдет, и оглушит их на 1 сек.
+Через 1 сек. золотое кольцо догонит Иня, нанесет 150 (+0.7 дополнительной физической атаки) единиц физического урона врагам, через которых пройдет, и оглушит их на 1 сек.
 
 Ультимейт
 
@@ -307,16 +307,16 @@ D
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Инь выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,4%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,3%](https://boostmlbb.ru/heroes/change.html)
 
 ## Скины Иня
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Иня сейчас?
 
-49,93% в Мифической славе за последние 7 дней и 49,75% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+49,87% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -424,7 +424,7 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 113-е место из 133 героев и 39-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,5%) и выигрывает 49,9%.
+Тир D, 113-е место из 133 героев и 39-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,6%) и выигрывает 49,9%.
 
 Какая сборка на Иня лучшая?
 

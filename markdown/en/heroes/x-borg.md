@@ -249,7 +249,7 @@ Skill 1
 
 Cooldown **4 s**
 
-X.Borg sprays fire, dealing 25 (+60% Total Physical Attack) (+40% Total Magic Power) Physical Damage 7 times over 2s to enemies in front of him (75% damage to minions).
+X.Borg sprays fire, dealing 25 (+0.6 Total Physical Attack) (+0.4 Total Magic Power) Physical Damage 7 times over 2s to enemies in front of him (75% damage to minions).
 
 **Armorless State:** The attack area becomes narrower but longer, while the damage is reduced to 60%.
 
@@ -259,7 +259,7 @@ Skill 2
 
 Cooldown **9 s**
 
-X.Borg fires 5 Fire Stakes forward and recalls them after 1.7s. Each stake deals 50 (+20% Total Physical Attack) Physical Damage and pulls enemies and Firaga Supplies along its path back to him.
+X.Borg fires 5 Fire Stakes forward and recalls them after 1.7s. Each stake deals 50 (+0.2 Total Physical Attack) Physical Damage and pulls enemies and Firaga Supplies along its path back to him.
 
 **Armorless State:** X.Borg adjusts the Fire Stake launcher, making the stakes travel farther and closer together.
 
@@ -269,7 +269,7 @@ Ultimate
 
 Cooldown **30 s**
 
-X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 90 (+60% Extra Physical Attack) (+45% Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
+X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 90 (+0.6 Extra Physical Attack) (+0.45 Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
 
 After 3s, his mecha suit detonates, dealing 300 (+ 15% target's Max HP) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
 
@@ -305,10 +305,10 @@ New: Damage Dealt +4%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/aldous.webp)Aldous+3.0%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.8%](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/cici.webp)Cici+1.9%](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## X.Borg skins
 
@@ -380,7 +380,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-48.84% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 5 December 2026.
+48.84% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -388,11 +388,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #81 of 133 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 1.0%) and wins 48.8%.
+Tier D, #81 of 133 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 1.0%) and wins 48.8%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.91% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.67% of matches.
 
 When was X.Borg last changed?
 

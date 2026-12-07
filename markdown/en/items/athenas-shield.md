@@ -44,11 +44,11 @@ Parts cost 1,320, assembly adds 830 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla58.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
--   [![](/images/heroes/minotaur.webp)Minotaur60.6%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal48.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Johnson52.4%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/franco.webp)Franco46.3%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla58.2%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/minotaur.webp)Minotaur60.5%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal48.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson52.5%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/franco.webp)Franco48.7%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 

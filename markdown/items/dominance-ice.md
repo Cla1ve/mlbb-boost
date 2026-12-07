@@ -53,36 +53,37 @@ Dominance Ice
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель57,7%](https://boostmlbb.ru/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Калеа51,6%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/carmilla.webp)Кармилла57,1%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Атлас55,9%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда55,3%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/belerick.webp)Белерик60,9%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
--   [![](/images/heroes/minotaur.webp)Минотавр60,6%](https://boostmlbb.ru/heroes/minotaur.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель57,6%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа51,8%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/carmilla.webp)Кармилла57,0%](https://boostmlbb.ru/heroes/carmilla.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас55,8%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда55,2%](https://boostmlbb.ru/heroes/esmeralda.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик60,7%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Уранус57,9%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/minotaur.webp)Минотавр60,5%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,6%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача57,6%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
--   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача57,3%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус56,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/kaja.webp)Кайя55,7%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/badang.webp)Баданг57,2%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,8%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги60,2%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/hilda.webp)Хильда58,1%](https://boostmlbb.ru/heroes/hilda.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг54,9%](https://boostmlbb.ru/heroes/x-borg.html#build)
--   [![](/images/heroes/grock.webp)Грок53,2%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил48,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос55,0%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг54,7%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,3%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон56,8%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/khaleed.webp)Халид56,3%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид56,1%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос61,8%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда51,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/terizla.webp)Тэризла59,4%](https://boostmlbb.ru/heroes/terizla.html#build)
--   [![](/images/heroes/aldous.webp)Алдос62,5%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/akai.webp)Акай55,3%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/edith.webp)Эдит60,2%](https://boostmlbb.ru/heroes/edith.html#build)
--   [![](/images/heroes/jawhead.webp)Кусака51,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/akai.webp)Акай55,5%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/edith.webp)Эдит60,1%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/jawhead.webp)Кусака50,9%](https://boostmlbb.ru/heroes/jawhead.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита60,4%](https://boostmlbb.ru/heroes/lolita.html#build)
--   [![](/images/heroes/franco.webp)Франко46,3%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/franco.webp)Франко48,7%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## Изменения в патчах
 
@@ -136,4 +137,4 @@ Dominance Ice
 
 Каким героям собирать предмет «Господство льда»?
 
-Предмет есть в популярных сборках 30 героев в рейтинге, среди них Марсель, Калеа, Кармилла, Атлас, Эсмеральда и Белерик.
+Предмет есть в популярных сборках 31 героя в рейтинге, среди них Марсель, Калеа, Кармилла, Атлас, Эсмеральда и Белерик.

@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 5 December
+29 heroes · Updated 6 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.6% of Mythical Glory games over 7 days and is banned in 83.8% of them. The list has 29 heroes, 6 of them in tier S or A.
+Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.7% of Mythical Glory games over 7 days and is banned in 83.7% of them. The list has 29 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-83.8%
+83.7%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Win rate
 
-50.7%
+50.6%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-45.5%
+45.8%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-9.2%
+9.0%
 
 [
 
@@ -203,11 +203,11 @@ Pro
 
 S
 
-49.6%
+49.7%
 
 0.8%
 
-83.8%
+83.7%
 
 71.2%
 
@@ -217,11 +217,11 @@ S
 
 S
 
-50.7%
+50.6%
 
 2.1%
 
-45.5%
+45.8%
 
 76.3%
 
@@ -235,7 +235,7 @@ S
 
 1.3%
 
-9.2%
+9.0%
 
 67.6%
 
@@ -249,7 +249,7 @@ A
 
 1.3%
 
-3.0%
+2.9%
 
 36.2%
 
@@ -259,7 +259,7 @@ A
 
 A
 
-43.0%
+42.9%
 
 0.8%
 
@@ -273,11 +273,11 @@ A
 
 A
 
-49.0%
+48.9%
 
-2.2%
+2.3%
 
-3.1%
+3.4%
 
 28.4%
 
@@ -303,7 +303,7 @@ B
 
 48.6%
 
-0.7%
+0.6%
 
 0.9%
 
@@ -315,11 +315,11 @@ B
 
 C
 
-53.5%
+53.4%
 
 0.9%
 
-16.3%
+16.6%
 
 3.4%
 
@@ -333,7 +333,7 @@ C
 
 2.1%
 
-6.5%
+6.6%
 
 2.1%
 
@@ -343,11 +343,11 @@ C
 
 C
 
-48.0%
+47.9%
 
 0.7%
 
-1.1%
+1.2%
 
 7.1%
 
@@ -371,7 +371,7 @@ C
 
 C
 
-48.2%
+48.1%
 
 0.8%
 
@@ -385,11 +385,11 @@ C
 
 D
 
-49.0%
+49.2%
 
 0.9%
 
-6.8%
+7.0%
 
 0.1%
 
@@ -413,7 +413,7 @@ D
 
 D
 
-51.2%
+51.1%
 
 0.9%
 
@@ -441,11 +441,11 @@ D
 
 D
 
-48.9%
+49.0%
 
 0.7%
 
-1.3%
+1.4%
 
 —
 
@@ -487,7 +487,7 @@ D
 
 0.5%
 
-2.6%
+2.7%
 
 —
 
@@ -497,7 +497,7 @@ D
 
 D
 
-49.2%
+49.1%
 
 0.6%
 
@@ -515,7 +515,7 @@ D
 
 0.2%
 
-0.2%
+0.3%
 
 0.8%
 
@@ -525,11 +525,11 @@ D
 
 D
 
-44.6%
+44.8%
 
 0.2%
 
-0.2%
+0.3%
 
 3.9%
 
@@ -543,7 +543,7 @@ D
 
 0.3%
 
-0.5%
+0.6%
 
 —
 
@@ -581,7 +581,7 @@ D
 
 D
 
-42.2%
+42.1%
 
 0.5%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45.0%
+45.1%
 
 0.3%
 
@@ -607,12 +607,12 @@ D
 
 -   [![](/images/mlbb/items/3009.webp)Hunter Strike9 of 29](https://boostmlbb.ru/en/items/hunter-strike.html)
 -   [![](/images/mlbb/items/3001.webp)Malefic Roar8 of 29](https://boostmlbb.ru/en/items/malefic-roar.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 29](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/2013.webp)War Axe6 of 29](https://boostmlbb.ru/en/items/war-axe.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer6 of 29](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas6 of 29](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
 -   [![](/images/mlbb/items/3102.webp)Holy Crystal5 of 29](https://boostmlbb.ru/en/items/holy-crystal.html)
 
-The three core items of every hero’s most common build. Spell: Retribution on 16 and Petrify on 5. Assassin on 17, Mage on 7.
+The three core items of every hero’s most common build. Spell: Retribution on 16 and Petrify on 5. Assassin on 16, Mage on 7.
 
 ## Who to pick solo
 
@@ -640,7 +640,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 49.6% win rate, banned in 83.8% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 5 December 2026.
+Hirara: tier S, 49.7% win rate, banned in 83.7% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 6 December 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -648,12 +648,12 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (83.8%), Nolan (45.5%) and Saber (16.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (83.7%), Nolan (45.8%) and Saber (16.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 5 December 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 6 December 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 
-The most common builds most often include Hunter Strike (9 of 29), Malefic Roar (8 of 29) and War Axe (6 of 29). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Hunter Strike (9 of 29), Malefic Roar (8 of 29) and Sky Piercer (7 of 29). Every hero’s full build is on its page, in the Build tab.

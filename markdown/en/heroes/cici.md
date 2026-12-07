@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.16% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.17% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -340,7 +340,7 @@ Skill 1
 
 Cooldown **6.5 s**
 
-Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+1.2% Extra Physical Attack)% of the target's Max HP per hit. Cici can move and use other skills during this attack.
+Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+0.012 Extra Physical Attack)% of the target's Max HP per hit. Cici can move and use other skills during this attack.
 
 If there is no enemy within range, Yoyo will attack Turrets or the Base instead.
 
@@ -352,7 +352,7 @@ Skill 2
 
 Cooldown **9.5 s**
 
-Cici leaps to a target location. If she lands on any unit (not including Turrets and Base), she can leap again in the Joystick's direction. If she lands on an enemy with the first leap, she deals 200 (+40% Total Physical Attack) Physical Damage to them.
+Cici leaps to a target location. If she lands on any unit (not including Turrets and Base), she can leap again in the Joystick's direction. If she lands on an enemy with the first leap, she deals 200 (+0.4 Total Physical Attack) Physical Damage to them.
 
 Ultimate
 
@@ -360,7 +360,7 @@ Ultimate
 
 Cooldown **40 s**
 
-Cici throws Yoyo at the target enemy hero and links them with another nearby enemy hero, dealing 100 (+10% Total Physical Attack) Physical Damage, slowing them by 30%, and pulling them together for 4s.
+Cici throws Yoyo at the target enemy hero and links them with another nearby enemy hero, dealing 100 (+0.1 Total Physical Attack) Physical Damage, slowing them by 30%, and pulling them together for 4s.
 
 During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the same time. If only one target is within the range of Yo-Yo Blitz, Cici will attack the target twice, but the damage of the second attack will be reduced to 25%.
 
@@ -422,16 +422,16 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 ### Who Cici counters
 
-[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Best teammates for Cici
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Cici skins
 
@@ -557,7 +557,7 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even t
 
 What is Cici’s win rate right now?
 
-48.16% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 5 December 2026.
+48.17% at Mythical Glory over the last 7 days and 49.07% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Cici play?
 
@@ -565,11 +565,11 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #28 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.7%) and wins 48.2%.
 
 What is the best build for Cici?
 
-A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 58.02% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.89% of matches.
 
 When was Cici last changed?
 

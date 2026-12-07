@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.60% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.63% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-28.1%
+27.8%
 
 Mythical Glory, 7 days
 
--   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -282,7 +282,7 @@ Cooldown **5.5 s**
 
 Kaja summons a ring of Primal Lightning that expands and returns to him.
 
-Enemies hit take 160 (+70% Total Magic Power) Magic Damage and recover 78 (+45% Total Magic Power) HP to Kaja. Healing from subsequent hits is reduced to 33%.
+Enemies hit take 160 (+0.7 Total Magic Power) Magic Damage and recover 78 (+0.45 Total Magic Power) HP to Kaja. Healing from subsequent hits is reduced to 33%.
 
 Skill 2
 
@@ -290,9 +290,9 @@ Skill 2
 
 Cooldown **14 s**
 
-Kaja dashes to the target area, gaining Control Immunity during the dash. On arrival, he deals 250 (+120% Total Magic Power) Magic Damage, knocking back and stunning nearby enemies for 0.5s, then enters the Soaring state.
+Kaja dashes to the target area, gaining Control Immunity during the dash. On arrival, he deals 250 (+1.2 Total Magic Power) Magic Damage, knocking back and stunning nearby enemies for 0.5s, then enters the Soaring state.
 
-The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+25% Total Magic Power) (+ 2% target's Max HP) Magic Damage to surrounding enemies. Each Basic Attack hit extends the Soaring state by 0.2s.
+The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+0.25 Total Magic Power) (+ 2% target's Max HP) Magic Damage to surrounding enemies. Each Basic Attack hit extends the Soaring state by 0.2s.
 
 Upon entering the Soaring state, the cooldown of Soaring Wings is reduced to 4s (unaffected by Cooldown Reduction). Hitting an enemy with Soaring Wings extends the Soaring state by 2.6s.
 
@@ -302,7 +302,7 @@ Ultimate
 
 Cooldown **70 s**
 
-Kaja hurls a Primal Lightning Lasso at the target area. After a 0.5s delay, all enemy heroes remaining in the area take 360 (+80% Total Magic Power) Magic Damage and are trapped for 2.5s.
+Kaja hurls a Primal Lightning Lasso at the target area. After a 0.5s delay, all enemy heroes remaining in the area take 360 (+0.8 Total Magic Power) Magic Damage and are trapped for 2.5s.
 
 While active, Kaja can drag the lasso, shrinking its radius and pulling enemies at the boundary along with him (does not interrupt their skills).
 
@@ -376,10 +376,10 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.8%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/chip.webp)Chip+3.1%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/aurora.webp)Aurora+2.7%](https://boostmlbb.ru/en/heroes/aurora.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.5%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/saber.webp)Saber+2.6%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/aurora.webp)Aurora+2.5%](https://boostmlbb.ru/en/heroes/aurora.html)
 
 ## Kaja skins
 
@@ -457,7 +457,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.60% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 5 December 2026.
+49.63% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Kaja play?
 
@@ -465,11 +465,11 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #48 of 133 heroes and #8 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 36.5% of matches (banned in 28.1%) and wins 49.6%.
+Tier C, #49 of 133 heroes and #8 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 36.1% of matches (banned in 27.8%) and wins 49.6%.
 
 What is the best build for Kaja?
 
-A full build: Rapid Boots, Fleeting Time, Dominance Ice, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.72% of matches.
+A full build: Rapid Boots, Fleeting Time, Dominance Ice, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.73% of matches.
 
 When was Kaja last changed?
 

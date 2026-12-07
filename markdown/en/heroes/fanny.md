@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.97% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.94% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-43.0%
+42.9%
 
 Pick rate
 
@@ -76,10 +76,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+2.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.5%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
 
@@ -347,7 +347,7 @@ Skill 1
 
 Cooldown **3.5 Energy Cost: 12 s**
 
-Fanny whirls her blades, dealing 275 (+85% Total Physical Attack) Physical Damage to nearby enemies.
+Fanny whirls her blades, dealing 275 (+0.85 Total Physical Attack) Physical Damage to nearby enemies.
 
 Skill 2
 
@@ -365,7 +365,7 @@ Ultimate
 
 Cooldown **35 Energy Cost: 12 s**
 
-Fanny leaps at the target enemy hero or Creep with her blades, dealing 400 (+200% Extra Physical Attack) Physical Damage. Each stack of Prey Mark on the target increases this damage by 30%.
+Fanny leaps at the target enemy hero or Creep with her blades, dealing 400 (+2 Extra Physical Attack) Physical Damage. Each stack of Prey Mark on the target increases this damage by 30%.
 
 ## Fanny patch history
 
@@ -381,16 +381,16 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who Fanny counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Best teammates for Fanny
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+2.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/bruno.webp)Bruno+1.8%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.5%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Fanny skins
 
@@ -434,7 +434,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.97% at Mythical Glory over the last 7 days and 42.87% across all ranks over 30 days, as of 5 December 2026.
+42.94% at Mythical Glory over the last 7 days and 42.87% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Fanny play?
 
@@ -442,8 +442,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 1.7%) and wins 43.0%.
+Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 1.7%) and wins 42.9%.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 48.19% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 48.47% of matches.

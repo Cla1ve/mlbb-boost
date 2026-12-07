@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,23% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,24% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Чипа
 
@@ -302,7 +302,7 @@ D
 
 Перезарядка **5.5 Mana Cost: 40 с**
 
-Чип таранит землю своим летающим транспортом, нанося магический урон, равный 100 плюс 4% от Макс. ОЗ цели, и накладывает "Метку Чипа" на пораженных врагов. Чип получает 300 (+60% общей магической силы) ед. щита при попадании по вражескому герою, который увеличивается на 40% за каждого дополнительного пораженного вражеского героя. Следующая базовая атака Чипа становится дальней и поражает всех ближайших врагов с "Меткой Чипа", взрывая метку для нанесения 150 (+30% общей магической силы) единиц магического урона и оглушая каждую цель на 0.6 сек.
+Чип таранит землю своим летающим транспортом, нанося магический урон, равный 100 плюс 4% от Макс. ОЗ цели, и накладывает "Метку Чипа" на пораженных врагов. Чип получает 300 (+0.6 общей магической силы) ед. щита при попадании по вражескому герою, который увеличивается на 40% за каждого дополнительного пораженного вражеского героя. Следующая базовая атака Чипа становится дальней и поражает всех ближайших врагов с "Меткой Чипа", взрывая метку для нанесения 150 (+0.3 общей магической силы) единиц магического урона и оглушая каждую цель на 0.6 сек.
 
 2-й навык
 
@@ -312,7 +312,7 @@ D
 
 Чип мчится вперед в течение 2 сек., получая до 65% дополнительной скорости передвижения, после чего он сохраняет максимальную скорость в течение 2 сек.
 
-Следующая базовая атака Чипа позволит броситься к врагу, нанося 200 (+30% общей магической силы) единиц магического урона и слегка отбрасывая его.
+Следующая базовая атака Чипа позволит броситься к врагу, нанося 200 (+0.3 общей магической силы) единиц магического урона и слегка отбрасывая его.
 
 3-й навык
 
@@ -320,7 +320,7 @@ D
 
 Перезарядка **70 Mana Cost: 110 с**
 
-Чип ставит главный портал на вражеского героя, нанося 200 (+60% общей магической силы) единиц магического урона и ненадолго замедляя его на 25%. Главный портал наносит в 2 раза больше урона и обездвиживает его на 1 сек. после задержки. Тем временем Чип создает соединительные порталы возле союзных героев на расстоянии 10 ед. и за союзной базой. Главный портал и соединительные порталы существуют до 15 сек.
+Чип ставит главный портал на вражеского героя, нанося 200 (+0.6 общей магической силы) единиц магического урона и ненадолго замедляя его на 25%. Главный портал наносит в 2 раза больше урона и обездвиживает его на 1 сек. после задержки. Тем временем Чип создает соединительные порталы возле союзных героев на расстоянии 10 ед. и за союзной базой. Главный портал и соединительные порталы существуют до 15 сек.
 
 **Соединительный портал:** герои (из обеих команд) могут телепортироваться через соединительные порталы к главному порталу, а союзные герои получают мощное увеличение скорости передвижения на 1.5 сек. и 500 ед. щита.
 
@@ -349,20 +349,20 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Чип выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+9,7%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+5,8%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Одетта+4,7%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/arlott.webp)Арлотт+4,5%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/floryn.webp)Флорин+8,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+5,4%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Одетта+5,2%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,5%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Чипа
 
@@ -422,7 +422,7 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Селена, Матильда и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Матильда, Селена и Флорин.
 
 Как играть за Чипа?
 
@@ -430,7 +430,7 @@ D
 
 Какой процент побед у Чипа сейчас?
 
-48,23% в Мифической славе за последние 7 дней и 47,75% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+48,24% в Мифической славе за последние 7 дней и 47,77% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -442,7 +442,7 @@ D
 
 Какая сборка на Чипа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,36% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,72% матчей.
 
 Когда последний раз меняли Чипа?
 

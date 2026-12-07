@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.93% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -372,7 +372,7 @@ Passive
 
 When Alpha uses a skill, Beta will be summoned to attack. Enemies that are hit by Beta 2 time(s) will be Locked On.
 
-**Locked On:** After Alpha deals damage to the target, Beta will fire a laser at them, dealing 60 (+50% Total Physical Attack) (+8 × hero level) True Damage and briefly applying a powerful slow effect.
+**Locked On:** After Alpha deals damage to the target, Beta will fire a laser at them, dealing 60 (+0.5 Total Physical Attack) (+8 × hero level) True Damage and briefly applying a powerful slow effect.
 
 This skill only deals 75% damage to Creeps.
 
@@ -382,9 +382,9 @@ Skill 1
 
 Cooldown **4 Mana Cost: 50 s**
 
-Alpha unleashes an energy wave in the target direction, dealing 100 (+90% Extra Physical Attack) Physical Damage to enemies in its path and slowing them by 40% for 1s.
+Alpha unleashes an energy wave in the target direction, dealing 100 (+0.9 Extra Physical Attack) Physical Damage to enemies in its path and slowing them by 40% for 1s.
 
-Beta then strafes enemies along the same path, dealing 60 (+30% Extra Physical Attack) True Damage.
+Beta then strafes enemies along the same path, dealing 60 (+0.3 Extra Physical Attack) True Damage.
 
 Skill 2
 
@@ -392,17 +392,17 @@ Skill 2
 
 Cooldown **6 Mana Cost: 45 s**
 
-After a short delay, Alpha swings his blade in the target direction, dealing 180 (+100% Total Physical Attack) Physical Damage to enemies in a fan-shaped area and recovering 80 (+40% Extra Physical Attack) HP for the first enemy hit (healing decays by 40% for each additional enemy hit).
+After a short delay, Alpha swings his blade in the target direction, dealing 180 (+1 Total Physical Attack) Physical Damage to enemies in a fan-shaped area and recovering 80 (+0.4 Extra Physical Attack) HP for the first enemy hit (healing decays by 40% for each additional enemy hit).
 
-Beta then strafes enemies in the same area, dealing 60 (+30% Total Physical Attack) True Damage.
+Beta then strafes enemies in the same area, dealing 60 (+0.3 Total Physical Attack) True Damage.
 
 Ultimate
 
 ### Spear of Alpha
 
-Beta dives to the target location, dealing 100 (+20% Extra Physical Attack) Physical Damage to enemies hit and stunning them for 1s. Alpha then leaps towards the same location, knocking enemies in his path airborne and carrying them to the landing location. Alpha then slams down, dealing 250 (+100% Extra Physical Attack) Physical Damage and slowing the enemies by 40% for 1.5s.
+Beta dives to the target location, dealing 100 (+0.2 Extra Physical Attack) Physical Damage to enemies hit and stunning them for 1s. Alpha then leaps towards the same location, knocking enemies in his path airborne and carrying them to the landing location. Alpha then slams down, dealing 250 (+1 Extra Physical Attack) Physical Damage and slowing the enemies by 40% for 1.5s.
 
-Beta then attacks the same area 5 times, dealing 15 (+30% Extra Physical Attack) True Damage each time.
+Beta then attacks the same area 5 times, dealing 15 (+0.3 Extra Physical Attack) True Damage each time.
 
 ## Alpha patch history
 
@@ -441,10 +441,10 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/khaleed.webp)Khaleed+1.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alpha skins
 
@@ -522,7 +522,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-47.93% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 5 December 2026.
+47.95% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Alpha play?
 
@@ -530,11 +530,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #78 of 133 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.2%) and wins 47.9%.
+Tier D, #78 of 133 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Alpha?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 55.01% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 55.10% of matches.
 
 When was Alpha last changed?
 

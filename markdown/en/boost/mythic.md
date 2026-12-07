@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,355**reviews on Telegram
+**1,359**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,6 +140,32 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+T
+
+Booster
+
+tomioka
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 52⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 65⭐
+
+Супер, быстро и чётко прошёл буст. Рекомендую
+
+Time5ч 56м после оплаты
+
+7 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2357)
+
 V
 
 Booster
@@ -152,45 +178,19 @@ Verified booster
 
 Client rating
 
-Standard
+In a party
 
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 78⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-До последнего не хотел тк казалось что акк могут прибрать к рукам, но потом решил довериться клайву и заказал ап, в итоге не пожалел совсем, всё быстро и очень качественно, у меня на такое ушло бы несколько дней, а тут меньше суток
+как всегда на высшем уровне
 
-Time15ч 51м после оплаты
+Time23ч 50м после оплаты
 
-5 December 2026
+6 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2353)
-
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 22⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 27⭐
-
-Сделал все быстро, красава
-
-Time2ч 40м после оплаты
-
-4 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2351)
+[Open review](https://t.me/Cla1ve_boost/2355)
 
 I
 

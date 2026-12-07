@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.47% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.42% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.5%
+48.4%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
@@ -300,7 +300,7 @@ Passive
 
 ### Grand Lord Lava
 
-Thamuz's Basic Attacks have a chance of 10%–60% (scaling with Lava's Rage) to conjure Lava Energy beneath the target that erupts after a brief delay, dealing 55 (+60% Total Physical Attack)(+8 × hero level) True Damage. Basic Attacks that don't trigger Lava Energy increase Thamuz's Lava's Rage.
+Thamuz's Basic Attacks have a chance of 10%–60% (scaling with Lava's Rage) to conjure Lava Energy beneath the target that erupts after a brief delay, dealing 55 (+0.6 Total Physical Attack)(+8 × hero level) True Damage. Basic Attacks that don't trigger Lava Energy increase Thamuz's Lava's Rage.
 
 While Thamuz is without his Scythes, he gains 25% Movement Speed. After retrieving his Scythes, his next Basic Attack slows the target by 30% and is guaranteed to trigger Lava Energy.
 
@@ -308,7 +308,7 @@ Skill 1
 
 ### Molten Scythes
 
-Thamuz tosses Scythes in the target direction. After traveling a set distance or hitting the first enemy hero, they deal 120 (+60% Total Physical Attack) Physical Damage. The Scythes will then slow nearby enemies by 30% and deal 45 (+20% Extra Physical Attack) Physical Damage every 0.5s.
+Thamuz tosses Scythes in the target direction. After traveling a set distance or hitting the first enemy hero, they deal 120 (+0.6 Total Physical Attack) Physical Damage. The Scythes will then slow nearby enemies by 30% and deal 45 (+0.2 Extra Physical Attack) Physical Damage every 0.5s.
 
 After leaving Thamuz for a short time or reaching a set distance, the Scythes return to him, dragging enemies along their path toward Thamuz. Thamuz can move toward the Scythes or cast the skill again to retrieve them.
 
@@ -318,7 +318,7 @@ Skill 2
 
 Cooldown **8 s**
 
-Thamuz jumps to a designated area to deal 230 (+60% Extra Physical Attack) Physical Damage and slow the enemy units by 25% for 2s upon landing.
+Thamuz jumps to a designated area to deal 230 (+0.6 Extra Physical Attack) Physical Damage and slow the enemy units by 25% for 2s upon landing.
 
 If the Scythes are still travelling, they will return to Thamuz and Molten Scythes will reset its CD instantly.
 
@@ -328,9 +328,9 @@ Ultimate
 
 Cooldown **38 s**
 
-Thamuz spouts the lava within, dealing 300 (+80% Total Physical Attack) Physical Damage to nearby enemies and creating a Cauterant Zone around himself. The Cauterant Zone lasts 9s and deals 30 (+10% Extra Physical Attack) Physical Damage every 0.5s to enemies in the area.
+Thamuz spouts the lava within, dealing 300 (+0.8 Total Physical Attack) Physical Damage to nearby enemies and creating a Cauterant Zone around himself. The Cauterant Zone lasts 9s and deals 30 (+0.1 Extra Physical Attack) Physical Damage every 0.5s to enemies in the area.
 
-Meanwhile, Thamuz gains 800 (+50% Extra Max HP) Max HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
+Meanwhile, Thamuz gains 800 (+0.5 Extra Max HP) Max HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
 
 ## Thamuz patch history
 
@@ -359,10 +359,10 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+1.7%](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.8%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Thamuz skins
 
@@ -414,7 +414,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 5 December 2026.
+48.42% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -422,11 +422,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #83 of 133 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.9% of matches (banned in 0.5%) and wins 48.5%.
+Tier D, #83 of 133 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.9% of matches (banned in 0.5%) and wins 48.4%.
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.38% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.29% of matches.
 
 When was Thamuz last changed?
 

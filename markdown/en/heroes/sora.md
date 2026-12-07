@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.50% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.52% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.3%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
+2.  **49.2%**![](/images/ranks/Legend.webp)Legend
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -293,7 +293,7 @@ Skill 1
 
 Cooldown **5 s**
 
-Sora strikes twice, dealing 140 (+50% Total Physical Attack) Physical Damage, then lunges forward, dealing 240 (+5% Max HP) Physical Damage. He can dash after striking.
+Sora strikes twice, dealing 140 (+0.5 Total Physical Attack) Physical Damage, then lunges forward, dealing 240 (+0.05 Max HP) Physical Damage. He can dash after striking.
 
 Skill 2
 
@@ -301,7 +301,7 @@ Skill 2
 
 Cooldown **8 s**
 
-Sora leaps forward, dealing 140 (+55% Total Physical Attack) Physical Damage. If he hits an enemy hero or reaches max range, he slams the ground, dealing an additional 140 (+8% Max HP) Physical Damage and slowing them by 40% for 0.5s. Successful hits reduce the cooldown by 2s.
+Sora leaps forward, dealing 140 (+0.55 Total Physical Attack) Physical Damage. If he hits an enemy hero or reaches max range, he slams the ground, dealing an additional 140 (+0.08 Max HP) Physical Damage and slowing them by 40% for 0.5s. Successful hits reduce the cooldown by 2s.
 
 Ultimate
 
@@ -309,9 +309,9 @@ Ultimate
 
 Cooldown **32 s**
 
-Swipe left to ascend into Thunder for 10s. Sora gains a brief bonus Movement Speed and becomes untargetable. He then summons lightning to strike nearby enemies 3 time(s), each dealing 140 (+50% Total Physical Attack) Physical Damage.
+Swipe left to ascend into Thunder for 10s. Sora gains a brief bonus Movement Speed and becomes untargetable. He then summons lightning to strike nearby enemies 3 time(s), each dealing 140 (+0.5 Total Physical Attack) Physical Damage.
 
-Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a short delay, he pulls nearby enemies in and deals 250 (+8% Max HP) Physical Damage.
+Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a short delay, he pulls nearby enemies in and deals 250 (+0.08 Max HP) Physical Damage.
 
 ## Sora patch history
 
@@ -377,10 +377,10 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+2.5%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/diggie.webp)Diggie+1.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Sora skins
 
@@ -460,7 +460,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.50% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 5 December 2026.
+49.52% at Mythical Glory over the last 7 days and 49.45% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Sora play?
 
@@ -472,7 +472,7 @@ Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.20% of matches.
+A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.27% of matches.
 
 When was Sora last changed?
 

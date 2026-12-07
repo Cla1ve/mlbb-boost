@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.85% win rate, tier C."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.81% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -17,19 +17,19 @@ C
 
 Win rate
 
-52.9%
+52.8%
 
 Pick rate
 
-2.0%
+2.1%
 
 Ban rate
 
-1.9%
+2.0%
 
 Mythical Glory, 7 days
 
--   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#13**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **6.5 Mana Cost: 45 s**
 
-Xavier fires a Mystic Bullet that deals 480 (+100% Total Magic Power) Magic Damage to enemies it passes through.
+Xavier fires a Mystic Bullet that deals 480 (+1 Total Magic Power) Magic Damage to enemies it passes through.
 
 The Bullet's flying distance increases each time it hits an enemy or the Mystic Barrier (up to 5 times).
 
@@ -263,7 +263,7 @@ Cooldown **13 Mana Cost: 80 s**
 
 Xavier summons a Mystic Barrier that lasts 5s. Enemies touching the Barrier are slowed by 50%, while allies gain 50% extra Movement Speed (decays over 1.2s).
 
-When hit by Xavier's other skills, the Barrier expands into a Mystic Field for 3s, dealing 440 (+130% Total Magic Power) Magic Damage to enemies within and immobilizing them for 0.8s.
+When hit by Xavier's other skills, the Barrier expands into a Mystic Field for 3s, dealing 440 (+1.3 Total Magic Power) Magic Damage to enemies within and immobilizing them for 0.8s.
 
 Ultimate
 
@@ -271,7 +271,7 @@ Ultimate
 
 Cooldown **56 Mana Cost: 120 s**
 
-Xavier unleashes a beam of Mystic magic in the target direction, dealing 600 (+180% Total Magic Power) Magic Damage to all enemies along its path.
+Xavier unleashes a beam of Mystic magic in the target direction, dealing 600 (+1.8 Total Magic Power) Magic Damage to all enemies along its path.
 
 Once cast, he also directly enters the Transcendence state and resets the state's duration.
 
@@ -344,7 +344,7 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 ### Who counters Xavier
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Who Xavier counters
 
@@ -354,10 +354,10 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+3.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+3.3%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Xavier skins
 
@@ -421,7 +421,7 @@ Xavier said to himself, "This time, the choice is mine."
 
 Who counters Xavier in MLBB?
 
-Over the last 30 days the toughest opponents are Belerick, Atlas, Gloo, Popol and Kupa and Uranus.
+Over the last 30 days the toughest opponents are Belerick, Atlas, Gloo, Uranus and Popol and Kupa.
 
 How do you play Xavier?
 
@@ -429,7 +429,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.85% at Mythical Glory over the last 7 days and 52.44% across all ranks over 30 days, as of 5 December 2026.
+52.81% at Mythical Glory over the last 7 days and 52.46% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Xavier play?
 
@@ -437,11 +437,11 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #49 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 22.2% of matches (banned in 1.9%) and wins 52.9%.
+Tier C, #48 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 2.0%) and wins 52.8%.
 
 What is the best build for Xavier?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Glowing Wand and Lightning Truncheon first win 59.71% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Glowing Wand and Lightning Truncheon first win 59.95% of matches.
 
 When was Xavier last changed?
 

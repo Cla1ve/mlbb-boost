@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,13% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,15% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -283,7 +283,7 @@ D
 
 Перезарядка **12 Mana Cost: 85 с**
 
-Ванван бросает огненную ласточку в указанном направлении, активируя "Шаг тигра" и нанося 120 (+40% общей физической атаки) единиц физического урона врагам на пути. Затем огненная ласточка превращается в 3 кинжала-ласточки, которые после небольшой задержки один за другим возвращаются к Ванван, нанося 120 (+40% общей физической атаки) единиц физического урона врагам на пути и замедляя их на 30% на 1.5 сек. Враги, пораженные кинжалами-ласточками дважды, будут обездвижены на 0.5 сек.
+Ванван бросает огненную ласточку в указанном направлении, активируя "Шаг тигра" и нанося 120 (+0.4 общей физической атаки) единиц физического урона врагам на пути. Затем огненная ласточка превращается в 3 кинжала-ласточки, которые после небольшой задержки один за другим возвращаются к Ванван, нанося 120 (+0.4 общей физической атаки) единиц физического урона врагам на пути и замедляя их на 30% на 1.5 сек. Враги, пораженные кинжалами-ласточками дважды, будут обездвижены на 0.5 сек.
 
 2-й навык
 
@@ -291,13 +291,13 @@ D
 
 Перезарядка **24 Mana Cost: 125 с**
 
-Ванван снимает с себя все дебаффы и активирует "Шаг тигра". Тем временем она выбрасывает смертоносные иглы по всем направлениям, нанося пораженным врагам 150 (+60% общей физической атаки) единиц физического урона.
+Ванван снимает с себя все дебаффы и активирует "Шаг тигра". Тем временем она выбрасывает смертоносные иглы по всем направлениям, нанося пораженным врагам 150 (+0.6 общей физической атаки) единиц физического урона.
 
 Ультимейт
 
 ### Арбалет Тана 
 
-Ванван прыгает в воздух, становится неуловимой для прицела и быстро стреляет в указанного вражеского героя в течение 2.5 сек., каждой стрелой нанося 60 (+35% общей физической атаки) единиц физического урона. Если цель будет убита во время этой атаки, Ванван переключится на другого вражеского героя в пределах дальности атаки, получит 30% дополнительной скорости атаки и продлит навык на 1 сек. (этот эффект может сработать до 3 раз). Во время обстрела Ванван может активировать "Шаг тигра" при убийстве врага, а также в конце обстрела.
+Ванван прыгает в воздух, становится неуловимой для прицела и быстро стреляет в указанного вражеского героя в течение 2.5 сек., каждой стрелой нанося 60 (+0.35 общей физической атаки) единиц физического урона. Если цель будет убита во время этой атаки, Ванван переключится на другого вражеского героя в пределах дальности атаки, получит 30% дополнительной скорости атаки и продлит навык на 1 сек. (этот эффект может сработать до 3 раз). Во время обстрела Ванван может активировать "Шаг тигра" при убийстве врага, а также в конце обстрела.
 
 "Арбалет Тана" можно использовать только на вражеских героев, у которых поражены все уязвимые места. Ванван получает 100% скорости передвижения во время действия. Этот урон считается уроном от базовой атаки, и скорость стрельбы зависит от скорости атаки Ванван.
 
@@ -341,19 +341,19 @@ Wanwan gains more damage in the mid-to-late game.
 
 ### Кто контрит Ванван
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Кого контрит Ванван
 
-[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Ванван выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,3%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Харит+4,0%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Ванван
@@ -380,7 +380,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Кто контрит Ванван в MLBB?
 
-За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Ханаби.
+За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Гвиневра.
 
 Как играть за Ванван?
 
@@ -388,7 +388,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Какой процент побед у Ванван сейчас?
 
-47,13% в Мифической славе за последние 7 дней и 47,38% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+47,15% в Мифической славе за последние 7 дней и 47,37% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -400,7 +400,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Какая сборка на Ванван лучшая?
 
-Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 50,13% матчей.
+Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 49,85% матчей.
 
 Когда последний раз меняли Ванван?
 

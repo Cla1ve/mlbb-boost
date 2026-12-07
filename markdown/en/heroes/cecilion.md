@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.60% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.62% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -283,7 +283,7 @@ Skill 1
 
 Cooldown **1.5 Mana Cost: 75 s**
 
-Cecilion commands a giant bat to dive at the target location, gaining 30% extra Movement Speed for 1s, dealing 85 (+70% Total Magic Power) (+7% Total Mana) Magic Damage to enemies in its path. The bat also deals 170 (+140% Total Magic Power) (+14% Total Mana) extra Magic Damage to those near the landing point, and applies Overflowing effect once.
+Cecilion commands a giant bat to dive at the target location, gaining 30% extra Movement Speed for 1s, dealing 85 (+0.7 Total Magic Power) (+0.07 Total Mana) Magic Damage to enemies in its path. The bat also deals 170 (+1.4 Total Magic Power) (+0.14 Total Mana) extra Magic Damage to those near the landing point, and applies Overflowing effect once.
 
 Each subsequent cast within 6s increases this skill's Mana cost by 1.5 times (up to 4 stacks).
 
@@ -293,7 +293,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 95 s**
 
-Cecilion summons a pair of opposing claws at the target location that will clasp together after a short delay, pulling enemies in their paths to the center while dealing them 200 (+45% Total Magic Power) (+1.2% Total Mana) Magic Damage and immobilizing them for 1s.
+Cecilion summons a pair of opposing claws at the target location that will clasp together after a short delay, pulling enemies in their paths to the center while dealing them 200 (+0.45 Total Magic Power) (+0.012 Total Mana) Magic Damage and immobilizing them for 1s.
 
 Skill 3
 
@@ -303,7 +303,7 @@ Cooldown **44 Mana Cost: 150 s**
 
 Cecilion unleashes his Blood Demon power, gaining 60% Movement Speed (decays over the duration) and Slow Immunity for 1.5s.
 
-Meanwhile, he fires 36 bolts of blood energy at nearby enemies, each dealing 35 (+8% Total Magic Power) (+0.3% Total Mana) Magic Damage and slowing enemies hit by 3% for 1s (up to 30%total).
+Meanwhile, he fires 36 bolts of blood energy at nearby enemies, each dealing 35 (+0.08 Total Magic Power) (+0.003 Total Mana) Magic Damage and slowing enemies hit by 3% for 1s (up to 30%total).
 
 Each bolt that hits restores HP equal to 10 plus 1% of Cecilion's lost HP.
 
@@ -364,9 +364,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Harith+1.6%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/harith.webp)Harith+1.4%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## Cecilion skins
@@ -419,7 +419,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.60% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 5 December 2026.
+50.62% at Mythical Glory over the last 7 days and 50.62% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -427,11 +427,11 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #62 of 133 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.1%) and wins 50.6%.
+Tier C, #62 of 133 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.1%) and wins 50.6%.
 
 What is the best build for Cecilion?
 
-A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 55.12% of matches.
+A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 55.16% of matches.
 
 When was Cecilion last changed?
 

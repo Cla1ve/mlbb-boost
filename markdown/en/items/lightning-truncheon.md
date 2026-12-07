@@ -44,21 +44,19 @@ Parts cost 1,490, assembly adds 760 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/eudora.webp)Eudora56.0%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/selena.webp)Selena57.2%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora56.1%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/selena.webp)Selena57.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Zetian57.6%](https://boostmlbb.ru/en/heroes/zetian.html#build)
--   [![](/images/heroes/valentina.webp)Valentina48.3%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/harley.webp)Harley48.8%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/yve.webp)Yve57.6%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/xavier.webp)Xavier59.7%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/novaria.webp)Novaria53.4%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/gusion.webp)Gusion54.4%](https://boostmlbb.ru/en/heroes/gusion.html#build)
--   [![](/images/heroes/kadita.webp)Kadita56.6%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.5%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina48.2%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/xavier.webp)Xavier60.0%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/novaria.webp)Novaria54.5%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion54.5%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/kadita.webp)Kadita56.7%](https://boostmlbb.ru/en/heroes/kadita.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.7%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana54.9%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/pharsa.webp)Pharsa51.7%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora53.7%](https://boostmlbb.ru/en/heroes/aurora.html#build)
--   [![](/images/heroes/faramis.webp)Faramis57.4%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.5%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/change.webp)Chang'e54.4%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Nana52.4%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
@@ -86,4 +84,4 @@ What does Lightning Truncheon give?
 
 Which heroes build Lightning Truncheon?
 
-It is in the popular ranked builds of 17 heroes, among them Eudora, Selena, Zetian, Valentina, Harley and Yve.
+It is in the popular ranked builds of 15 heroes, among them Eudora, Selena, Zetian, Valentina, Xavier and Novaria.

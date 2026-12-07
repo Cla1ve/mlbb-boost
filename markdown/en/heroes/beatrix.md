@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.35% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.4%
+50.3%
 
 Pick rate
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Beatrix[All counters](https://boostmlbb.ru/#draft)
@@ -280,7 +280,7 @@ Passive
 
 Beatrix's talent for mechanics allowed her to produce 4 weapons of truly awe-inspiring firepower.
 
-**Renner Basic Attack - Longshot:** Fires a powerful shot in the target's direction, dealing (+365% Total Physical Attack) - (+400% Total Physical Attack) Physical Damage to the first target hit (75% damage against creeps). This shot can be dodged or blocked by others.
+**Renner Basic Attack - Longshot:** Fires a powerful shot in the target's direction, dealing (+3.65 Total Physical Attack) - (+4.0 Total Physical Attack) Physical Damage to the first target hit (75% damage against creeps). This shot can be dodged or blocked by others.
 
 Beatrix cannot Crit. She converts every 1% Crit Chance into 2 Physical Attack.
 
@@ -306,7 +306,7 @@ Skill 3
 
 ### Renner's Apathy
 
-Beatrix calmly sets up Renner on the battlefield and takes aim. When releasing the skill, she deals 700 (+280% Total Physical Attack) Physical Damage to the first enemy hit.
+Beatrix calmly sets up Renner on the battlefield and takes aim. When releasing the skill, she deals 700 (+2.8 Total Physical Attack) Physical Damage to the first enemy hit.
 
 Beatrix can aim for up to 8s, and she can cancel it early to reduce the cooldown by 50%.
 
@@ -361,10 +361,10 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+6.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Diggie+5.1%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Baxia+3.3%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+2.5%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/harith.webp)Harith+6.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/diggie.webp)Diggie+5.2%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.9%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+2.3%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Beatrix skins
 
@@ -422,7 +422,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-50.35% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 5 December 2026.
+50.32% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -430,11 +430,11 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 0.4%) and wins 50.4%.
+Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 0.4%) and wins 50.3%.
 
 What is the best build for Beatrix?
 
-A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 51.67% of matches.
+A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 55.48% of matches.
 
 When was Beatrix last changed?
 

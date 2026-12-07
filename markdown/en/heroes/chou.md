@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.59% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.58% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -328,7 +328,7 @@ Skill 1
 
 Cooldown **9.5 s**
 
-Chou strikes in the target direction, dealing 180 (+70% Total Physical Attack) Physical Damage to enemies hit. This skill can be cast 3 times before it goes on cooldown. On the 3rd cast, Chou also knocks enemies hit airborne.
+Chou strikes in the target direction, dealing 180 (+0.7 Total Physical Attack) Physical Damage to enemies hit. This skill can be cast 3 times before it goes on cooldown. On the 3rd cast, Chou also knocks enemies hit airborne.
 
 Hitting an enemy hero with the 3rd cast resets the cooldown of Shunpo.
 
@@ -338,7 +338,7 @@ Skill 2
 
 Cooldown **5 s**
 
-Chou charges in the target direction, gaining Control Immunity and a 200 (+200% Extra Physical Attack) shield.
+Chou charges in the target direction, gaining Control Immunity and a 200 (+2 Extra Physical Attack) shield.
 
 Ultimate
 
@@ -346,9 +346,9 @@ Ultimate
 
 Cooldown **36 s**
 
-Chou strikes a roundhouse kick at the target enemy hero, dealing them 400 (+200% Extra Physical Attack) Physical Damage and knocking them back.
+Chou strikes a roundhouse kick at the target enemy hero, dealing them 400 (+2 Extra Physical Attack) Physical Damage and knocking them back.
 
-Cast the skill again to chase up the target, dealing a total of 480 (+240% Extra Physical Attack) Physical Damage.
+Cast the skill again to chase up the target, dealing a total of 480 (+2.4 Extra Physical Attack) Physical Damage.
 
 ## Chou patch history
 
@@ -383,8 +383,8 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/minotaur.webp)Minotaur+1.7%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/grock.webp)Grock+1.5%](https://boostmlbb.ru/en/heroes/grock.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
@@ -416,7 +416,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.59% at Mythical Glory over the last 7 days and 44.98% across all ranks over 30 days, as of 5 December 2026.
+44.58% at Mythical Glory over the last 7 days and 44.96% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Chou play?
 
@@ -428,7 +428,7 @@ Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Blade of Despair and Malefic Roar first win 51.17% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Blade of Despair and Malefic Roar first win 51.26% of matches.
 
 When was Chou last changed?
 

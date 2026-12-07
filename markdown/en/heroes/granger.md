@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.1%
+1.2%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **43.3%**![](/images/ranks/Epic.webp)Epic
 2.  **41.7%**![](/images/ranks/Legend.webp)Legend
-3.  **41.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **40.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
 
@@ -249,7 +249,7 @@ Skill 1
 
 Cooldown **0.3 s**
 
-Granger rapidly fires 6 shot(s) with his Gun, with each shot dealing 60 (+45% Total Physical Attack) Physical Damage and consuming 70 Gun Energy. The last shot is guaranteed to Crit. While firing, Granger's Movement Speed is increased by 10%.
+Granger rapidly fires 6 shot(s) with his Gun, with each shot dealing 60 (+0.45 Total Physical Attack) Physical Damage and consuming 70 Gun Energy. The last shot is guaranteed to Crit. While firing, Granger's Movement Speed is increased by 10%.
 
 Granger stops firing when he runs out of Energy, or when the skill is cast again. Rhapsody has no cooldown and can be cast once his Gun Energy is over 420.
 
@@ -269,7 +269,7 @@ Ultimate
 
 Cooldown **0.6 Energy Cost: 250 s**
 
-Granger fires his Cannon in the target direction, dealing 150 (+110% Total Physical Attack) Physical Damage to the first enemy hero hit and other targets in the blast radius. Targets hit will be briefly slowed. Granger can roll in the Joystick's direction after each shot.
+Granger fires his Cannon in the target direction, dealing 150 (+1.1 Total Physical Attack) Physical Damage to the first enemy hero hit and other targets in the blast radius. Targets hit will be briefly slowed. Granger can roll in the Joystick's direction after each shot.
 
 Death Sonata can be cast while firing Rhapsody. Death Sonata has a brief cooldown and consumes 250 of Granger's Cannon Energy per shot.
 
@@ -304,9 +304,9 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+8.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+7.8%](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/floryn.webp)Floryn+6.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Harith+4.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+4.9%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+3.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Granger skins
@@ -385,7 +385,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.02% at Mythical Glory over the last 7 days and 42.86% across all ranks over 30 days, as of 5 December 2026.
+44.02% at Mythical Glory over the last 7 days and 42.86% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Granger play?
 
@@ -393,11 +393,11 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 1.1%) and wins 44.0%.
+Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 1.2%) and wins 44.0%.
 
 What is the best build for Granger?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.80% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 46.86% of matches.
 
 When was Granger last changed?
 

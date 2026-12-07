@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.28% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.31% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Vale[All counters](https://boostmlbb.ru/#draft)
 
@@ -246,7 +246,7 @@ Skill 1
 
 Cooldown **6 Mana Cost: 60 s**
 
-Vale unleashes two wind blades toward the left and right of a target area, each dealing 250 (+80% Total Magic Power) Magic Damage to enemies hit.
+Vale unleashes two wind blades toward the left and right of a target area, each dealing 250 (+0.8 Total Magic Power) Magic Damage to enemies hit.
 
 Skill 2
 
@@ -254,7 +254,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 70 s**
 
-Vale sends a whirlwind in the target direction, dealing 350 (+100% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s (each enemy can only be knocked airborne 1 time). When the whirlwind reaches its destination, it will remain for 1.6s while continuously dealing a total of 150 (+30% Total Magic Power) Magic Damage to enemies in range.
+Vale sends a whirlwind in the target direction, dealing 350 (+1 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s (each enemy can only be knocked airborne 1 time). When the whirlwind reaches its destination, it will remain for 1.6s while continuously dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in range.
 
 Ultimate
 
@@ -262,7 +262,7 @@ Ultimate
 
 Cooldown **36 Mana Cost: 120 s**
 
-Vale summons a windstorm at the target location, dealing a total of 150 (+30% Total Magic Power) Magic Damage to enemies in the area and slowing them by 20% while continuously pulling them into its center. After 1s, the windstorm will explode, dealing 900 (+240% Total Magic Power) Magic Damage.
+Vale summons a windstorm at the target location, dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in the area and slowing them by 20% while continuously pulling them into its center. After 1s, the windstorm will explode, dealing 900 (+2.4 Total Magic Power) Magic Damage.
 
 The remaining whirlwinds will also be pulled into the center.
 
@@ -307,8 +307,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/roger.webp)Roger+1.4%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/hylos.webp)Hylos+1.3%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Vale skins
 
@@ -340,7 +340,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-49.28% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 5 December 2026.
+49.31% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Vale play?
 
@@ -352,7 +352,7 @@ Tier D, #120 of 133 heroes and #28 among mages. In professional games over the l
 
 What is the best build for Vale?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.13% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.34% of matches.
 
 When was Vale last changed?
 

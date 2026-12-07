@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.16% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.2%
+49.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
 
@@ -78,8 +78,8 @@ Mythical Glory, 7 days
 ### Best teammates for Julian
 
 -   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ### More fighters on this lane
@@ -240,7 +240,7 @@ Passive
 
 After casting two different skills, Julian enhances his third skill. Casting the enhanced skill makes all his skills go on a 9-6s Cooldown (decreases with his level).
 
-After casting any skill, his Basic Attacks for the next 2s will deal 100 (+100% Total Physical Attack) (+100% Total Magic Power) Magic Damage and pull the target toward him (deals 85% damage to Creeps). Casting another skill extends the duration.
+After casting any skill, his Basic Attacks for the next 2s will deal 100 (+1 Total Physical Attack) (+1 Total Magic Power) Magic Damage and pull the target toward him (deals 85% damage to Creeps). Casting another skill extends the duration.
 
 Julian gains 15% extra Hybrid Lifesteal for 5s each time he hits an enemy hero with his skills (up to 3 stacks).
 
@@ -250,7 +250,7 @@ Skill 1
 
 Cooldown **9 Mana Cost: 30 s**
 
-Julian hurls a flying scythe in the target direction, dealing 420 (+140% Total Magic Power) Magic Damage to enemies along the way and slowing them by 30% for 1s.
+Julian hurls a flying scythe in the target direction, dealing 420 (+1.4 Total Magic Power) Magic Damage to enemies along the way and slowing them by 30% for 1s.
 
 The scythe disappears upon hitting a non-minion enemy.
 
@@ -260,7 +260,7 @@ Skill 2
 
 Cooldown **9 Mana Cost: 30 s**
 
-Julian summons a flying sword and dashes in the target direction, dealing 400 (+80% Total Magic Power) Magic Damage to enemies along the way.
+Julian summons a flying sword and dashes in the target direction, dealing 400 (+0.8 Total Magic Power) Magic Damage to enemies along the way.
 
 Ultimate
 
@@ -268,7 +268,7 @@ Ultimate
 
 Cooldown **9 Mana Cost: 30 s**
 
-Julian casts chains at the target location, dealing 300 (+100% Total Magic Power) Magic Damage to enemies hit after a short delay and immobilizing them for 1.2s.
+Julian casts chains at the target location, dealing 300 (+1.0 Total Magic Power) Magic Damage to enemies hit after a short delay and immobilizing them for 1.2s.
 
 ## Julian patch history
 
@@ -291,8 +291,8 @@ Julian has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Julian skins
@@ -411,7 +411,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.16% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 5 December 2026.
+49.15% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Julian play?
 
@@ -419,8 +419,8 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #98 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.2%.
+Tier D, #99 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.1%.
 
 What is the best build for Julian?
 
-A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.62% of matches.
+A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.39% of matches.

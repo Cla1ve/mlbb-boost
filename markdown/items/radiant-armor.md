@@ -1,6 +1,6 @@
 ---
 title: "Сияющая броня в MLBB: цена 1880, сборка и эффект | MLBB Boost"
-description: "Сияющая броня (Radiant Armor) в Mobile Legends: 1 880 золота, +950 ОЗ, +40 магическая защита, +12 регенерация ОЗ. Собирают Атлас, Уранус и Гатоткача."
+description: "Сияющая броня (Radiant Armor) в Mobile Legends: 1 880 золота, +950 ОЗ, +40 магическая защита, +12 регенерация ОЗ. Собирают Атлас, Гатоткача и Хилос."
 canonical: https://boostmlbb.ru/items/radiant-armor.html
 language: ru
 ---
@@ -48,13 +48,12 @@ Radiant Armor
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/atlas.webp)Атлас52,4%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/uranus.webp)Уранус56,9%](https://boostmlbb.ru/heroes/uranus.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача50,7%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
--   [![](/images/heroes/hylos.webp)Хилос55,1%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил49,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/baxia.webp)Баксий54,4%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/edith.webp)Эдит60,2%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача50,6%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,8%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/grock.webp)Грок50,9%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил49,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий54,6%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/edith.webp)Эдит60,1%](https://boostmlbb.ru/heroes/edith.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита60,4%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
@@ -81,4 +80,4 @@ Radiant Armor
 
 Каким героям собирать предмет «Сияющая броня»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Атлас, Уранус, Гатоткача, Хилос, Грок и Тигрил.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Атлас, Гатоткача, Хилос, Грок, Тигрил и Баксий.

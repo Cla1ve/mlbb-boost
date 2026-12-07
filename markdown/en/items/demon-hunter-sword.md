@@ -50,16 +50,18 @@ Parts cost 1,280, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/obsidia.webp)Obsidia56.8%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia56.6%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/claude.webp)Claude53.3%](https://boostmlbb.ru/en/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Sun58.4%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/sun.webp)Sun58.2%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa54.1%](https://boostmlbb.ru/en/heroes/melissa.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi59.4%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Moskov56.0%](https://boostmlbb.ru/en/heroes/moskov.html#build)
--   [![](/images/heroes/karrie.webp)Karrie56.1%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi59.5%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
+-   [![](/images/heroes/badang.webp)Badang58.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov56.1%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie56.4%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar59.8%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
--   [![](/images/heroes/helcurt.webp)Helcurt53.9%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan50.1%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/helcurt.webp)Helcurt53.8%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan49.9%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa53.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 
 ## Patch changes
 
@@ -105,4 +107,4 @@ What does Demon Hunter Sword give?
 
 Which heroes build Demon Hunter Sword?
 
-It is in the popular ranked builds of 10 heroes, among them Obsidia, Claude, Sun, Melissa, Hanabi and Moskov.
+It is in the popular ranked builds of 12 heroes, among them Obsidia, Claude, Sun, Melissa, Hanabi and Badang.

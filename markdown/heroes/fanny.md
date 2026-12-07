@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,97% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,94% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-43,0%
+42,9%
 
 Выбор
 
@@ -76,10 +76,10 @@ A
 
 ### С кем Фанни выигрывает чаще
 
--   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+2,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,5%](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Другие убийцы этой линии
 
@@ -347,7 +347,7 @@ A
 
 Перезарядка **3.5 Energy Cost: 12 с**
 
-Фанни взмахивает клинками, нанося 275 (+85% общей физической атаки) единиц физического урона ближайшим врагам.
+Фанни взмахивает клинками, нанося 275 (+0.85 общей физической атаки) единиц физического урона ближайшим врагам.
 
 2-й навык
 
@@ -365,7 +365,7 @@ A
 
 Перезарядка **35 Energy Cost: 12 с**
 
-Фанни прыгает с клинками на указанного вражеского героя или монстра, нанося 400 (+200% дополнительной физической атаки) единиц физического урона. Каждый заряд метки жертвы на цели увеличивает этот урон на 30%.
+Фанни прыгает с клинками на указанного вражеского героя или монстра, нанося 400 (+2 дополнительной физической атаки) единиц физического урона. Каждый заряд метки жертвы на цели увеличивает этот урон на 30%.
 
 ## Изменения Фанни в патчах
 
@@ -381,16 +381,16 @@ A
 
 ### Кого контрит Фанни
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Фанни выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+2,3%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/bruno.webp)Бруно+1,8%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,5%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Фанни
 
@@ -434,7 +434,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-42,97% в Мифической славе за последние 7 дней и 42,87% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+42,94% в Мифической славе за последние 7 дней и 42,87% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -442,8 +442,8 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 22-е место из 133 героев и 5-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,7%) и выигрывает 43,0%.
+Тир A, 22-е место из 133 героев и 5-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 1,7%) и выигрывает 42,9%.
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Золотой метеор» выигрывают 48,19% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Золотой метеор» выигрывают 48,47% матчей.

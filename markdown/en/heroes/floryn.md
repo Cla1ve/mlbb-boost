@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.93% win rate, tier C."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.95% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.9%
+54.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-15.4%
+15.6%
 
 Mythical Glory, 7 days
 
@@ -239,7 +239,7 @@ Passive
 
 Dew's Lantern will permanently increase Floryn's attributes by a small amount.
 
-After leaving combat for 5s, Floryn can share the Flower of Hope with an allied hero (30s cooldown), which will grant them a 100 (+70% Total Magic Power) shield each time they are healed by Floryn.
+After leaving combat for 5s, Floryn can share the Flower of Hope with an allied hero (30s cooldown), which will grant them a 100 (+0.7 Total Magic Power) shield each time they are healed by Floryn.
 
 Floryn will never sell the Lantern.
 
@@ -249,7 +249,7 @@ Skill 1
 
 Cooldown **9 Mana Cost: 75 s**
 
-Floryn tosses an Energy Seed at the target enemy, dealing 180 (+100% Total Magic Power) Magic Damage. Healing Fruits will then spawn and bounce to nearby allied heroes, restoring their HP by 175 (+90% Total Magic Power).
+Floryn tosses an Energy Seed at the target enemy, dealing 180 (+1 Total Magic Power) Magic Damage. Healing Fruits will then spawn and bounce to nearby allied heroes, restoring their HP by 175 (+0.9 Total Magic Power).
 
 Skill 2
 
@@ -257,7 +257,7 @@ Skill 2
 
 Cooldown **13 Mana Cost: 90 s**
 
-Floryn casts a blob of energy ahead that explodes upon hitting an enemy, dealing 175 (+90% Total Magic Power) Magic Damage to nearby enemies and stunning them for 0.5s (and revealing their positions briefly).
+Floryn casts a blob of energy ahead that explodes upon hitting an enemy, dealing 175 (+0.9 Total Magic Power) Magic Damage to nearby enemies and stunning them for 0.5s (and revealing their positions briefly).
 
 Ultimate
 
@@ -265,7 +265,7 @@ Ultimate
 
 Cooldown **70 Mana Cost: 150 s**
 
-Floryn resonates with Dew's power, recovering 250 (+100% Total Magic Power) HP for all allied heroes 2 time(s) no matter where they are. This effect also increases their Shield and HP Regen effects by 12% for 2s.
+Floryn resonates with Dew's power, recovering 250 (+1 Total Magic Power) HP for all allied heroes 2 time(s) no matter where they are. This effect also increases their Shield and HP Regen effects by 12% for 2s.
 
 ## Floryn patch history
 
@@ -306,10 +306,10 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+9.7%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/baxia.webp)Baxia+7.5%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/atlas.webp)Atlas+7.2%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Kalea+6.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Chip+8.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/atlas.webp)Atlas+7.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/baxia.webp)Baxia+7.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+7.0%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Floryn skins
 
@@ -383,7 +383,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-53.93% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 5 December 2026.
+53.95% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Floryn play?
 
@@ -391,11 +391,11 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier C, #56 of 133 heroes and #9 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 28.0% of matches (banned in 15.4%) and wins 53.9%.
+Tier C, #56 of 133 heroes and #9 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 28.2% of matches (banned in 15.6%) and wins 54.0%.
 
 What is the best build for Floryn?
 
-A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.83% of matches.
+A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.79% of matches.
 
 When was Floryn last changed?
 

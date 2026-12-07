@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.70% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.71% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-68.9%
+68.7%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **55.3%**![](/images/ranks/Epic.webp)Epic
 2.  **56.6%**![](/images/ranks/Legend.webp)Legend
 3.  **57.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **57.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -292,7 +292,7 @@ Passive
 
 ### Platinum Snap
 
-Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+40% Total Physical Attack)(+40% Total Magic Defense)(+40% Total Physical Defense) Physical Damage. His Extra Max HP is converted into 1.5% Hybrid Defense.
+Marcel's split soul, Clemar, enters the camera to freeze the moment. His Basic Attacks deal 50 (+0.4 Total Physical Attack)(+0.4 Total Magic Defense)(+0.4 Total Physical Defense) Physical Damage. His Extra Max HP is converted into 1.5% Hybrid Defense.
 
 Clemar automatically snaps photos of enemy heroes near Marcel, causing a brief Frozen Moment and dealing 20 (+ 5% of Max HP) True Damage (triggers Attack Effects). It also grants a shield of the same value to Marcel and a nearby allied hero. Cooldown: 12s per target.
 
@@ -304,7 +304,7 @@ Cooldown **15 Mana Cost: 40 s**
 
 Clemar focuses on an area around Marcel, slowing enemy heroes within by 60%.
 
-After 2.5s, he completes the shot, dealing 300 (+50% Total Physical Attack)(+120% Total Magic Defense)(+120% Total Physical Defense) Physical Damage to enemies within.
+After 2.5s, he completes the shot, dealing 300 (+0.5 Total Physical Attack)(+1.2 Total Magic Defense)(+1.2 Total Physical Defense) Physical Damage to enemies within.
 
 Skill 2
 
@@ -419,20 +419,20 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Marcel counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ### Best teammates for Marcel
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+6.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+4.2%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.7%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+6.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+4.3%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.1%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Marcel skins
 
@@ -526,7 +526,7 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Chip.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kupa and Johnson.
 
 How do you play Marcel?
 
@@ -534,7 +534,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-56.70% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 5 December 2026.
+56.71% at Mythical Glory over the last 7 days and 57.16% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Marcel play?
 
@@ -542,11 +542,11 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.4% of matches (banned in 68.9%) and wins 56.7%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 72.1% of matches (banned in 68.7%) and wins 56.7%.
 
 What is the best build for Marcel?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.69% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.61% of matches.
 
 When was Marcel last changed?
 

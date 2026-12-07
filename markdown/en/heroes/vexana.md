@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.55% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.58% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.5%
+48.6%
 
 Pick rate
 
@@ -290,7 +290,7 @@ Passive
 
 Vexana and her Eternal Guard inflict Nether Touch on enemies hit.
 
-The mark lasts 5s and causes the affected enemy to explode upon death, dealing 108-500 (+60% Total Magic Power) Magic Damage to nearby enemies (base damage scales with level).
+The mark lasts 5s and causes the affected enemy to explode upon death, dealing 108-500 (+0.6 Total Magic Power) Magic Damage to nearby enemies (base damage scales with level).
 
 Skill 1
 
@@ -298,7 +298,7 @@ Skill 1
 
 Cooldown **14 Mana Cost: 80 s**
 
-Vexana unleashes a Deathly Grasp in the target direction, dealing 200 (+60% Total Magic Power) Magic Damage to enemies in its path. It stops upon hitting an enemy hero, Terrifying and knocking them back. After a short delay, it explodes, dealing 200 (+60% Total Magic Power) Magic Damage to nearby enemies and Terrifying them for 1s.
+Vexana unleashes a Deathly Grasp in the target direction, dealing 200 (+0.6 Total Magic Power) Magic Damage to enemies in its path. It stops upon hitting an enemy hero, Terrifying and knocking them back. After a short delay, it explodes, dealing 200 (+0.6 Total Magic Power) Magic Damage to nearby enemies and Terrifying them for 1s.
 
 Skill 2
 
@@ -306,7 +306,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 60 s**
 
-Vexana marks the target area with the power of the undead, striking it after a 0.8s delay and dealing 580 (+165% Total Magic Power) Magic Damage to enemies hit.
+Vexana marks the target area with the power of the undead, striking it after a 0.8s delay and dealing 580 (+1.65 Total Magic Power) Magic Damage to enemies hit.
 
 Ultimate
 
@@ -314,7 +314,7 @@ Ultimate
 
 Cooldown **60 Mana Cost: 120 s**
 
-Vexana summons an Eternal Guard at the target location, dealing 480 (+60% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+40% Total Magic Power) (+ 5% target's Max HP) Magic Damage and Splash Damage in a large area.
+Vexana summons an Eternal Guard at the target location, dealing 480 (+0.6 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+0.4 Total Magic Power) (+ 5% target's Max HP) Magic Damage and Splash Damage in a large area.
 
 ## Vexana patch history
 
@@ -346,9 +346,9 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.2%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.3%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Vexana skins
 
@@ -456,7 +456,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.55% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 5 December 2026.
+48.58% at Mythical Glory over the last 7 days and 49.22% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Vexana play?
 
@@ -464,7 +464,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.4%) and wins 48.5%.
+Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 0.4%) and wins 48.6%.
 
 What is the best build for Vexana?
 

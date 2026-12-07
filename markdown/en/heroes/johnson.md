@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.21% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#24**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Johnson build
 
@@ -239,7 +239,7 @@ Passive
 
 ### Electro Airbag
 
-When Johnson's HP drops below 30%, he gains a 300 (+700% Total Physical Defense) shield for 10s. Cooldown: 100s.
+When Johnson's HP drops below 30%, he gains a 300 (+7 Total Physical Defense) shield for 10s. Cooldown: 100s.
 
 Skill 1
 
@@ -247,7 +247,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Johnson throws his wrench toward the target location, dealing 120 (+220% Total Physical Defense) Magic Damage to enemies in its path. Enemies around the landing point are stunned for 0.8s.
+Johnson throws his wrench toward the target location, dealing 120 (+2.2 Total Physical Defense) Magic Damage to enemies in its path. Enemies around the landing point are stunned for 0.8s.
 
 Skill 2
 
@@ -255,7 +255,7 @@ Skill 2
 
 Cooldown **10 s**
 
-Johnson raises his shield, continuously dealing 120 (+60% Total Magic Power) Magic Damage to enemies in a fan-shaped area in the target direction, reducing their Movement Speed and Magic Defense by 10% (stacks up to 3 times) for 2s.
+Johnson raises his shield, continuously dealing 120 (+0.6 Total Magic Power) Magic Damage to enemies in a fan-shaped area in the target direction, reducing their Movement Speed and Magic Defense by 10% (stacks up to 3 times) for 2s.
 
 While his shield is raised, Johnson can perform Basic Attacks and cast skills.
 
@@ -267,7 +267,7 @@ Cooldown **36 s**
 
 **Passive:** Johnson's Physical Defense is increased by 10%.
 
-**Active:** Johnson transforms into a car. Nearby allied heroes can use Hop In to ride with him (only 1 at a time). When the car hits an enemy hero, it explodes and deals 300 (+240% Total Physical Defense)–450 (+360% Total Physical Defense) Magic Damage to nearby enemies, stunning them for 0.5–1s (scales with driving time). It also creates an electrified zone at the location that continuously deals 60 (+20% Total Magic Power) Magic Damage and slows enemies within.
+**Active:** Johnson transforms into a car. Nearby allied heroes can use Hop In to ride with him (only 1 at a time). When the car hits an enemy hero, it explodes and deals 300 (+2.4 Total Physical Defense)–450 (+3.6 Total Physical Defense) Magic Damage to nearby enemies, stunning them for 0.5–1s (scales with driving time). It also creates an electrified zone at the location that continuously deals 60 (+0.2 Total Magic Power) Magic Damage and slows enemies within.
 
 Johnson's location is revealed to enemies for 3s when he casts this skill.
 
@@ -297,7 +297,7 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Who Johnson counters
 
@@ -308,9 +308,9 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.7%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.5%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.5%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Johnson skins
 
@@ -380,7 +380,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Franco.
 
 How do you play Johnson?
 
@@ -388,7 +388,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-48.21% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 5 December 2026.
+48.19% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Johnson play?
 
@@ -396,11 +396,11 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #101 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.8%) and wins 48.2%.
+Tier D, #100 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.8%) and wins 48.2%.
 
 What is the best build for Johnson?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.81% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.83% of matches.
 
 When was Johnson last changed?
 

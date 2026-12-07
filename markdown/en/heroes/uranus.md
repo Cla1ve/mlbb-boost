@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.97% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.02% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -59,15 +59,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.1%**![](/images/ranks/Legend.webp)Legend
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Uranus[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
@@ -274,7 +274,7 @@ Passive
 
 Each time Uranus takes damage, he gains a stack of Radiance. Each stack recovers 1.2-11.2 HP (increases with level) every 0.8s for 10s, up to 20 stacks.
 
-Uranus's Basic Attacks deal (+80% Total Physical Attack) (+ 4-8 × Radiance stacks) Magic Damage (increases with level).
+Uranus's Basic Attacks deal (+0.8 Total Physical Attack) (+ 4-8 × Radiance stacks) Magic Damage (increases with level).
 
 Skill 1
 
@@ -282,7 +282,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 60 s**
 
-Uranus releases 2 energy blades that orbit around him, dealing 155 (+30% Total Magic Power) (+6 × Radiance stacks) Magic Damage to enemies hit and slowing them by 30% for 2s.
+Uranus releases 2 energy blades that orbit around him, dealing 155 (+0.3 Total Magic Power) (+6 × Radiance stacks) Magic Damage to enemies hit and slowing them by 30% for 2s.
 
 Each blade can only damage the same target once.
 
@@ -292,9 +292,9 @@ Skill 2
 
 Cooldown **10 Mana Cost: 80 s**
 
-Uranus charges to the target location, dealing 80 (+20% Total Magic Power) Magic Damage to enemies along the way, and 160 (+80% Total Magic Power) Magic Damage to enemies at the target location and slowing them by 25%. Uranus also generates a 300 (+200% Total Magic Power) shield for 4s.
+Uranus charges to the target location, dealing 80 (+0.2 Total Magic Power) Magic Damage to enemies along the way, and 160 (+0.8 Total Magic Power) Magic Damage to enemies at the target location and slowing them by 25%. Uranus also generates a 300 (+2 Total Magic Power) shield for 4s.
 
-The shield explodes at the end of its duration or when destroyed, dealing 300 (+150% Total Magic Power) Magic Damage to enemies nearby.
+The shield explodes at the end of its duration or when destroyed, dealing 300 (+1.5 Total Magic Power) Magic Damage to enemies nearby.
 
 Ultimate
 
@@ -318,7 +318,7 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
 ### Who Uranus counters
 
@@ -328,9 +328,9 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.8%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Bane+2.4%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Angela+3.7%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Bane+2.5%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/alpha.webp)Alpha+1.4%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Uranus skins
@@ -351,7 +351,7 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Gatotkaca, Argus, Yin, Zhask and Granger.
+Over the last 30 days the toughest opponents are Argus, Gatotkaca, Yin, Zhask and Granger.
 
 How do you play Uranus?
 
@@ -359,7 +359,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.97% at Mythical Glory over the last 7 days and 49.50% across all ranks over 30 days, as of 5 December 2026.
+49.02% at Mythical Glory over the last 7 days and 49.52% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Uranus play?
 
@@ -371,7 +371,7 @@ Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the las
 
 What is the best build for Uranus?
 
-A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.73% of matches.
+A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.88% of matches.
 
 When was Uranus last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.21% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.24% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **46.3%**![](/images/ranks/Legend.webp)Legend
-3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **45.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -256,7 +256,7 @@ Passive
 
 Gatotkaca gains Physical Defense equal to 2% of his lost HP (up to 200). He gains 5 Rage (up to 100) for every 300 damage taken (calculated before reduction).
 
-Upon reaching 25 Rage, Gatotkaca's next Basic Attack is enhanced, consuming all Rage to deal (+100% Total Physical Attack) (+200% Total Magic Power) (+ 8.2-11 \* Consumed Rage) Magic Damage (scales with hero level) and recover (8 \* Consumed Rage) HP.
+Upon reaching 25 Rage, Gatotkaca's next Basic Attack is enhanced, consuming all Rage to deal (+1 Total Physical Attack) (+2 Total Magic Power) (+ 8.2-11 \* Consumed Rage) Magic Damage (scales with hero level) and recover (8 \* Consumed Rage) HP.
 
 Skill 1
 
@@ -264,7 +264,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Gatotkaca slams the ground, creating a shattered zone in the target direction while dealing 200 (+150% Total Magic Power) Magic Damage to enemies within. Enemies in the shattered zone will take 100 (+20% Total Magic Power) Magic Damage per second and be slowed by 30%.
+Gatotkaca slams the ground, creating a shattered zone in the target direction while dealing 200 (+1.5 Total Magic Power) Magic Damage to enemies within. Enemies in the shattered zone will take 100 (+0.2 Total Magic Power) Magic Damage per second and be slowed by 30%.
 
 Skill 2
 
@@ -272,13 +272,13 @@ Skill 2
 
 Cooldown **12 s**
 
-Gatotkaca begins channeling, then sprints in the target direction with a battle cry, taunting enemies on the path to attack him, dealing 200 (+100% Total Magic Power) Magic Damage for 0.9 - 1.5s. The taunt duration and sprint distance scale with the channel time. Canceling the skill reduces 50% of the remaining cooldown.
+Gatotkaca begins channeling, then sprints in the target direction with a battle cry, taunting enemies on the path to attack him, dealing 200 (+1 Total Magic Power) Magic Damage for 0.9 - 1.5s. The taunt duration and sprint distance scale with the channel time. Canceling the skill reduces 50% of the remaining cooldown.
 
 Ultimate
 
 ### Avatar of the Guardian
 
-Gatotkaca jumps to the target location, dealing 500 (+300% Total Magic Power) Magic Damage to nearby enemies and knocking them airborne for 1s. Enemies near the center of the area will be knocked airborne for a longer duration, while enemies on the fringes will be pulled to the center.
+Gatotkaca jumps to the target location, dealing 500 (+3 Total Magic Power) Magic Damage to nearby enemies and knocking them airborne for 1s. Enemies near the center of the area will be knocked airborne for a longer duration, while enemies on the fringes will be pulled to the center.
 
 The camera will move with the skill indicator but won't grant extra sight.
 
@@ -318,9 +318,9 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.2%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/alpha.webp)Alpha+1.8%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Gatotkaca skins
@@ -351,7 +351,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.21% at Mythical Glory over the last 7 days and 45.49% across all ranks over 30 days, as of 5 December 2026.
+44.24% at Mythical Glory over the last 7 days and 45.51% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -363,7 +363,7 @@ Tier B, #33 of 133 heroes and #11 among tanks. In professional games over the la
 
 What is the best build for Gatotkaca?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 55.11% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.90% of matches.
 
 When was Gatotkaca last changed?
 

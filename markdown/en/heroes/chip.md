@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.23% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.24% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.8%**![](/images/ranks/Epic.webp)Epic
-2.  **47.2%**![](/images/ranks/Legend.webp)Legend
+2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **47.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Chip build
 
@@ -302,7 +302,7 @@ Skill 1
 
 Cooldown **5.5 Mana Cost: 40 s**
 
-Chip rams his hovercraft into the ground, dealing Magic Damage equal to 100 plus 4% of the target's Max HP and applying Chip's Mark on enemy units hit. Chip gains a 300 (+60% Total Magic Power) Shield upon hitting an enemy hero, which increases by 40% for each additional enemy hero hit. Chip's next Basic Attack will become ranged and also hit all nearby enemies with Chip's Mark, detonating the mark to deal 150 (+30% Total Magic Power) Magic Damage and stun each target for 0.6s.
+Chip rams his hovercraft into the ground, dealing Magic Damage equal to 100 plus 4% of the target's Max HP and applying Chip's Mark on enemy units hit. Chip gains a 300 (+0.6 Total Magic Power) Shield upon hitting an enemy hero, which increases by 40% for each additional enemy hero hit. Chip's next Basic Attack will become ranged and also hit all nearby enemies with Chip's Mark, detonating the mark to deal 150 (+0.3 Total Magic Power) Magic Damage and stun each target for 0.6s.
 
 Skill 2
 
@@ -312,7 +312,7 @@ Cooldown **13 Mana Cost: 75 s**
 
 Chip rushes for 2s, gaining up to 65% extra Movement Speed, after which he maintains the max speed for 2s.
 
-Chip's next Basic Attack will cause him to charge at the enemy, dealing 200 (+30% Total Magic Power) Magic Damage and knocking them back slightly.
+Chip's next Basic Attack will cause him to charge at the enemy, dealing 200 (+0.3 Total Magic Power) Magic Damage and knocking them back slightly.
 
 Skill 3
 
@@ -320,7 +320,7 @@ Skill 3
 
 Cooldown **70 Mana Cost: 110 s**
 
-Chip drops the Main Portal on an enemy hero, dealing 200 (+60% Total Magic Power) Magic Damage and briefly slowing them by 25%. The Main Portal deals 2 times the damage and immobilizes them for 1s after a delay. Meanwhile, he creates Connecting Portals near allied heroes 10 units away and behind the allied Base. The Main Portal and Connecting Portals last up to 15s.
+Chip drops the Main Portal on an enemy hero, dealing 200 (+0.6 Total Magic Power) Magic Damage and briefly slowing them by 25%. The Main Portal deals 2 times the damage and immobilizes them for 1s after a delay. Meanwhile, he creates Connecting Portals near allied heroes 10 units away and behind the allied Base. The Main Portal and Connecting Portals last up to 15s.
 
 **Connecting Portal:** Heroes (on both teams) can teleport from Connecting Portals to the Main Portal, and allied heroes gain Burst Movement Speed for 1.5s and a 500 shield.
 
@@ -349,20 +349,20 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Chip counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Chip
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+9.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+5.8%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Odette+4.7%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/arlott.webp)Arlott+4.5%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/floryn.webp)Floryn+8.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+5.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/odette.webp)Odette+5.2%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.5%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Chip skins
 
@@ -422,7 +422,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Zilong, Selena, Mathilda and Floryn.
+Over the last 30 days the toughest opponents are Helcurt, Zilong, Mathilda, Selena and Floryn.
 
 How do you play Chip?
 
@@ -430,7 +430,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Stronger 
 
 What is Chip’s win rate right now?
 
-48.23% at Mythical Glory over the last 7 days and 47.75% across all ranks over 30 days, as of 5 December 2026.
+48.24% at Mythical Glory over the last 7 days and 47.77% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Chip play?
 
@@ -442,7 +442,7 @@ Tier D, #115 of 133 heroes and #22 among tanks. In professional games over the l
 
 What is the best build for Chip?
 
-A full build: Rapid Boots, Fleeting Time, Chastise Pauldron, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Chastise Pauldron and Antique Cuirass first win 52.36% of matches.
+A full build: Rapid Boots, Fleeting Time, Chastise Pauldron, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Chastise Pauldron and Antique Cuirass first win 52.72% of matches.
 
 When was Chip last changed?
 

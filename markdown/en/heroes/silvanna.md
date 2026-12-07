@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.57% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.65% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
 3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
@@ -78,7 +78,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/hilda.webp)Hilda+2.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.2%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.9%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### More fighters on this lane
 
@@ -244,7 +244,7 @@ Passive
 
 ### Knightess' Resolve
 
-Silvanna's Basic Attacks deal 25 (+45% Total Physical Attack) (+75% Total Magic Power) Magic Damage.
+Silvanna's Basic Attacks deal 25 (+0.45 Total Physical Attack) (+0.75 Total Magic Power) Magic Damage.
 
 Silvanna's attacks apply a mark on enemy heroes for 5s on hit, each mark reducing their Hybrid Defense by 3-6 (up to 5 stacks).
 
@@ -256,7 +256,7 @@ Skill 1
 
 Cooldown **11 Mana Cost: 70 s**
 
-Silvanna dashes forward. Upon reaching the max range or hitting a non-Minion enemy, she swings her lance, dealing 250 (+100% Total Magic Power) Magic Damage to nearby enemies and stunning them for 1s.
+Silvanna dashes forward. Upon reaching the max range or hitting a non-Minion enemy, she swings her lance, dealing 250 (+1.0 Total Magic Power) Magic Damage to nearby enemies and stunning them for 1s.
 
 Skill 2
 
@@ -264,7 +264,7 @@ Skill 2
 
 Cooldown **5 Mana Cost: 35 s**
 
-Silvanna thrusts her lance in the target direction and spins it 6 times while gaining a 350 (+150% Total Magic Power) shield. Each spin deals 165 (+45% Total Magic Power) Magic Damage and slightly pulls targets toward the center. Silvanna spins 1 additional time for every 50% of extra Attack Speed she possesses.
+Silvanna thrusts her lance in the target direction and spins it 6 times while gaining a 350 (+1.5 Total Magic Power) shield. Each spin deals 165 (+0.45 Total Magic Power) Magic Damage and slightly pulls targets toward the center. Silvanna spins 1 additional time for every 50% of extra Attack Speed she possesses.
 
 The skill deals only 50% damage against Minions.
 
@@ -276,7 +276,7 @@ Ultimate
 
 Cooldown **52 Mana Cost: 130 s**
 
-Silvanna leaps to the target location and creates a Circle of Light upon landing, dealing 350 (+110% Total Magic Power) Magic Damage to enemies in the area, slowing them by 40% for 1.5s, and restraining the closest enemy hero to the area for 3.5s. (This skill cannot be interrupted.)
+Silvanna leaps to the target location and creates a Circle of Light upon landing, dealing 350 (+1.1 Total Magic Power) Magic Damage to enemies in the area, slowing them by 40% for 1.5s, and restraining the closest enemy hero to the area for 3.5s. (This skill cannot be interrupted.)
 
 Silvanna gains 100% Attack Speed and 40% Lifesteal when in the Circle.
 
@@ -303,7 +303,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/hilda.webp)Hilda+2.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.2%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.9%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## Silvanna skins
 
@@ -343,7 +343,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.57% at Mythical Glory over the last 7 days and 51.49% across all ranks over 30 days, as of 5 December 2026.
+50.65% at Mythical Glory over the last 7 days and 51.51% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -351,8 +351,8 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.8%) and wins 50.6%.
+Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.8%) and wins 50.6%.
 
 What is the best build for Silvanna?
 
-A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.82% of matches.
+A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.84% of matches.

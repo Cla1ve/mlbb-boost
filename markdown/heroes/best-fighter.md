@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие бойцы MLBB
 
-44 героя · Обновлено 5 декабря
+44 героя · Обновлено 6 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 59,0% побед и бан в 63,6% матчей Мифической славы за 7 дней. В списке 44 героя, из них 8 в тире S или A.
+Среди бойцов сейчас лидируют Маша, Фрейя и Калеа. Маша: 59,0% побед и бан в 63,1% матчей Мифической славы за 7 дней. В списке 44 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-63,6%
+63,1%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Победы
 
-52,5%
+52,6%
 
 Выбор
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-13,4%
+14,0%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Победы
 
-52,2%
+52,3%
 
 Выбор
 
@@ -207,7 +207,7 @@ S
 
 0,6%
 
-63,6%
+63,1%
 
 98,6%
 
@@ -217,11 +217,11 @@ S
 
 S
 
-52,5%
+52,6%
 
 1,3%
 
-13,4%
+14,0%
 
 90,1%
 
@@ -231,7 +231,7 @@ S
 
 S
 
-52,2%
+52,3%
 
 0,8%
 
@@ -245,11 +245,11 @@ S
 
 S
 
-53,4%
+53,5%
 
 0,6%
 
-10,6%
+9,9%
 
 72,4%
 
@@ -263,7 +263,7 @@ S
 
 1,3%
 
-9,2%
+9,0%
 
 67,6%
 
@@ -277,7 +277,7 @@ A
 
 0,6%
 
-2,5%
+2,4%
 
 42,7%
 
@@ -287,11 +287,11 @@ A
 
 A
 
-49,0%
+48,9%
 
-2,2%
+2,3%
 
-3,1%
+3,4%
 
 28,4%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-52,8%
+52,7%
 
 1,5%
 
-61,9%
+62,0%
 
 0,1%
 
@@ -399,11 +399,11 @@ B
 
 B
 
-50,9%
+51,0%
 
 0,8%
 
-21,0%
+20,0%
 
 7,9%
 
@@ -413,11 +413,11 @@ B
 
 C
 
-49,9%
+49,8%
 
 1,5%
 
-5,7%
+5,8%
 
 4,8%
 
@@ -431,7 +431,7 @@ C
 
 1,1%
 
-1,0%
+1,1%
 
 6,7%
 
@@ -441,11 +441,11 @@ C
 
 C
 
-48,0%
+47,9%
 
 0,7%
 
-1,1%
+1,2%
 
 7,1%
 
@@ -455,7 +455,7 @@ C
 
 C
 
-50,1%
+50,2%
 
 0,3%
 
@@ -469,7 +469,7 @@ C
 
 C
 
-57,3%
+57,4%
 
 0,6%
 
@@ -497,11 +497,11 @@ C
 
 C
 
-48,8%
+48,9%
 
-0,4%
+0,5%
 
-5,0%
+5,2%
 
 1,5%
 
@@ -511,7 +511,7 @@ C
 
 D
 
-47,9%
+48,0%
 
 0,8%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-48,5%
+48,4%
 
 0,5%
 
@@ -562,6 +562,34 @@ D
 1,2%
 
 27
+
+[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+
+D
+
+52,2%
+
+0,6%
+
+2,9%
+
+—
+
+28
+
+[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+
+D
+
+49,1%
+
+0,4%
+
+0,2%
+
+1,6%
+
+29
 
 [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
@@ -575,34 +603,6 @@ D
 
 1,5%
 
-28
-
-[![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
-
-D
-
-52,1%
-
-0,6%
-
-2,9%
-
-—
-
-29
-
-[![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
-
-D
-
-49,1%
-
-0,4%
-
-0,1%
-
-1,6%
-
 30
 
 [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
@@ -613,7 +613,7 @@ D
 
 0,6%
 
-1,3%
+1,4%
 
 0,3%
 
@@ -651,7 +651,7 @@ D
 
 D
 
-49,2%
+49,1%
 
 0,6%
 
@@ -689,20 +689,6 @@ D
 
 36
 
-[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
-
-D
-
-50,0%
-
-0,3%
-
-0,1%
-
-0,6%
-
-37
-
 [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 D
@@ -715,15 +701,29 @@ D
 
 —
 
+37
+
+[![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+
+D
+
+50,0%
+
+0,3%
+
+0,1%
+
+0,6%
+
 38
 
 [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 D
 
-47,4%
+47,5%
 
-0,5%
+0,4%
 
 0,2%
 
@@ -739,7 +739,7 @@ D
 
 0,3%
 
-0,5%
+0,6%
 
 —
 
@@ -767,7 +767,7 @@ D
 
 0,3%
 
-0,1%
+0,2%
 
 —
 
@@ -791,7 +791,7 @@ D
 
 D
 
-45,2%
+45,3%
 
 0,3%
 
@@ -805,7 +805,7 @@ D
 
 D
 
-45,0%
+45,1%
 
 0,3%
 
@@ -817,20 +817,20 @@ D
 
 -   [![](/images/mlbb/items/2013.webp)Топор войныу 19 из 44](https://boostmlbb.ru/items/war-axe.html)
 -   [![](/images/mlbb/items/2208.webp)Крылья королевыу 14 из 44](https://boostmlbb.ru/items/queens-wings.html)
--   [![](/images/mlbb/items/3009.webp)Удар охотникау 10 из 44](https://boostmlbb.ru/items/hunter-strike.html)
--   [![](/images/mlbb/items/3204.webp)Оракулу 9 из 44](https://boostmlbb.ru/items/oracle.html)
+-   [![](/images/mlbb/items/3204.webp)Оракулу 10 из 44](https://boostmlbb.ru/items/oracle.html)
+-   [![](/images/mlbb/items/3009.webp)Удар охотникау 9 из 44](https://boostmlbb.ru/items/hunter-strike.html)
 -   [![](/images/mlbb/items/3001.webp)Злобный рыку 8 из 44](https://boostmlbb.ru/items/malefic-roar.html)
 -   [![](/images/mlbb/items/3208.webp)Кираса грубой силыу 8 из 44](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 19 и «Оцепенение» у 9. Эмблема убийцы у 15, эмблема бойца у 14.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 19 и «Оцепенение» у 9. Эмблема бойца у 15, эмблема убийцы у 14.
 
 ## Кого брать в соло
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/argus.webp)Аргус57,2%](https://boostmlbb.ru/heroes/argus.html)
-2.  [![](/images/heroes/aldous.webp)Алдос53,5%](https://boostmlbb.ru/heroes/aldous.html)
-3.  [![](/images/heroes/hilda.webp)Хильда53,3%](https://boostmlbb.ru/heroes/hilda.html)
+2.  [![](/images/heroes/aldous.webp)Алдос53,6%](https://boostmlbb.ru/heroes/aldous.html)
+3.  [![](/images/heroes/hilda.webp)Хильда53,4%](https://boostmlbb.ru/heroes/hilda.html)
 4.  [![](/images/heroes/minsitthar.webp)Минситтар53,1%](https://boostmlbb.ru/heroes/minsitthar.html)
 5.  [![](/images/heroes/benedetta.webp)Бенедетта52,8%](https://boostmlbb.ru/heroes/benedetta.html)
 6.  [![](/images/heroes/silvanna.webp)Сильвана52,4%](https://boostmlbb.ru/heroes/silvanna.html)
@@ -844,13 +844,13 @@ D
 3.  [![](/images/heroes/phoveus.webp)Фовиус8 из 44](https://boostmlbb.ru/heroes/phoveus.html)
 4.  [![](/images/heroes/natalia.webp)Наталья7 из 44](https://boostmlbb.ru/heroes/natalia.html)
 5.  [![](/images/heroes/x-borg.webp)Икс.Борг7 из 44](https://boostmlbb.ru/heroes/x-borg.html)
-6.  [![](/images/heroes/odette.webp)Одетта6 из 44](https://boostmlbb.ru/heroes/odette.html)
+6.  [![](/images/heroes/sun.webp)Сан6 из 44](https://boostmlbb.ru/heroes/sun.html)
 
 ## Частые вопросы
 
 Кто лучший боец в MLBB сейчас?
 
-Маша: тир S, 59,0% побед, бан в 63,6% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 5 декабря 2026 года.
+Маша: тир S, 59,0% побед, бан в 63,1% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 6 декабря 2026 года.
 
 Что выбрать новичку среди бойцов?
 
@@ -858,12 +858,12 @@ D
 
 Каких бойцов чаще всего банят?
 
-Маша (63,6%), Сан (61,9%) и Лукас (21,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Маша (63,1%), Сан (62,0%) и Лукас (20,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько бойцов в Mobile Legends?
 
-44 из 133 героев на 5 декабря 2026 года. В списке все герои роли «Боец».
+44 из 133 героев на 6 декабря 2026 года. В списке все герои роли «Боец».
 
 Какие предметы чаще всего собирают на бойцах?
 
-В самой частой сборке героя чаще всего встречаются «Топор войны» (у 19 из 44), «Крылья королевы» (у 14 из 44) и «Удар охотника» (у 10 из 44). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Топор войны» (у 19 из 44), «Крылья королевы» (у 14 из 44) и «Оракул» (у 10 из 44). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

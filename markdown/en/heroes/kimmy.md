@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 47.96% win rate, tier A."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 47.92% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.0%
+47.9%
 
 Pick rate
 
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **47.9%**![](/images/ranks/Legend.webp)Legend
+3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -320,7 +320,7 @@ Passive
 
 ### Aerial Dominance
 
-Kimmy can move and aim in different directions while using her Spray Gun, but she cannot lock onto a specific target. Each Chemical Bolt deals (+18% Total Physical Attack) (+24% Total Magic Power) Magic Damage. Hitting enemy heroes or non-hero units restores 6 / 3 Starlium, respectively. At max Starlium, she continuously consumes it to enhance her Basic Attacks, making them deal (+22.5% Total Physical Attack) (+30% Total Magic Power) damage and pierce targets (enhanced Basic Attacks only benefit from 50% Spell Vamp).
+Kimmy can move and aim in different directions while using her Spray Gun, but she cannot lock onto a specific target. Each Chemical Bolt deals (+0.18 Total Physical Attack) (+0.24 Total Magic Power) Magic Damage. Hitting enemy heroes or non-hero units restores 6 / 3 Starlium, respectively. At max Starlium, she continuously consumes it to enhance her Basic Attacks, making them deal (+0.225 Total Physical Attack) (+0.3 Total Magic Power) damage and pierce targets (enhanced Basic Attacks only benefit from 50% Spell Vamp).
 
 Kimmy can keep moving while shooting and does not benefit from Attack Speed Bonus. Every 1% Attack Speed gained is converted to 1 Magic Power.
 
@@ -332,7 +332,7 @@ Skill 1
 
 Cooldown **14 s**
 
-Kimmy uses her jetpack to take flight, removing and becoming immune to slow effects. She can pass through terrain and gains 120% extra Movement Speed that decays over 1s. During the flight, she continuously fires 4 Chemical Bolts at nearby enemies, each dealing 20 (+25% Total Physical Attack) (+30% Total Magic Power) Magic Damage and slowing them by 50% for 0.5s.
+Kimmy uses her jetpack to take flight, removing and becoming immune to slow effects. She can pass through terrain and gains 120% extra Movement Speed that decays over 1s. During the flight, she continuously fires 4 Chemical Bolts at nearby enemies, each dealing 20 (+0.25 Total Physical Attack) (+0.3 Total Magic Power) Magic Damage and slowing them by 50% for 0.5s.
 
 Kimmy does not consume Starlium during flight.
 
@@ -342,7 +342,7 @@ Skill 2
 
 Cooldown **12 s**
 
-Kimmy fires a Starlium Beam in the target direction, immobilizing enemies in its path and dealing 300 (+50% Total Physical Attack) (+60% Total Magic Power) Magic Damage for 1s.
+Kimmy fires a Starlium Beam in the target direction, immobilizing enemies in its path and dealing 300 (+0.5 Total Physical Attack) (+0.6 Total Magic Power) Magic Damage for 1s.
 
 Each enemy hero hit grants 20 Starlium.
 
@@ -352,7 +352,7 @@ Ultimate
 
 Cooldown **50 s**
 
-Kimmy charges up and fires a Traction Pulse in the target direction. Upon hitting an enemy or reaching its max range, it explodes, dealing 150 (+45% Total Physical Attack) (+54% Total Magic Power) Magic Damage to nearby enemies and creating a force field that slows enemies within by 50%.
+Kimmy charges up and fires a Traction Pulse in the target direction. Upon hitting an enemy or reaching its max range, it explodes, dealing 150 (+0.45 Total Physical Attack) (+0.54 Total Magic Power) Magic Damage to nearby enemies and creating a force field that slows enemies within by 50%.
 
 After 1s, the field contracts, pulling enemy heroes within it to its center and dealing 15% of their current Max HP as Magic Damage. It also slows them by 50% for 2s. Each enemy hero hit grants Kimmy 40 Starlium.
 
@@ -375,7 +375,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### Who Kimmy counters
 
@@ -386,9 +386,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.0%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/ixia.webp)Ixia+1.7%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+1.5%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+1.4%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Kimmy skins
 
@@ -436,7 +436,7 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Hylos, Atlas, Uranus and Hilda.
+Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Uranus and Hilda.
 
 How do you play Kimmy?
 
@@ -444,7 +444,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-47.96% at Mythical Glory over the last 7 days and 48.25% across all ranks over 30 days, as of 5 December 2026.
+47.92% at Mythical Glory over the last 7 days and 48.20% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -452,11 +452,11 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.5%) and wins 48.0%.
+Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.5%) and wins 47.9%.
 
 What is the best build for Kimmy?
 
-A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 53.80% of matches.
+A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 54.05% of matches.
 
 When was Kimmy last changed?
 

@@ -50,13 +50,13 @@ Parts cost 1,330, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/freya.webp)Freya61.6%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Aulus56.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
--   [![](/images/heroes/fanny.webp)Fanny48.2%](https://boostmlbb.ru/en/heroes/fanny.html#build)
+-   [![](/images/heroes/freya.webp)Freya62.0%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Aulus56.7%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/fanny.webp)Fanny48.5%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth60.8%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Aldous62.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan57.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Roger55.2%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous61.8%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan58.2%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.1%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes

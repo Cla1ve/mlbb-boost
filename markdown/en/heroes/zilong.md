@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.01% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.0%
+45.1%
 
 Pick rate
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Zilong[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
@@ -240,9 +240,9 @@ Passive
 
 ### Dragon Flurry
 
-After dealing damage 3 time(s) with Basic Attacks or skills, Zilong triggers Dragon Flurry on the next Basic Attack, hitting the target 3 time(s). Each hit deals 80 (+30% Total Physical Attack) Basic Attack Damage and heals himself for 50 (+20% Total Physical Attack) HP.
+After dealing damage 3 time(s) with Basic Attacks or skills, Zilong triggers Dragon Flurry on the next Basic Attack, hitting the target 3 time(s). Each hit deals 80 (+0.3 Total Physical Attack) Basic Attack Damage and heals himself for 50 (+0.2 Total Physical Attack) HP.
 
-Zilong's Basic Attack deals 100 (+80% Total Physical Attack) Physical Damage.
+Zilong's Basic Attack deals 100 (+0.8 Total Physical Attack) Physical Damage.
 
 If the target's HP is below 50%, all damage dealt by Zilong's skills and Basic Attacks is increased by 30.
 
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **12 Mana Cost: 80 s**
 
-Zilong flings the target enemy over his head, dealing 250 (+80% Total Physical Attack) Physical Damage.
+Zilong flings the target enemy over his head, dealing 250 (+0.8 Total Physical Attack) Physical Damage.
 
 Skill 2
 
@@ -260,7 +260,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 40 s**
 
-Zilong lunges at the target enemy, dealing 250 (+60% Total Physical Attack) Physical Damage and reducing their Physical Defense by 15 for 2s.
+Zilong lunges at the target enemy, dealing 250 (+0.6 Total Physical Attack) Physical Damage and reducing their Physical Defense by 15 for 2s.
 
 The cooldown of Spear Strike is reset each time Zilong kills an enemy.
 
@@ -315,7 +315,7 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who counters Zilong
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Who Zilong counters
 
@@ -325,10 +325,10 @@ Improved Zilong's early and mid game combat ability.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/hilda.webp)Hilda+2.3%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.9%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.1%](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Zilong skins
 
@@ -368,7 +368,7 @@ Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he u
 
 Who counters Zilong in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Fanny and Xavier.
+Over the last 30 days the toughest opponents are X.Borg, Diggie, Cici, Fanny and Xavier.
 
 How do you play Zilong?
 
@@ -376,7 +376,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-45.01% at Mythical Glory over the last 7 days and 46.28% across all ranks over 30 days, as of 5 December 2026.
+45.06% at Mythical Glory over the last 7 days and 46.28% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Zilong play?
 
@@ -384,11 +384,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.3%) and wins 45.0%.
+Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.3%) and wins 45.1%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.60% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.40% of matches.
 
 When was Zilong last changed?
 

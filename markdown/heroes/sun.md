@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,76% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,71% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,8%
+52,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-61,9%
+62,0%
 
 Мифическая слава, 7 дней
 
@@ -252,7 +252,7 @@ B
 
 Перезарядка **6.5 Mana Cost: 70 с**
 
-Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+40% общей физической атаки) единиц физического урона врагам на его пути.
+Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+0.4 общей физической атаки) единиц физического урона врагам на его пути.
 
 При попадании по вражескому герою или монстру либо по достижении максимальной дальности Золотой посох превращается в двойника, который преследует врагов. Двойник наследует показатели Сана, наносит 60% от урона Сана и получает 150% урона в течение 5 сек.
 
@@ -264,7 +264,7 @@ B
 
 Перезарядка **6.5 Mana Cost: 70 с**
 
-Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+40% общей физической атаки) ед. физического урона врагам на своем пути.
+Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+0.4 общей физической атаки) ед. физического урона врагам на своем пути.
 
 Он призывает двойника на своей позиции, который наследует его показатели, наносит 60% урона и получает 150% урона в течение 5 сек.
 
@@ -276,7 +276,7 @@ B
 
 Перезарядка **5 Mana Cost: 40 с**
 
-Сан приказывает своим двойникам атаковать указанного врага вместе с ним, нанося цели 270 (+40% общей физической атаки) единиц физического урона и замедляя ее и врагов позади нее на 25% (может складываться) на 1.5 сек. Это считается уроном базовой атаки и может активировать эффекты атаки, но не может нанести критический удар.
+Сан приказывает своим двойникам атаковать указанного врага вместе с ним, нанося цели 270 (+0.4 общей физической атаки) единиц физического урона и замедляя ее и врагов позади нее на 25% (может складываться) на 1.5 сек. Это считается уроном базовой атаки и может активировать эффекты атаки, но не может нанести критический удар.
 
 Ультимейт
 
@@ -336,16 +336,16 @@ B
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Сан выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/terizla.webp)Тэризла+2,4%](https://boostmlbb.ru/heroes/terizla.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг+2,4%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,3%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/terizla.webp)Тэризла+2,4%](https://boostmlbb.ru/heroes/terizla.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд+2,3%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,3%](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Скины Сана
 
@@ -441,7 +441,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,76% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+52,71% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -449,7 +449,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,6% матчей (бан 61,9%) и выигрывает 52,8%.
+Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,7% матчей (бан 62,0%) и выигрывает 52,7%.
 
 Какая сборка на Сана лучшая?
 

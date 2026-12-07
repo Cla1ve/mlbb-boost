@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.66% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.67% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#41**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#32**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -76,9 +76,9 @@ Mythical Glory, 7 days
 
 ### Best teammates for Jawhead
 
--   [![](/images/heroes/belerick.webp)Belerick+1.9%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.8%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### More fighters on this lane
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **5 Mana Cost: 60 s**
 
-Jawhead launches up to 12 missiles at random nearby enemies over 5s, each missile dealing 135 (+30% Total Physical Attack) Physical Damage to the enemy hit.
+Jawhead launches up to 12 missiles at random nearby enemies over 5s, each missile dealing 135 (+0.3 Total Physical Attack) Physical Damage to the enemy hit.
 
 Skill 2
 
@@ -260,9 +260,9 @@ Skill 2
 
 Cooldown **15 Mana Cost: 80 s**
 
-Jawhead gains 30% Movement Speed and a 500 (+100% Total Physical Attack) shield for 5s.
+Jawhead gains 30% Movement Speed and a 500 (+1.0 Total Physical Attack) shield for 5s.
 
-**Use Again:** Jawhead flings the nearest unit (prioritizes heroes) to the target location, dealing 300 (+80% Total Physical Attack) Physical Damage to enemies in the area and stunning them for 0.5s. Can be used on allied heroes and they will not take damage.
+**Use Again:** Jawhead flings the nearest unit (prioritizes heroes) to the target location, dealing 300 (+0.8 Total Physical Attack) Physical Damage to enemies in the area and stunning them for 0.5s. Can be used on allied heroes and they will not take damage.
 
 Ultimate
 
@@ -270,7 +270,7 @@ Ultimate
 
 Cooldown **35 Mana Cost: 120 s**
 
-Jawhead charges into the target enemy hero, dealing 350 (+150% Total Physical Attack) Physical Damage and briefly stunning them. Enemies around the target are knocked back and dealt the same amount of damage. Jawhead is immune to control effects during the charge.
+Jawhead charges into the target enemy hero, dealing 350 (+1.5 Total Physical Attack) Physical Damage and briefly stunning them. Enemies around the target are knocked back and dealt the same amount of damage. Jawhead is immune to control effects during the charge.
 
 ## Jawhead patch history
 
@@ -292,9 +292,9 @@ Jawhead has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/belerick.webp)Belerick+1.9%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.8%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Jawhead skins
@@ -327,7 +327,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.66% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 5 December 2026.
+47.67% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -335,8 +335,8 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #125 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 47.7%.
+Tier D, #124 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.56% of matches.
+A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.53% of matches.

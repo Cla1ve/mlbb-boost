@@ -52,15 +52,17 @@ Golden Staff
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/freya.webp)Фрейя59,8%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/freya.webp)Фрейя60,1%](https://boostmlbb.ru/heroes/freya.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,3%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Сан58,4%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/sun.webp)Сан58,2%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса54,1%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Москов56,0%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри56,1%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби59,5%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/badang.webp)Баданг58,2%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/moskov.webp)Москов56,1%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри56,4%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар59,8%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо53,9%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо54,4%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 
 ## История
 
@@ -86,4 +88,4 @@ Golden Staff
 
 Каким героям собирать предмет «Золотой посох»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Клауд, Сан, Мелисса, Ханаби и Москов.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Фрейя, Клауд, Сан, Мелисса, Ханаби и Баданг.

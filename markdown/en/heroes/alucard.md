@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.47% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.46% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
 
@@ -245,7 +245,7 @@ Passive
 
 ### Pursuit
 
-After each skill cast, Alucard's next Basic Attack allows him to dash to the target and deal (+125% Total Physical Attack) Physical Damage.
+After each skill cast, Alucard's next Basic Attack allows him to dash to the target and deal (+1.25 Total Physical Attack) Physical Damage.
 
 **Demon Hunter:** Alucard deals 110% damage to creeps.
 
@@ -255,7 +255,7 @@ Skill 1
 
 Cooldown **8.5 s**
 
-Alucard jumps to the target area and slashes, dealing 270 (+85% Extra Physical Attack) Physical Damage to enemies within the area and slowing them by 40% for 2s.
+Alucard jumps to the target area and slashes, dealing 270 (+0.85 Extra Physical Attack) Physical Damage to enemies within the area and slowing them by 40% for 2s.
 
 Skill 2
 
@@ -263,7 +263,7 @@ Skill 2
 
 Cooldown **6 s**
 
-Alucard launches a whirling slash, dealing 345 (+120% Extra Physical Attack) Physical Damage to nearby enemies.
+Alucard launches a whirling slash, dealing 345 (+1.2 Extra Physical Attack) Physical Damage to nearby enemies.
 
 Ultimate
 
@@ -275,7 +275,7 @@ Cooldown **40 s**
 
 **Active:** Alucard absorbs the energy of enemies in the target area, reducing their Movement Speed by 30% and Hybrid Defense by 10. He gains 10 Hybrid Defense for each enemy hero hit and reduces the cooldown of his other skills to 50% for 6s.
 
-**Use Again:** Alucard releases a powerful shockwave forward, dealing 400 (+200% Extra Physical Attack) Physical Damage.
+**Use Again:** Alucard releases a powerful shockwave forward, dealing 400 (+2 Extra Physical Attack) Physical Damage.
 
 ## Alucard patch history
 
@@ -307,10 +307,10 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.8%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.4%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Alucard skins
 
@@ -358,7 +358,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.47% at Mythical Glory over the last 7 days and 49.17% across all ranks over 30 days, as of 5 December 2026.
+49.46% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Alucard play?
 
@@ -370,7 +370,7 @@ Tier D, #118 of 133 heroes and #40 among fighters. In professional games over th
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.64% of matches.
+A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.78% of matches.
 
 When was Alucard last changed?
 

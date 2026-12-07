@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.19% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.2%
+51.1%
 
 Pick rate
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.7%**![](/images/ranks/Epic.webp)Epic
+1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
 
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **9 Mana Cost: 55 s**
 
-Kadita summons an ocean wave to carry herself in the target direction and back, dealing 250 (+90% Total Magic Power) Magic Damage to enemies hit and slowing them by 30%. While inside the wave, she gains Control Immunity and 50% Damage Reduction. This skill can pass through obstacles and terrain.
+Kadita summons an ocean wave to carry herself in the target direction and back, dealing 250 (+0.9 Total Magic Power) Magic Damage to enemies hit and slowing them by 30%. While inside the wave, she gains Control Immunity and 50% Damage Reduction. This skill can pass through obstacles and terrain.
 
 **Use Again:** Kadita exits the wave without interrupting the wave's movement.
 
@@ -262,7 +262,7 @@ Skill 2
 
 Cooldown **8 Mana Cost: 75 s**
 
-After a short delay, Kadita summons an ocean wave to erupt at the target location, dealing 350 (+140% Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 1s.
+After a short delay, Kadita summons an ocean wave to erupt at the target location, dealing 350 (+1.4 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 1s.
 
 Kadita can cast this skill during Ocean Ode to summon an ocean wave beneath her with a shorter eruption delay.
 
@@ -272,7 +272,7 @@ Ultimate
 
 Cooldown **40 Mana Cost: 120 s**
 
-Kadita dives into the ground and sends ocean waves in all directions, each dealing 270 (+60% Total Magic Power) Magic Damage to enemies hit and slowing them by 30%. Enemies hit by multiple waves take increased damage. After a delay, the waves return to Kadita, each dealing 180 (+40% Total Magic Power) Magic Damage to enemies hit.
+Kadita dives into the ground and sends ocean waves in all directions, each dealing 270 (+0.6 Total Magic Power) Magic Damage to enemies hit and slowing them by 30%. Enemies hit by multiple waves take increased damage. After a delay, the waves return to Kadita, each dealing 180 (+0.4 Total Magic Power) Magic Damage to enemies hit.
 
 While underground, Kadita becomes untargetable and gains 60% Movement Speed.
 
@@ -315,9 +315,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.9%](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+1.6%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/diggie.webp)Diggie+1.2%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Kadita skins
 
@@ -411,7 +411,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-51.19% at Mythical Glory over the last 7 days and 50.96% across all ranks over 30 days, as of 5 December 2026.
+51.15% at Mythical Glory over the last 7 days and 50.93% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Kadita play?
 
@@ -419,11 +419,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #75 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.2%.
+Tier D, #75 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.1%.
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.61% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.72% of matches.
 
 When was Kadita last changed?
 

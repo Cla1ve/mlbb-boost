@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#71**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#72**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#16**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.0%**![](/images/ranks/Epic.webp)Epic
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -77,9 +77,9 @@ Mythical Glory, 7 days
 
 ### Best teammates for Gusion
 
--   [![](/images/heroes/lylia.webp)Lylia+1.5%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.4%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ### More assassins on this lane
@@ -285,7 +285,7 @@ Passive
 
 ### Dagger Specialist
 
-Each skill cast adds a rune to Gusion's dagger (stacks up to 4 times). Each stack enhances Gusion's next Basic Attack to deal additional damage equal to 3% of the target's Max HP and recover 50 (+25% Total Magic Power) HP for himself.
+Each skill cast adds a rune to Gusion's dagger (stacks up to 4 times). Each stack enhances Gusion's next Basic Attack to deal additional damage equal to 3% of the target's Max HP and recover 50 (+0.25 Total Magic Power) HP for himself.
 
 Skill 1
 
@@ -293,9 +293,9 @@ Skill 1
 
 Cooldown **9 Mana Cost: 50 s**
 
-Gusion throws a dagger in the target direction, dealing 200 (+50% Total Magic Power) Magic Damage to the first enemy hit and marking them.
+Gusion throws a dagger in the target direction, dealing 200 (+0.5 Total Magic Power) Magic Damage to the first enemy hit and marking them.
 
-**Use Again:** Gusion moves behind the marked enemy, dealing 200 (+100% Total Magic Power) Magic Damage to them. This skill cannot be interrupted while Gusion is moving behind the marked enemy.
+**Use Again:** Gusion moves behind the marked enemy, dealing 200 (+1 Total Magic Power) Magic Damage to them. This skill cannot be interrupted while Gusion is moving behind the marked enemy.
 
 Skill 2
 
@@ -303,9 +303,9 @@ Skill 2
 
 Cooldown **9 Mana Cost: 60 s**
 
-Gusion throws a volley of daggers in the target direction, each dealing 100 (+40% Total Magic Power) Magic Damage to enemies hit and slowing them by 6% for 2s (when hit by multiple daggers, the slow effect can stack up to 30%).
+Gusion throws a volley of daggers in the target direction, each dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies hit and slowing them by 6% for 2s (when hit by multiple daggers, the slow effect can stack up to 30%).
 
-**Use Again:** Gusion recalls the daggers, each dealing 65 (+40% Total Magic Power) Magic Damage to enemies in its path.
+**Use Again:** Gusion recalls the daggers, each dealing 65 (+0.4 Total Magic Power) Magic Damage to enemies in its path.
 
 Ultimate
 
@@ -337,9 +337,9 @@ Gusion has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lylia.webp)Lylia+1.5%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.4%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Gusion skins
@@ -412,7 +412,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.95% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 5 December 2026.
+48.95% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Gusion play?
 
@@ -420,8 +420,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #71 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.8% of matches (banned in 1.9%) and wins 49.0%.
+Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.8% of matches (banned in 1.9%) and wins 49.0%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.43% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.49% of matches.

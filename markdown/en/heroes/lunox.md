@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.98% win rate, tier C."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.00% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-2.0%
+1.9%
 
 Mythical Glory, 7 days
 
--   [**#45**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#44**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#11**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.6%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
-3.  **51.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **51.8%**![](/images/ranks/Epic.webp)Epic
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lunox[All counters](https://boostmlbb.ru/#draft)
 
@@ -303,7 +303,7 @@ Skill 1
 
 Cooldown **2 Mana Cost: 30 s**
 
-Lunox summons a rain of starlight upon nearby enemies, dealing 200 (+110% Total Magic Power) Magic Damage. The starlight then returns to Lunox, each recovering 75 (+30% Total Magic Power) HP to her (doubled when hitting enemy heroes).
+Lunox summons a rain of starlight upon nearby enemies, dealing 200 (+1.1 Total Magic Power) Magic Damage. The starlight then returns to Lunox, each recovering 75 (+0.3 Total Magic Power) HP to her (doubled when hitting enemy heroes).
 
 This skill shares a cooldown with Chaos Assault. It grants Power of Order and ends the Power of Chaos state.
 
@@ -313,7 +313,7 @@ Skill 2
 
 Cooldown **2 Mana Cost: 30 s**
 
-Lunox unleashes Chaos Energy at a target enemy, dealing 250 (+120% Total Magic Power) (+ 3.5% target's Max HP) Magic Damage (+ 2.1% against creeps).
+Lunox unleashes Chaos Energy at a target enemy, dealing 250 (+1.2 Total Magic Power) (+ 3.5% target's Max HP) Magic Damage (+ 2.1% against creeps).
 
 This skill shares its cooldown with Starlight Pulse. Using it grants Power of Chaos and ends the Power of Order state.
 
@@ -323,7 +323,7 @@ Skill 3
 
 Cooldown **10 Mana Cost: 70 s**
 
-Lunox channels the power of Order and Chaos in the target direction, dealing 300 (+150% Total Magic Power) Magic Damage to enemies in its path and slowing them by 40% for 2s.
+Lunox channels the power of Order and Chaos in the target direction, dealing 300 (+1.5 Total Magic Power) Magic Damage to enemies in its path and slowing them by 40% for 2s.
 
 Ultimate
 
@@ -387,10 +387,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.3%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+4.3%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/granger.webp)Granger+2.0%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Lunox skins
 
@@ -422,7 +422,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.98% at Mythical Glory over the last 7 days and 51.71% across all ranks over 30 days, as of 5 December 2026.
+52.00% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lunox play?
 
@@ -430,11 +430,11 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #45 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 2.0%) and wins 52.0%.
+Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 1.9%) and wins 52.0%.
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Divine Glaive and Genius Wand first win 54.26% of matches.
+A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.37% of matches.
 
 When was Lunox last changed?
 

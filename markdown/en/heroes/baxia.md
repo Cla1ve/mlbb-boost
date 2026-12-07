@@ -1,6 +1,6 @@
 ---
 title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.41% win rate, tier D."
+description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.4%
+45.5%
 
 Pick rate
 
@@ -63,9 +63,9 @@ Mythical Glory, 7 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **47.1%**![](/images/ranks/Legend.webp)Legend
-3.  **45.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **45.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **45.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -251,9 +251,9 @@ Skill 1
 
 Cooldown **18 Mana Cost: 100 s**
 
-Baxia retracts himself into his shield and accelerates forward. When hitting an enemy unit, he will deal 300 (+60% Total Magic Power) Magic Damage to it and nearby enemies, stunning the target for 0.8s and slightly knocking nearby enemies back.
+Baxia retracts himself into his shield and accelerates forward. When hitting an enemy unit, he will deal 300 (+0.6 Total Magic Power) Magic Damage to it and nearby enemies, stunning the target for 0.8s and slightly knocking nearby enemies back.
 
-During the process of accelerating forward, use this skill again to launch Baxia upward so that he can cross obstacles and enemy minions. When leaping up, if there is an enemy hero under Baxia, he will strike this hero, dealing 375 (+75% Total Magic Power) Magic Damage to this hero and nearby enemies, stunning the target hit for 1.5s, and slightly knocking other nearby enemy targets back.
+During the process of accelerating forward, use this skill again to launch Baxia upward so that he can cross obstacles and enemy minions. When leaping up, if there is an enemy hero under Baxia, he will strike this hero, dealing 375 (+0.75 Total Magic Power) Magic Damage to this hero and nearby enemies, stunning the target hit for 1.5s, and slightly knocking other nearby enemy targets back.
 
 Skill 2
 
@@ -261,7 +261,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 20 s**
 
-Baxia throws out his shield, dealing 120 (+100% Total Magic Power) (+ 5% target's Max HP) Magic Damage to enemies along the way, marking them for 5s, and slowing them by 50% for 1s. The shield disappears upon hitting the first enemy hero or creep.
+Baxia throws out his shield, dealing 120 (+1 Total Magic Power) (+ 5% target's Max HP) Magic Damage to enemies along the way, marking them for 5s, and slowing them by 50% for 1s. The shield disappears upon hitting the first enemy hero or creep.
 
 Baxia can cast the skill again in a short while. If an enemy hero or creep is hit by the skill, the skill's cooldown will be reduced to 15%.
 
@@ -271,7 +271,7 @@ Ultimate
 
 Cooldown **40 Mana Cost: 150 s**
 
-Baxia holds his shield to the front and begins sprinting frantically, gaining 30% extra Movement Speed for 10s while leaving a lava path behind. Enemies on the path will take 40 (+30% Total Magic Power) Magic Damage and be slowed by 15% for 0.5s every 0.5s.
+Baxia holds his shield to the front and begins sprinting frantically, gaining 30% extra Movement Speed for 10s while leaving a lava path behind. Enemies on the path will take 40 (+0.3 Total Magic Power) Magic Damage and be slowed by 15% for 0.5s every 0.5s.
 
 For the duration, the Damage Reduction effect from Baxia Mark is increased to 200%.
 
@@ -292,7 +292,7 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who counters Baxia
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Baxia counters
 
@@ -302,10 +302,10 @@ Reduced Baxia's damage output and jungling speed.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+11.0%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Granger+8.2%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Floryn+7.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/ixia.webp)Ixia+3.8%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+10.9%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Granger+7.8%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Ixia+4.1%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Baxia skins
 
@@ -331,7 +331,7 @@ Now Black Dragon has assigned his best assassins to kill the Great Dragon. Baxia
 
 Who counters Baxia in MLBB?
 
-Over the last 30 days the toughest opponents are Obsidia, Alice, Saber, Zhask and Minsitthar.
+Over the last 30 days the toughest opponents are Obsidia, Alice, Saber, Zhask and Argus.
 
 How do you play Baxia?
 
@@ -339,7 +339,7 @@ Level "Shield of Spirit" first and take the ultimate whenever it is available. E
 
 What is Baxia’s win rate right now?
 
-45.41% at Mythical Glory over the last 7 days and 45.78% across all ranks over 30 days, as of 5 December 2026.
+45.45% at Mythical Glory over the last 7 days and 45.80% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Baxia play?
 
@@ -347,11 +347,11 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #114 of 133 heroes and #21 among tanks. In professional games over the last month Baxia is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.1%) and wins 45.4%.
+Tier D, #114 of 133 heroes and #21 among tanks. In professional games over the last month Baxia is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.1%) and wins 45.5%.
 
 What is the best build for Baxia?
 
-A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Cursed Helmet, Chastise Pauldron and Radiant Armor first win 54.40% of matches.
+A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Cursed Helmet, Chastise Pauldron and Radiant Armor first win 54.64% of matches.
 
 When was Baxia last changed?
 

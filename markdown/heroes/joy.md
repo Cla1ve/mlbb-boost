@@ -1,6 +1,6 @@
 ---
 title: "Джой MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,64% побед, тир D."
+description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,59% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/joy.html
 language: ru
 ---
@@ -25,12 +25,12 @@ D
 
 Баны
 
-0,2%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№105**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **47,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джой[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -238,9 +238,9 @@ D
 
 ### Хм, Джой сердится!
 
-Джой становится сердитой каждый раз, когда ее навык попадает во врага, не являющегося миньоном, нанося 100 (+80% общей магической силы) единиц магического урона и увеличивая свою скорость передвижения на 60%, которая спадет в течение 4 сек. (попадание в кристалл леонинов также дает эффект скорости передвижения). Перезарядка эффекта для каждой цели: 4 сек.
+Джой становится сердитой каждый раз, когда ее навык попадает во врага, не являющегося миньоном, нанося 100 (+0.8 общей магической силы) единиц магического урона и увеличивая свою скорость передвижения на 60%, которая спадет в течение 4 сек. (попадание в кристалл леонинов также дает эффект скорости передвижения). Перезарядка эффекта для каждой цели: 4 сек.
 
-Базовая атака Джой наносит 65 (+65% общей физической атаки) (+65% общей магической силы) единиц магического урона.
+Базовая атака Джой наносит 65 (+0.65 общей физической атаки) (+0.65 общей магической силы) единиц магического урона.
 
 1-й навык
 
@@ -248,7 +248,7 @@ D
 
 Перезарядка **4 с**
 
-Джой призывает кристалл леонинов в указанном месте, нанося 200 (+40% общей магической силы) единиц магического урона ближайшим врагам и замедляя их на 30% на 1 сек. Кристалл леонинов действует до 2 сек.
+Джой призывает кристалл леонинов в указанном месте, нанося 200 (+0.4 общей магической силы) единиц магического урона ближайшим врагам и замедляя их на 30% на 1 сек. Кристалл леонинов действует до 2 сек.
 
 2-й навык
 
@@ -256,7 +256,7 @@ D
 
 Перезарядка **0.132 с**
 
-Джой бросается в указанном направлении, нанося 120 (+40% общей магической силы) единиц магического урона врагам на ее пути. Попадание по врагу или по кристаллу леонинов позволяет Джой применить этот навык снова в течение 0.8 сек. и получить 1 энергию ритма. Применение этого навыка в такт увеличивает урон навыка на 100% и дает 80 (+60% общей магической силы) ед. щита, который длится 3 сек.
+Джой бросается в указанном направлении, нанося 120 (+0.4 общей магической силы) единиц магического урона врагам на ее пути. Попадание по врагу или по кристаллу леонинов позволяет Джой применить этот навык снова в течение 0.8 сек. и получить 1 энергию ритма. Применение этого навыка в такт увеличивает урон навыка на 100% и дает 80 (+0.6 общей магической силы) ед. щита, который длится 3 сек.
 
 Этот навык можно применять до 4 раз подряд.
 
@@ -264,7 +264,7 @@ D
 
 ### Ха, до мурашек!
 
-Джой получает 15 (+10% общей магической силы) Гибридная защита и 30% скорости передвижения. В течение следующих 3 сек. она пульсирует 8 р., каждый раз нанося 120 (+40% общей магической силы) единиц магического урона ближайшим врагам.
+Джой получает 15 (+0.1 общей магической силы) Гибридная защита и 30% скорости передвижения. В течение следующих 3 сек. она пульсирует 8 р., каждый раз нанося 120 (+0.4 общей магической силы) единиц магического урона ближайшим врагам.
 
 Каждое применение "Мяу, ритм Джой!" в такт увеличивает урон этого навыка на 40%. Если попасть навыком "Мяу, ритм Джой!" в каждый такт, то достигается идеальный ритм, и Джой также получает 40% вампиризма от навыков, пока этот навык активен.
 
@@ -284,20 +284,20 @@ D
 
 ### Кто контрит Джой
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 ### Кого контрит Джой
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### С кем Джой выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/leomord.webp)Леоморд+4,5%](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/hayabusa.webp)Хаябуса+4,4%](https://boostmlbb.ru/heroes/hayabusa.html)
+-   [![](/images/heroes/leomord.webp)Леоморд+4,1%](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса+3,5%](https://boostmlbb.ru/heroes/hayabusa.html)
 -   [![](/images/heroes/nolan.webp)Нолан+3,5%](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/fanny.webp)Фанни+3,5%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+2,9%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Скины Джой
 
@@ -387,7 +387,7 @@ D
 
 Кто контрит Джой в MLBB?
 
-За последние 30 дней Джой чаще всего обыгрывают Сан, Лолита, Ив, Икс.Борг и Лилия.
+За последние 30 дней Джой чаще всего обыгрывают Сан, Лолита, Икс.Борг, Ив и Лилия.
 
 Как играть за Джой?
 
@@ -395,7 +395,7 @@ D
 
 Какой процент побед у Джой сейчас?
 
-50,64% в Мифической славе за последние 7 дней и 49,01% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+50,59% в Мифической славе за последние 7 дней и 49,08% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Джой?
 
@@ -403,11 +403,11 @@ D
 
 Стоит ли брать Джой в текущей мете?
 
-Тир D, 106-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,2%) и выигрывает 50,6%.
+Тир D, 105-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,3%) и выигрывает 50,6%.
 
 Какая сборка на Джой лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Концентрированная энергия», «Священный кристалл», «Божественный меч», «Пылающий жезл» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 54,84% матчей.
+Полная сборка: «Сапоги заклинателя», «Концентрированная энергия», «Священный кристалл», «Божественный меч», «Пылающий жезл» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 55,53% матчей.
 
 Когда последний раз меняли Джой?
 

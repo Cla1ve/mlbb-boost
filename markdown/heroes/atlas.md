@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 49,09% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 49,11% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-7,1%
+6,9%
 
 Мифическая слава, 7 дней
 
@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Сборка на Атласа
 
@@ -290,7 +290,7 @@ S
 
 При каждом использовании навыка Атлас создает вокруг себя "Холодное дыхание" на 4 сек. Враги под действием "Холодного дыхания" будут постепенно замедляться в течение 2 сек., после чего заморозятся на 0.5 сек.
 
-Атлас получает 20 (+0.5% доп. макс. ОЗ) доп. Гибридная защита, когда существует "Холодное дыхание".
+Атлас получает 20 (+0.005 доп. макс. ОЗ) доп. Гибридная защита, когда существует "Холодное дыхание".
 
 1-й навык
 
@@ -298,7 +298,7 @@ S
 
 Перезарядка **7 Mana Cost: 60 с**
 
-Атлас бьет по земле и вызывает 3 взрыва, нанося врагам 400 (+100% общей магической силы) единиц магического урона.
+Атлас бьет по земле и вызывает 3 взрыва, нанося врагам 400 (+1 общей магической силы) единиц магического урона.
 
 **Извлеченное состояние:** если Атлас находится вне Механического стража, они оба одновременно используют "Истребление".
 
@@ -308,7 +308,7 @@ S
 
 Перезарядка **0 Mana Cost: 75 с**
 
-Атлас входит в извлеченное состояние, получая 30% скорости передвижения и иммунитет к эффектам замедления. В этом состоянии механический страж будет следовать за Атласом с увеличенной скоростью (можно контролировать лишь подавлением). Когда они встретятся, Атлас вернется к стражу, нанося 320 (+80% общей магической силы) единиц мaгического урона врагам вблизи и оглушая их на 0.8 сек.
+Атлас входит в извлеченное состояние, получая 30% скорости передвижения и иммунитет к эффектам замедления. В этом состоянии механический страж будет следовать за Атласом с увеличенной скоростью (можно контролировать лишь подавлением). Когда они встретятся, Атлас вернется к стражу, нанося 320 (+0.8 общей магической силы) единиц мaгического урона врагам вблизи и оглушая их на 0.8 сек.
 
 **Извлеченное состояние:** Атлас и его страж имеют одинаковую шкалу ОЗ и получают 50% снижения урона в этом состоянии.
 
@@ -318,9 +318,9 @@ S
 
 Перезарядка **55 Mana Cost: 130 с**
 
-Атлас набрасывает цепи на всех ближайших героев и начинает подготовку (можно прервать только подавлением), нанося 225 (+75% общей магической силы) единиц мaгического урона пораженным вражеским героям и замедляя их на 40% на 3 сек.
+Атлас набрасывает цепи на всех ближайших героев и начинает подготовку (можно прервать только подавлением), нанося 225 (+0.75 общей магической силы) единиц мaгического урона пораженным вражеским героям и замедляя их на 40% на 3 сек.
 
-**Отпускание навыка во время подготовки:** Атлас притянет цели к себе и бросит их в указанное место, нанося 360 (+180% общей магической силы) единиц мaгического урона.
+**Отпускание навыка во время подготовки:** Атлас притянет цели к себе и бросит их в указанное место, нанося 360 (+1.8 общей магической силы) единиц мaгического урона.
 
 Использование навыка в извлеченном состоянии: механический страж вернется к Атласу немедленно, но эффект оглушения будет заменен на 40% эффекта замедления.
 
@@ -403,16 +403,16 @@ S
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### С кем Атлас выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+7,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+5,6%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/diggie.webp)Дигги+3,9%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+3,6%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+7,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+5,7%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+3,9%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,8%](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Скины Атласа
 
@@ -456,7 +456,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-49,09% в Мифической славе за последние 7 дней и 50,51% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+49,11% в Мифической славе за последние 7 дней и 50,44% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -464,11 +464,11 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 16,5% матчей (бан 7,1%) и выигрывает 49,1%.
+Тир S, 8-е место из 133 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 16,2% матчей (бан 6,9%) и выигрывает 49,1%.
 
 Какая сборка на Атласа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Наплечник наказания», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Господство льда», «Наплечник наказания» и «Древняя кираса» выигрывают 55,87% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Наплечник наказания», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Господство льда», «Наплечник наказания» и «Древняя кираса» выигрывают 55,82% матчей.
 
 Когда последний раз меняли Атласа?
 

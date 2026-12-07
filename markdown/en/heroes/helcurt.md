@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.6%
+2.7%
 
 Mythical Glory, 7 days
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
+3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Helcurt[All counters](https://boostmlbb.ru/#draft)
 
@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Best teammates for Helcurt
 
--   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/akai.webp)Akai+3.0%](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
@@ -244,7 +244,7 @@ Passive
 
 ### Shadow of Styx
 
-Helcurt remains in Prowler state until spotted by the enemy team, gaining 15% extra Movement Speed, and continuously regenerating (+30% Total Physical Attack) HP if he has not dealt any damage.
+Helcurt remains in Prowler state until spotted by the enemy team, gaining 15% extra Movement Speed, and continuously regenerating (+0.3 Total Physical Attack) HP if he has not dealt any damage.
 
 He gains 50% extra Attack Speed and 50% extra Movement Speed (decreasing over time) for 4s upon being spotted and leaves Prowler state 0.75s later.
 
@@ -258,7 +258,7 @@ Cooldown **15 s**
 
 **Passive:** When Helcurt is in the Prowler state, Terrify also affects enemy heroes hit and briefly reveals them. Its cooldown decreases 3 times as fast as normal.
 
-**Active:** Helcurt blinks to the target location and deals 150 (+70% Total Physical Attack) Physical Damage to enemies in the area, reducing their Movement Speed by 60% for 0.75s.
+**Active:** Helcurt blinks to the target location and deals 150 (+0.7 Total Physical Attack) Physical Damage to enemies in the area, reducing their Movement Speed by 60% for 0.75s.
 
 Skill 2
 
@@ -268,7 +268,7 @@ Cooldown **4 s**
 
 **Passive:** Helcurt gains 1 Deadly Stinger for every 1.5s spent in Prowler state or on each Basic Attack. Up to 5 Deadly Stingers can be stored.
 
-**Active:** Helcurt fires all Deadly Stingers forward, each dealing 180 (+50% Extra Physical Attack) Physical Damage to enemies (minions and creeps take only 70% of the damage).
+**Active:** Helcurt fires all Deadly Stingers forward, each dealing 180 (+0.5 Extra Physical Attack) Physical Damage to enemies (minions and creeps take only 70% of the damage).
 
 Deadly Stinger counts as a Basic Attack but cannot Crit.
 
@@ -296,13 +296,13 @@ Helcurt has not changed on the live server since November 4, 2025.
 
 ### Who Helcurt counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Best teammates for Helcurt
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/akai.webp)Akai+3.0%](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
@@ -385,7 +385,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.79% at Mythical Glory over the last 7 days and 47.85% across all ranks over 30 days, as of 5 December 2026.
+46.79% at Mythical Glory over the last 7 days and 47.86% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -393,8 +393,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 2.6%) and wins 46.8%.
+Tier D, #95 of 133 heroes and #21 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 2.7%) and wins 46.8%.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.88% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.83% of matches.

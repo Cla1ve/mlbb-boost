@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,07% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,10% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -25,12 +25,12 @@ D
 
 Баны
 
-0,1%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№88**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,13 +62,13 @@ D
 1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Руби[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
@@ -313,7 +313,7 @@ D
 
 Перезарядка **4 Mana Cost: 25 с**
 
-Руби взмахивает косой, нанося 280 (+110% общей физической атаки) единиц физического урона пораженным врагам. Затем она выпускает ударную волну в том же направлении, нанося 140 (+55% общей физической атаки) единиц физического урона пораженным врагам и замедляя их на 40% на 1 сек.
+Руби взмахивает косой, нанося 280 (+1.1 общей физической атаки) единиц физического урона пораженным врагам. Затем она выпускает ударную волну в том же направлении, нанося 140 (+0.55 общей физической атаки) единиц физического урона пораженным врагам и замедляя их на 40% на 1 сек.
 
 2-й навык
 
@@ -321,7 +321,7 @@ D
 
 Перезарядка **7 Mana Cost: 50 с**
 
-Руби дважды взмахивает гигантской косой вокруг себя, каждый раз нанося 60 (+55% общей физической атаки) единиц физического урона ближайшим врагам, оглушая их на 0.5 сек. и медленно притягивая к себе.
+Руби дважды взмахивает гигантской косой вокруг себя, каждый раз нанося 60 (+0.55 общей физической атаки) единиц физического урона ближайшим врагам, оглушая их на 0.5 сек. и медленно притягивая к себе.
 
 Ультимейт
 
@@ -329,7 +329,7 @@ D
 
 Перезарядка **40 Mana Cost: 80 с**
 
-Руби атакует косой в указанном направлении, нанося 600 (+200% общей физической атаки) единиц физического урона пораженным врагам, притягивая их к себе и оглушая на 0.5 сек.
+Руби атакует косой в указанном направлении, нанося 600 (+2 общей физической атаки) единиц физического урона пораженным врагам, притягивая их к себе и оглушая на 0.5 сек.
 
 ## Изменения Руби в патчах
 
@@ -359,7 +359,7 @@ D
 
 ### Кто контрит Руби
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Кого контрит Руби
 
@@ -369,8 +369,8 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/faramis.webp)Фарамис+2,0%](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/sun.webp)Сан+1,5%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,6%](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/julian.webp)Джулиан+1,4%](https://boostmlbb.ru/heroes/julian.html)
 
@@ -404,7 +404,7 @@ D
 
 Кто контрит Руби в MLBB?
 
-За последние 30 дней Руби чаще всего обыгрывают Сан, Глу, Аргус, Карина и Люнокс.
+За последние 30 дней Руби чаще всего обыгрывают Глу, Сан, Аргус, Карина и Люнокс.
 
 Как играть за Руби?
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Руби сейчас?
 
-49,07% в Мифической славе за последние 7 дней и 49,12% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+49,10% в Мифической славе за последние 7 дней и 49,13% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Руби?
 
@@ -420,11 +420,11 @@ D
 
 Стоит ли брать Руби в текущей мете?
 
-Тир D, 89-е место из 133 героев и 29-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,1%) и выигрывает 49,1%.
+Тир D, 88-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 49,1%.
 
 Какая сборка на Руби лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Кираса грубой силы» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 56,67% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Кираса грубой силы» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 56,69% матчей.
 
 Когда последний раз меняли Руби?
 

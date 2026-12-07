@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.37% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.43% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-32.0%
+31.9%
 
 Mythical Glory, 7 days
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
 
@@ -343,11 +343,11 @@ Skill 1
 
 Cooldown **5 Mana Cost: 40 s**
 
-Eudora casts Forked Lightning in a fan-shaped area, dealing 275 (+100% Total Magic Power) Magic Damage (increased to 200% against minions) to enemies within.
+Eudora casts Forked Lightning in a fan-shaped area, dealing 275 (+1 Total Magic Power) Magic Damage (increased to 200% against minions) to enemies within.
 
 When hitting targets affected by Superconductor, Eudora forms a lightning chain with the target, gaining 40% Movement Speed during the chain for up to 1s.
 
-The lightning chain deals 10 (+4% Total Magic Power) Magic Damage over time and an additional 275 (+100% Total Magic Power) Magic Damage when it ends. If this hit lands, it reduces this skill's cooldown by 50%.
+The lightning chain deals 10 (+0.04 Total Magic Power) Magic Damage over time and an additional 275 (+1 Total Magic Power) Magic Damage when it ends. If this hit lands, it reduces this skill's cooldown by 50%.
 
 Skill 2
 
@@ -355,7 +355,7 @@ Skill 2
 
 Cooldown **11 Mana Cost: 80 s**
 
-Eudora hurls an orb of lightning at the target enemy, reducing their Magic Defense by 10 for 1.8s, dealing 300 (+50% Total Magic Power) Magic Damage, and stunning them for 1s.
+Eudora hurls an orb of lightning at the target enemy, reducing their Magic Defense by 10 for 1.8s, dealing 300 (+0.5 Total Magic Power) Magic Damage, and stunning them for 1s.
 
 If the target is affected by Superconductor, the lightning orb reduces nearby enemies' Magic Defense, deals AOE damage centered on the target, and stuns all nearby enemies.
 
@@ -365,9 +365,9 @@ Ultimate
 
 Cooldown **32 Mana Cost: 130 s**
 
-Eudora calls down lightning on the target area, dealing 540 (+145% Total Magic Power) Magic Damage to targets at the center. A second strike then deals 270 (+90% Total Magic Power) Magic Damage to enemies in the outer area.
+Eudora calls down lightning on the target area, dealing 540 (+1.45 Total Magic Power) Magic Damage to targets at the center. A second strike then deals 270 (+0.9 Total Magic Power) Magic Damage to enemies in the outer area.
 
-When Thunder's Wrath hits a target affected by Superconductor, it triggers a Thunderburst at the target's location after a short delay, dealing 300 (+100% Total Magic Power) Magic Damage to them.
+When Thunder's Wrath hits a target affected by Superconductor, it triggers a Thunderburst at the target's location after a short delay, dealing 300 (+1 Total Magic Power) Magic Damage to them.
 
 ## Eudora patch history
 
@@ -457,7 +457,7 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
@@ -518,7 +518,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.37% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 5 December 2026.
+50.43% at Mythical Glory over the last 7 days and 50.23% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Eudora play?
 
@@ -526,11 +526,11 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.3% of matches (banned in 32.0%) and wins 50.4%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 48.1% of matches (banned in 31.9%) and wins 50.4%.
 
 What is the best build for Eudora?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Genius Wand and Blood Wings first win 54.27% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Genius Wand and Blood Wings first win 54.41% of matches.
 
 When was Eudora last changed?
 

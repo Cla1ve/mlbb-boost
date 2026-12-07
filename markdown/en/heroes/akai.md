@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.62% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.66% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Akai[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Akai build
 
@@ -239,9 +239,9 @@ Passive
 
 ### Tai Chi
 
-Akai gains a 25 (+5% Max HP) shield for 4s on each skill cast.
+Akai gains a 25 (+0.05 Max HP) shield for 4s on each skill cast.
 
-His skills apply a Mark to targets. His next Basic Attack against a marked target deals 35 (+6% Max HP) extra Physical Damage.
+His skills apply a Mark to targets. His next Basic Attack against a marked target deals 35 (+0.06 Max HP) extra Physical Damage.
 
 Skill 1
 
@@ -249,7 +249,7 @@ Skill 1
 
 Cooldown **11 Mana Cost: 50 s**
 
-Akai charges in the target direction, dealing 300 (+50% Total Physical Attack) Physical Damage to enemies along the way.
+Akai charges in the target direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemies along the way.
 
 Upon hitting an enemy hero, he knocks them airborne for 0.5s and can roll once in the joystick's direction.
 
@@ -261,7 +261,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 50 s**
 
-Akai slams his body into the ground, dealing 270 (+6% Max HP) Physical Damage to nearby enemies and slowing them by 45% for 2s.
+Akai slams his body into the ground, dealing 270 (+0.06 Max HP) Physical Damage to nearby enemies and slowing them by 45% for 2s.
 
 Ultimate
 
@@ -269,7 +269,7 @@ Ultimate
 
 Cooldown **55 Mana Cost: 120 s**
 
-Akai spins for 4s, continuously dealing 100 (+50% Total Physical Attack) Physical Damage to nearby enemies and knocking them back. Knocked-back enemy heroes also knock back any enemy heroes they collide with.
+Akai spins for 4s, continuously dealing 100 (+0.5 Total Physical Attack) Physical Damage to nearby enemies and knocking them back. Knocked-back enemy heroes also knock back any enemy heroes they collide with.
 
 Upon casting, Akai removes all debuffs and gains slow immunity. While spinning, his Movement Speed gradually increases to 70%.
 
@@ -327,10 +327,10 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.1%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+3.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+2.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Akai skins
 
@@ -444,7 +444,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.62% at Mythical Glory over the last 7 days and 50.23% across all ranks over 30 days, as of 5 December 2026.
+49.66% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Akai play?
 
@@ -452,11 +452,11 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #112 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.7%) and wins 49.6%.
+Tier D, #112 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.7%) and wins 49.7%.
 
 What is the best build for Akai?
 
-A full build: Tough Boots, Cursed Helmet, Guardian Helmet, Dominance Ice, Antique Cuirass and Immortality, the Tank emblem with Firmness, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.32% of matches.
+A full build: Tough Boots, Cursed Helmet, Guardian Helmet, Dominance Ice, Antique Cuirass and Immortality, the Tank emblem with Firmness, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.46% of matches.
 
 When was Akai last changed?
 

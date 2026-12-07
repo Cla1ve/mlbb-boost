@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.93% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.97% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.9%
+51.0%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-21.0%
+20.0%
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#45**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lukas[All counters](https://boostmlbb.ru/#draft)
@@ -337,11 +337,11 @@ Cooldown **5.5 s**
 
 **Passive:** Basic Attacks grant Vigor (up to 2 stacks), each stack lasting 4s. Vigor enhances Flash Combo.
 
-Lukas consumes all Vigor to unleash Pulverize, dealing 400 (+60% Total Physical Attack) Physical Damage and recovering 8% of his Max HP when hitting a hero or minion.
+Lukas consumes all Vigor to unleash Pulverize, dealing 400 (+0.6 Total Physical Attack) Physical Damage and recovering 8% of his Max HP when hitting a hero or minion.
 
-**1 Stack:** Lukas briefly stuns the target and spins his tonfa hammers to deal 95 (+25% Total Physical Attack) Physical Damage 3 times, pulling the enemy toward him.
+**1 Stack:** Lukas briefly stuns the target and spins his tonfa hammers to deal 95 (+0.25 Total Physical Attack) Physical Damage 3 times, pulling the enemy toward him.
 
-**2 Stacks:** Lukas briefly stuns the target, then delivers 2 attacks dealing 50 (+20% Total Physical Attack) Physical Damage each. Afterward, he spins his tonfa hammers, dealing 95 (+25% Total Physical Attack) Physical Damage 3 times while gaining Control Immunity for the duration.
+**2 Stacks:** Lukas briefly stuns the target, then delivers 2 attacks dealing 50 (+0.2 Total Physical Attack) Physical Damage each. Afterward, he spins his tonfa hammers, dealing 95 (+0.25 Total Physical Attack) Physical Damage 3 times while gaining Control Immunity for the duration.
 
 Skill 2
 
@@ -351,7 +351,7 @@ Cooldown **12 s**
 
 Lukas dashes in the target direction, empowering his next Basic Attack within 4s into Flash Strike.
 
-**Flash Strike:** Lukas dashes behind the enemy, dealing 60 (+125% Total Physical Attack) Physical Damage. He then gains 20% Movement Speed and Attack Speed for 4s. During this time, his next Basic Attack gains increased Attack Range and triggers a sacred lightning that deals 110 (+50% Total Physical Attack) extra Physical Damage.
+**Flash Strike:** Lukas dashes behind the enemy, dealing 60 (+1.25 Total Physical Attack) Physical Damage. He then gains 20% Movement Speed and Attack Speed for 4s. During this time, his next Basic Attack gains increased Attack Range and triggers a sacred lightning that deals 110 (+0.5 Total Physical Attack) extra Physical Damage.
 
 Ultimate
 
@@ -359,7 +359,7 @@ Ultimate
 
 **First Cast:** Lukas transforms into his Sacred Beast form (briefly gains Control Immunity). His base Movement Speed is increased by 30, all attributes are increased by 15%, and his skills gain new effects.
 
-**Use Again:** Fires a Shockwave Blast in the target direction that explodes upon hitting an enemy hero or reaching its maximum range, dealing 450 (+155% Total Physical Attack) Physical Damage.
+**Use Again:** Fires a Shockwave Blast in the target direction that explodes upon hitting an enemy hero or reaching its maximum range, dealing 450 (+1.55 Total Physical Attack) Physical Damage.
 
 **All attributes:** Max HP, Physical Attack, Physical Defense, Magic Defense, Attack Speed, and Attack Range.
 
@@ -445,8 +445,8 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+2.6%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/chip.webp)Chip+3.2%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.9%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus+1.6%](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere+1.5%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
@@ -526,7 +526,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-50.93% at Mythical Glory over the last 7 days and 51.18% across all ranks over 30 days, as of 5 December 2026.
+50.97% at Mythical Glory over the last 7 days and 51.13% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lukas play?
 
@@ -534,11 +534,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #44 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 29.0% of matches (banned in 21.0%) and wins 50.9%.
+Tier B, #45 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 27.9% of matches (banned in 20.0%) and wins 51.0%.
 
 What is the best build for Lukas?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Meteor and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.74% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Meteor and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.68% of matches.
 
 When was Lukas last changed?
 

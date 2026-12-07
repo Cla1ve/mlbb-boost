@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.33% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.30% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.1%
+2.2%
 
 Mythical Glory, 7 days
 
@@ -63,16 +63,16 @@ Mythical Glory, 7 days
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Novaria summons an Astral Sphere at the target location, dealing 75 (+25% Total Magic Power) Magic Damage every 0.33s and continuously slowing enemies (up to 2.5 times). After 2s, the Astral Sphere explodes, dealing 260 (+50% Total Magic Power) (+ 4% target's Max HP) Magic Damage and slowing enemies by 2.5 times.
+Novaria summons an Astral Sphere at the target location, dealing 75 (+0.25 Total Magic Power) Magic Damage every 0.33s and continuously slowing enemies (up to 2.5 times). After 2s, the Astral Sphere explodes, dealing 260 (+0.5 Total Magic Power) (+ 4% target's Max HP) Magic Damage and slowing enemies by 2.5 times.
 
 Skill 2
 
@@ -351,7 +351,7 @@ Cooldown **20 Mana Cost: 60 s**
 
 **First Cast:** Novaria summons an Astral Sphere at a distance and draws it toward her. She gains 80% Movement Speed (decays to 30%) and can pass through obstacles.
 
-**Use Again:** Upon catching the Astral Sphere, she can cast Star Shatter to launch it in the target direction within 5s. Upon hitting an enemy hero, it deals 260 (+95% Total Magic Power) (+ 5% target's Max HP) Magic Damage to them and nearby heroes. The damage will increase based on the Astral Sphere's travel distance (draw + launch), up to 2.2 times the original damage.
+**Use Again:** Upon catching the Astral Sphere, she can cast Star Shatter to launch it in the target direction within 5s. Upon hitting an enemy hero, it deals 260 (+0.95 Total Magic Power) (+ 5% target's Max HP) Magic Damage to them and nearby heroes. The damage will increase based on the Astral Sphere's travel distance (draw + launch), up to 2.2 times the original damage.
 
 Ultimate
 
@@ -405,15 +405,15 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Novaria
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Best teammates for Novaria
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Novaria skins
@@ -486,7 +486,7 @@ Novaria shook off the star fragments and walked towards the dawn.
 
 Who counters Novaria in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Valir, Bane, Hanabi and Luo Yi.
+Over the last 30 days the toughest opponents are Diggie, Valir, Bane, Luo Yi and Hanabi.
 
 How do you play Novaria?
 
@@ -494,7 +494,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 49.11% across all ranks over 30 days, as of 5 December 2026.
+48.30% at Mythical Glory over the last 7 days and 49.07% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Novaria play?
 
@@ -502,11 +502,11 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 2.1%) and wins 48.3%.
+Tier C, #58 of 133 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 2.2%) and wins 48.3%.
 
 What is the best build for Novaria?
 
-A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Lightning Truncheon and Holy Crystal first win 53.39% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.54% of matches.
 
 When was Novaria last changed?
 

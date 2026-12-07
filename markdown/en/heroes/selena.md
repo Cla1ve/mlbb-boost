@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.0%
+2.9%
 
 Mythical Glory, 7 days
 
@@ -64,8 +64,8 @@ Mythical Glory, 7 days
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Selena[All counters](https://boostmlbb.ru/#draft)
 
@@ -295,7 +295,7 @@ Selena can switch freely between her two forms.
 
 **Elven Form:** Selena applies Abyssal Mark when her skills deal damage. Marks last 8s and can stack up to 2 times.
 
-**Abyssal Form:** Selena's Basic Attacks become melee and deal (+25% Total Magic Power) additional Magic Damage. Her skills deal 240-450 (+40% Total Magic Power) additional Magic Damage to enemies with Abyssal Mark and consume their mark stacks by 1. This damage is increased to 250% against Creeps and Minions.
+**Abyssal Form:** Selena's Basic Attacks become melee and deal (+0.25 Total Magic Power) additional Magic Damage. Her skills deal 240-450 (+0.4 Total Magic Power) additional Magic Damage to enemies with Abyssal Mark and consume their mark stacks by 1. This damage is increased to 250% against Creeps and Minions.
 
 Skill 1
 
@@ -303,7 +303,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 70 s**
 
-Selena summons an Abyssal Devil to lurk underground. The Abyssal Devil will attach itself to any enemy that approaches, inflicting a stack of Abyssal Mark and reducing their Movement Speed by 50% for 1s. The Abyssal Devil then explodes, dealing 350 (+150% Total Magic Power) Magic Damage to enemies in the area and reducing their Movement Speed by 50% for 1s.
+Selena summons an Abyssal Devil to lurk underground. The Abyssal Devil will attach itself to any enemy that approaches, inflicting a stack of Abyssal Mark and reducing their Movement Speed by 50% for 1s. The Abyssal Devil then explodes, dealing 350 (+1.5 Total Magic Power) Magic Damage to enemies in the area and reducing their Movement Speed by 50% for 1s.
 
 Each additional Abyssal Devil on an enemy increases the final damage by 50%.
 
@@ -315,7 +315,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 80 s**
 
-Selena fires an abyssal wraith in the target direction that stops when it hits an enemy hero, Creep, or Summon, dealing 250 (+20% Total Magic Power) to 500 (+40% Total Magic Power) Magic Damage to the target hit and stunning them for 0.5s to 2.5s while revealing their locations (the damage and stun duration increase with the wraith's travel distance).
+Selena fires an abyssal wraith in the target direction that stops when it hits an enemy hero, Creep, or Summon, dealing 250 (+0.2 Total Magic Power) to 500 (+0.4 Total Magic Power) Magic Damage to the target hit and stunning them for 0.5s to 2.5s while revealing their locations (the damage and stun duration increase with the wraith's travel distance).
 
 The wraith will pick up Abyssal Trap as it travels over it and will apply the trap to the enemy target upon stunning them.
 
@@ -361,10 +361,10 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.8%](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.6%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Selena skins
 
@@ -394,7 +394,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.35% at Mythical Glory over the last 7 days and 48.63% across all ranks over 30 days, as of 5 December 2026.
+48.35% at Mythical Glory over the last 7 days and 48.64% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Selena play?
 
@@ -402,11 +402,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 3.0%) and wins 48.4%.
+Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 16.1% of matches (banned in 2.9%) and wins 48.4%.
 
 What is the best build for Selena?
 
-A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Glowing Wand and Wishing Lantern first win 53.55% of matches.
+A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Glowing Wand and Wishing Lantern first win 53.73% of matches.
 
 When was Selena last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 54.96% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.04% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.6%**![](/images/ranks/Epic.webp)Epic
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **54.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -347,7 +347,7 @@ Skill 1
 
 Cooldown **10 Mana Cost: 50 s**
 
-Bruno kicks a Powerball on his next Basic Attack, gaining 1 Movement Speed for 48%s. It deals 75 (+100% Total Physical Attack) Physical Damage to the target, and slows them by 30% for 0.5s.
+Bruno kicks a Powerball on his next Basic Attack, gaining 1 Movement Speed for 48%s. It deals 75 (+1 Total Physical Attack) Physical Damage to the target, and slows them by 30% for 0.5s.
 
 The Powerball then bounces back toward Bruno and lands on the ground. He or allied heroes can retrieve the Powerball for another attack and reduce the cooldown of Slide by 1s.
 
@@ -365,9 +365,9 @@ Ultimate
 
 Cooldown **38 Mana Cost: 140 s**
 
-Bruno kicks an Energy Ball at a target hero, dealing 200 (+80% Total Physical Attack) Physical Damage. It knocks them back to the edge of Bruno's attack range, stuns them for 0.5s, and slows them by 80% for 2s.
+Bruno kicks an Energy Ball at a target hero, dealing 200 (+0.8 Total Physical Attack) Physical Damage. It knocks them back to the edge of Bruno's attack range, stuns them for 0.5s, and slows them by 80% for 2s.
 
-The Energy Ball then bounces among enemy units (up to 10 times), prioritizing enemy heroes. Each bounce deals 100 (+40% Total Physical Attack) Physical Damage.
+The Energy Ball then bounces among enemy units (up to 10 times), prioritizing enemy heroes. Each bounce deals 100 (+0.4 Total Physical Attack) Physical Damage.
 
 ## Bruno patch history
 
@@ -395,7 +395,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Bruno
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Who Bruno counters
 
@@ -405,10 +405,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.4%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.0%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harith.webp)Harith+3.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.5%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.3%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Bruno skins
 
@@ -492,7 +492,7 @@ Bruno is no longer traveling these days, but he has never strayed from the path 
 
 Who counters Bruno in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Benedetta and Marcel.
+Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Benedetta and Joy.
 
 How do you play Bruno?
 
@@ -500,7 +500,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-54.96% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 5 December 2026.
+55.04% at Mythical Glory over the last 7 days and 54.08% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Bruno play?
 
@@ -508,11 +508,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 0.8%) and wins 55.0%.
+Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.5% of matches (banned in 0.8%) and wins 55.0%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.56% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.62% of matches.
 
 When was Bruno last changed?
 

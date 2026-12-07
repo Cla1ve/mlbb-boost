@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.15% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.1%
+52.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.1%**![](/images/ranks/Legend.webp)Legend
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
 3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
 
@@ -294,7 +294,7 @@ Passive
 
 ### Mark of the King
 
-Minsitthar's Basic Attacks and skills apply a stack of Mark of the King, up to 5 stacks. Upon reaching max stacks, the next attack detonates all Mark of the King stacks, dealing Physical Damage equal to 400 (+6% Max HP) of Minsitthar's Max HP and stunning the target for 0.8s while healing Minsitthar for 400 (+6% Max HP) HP. Can only trigger once every 6s on the same target.
+Minsitthar's Basic Attacks and skills apply a stack of Mark of the King, up to 5 stacks. Upon reaching max stacks, the next attack detonates all Mark of the King stacks, dealing Physical Damage equal to 400 (+0.06 Max HP) of Minsitthar's Max HP and stunning the target for 0.8s while healing Minsitthar for 400 (+0.06 Max HP) HP. Can only trigger once every 6s on the same target.
 
 Skill 1
 
@@ -302,9 +302,9 @@ Skill 1
 
 Cooldown **13 Mana Cost: 95 s**
 
-Minsitthar thrusts the Spear of Glory forward, dealing 175 (+40% Total Physical Attack) Physical Damage and slowing enemies hit by 30%. Enemy heroes hit by the spear tip are stunned for 0.3s.
+Minsitthar thrusts the Spear of Glory forward, dealing 175 (+0.4 Total Physical Attack) Physical Damage and slowing enemies hit by 30%. Enemy heroes hit by the spear tip are stunned for 0.3s.
 
-After a short delay, Minsitthar pulls the spear back, dealing 175 (+40% Total Physical Attack) Physical Damage to all enemies in its path and pulling enemy heroes toward him. Pulled heroes are stunned for up to 0.8s based on the distance pulled.
+After a short delay, Minsitthar pulls the spear back, dealing 175 (+0.4 Total Physical Attack) Physical Damage to all enemies in its path and pulling enemy heroes toward him. Pulled heroes are stunned for up to 0.8s based on the distance pulled.
 
 Skill 2
 
@@ -312,7 +312,7 @@ Skill 2
 
 Cooldown **4 Mana Cost: 50 s**
 
-Minsitthar awakens the power in his shield and releases it, dealing 100 (+45% Total Physical Attack) Physical Damage to all enemies in a rectangular area and slowing them by 80% (decaying rapidly over 2s). Meanwhile, he enters Phalanx state for 3s, reducing damage taken from the front by 25% and enhancing his Basic Attack to swiftly strike an area in front of him for 100 (+45% Total Physical Attack) Physical Damage per hit.
+Minsitthar awakens the power in his shield and releases it, dealing 100 (+0.45 Total Physical Attack) Physical Damage to all enemies in a rectangular area and slowing them by 80% (decaying rapidly over 2s). Meanwhile, he enters Phalanx state for 3s, reducing damage taken from the front by 25% and enhancing his Basic Attack to swiftly strike an area in front of him for 100 (+0.45 Total Physical Attack) Physical Damage per hit.
 
 Ultimate
 
@@ -320,7 +320,7 @@ Ultimate
 
 Cooldown **45 Mana Cost: 150 s**
 
-Minsitthar charges forward and calls 4 Royal Guards to form a field around him. The Royal Guards cannot move but will attack enemies in the field and deal (+30% Total Physical Attack) Physical Damage to them.
+Minsitthar charges forward and calls 4 Royal Guards to form a field around him. The Royal Guards cannot move but will attack enemies in the field and deal (+0.3 Total Physical Attack) Physical Damage to them.
 
 Enemies in the field are slowed by 30% and cannot use movement skills.
 
@@ -345,16 +345,16 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 ### Who Minsitthar counters
 
-[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Minsitthar
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.4%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Minsitthar skins
 
@@ -444,7 +444,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.15% at Mythical Glory over the last 7 days and 52.44% across all ranks over 30 days, as of 5 December 2026.
+52.18% at Mythical Glory over the last 7 days and 52.48% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -452,11 +452,11 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier D, #87 of 133 heroes and #28 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 2.9%) and wins 52.1%.
+Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 2.9%) and wins 52.2%.
 
 What is the best build for Minsitthar?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.83% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.78% of matches.
 
 When was Minsitthar last changed?
 

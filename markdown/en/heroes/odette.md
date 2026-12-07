@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.03% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 51.01% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#24**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -240,7 +240,7 @@ Passive
 
 ### Lakeshore Ambience
 
-For 8s after casting a skill, Odette's next Basic Attack gains extra range and bounces between enemies (or an enemy and herself), dealing 144-200 (+50% Total Magic Power) Magic Damage per hit.
+For 8s after casting a skill, Odette's next Basic Attack gains extra range and bounces between enemies (or an enemy and herself), dealing 144-200 (+0.5 Total Magic Power) Magic Damage per hit.
 
 Odette's skills also trigger this effect on hit (up to 3 stacks).
 
@@ -250,7 +250,7 @@ Skill 1
 
 Cooldown **6 Mana Cost: 65 s**
 
-Odette releases a magic swan in the target direction, dealing 300 (+150% Total Magic Power) Magic Damage to enemies hit and slowing them by 30% for 2s.
+Odette releases a magic swan in the target direction, dealing 300 (+1.5 Total Magic Power) Magic Damage to enemies hit and slowing them by 30% for 2s.
 
 Skill 2
 
@@ -258,9 +258,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 75 s**
 
-Odette releases a group of magic orbs in the target direction, dealing 250 (+50% Total Magic Power) Magic Damage to the first enemy hit and immobilizing them for 1.5s.
+Odette releases a group of magic orbs in the target direction, dealing 250 (+0.5 Total Magic Power) Magic Damage to the first enemy hit and immobilizing them for 1.5s.
 
-When an orb hits an enemy, it creates another orb that attacks a nearby enemy, prioritizing enemy heroes, dealing 250 (+50% Total Magic Power) Magic Damage and immobilizing them for 1.5s.
+When an orb hits an enemy, it creates another orb that attacks a nearby enemy, prioritizing enemy heroes, dealing 250 (+0.5 Total Magic Power) Magic Damage and immobilizing them for 1.5s.
 
 Ultimate
 
@@ -268,7 +268,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 160 s**
 
-Odette channels a dance, gaining a 1200 (+150% Total Magic Power) shield and dealing up to 2000 (+750% Total Magic Power) Magic Damage to nearby enemies in a large area for 5s. During this time, her Movement Speed is reduced by 40%, but she can move freely.
+Odette channels a dance, gaining a 1200 (+1.5 Total Magic Power) shield and dealing up to 2000 (+7.5 Total Magic Power) Magic Damage to nearby enemies in a large area for 5s. During this time, her Movement Speed is reduced by 40%, but she can move freely.
 
 Use again to cancel. Only high-level control effects can interrupt this skill.
 
@@ -313,20 +313,20 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who counters Odette
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Odette counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Odette
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+9.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+4.7%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+3.1%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+5.2%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+3.3%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.6%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Odette skins
 
@@ -380,7 +380,7 @@ She would follow the traces Lancelot left behind and search for the love of her 
 
 Who counters Odette in MLBB?
 
-Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Chip and Rafaela.
+Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafaela and Chip.
 
 How do you play Odette?
 
@@ -388,7 +388,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-51.03% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 5 December 2026.
+51.01% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Odette play?
 
@@ -396,11 +396,11 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #108 of 133 heroes and #26 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.1%) and wins 51.0%.
+Tier D, #110 of 133 heroes and #26 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.1%) and wins 51.0%.
 
 What is the best build for Odette?
 
-A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.28% of matches.
+A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 52.31% of matches.
 
 When was Odette last changed?
 

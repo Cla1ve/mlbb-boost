@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **42.5%**![](/images/ranks/Epic.webp)Epic
-2.  **42.3%**![](/images/ranks/Legend.webp)Legend
+2.  **42.2%**![](/images/ranks/Legend.webp)Legend
 3.  **42.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **43.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
@@ -253,7 +253,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 70 s**
 
-Valentina casts Shadow Strike in the target direction, dealing 475 (+145% Total Magic Power) Magic Damage to enemies hit and slowing them by 40% for 1s.
+Valentina casts Shadow Strike in the target direction, dealing 475 (+1.45 Total Magic Power) Magic Damage to enemies hit and slowing them by 40% for 1s.
 
 Enemy heroes hit are marked with a Shadow Sigil for 4s. Marked enemies hit by Shadow Strike again are Terrified for 1s (a target can only be terrified once every 4s).
 
@@ -263,7 +263,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 40 s**
 
-Valentina dashes in the target direction, firing 3 Shadow Bolts at nearby enemies that deal 90 (+30% Total Magic Power) Magic Damage each. She can cast this skill again within 6s (costs Mana).
+Valentina dashes in the target direction, firing 3 Shadow Bolts at nearby enemies that deal 90 (+0.3 Total Magic Power) Magic Damage each. She can cast this skill again within 6s (costs Mana).
 
 Each time a Shadow Bolt hits an enemy, the cooldown of Shadow Strike is reduced by 1s.
 
@@ -277,7 +277,7 @@ Valentina slows the target enemy hero by 70% for 0.5s and gains the ability to c
 
 The stolen Ultimate's level equals Valentina's own Ultimate level, and its cooldown is 120% of the target's (but no lower than 10s).
 
-If the target is a Physical Damage hero, Valentina gains (+100% Total Magic Power) Physical Attack for the duration. This cannot be used on an enemy Valentina.
+If the target is a Physical Damage hero, Valentina gains (+1.0 Total Magic Power) Physical Attack for the duration. This cannot be used on an enemy Valentina.
 
 ## Valentina patch history
 
@@ -311,16 +311,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Valentina counters
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Best teammates for Valentina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+9.5%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/xavier.webp)Xavier+3.5%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/lylia.webp)Lylia+3.1%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+12.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+8.0%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/lylia.webp)Lylia+3.4%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/xavier.webp)Xavier+3.3%](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Valentina skins
 
@@ -394,7 +394,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-44.46% at Mythical Glory over the last 7 days and 44.35% across all ranks over 30 days, as of 5 December 2026.
+44.46% at Mythical Glory over the last 7 days and 44.32% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Valentina play?
 
@@ -406,7 +406,7 @@ Tier B, #31 of 133 heroes and #10 among mages. In professional games over the la
 
 What is the best build for Valentina?
 
-A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 48.33% of matches.
+A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 48.22% of matches.
 
 When was Valentina last changed?
 

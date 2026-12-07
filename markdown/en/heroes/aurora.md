@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.30% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.34% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#23**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -268,7 +268,7 @@ Skill 1
 
 Cooldown **5 Mana Cost: 60 s**
 
-Aurora summons an icy meteorite to strike at the target location, dealing 400 (+90% Total Magic Power) Magic Damage and slowing targets hit by 40% for 1s. Afterward, 5 hailstones fall, each dealing 40 (+10% Total Magic Power) Magic Damage.
+Aurora summons an icy meteorite to strike at the target location, dealing 400 (+0.9 Total Magic Power) Magic Damage and slowing targets hit by 40% for 1s. Afterward, 5 hailstones fall, each dealing 40 (+0.1 Total Magic Power) Magic Damage.
 
 Skill 2
 
@@ -276,9 +276,9 @@ Skill 2
 
 Cooldown **10 Mana Cost: 75 s**
 
-Aurora blows Frosty Breeze in a fan-shaped area in the target direction, dealing 225 (+75% Total Magic Power) Magic Damage to enemies hit and creating a frozen area at the far end.
+Aurora blows Frosty Breeze in a fan-shaped area in the target direction, dealing 225 (+0.75 Total Magic Power) Magic Damage to enemies hit and creating a frozen area at the far end.
 
-The area deals a total of 225 (+75% Total Magic Power) Magic Damage to enemies within and freezes them for 1s (increases by 0.06s for every 100 Magic Power).
+The area deals a total of 225 (+0.75 Total Magic Power) Magic Damage to enemies within and freezes them for 1s (increases by 0.06s for every 100 Magic Power).
 
 Ultimate
 
@@ -286,9 +286,9 @@ Ultimate
 
 Cooldown **50 Mana Cost: 140 s**
 
-Aurora creates a frost path in the target direction, dealing 100 (+40% Total Magic Power) Magic Damage to enemies in the path and slowing them by 80% for 1.2s.
+Aurora creates a frost path in the target direction, dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies in the path and slowing them by 80% for 1.2s.
 
-The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+150% Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 Magic Power).
+The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+1.5 Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 Magic Power).
 
 ## Aurora patch history
 
@@ -344,9 +344,9 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.7%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.5%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Aurora skins
@@ -499,7 +499,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.30% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 5 December 2026.
+48.34% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Aurora play?
 
@@ -507,11 +507,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #99 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.2% of matches (banned in 0.1%) and wins 48.3%.
+Tier D, #101 of 133 heroes and #24 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.1%) and wins 48.3%.
 
 What is the best build for Aurora?
 
-A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.69% of matches.
+A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.72% of matches.
 
 When was Aurora last changed?
 

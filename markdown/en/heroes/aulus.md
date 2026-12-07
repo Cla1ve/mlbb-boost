@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.43% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.45% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.4%
+53.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-10.6%
+9.9%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
-3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
+3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -313,9 +313,9 @@ Passive
 
 Whenever Aulus deals skill damage to a unit, he gains an enhanced Basic Attack for 2s (capped at 4s).
 
-**Enhanced Basic Attack:** Aulus raises his axe and slams it into the ground, dealing 120 (+12 × hero level) (+75% Total Physical Attack) Physical Damage to enemies in a line and recovering 15 (+20% Total Physical Attack) HP. Enemies hit are slowed by 10% for 1s. Aulus also gains 0.5 Attack Range and 20% Attack Speed for 1s.
+**Enhanced Basic Attack:** Aulus raises his axe and slams it into the ground, dealing 120 (+12 × hero level) (+0.75 Total Physical Attack) Physical Damage to enemies in a line and recovering 15 (+0.20 Total Physical Attack) HP. Enemies hit are slowed by 10% for 1s. Aulus also gains 0.5 Attack Range and 20% Attack Speed for 1s.
 
-Enhanced Basic Attack deals 240 (+24 × hero level) (+75% Total Physical Attack) Physical Damage to creeps.
+Enhanced Basic Attack deals 240 (+24 × hero level) (+0.75 Total Physical Attack) Physical Damage to creeps.
 
 Skill 1
 
@@ -333,9 +333,9 @@ Skill 2
 
 Cooldown **10 s**
 
-Aulus swings his axe, dealing 240 (+100% Total Physical Attack) Physical Damage to enemies in a fan-shaped area and stunning them for 0.3s.
+Aulus swings his axe, dealing 240 (+1 Total Physical Attack) Physical Damage to enemies in a fan-shaped area and stunning them for 0.3s.
 
-**Use Again:** Aulus dashes forward and smashes the ground, dealing 240 (+100% Total Physical Attack) Physical Damage to nearby enemies.
+**Use Again:** Aulus dashes forward and smashes the ground, dealing 240 (+1 Total Physical Attack) Physical Damage to nearby enemies.
 
 Ultimate
 
@@ -343,7 +343,7 @@ Ultimate
 
 Cooldown **50 s**
 
-Aulus repeatedly swings his axe at nearby enemies, dealing 150 (+60% Total Physical Attack) Physical Damage each time. After 4 strikes, Aulus briefly charges before unleashing a wider slash, dealing 450 (+180% Total Physical Attack) Physical Damage to enemies in a large area.
+Aulus repeatedly swings his axe at nearby enemies, dealing 150 (+0.6 Total Physical Attack) Physical Damage each time. After 4 strikes, Aulus briefly charges before unleashing a wider slash, dealing 450 (+1.8 Total Physical Attack) Physical Damage to enemies in a large area.
 
 During this skill, Aulus gains 20% Damage Reduction and a short burst of Movement Speed with each slash.
 
@@ -473,9 +473,9 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/arlott.webp)Arlott+2.3%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/chip.webp)Chip+1.7%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+1.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/freya.webp)Freya+1.6%](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere+1.6%](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/freya.webp)Freya+1.5%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Aulus skins
 
@@ -535,7 +535,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.43% at Mythical Glory over the last 7 days and 53.17% across all ranks over 30 days, as of 5 December 2026.
+53.45% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Aulus play?
 
@@ -543,11 +543,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 10.6%) and wins 53.4%.
+Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 9.9%) and wins 53.5%.
 
 What is the best build for Aulus?
 
-A full build: Magic Boots, War Axe, Brute Force Breastplate, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 52.82% of matches.
+A full build: Magic Boots, War Axe, Brute Force Breastplate, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 52.92% of matches.
 
 When was Aulus last changed?
 

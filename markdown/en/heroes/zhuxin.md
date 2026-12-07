@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
@@ -314,7 +314,7 @@ Skill 1
 
 Cooldown **12 Mana Cost: 100 s**
 
-Zhuxin deals 150 (+30% Total Magic Power) Magic Damage to all enemies in a fan-shaped area and applies 1 stack(s) of Soul Snare. Zhuxin also slows all enemy heroes hit by 20% and gains 20% of extra Movement Speed herself for 1.5s.
+Zhuxin deals 150 (+0.3 Total Magic Power) Magic Damage to all enemies in a fan-shaped area and applies 1 stack(s) of Soul Snare. Zhuxin also slows all enemy heroes hit by 20% and gains 20% of extra Movement Speed herself for 1.5s.
 
 Skill 2
 
@@ -322,9 +322,9 @@ Skill 2
 
 Cooldown **0.5 s**
 
-**Hold:** Hold the skill button to move the Spirit Lantern. It deals 35 (+30% Total Magic Power) Magic Damage to all enemies in range every 0.33s (Magic Bonus increases to 60% against minions) and applies Soul Snare to enemy heroes hit. When an enemy hero reaches 10 stacks of Soul Snare, the Crimson Butterflies capture them, pulling them airborne for 1s.
+**Hold:** Hold the skill button to move the Spirit Lantern. It deals 35 (+0.3 Total Magic Power) Magic Damage to all enemies in range every 0.33s (Magic Bonus increases to 60% against minions) and applies Soul Snare to enemy heroes hit. When an enemy hero reaches 10 stacks of Soul Snare, the Crimson Butterflies capture them, pulling them airborne for 1s.
 
-**Release:** Throw all captured enemies to the target location, dealing 200 (+150% Total Magic Power) (+ 10% captured target's Max HP) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
+**Release:** Throw all captured enemies to the target location, dealing 200 (+1.5 Total Magic Power) (+ 10% captured target's Max HP) Magic Damage to all enemies in the area. If an enemy is hit multiple times, subsequent damage decays by 80%.
 
 After a target is captured, Soul Snare cannot stack on them again for 4s. During this time, this skill deals 15% extra damage to that target.
 
@@ -334,7 +334,7 @@ Ultimate
 
 Cooldown **60 Mana Cost: 200 s**
 
-Zhuxin blinks to the target location, gaining a 400 (+100% Total Magic Power) shield and creating a field for 6s. The field deals 30 (+10% Total Magic Power) Magic Damage and applies 1 stack of Soul Snare to nearby enemies every 0.5s.
+Zhuxin blinks to the target location, gaining a 400 (+1 Total Magic Power) shield and creating a field for 6s. The field deals 30 (+0.1 Total Magic Power) Magic Damage and applies 1 stack of Soul Snare to nearby enemies every 0.5s.
 
 ## Zhuxin patch history
 
@@ -405,16 +405,16 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who Zhuxin counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Zhuxin
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/valentina.webp)Valentina+11.8%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/yve.webp)Yve+11.5%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/kagura.webp)Kagura+11.3%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/odette.webp)Odette+9.5%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kagura.webp)Kagura+12.3%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/valentina.webp)Valentina+12.0%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve+11.7%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/odette.webp)Odette+9.1%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Zhuxin skins
 
@@ -496,7 +496,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.75% at Mythical Glory over the last 7 days and 49.18% across all ranks over 30 days, as of 5 December 2026.
+49.75% at Mythical Glory over the last 7 days and 49.15% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -504,11 +504,11 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.4%) and wins 49.8%.
+Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.4%) and wins 49.8%.
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.53% of matches.
+A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.28% of matches.
 
 When was Zhuxin last changed?
 

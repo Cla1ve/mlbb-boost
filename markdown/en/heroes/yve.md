@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.20% win rate, tier B."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.24% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
@@ -317,7 +317,7 @@ Passive
 
 ### Galactic Power
 
-When Yve deals damage to enemy heroes with her skills, she gains Galactic Power (cooldown: 0.5s), up to 3 stacks. Each stack provides Yve with a 120 (+10 × hero level) (+50% Total Magic Power) shield for 3s.
+When Yve deals damage to enemy heroes with her skills, she gains Galactic Power (cooldown: 0.5s), up to 3 stacks. Each stack provides Yve with a 120 (+10 × hero level) (+0.5 Total Magic Power) shield for 3s.
 
 Skill 1
 
@@ -325,7 +325,7 @@ Skill 1
 
 Cooldown **3 Mana Cost: 40 s**
 
-Yve detonates Galactic Energy at the target location, dealing 290 (+150% Total Magic Power) Magic Damage to enemies in the area.
+Yve detonates Galactic Energy at the target location, dealing 290 (+1.5 Total Magic Power) Magic Damage to enemies in the area.
 
 Successfully hitting an enemy grants Yve 55% extra Movement Speed (halved if a non-hero enemy is hit) that decreases over 1s.
 
@@ -335,9 +335,9 @@ Skill 2
 
 Cooldown **14 Mana Cost: 80 s**
 
-Yve summons a Void Crystal at the target location, dealing 220 (+40% Total Magic Power) Magic Damage to nearby enemies.
+Yve summons a Void Crystal at the target location, dealing 220 (+0.4 Total Magic Power) Magic Damage to nearby enemies.
 
-**Use Again:** Yve commands the Crystal to fire materialized energy in the target direction for 2.7s, dealing 75 (+10% Total Magic Power) Magic Damage every 0.45s to enemies hit and slowing them by 20%. Enemies hit multiple times are slowed by an extra 4% for each hit after the first hit (up to 40%).
+**Use Again:** Yve commands the Crystal to fire materialized energy in the target direction for 2.7s, dealing 75 (+0.1 Total Magic Power) Magic Damage every 0.45s to enemies hit and slowing them by 20%. Enemies hit multiple times are slowed by an extra 4% for each hit after the first hit (up to 40%).
 
 Ultimate
 
@@ -347,9 +347,9 @@ Cooldown **60 Mana Cost: 180 s**
 
 Yve creates a Starfield that lasts 15s. Within the duration, you can Tap or Swipe the screen to attack up to 20 times.
 
-**Tap:** Deals 340 (+150% Total Magic Power) Magic Damage to enemies in the target area.
+**Tap:** Deals 340 (+1.5 Total Magic Power) Magic Damage to enemies in the target area.
 
-**Swipe:** Deals 85 (+10% Total Magic Power) Magic Damage every 0.45s to enemies in the target area for 2.7s and slows them by 40%.
+**Swipe:** Deals 85 (+0.1 Total Magic Power) Magic Damage every 0.45s to enemies in the target area for 2.7s and slows them by 40%.
 
 Enemies leaving or entering the Starfield will be immobilized for 0.8s (only once against the same target).
 
@@ -398,10 +398,10 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+9.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.9%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/freya.webp)Freya+3.5%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+11.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+8.0%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/freya.webp)Freya+3.8%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Yve skins
 
@@ -459,7 +459,7 @@ Level "Void Blast" first and take the ultimate whenever it is available. Stronge
 
 What is Yve’s win rate right now?
 
-51.20% at Mythical Glory over the last 7 days and 51.71% across all ranks over 30 days, as of 5 December 2026.
+51.24% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Yve play?
 
@@ -467,11 +467,11 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier B, #46 of 133 heroes and #13 among mages. In professional games over the last month Yve is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.0%) and wins 51.2%.
+Tier B, #46 of 133 heroes and #13 among mages. In professional games over the last month Yve is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 51.2%.
 
 What is the best build for Yve?
 
-A full build: Rapid Boots, Glowing Wand, Ice Queen Wand, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Brute Force Breastplate first win 52.38% of matches.
+A full build: Rapid Boots, Glowing Wand, Ice Queen Wand, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Genius Wand and Brute Force Breastplate first win 52.41% of matches.
 
 When was Yve last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.76% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.77% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minotaur[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Minotaur build
 
@@ -300,9 +300,9 @@ Skill 1
 
 Cooldown **12 s**
 
-Minotaur jumps to the target location, dealing 325 (+60% Total Physical Attack) Physical Damage to enemies in the area and briefly knocking them airborne. Enemies hit will also be slowed by 40% while Minotaur enhances his Basic Attacks to deal 25 (+5% Max HP) extra Physical Damage for 2s.
+Minotaur jumps to the target location, dealing 325 (+0.6 Total Physical Attack) Physical Damage to enemies in the area and briefly knocking them airborne. Enemies hit will also be slowed by 40% while Minotaur enhances his Basic Attacks to deal 25 (+0.05 Max HP) extra Physical Damage for 2s.
 
-**Enraged:** Increases the AOE range and the damage dealt by 25 (+5% Max HP) Physical Damage.
+**Enraged:** Increases the AOE range and the damage dealt by 25 (+0.05 Max HP) Physical Damage.
 
 Skill 2
 
@@ -310,7 +310,7 @@ Skill 2
 
 Cooldown **10 s**
 
-Minotaur heals himself and the nearby ally with the lowest HP, recovering 220 (+60% Total Magic Power) HP for both. He also recovers an additional 8% of his lost HP.
+Minotaur heals himself and the nearby ally with the lowest HP, recovering 220 (+0.6 Total Magic Power) HP for both. He also recovers an additional 8% of his lost HP.
 
 **Enraged:** Minotaur heals himself and all nearby allied heroes.
 
@@ -320,7 +320,7 @@ Ultimate
 
 Cooldown **60 s**
 
-Minotaur enters Enraged state and smashes the ground 3 times. The first 2 hits deal 180 (+85% Total Physical Attack) Physical Damage to nearby enemies and slow them by 60%, while the final hit deals 200 (+85% Total Physical Attack) True Damage and knocks targets airborne for 0.8s. Minotaur is immune to control effects during this attack.
+Minotaur enters Enraged state and smashes the ground 3 times. The first 2 hits deal 180 (+0.85 Total Physical Attack) Physical Damage to nearby enemies and slow them by 60%, while the final hit deals 200 (+0.85 Total Physical Attack) True Damage and knocks targets airborne for 0.8s. Minotaur is immune to control effects during this attack.
 
 The Enraged state lasts 12s and enhances Minotaur's skills for the duration.
 
@@ -368,10 +368,10 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+3.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.6%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/saber.webp)Saber+3.1%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/arlott.webp)Arlott+1.8%](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ## Minotaur skins
 
@@ -435,7 +435,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.76% at Mythical Glory over the last 7 days and 53.90% across all ranks over 30 days, as of 5 December 2026.
+53.77% at Mythical Glory over the last 7 days and 53.92% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -443,11 +443,11 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.7% of matches (banned in 10.8%) and wins 53.8%.
+Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.6% of matches (banned in 10.8%) and wins 53.8%.
 
 What is the best build for Minotaur?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.60% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.55% of matches.
 
 When was Minotaur last changed?
 

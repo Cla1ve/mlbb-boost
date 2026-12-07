@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.49% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.55% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#106**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#25**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 ### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
@@ -247,7 +247,7 @@ Passive
 
 ### Shark Bite
 
-Bane infuses his weapon with a stack of Power of Tide each time he uses a skill (up to 2 stacks). Each of his subsequent Basic Attacks consumes a stack to deal (+95% Total Physical Attack) (+ 4 (+0.4 × hero level)% target's Max HP) Physical Damage to nearby enemies.
+Bane infuses his weapon with a stack of Power of Tide each time he uses a skill (up to 2 stacks). Each of his subsequent Basic Attacks consumes a stack to deal (+0.95 Total Physical Attack) (+ 4 (+0.4 × hero level)% target's Max HP) Physical Damage to nearby enemies.
 
 Skill 1
 
@@ -255,7 +255,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 30 s**
 
-Bane fires his Crab Claw Cannon in the target direction, dealing 150 (+160% Total Physical Attack) Physical Damage to the first enemy hit and then 150% damage to a random enemy behind them (prioritizes enemy heroes). Enemies hit are slowed by 10 (+10% Total Magic Power)% for 1s.
+Bane fires his Crab Claw Cannon in the target direction, dealing 150 (+1.6 Total Physical Attack) Physical Damage to the first enemy hit and then 150% damage to a random enemy behind them (prioritizes enemy heroes). Enemies hit are slowed by 10 (+0.1 Total Magic Power)% for 1s.
 
 Every 100 Physical Attack Bane possesses reduces this skill's cooldown by an additional 8%.
 
@@ -265,9 +265,9 @@ Skill 2
 
 Cooldown **7.5 Mana Cost: 50 s**
 
-Bane swallows a cup of sea ink, recovering HP equal to 200 (+150% Total Magic Power) + 5 (+1.5% Total Magic Power)% of his Lost HP, and gaining 50% Movement Speed that decays over 2.5s.
+Bane swallows a cup of sea ink, recovering HP equal to 200 (+1.5 Total Magic Power) + 5 (+0.015 Total Magic Power)% of his Lost HP, and gaining 50% Movement Speed that decays over 2.5s.
 
-**Use Again:** Bane spits corrosive ink in a fan-shaped area, dealing 140 (+130% Total Magic Power) Magic Damage (up to 200% with charging time).
+**Use Again:** Bane spits corrosive ink in a fan-shaped area, dealing 140 (+1.3 Total Magic Power) Magic Damage (up to 200% with charging time).
 
 Every 100 Magic Power Bane possesses reduces this skill's cooldown by an additional 7%.
 
@@ -277,7 +277,7 @@ Ultimate
 
 Cooldown **40 Mana Cost: 120 s**
 
-Bane summons a school of sharks to charge in the target direction, dealing 700 (+80% Total Physical Attack) (+150% Total Magic Power) Magic Damage to enemies hit, knocking them airborne for 0.6s, and slowing them by 75% (decays over 3s).
+Bane summons a school of sharks to charge in the target direction, dealing 700 (+0.8 Total Physical Attack) (+1.5 Total Magic Power) Magic Damage to enemies hit, knocking them airborne for 0.6s, and slowing them by 75% (decays over 3s).
 
 This skill deals 40% damage to turrets.
 
@@ -301,7 +301,7 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 ### Who counters Bane
 
-[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Bane counters
 
@@ -311,10 +311,10 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sora.webp)Sora+2.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/uranus.webp)Uranus+2.4%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/sora.webp)Sora+2.5%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/uranus.webp)Uranus+2.5%](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/arlott.webp)Arlott+2.4%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+2.1%](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Bane skins
 
@@ -360,7 +360,7 @@ The game was only just beginning.
 
 Who counters Bane in MLBB?
 
-Over the last 30 days the toughest opponents are Phoveus, Baxia, Odette, Khufra and Belerick.
+Over the last 30 days the toughest opponents are Phoveus, Odette, Baxia, Khufra and Belerick.
 
 How do you play Bane?
 
@@ -368,7 +368,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.49% at Mythical Glory over the last 7 days and 51.59% across all ranks over 30 days, as of 5 December 2026.
+51.55% at Mythical Glory over the last 7 days and 51.60% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Bane play?
 
@@ -376,11 +376,11 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #105 of 133 heroes and #35 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.2% of matches (banned in 0.2%) and wins 51.5%.
+Tier D, #106 of 133 heroes and #35 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 51.5%.
 
 What is the best build for Bane?
 
-A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, War Axe and Sea Halberd first win 51.03% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, War Axe and Sea Halberd first win 51.22% of matches.
 
 When was Bane last changed?
 

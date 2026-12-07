@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.17% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.11% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.2%
+48.1%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **47.4%**![](/images/ranks/Epic.webp)Epic
 2.  **47.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -320,7 +320,7 @@ Cooldown **4 Energy Cost: 30 s**
 
 **Passive:** Hayabusa permanently gains 3% Spell Vamp.
 
-**Active:** Hayabusa throws three returning shurikens in the target direction, each dealing 220 (+75% Extra Physical Attack) Physical Damage to enemies hit and slowing them by 35% for 2s. Subsequent hits on the same enemy deal 70% less damage (only 50% less to creeps). He also restores 10 Energy when hitting non-minion enemies.
+**Active:** Hayabusa throws three returning shurikens in the target direction, each dealing 220 (+0.75 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 35% for 2s. Subsequent hits on the same enemy deal 70% less damage (only 50% less to creeps). He also restores 10 Energy when hitting non-minion enemies.
 
 Skill 2
 
@@ -328,9 +328,9 @@ Skill 2
 
 Cooldown **16 Energy Cost: 25 s**
 
-Hayabusa dashes in the target direction and releases four phantoms that travel in separate directions. The phantoms will remain at the end of their paths or attach themselves to the first enemy hero hit, dealing 130 (+30% Extra Physical Attack) Physical Damage and slowing them by 40% for 2s. Hayabusa will immediately stop if he hits an enemy hero during the dash.
+Hayabusa dashes in the target direction and releases four phantoms that travel in separate directions. The phantoms will remain at the end of their paths or attach themselves to the first enemy hero hit, dealing 130 (+0.3 Extra Physical Attack) Physical Damage and slowing them by 40% for 2s. Hayabusa will immediately stop if he hits an enemy hero during the dash.
 
-**Use Again:** Hayabusa teleports to a phantom's location and reduces the cooldown of Ninjutsu: Phantom Shuriken by 1s. If the phantom is attached to an enemy hero, he also deals 130 (+30% Extra Physical Attack) Physical Damage to the enemy.
+**Use Again:** Hayabusa teleports to a phantom's location and reduces the cooldown of Ninjutsu: Phantom Shuriken by 1s. If the phantom is attached to an enemy hero, he also deals 130 (+0.3 Extra Physical Attack) Physical Damage to the enemy.
 
 Ultimate
 
@@ -338,9 +338,9 @@ Ultimate
 
 Cooldown **40 s**
 
-Hayabusa blends into the shadows and launches 6 single-target attacks on enemies in the area, each dealing 130 (+30% Extra Physical Attack) Physical Damage.
+Hayabusa blends into the shadows and launches 6 single-target attacks on enemies in the area, each dealing 130 (+0.3 Extra Physical Attack) Physical Damage.
 
-The attacks prioritize enemies with Shadow Mark and each will consume a mark to deal 90 (+40% Extra Physical Attack) extra Physical Damage. Shadow Kill does not apply Shadow Mark.
+The attacks prioritize enemies with Shadow Mark and each will consume a mark to deal 90 (+0.4 Extra Physical Attack) extra Physical Damage. Shadow Kill does not apply Shadow Mark.
 
 ## Hayabusa patch history
 
@@ -399,7 +399,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who counters Hayabusa
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 
 ### Who Hayabusa counters
 
@@ -409,10 +409,10 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+4.4%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/edith.webp)Edith+1.1%](https://boostmlbb.ru/en/heroes/edith.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda+1.1%](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda+1.0%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## Hayabusa skins
 
@@ -472,7 +472,7 @@ Just then, lit up by a blinding flash of lightning, Hayabusa caught sight of Han
 
 Who counters Hayabusa in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, Nolan and X.Borg.
+Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, X.Borg and Nolan.
 
 How do you play Hayabusa?
 
@@ -480,7 +480,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-48.17% at Mythical Glory over the last 7 days and 48.18% across all ranks over 30 days, as of 5 December 2026.
+48.11% at Mythical Glory over the last 7 days and 48.17% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -488,11 +488,11 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.6%) and wins 48.2%.
+Tier C, #67 of 133 heroes and #13 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 0.6%) and wins 48.1%.
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.40% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.44% of matches.
 
 When was Hayabusa last changed?
 

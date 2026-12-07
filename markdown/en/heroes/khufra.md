@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.21% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.26% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-55.2%
+55.3%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-4.7%
+4.8%
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#17**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Khufra build
 
@@ -274,7 +274,7 @@ Passive
 
 ### Spell Curse
 
-Khufra activates the Spell Curse left by Esmeralda every 8s, enhancing his next Basic Attack. The enhanced Basic Attack gains extra attack range and deals 100 (+120% Total Physical Attack) (+ 6% target's Max HP) Magic Damage. He also slows the target by 30% for 1.5s and recovers 8% of his Max HP on hit.
+Khufra activates the Spell Curse left by Esmeralda every 8s, enhancing his next Basic Attack. The enhanced Basic Attack gains extra attack range and deals 100 (+1.2 Total Physical Attack) (+ 6% target's Max HP) Magic Damage. He also slows the target by 30% for 1.5s and recovers 8% of his Max HP on hit.
 
 Each time Khufra applies a control effect to an enemy hero with his skill, the cooldown of Spell Curse is reduced by 4s.
 
@@ -284,7 +284,7 @@ Skill 1
 
 Cooldown **15 Mana Cost: 80 s**
 
-Khufra pulls the bandages on his arms to launch himself in the specified direction, dealing 50 (+ 7 (+1.5% Extra Physical Attack)% of his Max HP) Physical Damage to all enemies on the path. When blinking to the furthest distance or encountering the first enemy hero, Khufra will immediately stop, dealing 50 (+ 7 (+1.5% Extra Physical Attack)% of his Max HP) Physical Damage to nearby enemies and knocking them airborne for up to 1s.
+Khufra pulls the bandages on his arms to launch himself in the specified direction, dealing 50 (+ 7 (+0.015 Extra Physical Attack)% of his Max HP) Physical Damage to all enemies on the path. When blinking to the furthest distance or encountering the first enemy hero, Khufra will immediately stop, dealing 50 (+ 7 (+0.015 Extra Physical Attack)% of his Max HP) Physical Damage to nearby enemies and knocking them airborne for up to 1s.
 
 Skill 2
 
@@ -294,7 +294,7 @@ Cooldown **10 Mana Cost: 70 s**
 
 Khufra uses bandages to wrap himself into a Bouncing Ball, increasing his Hybrid Defense by 30%. Enemies trying to use mobility skills to move across Khufra will be knocked airborne.
 
-Each time the Bouncing Ball hits the ground, it deals 50 (+ 3 (+2% Extra Physical Attack)% of his Max HP) Magic Damage to nearby enemies and slows them by 80% for 0.2s.
+Each time the Bouncing Ball hits the ground, it deals 50 (+ 3 (+0.02 Extra Physical Attack)% of his Max HP) Magic Damage to nearby enemies and slows them by 80% for 0.2s.
 
 Ultimate
 
@@ -302,7 +302,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 150 s**
 
-Khufra pushes back all enemy targets around him toward his front (this skill can only be interrupted by Suppression), dealing 300 (+100% Total Physical Attack) Physical Damage and slowing them down for 1.25s. If the enemies are knocked against walls, extra Physical Damage equal to 150% of this skill's damage will be inflicted upon them, and they will be stunned, instead of slowed.
+Khufra pushes back all enemy targets around him toward his front (this skill can only be interrupted by Suppression), dealing 300 (+1 Total Physical Attack) Physical Damage and slowing them down for 1.25s. If the enemies are knocked against walls, extra Physical Damage equal to 150% of this skill's damage will be inflicted upon them, and they will be stunned, instead of slowed.
 
 ## Khufra patch history
 
@@ -328,7 +328,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who counters Khufra
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Khufra counters
 
@@ -338,10 +338,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.6%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/saber.webp)Saber+2.5%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Khufra skins
 
@@ -371,7 +371,7 @@ However, hundreds of years later, a cataclysmic event occurred in the Western De
 
 Who counters Khufra in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Alucard, Natalia, Wanwan and Mathilda.
+Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Natalia and Mathilda.
 
 How do you play Khufra?
 
@@ -379,7 +379,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.21% at Mythical Glory over the last 7 days and 54.92% across all ranks over 30 days, as of 5 December 2026.
+55.26% at Mythical Glory over the last 7 days and 54.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Khufra play?
 
@@ -387,11 +387,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #66 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.7%) and wins 55.2%.
+Tier C, #65 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 4.8%) and wins 55.3%.
 
 What is the best build for Khufra?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.79% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.80% of matches.
 
 When was Khufra last changed?
 

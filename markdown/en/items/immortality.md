@@ -1,6 +1,6 @@
 ---
 title: "Immortality MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Immortality in Mobile Legends: 2,120 gold, +850 HP, +15 Physical Defense. Builds from Ares Belt, Vitality Crystal and Leather Jerkin. Built by Baxia."
+description: "Immortality in Mobile Legends: 2,120 gold, +850 HP, +15 Physical Defense. Builds from Ares Belt, Vitality Crystal and Leather Jerkin."
 canonical: https://boostmlbb.ru/en/items/immortality.html
 language: en
 ---
@@ -39,12 +39,6 @@ Revive 2.5s after death with 16% HP and a shield absorbing 150 (+70 × hero leve
 
 Parts cost 1,220, assembly adds 900 gold.
 
-## Who builds it
-
-Heroes whose popular ranked build has the item, with the build’s win rate
-
--   [![](/images/heroes/baxia.webp)Baxia52.3%](https://boostmlbb.ru/en/heroes/baxia.html#build)
-
 ## Story
 
 > After a thousand years with courage as their spear and emotion as their shield, humans learned that immortality lies not in time but in honor and achievement.
@@ -66,7 +60,3 @@ How much does Immortality cost and what does it build from?
 What does Immortality give?
 
 +850 HP, +15 Physical Defense. Immortal: revive 2.5s after death with 16% HP and a shield absorbing 150 (+70 × hero level) damage for 3s. 210s cooldown.
-
-Which heroes build Immortality?
-
-It is in the popular ranked builds of 1 hero, among them Baxia.

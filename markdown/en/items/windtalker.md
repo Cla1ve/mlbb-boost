@@ -1,6 +1,6 @@
 ---
 title: "Windtalker MLBB: 1,880 gold, recipe and effect | MLBB Boost"
-description: "Windtalker in Mobile Legends: 1,880 gold, +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Builds from Rogue Meteor and Knife. Built by Obsidia, Sun and Melissa."
+description: "Windtalker in Mobile Legends: 1,880 gold, +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Builds from Rogue Meteor and Knife. Built by Masha, Obsidia and Sun."
 canonical: https://boostmlbb.ru/en/items/windtalker.html
 language: en
 ---
@@ -44,20 +44,21 @@ Parts cost 1,180, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/obsidia.webp)Obsidia55.1%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
+-   [![](/images/heroes/masha.webp)Masha58.8%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia55.3%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Melissa61.6%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa61.5%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Argus63.3%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/layla.webp)Layla54.7%](https://boostmlbb.ru/en/heroes/layla.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/layla.webp)Layla54.6%](https://boostmlbb.ru/en/heroes/layla.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar56.5%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
--   [![](/images/heroes/julian.webp)Julian52.6%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Natan54.0%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.4%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.7%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan50.1%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/roger.webp)Roger55.2%](https://boostmlbb.ru/en/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.6%](https://boostmlbb.ru/en/heroes/zilong.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan49.9%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.1%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.4%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
 
@@ -83,4 +84,4 @@ What does Windtalker give?
 
 Which heroes build Windtalker?
 
-It is in the popular ranked builds of 14 heroes, among them Obsidia, Sun, Melissa, Miya, Argus and Layla.
+It is in the popular ranked builds of 15 heroes, among them Masha, Obsidia, Sun, Melissa, Miya and Argus.

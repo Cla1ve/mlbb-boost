@@ -1,6 +1,6 @@
 ---
 title: "Говорящий с ветром в MLBB: цена 1880, сборка и эффект | MLBB Boost"
-description: "Говорящий с ветром (Windtalker) в Mobile Legends: 1 880 золота, +35% скорость атаки, +20% шанс крит. удара, +20 скорость передвижения. Собирают Обсидия, Сан и Мелисса."
+description: "Говорящий с ветром (Windtalker) в Mobile Legends: 1 880 золота, +35% скорость атаки, +20% шанс крит. удара, +20 скорость передвижения. Собирают Маша, Обсидия и Сан."
 canonical: https://boostmlbb.ru/items/windtalker.html
 language: ru
 ---
@@ -46,20 +46,21 @@ Windtalker
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/obsidia.webp)Обсидия55,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/masha.webp)Маша58,8%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия55,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,9%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Аргус63,3%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,7%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/argus.webp)Аргус63,5%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,6%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар56,5%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/julian.webp)Джулиан52,6%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Натан54,0%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан52,4%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Натан54,1%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван50,1%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,2%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,6%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван49,9%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,1%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 
@@ -85,4 +86,4 @@ Windtalker
 
 Каким героям собирать предмет «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 14 героев в рейтинге, среди них Обсидия, Сан, Мелисса, Мия, Аргус и Лейла.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Маша, Обсидия, Сан, Мелисса, Мия и Аргус.

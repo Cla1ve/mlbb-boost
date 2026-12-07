@@ -197,7 +197,7 @@ vs
 
 ## Команды СНГ на M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, чемпионСразу в Swiss, с 3 январяKid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, 2-е местоWild Card, с 17 декабряBadKot · Magistor · Bober · Super Egorka · Fangor · orb1t](https://boostmlbb.ru/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, 3-е местоWild Card, с 17 декабряCastle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, чемпионСразу в Swiss, с 3 январяKid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, 2-е местоWild Card, с 17 декабряBadKot · Magistor · Bober · Super Egorka · Fangor](https://boostmlbb.ru/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, 3-е местоWild Card, с 17 декабряCastle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/m8/team-yandex.html)
 
 ## Мета перед M8
 

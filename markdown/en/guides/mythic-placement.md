@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-Т
+V
 
 Booster
 
-Терпение
+VenomSkie.
 
 Verified booster
 
@@ -106,19 +106,19 @@ Verified booster
 
 Client rating
 
-Standard
+In a party
 
-Start![](/images/ranks/Mythic.webp)Мифик, 22⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 27⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Сделал все быстро, красава
+как всегда на высшем уровне
 
-Time2ч 40м после оплаты
+Time23ч 50м после оплаты
 
-4 December 2026
+6 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2351)
+[Open review](https://t.me/Cla1ve_boost/2355)
 
 Р
 
@@ -158,21 +158,19 @@ Verified booster
 
 Client rating
 
-On a hero
+Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 22⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 27⭐
 
-Все брат удачи
+Сделал все быстро, красава
 
-HeroСесилион
+Time2ч 40м после оплаты
 
-Time2ч 59м после оплаты
+4 December 2026
 
-2 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2340)
+[Open review](https://t.me/Cla1ve_boost/2351)
 
 ## Price your placement
 

@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.91% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
@@ -239,7 +239,7 @@ Passive
 
 ### Mystic Favor
 
-After Gord hits the same target 4 times with skills in quick succession, his next skill deals 120 (+8 × hero level) (+40% Total Magic Power) extra True Damage and slows them by 20% for 1s (the slow effect stacks up to 2 times).
+After Gord hits the same target 4 times with skills in quick succession, his next skill deals 120 (+8 × hero level) (+0.4 Total Magic Power) extra True Damage and slows them by 20% for 1s (the slow effect stacks up to 2 times).
 
 Skill 1
 
@@ -247,7 +247,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 80 s**
 
-Gord conjures a Mystic Orb that bounces in the target direction and explodes on the first enemy hit, dealing 225 (+65% Total Magic Power) Magic Damage to enemies in the area, while stunning them and revealing their locations for 1s.
+Gord conjures a Mystic Orb that bounces in the target direction and explodes on the first enemy hit, dealing 225 (+0.65 Total Magic Power) Magic Damage to enemies in the area, while stunning them and revealing their locations for 1s.
 
 Skill 2
 
@@ -255,7 +255,7 @@ Skill 2
 
 Cooldown **8 Mana Cost: 60 s**
 
-Gord creates an energy field in the target area, dealing 30 (+10% Total Magic Power) Magic Damage every 0.25s to enemies within (up to 16 times).
+Gord creates an energy field in the target area, dealing 30 (+0.1 Total Magic Power) Magic Damage every 0.25s to enemies within (up to 16 times).
 
 Ultimate
 
@@ -263,7 +263,7 @@ Ultimate
 
 Cooldown **44 Mana Cost: 150 s**
 
-Gord unleashes an energy beam in the target direction, dealing 90 (+32% Total Magic Power) Magic Damage to enemies hit every 0.2s (up to 16 times).
+Gord unleashes an energy beam in the target direction, dealing 90 (+0.32 Total Magic Power) Magic Damage to enemies hit every 0.2s (up to 16 times).
 
 The direction of the beam can be adjusted using the Joystick.
 
@@ -323,9 +323,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.1%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/harley.webp)Harley+1.0%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Gord skins
 
@@ -355,7 +355,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.91% at Mythical Glory over the last 7 days and 52.38% across all ranks over 30 days, as of 5 December 2026.
+51.94% at Mythical Glory over the last 7 days and 52.36% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Gord play?
 
@@ -363,11 +363,11 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #97 of 133 heroes and #23 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.1%) and wins 51.9%.
+Tier D, #97 of 133 heroes and #23 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Gord?
 
-A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Sky Piercer and Wishing Lantern first win 55.72% of matches.
+A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Sky Piercer and Wishing Lantern first win 55.64% of matches.
 
 When was Gord last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.84% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+46.9%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.0%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Pharsa[All counters](https://boostmlbb.ru/#draft)
@@ -284,7 +284,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Pharsa unleashes a blast of magic at the target location, dealing 300 (+120% Total Magic Power) Magic Damage to enemies hit and marking them for 4s.
+Pharsa unleashes a blast of magic at the target location, dealing 300 (+1.2 Total Magic Power) Magic Damage to enemies hit and marking them for 4s.
 
 When Pharsa hits a marked enemy with a Basic Attack or active skill, the mark is consumed, stunning them for 1s.
 
@@ -296,7 +296,7 @@ Skill 2
 
 Cooldown **6.5 Mana Cost: 60 s**
 
-Pharsa releases magic energy in the target direction, dealing 475 (+145% Total Magic Power) Magic Damage to enemies hit.
+Pharsa releases magic energy in the target direction, dealing 475 (+1.45 Total Magic Power) Magic Damage to enemies hit.
 
 Skill 3
 
@@ -306,7 +306,7 @@ Cooldown **36 Mana Cost: 120 s**
 
 **Passive:** Each level-up reduces Spiritual Unity's interval by 1s.
 
-**Active:** Pharsa takes flight for 8s and bombards the target area, dealing 530 (+160% Total Magic Power) Magic Damage to enemies within. This skill can be cast up to 4 times during the flight.
+**Active:** Pharsa takes flight for 8s and bombards the target area, dealing 530 (+1.6 Total Magic Power) Magic Damage to enemies within. This skill can be cast up to 4 times during the flight.
 
 Ultimate
 
@@ -352,9 +352,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.2%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Pharsa skins
@@ -387,7 +387,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.84% at Mythical Glory over the last 7 days and 47.07% across all ranks over 30 days, as of 5 December 2026.
+46.88% at Mythical Glory over the last 7 days and 47.06% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -395,11 +395,11 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.8%.
+Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Pharsa?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.74% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.70% of matches.
 
 When was Pharsa last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.74% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.72% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
-3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -307,7 +307,7 @@ Passive
 
 ### Starmoon Casket
 
-Esmeralda manipulates Stardust and Frostmoon: Stardust deals Physical Damage while Frostmoon deals Magic Damage and gives the target a shield equal to 135% of Frostmoon's damage dealt. Each Basic Attack deals (+100% Total Physical Attack) Physical Damage and 100 (+75% Total Magic Power) Magic Damage.
+Esmeralda manipulates Stardust and Frostmoon: Stardust deals Physical Damage while Frostmoon deals Magic Damage and gives the target a shield equal to 135% of Frostmoon's damage dealt. Each Basic Attack deals (+1.0 Total Physical Attack) Physical Damage and 100 (+0.75 Total Magic Power) Magic Damage.
 
 The damage dealt by Esmeralda ignores all shield effects and gradually converts her shield into HP.
 
@@ -317,7 +317,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 40 s**
 
-Esmeralda gains a 500 (+150% Total Magic Power) shield and 40% Movement Speed that rapidly decays over 4s. Meanwhile, she gradually transforms the shields of nearby enemies into her own shield, capped at 50% of her Max HP.
+Esmeralda gains a 500 (+1.5 Total Magic Power) shield and 40% Movement Speed that rapidly decays over 4s. Meanwhile, she gradually transforms the shields of nearby enemies into her own shield, capped at 50% of her Max HP.
 
 Skill 2
 
@@ -325,7 +325,7 @@ Skill 2
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Esmeralda waves Stardust and Frostmoon, dealing 240 (+60% Total Physical Attack) Physical Damage and 300 (+120% Total Magic Power) Magic Damage to nearby enemies. Each time she deals damage to a hero, the cooldown of Frostmoon Shield is reduced by 1.5s (damaging non-hero units grants a 0.5s reduction) and the enemy's Movement Speed is reduced by 20% for 1.5s.
+Esmeralda waves Stardust and Frostmoon, dealing 240 (+0.6 Total Physical Attack) Physical Damage and 300 (+1.2 Total Magic Power) Magic Damage to nearby enemies. Each time she deals damage to a hero, the cooldown of Frostmoon Shield is reduced by 1.5s (damaging non-hero units grants a 0.5s reduction) and the enemy's Movement Speed is reduced by 20% for 1.5s.
 
 Ultimate
 
@@ -335,7 +335,7 @@ Cooldown **30 Mana Cost: 100 s**
 
 Esmeralda coheres the power of Astrospace into her two weapons - Stardust and Frostmoon. The longer this skill is channeled, the longer the cast range.
 
-**Use Again:** Esmeralda casts Stardust at the target location, dealing 350 (+90% Total Physical Attack) Physical Damage, and then blinks to the target location and casts Frostmoon, dealing 350 (+140% Total Magic Power) Magic Damage and immobilizing enemies in the area for 1s.
+**Use Again:** Esmeralda casts Stardust at the target location, dealing 350 (+0.9 Total Physical Attack) Physical Damage, and then blinks to the target location and casts Frostmoon, dealing 350 (+1.4 Total Magic Power) Magic Damage and immobilizing enemies in the area for 1s.
 
 ## Esmeralda patch history
 
@@ -373,10 +373,10 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/nolan.webp)Nolan+1.4%](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/julian.webp)Julian+1.2%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Esmeralda skins
 
@@ -408,7 +408,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.74% at Mythical Glory over the last 7 days and 47.16% across all ranks over 30 days, as of 5 December 2026.
+46.72% at Mythical Glory over the last 7 days and 47.16% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -416,11 +416,11 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 1.4%) and wins 46.7%.
+Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.4%) and wins 46.7%.
 
 What is the best build for Esmeralda?
 
-A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.26% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.22% of matches.
 
 When was Esmeralda last changed?
 

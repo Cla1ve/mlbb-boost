@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.51% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.44% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.5%
+52.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-34.5%
+34.8%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+1.  **53.9%**![](/images/ranks/Epic.webp)Epic
 2.  **53.4%**![](/images/ranks/Legend.webp)Legend
 3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -258,7 +258,7 @@ Passive
 
 ### Scripture of the Moon Elf
 
-Scripture of the Moon Elf gradually charges energy into Estes. Upon reaching 100 stacks, Estes' next Basic Attack is enhanced, dealing 250 (+100% Total Physical Attack) (+150% Total Magic Power) Magic Damage to the target. The enhanced attack also bounces to nearby enemies, dealing 125 (+50% Total Physical Attack) (+75% Total Magic Power) Magic Damage to nearby enemies and slowing them by 60% for 1.5s.
+Scripture of the Moon Elf gradually charges energy into Estes. Upon reaching 100 stacks, Estes' next Basic Attack is enhanced, dealing 250 (+1 Total Physical Attack) (+1.5 Total Magic Power) Magic Damage to the target. The enhanced attack also bounces to nearby enemies, dealing 125 (+0.5 Total Physical Attack) (+0.75 Total Magic Power) Magic Damage to nearby enemies and slowing them by 60% for 1.5s.
 
 Skill 1
 
@@ -266,9 +266,9 @@ Skill 1
 
 Cooldown **11 Mana Cost: 60 s**
 
-Estes immediately recovers 200 (+110% Total Magic Power) HP for the target allied hero and links himself with them for 5s.
+Estes immediately recovers 200 (+1.1 Total Magic Power) HP for the target allied hero and links himself with them for 5s.
 
-While linked, both heroes gain 15 (+10% Total Magic Power) Hybrid Defense, and the target slowly recovers 360 (+90% Total Magic Power) HP. The link increases Estes' Movement Speed by 15% and the energy charge rate of the Scripture of the Moon Elf.
+While linked, both heroes gain 15 (+0.1 Total Magic Power) Hybrid Defense, and the target slowly recovers 360 (+0.9 Total Magic Power) HP. The link increases Estes' Movement Speed by 15% and the energy charge rate of the Scripture of the Moon Elf.
 
 The link breaks if Estes moves too far from the target.
 
@@ -278,7 +278,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 80 s**
 
-Estes calls down a flood of moonlight on the target area, dealing 350 (+70% Total Magic Power) Magic Damage to enemy units within it.
+Estes calls down a flood of moonlight on the target area, dealing 350 (+0.7 Total Magic Power) Magic Damage to enemy units within it.
 
 The area then becomes a Domain of Moon Goddess, revealing enemies within. Enemies that touch the domain's edge are slowed by 90% for 1.5s. The slow effect decays over time.
 
@@ -290,7 +290,7 @@ Cooldown **55 Mana Cost: 140 s**
 
 Estes casts an enhanced Moonlight Immersion on himself and all nearby allied heroes, refreshing Moonlight Immersion on them and enhancing it for 8s.
 
-**Enhanced Moonlight Immersion:** Doubles the Instant Basic Healing and Hybrid Defense Increase, and heals the target for 1020 (+225% Total Magic Power) HP over time.
+**Enhanced Moonlight Immersion:** Doubles the Instant Basic Healing and Hybrid Defense Increase, and heals the target for 1020 (+2.25 Total Magic Power) HP over time.
 
 ## Estes patch history
 
@@ -348,10 +348,10 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/atlas.webp)Atlas+5.6%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Kalea+5.1%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+4.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/saber.webp)Saber+3.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/atlas.webp)Atlas+5.7%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.3%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+4.6%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/saber.webp)Saber+3.8%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Estes skins
 
@@ -383,7 +383,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.51% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 5 December 2026.
+52.44% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Estes play?
 
@@ -391,11 +391,11 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.7% of matches (banned in 34.5%) and wins 52.5%.
+Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.9% of matches (banned in 34.8%) and wins 52.4%.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.72% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Dominance Ice, Enchanted Talisman, Fleeting Time and Immortality, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.65% of matches.
 
 When was Estes last changed?
 

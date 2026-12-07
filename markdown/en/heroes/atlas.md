@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.09% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.11% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.1%
+6.9%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.0%**![](/images/ranks/Epic.webp)Epic
+1.  **54.9%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Atlas build
 
@@ -290,7 +290,7 @@ Passive
 
 Atlas generates Frigid Breath around him for 4s each time he casts a skill. Enemies affected by Frigid Breath will have their Movement Speed gradually reduced over 2s, after which they'll be frozen for 0.5s.
 
-Atlas gains 20 (+0.5% Extra Max HP) extra Hybrid Defense when Frigid Breath is present.
+Atlas gains 20 (+0.005 Extra Max HP) extra Hybrid Defense when Frigid Breath is present.
 
 Skill 1
 
@@ -298,7 +298,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 60 s**
 
-Atlas smashes the ground and causes 3 explosions, dealing 400 (+100% Total Magic Power) Magic Damage to enemies.
+Atlas smashes the ground and causes 3 explosions, dealing 400 (+1 Total Magic Power) Magic Damage to enemies.
 
 **Ejected State:** If Atlas is ejected from his Mecha Sentry, both he and his Mecha will cast Annihilate.
 
@@ -308,7 +308,7 @@ Skill 2
 
 Cooldown **0 Mana Cost: 75 s**
 
-Atlas enters Ejected State, gaining 30% Movement Speed and immunity to Slowing Effects. In this state, the Mecha Sentry will follow the pilot at an increasing speed (can only be controlled by Suppression). Once they meet, Atlas will return to the Mecha, dealing 320 (+80% Total Magic Power) Magic Damage to enemies nearby and stunning them for 0.8s.
+Atlas enters Ejected State, gaining 30% Movement Speed and immunity to Slowing Effects. In this state, the Mecha Sentry will follow the pilot at an increasing speed (can only be controlled by Suppression). Once they meet, Atlas will return to the Mecha, dealing 320 (+0.8 Total Magic Power) Magic Damage to enemies nearby and stunning them for 0.8s.
 
 **Ejected State:** Atlas and his Mecha share the same HP bar and reduce 50% of the damage taken in this state.
 
@@ -318,9 +318,9 @@ Ultimate
 
 Cooldown **55 Mana Cost: 130 s**
 
-Atlas hurls chains around and starts to channel (can only be interrupted by Suppression), dealing 225 (+75% Total Magic Power) Magic Damage to enemy heroes hit and slowing them by 40% for 3s.
+Atlas hurls chains around and starts to channel (can only be interrupted by Suppression), dealing 225 (+0.75 Total Magic Power) Magic Damage to enemy heroes hit and slowing them by 40% for 3s.
 
-**Release the skill while channeling:** Atlas will drag the targets toward him and plunk them down on the designated location, dealing 360 (+180% Total Magic Power) Magic Damage.
+**Release the skill while channeling:** Atlas will drag the targets toward him and plunk them down on the designated location, dealing 360 (+1.8 Total Magic Power) Magic Damage.
 
 **Use this skill in Ejected State:** The Mecha Sentry will return to Atlas immediately, but the stun effect will be replaced by 40% Slowing Effect.
 
@@ -403,16 +403,16 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Atlas
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+7.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+5.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.9%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+3.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+5.7%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+3.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.8%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Atlas skins
 
@@ -456,7 +456,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-49.09% at Mythical Glory over the last 7 days and 50.51% across all ranks over 30 days, as of 5 December 2026.
+49.11% at Mythical Glory over the last 7 days and 50.44% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Atlas play?
 
@@ -464,11 +464,11 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 7.1%) and wins 49.1%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 6.9%) and wins 49.1%.
 
 What is the best build for Atlas?
 
-A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.87% of matches.
+A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.82% of matches.
 
 When was Atlas last changed?
 

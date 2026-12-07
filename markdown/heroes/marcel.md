@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,70% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,71% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-68,9%
+68,7%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ S
 1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **57,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ S
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -292,7 +292,7 @@ S
 
 ### Редкий снимок
 
-Отделившаяся душа Марселя, Клемар, входит в камеру, чтобы запечатлеть момент. Его базовые атаки наносят 50 (+40% общей физической атаки)(+40% общей магической защиты)(+40% общей физической защиты) единиц физического урона. Его дополнительные Макс. ОЗ преобразуются в 1.5% Гибридная защита.
+Отделившаяся душа Марселя, Клемар, входит в камеру, чтобы запечатлеть момент. Его базовые атаки наносят 50 (+0.4 общей физической атаки)(+0.4 общей магической защиты)(+0.4 общей физической защиты) единиц физического урона. Его дополнительные Макс. ОЗ преобразуются в 1.5% Гибридная защита.
 
 Клемар автоматически делает снимки вражеских героев рядом с Марселем, вызывая краткую заморозку и нанося 20 (+5% от Макс. ОЗ) ед. чистого урона (активирует эффекты атаки). Он также дает щит той же величины Марселю и ближайшему союзному герою. Перезарядка: 12 сек. для каждой цели.
 
@@ -304,7 +304,7 @@ S
 
 Клемар фокусируется на области вокруг Марселя, замедляя вражеских героев в ней на 60%.
 
-Через 2.5 сек. он делает снимок, нанося 300 (+50% общей физической атаки)(+120% общей магической защиты)(+120% общей физической защиты) единиц физического урона врагам внутри.
+Через 2.5 сек. он делает снимок, нанося 300 (+0.5 общей физической атаки)(+1.2 общей магической защиты)(+1.2 общей физической защиты) единиц физического урона врагам внутри.
 
 2-й навык
 
@@ -419,20 +419,20 @@ S
 
 ### Кто контрит Марселя
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Марсель выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+6,0%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Сабер+4,2%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+3,0%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,7%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+6,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+4,3%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,1%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Марселя
 
@@ -526,7 +526,7 @@ S
 
 Кто контрит Марселя в MLBB?
 
-За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Пополь и Купа и Чип.
+За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Пополь и Купа и Джонсон.
 
 Как играть за Марселя?
 
@@ -534,7 +534,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,70% в Мифической славе за последние 7 дней и 57,18% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+56,71% в Мифической славе за последние 7 дней и 57,16% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -542,11 +542,11 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 72,4% матчей (бан 68,9%) и выигрывает 56,7%.
+Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 72,1% матчей (бан 68,7%) и выигрывает 56,7%.
 
 Какая сборка на Марселя лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Наплечник наказания», «Шипованная броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,69% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Наплечник наказания», «Шипованная броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,61% матчей.
 
 Когда последний раз меняли Марселя?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,53% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,54% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -61,15 +61,15 @@ C
 
 1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
@@ -348,7 +348,7 @@ C
 
 **Пассивный:** когда Ханаби имеет щит от любого источника, она получает иммунитет к эффектам контроля.
 
-**Активный:** Ханаби получает 300 (+40% общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее Макс. ОЗ.
+**Активный:** Ханаби получает 300 (+0.4 общей физической атаки) ед. щита на 5 сек. Когда щит активен, она получает 20% скорости передвижения и 25% скорости атаки, а 20% нанесенного ею урона по вражеским героям добавляется к этому щиту (урон по не-героям добавляет к щиту только 10% своей величины). Этот щит не может превышать 50% от ее Макс. ОЗ.
 
 2-й навык
 
@@ -356,7 +356,7 @@ C
 
 Перезарядка **8 Mana Cost: 50 с**
 
-Ханаби бросает энергетический кунай в указанном направлении, нанося 350 (+80% общей физической атаки) единиц физического урона врагам на пути и снижая их скорость передвижения на 60% на 1 сек. Пораженные вражеские юниты также получают метку, позволяя следующему урону отскоком от базовой атаки Ханаби по ним нанести 30 (+100% общей физической атаки) единиц физического урона без уменьшения урона.
+Ханаби бросает энергетический кунай в указанном направлении, нанося 350 (+0.8 общей физической атаки) единиц физического урона врагам на пути и снижая их скорость передвижения на 60% на 1 сек. Пораженные вражеские юниты также получают метку, позволяя следующему урону отскоком от базовой атаки Ханаби по ним нанести 30 (+1 общей физической атаки) единиц физического урона без уменьшения урона.
 
 Ультимейт
 
@@ -364,7 +364,7 @@ C
 
 Перезарядка **40 Mana Cost: 120 с**
 
-Ханаби бросает Хиганбану в указанном направлении, нанося 300 (+50% общей физической атаки) единиц физического урона первому пораженному вражескому герою и обездвиживая его на 0.8 сек. Через 1 сек. Хиганбана расцветает в месте первого удара, нанося 300 (+50% общей физической атаки) единиц физического урона ближайшим врагам. Последующие попадания по той же цели наносят 30% урона.
+Ханаби бросает Хиганбану в указанном направлении, нанося 300 (+0.5 общей физической атаки) единиц физического урона первому пораженному вражескому герою и обездвиживая его на 0.8 сек. Через 1 сек. Хиганбана расцветает в месте первого удара, нанося 300 (+0.5 общей физической атаки) единиц физического урона ближайшим врагам. Последующие попадания по той же цели наносят 30% урона.
 
 ## Изменения Ханаби в патчах
 
@@ -398,18 +398,18 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Кого контрит Ханаби
 
-[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Ханаби выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/franco.webp)Франко+2,2%](https://boostmlbb.ru/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/franco.webp)Франко+2,1%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд+1,7%](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
 
@@ -483,7 +483,7 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Москов, Калеа, Пополь и Купа и Акай.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Пополь и Купа и Акай.
 
 Как играть за Ханаби?
 
@@ -491,7 +491,7 @@ C
 
 Какой процент побед у Ханаби сейчас?
 
-51,53% в Мифической славе за последние 7 дней и 52,86% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+51,54% в Мифической славе за последние 7 дней и 52,88% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -499,11 +499,11 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,7% матчей (бан 1,8%) и выигрывает 51,5%.
+Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,8% матчей (бан 1,8%) и выигрывает 51,5%.
 
 Какая сборка на Ханаби лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,35% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,45% матчей.
 
 Когда последний раз меняли Ханаби?
 

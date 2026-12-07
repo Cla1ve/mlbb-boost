@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -311,9 +311,9 @@ Skill 1
 
 Cooldown **2 Mana Cost: 60 s**
 
-Angela sends Love Waves in the target direction, dealing 170 (+80% Total Magic Power) Magic Damage to enemies hit, revealing their positions briefly, and applying a stack of Lover's Mark (up to 5 stacks). Each stack of Lover's Mark increases the damage by 20% and slows enemies hit by 8% for 3s.
+Angela sends Love Waves in the target direction, dealing 170 (+0.8 Total Magic Power) Magic Damage to enemies hit, revealing their positions briefly, and applying a stack of Lover's Mark (up to 5 stacks). Each stack of Lover's Mark increases the damage by 20% and slows enemies hit by 8% for 3s.
 
-Love Waves also restore 150 (+75% Total Magic Power) HP to allied heroes hit. Angela can store up to 5 charges of this skill, and the charge time is affected by Cooldown Reduction.
+Love Waves also restore 150 (+0.75 Total Magic Power) HP to allied heroes hit. Angela can store up to 5 charges of this skill, and the charge time is affected by Cooldown Reduction.
 
 When attached to allies, this skill's cooldown is reduced by 50%.
 
@@ -323,7 +323,7 @@ Skill 2
 
 Cooldown **13 Mana Cost: 90 s**
 
-Angela launches a Puppet String at the target enemy (excluding minions), dealing 300 (+40% Total Magic Power) Magic Damage and gradually slowing them by up to 80%. If the enemy is still connected to the string after 3s, they'll be immobilized for 1.5s and take 450 (+60% Total Magic Power) Magic Damage.
+Angela launches a Puppet String at the target enemy (excluding minions), dealing 300 (+0.4 Total Magic Power) Magic Damage and gradually slowing them by up to 80%. If the enemy is still connected to the string after 3s, they'll be immobilized for 1.5s and take 450 (+0.6 Total Magic Power) Magic Damage.
 
 Each stack of Lover's Mark increases the final damage by 20%.
 
@@ -333,7 +333,7 @@ Ultimate
 
 Cooldown **60 Mana Cost: 100 s**
 
-Angela begins channeling, applying a 600 (+150% Total Magic Power) shield to the target allied hero regardless of distance. Once attached to an ally, the shield remains until detached. After the channeling is complete, she attaches herself to the allied hero for 20s, during which she can cast skills at zero Mana cost.
+Angela begins channeling, applying a 600 (+1.5 Total Magic Power) shield to the target allied hero regardless of distance. Once attached to an ally, the shield remains until detached. After the channeling is complete, she attaches herself to the allied hero for 20s, during which she can cast skills at zero Mana cost.
 
 Angela can cast this skill again to cancel the channeling or detach herself from the allied hero. The attaching state will end early if the allied hero is killed.
 
@@ -379,7 +379,7 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who counters Angela
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ### Who Angela counters
 
@@ -389,10 +389,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/uranus.webp)Uranus+3.8%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/akai.webp)Akai+3.3%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Angela skins
 
@@ -416,7 +416,7 @@ Angela followed Dr. Baker's tutelage, studying hard to understand the world, and
 
 Who counters Angela in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Lancelot and Faramis.
+Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Faramis and Lancelot.
 
 How do you play Angela?
 
@@ -424,7 +424,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.37% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 5 December 2026.
+49.37% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Angela play?
 
@@ -436,7 +436,7 @@ Tier C, #47 of 133 heroes and #7 among supports. In professional games over the 
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.71% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.70% of matches.
 
 When was Angela last changed?
 

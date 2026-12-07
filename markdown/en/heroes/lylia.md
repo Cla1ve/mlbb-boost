@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.74% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.73% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.5%
+0.6%
 
 Ban rate
 
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lylia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -315,7 +315,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 40 s**
 
-Lylia sends out Gloom with a shockwave, dealing 250 (+100% Total Magic Power) Magic Damage to enemies in a line and slowing them by 30% for 1.5s.
+Lylia sends out Gloom with a shockwave, dealing 250 (+1 Total Magic Power) Magic Damage to enemies in a line and slowing them by 30% for 1.5s.
 
 If Gloom touches Shadow Energy, he will devour and detonate it.
 
@@ -325,9 +325,9 @@ Skill 2
 
 Cooldown **1 Mana Cost: 32 s**
 
-Lylia condenses Shadow Energy at the target area, dealing 90 (+50% Total Magic Power) Magic Damage to enemies hit and briefly slowing them by 80%.
+Lylia condenses Shadow Energy at the target area, dealing 90 (+0.5 Total Magic Power) Magic Damage to enemies hit and briefly slowing them by 80%.
 
-Shadow Energy detonates when devoured by Gloom, dealing 220 (+115% Total Magic Power) Magic Damage to nearby enemies. Each Gloom upgrade increases the detonation damage by 20% (up to 80%).
+Shadow Energy detonates when devoured by Gloom, dealing 220 (+1.15 Total Magic Power) Magic Damage to nearby enemies. Each Gloom upgrade increases the detonation damage by 20% (up to 80%).
 
 Gloom restores 20% of Shadow Energy's recharge time upon hitting an enemy hero.
 
@@ -383,7 +383,7 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 ### Who counters Lylia
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Lylia counters
 
@@ -394,9 +394,9 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+4.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+3.1%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+3.4%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/harley.webp)Harley+2.3%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/gusion.webp)Gusion+1.5%](https://boostmlbb.ru/en/heroes/gusion.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Lylia skins
 
@@ -432,7 +432,7 @@ Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fu
 
 Who counters Lylia in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Hanabi, Alpha, Baxia and Barats.
+Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Barats and Baxia.
 
 How do you play Lylia?
 
@@ -440,7 +440,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.74% at Mythical Glory over the last 7 days and 48.91% across all ranks over 30 days, as of 5 December 2026.
+47.73% at Mythical Glory over the last 7 days and 48.88% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lylia play?
 
@@ -448,11 +448,11 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.6% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #26 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.8% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Lylia?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.24% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.47% of matches.
 
 When was Lylia last changed?
 

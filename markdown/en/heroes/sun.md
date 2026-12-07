@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.76% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.71% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.8%
+52.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-61.9%
+62.0%
 
 Mythical Glory, 7 days
 
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **6.5 Mana Cost: 70 s**
 
-Sun hurls his Golden Staff in the target direction, dealing 280 (+40% Total Physical Attack) Physical Damage to enemies in its path.
+Sun hurls his Golden Staff in the target direction, dealing 280 (+0.4 Total Physical Attack) Physical Damage to enemies in its path.
 
 Upon hitting an enemy hero or creep, or upon reaching maximum range, the Golden Staff transforms into a Doppelganger that pursues enemies. The Doppelganger inherits Sun's attributes, deals 60% of Sun's damage, and takes 150% damage for 5s.
 
@@ -264,7 +264,7 @@ Skill 2
 
 Cooldown **6.5 Mana Cost: 70 s**
 
-Sun hurls his Golden Staff in the target direction, dealing 280 (+40% Total Physical Attack) Physical Damage to enemies in its path.
+Sun hurls his Golden Staff in the target direction, dealing 280 (+0.4 Total Physical Attack) Physical Damage to enemies in its path.
 
 He conjures a Doppelganger at his location that inherits his attributes, deals 60% damage, and takes 150% damage for 5s.
 
@@ -276,7 +276,7 @@ Skill 3
 
 Cooldown **5 Mana Cost: 40 s**
 
-Sun commands his Doppelgangers to strike at the target enemy with him, dealing 270 (+40% Total Physical Attack) Physical Damage and slowing the target and enemies behind them by 25% (can be stacked) for 1.5s. This counts as Basic Attack damage and can trigger Attack Effects but cannot Crit.
+Sun commands his Doppelgangers to strike at the target enemy with him, dealing 270 (+0.4 Total Physical Attack) Physical Damage and slowing the target and enemies behind them by 25% (can be stacked) for 1.5s. This counts as Basic Attack damage and can trigger Attack Effects but cannot Crit.
 
 Ultimate
 
@@ -336,16 +336,16 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who Sun counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Sun
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
 -   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## Sun skins
 
@@ -441,7 +441,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.76% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 5 December 2026.
+52.71% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Sun play?
 
@@ -449,7 +449,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.6% of matches (banned in 61.9%) and wins 52.8%.
+Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.7% of matches (banned in 62.0%) and wins 52.7%.
 
 What is the best build for Sun?
 

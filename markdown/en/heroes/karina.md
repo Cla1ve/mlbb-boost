@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.02% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+49.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.8%
+7.0%
 
 Mythical Glory, 7 days
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
--   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -242,7 +242,7 @@ Passive
 
 ### Shadow Combo
 
-Karina's third consecutive attack against the same enemy deals 100 (+ 5 (+2.5% Total Magic Power)% target's Lost HP) extra True Damage.
+Karina's third consecutive attack against the same enemy deals 100 (+ 5 (+0.025 Total Magic Power)% target's Lost HP) extra True Damage.
 
 If the target is an enemy hero, this attack also reduces the cooldowns of her non-Ultimate skills by 1.5s.
 
@@ -254,11 +254,11 @@ Skill 1
 
 Cooldown **6 Mana Cost: 50 s**
 
-Karina enters the Dance of Blades state for up to 3.5s, gaining 45% Movement Speed and blocking all Basic Attacks. Blocked attacks trigger a counterattack that deals 100 (+30% Total Magic Power) Magic Damage to the attacker (firing a Shadowblade at ranged attackers or triggering Dance of Blades against melee attackers).
+Karina enters the Dance of Blades state for up to 3.5s, gaining 45% Movement Speed and blocking all Basic Attacks. Blocked attacks trigger a counterattack that deals 100 (+0.3 Total Magic Power) Magic Damage to the attacker (firing a Shadowblade at ranged attackers or triggering Dance of Blades against melee attackers).
 
 This effect has a 0.4s cooldown).
 
-Casting a Basic Attack or Shadow Assault ends the Dance of Blades state, empowering Karina's next Basic Attack to deal 160 (+60% Total Magic Power) critical Magic Damage and slow the target by 45% for 1s.
+Casting a Basic Attack or Shadow Assault ends the Dance of Blades state, empowering Karina's next Basic Attack to deal 160 (+0.6 Total Magic Power) critical Magic Damage and slow the target by 45% for 1s.
 
 Skill 2
 
@@ -266,7 +266,7 @@ Skill 2
 
 Cooldown **6 Mana Cost: 60 s**
 
-Karina launches a spinning slash, dealing 375 (+125% Total Magic Power) Magic Damage to nearby enemies.
+Karina launches a spinning slash, dealing 375 (+1.25 Total Magic Power) Magic Damage to nearby enemies.
 
 Ultimate
 
@@ -274,11 +274,11 @@ Ultimate
 
 Cooldown **34 Mana Cost: 100 s**
 
-Karina dashes to the enemy hero, dealing 350 (+160% Total Magic Power) Magic Damage, applying a Shadow Sigil to the target, and leaving a Shadowform behind them.
+Karina dashes to the enemy hero, dealing 350 (+1.6 Total Magic Power) Magic Damage, applying a Shadow Sigil to the target, and leaving a Shadowform behind them.
 
 The Shadow Sigil and Shadowform both last 5s. If the target dies during this time, this skill's cooldown resets immediately.
 
-**Use Again:** Karina dashes back to the Shadowform's location, dealing 150 (+50% Total Magic Power) Magic Damage to enemies along the way.
+**Use Again:** Karina dashes back to the Shadowform's location, dealing 150 (+0.5 Total Magic Power) Magic Damage to enemies along the way.
 
 ## Karina patch history
 
@@ -297,20 +297,20 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 ### Who counters Karina
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Who Karina counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Karina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.2%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Chip+1.7%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/sora.webp)Sora+1.0%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.0%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## Karina skins
 
@@ -368,7 +368,7 @@ All the while, she held on to that belief: that, one day, she would finally be a
 
 Who counters Karina in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Kimmy, Ling, Helcurt and Marcel.
+Over the last 30 days the toughest opponents are Natalia, Kimmy, Helcurt, Ling and Marcel.
 
 How do you play Karina?
 
@@ -376,7 +376,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-49.02% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 5 December 2026.
+49.17% at Mythical Glory over the last 7 days and 49.16% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Karina play?
 
@@ -384,11 +384,11 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.9% of matches (banned in 6.8%) and wins 49.0%.
+Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 7.0%) and wins 49.2%.
 
 What is the best build for Karina?
 
-A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.05% of matches.
+A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.11% of matches.
 
 When was Karina last changed?
 

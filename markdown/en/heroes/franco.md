@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 41.47% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 41.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.5%
+41.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.9%
+2.0%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.3%**![](/images/ranks/Epic.webp)Epic
-2.  **42.4%**![](/images/ranks/Legend.webp)Legend
-3.  **42.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **40.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **44.4%**![](/images/ranks/Epic.webp)Epic
+2.  **42.5%**![](/images/ranks/Legend.webp)Legend
+3.  **42.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **40.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Franco build
 
@@ -250,7 +250,7 @@ Skill 1
 
 Cooldown **15 Mana Cost: 135 s**
 
-Franco launches an Iron Hook in the target direction. The hook snags the first enemy unit hit, dealing 400 (+100% Total Physical Attack) Physical Damage and dragging them to him.
+Franco launches an Iron Hook in the target direction. The hook snags the first enemy unit hit, dealing 400 (+1 Total Physical Attack) Physical Damage and dragging them to him.
 
 Skill 2
 
@@ -266,7 +266,7 @@ Ultimate
 
 Cooldown **62 Mana Cost: 110 s**
 
-Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over the duration, each time dealing 50 (+70% Total Physical Attack) Physical Damage.
+Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over the duration, each time dealing 50 (+0.7 Total Physical Attack) Physical Damage.
 
 ## Franco patch history
 
@@ -308,16 +308,16 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 ### Who Franco counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Franco
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hanabi.webp)Hanabi+2.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.1%](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/layla.webp)Layla+1.5%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/layla.webp)Layla+1.4%](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## Franco skins
 
@@ -371,7 +371,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-41.47% at Mythical Glory over the last 7 days and 41.82% across all ranks over 30 days, as of 5 December 2026.
+41.82% at Mythical Glory over the last 7 days and 41.92% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Franco play?
 
@@ -379,11 +379,11 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 1.9%) and wins 41.5%.
+Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 2.0%) and wins 41.8%.
 
 What is the best build for Franco?
 
-A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique Cuirass and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Antique Cuirass first win 44.29% of matches.
+A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique Cuirass and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Antique Cuirass first win 44.56% of matches.
 
 When was Franco last changed?
 

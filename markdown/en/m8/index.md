@@ -198,7 +198,7 @@ Match details
 
 ## CIS teams at M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Bober · Super Egorka · Fangor · orb1t](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
 
 ## The meta before M8
 

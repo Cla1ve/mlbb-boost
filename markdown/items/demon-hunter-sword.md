@@ -52,16 +52,18 @@ Demon Hunter Sword
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/obsidia.webp)Обсидия56,8%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия56,6%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,3%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Сан58,4%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/sun.webp)Сан58,2%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса54,1%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Москов56,0%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри56,1%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби59,5%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/badang.webp)Баданг58,2%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/moskov.webp)Москов56,1%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри56,4%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар59,8%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт53,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван50,1%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт53,8%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван49,9%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 
 ## Изменения в патчах
 
@@ -107,4 +109,4 @@ Demon Hunter Sword
 
 Каким героям собирать предмет «Меч охотника на демонов»?
 
-Предмет есть в популярных сборках 10 героев в рейтинге, среди них Обсидия, Клауд, Сан, Мелисса, Ханаби и Москов.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Обсидия, Клауд, Сан, Мелисса, Ханаби и Баданг.

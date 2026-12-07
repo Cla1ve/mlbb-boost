@@ -44,11 +44,12 @@ Blood Wings
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/eudora.webp)Эйдора54,3%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/valentina.webp)Валентина52,1%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/guinevere.webp)Гвиневра56,2%](https://boostmlbb.ru/heroes/guinevere.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша53,0%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,6%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора54,4%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина51,9%](https://boostmlbb.ru/heroes/valentina.html#build)
+-   [![](/images/heroes/yve.webp)Ив52,8%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/guinevere.webp)Гвиневра56,4%](https://boostmlbb.ru/heroes/guinevere.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша53,2%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора54,5%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда52,5%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,4%](https://boostmlbb.ru/heroes/nana.html#build)
 
@@ -76,4 +77,4 @@ Blood Wings
 
 Каким героям собирать предмет «Кровавые крылья»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Эйдора, Валентина, Гвиневра, Фаша, Аврора и Матильда.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Эйдора, Валентина, Ив, Гвиневра, Фаша и Аврора.

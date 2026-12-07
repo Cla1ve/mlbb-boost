@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.63% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.0%**![](/images/ranks/Epic.webp)Epic
+1.  **53.1%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
 3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -263,9 +263,9 @@ Skill 2
 
 Cooldown **8 Mana Cost: 50 s**
 
-Zhask fires a penetrating psychic beam in the target direction, dealing 300 (+100% Total Magic Power) Magic Damage. Afterward, the Nightmaric Spawn attacks enemies hit by Mind Eater, dealing 120 (+80% Total Magic Power) Magic Damage and stunning them for 0.5s.
+Zhask fires a penetrating psychic beam in the target direction, dealing 300 (+1 Total Magic Power) Magic Damage. Afterward, the Nightmaric Spawn attacks enemies hit by Mind Eater, dealing 120 (+0.8 Total Magic Power) Magic Damage and stunning them for 0.5s.
 
-**Fusion Enhanced:** Mind Eater damage is increased to 540 (+180% Total Magic Power).
+**Fusion Enhanced:** Mind Eater damage is increased to 540 (+1.8 Total Magic Power).
 
 Skill 3
 
@@ -273,7 +273,7 @@ Skill 3
 
 Cooldown **10 Mana Cost: 60 s**
 
-Zhask releases a swarm of Hive Clones in the target direction. The clones explode upon hitting an enemy, dealing 55 (+18% Total Magic Power) Magic Damage and reducing their Movement Speed by 80% for 1s.
+Zhask releases a swarm of Hive Clones in the target direction. The clones explode upon hitting an enemy, dealing 55 (+0.18 Total Magic Power) Magic Damage and reducing their Movement Speed by 80% for 1s.
 
 If the Hive Clones hit no target, they burrow into the ground to ambush passing enemies.
 
@@ -329,10 +329,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/selena.webp)Selena+1.8%](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## Zhask skins
 
@@ -392,7 +392,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.63% at Mythical Glory over the last 7 days and 52.58% across all ranks over 30 days, as of 5 December 2026.
+51.62% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Zhask play?
 
@@ -404,7 +404,7 @@ Tier D, #122 of 133 heroes and #29 among mages. In professional games over the l
 
 What is the best build for Zhask?
 
-A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.08% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.11% of matches.
 
 When was Zhask last changed?
 

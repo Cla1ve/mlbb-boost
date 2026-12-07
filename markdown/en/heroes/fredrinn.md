@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.47% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.3%
+1.4%
 
 Mythical Glory, 7 days
 
@@ -61,19 +61,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fredrinn[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -292,7 +292,7 @@ Skill 1
 
 Cooldown **7.5 s**
 
-Fredrinn thrusts his sword in the target direction, dealing 125 (+7% Max HP) (+120% Extra Physical Attack) Physical Damage to enemies hit and slowing them by 30% for 2s. His next Basic Attack gains extra attack range and deals 85 (+100% Total Physical Attack) Physical Damage.
+Fredrinn thrusts his sword in the target direction, dealing 125 (+0.07 Max HP) (+1.2 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 30% for 2s. His next Basic Attack gains extra attack range and deals 85 (+1 Total Physical Attack) Physical Damage.
 
 This skill deals 170% damage to non-hero enemies.
 
@@ -302,13 +302,13 @@ Skill 2
 
 Cooldown **7.5 s**
 
-Fredrinn dashes in the target direction, dealing 140 (+80% Extra Physical Attack) Physical Damage to the first non-minion enemy hit. His next Basic Attack knocks the target airborne for 0.3s.
+Fredrinn dashes in the target direction, dealing 140 (+0.8 Extra Physical Attack) Physical Damage to the first non-minion enemy hit. His next Basic Attack knocks the target airborne for 0.3s.
 
 Skill 3
 
 ### Energy Eruption
 
-Fredrinn deals 210 (+100% Extra Physical Attack) Physical Damage to nearby enemies and taunts them for 1s. Hitting a non-minion enemy grants Fredrinn 25 Hybrid Defense for 3s and reduces the cooldowns of Piercing Strike and Brave Assault by 75%.
+Fredrinn deals 210 (+1 Extra Physical Attack) Physical Damage to nearby enemies and taunts them for 1s. Hitting a non-minion enemy grants Fredrinn 25 Hybrid Defense for 3s and reduces the cooldowns of Piercing Strike and Brave Assault by 75%.
 
 This skill costs 1 Combo Point.
 
@@ -340,7 +340,7 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who counters Fredrinn
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Who Fredrinn counters
 
@@ -350,10 +350,10 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+3.6%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/joy.webp)Joy+3.2%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/granger.webp)Granger+3.1%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/angela.webp)Angela+3.0%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.3%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/angela.webp)Angela+3.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/granger.webp)Granger+3.0%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/joy.webp)Joy+2.9%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Fredrinn skins
 
@@ -465,7 +465,7 @@ Standing in front of a wall of clues, Fredrinn stared at the magic compass in hi
 
 Who counters Fredrinn in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Alucard, Lunox, Hayabusa and Joy.
+Over the last 30 days the toughest opponents are Gloo, Alucard, Lunox, Joy and Hayabusa.
 
 How do you play Fredrinn?
 
@@ -473,7 +473,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.47% at Mythical Glory over the last 7 days and 51.54% across all ranks over 30 days, as of 5 December 2026.
+52.45% at Mythical Glory over the last 7 days and 51.58% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -481,11 +481,11 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 1.3%) and wins 52.5%.
+Tier D, #91 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 1.4%) and wins 52.5%.
 
 What is the best build for Fredrinn?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Queen's Wings, Chastise Pauldron and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 60.89% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Queen's Wings, Chastise Pauldron and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 60.69% of matches.
 
 When was Fredrinn last changed?
 

@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -321,7 +321,7 @@ Skill 1
 
 Cooldown **12 Mana Cost: 50 s**
 
-Yi Sun-shin dashes forward and slashes with his glaive, dealing 150 (+40% Total Physical Attack) Physical Damage and gaining Control Immunity for 0.4s.
+Yi Sun-shin dashes forward and slashes with his glaive, dealing 150 (+0.4 Total Physical Attack) Physical Damage and gaining Control Immunity for 0.4s.
 
 Each Weapon Mastery triggered reduces the cooldown of Traceless by 1s.
 
@@ -331,9 +331,9 @@ Skill 2
 
 Cooldown **11 Mana Cost: 60 s**
 
-**Tap:** Yi Sun-shin slashes swiftly with his glaive, dealing 240 (+80% Total Physical Attack) Physical Damage.
+**Tap:** Yi Sun-shin slashes swiftly with his glaive, dealing 240 (+0.8 Total Physical Attack) Physical Damage.
 
-**Hold:** Yi Sun-shin shoots a powerful arrow forward, dealing 240 (+80% Total Physical Attack) Physical Damage to the target (damage scales with hold time, up to 200%).
+**Hold:** Yi Sun-shin shoots a powerful arrow forward, dealing 240 (+0.8 Total Physical Attack) Physical Damage to the target (damage scales with hold time, up to 200%).
 
 Casting this skill immediately triggers Weapon Mastery.
 
@@ -345,7 +345,7 @@ Cooldown **60 Mana Cost: 150 s**
 
 Yi Sun-shin summons a turtle ship and reveals the whole map for 2s. The turtle ship lasts up to 10s, during which he gains 70% burst Movement Speed (decays to 20% over 2s).
 
-**Use Again:** Yi Sun-shin commands the turtle ship to ram the target area, dealing 160 (+50% Total Physical Attack) Physical Damage to enemies in the center and stunning them for 0.8s. Meanwhile, he commands the naval fleet to launch 3 waves of cannon attacks over a larger area. Each wave deals 160 (+50% Total Physical Attack) Physical Damage and slows enemies by 30%.
+**Use Again:** Yi Sun-shin commands the turtle ship to ram the target area, dealing 160 (+0.5 Total Physical Attack) Physical Damage to enemies in the center and stunning them for 0.8s. Meanwhile, he commands the naval fleet to launch 3 waves of cannon attacks over a larger area. Each wave deals 160 (+0.5 Total Physical Attack) Physical Damage and slows enemies by 30%.
 
 Casting this skill immediately triggers Weapon Mastery.
 
@@ -389,16 +389,16 @@ Yi Sun-shin can trigger his Control Immunity too often and for too long, making 
 
 ### Who counters Yi Sun-shin
 
-[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Best teammates for Yi Sun-shin
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.7%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/joy.webp)Joy+2.0%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/chip.webp)Chip+1.1%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Yi Sun-shin skins
 
@@ -442,7 +442,7 @@ The pirates of the two sea areas were devastated in this battle and were incapab
 
 Who counters Yi Sun-shin in MLBB?
 
-Over the last 30 days the toughest opponents are Khufra, Thamuz, Melissa, Benedetta and Nana.
+Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Melissa and Nana.
 
 How do you play Yi Sun-shin?
 
@@ -450,7 +450,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.48% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 5 December 2026.
+48.48% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -458,11 +458,11 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #65 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 1.4%) and wins 48.5%.
+Tier C, #66 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 1.4%) and wins 48.5%.
 
 What is the best build for Yi Sun-shin?
 
-A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.72% of matches.
+A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.74% of matches.
 
 When was Yi Sun-shin last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.64% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.6%
+44.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.3%
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#26**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.6%**![](/images/ranks/Legend.webp)Legend
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+2.  **45.7%**![](/images/ranks/Legend.webp)Legend
 3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **45.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -254,7 +254,7 @@ Passive
 
 ### Ancestral Guidance
 
-Mathilda gains Ancestral Guidance while moving. When it's fully charged, her next Basic Attack will be enhanced, dealing 200 (+100% Total Physical Attack) (+100% Total Magic Power) Magic Damage to the target and granting her 80 extra Movement Speed that decays over 2.5s.
+Mathilda gains Ancestral Guidance while moving. When it's fully charged, her next Basic Attack will be enhanced, dealing 200 (+1.0 Total Physical Attack) (+1.0 Total Magic Power) Magic Damage to the target and granting her 80 extra Movement Speed that decays over 2.5s.
 
 Skill 1
 
@@ -264,7 +264,7 @@ Cooldown **7.5 Mana Cost: 50 s**
 
 Mathilda resonates with the power of her ancestors for 4s, attracting wisps as her movement distance increases (up to 6 wisps).
 
-At the end of the skill's duration, or when Mathilda casts this skill again, the wisps will seek and attack nearby enemies, each dealing 275 (+125% Total Magic Power) Magic Damage and revealing the enemies' positions briefly. Subsequent damage dealt by wisps to the same target decays to 40%.
+At the end of the skill's duration, or when Mathilda casts this skill again, the wisps will seek and attack nearby enemies, each dealing 275 (+1.25 Total Magic Power) Magic Damage and revealing the enemies' positions briefly. Subsequent damage dealt by wisps to the same target decays to 40%.
 
 Skill 2
 
@@ -272,7 +272,7 @@ Skill 2
 
 Cooldown **13.5 Mana Cost: 60 s**
 
-Mathilda leaps in the target direction and creates a field around her, gaining a 350 (+180% Total Magic Power) shield and 25% extra Movement Speed for 3s. Allied heroes who come into contact with the field will receive a 50% shield and Guiding Wind. The first allied hero that triggers Guiding Wind will be guided to Mathilda, and both of them will gain the same Movement Speed boost.
+Mathilda leaps in the target direction and creates a field around her, gaining a 350 (+1.8 Total Magic Power) shield and 25% extra Movement Speed for 3s. Allied heroes who come into contact with the field will receive a 50% shield and Guiding Wind. The first allied hero that triggers Guiding Wind will be guided to Mathilda, and both of them will gain the same Movement Speed boost.
 
 When casting this skill during Circling Eagle, Mathilda won't change her position.
 
@@ -284,11 +284,11 @@ Ultimate
 
 Cooldown **65 Mana Cost: 120 s**
 
-Mathilda applies a Soul Mark to the target enemy hero and circles around them for up to 3.5s, during which her wisps will fly into nearby enemies, each dealing 40 (+15% Total Magic Power) Magic Damage. The Soul Mark will also slow the target by 15% and Soul Bloom will prioritize the target with Soul Mark.
+Mathilda applies a Soul Mark to the target enemy hero and circles around them for up to 3.5s, during which her wisps will fly into nearby enemies, each dealing 40 (+0.15 Total Magic Power) Magic Damage. The Soul Mark will also slow the target by 15% and Soul Bloom will prioritize the target with Soul Mark.
 
-Within the duration, Mathilda can select an area to dash to. At the end of the duration, she'll dash at the target with Soul Mark, dealing 320 (+120% Total Magic Power) Magic Damage while knocking enemies in her path airborne for 0.6s, transferring the Soul Mark to the first enemy hero that she knocks airborne, and reducing the skill cooldown by 40%.
+Within the duration, Mathilda can select an area to dash to. At the end of the duration, she'll dash at the target with Soul Mark, dealing 320 (+1.2 Total Magic Power) Magic Damage while knocking enemies in her path airborne for 0.6s, transferring the Soul Mark to the first enemy hero that she knocks airborne, and reducing the skill cooldown by 40%.
 
-Mathilda gains Control Immunity and a 400 (+180% Total Magic Power) shield for the skill duration.
+Mathilda gains Control Immunity and a 400 (+1.8 Total Magic Power) shield for the skill duration.
 
 ## Mathilda patch history
 
@@ -326,16 +326,16 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Mathilda
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+3.4%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Odette+3.1%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.0%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Chip+3.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/odette.webp)Odette+3.3%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/atlas.webp)Atlas+3.1%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Mathilda skins
 
@@ -395,7 +395,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-44.64% at Mythical Glory over the last 7 days and 44.49% across all ranks over 30 days, as of 5 December 2026.
+44.84% at Mythical Glory over the last 7 days and 44.54% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -403,11 +403,11 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #111 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.2%) and wins 44.6%.
+Tier D, #108 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.3%) and wins 44.8%.
 
 What is the best build for Mathilda?
 
-A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.52% of matches.
+A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.53% of matches.
 
 When was Mathilda last changed?
 

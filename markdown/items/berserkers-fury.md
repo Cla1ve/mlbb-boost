@@ -48,18 +48,18 @@ Berserker's Fury
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли56,9%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Аргус63,3%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/argus.webp)Аргус63,5%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/ling.webp)Линг57,6%](https://boostmlbb.ru/heroes/ling.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,7%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,6%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван61,6%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/natalia.webp)Наталья60,7%](https://boostmlbb.ru/heroes/natalia.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,4%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,8%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,6%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья60,8%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## Изменения в патчах
 

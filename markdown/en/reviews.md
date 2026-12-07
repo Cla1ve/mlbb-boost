@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1355 Reviews
+1359 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1355 published reviews with screenshots
+1359 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,85 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1355 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1359 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+T
+
+Booster
+
+tomioka
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 52⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 65⭐
+
+Супер, быстро и чётко прошёл буст. Рекомендую
+
+Time5ч 56м после оплаты
+
+7 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2357)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+как всегда на высшем уровне
+
+Time23ч 50м после оплаты
+
+6 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2355)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 51⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 56⭐
+
+Хорош ,от души прям 👍😄
+
+Time4ч 31м после оплаты
+
+6 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2354)
 
 V
 
@@ -1558,83 +1636,3 @@ Time3ч 18м после оплаты
 12 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2214)
-
-A
-
-Booster
-
-Amoral
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 80⭐
-
-Просто замечательно
-
-Time9ч 39м после оплаты
-
-11 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2212)
-
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 15⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 32⭐
-
-Брат самый лучший, уважаю как сестра брата❤️
-
-Time6ч 40м после оплаты
-
-11 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2211)
-
-V
-
-Booster
-
-valetace
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 112⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 120⭐
-
-спасибо за буст аккаунта, качество работы меня приятно удивило, всё сделано быстро и четко
-
-HeroАнгела
-
-Time8ч 30м после оплаты
-
-11 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2210)

@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.73% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -280,9 +280,9 @@ Skill 2
 
 Cooldown **2.5 Energy Cost: 35 s**
 
-Ling charges in the target direction and stabs nearby enemies, dealing them 300 (+50% Total Physical Attack) Physical Damage.
+Ling charges in the target direction and stabs nearby enemies, dealing them 300 (+0.5 Total Physical Attack) Physical Damage.
 
-If Ling casts this skill when he's on the wall (no energy cost), he'll dash to the target location on the ground, dealing 300 (+50% Total Physical Attack) Physical Damage to enemies in the area and slowing them by 30% for 1.5s.
+If Ling casts this skill when he's on the wall (no energy cost), he'll dash to the target location on the ground, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemies in the area and slowing them by 30% for 1.5s.
 
 Defiant Sword is regarded as Basic Attack.
 
@@ -292,7 +292,7 @@ Ultimate
 
 Cooldown **52 s**
 
-Ling leaps into the air, becoming invincible and gaining 10% extra Movement Speed for 1.5s. He ignores obstacles when in the air. He then lands on the ground, dealing 250 (+100% Total Physical Attack) Physical Damage to enemies in the area and slowing them by 40% for 1.5s, knocking those in the center airborne for 1s, and creating a Sword Field for 8s.
+Ling leaps into the air, becoming invincible and gaining 10% extra Movement Speed for 1.5s. He ignores obstacles when in the air. He then lands on the ground, dealing 250 (+1.0 Total Physical Attack) Physical Damage to enemies in the area and slowing them by 40% for 1.5s, knocking those in the center airborne for 1s, and creating a Sword Field for 8s.
 
 Four Tempest of Blades will also appear on the edge of the Sword Field. Ling can touch them to reduce the cooldown of Finch Poise by 4s, reset the cooldown of Defiant Sword, and gain 25 Lightness Points.
 
@@ -324,14 +324,14 @@ Slightly improved the hero's early-to-mid game jungling clear speed and damage.
 
 ### Who Ling counters
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Best teammates for Ling
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.1%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/odette.webp)Odette+1.3%](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/lesley.webp)Lesley+0.8%](https://boostmlbb.ru/en/heroes/lesley.html)
 
@@ -375,7 +375,7 @@ Level "Defiant Sword" first and take the ultimate whenever it is available. Stro
 
 What is Ling’s win rate right now?
 
-51.73% at Mythical Glory over the last 7 days and 52.36% across all ranks over 30 days, as of 5 December 2026.
+51.74% at Mythical Glory over the last 7 days and 52.33% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Ling play?
 
@@ -383,11 +383,11 @@ Assassin, played in the jungle.
 
 Is Ling strong in the current meta?
 
-Tier D, #80 of 133 heroes and #17 among assassins. In professional games over the last month Ling is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 0.8%) and wins 51.7%.
+Tier D, #80 of 133 heroes and #17 among assassins. In professional games over the last month Ling is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 0.8%) and wins 51.7%.
 
 What is the best build for Ling?
 
-A full build: Tough Boots, Sky Piercer, Berserker's Fury, Haas's Claws, Endless Battle and Blade of Despair, the Assassin emblem with Fatal, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 57.61% of matches.
+A full build: Tough Boots, Sky Piercer, Berserker's Fury, Haas's Claws, Endless Battle and Blade of Despair, the Assassin emblem with Fatal, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 57.56% of matches.
 
 When was Ling last changed?
 

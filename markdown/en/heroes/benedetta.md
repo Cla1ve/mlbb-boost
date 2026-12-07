@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.53% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.47% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.7%**![](/images/ranks/Epic.webp)Epic
-2.  **53.4%**![](/images/ranks/Legend.webp)Legend
+2.  **53.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
@@ -241,7 +241,7 @@ Passive
 
 ### Elapsed Daytime
 
-Hold the Basic Attack button to enter the Swordout state and charge Sword Intent. Once fully charged, release it to perform a Swordout Slash in the direction she's facing and dash forward, dealing (+215% Total Physical Attack) Physical Damage to enemies on the path (counts as basic attack damage and is reduced to 50% against minions and creeps).
+Hold the Basic Attack button to enter the Swordout state and charge Sword Intent. Once fully charged, release it to perform a Swordout Slash in the direction she's facing and dash forward, dealing (+2.15 Total Physical Attack) Physical Damage to enemies on the path (counts as basic attack damage and is reduced to 50% against minions and creeps).
 
 Benedetta can only cast Swordout Slash when her Sword Intent is full and she is in the Swordout state.
 
@@ -253,9 +253,9 @@ Skill 1
 
 Cooldown **10 Mana Cost: 55 s**
 
-Benedetta withdraws swiftly and leaves a shadow in front. After a short delay, her shadow slashes forward in a fan-shaped area, dealing 200 (+75% Total Physical Attack) Physical Damage and slowing the enemies by 60% for 0.5s.
+Benedetta withdraws swiftly and leaves a shadow in front. After a short delay, her shadow slashes forward in a fan-shaped area, dealing 200 (+0.75 Total Physical Attack) Physical Damage and slowing the enemies by 60% for 0.5s.
 
-Meanwhile, Benedetta dashes forward to slash, dealing 75 (+100% Total Physical Attack) Physical Damage. (If the target is hit by her shadow, damage caused by Benedetta herself will increase to 200%.)
+Meanwhile, Benedetta dashes forward to slash, dealing 75 (+1.0 Total Physical Attack) Physical Damage. (If the target is hit by her shadow, damage caused by Benedetta herself will increase to 200%.)
 
 Skill 2
 
@@ -263,7 +263,7 @@ Skill 2
 
 Cooldown **15 Mana Cost: 100 s**
 
-Benedetta raises her weapon to defend, gaining Control Immunity and blocking damage from any source for 0.8s. After this, she stabs in the designated direction, dealing 300 (+80% Total Physical Attack) Physical Damage.
+Benedetta raises her weapon to defend, gaining Control Immunity and blocking damage from any source for 0.8s. After this, she stabs in the designated direction, dealing 300 (+0.8 Total Physical Attack) Physical Damage.
 
 If Benedetta successfully fends off any damage while defending, she will gain full Sword Intent. If she fends off any control effects, her subsequent stab stuns the target for 1.5s.
 
@@ -273,7 +273,7 @@ Ultimate
 
 Cooldown **45 Mana Cost: 110 s**
 
-Benedetta clenches Alecto, dashes forward (Benedetta is untargetable during the dash), and performs a slash after a short delay, detonating the Sword Intent along the path. For 2.5s, the Sword Intent deals up to a total of 1560 (+1105% Extra Physical Attack) Physical Damage to enemies within and slows them by 50%.
+Benedetta clenches Alecto, dashes forward (Benedetta is untargetable during the dash), and performs a slash after a short delay, detonating the Sword Intent along the path. For 2.5s, the Sword Intent deals up to a total of 1560 (+11.05 Extra Physical Attack) Physical Damage to enemies within and slows them by 50%.
 
 ## Benedetta patch history
 
@@ -292,7 +292,7 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 ### Who counters Benedetta
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Who Benedetta counters
 
@@ -302,10 +302,10 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+1.9%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+1.6%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Benedetta skins
 
@@ -357,7 +357,7 @@ This is not just a battle between her and the Abyss, it is also a war between he
 
 Who counters Benedetta in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Alpha, Silvanna, Ixia and Atlas.
+Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Ixia and Atlas.
 
 How do you play Benedetta?
 
@@ -365,7 +365,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-51.53% at Mythical Glory over the last 7 days and 52.03% across all ranks over 30 days, as of 5 December 2026.
+51.47% at Mythical Glory over the last 7 days and 52.02% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -373,7 +373,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #93 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.3%) and wins 51.5%.
+Tier D, #93 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.3%) and wins 51.5%.
 
 What is the best build for Benedetta?
 

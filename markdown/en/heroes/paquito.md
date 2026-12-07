@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.13% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.10% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-9.2%
+9.0%
 
 Mythical Glory, 7 days
 
@@ -319,9 +319,9 @@ Skill 1
 
 Cooldown **7 s**
 
-Paquito throws a punch in the target direction, dealing 210 (+50% Total Physical Attack) Physical Damage to enemies hit and gaining a 150 (+135% Total Physical Attack) shield.
+Paquito throws a punch in the target direction, dealing 210 (+0.5 Total Physical Attack) Physical Damage to enemies hit and gaining a 150 (+1.35 Total Physical Attack) shield.
 
-**Champ Stance:** The damage is increased to 350 (+100% Total Physical Attack) Physical Damage, and the shield value is increased to 140% for 2.5s (normal and enhanced shields can stack).
+**Champ Stance:** The damage is increased to 350 (+1 Total Physical Attack) Physical Damage, and the shield value is increased to 140% for 2.5s (normal and enhanced shields can stack).
 
 Skill 2
 
@@ -329,9 +329,9 @@ Skill 2
 
 Cooldown **7 s**
 
-Paquito dashes forward and throws a jab, dealing 200 (+165% Total Physical Attack) Physical Damage to enemies in his path and at the destination.
+Paquito dashes forward and throws a jab, dealing 200 (+1.65 Total Physical Attack) Physical Damage to enemies in his path and at the destination.
 
-**Champ Stance:** Paquito's jab becomes fiercer, dealing 300 (+210% Total Physical Attack) Physical Damage to enemies hit.
+**Champ Stance:** Paquito's jab becomes fiercer, dealing 300 (+2.1 Total Physical Attack) Physical Damage to enemies hit.
 
 The jab stops upon hitting a hero or creep.
 
@@ -341,11 +341,11 @@ Ultimate
 
 Cooldown **15 s**
 
-Paquito launches an elbow strike at enemies in the target direction, dealing 250 (+50% Total Physical Attack) Physical Damage and knocking them back to the destination.
+Paquito launches an elbow strike at enemies in the target direction, dealing 250 (+0.5 Total Physical Attack) Physical Damage and knocking them back to the destination.
 
-He then throws a haymaker, dealing 300 (+90% Total Physical Attack) Physical Damage and slowing them by 75% for 1s, before darting backward.
+He then throws a haymaker, dealing 300 (+0.9 Total Physical Attack) Physical Damage and slowing them by 75% for 1s, before darting backward.
 
-**Champ Stance:** After knocking enemies back to the destination, Paquito launches an uppercut instead, dealing 400 (+120% Total Physical Attack) Physical Damage and knocking them airborne for 0.5s.
+**Champ Stance:** After knocking enemies back to the destination, Paquito launches an uppercut instead, dealing 400 (+1.2 Total Physical Attack) Physical Damage and knocking them airborne for 0.5s.
 
 ## Paquito patch history
 
@@ -407,9 +407,9 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+1.4%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/harith.webp)Harith+1.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/sun.webp)Sun+0.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/yve.webp)Yve+1.0%](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/masha.webp)Masha+0.9%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/natan.webp)Natan+0.9%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Paquito skins
 
@@ -465,7 +465,7 @@ Level "Jab" first and take the ultimate whenever it is available. Stronger early
 
 What is Paquito’s win rate right now?
 
-50.13% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 5 December 2026.
+50.10% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Paquito play?
 
@@ -473,11 +473,11 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.3% of matches (banned in 9.2%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.0% of matches (banned in 9.0%) and wins 50.1%.
 
 What is the best build for Paquito?
 
-A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.28% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.24% of matches.
 
 When was Paquito last changed?
 

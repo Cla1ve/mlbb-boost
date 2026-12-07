@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.40% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.41% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nana[All counters](https://boostmlbb.ru/#draft)
@@ -248,7 +248,7 @@ Skill 1
 
 Cooldown **6 Mana Cost: 55 s**
 
-Nana hurls her Magic Boomerang in the target direction, dealing 300 (+100% Total Magic Power) Magic Damage to enemies it hits as it travels out and returns.
+Nana hurls her Magic Boomerang in the target direction, dealing 300 (+1 Total Magic Power) Magic Damage to enemies it hits as it travels out and returns.
 
 The first enemy hit takes full damage. Damage is reduced by 10% each additional enemy hit, up to a maximum total reduction of 70%.
 
@@ -258,7 +258,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 80 s**
 
-Nana throws Molina at the target location, dealing 250 (+50% Total Magic Power) Magic Damage to enemies within range and Transforming enemy heroes hit into small animals.
+Nana throws Molina at the target location, dealing 250 (+0.5 Total Magic Power) Magic Damage to enemies within range and Transforming enemy heroes hit into small animals.
 
 If Molina does not hit an enemy hero, she will remain on the ground and chase the nearest enemy hero that comes into range, Transforming the first enemy hero she touches.
 
@@ -270,7 +270,7 @@ Ultimate
 
 Cooldown **36 Mana Cost: 135 s**
 
-Nana summons Molina to strike the target area 3 times, each dealing 440 (+140% Total Magic Power) Magic Damage and slowing enemies in the area by 30% for 1s.
+Nana summons Molina to strike the target area 3 times, each dealing 440 (+1.4 Total Magic Power) Magic Damage and slowing enemies in the area by 30% for 1s.
 
 Consecutive hits from Molina Blitz on the same enemy stun them for 1s.
 
@@ -395,7 +395,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.40% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 5 December 2026.
+45.41% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Nana play?
 
@@ -407,7 +407,7 @@ Tier D, #132 of 133 heroes and #32 among mages. In professional games over the l
 
 What is the best build for Nana?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.97% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.99% of matches.
 
 When was Nana last changed?
 

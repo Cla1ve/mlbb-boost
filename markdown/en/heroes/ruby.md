@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.07% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.10% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,13 +62,13 @@ Mythical Glory, 7 days
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ruby[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
@@ -313,7 +313,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 25 s**
 
-Ruby swings her scythe, dealing 280 (+110% Total Physical Attack) Physical Damage to enemies hit. She then unleashes a shockwave in the same direction, dealing 140 (+55% Total Physical Attack) Physical Damage to enemies hit and slowing them by 40% for 1s.
+Ruby swings her scythe, dealing 280 (+1.1 Total Physical Attack) Physical Damage to enemies hit. She then unleashes a shockwave in the same direction, dealing 140 (+0.55 Total Physical Attack) Physical Damage to enemies hit and slowing them by 40% for 1s.
 
 Skill 2
 
@@ -321,7 +321,7 @@ Skill 2
 
 Cooldown **7 Mana Cost: 50 s**
 
-Ruby swings her scythe around herself twice, each swing dealing 60 (+55% Total Physical Attack) Physical Damage to nearby enemies, stunning them for 0.5s, and slowly pulling them toward her.
+Ruby swings her scythe around herself twice, each swing dealing 60 (+0.55 Total Physical Attack) Physical Damage to nearby enemies, stunning them for 0.5s, and slowly pulling them toward her.
 
 Ultimate
 
@@ -329,7 +329,7 @@ Ultimate
 
 Cooldown **40 Mana Cost: 80 s**
 
-Ruby sweeps her scythe in the target direction, dealing 600 (+200% Total Physical Attack) Physical Damage to enemies hit, pulling them toward her, and stunning them for 0.5s.
+Ruby sweeps her scythe in the target direction, dealing 600 (+2 Total Physical Attack) Physical Damage to enemies hit, pulling them toward her, and stunning them for 0.5s.
 
 ## Ruby patch history
 
@@ -359,7 +359,7 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 ### Who counters Ruby
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Who Ruby counters
 
@@ -369,8 +369,8 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/faramis.webp)Faramis+2.0%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.6%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/julian.webp)Julian+1.4%](https://boostmlbb.ru/en/heroes/julian.html)
 
@@ -402,7 +402,7 @@ Ruby gradually regained consciousness after Pale Tusk left, but unfortunately, s
 
 Who counters Ruby in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Gloo, Argus, Karina and Lunox.
+Over the last 30 days the toughest opponents are Gloo, Sun, Argus, Karina and Lunox.
 
 How do you play Ruby?
 
@@ -410,7 +410,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.07% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 5 December 2026.
+49.10% at Mythical Glory over the last 7 days and 49.13% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Ruby play?
 
@@ -418,11 +418,11 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier D, #89 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.1%) and wins 49.1%.
+Tier D, #88 of 133 heroes and #28 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.1%.
 
 What is the best build for Ruby?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.67% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.69% of matches.
 
 When was Ruby last changed?
 

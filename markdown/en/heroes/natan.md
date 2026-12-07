@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.22% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.25% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.2%
+51.3%
 
 Pick rate
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -243,7 +243,7 @@ Passive
 
 Natan gains a stack of Entanglement each time he or his Reverse-Clone hits an enemy with a skill (up to 6 stacks). Each stack lasts 2.5s and grants 7.5% Attack Speed and 5% Movement Speed.
 
-Natan's Basic Attack projectiles will return to Natan after reaching the maximum range, dealing an extra 30 (+50% Total Physical Attack) (+60% Total Magic Power) Magic Damage to enemies along the way (inherits a portion of Attack Effects). Hitting an enemy refreshes Entanglement's duration.
+Natan's Basic Attack projectiles will return to Natan after reaching the maximum range, dealing an extra 30 (+0.5 Total Physical Attack) (+0.6 Total Magic Power) Magic Damage to enemies along the way (inherits a portion of Attack Effects). Hitting an enemy refreshes Entanglement's duration.
 
 Skill 1
 
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 50 s**
 
-Natan shoots a dense mass of energy in the target direction, dealing 225 (+100% Total Physical Attack) (+120% Total Magic Power) Magic Damage to enemies in its path.
+Natan shoots a dense mass of energy in the target direction, dealing 225 (+1 Total Physical Attack) (+1.2 Total Magic Power) Magic Damage to enemies in its path.
 
 Skill 2
 
@@ -259,9 +259,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 60 s**
 
-Natan launches a Gravitational Attractor in the target direction, dealing 150 (+50% Total Physical Attack) (+60% Total Magic Power) Magic Damage to enemies in its path and knocking them back.
+Natan launches a Gravitational Attractor in the target direction, dealing 150 (+0.5 Total Physical Attack) (+0.6 Total Magic Power) Magic Damage to enemies in its path and knocking them back.
 
-The Attractor detonates upon reaching the maximum range, dealing 30 (+10% Total Physical Attack) (+12% Total Magic Power) Magic Damage to nearby enemies and knocking them back.
+The Attractor detonates upon reaching the maximum range, dealing 30 (+0.1 Total Physical Attack) (+0.12 Total Magic Power) Magic Damage to nearby enemies and knocking them back.
 
 Ultimate
 
@@ -336,10 +336,10 @@ Decreased the hero's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+4.6%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+4.5%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.9%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/saber.webp)Saber+1.5%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/baxia.webp)Baxia+1.9%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.6%](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ## Natan skins
 
@@ -423,7 +423,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-51.22% at Mythical Glory over the last 7 days and 51.33% across all ranks over 30 days, as of 5 December 2026.
+51.25% at Mythical Glory over the last 7 days and 51.31% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Natan play?
 
@@ -431,11 +431,11 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #103 of 133 heroes and #18 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.2%.
+Tier D, #103 of 133 heroes and #18 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.3%.
 
 What is the best build for Natan?
 
-A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.03% of matches.
+A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 54.11% of matches.
 
 When was Natan last changed?
 

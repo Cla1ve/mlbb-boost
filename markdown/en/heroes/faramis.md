@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.79% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.76% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -261,7 +261,7 @@ Passive
 
 ### Vicious Retrieval
 
-When Faramis's skills deal damage to enemy heroes and summoned units, they leave behind Soul Fragments. Absorbing a Soul Fragment recovers 100 (+50% Total Magic Power) HP and grants 2 Magic Power (up to 40 stacks).
+When Faramis's skills deal damage to enemy heroes and summoned units, they leave behind Soul Fragments. Absorbing a Soul Fragment recovers 100 (+0.5 Total Magic Power) HP and grants 2 Magic Power (up to 40 stacks).
 
 Upon death, he consumes the absorbed Soul Fragments to reduce the respawn timer, each reducing the timer by 3% (up to 90%).
 
@@ -273,7 +273,7 @@ Skill 1
 
 Cooldown **15 Mana Cost: 85 s**
 
-Faramis enters the Shadow state for 3s, gaining 70% Movement Speed, 25 Hybrid Defense, and 20% Cooldown Reduction of this skill. He also gains the ability to move through terrain. Enemy heroes he touches take 250 (+60% Total Magic Power) Magic Damage and are marked with a Nether Mark. Upon leaving the Shadow state, Faramis pulls all the marked enemy heroes toward him, dealing 250 (+60% Total Magic Power) Magic Damage.
+Faramis enters the Shadow state for 3s, gaining 70% Movement Speed, 25 Hybrid Defense, and 20% Cooldown Reduction of this skill. He also gains the ability to move through terrain. Enemy heroes he touches take 250 (+0.6 Total Magic Power) Magic Damage and are marked with a Nether Mark. Upon leaving the Shadow state, Faramis pulls all the marked enemy heroes toward him, dealing 250 (+0.6 Total Magic Power) Magic Damage.
 
 **Use Again:** Ends the Shadow state early to pull marked enemy heroes toward him.
 
@@ -285,7 +285,7 @@ Skill 2
 
 Cooldown **6 Mana Cost: 60 s**
 
-Faramis gathers Nether energy in a fan-shaped area ahead, dealing 330 (+144% Total Magic Power) Magic Damage to enemies within. The energy will then split and bounce to nearby enemies, dealing 200 (+86% Total Magic Power) Magic Damage (splits up to 2 time(s) on enemy hero hits and 1 time(s) on non-enemy hero hits).
+Faramis gathers Nether energy in a fan-shaped area ahead, dealing 330 (+1.44 Total Magic Power) Magic Damage to enemies within. The energy will then split and bounce to nearby enemies, dealing 200 (+0.86 Total Magic Power) Magic Damage (splits up to 2 time(s) on enemy hero hits and 1 time(s) on non-enemy hero hits).
 
 Ultimate
 
@@ -293,7 +293,7 @@ Ultimate
 
 Cooldown **90 Mana Cost: 150 s**
 
-Faramis turns his surroundings into the Nether Realm for 6s. Allied heroes within (including himself) enter the Specter state, gaining 400 (+ 10 (+5% Total Magic Power)%) extra HP and 50% extra Movement Speed for 1s. When the Specter state breaks, heroes within clear all debuffs and enter a brief Resurrection state for 1.3s. The Specter state immediately ends if the allied hero leaves the Nether Realm.
+Faramis turns his surroundings into the Nether Realm for 6s. Allied heroes within (including himself) enter the Specter state, gaining 400 (+ 10 (+0.05 Total Magic Power)%) extra HP and 50% extra Movement Speed for 1s. When the Specter state breaks, heroes within clear all debuffs and enter a brief Resurrection state for 1.3s. The Specter state immediately ends if the allied hero leaves the Nether Realm.
 
 ## Faramis patch history
 
@@ -338,7 +338,7 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who counters Faramis
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ### Who Faramis counters
 
@@ -348,10 +348,10 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+3.0%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/kaja.webp)Kaja+2.5%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/moskov.webp)Moskov+2.3%](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Chip+3.1%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.4%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/moskov.webp)Moskov+2.2%](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Faramis skins
 
@@ -411,7 +411,7 @@ This time, it was his turn to pull Vexana out of the misery she was in.
 
 Who counters Faramis in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Karina.
+Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Fanny.
 
 How do you play Faramis?
 
@@ -419,7 +419,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.79% at Mythical Glory over the last 7 days and 50.48% across all ranks over 30 days, as of 5 December 2026.
+50.76% at Mythical Glory over the last 7 days and 50.48% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Faramis play?
 
@@ -431,7 +431,7 @@ Tier D, #116 of 133 heroes and #27 among mages. In professional games over the l
 
 What is the best build for Faramis?
 
-A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.36% of matches.
+A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.49% of matches.
 
 When was Faramis last changed?
 

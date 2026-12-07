@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.40% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.3%
+5.4%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.2%**![](/images/ranks/Epic.webp)Epic
-2.  **54.1%**![](/images/ranks/Legend.webp)Legend
+1.  **54.1%**![](/images/ranks/Epic.webp)Epic
+2.  **54.0%**![](/images/ranks/Legend.webp)Legend
 3.  **54.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -306,9 +306,9 @@ Passive
 
 ### Ashing
 
-Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.2% Total Magic Power)% of their Max HP per second for 3s.
+Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.002 Total Magic Power)% of their Max HP per second for 3s.
 
-At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+1% Total Magic Power)% of the target's Max HP and stunning them for 1s.
+At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+0.01 Total Magic Power)% of the target's Max HP and stunning them for 1s.
 
 A target can only be stunned by Valir's skills once every 7s.
 
@@ -318,7 +318,7 @@ Skill 1
 
 Cooldown **1.5 Mana Cost: 45 s**
 
-Valir launches a fireball that explodes upon hitting the first target, dealing 235 (+80% Total Magic Power) Magic Damage and slowing them by 30% for 1s. The flame on the ground explodes after 1s, dealing 118 (+40% Total Magic Power) Magic Damage.
+Valir launches a fireball that explodes upon hitting the first target, dealing 235 (+0.8 Total Magic Power) Magic Damage and slowing them by 30% for 1s. The flame on the ground explodes after 1s, dealing 118 (+0.4 Total Magic Power) Magic Damage.
 
 Valir recharges 1 fireball every 9s (up to 2 charges). Hitting an enemy hero or legend creep with this skill immediately restores 1 charge, while hitting a minion restores 4s of the recharge time.
 
@@ -330,9 +330,9 @@ Skill 2
 
 Cooldown **13 Mana Cost: 75 s**
 
-Valir unleashes a torrent of flames in the target direction, dealing 200 (+60% Total Magic Power) Magic Damage and knocking them back to the end of its path.
+Valir unleashes a torrent of flames in the target direction, dealing 200 (+0.6 Total Magic Power) Magic Damage and knocking them back to the end of its path.
 
-**Vengeance Flame:** The torrent forms a firewall at the end of its path that lasts 4s, dealing 100 (+30% Total Magic Power) Magic Damage to nearby enemies every 1s.
+**Vengeance Flame:** The torrent forms a firewall at the end of its path that lasts 4s, dealing 100 (+0.3 Total Magic Power) Magic Damage to nearby enemies every 1s.
 
 Enemies hit by the torrent or the firewall are slowed by 25% for 1s.
 
@@ -376,16 +376,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Valir counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Best teammates for Valir
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.5%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+1.1%](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Valir skins
 
@@ -429,7 +429,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.40% at Mythical Glory over the last 7 days and 53.87% across all ranks over 30 days, as of 5 December 2026.
+53.41% at Mythical Glory over the last 7 days and 53.85% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Valir play?
 
@@ -437,11 +437,11 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.2% of matches (banned in 5.3%) and wins 53.4%.
+Tier B, #29 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.3% of matches (banned in 5.4%) and wins 53.4%.
 
 What is the best build for Valir?
 
-A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.34% of matches.
+A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.28% of matches.
 
 When was Valir last changed?
 

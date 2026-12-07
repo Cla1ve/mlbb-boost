@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-36.5%
+36.3%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+1.  **53.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.4%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Carmilla build
 
@@ -296,9 +296,9 @@ Skill 1
 
 Cooldown **9 Mana Cost: 50 s**
 
-Carmilla summons three Crimson Flowers that circle around her for 5s, dealing 85 (+30% Total Magic Power) Magic Damage each time they hit an enemy and slowing them by 6% for 0.8s (the slow effect stacks up to 30%).
+Carmilla summons three Crimson Flowers that circle around her for 5s, dealing 85 (+0.3 Total Magic Power) Magic Damage each time they hit an enemy and slowing them by 6% for 0.8s (the slow effect stacks up to 30%).
 
-Carmilla recovers 45 (+21% Total Magic Power) HP each time a Crimson Flower deals damage (only recovers 30% of that amount when hitting minions).
+Carmilla recovers 45 (+0.21 Total Magic Power) HP each time a Crimson Flower deals damage (only recovers 30% of that amount when hitting minions).
 
 Skill 2
 
@@ -308,7 +308,7 @@ Cooldown **11 Mana Cost: 85 s**
 
 Carmilla accumulates Bloodbath Energy, gaining 70% Movement Speed that decays over 4.5s.
 
-**Use Again:** Carmilla unleashes the accumulated Bloodbath Energy on the target enemy hero or Creep, dealing 150 (+120% Total Magic Power) Magic Damage and stunning them for 0.6s. The damage and stun duration scale with the accumulation time (up to 100%).
+**Use Again:** Carmilla unleashes the accumulated Bloodbath Energy on the target enemy hero or Creep, dealing 150 (+1.2 Total Magic Power) Magic Damage and stunning them for 0.6s. The damage and stun duration scale with the accumulation time (up to 100%).
 
 Ultimate
 
@@ -316,7 +316,7 @@ Ultimate
 
 Cooldown **60 Mana Cost: 150 s**
 
-Carmilla casts Curse of Blood on the target location, slowing enemies hit by 50%. After 0.8s, enemies still within the area will take 450 (+130% Total Magic Power) Magic Damage, and will be immobilized for 1s, slowed by 30% and linked for 5s.
+Carmilla casts Curse of Blood on the target location, slowing enemies hit by 50%. After 0.8s, enemies still within the area will take 450 (+1.3 Total Magic Power) Magic Damage, and will be immobilized for 1s, slowed by 30% and linked for 5s.
 
 When a linked enemy takes damage or becomes controlled, all the other linked targets take 50% of the damage and become controlled for 100% of the duration. Enemies can move away from one another to break the link.
 
@@ -350,10 +350,10 @@ Greatly increased Carmilla's threat when closing in on enemies in the early game
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+6.8%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Floryn+6.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/chip.webp)Chip+5.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/estes.webp)Estes+4.4%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Diggie+6.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/chip.webp)Chip+5.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/estes.webp)Estes+4.6%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Carmilla skins
 
@@ -401,7 +401,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.26% at Mythical Glory over the last 7 days and 52.96% across all ranks over 30 days, as of 5 December 2026.
+52.26% at Mythical Glory over the last 7 days and 52.93% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -409,11 +409,11 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 52.4% of matches (banned in 36.5%) and wins 52.3%.
+Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 52.1% of matches (banned in 36.3%) and wins 52.3%.
 
 What is the best build for Carmilla?
 
-A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 57.12% of matches.
+A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 57.03% of matches.
 
 When was Carmilla last changed?
 

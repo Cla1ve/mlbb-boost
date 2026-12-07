@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.65% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.69% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-83.8%
+83.7%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hirara[All counters](https://boostmlbb.ru/#draft)
@@ -346,7 +346,7 @@ Skill 1
 
 Cooldown **10 s**
 
-Hirara rides the waves using Meisen-e, performing up to two joystick dashes (the first dash goes in her facing direction). She deals 150 (+50% Extra Physical Attack) Physical Damage to enemies hit.
+Hirara rides the waves using Meisen-e, performing up to two joystick dashes (the first dash goes in her facing direction). She deals 150 (+0.5 Extra Physical Attack) Physical Damage to enemies hit.
 
 Ultimate
 
@@ -354,7 +354,7 @@ Ultimate
 
 Cooldown **5 s**
 
-Hirara uses Kaerazu to unleash the Crimson Maple, dealing 165 (+42% Extra Physical Attack) Physical Damage to enemies in a fan-shaped area.
+Hirara uses Kaerazu to unleash the Crimson Maple, dealing 165 (+0.42 Extra Physical Attack) Physical Damage to enemies in a fan-shaped area.
 
 After a short delay, she deals damage again at the target location, dealing 2 times the initial Crimson Maple damage.
 
@@ -387,7 +387,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/melissa.webp)Melissa+1.0%](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/granger.webp)Granger+1.0%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Hirara skins
 
@@ -451,7 +451,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.65% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 5 December 2026.
+49.69% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Hirara play?
 
@@ -459,11 +459,11 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.4% of matches (banned in 83.8%) and wins 49.6%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.3% of matches (banned in 83.7%) and wins 49.7%.
 
 What is the best build for Hirara?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.11% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.02% of matches.
 
 When was Hirara last changed?
 

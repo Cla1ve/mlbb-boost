@@ -11,7 +11,7 @@ language: en
 
 # Aurevia Team
 
-CIS
+CIS · Russia
 
 At M8
 
@@ -27,15 +27,35 @@ MCC S8, place 2
 
     BadKot
 
+    Denis Bogomolov · Russia
+
+    Joined August 2026
+
     [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 13")[![Cici](/images/heroes/cici.webp)](https://boostmlbb.ru/en/heroes/cici.html "Cici: 9")[![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 8")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
     Magistor
 
+    Eduard Rukosuev · Russia
+
+    Joined August 2026
+
+-   ![](/images/mlbb/filters/jungle.webp)Jungle (temporary)
+
+    ONESHOT
+
+    Alexander Sharkov · Russia
+
+    Joined November 2026
+
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
     Bober
+
+    Dmitry Belyaev · Russia
+
+    Joined August 2026
 
     [![Valentina](/images/heroes/valentina.webp)](https://boostmlbb.ru/en/heroes/valentina.html "Valentina: 18")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 8")[![Kimmy](/images/heroes/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy: 7")
 
@@ -43,19 +63,21 @@ MCC S8, place 2
 
     Super Egorka
 
+    Egor Bugaev · Russia
+
+    Joined August 2026
+
     [![Clint](/images/heroes/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html "Clint: 20")[![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 10")[![Brody](/images/heroes/brody.webp)](https://boostmlbb.ru/en/heroes/brody.html "Brody: 7")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
     Fangor
 
+    Stanislav Sergeevich Gorin · Russia
+
+    Joined August 2026
+
     [![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 12")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 7")[![Marcel](/images/heroes/marcel.webp)](https://boostmlbb.ru/en/heroes/marcel.html "Marcel: 6")
-
--   ![](/images/mlbb/filters/jungle.webp)Jungle (sub)
-
-    orb1t
-
-    Russia
 
 
 ## M8 matches
@@ -84,7 +106,7 @@ BadKot
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
-Magistor, orb1t
+Magistor, ONESHOT
 
 [![](/images/heroes/harley.webp)Harley18](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/hirara.webp)Hirara13](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/paquito.webp)Paquito6](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")
 
@@ -106,6 +128,40 @@ Fangor
 
 [![](/images/heroes/carmilla.webp)Carmilla12](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/minotaur.webp)Minotaur7](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/marcel.webp)Marcel6](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/belerick.webp)Belerick6](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")
 
+## Achievements
+
+Date
+
+Tournament
+
+Place
+
+Final
+
+Prize
+
+2026-11-15
+
+BetBoom Rise of Legends Season 11
+
+place 2
+
+0:4
+
+2026-10-31
+
+MLBB Continental Championships Season 8
+
+place 2
+
+0:4
+
+$7,000
+
+## Follow the team
+
+[Telegram](https://t.me/Aurevia_MLBB)
+
 ## Other M8 teams
 
 [![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality](https://boostmlbb.ru/en/m8/bigetron-by-vitality.html)[![](/images/esports/teams/natus-vincere.webp)Natus Vincere](https://boostmlbb.ru/en/m8/natus-vincere.html)[![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH](https://boostmlbb.ru/en/m8/aurora-gaming-ph.html)[![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH](https://boostmlbb.ru/en/m8/team-falcons-ph.html)[![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants](https://boostmlbb.ru/en/m8/selangor-red-giants.html)[![](/images/esports/teams/team-rey.webp)Team Rey](https://boostmlbb.ru/en/m8/team-rey.html)[![](/images/esports/teams/the-mongolz.webp)The MongolZ](https://boostmlbb.ru/en/m8/the-mongolz.html)[![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports](https://boostmlbb.ru/en/m8/dreammax-e-sports.html)[![](/images/esports/teams/team-spirit.webp)Team Spirit](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming](https://boostmlbb.ru/en/m8/aurora-gaming.html)[![](/images/esports/teams/team-falcons.webp)Team Falcons](https://boostmlbb.ru/en/m8/team-falcons.html)[![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)[![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)[![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)[![](/images/esports/teams/lyon.webp)LYON](https://boostmlbb.ru/en/m8/lyon.html)[![](/images/esports/teams/team-yandex.webp)Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)[![](/images/esports/teams/fut-esports.webp)FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)[![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
@@ -114,7 +170,7 @@ Fangor
 
 Who plays for Aurevia Team in MLBB?
 
-BadKot (exp lane), Magistor (jungle), Bober (mid), Super Egorka (gold lane), Fangor (roam), orb1t (jungle).
+BadKot (exp lane), Magistor (jungle), Bober (mid), Super Egorka (gold lane), Fangor (roam).
 
 When does Aurevia Team play at M8?
 

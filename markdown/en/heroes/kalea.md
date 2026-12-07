@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.24% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.32% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -278,11 +278,11 @@ Passive
 
 After casting a skill, Kalea creates a Water Zone on the ground. When Kalea casts a skill within this zone, she absorbs it to enhance her next 3 Basic Attacks with different effects and gains 60% Movement Speed for 1s:
 
-**First Basic Attack:** Kalea dashes to the target, dealing (+100% Total Physical Attack) Physical Damage.
+**First Basic Attack:** Kalea dashes to the target, dealing (+1 Total Physical Attack) Physical Damage.
 
-**Second Basic Attack:** Kalea unleashes a flurry of attacks, dealing 140 (+8 × hero level) (+100% Total Physical Attack) Physical Damage and recovering (+12% Max HP) (+80% Total Magic Power) HP to herself and the nearby ally with the lowest HP.
+**Second Basic Attack:** Kalea unleashes a flurry of attacks, dealing 140 (+8 × hero level) (+1 Total Physical Attack) Physical Damage and recovering (+0.12 Max HP) (+0.8 Total Magic Power) HP to herself and the nearby ally with the lowest HP.
 
-**Third Basic Attack:** Kalea strikes around the target with her tail, dealing 120 (+12 × hero level) (+100% Total Physical Attack) Physical Damage and creating a new Water Zone. (Enhanced Basic Attacks are not affected by Attack Speed.)
+**Third Basic Attack:** Kalea strikes around the target with her tail, dealing 120 (+12 × hero level) (+1 Total Physical Attack) Physical Damage and creating a new Water Zone. (Enhanced Basic Attacks are not affected by Attack Speed.)
 
 Control effects can affect Kalea during the third Enhanced Basic Attack, but cannot interrupt it.
 
@@ -292,7 +292,7 @@ Skill 1
 
 Cooldown **3.5 s**
 
-Kalea slams her fist into the ground, creating a wave that deals 200 (+5% Max HP) Physical Damage to nearby enemies and slows them by 40% for 1.5s.
+Kalea slams her fist into the ground, creating a wave that deals 200 (+0.05 Max HP) Physical Damage to nearby enemies and slows them by 40% for 1.5s.
 
 Skill 2
 
@@ -300,9 +300,9 @@ Skill 2
 
 Cooldown **16 s**
 
-Kalea charges forward and body slams the first enemy hero she encounters, knocking them airborne for 0.6s (unaffected by Resilience) while dealing 150 (+60% Total Physical Attack) Physical Damage.
+Kalea charges forward and body slams the first enemy hero she encounters, knocking them airborne for 0.6s (unaffected by Resilience) while dealing 150 (+0.6 Total Physical Attack) Physical Damage.
 
-If she collides with an obstacle or touches the edge of a Water Zone during her charge, Kalea will leap into the air. Cast the skill again to slam down at a target location, dealing 150 (+60% Total Physical Attack) Physical Damage and knocking enemies airborne for 0.6s (unaffected by Resilience).
+If she collides with an obstacle or touches the edge of a Water Zone during her charge, Kalea will leap into the air. Cast the skill again to slam down at a target location, dealing 150 (+0.6 Total Physical Attack) Physical Damage and knocking enemies airborne for 0.6s (unaffected by Resilience).
 
 Ultimate
 
@@ -310,7 +310,7 @@ Ultimate
 
 Cooldown **56 s**
 
-Kalea grabs an enemy hero with her tail and slams them down in the Joystick's direction (drag the Joystick to change landing spot). She gains Control Immunity during this process. Upon landing, deals 300 (+14% Max HP) Physical Damage to the target and nearby enemies.
+Kalea grabs an enemy hero with her tail and slams them down in the Joystick's direction (drag the Joystick to change landing spot). She gains Control Immunity during this process. Upon landing, deals 300 (+0.14 Max HP) Physical Damage to the target and nearby enemies.
 
 ## Kalea patch history
 
@@ -372,7 +372,7 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who counters Kalea
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Kalea counters
 
@@ -382,10 +382,10 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+8.2%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Floryn+6.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Marcel+6.0%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Estes+5.1%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Diggie+8.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/marcel.webp)Marcel+6.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Estes+5.3%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Kalea skins
 
@@ -451,7 +451,7 @@ With the turbulent waves behind her, the shore came into sight. A child hugging 
 
 Who counters Kalea in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Khufra, Yve, Valentina and Khaleed.
+Over the last 30 days the toughest opponents are Fanny, Yve, Valentina, Khufra and Mathilda.
 
 How do you play Kalea?
 
@@ -459,7 +459,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 50.86% across all ranks over 30 days, as of 5 December 2026.
+52.32% at Mythical Glory over the last 7 days and 50.90% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Kalea play?
 
@@ -467,11 +467,11 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.1% of matches (banned in 14.6%) and wins 52.2%.
+Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.0% of matches (banned in 14.6%) and wins 52.3%.
 
 What is the best build for Kalea?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Oracle first win 51.63% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Oracle first win 51.82% of matches.
 
 When was Kalea last changed?
 

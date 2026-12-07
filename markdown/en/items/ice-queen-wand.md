@@ -46,10 +46,9 @@ Parts cost 1,400, assembly adds 640 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.5%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.3%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
 -   [![](/images/heroes/valir.webp)Valir59.3%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela59.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/yve.webp)Yve57.6%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/gord.webp)Gord57.7%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
 ## Patch changes
@@ -90,4 +89,4 @@ What does Ice Queen Wand give?
 
 Which heroes build Ice Queen Wand?
 
-It is in the popular ranked builds of 5 heroes, among them Zhuxin, Valir, Rafaela, Yve and Gord.
+It is in the popular ranked builds of 4 heroes, among them Zhuxin, Valir, Rafaela and Gord.

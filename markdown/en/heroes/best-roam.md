@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB roamers
 
-34 heroes · Updated 5 December
+34 heroes · Updated 6 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 63.6% of them. The list has 34 heroes, 7 of them in tier S or A.
+Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 63.1% of them. The list has 34 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-63.6%
+63.1%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-68.9%
+68.7%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -207,7 +207,7 @@ S
 
 0.6%
 
-63.6%
+63.1%
 
 98.6%
 
@@ -221,7 +221,7 @@ S
 
 0.3%
 
-68.9%
+68.7%
 
 86.1%
 
@@ -231,7 +231,7 @@ S
 
 S
 
-52.2%
+52.3%
 
 0.8%
 
@@ -249,7 +249,7 @@ S
 
 1.6%
 
-36.5%
+36.3%
 
 66.3%
 
@@ -263,7 +263,7 @@ S
 
 0.9%
 
-7.1%
+6.9%
 
 77.8%
 
@@ -275,7 +275,7 @@ S
 
 50.6%
 
-1.7%
+1.6%
 
 57.3%
 
@@ -305,7 +305,7 @@ A
 
 0.8%
 
-33.5%
+33.4%
 
 25.9%
 
@@ -329,11 +329,11 @@ B
 
 B
 
-52.5%
+52.4%
 
 0.6%
 
-34.5%
+34.8%
 
 9.3%
 
@@ -347,7 +347,7 @@ B
 
 0.8%
 
-8.0%
+7.9%
 
 14.7%
 
@@ -389,7 +389,7 @@ C
 
 0.8%
 
-28.1%
+27.8%
 
 0.7%
 
@@ -399,11 +399,11 @@ C
 
 C
 
-49.9%
+49.8%
 
 1.5%
 
-5.7%
+5.8%
 
 4.8%
 
@@ -413,11 +413,11 @@ C
 
 C
 
-53.9%
+54.0%
 
 1.3%
 
-15.4%
+15.6%
 
 —
 
@@ -427,11 +427,11 @@ C
 
 C
 
-55.2%
+55.3%
 
 0.6%
 
-4.7%
+4.8%
 
 2.6%
 
@@ -445,11 +445,25 @@ D
 
 0.3%
 
-6.0%
+6.1%
 
 0.8%
 
 19
+
+[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+
+C
+
+48.9%
+
+0.5%
+
+5.2%
+
+1.5%
+
+20
 
 [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
@@ -462,20 +476,6 @@ D
 0.1%
 
 4.7%
-
-20
-
-[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
-
-C
-
-48.8%
-
-0.4%
-
-5.0%
-
-1.5%
 
 21
 
@@ -501,7 +501,7 @@ D
 
 0.5%
 
-2.6%
+2.7%
 
 —
 
@@ -515,7 +515,7 @@ D
 
 1.7%
 
-5.6%
+5.7%
 
 0.2%
 
@@ -553,11 +553,11 @@ D
 
 D
 
-44.6%
+44.8%
 
 0.2%
 
-0.2%
+0.3%
 
 3.9%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-49.6%
+49.7%
 
 0.3%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-45.4%
+45.5%
 
 0.1%
 
@@ -641,7 +641,7 @@ D
 
 0.3%
 
-0.1%
+0.2%
 
 —
 
@@ -665,11 +665,11 @@ D
 
 D
 
-41.5%
+41.8%
 
 0.7%
 
-1.9%
+2.0%
 
 0.0%
 
@@ -690,27 +690,27 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur54.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
-3.  [![](/images/heroes/rafaela.webp)Rafaela54.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
+3.  [![](/images/heroes/rafaela.webp)Rafaela54.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
 4.  [![](/images/heroes/floryn.webp)Floryn54.2%](https://boostmlbb.ru/en/heroes/floryn.html)
-5.  [![](/images/heroes/hilda.webp)Hilda53.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+5.  [![](/images/heroes/hilda.webp)Hilda53.4%](https://boostmlbb.ru/en/heroes/hilda.html)
 6.  [![](/images/heroes/atlas.webp)Atlas53.2%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Who beats roamers
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/johnson.webp)Johnson7 of 34](https://boostmlbb.ru/en/heroes/johnson.html)
+1.  [![](/images/heroes/johnson.webp)Johnson8 of 34](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/saber.webp)Saber6 of 34](https://boostmlbb.ru/en/heroes/saber.html)
 3.  [![](/images/heroes/alice.webp)Alice5 of 34](https://boostmlbb.ru/en/heroes/alice.html)
-4.  [![](/images/heroes/helcurt.webp)Helcurt5 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
-5.  [![](/images/heroes/silvanna.webp)Silvanna5 of 34](https://boostmlbb.ru/en/heroes/silvanna.html)
-6.  [![](/images/heroes/yin.webp)Yin5 of 34](https://boostmlbb.ru/en/heroes/yin.html)
+4.  [![](/images/heroes/fanny.webp)Fanny5 of 34](https://boostmlbb.ru/en/heroes/fanny.html)
+5.  [![](/images/heroes/helcurt.webp)Helcurt5 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
+6.  [![](/images/heroes/silvanna.webp)Silvanna5 of 34](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Frequently asked questions
 
 Who is the best roamer in MLBB right now?
 
-Masha: tier S, 59.0% win rate, banned in 63.6% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 5 December 2026.
+Masha: tier S, 59.0% win rate, banned in 63.1% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 6 December 2026.
 
 Which of the roamers should a beginner pick?
 
@@ -718,11 +718,11 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which roamers get banned most?
 
-Marcel (68.9%), Masha (63.6%) and Belerick (57.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Marcel (68.7%), Masha (63.1%) and Belerick (57.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many roamers are there in Mobile Legends?
 
-34 of 133 heroes as of 5 December 2026. The list has every hero that plays roam, according to the game.
+34 of 133 heroes as of 6 December 2026. The list has every hero that plays roam, according to the game.
 
 Which items do roamers build most often?
 

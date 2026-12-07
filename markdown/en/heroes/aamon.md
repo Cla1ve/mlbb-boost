@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 48.94% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 48.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.9%
+49.0%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.3%
+1.4%
 
 Mythical Glory, 7 days
 
--   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
 
@@ -242,9 +242,9 @@ Passive
 
 ### Invisible Armor
 
-Each time Aamon hits an enemy with a skill, he enters Camouflage, becoming untargetable, recovering HP equal to 25 (+15% Total Magic Power) (+ 3% of his Lost HP) every 0.5s, and gaining 80% Movement Speed that rapidly decays over 3s.
+Each time Aamon hits an enemy with a skill, he enters Camouflage, becoming untargetable, recovering HP equal to 25 (+0.15 Total Magic Power) (+ 3% of his Lost HP) every 0.5s, and gaining 80% Movement Speed that rapidly decays over 3s.
 
-Upon leaving the Camouflage state, Aamon immediately resets his Basic Attack's cooldown and enhances his Basic Attacks for 3s. Each enhanced Basic Attack deals 70 (+100% Total Physical Attack) (+115% Total Magic Power) Magic Damage. The first attack after manually leaving Camouflage instead deals 84 (+120% Total Physical Attack) (+138% Total Magic Power) damage and reduces all skill cooldowns by 1s.
+Upon leaving the Camouflage state, Aamon immediately resets his Basic Attack's cooldown and enhances his Basic Attacks for 3s. Each enhanced Basic Attack deals 70 (+1.0 Total Physical Attack) (+1.15 Total Magic Power) Magic Damage. The first attack after manually leaving Camouflage instead deals 84 (+1.2 Total Physical Attack) (+1.38 Total Magic Power) damage and reduces all skill cooldowns by 1s.
 
 Skill 1
 
@@ -252,9 +252,9 @@ Skill 1
 
 Cooldown **7 Mana Cost: 40 s**
 
-**Passive:** Aamon charges his armor through enhanced Basic Attacks or while camouflaged. At 5 charges, Aamon throws 6 shards at the target on his next attack, each shard dealing 50 (+15% Total Magic Power) Magic Damage. The shards will then scatter around the target.
+**Passive:** Aamon charges his armor through enhanced Basic Attacks or while camouflaged. At 5 charges, Aamon throws 6 shards at the target on his next attack, each shard dealing 50 (+0.15 Total Magic Power) Magic Damage. The shards will then scatter around the target.
 
-**Active:** Aamon throws a shard at a nearby enemy, dealing 175 (+60% Total Magic Power) Magic Damage.
+**Active:** Aamon throws a shard at a nearby enemy, dealing 175 (+0.6 Total Magic Power) Magic Damage.
 
 Skill 2
 
@@ -262,7 +262,7 @@ Skill 2
 
 Cooldown **12.5 Mana Cost: 50 s**
 
-Aamon throws a shard forward, dealing 120 (+50% Total Magic Power) Magic Damage and slowing enemies hit by 50% for 2s. The shard returns to Aamon after a short delay, granting him the Camouflage state.
+Aamon throws a shard forward, dealing 120 (+0.5 Total Magic Power) Magic Damage and slowing enemies hit by 50% for 2s. The shard returns to Aamon after a short delay, granting him the Camouflage state.
 
 If the shard hits a non-minion enemy, it returns immediately.
 
@@ -272,7 +272,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 150 s**
 
-Aamon throws all shards at a designated enemy and slows them by 30% for 1.5s. After a short delay, the shards will fly to the enemy's location again, each dealing 35 (+10% Total Magic Power)-70 (+20% Total Magic Power) Magic Damage.
+Aamon throws all shards at a designated enemy and slows them by 30% for 1.5s. After a short delay, the shards will fly to the enemy's location again, each dealing 35 (+0.1 Total Magic Power)-70 (+0.2 Total Magic Power) Magic Damage.
 
 The number of shards increases with Aamon's armor charges and the shards on the ground (8-25).
 
@@ -307,9 +307,9 @@ Fixed some issues and reduced his damage against high-HP targets.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/gloo.webp)Gloo+1.2%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/akai.webp)Akai+1.1%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.0%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.0%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## Aamon skins
 
@@ -361,7 +361,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Even t
 
 What is Aamon’s win rate right now?
 
-48.94% at Mythical Glory over the last 7 days and 49.68% across all ranks over 30 days, as of 5 December 2026.
+48.95% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Aamon play?
 
@@ -369,11 +369,11 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #88 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 1.3%) and wins 48.9%.
+Tier D, #87 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 1.4%) and wins 49.0%.
 
 What is the best build for Aamon?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.73% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.67% of matches.
 
 When was Aamon last changed?
 

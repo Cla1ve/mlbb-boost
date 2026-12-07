@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.90% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.0%
+6.1%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+2.  **51.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
--   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -245,7 +245,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 70 s**
 
-Diggie flings an owl alarm to the target location that remains stationary for 25s or until it reacts to the first enemy in range, chasing them and exploding upon collision. The explosion deals 350 (+100% Total Magic Power) Magic Damage to enemies hit and slows them by 30%.
+Diggie flings an owl alarm to the target location that remains stationary for 25s or until it reacts to the first enemy in range, chasing them and exploding upon collision. The explosion deals 350 (+1 Total Magic Power) Magic Damage to enemies hit and slows them by 30%.
 
 Diggie gains 2 stacks of Dangerous Sparks each time an enemy hero is hit by the explosion (up to 60 stacks), each stack increasing the skill's damage by 1%. He loses half the stacks upon death, but can gain 1 stack of Dangerous Sparks each time his skill hits an enemy hero when in egg form.
 
@@ -257,7 +257,7 @@ Skill 2
 
 Cooldown **15 Mana Cost: 90 s**
 
-Diggie marks the target enemy hero for 4s and pulls them back to their previous location after the duration ends, dealing 150 (+100% Total Magic Power) Magic Damage and briefly slowing them by 80%.
+Diggie marks the target enemy hero for 4s and pulls them back to their previous location after the duration ends, dealing 150 (+1 Total Magic Power) Magic Damage and briefly slowing them by 80%.
 
 If the enemy moves out of the circle, the pull will be triggered early.
 
@@ -267,7 +267,7 @@ Ultimate
 
 Cooldown **76 Mana Cost: 130 s**
 
-Diggie removes all debuffs on nearby allied heroes (including himself) and grants them a 650 (+300% Total Magic Power) shield and Control Immunity for 2s. He also gains 50% Movement Speed for 0.5s.
+Diggie removes all debuffs on nearby allied heroes (including himself) and grants them a 650 (+3 Total Magic Power) shield and Control Immunity for 2s. He also gains 50% Movement Speed for 0.5s.
 
 ## Diggie patch history
 
@@ -296,7 +296,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who counters Diggie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Who Diggie counters
 
@@ -306,10 +306,10 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+11.0%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+8.2%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+7.6%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Ixia+7.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+10.9%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+8.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+7.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.4%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Diggie skins
 
@@ -331,7 +331,7 @@ Through, the use of his "Time Nest," Diggie can control the flow of time. He is 
 
 Who counters Diggie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Zhuxin, Guinevere, Obsidia and Cici.
+Over the last 30 days the toughest opponents are Alice, Zhuxin, Guinevere, Obsidia and Valir.
 
 How do you play Diggie?
 
@@ -339,7 +339,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-55.90% at Mythical Glory over the last 7 days and 54.70% across all ranks over 30 days, as of 5 December 2026.
+55.93% at Mythical Glory over the last 7 days and 54.74% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Diggie play?
 
@@ -347,11 +347,11 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 6.0%) and wins 55.9%.
+Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 6.1%) and wins 55.9%.
 
 What is the best build for Diggie?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.54% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.59% of matches.
 
 When was Diggie last changed?
 

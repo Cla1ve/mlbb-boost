@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,21% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -64,7 +64,7 @@ D
 2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Джонсона
 
@@ -239,7 +239,7 @@ D
 
 ### Подушка безопасности
 
-Когда ОЗ Джонсона ниже 30%, он получает 300 (+700% общей физической защиты) ед. щита на 10 сек. Перезарядка: 100 сек.
+Когда ОЗ Джонсона ниже 30%, он получает 300 (+7 общей физической защиты) ед. щита на 10 сек. Перезарядка: 100 сек.
 
 1-й навык
 
@@ -247,7 +247,7 @@ D
 
 Перезарядка **8 с**
 
-Джонсон бросает гаечный ключ в указанное место, нанося 120 (+220% общей физической защиты) единиц магического урона врагам на пути. Враги вокруг точки приземления будут оглушены на 0.8 сек.
+Джонсон бросает гаечный ключ в указанное место, нанося 120 (+2.2 общей физической защиты) единиц магического урона врагам на пути. Враги вокруг точки приземления будут оглушены на 0.8 сек.
 
 2-й навык
 
@@ -255,7 +255,7 @@ D
 
 Перезарядка **10 с**
 
-Джонсон поднимает щит, непрерывно нанося 120 (+60% общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении, снижая их скорость передвижения и Магическая защита на 10% (складывается до 3 раз) на 2 сек.
+Джонсон поднимает щит, непрерывно нанося 120 (+0.6 общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении, снижая их скорость передвижения и Магическая защита на 10% (складывается до 3 раз) на 2 сек.
 
 Пока щит поднят, Джонсон может использовать базовые атаки и применять навыки.
 
@@ -267,7 +267,7 @@ D
 
 **Пассивный:** Физическая защита Джонсона увеличивается на 10%.
 
-**Активный:** Джонсон превращается в автомобиль. Ближайшие союзные герои могут использовать "Запрыгнуть" и сесть в автомобиль (только 1 за раз). При столкновении с вражеским героем автомобиль взрывается, нанося 300 (+240% общей физической защиты)–450 (+360% общей физической защиты) единиц магического урона ближайшим врагам, оглушая их на 0.5–1 сек. (зависит от времени вождения). Он также создает наэлектризованную зону в этом месте, которая постоянно наносит 60 (+20% общей магической силы) единиц магического урона и замедляет находящихся в ней врагов.
+**Активный:** Джонсон превращается в автомобиль. Ближайшие союзные герои могут использовать "Запрыгнуть" и сесть в автомобиль (только 1 за раз). При столкновении с вражеским героем автомобиль взрывается, нанося 300 (+2.4 общей физической защиты)–450 (+3.6 общей физической защиты) единиц магического урона ближайшим врагам, оглушая их на 0.5–1 сек. (зависит от времени вождения). Он также создает наэлектризованную зону в этом месте, которая постоянно наносит 60 (+0.2 общей магической силы) единиц магического урона и замедляет находящихся в ней врагов.
 
 Местоположение Джонсона раскрывается врагам на 3 сек., когда он применяет этот навык.
 
@@ -297,7 +297,7 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
 ### Кого контрит Джонсон
 
@@ -308,9 +308,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/silvanna.webp)Сильвана+1,8%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/zhask.webp)Заск+1,7%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/zilong.webp)Зилонг+1,6%](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+1,6%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,6%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,5%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+1,5%](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Скины Джонсона
 
@@ -380,7 +380,7 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Валентина и Инь.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Валентина и Франко.
 
 Как играть за Джонсона?
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Джонсона сейчас?
 
-48,21% в Мифической славе за последние 7 дней и 49,79% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+48,19% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -396,11 +396,11 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 101-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,8%) и выигрывает 48,2%.
+Тир D, 100-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,8%) и выигрывает 48,2%.
 
 Какая сборка на Джонсона лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Шипованная броня», «Бессмертие» и «Наплечник наказания»; эмблема танка с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,81% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Шипованная броня», «Бессмертие» и «Наплечник наказания»; эмблема танка с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,83% матчей.
 
 Когда последний раз меняли Джонсона?
 

@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 5 декабря
+34 героя · Обновлено 6 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -81,7 +81,7 @@ S
 
 Победы, Эпик
 
-55,9%
+55,8%
 
 Победы, Легенда
 
@@ -186,14 +186,14 @@ C
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
 1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Маша55,1%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Маша54,9%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
+4.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша55,1%](https://boostmlbb.ru/heroes/masha.html)
-2.  [![](/images/heroes/hilda.webp)Хильда54,2%](https://boostmlbb.ru/heroes/hilda.html)
+1.  [![](/images/heroes/masha.webp)Маша54,9%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
 3.  [![](/images/heroes/minsitthar.webp)Минситтар53,5%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
 
@@ -256,7 +256,7 @@ C
 
 10
 
-55,9%
+55,8%
 
 54,9%
 
@@ -280,9 +280,9 @@ C
 
 30
 
-53,5%
+53,3%
 
-56,6%
+56,5%
 
 0,5%
 
@@ -328,7 +328,7 @@ C
 
 10
 
-54,0%
+53,9%
 
 54,4%
 
@@ -340,9 +340,9 @@ C
 
 20
 
-54,2%
-
 54,1%
+
+54,0%
 
 1,3%
 
@@ -352,7 +352,7 @@ C
 
 30
 
-54,0%
+53,9%
 
 53,4%
 
@@ -366,7 +366,7 @@ C
 
 53,9%
 
-53,1%
+53,2%
 
 0,6%
 
@@ -414,7 +414,7 @@ C
 
 51,8%
 
-51,1%
+51,2%
 
 0,3%
 
@@ -424,9 +424,9 @@ C
 
 20
 
-51,1%
+51,0%
 
-51,8%
+51,7%
 
 0,6%
 
@@ -442,6 +442,18 @@ C
 
 1,6%
 
+[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+
+танк
+
+30
+
+51,3%
+
+51,2%
+
+0,3%
+
 [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 танк, боец
@@ -454,17 +466,17 @@ C
 
 0,3%
 
-[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-танк
+поддержка
 
 30
 
-51,3%
+51,0%
 
-51,3%
+51,5%
 
-0,3%
+0,2%
 
 [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
@@ -477,18 +489,6 @@ C
 51,0%
 
 0,5%
-
-[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
-
-поддержка
-
-30
-
-51,0%
-
-51,4%
-
-0,2%
 
 [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
@@ -508,7 +508,7 @@ C
 
 30
 
-50,2%
+50,1%
 
 51,9%
 
@@ -544,7 +544,7 @@ C
 
 30
 
-50,3%
+50,2%
 
 50,5%
 
@@ -562,18 +562,6 @@ C
 
 1,4%
 
-[![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
-
-боец
-
-20
-
-49,8%
-
-50,0%
-
-0,7%
-
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
 маг
@@ -585,6 +573,18 @@ C
 49,7%
 
 1,5%
+
+[![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+
+боец
+
+20
+
+49,8%
+
+50,0%
+
+0,7%
 
 [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
@@ -640,7 +640,7 @@ C
 
 30
 
-48,9%
+49,0%
 
 49,1%
 

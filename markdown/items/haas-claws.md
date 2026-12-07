@@ -1,6 +1,6 @@
 ---
 title: "Когти Хааса в MLBB: цена 2020, сборка и эффект | MLBB Boost"
-description: "Когти Хааса (Haas's Claws) в Mobile Legends: 2 020 золота, +20% вампиризм, +40 физическая атака, +15% скорость атаки. Собирают Обсидия, Бруно и Мелисса."
+description: "Когти Хааса (Haas's Claws) в Mobile Legends: 2 020 золота, +20% вампиризм, +40 физическая атака, +15% скорость атаки. Собирают Маша, Обсидия и Бруно."
 canonical: https://boostmlbb.ru/items/haas-claws.html
 language: ru
 ---
@@ -48,17 +48,18 @@ Haas's Claws
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/obsidia.webp)Обсидия55,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/masha.webp)Маша58,8%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия55,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,6%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Аргус61,9%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/argus.webp)Аргус62,4%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/ling.webp)Линг57,6%](https://boostmlbb.ru/heroes/ling.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,7%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,6%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван57,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Роджер56,3%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,6%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван58,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 
@@ -84,4 +85,4 @@ Haas's Claws
 
 Каким героям собирать предмет «Когти Хааса»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Обсидия, Бруно, Мелисса, Мия, Аргус и Линг.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Маша, Обсидия, Бруно, Мелисса, Мия и Аргус.

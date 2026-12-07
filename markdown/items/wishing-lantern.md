@@ -46,11 +46,13 @@ Wishing Lantern
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена53,5%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Лилия52,2%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,7%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия52,5%](https://boostmlbb.ru/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,3%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион55,1%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/gord.webp)Горд55,7%](https://boostmlbb.ru/heroes/gord.html#build)
+-   [![](/images/heroes/yve.webp)Ив52,8%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура52,0%](https://boostmlbb.ru/heroes/kagura.html#build)
+-   [![](/images/heroes/gord.webp)Горд55,6%](https://boostmlbb.ru/heroes/gord.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,7%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
@@ -78,4 +80,4 @@ Wishing Lantern
 
 Каким героям собирать предмет «Фонарь желаний»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Селена, Лилия, Валир, Сесилион, Горд и Аврора.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Селена, Лилия, Валир, Ив, Сесилион и Кагура.

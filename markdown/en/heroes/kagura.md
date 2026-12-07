@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.59% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.56% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -242,7 +242,7 @@ Passive
 
 ### Yin Yang Gathering
 
-Upon retrieving the Seimei Umbrella, Kagura gains a 450 (+80% Total Magic Power) shield, stuns nearby enemies for 0.5s, and slows them by 60% for 1s. Cooldown: 4.5s.
+Upon retrieving the Seimei Umbrella, Kagura gains a 450 (+0.8 Total Magic Power) shield, stuns nearby enemies for 0.5s, and slows them by 60% for 1s. Cooldown: 4.5s.
 
 Skill 1
 
@@ -250,7 +250,7 @@ Skill 1
 
 Cooldown **5 Mana Cost: 45 s**
 
-Kagura sends the Seimei Umbrella to the target location, dealing 365 (+105% Total Magic Power) Magic Damage to enemies in its path and slowing them by 60% for 0.5s. The Umbrella will automatically return to Kagura when she's too far away.
+Kagura sends the Seimei Umbrella to the target location, dealing 365 (+1.05 Total Magic Power) Magic Damage to enemies in its path and slowing them by 60% for 0.5s. The Umbrella will automatically return to Kagura when she's too far away.
 
 This skill deals 130% damage to non-hero enemies.
 
@@ -268,7 +268,7 @@ Ultimate
 
 Cooldown **36 Mana Cost: 60 s**
 
-Kagura invokes the power of the Seimei Umbrella, dealing 250 (+95% Total Magic Power) Magic Damage to nearby enemies, knocking them back, and slowing them by 60% for 0.5s.
+Kagura invokes the power of the Seimei Umbrella, dealing 250 (+0.95 Total Magic Power) Magic Damage to nearby enemies, knocking them back, and slowing them by 60% for 0.5s.
 
 ## Kagura patch history
 
@@ -319,7 +319,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Kagura
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Who Kagura counters
 
@@ -329,9 +329,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+12.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.9%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.8%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/harley.webp)Harley+1.7%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Kagura skins
@@ -388,7 +388,7 @@ As Hayabusa's name left her mouth, the young girl that needed the big brother's 
 
 Who counters Kagura in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Hanzo and Valir.
+Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Valir and Hanzo.
 
 How do you play Kagura?
 
@@ -396,7 +396,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-50.59% at Mythical Glory over the last 7 days and 50.71% across all ranks over 30 days, as of 5 December 2026.
+50.56% at Mythical Glory over the last 7 days and 50.68% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Kagura play?
 
@@ -404,11 +404,11 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.8% of matches (banned in 1.5%) and wins 50.6%.
+Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.7% of matches (banned in 1.5%) and wins 50.6%.
 
 What is the best build for Kagura?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.51% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.68% of matches.
 
 When was Kagura last changed?
 

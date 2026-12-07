@@ -44,23 +44,23 @@ Parts cost 1,370, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/aulus.webp)Aulus52.8%](https://boostmlbb.ru/en/heroes/aulus.html#build)
--   [![](/images/heroes/alice.webp)Alice57.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/barats.webp)Barats59.2%](https://boostmlbb.ru/en/heroes/barats.html#build)
--   [![](/images/heroes/cici.webp)Cici58.0%](https://boostmlbb.ru/en/heroes/cici.html#build)
+-   [![](/images/heroes/aulus.webp)Aulus52.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/alice.webp)Alice57.1%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/barats.webp)Barats59.3%](https://boostmlbb.ru/en/heroes/barats.html#build)
+-   [![](/images/heroes/cici.webp)Cici57.9%](https://boostmlbb.ru/en/heroes/cici.html#build)
 -   [![](/images/heroes/valir.webp)Valir60.8%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/sora.webp)Sora53.4%](https://boostmlbb.ru/en/heroes/sora.html#build)
--   [![](/images/heroes/harley.webp)Harley45.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/harley.webp)Harley44.9%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/yve.webp)Yve52.4%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/kaja.webp)Kaja54.2%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/saber.webp)Saber57.9%](https://boostmlbb.ru/en/heroes/saber.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth55.9%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja54.1%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/saber.webp)Saber58.0%](https://boostmlbb.ru/en/heroes/saber.html#build)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth56.0%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/leomord.webp)Leomord56.3%](https://boostmlbb.ru/en/heroes/leomord.html#build)
--   [![](/images/heroes/guinevere.webp)Guinevere55.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
--   [![](/images/heroes/x-borg.webp)X.Borg54.9%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/fredrinn.webp)Fredrinn60.9%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo53.9%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot44.3%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere55.3%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/x-borg.webp)X.Borg54.7%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn60.7%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo54.1%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot44.4%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
 ## Story
 

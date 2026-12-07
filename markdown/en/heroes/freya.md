@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.53% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 52.64% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.5%
+52.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-13.4%
+14.0%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
@@ -308,7 +308,7 @@ Passive
 
 ### Power of Einherjar
 
-Freya gains 1 Sacred Orb stack(s) with each Basic Attack (up to 6 stacks). Consuming 1 stack(s) of Sacred Orb grants Freya 100% Attack Speed for her next Basic Attack and recovers 20 (+3 × hero level) (+20% Total Physical Attack) HP (up to 6 stacks).
+Freya gains 1 Sacred Orb stack(s) with each Basic Attack (up to 6 stacks). Consuming 1 stack(s) of Sacred Orb grants Freya 100% Attack Speed for her next Basic Attack and recovers 20 (+3 × hero level) (+0.2 Total Physical Attack) HP (up to 6 stacks).
 
 While out of combat, Sacred Orb stacks are gradually restored.
 
@@ -318,7 +318,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Freya leaps to the target area and strikes the ground with her shield, gaining 500 (+100% Total Physical Attack) shield and dealing 200 (+80% Extra Physical Attack) Physical Damage to enemies within while knocking them airborne for 0.4s.
+Freya leaps to the target area and strikes the ground with her shield, gaining 500 (+1 Total Physical Attack) shield and dealing 200 (+0.8 Extra Physical Attack) Physical Damage to enemies within while knocking them airborne for 0.4s.
 
 Skill 2
 
@@ -326,7 +326,7 @@ Skill 2
 
 Cooldown **0.396 s**
 
-Freya charges forward and slashes, dealing 150 (+50% Total Physical Attack) Physical Damage and slowing enemies by 30% for 0.5s. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.
+Freya charges forward and slashes, dealing 150 (+0.5 Total Physical Attack) Physical Damage and slowing enemies by 30% for 0.5s. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.
 
 This skill deals 50% damage to creeps.
 
@@ -336,9 +336,9 @@ Ultimate
 
 Cooldown **60 s**
 
-Freya dives toward the target area, gaining Control Immunity. She deals 300 (+75% Total Physical Attack) Physical Damage to enemies along her path and in the landing area. Enemies hit are slowed by 40% for 2s.
+Freya dives toward the target area, gaining Control Immunity. She deals 300 (+0.75 Total Physical Attack) Physical Damage to enemies along her path and in the landing area. Enemies hit are slowed by 40% for 2s.
 
-Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Speed. Her Basic Attacks deal 100 (+70% Total Physical Attack) Splash Damage (only the bonus Physical Damage can Crit).
+Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Speed. Her Basic Attacks deal 100 (+0.7 Total Physical Attack) Splash Damage (only the bonus Physical Damage can Crit).
 
 ## Freya patch history
 
@@ -433,9 +433,9 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+3.5%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.4%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve+3.8%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/chip.webp)Chip+2.4%](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Freya skins
@@ -486,7 +486,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-52.53% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 5 December 2026.
+52.64% at Mythical Glory over the last 7 days and 50.37% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Freya play?
 
@@ -494,11 +494,11 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 13.4%) and wins 52.5%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.3% of matches (banned in 14.0%) and wins 52.6%.
 
 What is the best build for Freya?
 
-A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immortality, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 59.79% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immortality, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.08% of matches.
 
 When was Freya last changed?
 

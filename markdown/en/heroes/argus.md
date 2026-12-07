@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.34% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.35% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-57.3%
+57.4%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **55.4%**![](/images/ranks/Epic.webp)Epic
 2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **57.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **57.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **57.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **57.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
 
@@ -242,7 +242,7 @@ Passive
 
 ### Warmonger
 
-Malice Energy grants Argus an initial Crit Chance of 30%. Instead of dealing normal critical damage, Argus's Crits are converted into Demonic Slash, which ignores 30% of the target's Physical Defense, deals 90 (+25% Total Physical Attack) Physical Damage to the target, and recovers 140 HP.
+Malice Energy grants Argus an initial Crit Chance of 30%. Instead of dealing normal critical damage, Argus's Crits are converted into Demonic Slash, which ignores 30% of the target's Physical Defense, deals 90 (+0.25 Total Physical Attack) Physical Damage to the target, and recovers 140 HP.
 
 Demonic Slash cannot Crit, but can still trigger Crit-related effects.
 
@@ -252,9 +252,9 @@ Skill 1
 
 Cooldown **12 s**
 
-**First Cast:** Argus extends a demonic hand in the target direction, dealing 125 (+60% Extra Physical Attack) Physical Damage to the first enemy hero or creep hit and stunning them for 0.7s. Argus and the target are pulled toward each other, and the target is slowed by 40% for 2s. If no enemy is hit, Argus is pulled to the hand's endpoint instead.
+**First Cast:** Argus extends a demonic hand in the target direction, dealing 125 (+0.6 Extra Physical Attack) Physical Damage to the first enemy hero or creep hit and stunning them for 0.7s. Argus and the target are pulled toward each other, and the target is slowed by 40% for 2s. If no enemy is hit, Argus is pulled to the hand's endpoint instead.
 
-**Use Again:** Argus dashes forward and performs a wide slash, dealing 175 (+100% Extra Physical Attack) Physical Damage to enemies in the area.
+**Use Again:** Argus dashes forward and performs a wide slash, dealing 175 (+1 Extra Physical Attack) Physical Damage to enemies in the area.
 
 Skill 2
 
@@ -262,7 +262,7 @@ Skill 2
 
 Cooldown **8 s**
 
-After a short charge, Argus thrusts his Meteoric Sword in the target direction, dealing 120 (+100% Total Physical Attack) Physical Damage to the target.
+After a short charge, Argus thrusts his Meteoric Sword in the target direction, dealing 120 (+1 Total Physical Attack) Physical Damage to the target.
 
 If this hits an enemy hero, Argus stuns them for 0.3s and gains 30% Attack Speed for 3s. Meteoric Sword's damage also gains a 40% boost to Crit Chance and Crit Damage.
 
@@ -274,7 +274,7 @@ Ultimate
 
 Cooldown **45 s**
 
-Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+50% Total Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current Max HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
+Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+0.5 Total Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current Max HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
 
 **Passive:** If Argus takes fatal damage while Eternal Evil is not on cooldown, he removes all control effects and automatically enters Death Immunity without triggering AOE Damage.
 
@@ -389,16 +389,16 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who Argus counters
 
-[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Argus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.3%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
 
@@ -474,7 +474,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.34% at Mythical Glory over the last 7 days and 57.05% across all ranks over 30 days, as of 5 December 2026.
+57.35% at Mythical Glory over the last 7 days and 57.07% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Argus play?
 
@@ -482,11 +482,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.3%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.4%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.33% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.47% of matches.
 
 When was Argus last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,03% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,01% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№108**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№110**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№24**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -240,7 +240,7 @@ D
 
 ### Песня озера
 
-В течение 8 сек. после применения навыка следующая базовая атака Одетты получает дополнительную дальность и отскакивает между врагами (или врагом и ею самой), нанося 144-200 (+50% общей магической силы) единиц магического урона за каждое попадание.
+В течение 8 сек. после применения навыка следующая базовая атака Одетты получает дополнительную дальность и отскакивает между врагами (или врагом и ею самой), нанося 144-200 (+0.5 общей магической силы) единиц магического урона за каждое попадание.
 
 Навыки Одетты также активируют этот эффект при попадании (до 3 зарядов).
 
@@ -250,7 +250,7 @@ D
 
 Перезарядка **6 Mana Cost: 65 с**
 
-Одетта выпускает волшебного лебедя в указанном направлении, нанося 300 (+150% общей магической силы) единиц магического урона пораженным врагам и замедляя их на 30% на 2 сек.
+Одетта выпускает волшебного лебедя в указанном направлении, нанося 300 (+1.5 общей магической силы) единиц магического урона пораженным врагам и замедляя их на 30% на 2 сек.
 
 2-й навык
 
@@ -258,9 +258,9 @@ D
 
 Перезарядка **12 Mana Cost: 75 с**
 
-Одетта выпускает группу энергетических шаров в указанном направлении, нанося 250 (+50% общей магической силы) единиц магического урона первому пораженному врагу и обездвиживая его на 1.5 сек.
+Одетта выпускает группу энергетических шаров в указанном направлении, нанося 250 (+0.5 общей магической силы) единиц магического урона первому пораженному врагу и обездвиживая его на 1.5 сек.
 
-При попадании во врага шар создает еще один шар, который атакует ближайшего врага (приоритет — вражеские герои), нанося 250 (+50% общей магической силы) единиц магического урона и обездвиживая его на 1.5 сек.
+При попадании во врага шар создает еще один шар, который атакует ближайшего врага (приоритет — вражеские герои), нанося 250 (+0.5 общей магической силы) единиц магического урона и обездвиживая его на 1.5 сек.
 
 Ультимейт
 
@@ -268,7 +268,7 @@ D
 
 Перезарядка **50 Mana Cost: 160 с**
 
-Одетта исполняет танец, получая щит, равный 1200 (+150% общей магической силы), и нанося до 2000 (+750% общей магической силы) единиц магического урона ближайшим врагам в большой области в течение 5 сек. В это время ее скорость передвижения снижена на 40%, но она может свободно перемещаться.
+Одетта исполняет танец, получая щит, равный 1200 (+1.5 общей магической силы), и нанося до 2000 (+7.5 общей магической силы) единиц магического урона ближайшим врагам в большой области в течение 5 сек. В это время ее скорость передвижения снижена на 40%, но она может свободно перемещаться.
 
 Используйте снова, чтобы отменить. Только эффекты контроля высокого уровня могут прервать этот навык.
 
@@ -313,20 +313,20 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Одетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+9,5%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Чип+4,7%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Матильда+3,1%](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+9,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Чип+5,2%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+3,3%](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,6%](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Скины Одетты
 
@@ -380,7 +380,7 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Чип и Рафаэль.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Рафаэль и Чип.
 
 Как играть за Одетту?
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-51,03% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 5 декабря 2026 года.
+51,01% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -396,11 +396,11 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 108-е место из 133 героев и 26-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,1%) и выигрывает 51,0%.
+Тир D, 110-е место из 133 героев и 26-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,1%) и выигрывает 51,0%.
 
 Какая сборка на Одетту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,28% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,31% матчей.
 
 Когда последний раз меняли Одетту?
 

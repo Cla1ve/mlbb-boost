@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.14% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.16% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.1%
+50.2%
 
 Pick rate
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.3%**![](/images/ranks/Epic.webp)Epic
+1.  **47.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -373,7 +373,7 @@ Passive
 
 ### Double Shot
 
-After each skill cast, Clint's next Basic Attack within 4s penetrates a line of enemies, dealing 150 (+100% Total Physical Attack) Physical Damage. This damage can trigger Attack Effects, and the part affected by Physical Attack can Crit.
+After each skill cast, Clint's next Basic Attack within 4s penetrates a line of enemies, dealing 150 (+1 Total Physical Attack) Physical Damage. This damage can trigger Attack Effects, and the part affected by Physical Attack can Crit.
 
 Skill 1
 
@@ -381,7 +381,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 50 s**
 
-Clint rapidly fires 5 bullets in the target direction, each dealing 250 (+85% Total Physical Attack) Physical Damage to the enemy hit.
+Clint rapidly fires 5 bullets in the target direction, each dealing 250 (+0.85 Total Physical Attack) Physical Damage to the enemy hit.
 
 The bullets spread evenly across a fan-shaped area. Enemies hit by multiple bullets take reduced damage from each bullet after the first.
 
@@ -391,7 +391,7 @@ Skill 2
 
 Cooldown **10 Mana Cost: 80 s**
 
-Clint shoots a trap net in the target direction, slightly jumping back while dealing 140 (+30% Total Physical Attack) (+150% Total Magic Power) Physical Damage to the first enemy hit and immobilizing them for 1.2s.
+Clint shoots a trap net in the target direction, slightly jumping back while dealing 140 (+0.3 Total Physical Attack) (+1.5 Total Magic Power) Physical Damage to the first enemy hit and immobilizing them for 1.2s.
 
 Successfully hitting an enemy reduces the cooldown of this skill by 40%.
 
@@ -401,7 +401,7 @@ Ultimate
 
 Cooldown **1.5 Mana Cost: 50 s**
 
-Clint launches a grenade in the target direction that explodes on the first enemy hit, dealing 280 (+100% Total Physical Attack) Physical Damage and slowing them by 50% for 0.5s.
+Clint launches a grenade in the target direction that explodes on the first enemy hit, dealing 280 (+1 Total Physical Attack) Physical Damage and slowing them by 50% for 0.5s.
 
 Clint gains a grenade charge every 10s (up to 3).
 
@@ -442,9 +442,9 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+5.3%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+5.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Clint skins
@@ -503,7 +503,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 5 December 2026.
+50.16% at Mythical Glory over the last 7 days and 50.05% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Clint play?
 
@@ -511,11 +511,11 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.4%) and wins 50.1%.
+Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.4%) and wins 50.2%.
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.86% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.88% of matches.
 
 When was Clint last changed?
 

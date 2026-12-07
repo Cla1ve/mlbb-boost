@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.10% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-5.6%
+5.7%
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#23**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **46.3%**![](/images/ranks/Legend.webp)Legend
+2.  **46.4%**![](/images/ranks/Legend.webp)Legend
 3.  **45.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Tigreal build
 
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 45 s**
 
-Tigreal smashes the ground with his hammer, sending a shockwave that erupts 3 times in a fan-shaped area. Each eruption deals 270 (+70% Total Physical Attack) Physical Damage to enemies hit and slows them by 20% / 40% / 60% for 1.5s.
+Tigreal smashes the ground with his hammer, sending a shockwave that erupts 3 times in a fan-shaped area. Each eruption deals 270 (+0.7 Total Physical Attack) Physical Damage to enemies hit and slows them by 20% / 40% / 60% for 1.5s.
 
 Skill 2
 
@@ -259,9 +259,9 @@ Skill 2
 
 Cooldown **16 Mana Cost: 70 s**
 
-Tigreal charges in the target direction, dealing (+100% Total Physical Attack) Physical Damage to enemies along the way and pushing them to the end of the charge.
+Tigreal charges in the target direction, dealing (+1 Total Physical Attack) Physical Damage to enemies along the way and pushing them to the end of the charge.
 
-**Use Again:** Tigreal can use this skill again within 4s, dealing 280 (+60% Total Physical Attack) Physical Damage to enemies in front of him and knocking them airborne for 0.6s.
+**Use Again:** Tigreal can use this skill again within 4s, dealing 280 (+0.6 Total Physical Attack) Physical Damage to enemies in front of him and knocking them airborne for 0.6s.
 
 Ultimate
 
@@ -269,7 +269,7 @@ Ultimate
 
 Cooldown **55 Mana Cost: 120 s**
 
-Tigreal unleashes the power of his hammer, pulling nearby enemies to him, dealing 600 (+130% Total Physical Attack) Physical Damage and stunning them for 1.8s.
+Tigreal unleashes the power of his hammer, pulling nearby enemies to him, dealing 600 (+1.3 Total Physical Attack) Physical Damage and stunning them for 1.8s.
 
 The first half of the channeling can be interrupted by control effects, while the second half can only be interrupted by Suppression.
 
@@ -320,10 +320,10 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+5.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+2.3%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/aldous.webp)Aldous+2.1%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+2.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Tigreal skins
 
@@ -367,7 +367,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.10% at Mythical Glory over the last 7 days and 45.47% across all ranks over 30 days, as of 5 December 2026.
+45.13% at Mythical Glory over the last 7 days and 45.49% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -375,11 +375,11 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #100 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.8% of matches (banned in 5.6%) and wins 45.1%.
+Tier D, #98 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.9% of matches (banned in 5.7%) and wins 45.1%.
 
 What is the best build for Tigreal?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.45% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.44% of matches.
 
 When was Tigreal last changed?
 

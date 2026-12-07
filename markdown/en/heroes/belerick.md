@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.56% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.57% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.7%
+1.6%
 
 Ban rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.9%**![](/images/ranks/Epic.webp)Epic
+1.  **55.8%**![](/images/ranks/Epic.webp)Epic
 2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Belerick build
 
@@ -283,7 +283,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Belerick releases vines in a designated direction, dealing 200 (+50% Total Magic Power) Magic Damage to enemies along the path and slowing them by 25%. Ancient Seeds left by the vines will erupt into thorns after 0.8s, dealing 200 (+50% Total Magic Power) Magic Damage to enemies on the path and taunting them for 1.2s.
+Belerick releases vines in a designated direction, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies along the path and slowing them by 25%. Ancient Seeds left by the vines will erupt into thorns after 0.8s, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies on the path and taunting them for 1.2s.
 
 Deals 80% extra damage against Minions.
 
@@ -295,7 +295,7 @@ Cooldown **14 Mana Cost: 60 s**
 
 Belerick gains 80% Movement Speed (decays over 2s) and enhances his next Basic Attack.
 
-The enhanced Basic Attack deals 300 (+60% Total Magic Power) Magic Damage and slows the target by 60% for 1.4s. Belerick also recovers HP equal to 240 + 10% of his Lost HP.
+The enhanced Basic Attack deals 300 (+0.6 Total Magic Power) Magic Damage and slows the target by 60% for 1.4s. Belerick also recovers HP equal to 240 + 10% of his Lost HP.
 
 Each time Deadly Thorns is triggered, this skill's cooldown is reduced by 1s.
 
@@ -305,7 +305,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 150 s**
 
-Belerick conjures spreading vines around him, dealing 100 (+30% Total Magic Power) Magic Damage to enemies in the area 4 times, taunting and slowing them for 1.5s.
+Belerick conjures spreading vines around him, dealing 100 (+0.3 Total Magic Power) Magic Damage to enemies in the area 4 times, taunting and slowing them for 1.5s.
 
 ## Belerick patch history
 
@@ -338,10 +338,10 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/natalia.webp)Natalia+2.8%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/zilong.webp)Zilong+2.8%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.6%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Belerick skins
 
@@ -389,7 +389,7 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.56% at Mythical Glory over the last 7 days and 51.92% across all ranks over 30 days, as of 5 December 2026.
+50.57% at Mythical Glory over the last 7 days and 51.93% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Belerick play?
 
@@ -397,11 +397,11 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.9% of matches (banned in 57.3%) and wins 50.6%.
+Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.8% of matches (banned in 57.3%) and wins 50.6%.
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 60.92% of matches.
+A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 60.67% of matches.
 
 When was Belerick last changed?
 

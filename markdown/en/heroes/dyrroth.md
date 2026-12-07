@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.30% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.32% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.0%
+1.1%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **47.7%**![](/images/ranks/Legend.webp)Legend
+2.  **47.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -279,7 +279,7 @@ Passive
 
 When Dyrroth's Rage reaches 50%, he enhances Burst Strike and Spectre Step.
 
-After every 2 Basic Attacks, Dyrroth releases a Circle Strike, dealing (+150% Total Physical Attack)- (+180% Total Physical Attack) (scales with level) Physical Damage to enemies in the circle (enhanced damage does not apply to turrets), and recovering 7%-10% Max HP (scales with level, halved against minions or turrets). This strike does not trigger Attack Effect.
+After every 2 Basic Attacks, Dyrroth releases a Circle Strike, dealing (+1.5 Total Physical Attack)- (+1.8 Total Physical Attack) (scales with level) Physical Damage to enemies in the circle (enhanced damage does not apply to turrets), and recovering 7%-10% Max HP (scales with level, halved against minions or turrets). This strike does not trigger Attack Effect.
 
 Each time he damages an enemy, the cooldown of Burst Strike and Spectre Step is reduced by 1s.
 
@@ -291,7 +291,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Dyrroth releases a burst strike in a designated direction. Each burst deals 240 (+60% Total Physical Attack) Physical Damage to enemies and slows them by 25% for 1.5s. (The damage decays against the same target and decreases to only 75% on minions.)
+Dyrroth releases a burst strike in a designated direction. Each burst deals 240 (+0.6 Total Physical Attack) Physical Damage to enemies and slows them by 25% for 1.5s. (The damage decays against the same target and decreases to only 75% on minions.)
 
 **Abyss Enhanced:** Burst Strike has a longer range, deals 140% of the original damage, and its Slowing Effect is doubled.
 
@@ -301,9 +301,9 @@ Skill 2
 
 Cooldown **6 s**
 
-Dyrroth dashes in the target direction. He stops upon reaching the max distance or hitting an enemy hero or creep, dealing 230 (+60% Extra Physical Attack) Physical Damage and slightly knocking them back.
+Dyrroth dashes in the target direction. He stops upon reaching the max distance or hitting an enemy hero or creep, dealing 230 (+0.6 Extra Physical Attack) Physical Damage and slightly knocking them back.
 
-**Use Again:** Dyrroth locks onto a target and unleashes a Fatal Strike, dealing 345 (+120% Extra Physical Attack) Physical Damage and reducing their Physical Defense by 40% for 4s.
+**Use Again:** Dyrroth locks onto a target and unleashes a Fatal Strike, dealing 345 (+1.2 Extra Physical Attack) Physical Damage and reducing their Physical Defense by 40% for 4s.
 
 **Abyss Enhanced:** Fatal Strike reaches further and deals 150% of the original damage, slows the target by an extra 90%, and reduces their Physical Defense by 60% for 4s.
 
@@ -313,7 +313,7 @@ Ultimate
 
 Cooldown **36 s**
 
-After a short delay, Dyrroth launches a destructive strike in the target direction, dealing 650 (+250% Extra Physical Attack) (+ 25% of the target's lost HP) as Physical Damage to enemies in its path, and slowing them by 55% for 0.8s.
+After a short delay, Dyrroth launches a destructive strike in the target direction, dealing 650 (+2.5 Extra Physical Attack) (+ 25% of the target's lost HP) as Physical Damage to enemies in its path, and slowing them by 55% for 0.8s.
 
 This skill can only be interrupted by Suppression.
 
@@ -352,7 +352,7 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who counters Dyrroth
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Dyrroth counters
 
@@ -362,10 +362,10 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.2%](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Ling+1.9%](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.8%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Dyrroth skins
 
@@ -419,7 +419,7 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 Who counters Dyrroth in MLBB?
 
-Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Moskov and Zhuxin.
+Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Moskov and Valentina.
 
 How do you play Dyrroth?
 
@@ -427,7 +427,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.30% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 5 December 2026.
+51.32% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -435,11 +435,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 1.0%) and wins 51.3%.
+Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.3% of matches (banned in 1.1%) and wins 51.3%.
 
 What is the best build for Dyrroth?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Hunter Strike and Brute Force Breastplate first win 55.89% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Hunter Strike and Brute Force Breastplate first win 55.96% of matches.
 
 When was Dyrroth last changed?
 

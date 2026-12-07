@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.47% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.5%
+50.4%
 
 Pick rate
 
@@ -259,7 +259,7 @@ Passive
 
 ### Siphon Starlium
 
-Ixia's Basic Attacks and skills apply a stack of Starlium Charge to enemies on hit. When Ixia performs a Basic Attack on an enemy with two stacks of Starlium Charge, the attack consumes the stacks and is replaced by Siphon Starlium, dealing (+150% Total Physical Attack) +(+10 × hero level) Physical Damage to the target. Ixia recovers HP equal to the damage dealt (only 10 % against non-hero units) and slows the target by 25% for 1s.
+Ixia's Basic Attacks and skills apply a stack of Starlium Charge to enemies on hit. When Ixia performs a Basic Attack on an enemy with two stacks of Starlium Charge, the attack consumes the stacks and is replaced by Siphon Starlium, dealing (+1.5 Total Physical Attack) (+200 Lifesteal) +(+10 × hero level) Physical Damage to the target. Ixia recovers HP equal to the damage dealt (only 10 (+150 Lifesteal)% against non-hero units) and slows the target by 25% for 1s.
 
 Siphon Starlium can hit all enemies in front of Ixia within her Basic Attack range, but it cannot Crit.
 
@@ -271,7 +271,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 35 s**
 
-Ixia fires 2 Starlium-charged energy beams along the ground in the target direction, dealing 100 (+70% Total Physical Attack) Physical Damage to enemies in a rectangular area. When hitting enemy heroes, Ixia gains 50% Movement Speed for 2s.
+Ixia fires 2 Starlium-charged energy beams along the ground in the target direction, dealing 100 (+0.7 Total Physical Attack) Physical Damage to enemies in a rectangular area. When hitting enemy heroes, Ixia gains 50% Movement Speed for 2s.
 
 Enemies hit by both beams will take double damage.
 
@@ -281,7 +281,7 @@ Skill 2
 
 Cooldown **11 Mana Cost: 65 s**
 
-Ixia unleashes a canister of Starlium energy in the target direction, knocking back nearby enemies. After a short delay, it pulls enemies in range to the center line and deals 200 (+60% Total Physical Attack) Physical Damage.
+Ixia unleashes a canister of Starlium energy in the target direction, knocking back nearby enemies. After a short delay, it pulls enemies in range to the center line and deals 200 (+0.6 Total Physical Attack) Physical Damage.
 
 Ultimate
 
@@ -351,9 +351,9 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.3%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Harith+5.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Baxia+3.8%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.4%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Harith+5.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Baxia+4.1%](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ixia skins
@@ -434,7 +434,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.47% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 5 December 2026.
+50.44% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Ixia play?
 
@@ -442,11 +442,11 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.5%) and wins 50.5%.
+Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.5%) and wins 50.4%.
 
 What is the best build for Ixia?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 55.88% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 55.86% of matches.
 
 When was Ixia last changed?
 

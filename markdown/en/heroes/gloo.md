@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.39% win rate, tier A."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.42% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-33.5%
+33.4%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.7%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
-3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **54.6%**![](/images/ranks/Epic.webp)Epic
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
 
@@ -332,9 +332,9 @@ Skill 1
 
 Cooldown **10 Mana Cost: 25 s**
 
-Gloo reaches out and slams the ground, dealing 80 (+80% Total Magic Power) Magic Damage to enemies hit.
+Gloo reaches out and slams the ground, dealing 80 (+0.8 Total Magic Power) Magic Damage to enemies hit.
 
-A Goo is left at the end location, which explodes after 3s, dealing 230 (+11% Extra Max HP) Magic Damage to nearby enemies and immobilizing them for 0.6s.
+A Goo is left at the end location, which explodes after 3s, dealing 230 (+0.11 Extra Max HP) Magic Damage to nearby enemies and immobilizing them for 0.6s.
 
 Touching the Goo detonates it immediately and resets this skill's cooldown. Gloo also recovers 2.5% Max HP if the explosion hits an enemy (doubled if it hits an enemy hero).
 
@@ -344,7 +344,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 80 s**
 
-Gloo splits into Goos, dealing 100 (+80% Total Magic Power) Magic Damage to enemies in a fan-shaped area and immobilizing them for 0.5s. For the next 4s, Gloo gains 10% Movement Speed and deals 80 (+15% Total Magic Power) Magic Damage every 0.25s to enemies it touches.
+Gloo splits into Goos, dealing 100 (+0.8 Total Magic Power) Magic Damage to enemies in a fan-shaped area and immobilizing them for 0.5s. For the next 4s, Gloo gains 10% Movement Speed and deals 80 (+0.15 Total Magic Power) Magic Damage every 0.25s to enemies it touches.
 
 If this skill hits a Goo, Gloo charges toward it, dragging enemies in its path along for a distance.
 
@@ -354,7 +354,7 @@ Ultimate
 
 Unlocked when an enemy hero reaches max Sticky stacks. Gloo attaches itself to the target for up to 9s, recovering 20% Max HP.
 
-While attached, Gloo's Basic Attacks deal 30 (+50% Total Magic Power) (+6% Extra Max HP) Magic Damage, and it transfers 60% of the damage it takes (excluding Turret damage) to the host. If the host dies while Gloo is attached, this skill's cooldown is reduced to 5s.
+While attached, Gloo's Basic Attacks deal 30 (+0.5 Total Magic Power) (+0.06 Extra Max HP) Magic Damage, and it transfers 60% of the damage it takes (excluding Turret damage) to the host. If the host dies while Gloo is attached, this skill's cooldown is reduced to 5s.
 
 ## Gloo patch history
 
@@ -413,10 +413,10 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zilong.webp)Zilong+2.7%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/zilong.webp)Zilong+2.9%](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/aldous.webp)Aldous+2.5%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Gloo skins
 
@@ -492,7 +492,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.39% at Mythical Glory over the last 7 days and 52.19% across all ranks over 30 days, as of 5 December 2026.
+50.42% at Mythical Glory over the last 7 days and 52.09% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Gloo play?
 
@@ -500,11 +500,11 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 41.1% of matches (banned in 33.5%) and wins 50.4%.
+Tier A, #27 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 40.9% of matches (banned in 33.4%) and wins 50.4%.
 
 What is the best build for Gloo?
 
-A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.28% of matches.
+A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.40% of matches.
 
 When was Gloo last changed?
 

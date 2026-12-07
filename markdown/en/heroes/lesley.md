@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.66% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.67% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.5%
+6.6%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.5%**![](/images/ranks/Epic.webp)Epic
+1.  **47.6%**![](/images/ranks/Epic.webp)Epic
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lesley[All counters](https://boostmlbb.ru/#draft)
 
@@ -288,7 +288,7 @@ Passive
 
 ### Lethal Shot
 
-If Lesley doesn't take damage for 5s, her next Basic Attack gains extra range and 50% Crit Chance and deals 100 (+100% Total Physical Attack) True Damage (20% extra damage against minions).
+If Lesley doesn't take damage for 5s, her next Basic Attack gains extra range and 50% Crit Chance and deals 100 (+1 Total Physical Attack) True Damage (20% extra damage against minions).
 
 Each point of fixed Physical Penetration and each 1% Physical Penetration Lesley acquires is converted into 1% Crit Damage, but her base Crit Damage is reduced to 130%.
 
@@ -310,7 +310,7 @@ Skill 2
 
 Cooldown **10 Energy Cost: 40 s**
 
-Lesley throws a tactical grenade in the target direction while jumping back slightly, dealing 150 (+50% Total Physical Attack) Physical Damage to enemies in a fan-shaped area and knocking them back.
+Lesley throws a tactical grenade in the target direction while jumping back slightly, dealing 150 (+0.5 Total Physical Attack) Physical Damage to enemies in a fan-shaped area and knocking them back.
 
 Lesley can cast this skill during Ultimate Snipe to cancel the state and immediately fire a Fatal Bullet at the target. The attack is only triggered when there are unfired Fatal Bullets left.
 
@@ -322,7 +322,7 @@ Cooldown **40 s**
 
 **Passive:** Lesley's Crit Chance is increased by 10%.
 
-**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+80% Extra Physical Attack) (+ 5% of the target's lost HP) Physical Damage and restores 10 Energy on hit. Bullets can be blocked by other enemy heroes.
+**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+0.8 Extra Physical Attack) (+ 5% of the target's lost HP) Physical Damage and restores 10 Energy on hit. Bullets can be blocked by other enemy heroes.
 
 If this skill is interrupted, each remaining bullet reduces this skill's cooldown by 10%.
 
@@ -353,7 +353,7 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/roger.webp)Roger+2.2%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
@@ -388,7 +388,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.66% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 5 December 2026.
+48.67% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lesley play?
 
@@ -396,7 +396,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.7% of matches (banned in 6.5%) and wins 48.7%.
+Tier C, #55 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.8% of matches (banned in 6.6%) and wins 48.7%.
 
 What is the best build for Lesley?
 

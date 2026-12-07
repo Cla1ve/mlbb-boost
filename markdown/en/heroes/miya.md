@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.08% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.13% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -370,7 +370,7 @@ Passive
 
 Each time Miya's Basic Attack hits a target, she gains 5% Attack Speed for 4s (up to 5 stacks).
 
-At maximum stacks, each Basic Attack also summons a Moonlight Shadow to attack the target, dealing 25 (+20% Total Physical Attack) Physical Damage, inheriting 20% Attack Effects.
+At maximum stacks, each Basic Attack also summons a Moonlight Shadow to attack the target, dealing 25 (+0.2 Total Physical Attack) Physical Damage, inheriting 20% Attack Effects.
 
 Skill 1
 
@@ -378,7 +378,7 @@ Skill 1
 
 Cooldown **11 Mana Cost: 60 s**
 
-Miya's Basic Attacks shoot 2 extra Split Arrows, each inheriting 30% of Attack Effects. They deal 10 (+100% Total Physical Attack) Physical Damage to the primary target and 30% damage to other targets.
+Miya's Basic Attacks shoot 2 extra Split Arrows, each inheriting 30% of Attack Effects. They deal 10 (+1.0 Total Physical Attack) Physical Damage to the primary target and 30% damage to other targets.
 
 This effect lasts 4s.
 
@@ -388,9 +388,9 @@ Skill 2
 
 Cooldown **8 Mana Cost: 90 s**
 
-Miya calls upon the power of Moon Eclipse in the target area, dealing 270 (+45% Total Physical Attack) Physical Damage to enemies within and immobilizing them for 1.2s.
+Miya calls upon the power of Moon Eclipse in the target area, dealing 270 (+0.45 Total Physical Attack) Physical Damage to enemies within and immobilizing them for 1.2s.
 
-The attack then splits into 6 arrows that scatter in different directions. Each arrow deals 40 (+20% Total Physical Attack) Physical Damage and slows enemies hit by 30% for 2s.
+The attack then splits into 6 arrows that scatter in different directions. Each arrow deals 40 (+0.2 Total Physical Attack) Physical Damage and slows enemies hit by 30% for 2s.
 
 Ultimate
 
@@ -473,9 +473,9 @@ Increased her early to mid game mobility and mid to late game damage.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/gloo.webp)Gloo+2.1%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/roger.webp)Roger+1.5%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+1.6%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.4%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/belerick.webp)Belerick+1.4%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/belerick.webp)Belerick+1.3%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## Miya skins
 
@@ -561,7 +561,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 49.64% across all ranks over 30 days, as of 5 December 2026.
+50.13% at Mythical Glory over the last 7 days and 49.63% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Miya play?
 

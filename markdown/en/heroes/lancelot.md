@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.16% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.2%
+42.1%
 
 Pick rate
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
-2.  **44.2%**![](/images/ranks/Legend.webp)Legend
+2.  **44.3%**![](/images/ranks/Legend.webp)Legend
 3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **42.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
 
@@ -247,7 +247,7 @@ Skill 1
 
 Cooldown **14 Mana Cost: 40 s**
 
-Lancelot charges in the target direction, dealing 150 (+50% Total Physical Attack) Physical Damage to enemies in his path and marking the first unmarked enemy hit with Sword Mark for 3s.
+Lancelot charges in the target direction, dealing 150 (+0.5 Total Physical Attack) Physical Damage to enemies in his path and marking the first unmarked enemy hit with Sword Mark for 3s.
 
 If a new Sword Mark is applied, this skill's cooldown resets.
 
@@ -257,7 +257,7 @@ Skill 2
 
 Cooldown **11 Mana Cost: 60 s**
 
-Lancelot strikes in the target direction 3 times, each time dealing 220 (+120% Extra Physical Attack) Physical Damage to enemies hit (damage is reduced when multiple enemies are hit). He's untargetable during this process. Enemies in the center of the area take all the 3 hits and are slowed by 20% for 0.5s. The slow effect can stack.
+Lancelot strikes in the target direction 3 times, each time dealing 220 (+1.2 Extra Physical Attack) Physical Damage to enemies hit (damage is reduced when multiple enemies are hit). He's untargetable during this process. Enemies in the center of the area take all the 3 hits and are slowed by 20% for 0.5s. The slow effect can stack.
 
 Ultimate
 
@@ -265,7 +265,7 @@ Ultimate
 
 Cooldown **36 Mana Cost: 100 s**
 
-After a short delay, Lancelot performs an executioner's strike in the target direction, dealing 350 (+170% Total Physical Attack) Physical Damage to enemies hit. He is invincible throughout the process.
+After a short delay, Lancelot performs an executioner's strike in the target direction, dealing 350 (+1.7 Total Physical Attack) Physical Damage to enemies hit. He is invincible throughout the process.
 
 ## Lancelot patch history
 
@@ -295,9 +295,9 @@ Lancelot has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Joy+2.2%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.4%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/angela.webp)Angela+3.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Joy+2.0%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/zilong.webp)Zilong+0.9%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Lancelot skins
@@ -372,7 +372,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.16% at Mythical Glory over the last 7 days and 42.92% across all ranks over 30 days, as of 5 December 2026.
+42.13% at Mythical Glory over the last 7 days and 42.91% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -380,11 +380,11 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier D, #129 of 133 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 42.2%.
+Tier D, #129 of 133 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 42.1%.
 
 What is the best build for Lancelot?
 
-A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Brute Force Breastplate first win 44.30% of matches.
+A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Brute Force Breastplate first win 44.43% of matches.
 
 When was Lancelot last changed?
 

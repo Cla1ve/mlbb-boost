@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -293,7 +293,7 @@ Passive
 
 Lapu-Lapu gains 10 Bravery Blessing each time he deals damage (halved against non-hero units).
 
-At max Bravery Blessing stacks, he dashes toward the target with his next Basic Attack, dealing (+150% Total Physical Attack) Physical Damage (cannot Crit) and granting him a 250 (+65 × hero level) shield for 2.5s.
+At max Bravery Blessing stacks, he dashes toward the target with his next Basic Attack, dealing (+1.5 Total Physical Attack) Physical Damage (cannot Crit) and granting him a 250 (+65 × hero level) shield for 2.5s.
 
 Skill 1
 
@@ -301,7 +301,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Lapu-Lapu releases two boomerangs in the target direction, each boomerang dealing 140 (+50% Total Physical Attack) Physical Damage to enemies hit on its way out and back.
+Lapu-Lapu releases two boomerangs in the target direction, each boomerang dealing 140 (+0.5 Total Physical Attack) Physical Damage to enemies hit on its way out and back.
 
 Enemies hit by both boomerangs take 50% damage from the second hit.
 
@@ -311,7 +311,7 @@ Skill 2
 
 Cooldown **10 s**
 
-Lapu-Lapu dashes in the target direction, dealing 100 (+50% Total Physical Attack) Physical Damage to enemies along the way.
+Lapu-Lapu dashes in the target direction, dealing 100 (+0.5 Total Physical Attack) Physical Damage to enemies along the way.
 
 Ultimate
 
@@ -319,7 +319,7 @@ Ultimate
 
 Cooldown **30 s**
 
-Lapu-Lapu leaps to the target location while combining his twin blades into one, dealing 300 (+80% Total Physical Attack) Physical Damage to nearby enemies upon landing and slowing them by 60% for 1s.
+Lapu-Lapu leaps to the target location while combining his twin blades into one, dealing 300 (+0.8 Total Physical Attack) Physical Damage to nearby enemies upon landing and slowing them by 60% for 1s.
 
 Lapu-Lapu gains 3 times the normal amount of Bravery Blessing from this skill and skills cast in the transformed state.
 
@@ -343,7 +343,7 @@ New: Damage Dealt -6%
 
 ### Who Lapu-Lapu counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ### Best teammates for Lapu-Lapu
 
@@ -351,7 +351,7 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+1.5%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Lapu-Lapu skins
@@ -412,7 +412,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.11% at Mythical Glory over the last 7 days and 47.86% across all ranks over 30 days, as of 5 December 2026.
+47.11% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -420,11 +420,11 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #89 of 133 heroes and #29 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 47.1%.
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.62% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.32% of matches.
 
 When was Lapu-Lapu last changed?
 

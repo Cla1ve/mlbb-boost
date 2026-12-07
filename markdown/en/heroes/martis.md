@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.43% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-47.4%
+47.5%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#28**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -246,7 +246,7 @@ Skill 1
 
 Cooldown **7 s**
 
-Martis draws enemies to a fan-shaped area in front of him and deals 350 (+130% Extra Physical Attack) Physical Damage, slowing them by 40% for 2s.
+Martis draws enemies to a fan-shaped area in front of him and deals 350 (+1.3 Extra Physical Attack) Physical Damage, slowing them by 40% for 2s.
 
 Skill 2
 
@@ -254,9 +254,9 @@ Skill 2
 
 Cooldown **8 s**
 
-Martis strikes in the target direction three times, each time dealing 225 (+120% Extra Physical Attack) Physical Damage to enemies hit. Enemies hit by the first and third strike are also knocked back. The attack direction can be changed once using the Joystick.
+Martis strikes in the target direction three times, each time dealing 225 (+1.2 Extra Physical Attack) Physical Damage to enemies hit. Enemies hit by the first and third strike are also knocked back. The attack direction can be changed once using the Joystick.
 
-**Use Again:** Martis leaps in the target direction, dealing 300 (+150% Extra Physical Attack) Physical Damage to enemies in his path and knocking them airborne.
+**Use Again:** Martis leaps in the target direction, dealing 300 (+1.5 Extra Physical Attack) Physical Damage to enemies in his path and knocking them airborne.
 
 Martis gains Control Immunity and 60% Damage Reduction when casting this skill.
 
@@ -266,7 +266,7 @@ Ultimate
 
 Cooldown **36 s**
 
-Martis lunges at a designated enemy hero, dealing 700 (+120% Total Physical Attack) Physical Damage (deals True Damage if the enemy's HP is below 50%).
+Martis lunges at a designated enemy hero, dealing 700 (+1.2 Total Physical Attack) Physical Damage (deals True Damage if the enemy's HP is below 50%).
 
 If the enemy is killed by this skill, Martis can cast the skill again within 10s and gains 100% extra Movement Speed that gradually decays over 5s. Each successive cast also increases the skill's damage by 15% (up to 30%).
 
@@ -303,8 +303,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/estes.webp)Estes+1.2%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.2%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+1.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## Martis skins
 
@@ -334,7 +334,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.43% at Mythical Glory over the last 7 days and 47.19% across all ranks over 30 days, as of 5 December 2026.
+47.51% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 6 December 2026.
 
 What role and lane does Martis play?
 
@@ -342,7 +342,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #110 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 47.4%.
+Tier D, #111 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 47.5%.
 
 What is the best build for Martis?
 
