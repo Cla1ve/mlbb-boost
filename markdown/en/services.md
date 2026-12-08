@@ -106,11 +106,11 @@ Agreed route
 
 Bonus
 
-### 5 free stars
+### 20% off for you and a friend
 
-When your friend orders 25+ stars
+Your friend on the first rank boost, you on the next one
 
-[Message @Cla1ve](https://t.me/Cla1ve)
+[Get your link](https://t.me/cla1ve_boost_bot?start=site)
 
 More
 

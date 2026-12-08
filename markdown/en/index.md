@@ -99,13 +99,13 @@ Open the section](https://boostmlbb.ru/en/m8/)
 
 Bonus
 
-## Referral program
+## A discount for two
 
-5 free stars
+20% for you and a friend
 
-Refer a friend with an order of 25+ stars and get 5 stars free!
+Your friend gets 20% off their first rank boost. You get 20% off your next one once they order. Your invite link appears in the bot profile after your first order.
 
-[Message @Cla1ve](https://t.me/Cla1ve)
+[Get your link](https://t.me/cla1ve_boost_bot?start=site)
 
 GET STARTED
 

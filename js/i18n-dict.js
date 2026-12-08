@@ -102,9 +102,14 @@ window.MLBB_DICT = {
   'Канал отзывов': 'Reviews channel',
   'Бонус': 'Bonus',
   'Реферальная программа': 'Referral program',
-  'звёзд в подарок': 'free stars',
-  'Приведите друга с заказом от 25 звёзд и получите 5 звёзд бесплатно!':
-    'Refer a friend with an order of 25+ stars and get 5 stars free!',
+  'Скидка для двоих': 'A discount for two',
+  'вам и другу': 'for you and a friend',
+  'Другу — 20% на первый буст ранга. Вам — 20% на следующий, когда друг закажет. Ссылку для друга бот даст в профиле после вашего первого заказа.':
+    'Your friend gets 20% off their first rank boost. You get 20% off your next one once they order. Your invite link appears in the bot profile after your first order.',
+  'Получить ссылку в боте': 'Get your link',
+  'Скидка 20% вам и другу': '20% off for you and a friend',
+  'Другу — на первый буст ранга, вам — на следующий': 'Your friend on the first rank boost, you on the next one',
+  'Получить ссылку': 'Get your link',
   'Написать @Cla1ve': 'Message @Cla1ve',
   'Готовы заказать буст Mobile Legends?': 'Ready to order a Mobile Legends boost?',
   'Оформите заказ прямо сейчас и получите скидку 10%': 'Place your order right now and get a 10% discount',
@@ -142,8 +147,6 @@ window.MLBB_DICT = {
   'Участники турниров MCC': 'MCC tournament players',
   'Всегда на связи': 'Always in touch',
   'Гарантируем результат': 'We guarantee the result',
-  '5 звёзд в подарок': '5 free stars',
-  'При заказе вашего друга от 25 звёзд': 'When your friend orders 25+ stars',
 
   /* ===================== PRICES PAGE ===================== */
   'Прайс-лист': 'Price list',
