@@ -1,0 +1,4 @@
+{
+  "note": "English pages show prices in US dollars. Fixed rate, roubles per 1 USD (open.er-api.com, 08.12.2026). Update and rebuild when the rouble moves a lot.",
+  "rubPerUsd": 83
+}

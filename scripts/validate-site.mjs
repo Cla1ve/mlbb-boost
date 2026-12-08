@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { usd } from './en-usd.mjs';
 import { readFile, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -114,7 +115,9 @@ for (const langPath of ['', '/en']) {
     assert(price.textContent.endsWith(langPath ? '/win' : '/победа'), 'Incorrect placement price unit');
   }
   for (const row of data.prices) for (const price of row.prices) {
-    assert.equal(Number.parseFloat(pricePage.querySelector(`[data-category="${row.category}"] [data-type="${price.type}"]`).textContent), price.price, 'Static prices differ from the API snapshot');
+    const shown = pricePage.querySelector(`[data-category="${row.category}"] [data-type="${price.type}"]`).textContent;
+    if (langPath) assert(shown.startsWith(usd(price.price)), 'Static prices differ from the API snapshot (USD)');
+    else assert.equal(Number.parseFloat(shown), price.price, 'Static prices differ from the API snapshot');
   }
   assert.equal(pages.get(origin + langPath + '/reviews.html').document.getElementById('stat-reviews-happy').textContent, data.reviewStats.satisfaction + '%');
   const reviewPage = pages.get(origin + langPath + '/reviews.html').document;
