@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { renderM8, m8Toc } from './m8-page.mjs';
 import { offerKit } from './offer-banners.mjs';
+import { toUsd } from './en-usd.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const SITE_ROOT = path.resolve(SCRIPT_DIR, '..');
@@ -2539,8 +2540,12 @@ function renderGeneratedFiles(posts, staticPages) {
       files.set(articlePath(post, locale), renderArticle(post, { locale, related }));
     }
   }
+  // English pages show prices in dollars (scripts/en-usd.mjs). The conversion happens here too,
+  // so news:build and news:validate give the same files the full site build leaves on disk.
+  const enRoot = path.join(SITE_ROOT, 'en') + path.sep;
   for (const [filePath, content] of files) {
-    files.set(filePath, content.replace(/[ \t]+$/gm, ''));
+    const finalContent = filePath.startsWith(enRoot) && filePath.endsWith('.html') ? toUsd(content) : content;
+    files.set(filePath, finalContent.replace(/[ \t]+$/gm, ''));
   }
   return files;
 }
