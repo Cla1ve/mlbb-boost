@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#83**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#19**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
@@ -414,7 +414,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.42% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 6 December 2026.
+48.42% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Thamuz play?
 

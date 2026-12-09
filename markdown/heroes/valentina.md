@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,46% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,45% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **42,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **42,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ B
 
 ## Сборка на Валентину
 
-Сборка 1стандартСборка 2контроль, поздняя играСборка 3стандарт
+Сборка 1стандартСборка 2контроль, поздняя играСборка 3стандартСборка 4стандарт
 
 ### Мид · стандарт
 
@@ -186,6 +186,42 @@ B
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+10 980 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
 
 
 #### Заклинание
@@ -311,7 +347,7 @@ B
 
 ### Кого контрит Валентина
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Валентина выигрывает чаще
 
@@ -394,7 +430,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,46% в Мифической славе за последние 7 дней и 44,32% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+44,45% в Мифической славе за последние 7 дней и 44,27% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 

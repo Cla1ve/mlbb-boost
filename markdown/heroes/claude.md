@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 47,98% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 47,88% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,0%
+47,9%
 
 Выбор
 
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Клауда
 
@@ -469,7 +469,7 @@ B
 
 Какой процент побед у Клауда сейчас?
 
-47,98% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -477,7 +477,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 30-е место из 133 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 27,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 0,1%) и выигрывает 48,0%.
+Тир B, 30-е место из 133 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 27,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 0,1%) и выигрывает 47,9%.
 
 Какая сборка на Клауда лучшая?
 

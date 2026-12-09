@@ -1,6 +1,6 @@
 ---
 title: "Джой MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,59% побед, тир D."
+description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,73% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/joy.html
 language: ru
 ---
@@ -17,20 +17,20 @@ D
 
 Победы
 
-50,6%
+50,7%
 
 Выбор
 
-0,2%
+0,3%
 
 Баны
 
-0,3%
+0,4%
 
 Мифическая слава, 7 дней
 
--   [**№105**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,18 +60,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джой[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -284,7 +284,7 @@ D
 
 ### Кто контрит Джой
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 ### Кого контрит Джой
 
@@ -387,7 +387,7 @@ D
 
 Кто контрит Джой в MLBB?
 
-За последние 30 дней Джой чаще всего обыгрывают Сан, Лолита, Икс.Борг, Ив и Лилия.
+За последние 30 дней Джой чаще всего обыгрывают Сан, Лолита, Ив, Икс.Борг и Лилия.
 
 Как играть за Джой?
 
@@ -395,7 +395,7 @@ D
 
 Какой процент побед у Джой сейчас?
 
-50,59% в Мифической славе за последние 7 дней и 49,08% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+50,73% в Мифической славе за последние 7 дней и 49,24% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Джой?
 
@@ -403,7 +403,7 @@ D
 
 Стоит ли брать Джой в текущей мете?
 
-Тир D, 105-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,3%) и выигрывает 50,6%.
+Тир D, 101-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,4%) и выигрывает 50,7%.
 
 Какая сборка на Джой лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 41.82% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,15 +17,15 @@ D
 
 Win rate
 
-41.8%
+42.4%
 
 Pick rate
 
-0.7%
+0.8%
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.4%**![](/images/ranks/Epic.webp)Epic
-2.  **42.5%**![](/images/ranks/Legend.webp)Legend
-3.  **42.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **40.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **44.5%**![](/images/ranks/Epic.webp)Epic
+2.  **42.7%**![](/images/ranks/Legend.webp)Legend
+3.  **42.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **41.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Franco build
 
-Build 1EncourageBuild 2anti physicalBuild 3durability
+Build 1EncourageBuild 2durabilityBuild 3anti physical
 
 ### Roam · Encourage
 
@@ -114,6 +114,42 @@ Support
 -   ![](/images/mlbb/talents/831.webp)
 
     Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · durability
+
+11,220 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
 
 
 #### Battle spell
@@ -157,42 +193,6 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Roam · durability
-
-11,220 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Franco
 
@@ -308,7 +308,7 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 ### Who Franco counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Franco
 
@@ -371,7 +371,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-41.82% at Mythical Glory over the last 7 days and 41.92% across all ranks over 30 days, as of 6 December 2026.
+42.35% at Mythical Glory over the last 7 days and 42.09% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Franco play?
 
@@ -379,7 +379,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 2.0%) and wins 41.8%.
+Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 2.1%) and wins 42.4%.
 
 What is the best build for Franco?
 

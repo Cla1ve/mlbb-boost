@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.11% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -68,10 +68,10 @@ Mythical Glory, 7 days
 ### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Lapu-Lapu build
 
-Build 1durabilityBuild 2durabilityBuild 3sustain
+Build 1durabilityBuild 2durabilityBuild 3sustainBuild 4standard
 
 ### Jungle · durability
 
@@ -177,6 +177,42 @@ Fighter
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### EXP · standard
+
+9,400 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2004.webp)Fury Hammer](https://boostmlbb.ru/en/items/fury-hammer.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -339,7 +375,7 @@ New: Damage Dealt -6%
 
 ### Who counters Lapu-Lapu
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Lapu-Lapu counters
 
@@ -404,7 +440,7 @@ After this battle, the Moniyan invaders, who had lost their leader, were unable 
 
 Who counters Lapu-Lapu in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Popol and Kupa, Hanabi, Argus and Vale.
+Over the last 30 days the toughest opponents are Silvanna, Hanabi, Popol and Kupa, Vale and Argus.
 
 How do you play Lapu-Lapu?
 
@@ -412,7 +448,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.11% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 6 December 2026.
+47.12% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -420,7 +456,7 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #89 of 133 heroes and #29 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 47.1%.
 
 What is the best build for Lapu-Lapu?
 

@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.25% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 51.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.3%
+51.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#103**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#105**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Natan[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Natan build
 
@@ -423,7 +423,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-51.25% at Mythical Glory over the last 7 days and 51.31% across all ranks over 30 days, as of 6 December 2026.
+51.21% at Mythical Glory over the last 7 days and 51.28% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Natan play?
 
@@ -431,7 +431,7 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #103 of 133 heroes and #18 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.3%.
+Tier D, #105 of 133 heroes and #19 among marksmen. In professional games over the last month Natan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 51.2%.
 
 What is the best build for Natan?
 

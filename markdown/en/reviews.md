@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1359 Reviews
+1361 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1359 published reviews with screenshots
+1361 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,59 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1359 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1361 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+S
+
+Booster
+
+Seizure
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 579⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 594⭐
+
+Все очень быстро, четко, с хорошим вр
+
+Time7ч 55м после оплаты
+
+8 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2360)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 140⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 212⭐
+
+Выполнил быстро и качественно + вежливое и уважительное отношение к клиенту, рекомендую
+
+Time2д 6ч 43м после оплаты
+
+7 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2358)
 
 T
 
@@ -1584,55 +1636,3 @@ Time19ч 58м после оплаты
 12 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2220)
-
-T
-
-Booster
-
-tomioka
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 105⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 111⭐
-
-С удовольствием покатала в отличной команде 🔥
-
-Time2ч 37м после оплаты
-
-12 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2219)
-
-M
-
-Booster
-
-Mitsu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
-
-быстро чотенько
-
-Time3ч 18м после оплаты
-
-12 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2214)

@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,359**reviews on Telegram
+**1,361**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,6 +140,32 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+S
+
+Booster
+
+Seizure
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 579⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 594⭐
+
+Все очень быстро, четко, с хорошим вр
+
+Time7ч 55м после оплаты
+
+8 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2360)
+
 T
 
 Booster
@@ -191,32 +217,6 @@ Time23ч 50м после оплаты
 6 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2355)
-
-I
-
-Booster
-
-Izy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 557⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 570⭐
-
-Все шикарно, очень быстро и четко
-
-Time7ч 13м после оплаты
-
-4 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2350)
 
 ## Price your route
 

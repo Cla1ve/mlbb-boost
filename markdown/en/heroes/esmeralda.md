@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.72% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.67% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.4%
+1.5%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **47.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Esmeralda[All counters](https://boostmlbb.ru/#draft)
 
@@ -367,7 +367,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who Esmeralda counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 ### Best teammates for Esmeralda
 
@@ -408,7 +408,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.72% at Mythical Glory over the last 7 days and 47.16% across all ranks over 30 days, as of 6 December 2026.
+46.67% at Mythical Glory over the last 7 days and 47.19% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -416,7 +416,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.4%) and wins 46.7%.
+Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.5%) and wins 46.7%.
 
 What is the best build for Esmeralda?
 

@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 50,54% побед, тир D."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 50,89% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,5%
+50,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,3%
+0,4%
 
 Мифическая слава, 7 дней
 
--   [**№123**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№33**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№22**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№121**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Пополя и Купу
 
@@ -375,11 +375,11 @@ The patch notes say this change is already live on all servers.
 
 ### Кто контрит Пополя и Купу
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
 ### Кого контрит Пополь и Купа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Пополь и Купа выигрывает чаще
 
@@ -440,7 +440,7 @@ The patch notes say this change is already live on all servers.
 
 Кто контрит Пополя и Купу в MLBB?
 
-За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Чан'Э, Харли, Лесли и Лолита.
+За последние 30 дней Пополя и Купу чаще всего обыгрывают Кусака, Лолита, Чан'Э, Лесли и Харли.
 
 Как играть за Пополя и Купу?
 
@@ -448,7 +448,7 @@ The patch notes say this change is already live on all servers.
 
 Какой процент побед у Пополя и Купы сейчас?
 
-50,54% в Мифической славе за последние 7 дней и 50,40% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+50,89% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -456,7 +456,7 @@ The patch notes say this change is already live on all servers.
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир D, 123-е место из 133 героев и 22-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,3%) и выигрывает 50,5%.
+Тир D, 121-е место из 133 героев и 21-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,4%) и выигрывает 50,9%.
 
 Какая сборка на Пополя и Купу лучшая?
 

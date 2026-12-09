@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№110**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№24**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Одетту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -317,7 +317,7 @@ D
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Одетта выигрывает чаще
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-51,01% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,01% в Мифической славе за последние 7 дней и 49,93% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -396,7 +396,7 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 110-е место из 133 героев и 26-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,1%) и выигрывает 51,0%.
+Тир D, 109-е место из 133 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,1%) и выигрывает 51,0%.
 
 Какая сборка на Одетту лучшая?
 

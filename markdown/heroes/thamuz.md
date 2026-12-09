@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№20**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ D
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тамуза[Все контрпики](https://boostmlbb.ru/#draft)
@@ -414,7 +414,7 @@ D
 
 Какой процент побед у Тамуза сейчас?
 
-48,42% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+48,42% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 

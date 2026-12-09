@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.52% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.54% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.4%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.2%**![](/images/ranks/Legend.webp)Legend
+1.  **48.7%**![](/images/ranks/Epic.webp)Epic
+2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sora[All counters](https://boostmlbb.ru/#draft)
@@ -460,7 +460,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.52% at Mythical Glory over the last 7 days and 49.45% across all ranks over 30 days, as of 6 December 2026.
+49.54% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Sora play?
 
@@ -468,7 +468,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 3.3%) and wins 49.5%.
+Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 3.4%) and wins 49.5%.
 
 What is the best build for Sora?
 

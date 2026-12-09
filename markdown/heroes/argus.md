@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,35% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,33% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-57,4%
+57,3%
 
 Выбор
 
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **57,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ C
 
 ## Сборка на Аргуса
 
-Сборка 1крит, пушСборка 2критСборка 3взрывной урон, контроль
+Сборка 1крит, пушСборка 2критСборка 3взрывной урон, контрольСборка 4стандарт
 
 ### Опыт · крит, пуш
 
@@ -192,6 +192,42 @@ C
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Опыт · стандарт
+
+12 750 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
 
 ## Как играть за Аргуса
 
@@ -474,7 +510,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,35% в Мифической славе за последние 7 дней и 57,07% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+57,33% в Мифической славе за последние 7 дней и 57,12% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -482,7 +518,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,8%) и выигрывает 57,4%.
+Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,8%) и выигрывает 57,3%.
 
 Какая сборка на Аргуса лучшая?
 

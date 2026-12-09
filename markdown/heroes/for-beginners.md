@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 6 декабря
+34 героя · Обновлено 8 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -186,31 +186,31 @@ C
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
 1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Маша54,9%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша54,9%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Минситтар53,5%](https://boostmlbb.ru/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Минситтар53,6%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
 
-1.  [![](/images/heroes/alucard.webp)Алукард49,0%](https://boostmlbb.ru/heroes/alucard.html)
+1.  [![](/images/heroes/alucard.webp)Алукард49,1%](https://boostmlbb.ru/heroes/alucard.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Простые маги
 
 1.  [![](/images/heroes/valir.webp)Валир54,1%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Горд52,5%](https://boostmlbb.ru/heroes/gord.html)
-3.  [![](/images/heroes/zetian.webp)Цзэтянь51,4%](https://boostmlbb.ru/heroes/zetian.html)
-4.  [![](/images/heroes/vale.webp)Вэйл51,2%](https://boostmlbb.ru/heroes/vale.html)
+3.  [![](/images/heroes/zetian.webp)Цзэтянь51,3%](https://boostmlbb.ru/heroes/zetian.html)
+4.  [![](/images/heroes/vale.webp)Вэйл51,3%](https://boostmlbb.ru/heroes/vale.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Простые стрелки
 
-1.  [![](/images/heroes/hanabi.webp)Ханаби54,3%](https://boostmlbb.ru/heroes/hanabi.html)
+1.  [![](/images/heroes/hanabi.webp)Ханаби54,4%](https://boostmlbb.ru/heroes/hanabi.html)
 2.  [![](/images/heroes/obsidia.webp)Обсидия52,1%](https://boostmlbb.ru/heroes/obsidia.html)
 3.  [![](/images/heroes/irithel.webp)Иритель51,0%](https://boostmlbb.ru/heroes/irithel.html)
 4.  [![](/images/heroes/layla.webp)Лейла50,5%](https://boostmlbb.ru/heroes/layla.html)
@@ -220,7 +220,7 @@ C
 1.  [![](/images/heroes/marcel.webp)Марсель55,9%](https://boostmlbb.ru/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Флорин55,1%](https://boostmlbb.ru/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/carmilla.webp)Кармилла54,2%](https://boostmlbb.ru/heroes/carmilla.html)
+4.  [![](/images/heroes/carmilla.webp)Кармилла54,1%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Простые и сильные герои
 
@@ -280,9 +280,9 @@ C
 
 30
 
-53,3%
+53,0%
 
-56,5%
+56,2%
 
 0,5%
 
@@ -294,7 +294,7 @@ C
 
 54,5%
 
-54,2%
+54,3%
 
 2,4%
 
@@ -366,7 +366,7 @@ C
 
 53,9%
 
-53,2%
+53,3%
 
 0,6%
 
@@ -402,7 +402,7 @@ C
 
 51,7%
 
-52,5%
+52,4%
 
 2,0%
 
@@ -418,17 +418,17 @@ C
 
 0,3%
 
-[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
+[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
-боец
+поддержка
 
-20
+30
 
-51,0%
+51,2%
 
-51,7%
+51,5%
 
-0,6%
+0,2%
 
 [![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -436,11 +436,23 @@ C
 
 10
 
-50,8%
+50,7%
 
-52,0%
+51,9%
 
 1,6%
+
+[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+
+маг
+
+10
+
+51,5%
+
+51,0%
+
+0,5%
 
 [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
@@ -460,35 +472,23 @@ C
 
 20
 
-51,0%
+50,9%
 
 51,6%
 
 0,3%
 
-[![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
 
-поддержка
+боец
 
-30
+20
 
-51,0%
-
-51,5%
-
-0,2%
-
-[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
-
-маг
-
-10
+50,8%
 
 51,5%
 
-51,0%
-
-0,5%
+0,6%
 
 [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
@@ -496,7 +496,7 @@ C
 
 30
 
-51,7%
+51,8%
 
 50,4%
 
@@ -508,7 +508,7 @@ C
 
 30
 
-50,1%
+50,2%
 
 51,9%
 
@@ -520,23 +520,11 @@ C
 
 20
 
-50,8%
+50,7%
 
 50,2%
 
 1,7%
-
-[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
-
-боец
-
-30
-
-50,2%
-
-50,6%
-
-0,7%
 
 [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
@@ -550,15 +538,27 @@ C
 
 0,3%
 
+[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+
+боец
+
+30
+
+50,1%
+
+50,4%
+
+0,7%
+
 [![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 боец
 
 30
 
-50,0%
+49,9%
 
-50,3%
+50,2%
 
 1,4%
 
@@ -570,7 +570,7 @@ C
 
 50,1%
 
-49,7%
+49,8%
 
 1,5%
 
@@ -592,7 +592,7 @@ C
 
 20
 
-49,5%
+49,6%
 
 50,1%
 
@@ -616,7 +616,7 @@ C
 
 10
 
-50,2%
+50,1%
 
 49,1%
 
@@ -628,7 +628,7 @@ C
 
 20
 
-49,9%
+49,8%
 
 48,5%
 
@@ -640,7 +640,7 @@ C
 
 30
 
-49,0%
+49,1%
 
 49,1%
 

@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 48.95% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 49.09% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+49.1%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#21**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **49.4%**![](/images/ranks/Epic.webp)Epic
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Aamon build
 
-Build 1burstBuild 2early gameBuild 3damage
+Build 1burstBuild 2early gameBuild 3damageBuild 4standard
 
 ### Jungle · burst
 
@@ -182,6 +182,42 @@ Mage
 -   ![](/images/mlbb/talents/122.webp)
 
     Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+11,970 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -361,7 +397,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Even t
 
 What is Aamon’s win rate right now?
 
-48.95% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 6 December 2026.
+49.09% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Aamon play?
 
@@ -369,7 +405,7 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #87 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 1.4%) and wins 49.0%.
+Tier D, #90 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 1.4%) and wins 49.1%.
 
 What is the best build for Aamon?
 

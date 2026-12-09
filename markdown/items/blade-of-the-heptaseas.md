@@ -52,11 +52,11 @@ Blade of the Heptaseas
 -   [![](/images/heroes/brody.webp)Броуди53,4%](https://boostmlbb.ru/heroes/brody.html#build)
 -   [![](/images/heroes/chou.webp)Чу51,3%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус60,8%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта53,9%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт53,8%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/benedetta.webp)Бенедетта53,9%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос59,0%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья60,8%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака56,5%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История
@@ -83,4 +83,4 @@ Blade of the Heptaseas
 
 Каким героям собирать предмет «Клинок семи морей»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Бенедетта.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Хелкарт.

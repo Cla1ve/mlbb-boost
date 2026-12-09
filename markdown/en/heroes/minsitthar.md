@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.18% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+-   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -341,7 +341,7 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 ### Who counters Minsitthar
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Who Minsitthar counters
 
@@ -436,7 +436,7 @@ But the bright sun still shines upon the unvarying land of Mahar Pura as always.
 
 Who counters Minsitthar in MLBB?
 
-Over the last 30 days the toughest opponents are Freya, Phoveus, Harith, Martis and Karrie.
+Over the last 30 days the toughest opponents are Freya, Phoveus, Martis, Harith and Karrie.
 
 How do you play Minsitthar?
 
@@ -444,7 +444,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.18% at Mythical Glory over the last 7 days and 52.48% across all ranks over 30 days, as of 6 December 2026.
+52.20% at Mythical Glory over the last 7 days and 52.53% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Minsitthar play?
 

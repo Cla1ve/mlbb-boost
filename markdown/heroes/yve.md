@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,24% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,22% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -459,7 +459,7 @@ B
 
 Какой процент побед у Ив сейчас?
 
-51,24% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,22% в Мифической славе за последние 7 дней и 51,58% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Ив?
 

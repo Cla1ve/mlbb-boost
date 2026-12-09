@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,87% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,77% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,9%
+49,8%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№113**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№114**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -64,7 +64,7 @@ D
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Иня[Все контрпики](https://boostmlbb.ru/#draft)
@@ -307,7 +307,7 @@ D
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Инь выигрывает чаще
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Иня сейчас?
 
-49,87% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,77% в Мифической славе за последние 7 дней и 49,78% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -424,7 +424,7 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 113-е место из 133 героев и 39-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,6%) и выигрывает 49,9%.
+Тир D, 114-е место из 133 героев и 39-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,6%) и выигрывает 49,8%.
 
 Какая сборка на Иня лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.24% win rate, tier B."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.22% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
 
@@ -459,7 +459,7 @@ Level "Void Blast" first and take the ultimate whenever it is available. Stronge
 
 What is Yve’s win rate right now?
 
-51.24% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 6 December 2026.
+51.22% at Mythical Glory over the last 7 days and 51.58% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Yve play?
 

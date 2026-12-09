@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.5%
+0.6%
 
 Ban rate
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.7%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -297,11 +297,11 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 ### Best teammates for Johnson
 
@@ -380,7 +380,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Franco.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
 
 How do you play Johnson?
 
@@ -388,7 +388,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-48.19% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 6 December 2026.
+48.19% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Johnson play?
 
@@ -396,7 +396,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #100 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.8%) and wins 48.2%.
+Tier D, #100 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.8%) and wins 48.2%.
 
 What is the best build for Johnson?
 

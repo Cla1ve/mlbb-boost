@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,47% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,5%
+51,4%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№94**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бенедетту[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Бенедетту
 
-Сборка 1стандартСборка 2стандартСборка 3против физического урона
+Сборка 1стандартСборка 2стандартСборка 3против физического уронаСборка 4стандарт
 
 ### Лес · стандарт
 
@@ -168,6 +168,42 @@ D
 4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Опыт · стандарт
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -296,7 +332,7 @@ D
 
 ### Кого контрит Бенедетта
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Бенедетта выигрывает чаще
 
@@ -365,7 +401,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-51,47% в Мифической славе за последние 7 дней и 52,02% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,43% в Мифической славе за последние 7 дней и 52,00% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -373,7 +409,7 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 93-е место из 133 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,3%) и выигрывает 51,5%.
+Тир D, 94-е место из 133 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,3%) и выигрывает 51,4%.
 
 Какая сборка на Бенедетту лучшая?
 

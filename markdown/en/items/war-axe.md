@@ -67,13 +67,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/thamuz.webp)Thamuz55.3%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby56.7%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu54.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/bane.webp)Bane51.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla57.4%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/bane.webp)Bane51.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/martis.webp)Martis56.9%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/yin.webp)Yin53.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/alucard.webp)Alucard59.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot44.4%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond53.5%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot44.4%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
 ## Patch changes
 

@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,71% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,59% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,7%
+52,6%
 
 Выбор
 
@@ -30,7 +30,7 @@ B
 Мифическая слава, 7 дней
 
 -   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№8**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **55,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,7 +84,7 @@ B
 
 ## Сборка на Сана
 
-Сборка 1стандартСборка 2живучестьСборка 3стандарт
+Сборка 1стандартСборка 2живучестьСборка 3стандартСборка 4живучесть
 
 ### Опыт · стандарт
 
@@ -193,6 +193,42 @@ B
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Роум · живучесть
+
+10 390 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
 
 ## Как играть за Сана
 
@@ -336,7 +372,7 @@ B
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Сан выигрывает чаще
 
@@ -441,7 +477,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,71% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+52,59% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -449,7 +485,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,7% матчей (бан 62,0%) и выигрывает 52,7%.
+Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,8% матчей (бан 62,0%) и выигрывает 52,6%.
 
 Какая сборка на Сана лучшая?
 

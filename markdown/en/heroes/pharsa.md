@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.88% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.92% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#96**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#21**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.7%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -346,7 +346,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Best teammates for Pharsa
 
@@ -379,7 +379,7 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Melissa, Diggie, Hanabi and Valir.
+Over the last 30 days the toughest opponents are Lolita, Melissa, Diggie, Hanabi and Dyrroth.
 
 How do you play Pharsa?
 
@@ -387,7 +387,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.88% at Mythical Glory over the last 7 days and 47.06% across all ranks over 30 days, as of 6 December 2026.
+46.92% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -395,7 +395,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #96 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
+Tier D, #97 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Pharsa?
 

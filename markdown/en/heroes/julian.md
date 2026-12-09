@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#24**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
 
@@ -411,7 +411,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.15% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 6 December 2026.
+49.15% at Mythical Glory over the last 7 days and 49.80% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Julian play?
 

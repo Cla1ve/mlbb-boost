@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/cyclops.webp)Cyclops57.5%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.8%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/julian.webp)Julian52.4%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/joy.webp)Joy55.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
 
 ## Patch changes
 

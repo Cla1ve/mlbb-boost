@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№24**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -65,7 +65,7 @@ D
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джулиана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -411,7 +411,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,15% в Мифической славе за последние 7 дней и 49,82% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,15% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 

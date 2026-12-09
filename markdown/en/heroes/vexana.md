@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.58% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.60% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Vexana[All counters](https://boostmlbb.ru/#draft)
@@ -456,7 +456,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 49.22% across all ranks over 30 days, as of 6 December 2026.
+48.60% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Vexana play?
 
@@ -464,7 +464,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 0.4%) and wins 48.6%.
+Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.4%) and wins 48.6%.
 
 What is the best build for Vexana?
 

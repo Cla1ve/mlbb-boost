@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.84% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.8%
+44.9%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#106**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#26**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.2%**![](/images/ranks/Epic.webp)Epic
-2.  **45.7%**![](/images/ranks/Legend.webp)Legend
-3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **47.3%**![](/images/ranks/Epic.webp)Epic
+2.  **45.8%**![](/images/ranks/Legend.webp)Legend
+3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Mathilda build
 
-Build 1anti healing, durabilityBuild 2Dire Hit, burstBuild 3Favor
+Build 1anti healing, durabilityBuild 2Dire Hit, burstBuild 3FavorBuild 4standard
 
 ### Roam · anti healing, durability
 
@@ -162,6 +162,42 @@ Mage
 4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
+### Roam · standard
+
+11,350 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -326,7 +362,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Mathilda
 
@@ -395,7 +431,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-44.84% at Mythical Glory over the last 7 days and 44.54% across all ranks over 30 days, as of 6 December 2026.
+44.87% at Mythical Glory over the last 7 days and 44.58% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -403,7 +439,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #108 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.3%) and wins 44.8%.
+Tier D, #106 of 133 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.5%) and wins 44.9%.
 
 What is the best build for Mathilda?
 

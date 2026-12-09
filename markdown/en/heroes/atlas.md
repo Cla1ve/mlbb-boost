@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.11% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.12% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.9%
+6.7%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.9%**![](/images/ranks/Legend.webp)Legend
-3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **54.8%**![](/images/ranks/Epic.webp)Epic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -399,7 +399,7 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who counters Atlas
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Who Atlas counters
 
@@ -448,7 +448,7 @@ Now, Atlas has not only a hard armor, but also a plan. He will break the Injunct
 
 Who counters Atlas in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Lolita, Estes and Johnson.
+Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Lolita, Estes and Eudora.
 
 How do you play Atlas?
 
@@ -456,7 +456,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Even th
 
 What is Atlas’s win rate right now?
 
-49.11% at Mythical Glory over the last 7 days and 50.44% across all ranks over 30 days, as of 6 December 2026.
+49.12% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Atlas play?
 
@@ -464,7 +464,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 6.9%) and wins 49.1%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 15.7% of matches (banned in 6.7%) and wins 49.1%.
 
 What is the best build for Atlas?
 

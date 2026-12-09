@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.49% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.50% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#94**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#23**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#96**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **50.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanzo[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Hanzo build
 
-Build 1early gameBuild 2burst, pick-offBuild 3standard
+Build 1early gameBuild 2burst, pick-offBuild 3standardBuild 4durability
 
 ### Jungle · early game
 
@@ -186,6 +186,42 @@ Support
 -   ![](/images/mlbb/talents/132.webp)
 
     Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · durability
+
+10,930 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
 
 
 #### Battle spell
@@ -392,7 +428,7 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 ### Who Hanzo counters
 
-[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Hanzo
 
@@ -467,7 +503,7 @@ Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is availab
 
 What is Hanzo’s win rate right now?
 
-49.49% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 6 December 2026.
+49.50% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -475,7 +511,7 @@ Assassin, played in the jungle.
 
 Is Hanzo strong in the current meta?
 
-Tier D, #94 of 133 heroes and #20 among assassins. In professional games over the last month Hanzo is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 3.1%) and wins 49.5%.
+Tier D, #96 of 133 heroes and #21 among assassins. In professional games over the last month Hanzo is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 3.1%) and wins 49.5%.
 
 What is the best build for Hanzo?
 

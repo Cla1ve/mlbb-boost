@@ -1,9 +1,40 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
    "builds": [
+    {
+     "id": "1312e47a-6790-47a5-8184-ce92b5eddef0",
+     "title": "Jungle Aamon New Patch",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11970,
+     "items": [
+      "arcane-boots",
+      "genius-wand",
+      "holy-crystal",
+      "feather-of-heaven",
+      "lightning-truncheon",
+      "divine-glaive"
+     ],
+     "core": [
+      "genius-wand",
+      "holy-crystal",
+      "feather-of-heaven"
+     ],
+     "emblem": "mage",
+     "talents": [
+      "thrill",
+      "weapon-master",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
     {
      "id": "a4bd26b3-3520-4cad-a2a6-49cca51c9f8d",
      "title": "Late-game critical carry",
@@ -430,6 +461,33 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "fd74268a-4abf-4c17-bfdd-fdf2193449ce",
+     "title": "Fighter Aldous",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 9990,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "sky-piercer",
+      "oracle",
+      "rose-gold-meteor",
+      "malefic-roar"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "inspire",
+      "weapon-master",
+      "killing-spree"
+     ],
+     "spell": "sprint",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "de3e352c-0cdc-42c9-9b28-0a59b6b70912",
@@ -1029,6 +1087,60 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "43e8c092-a8d4-4686-b214-6ec64993933f",
+     "title": "OP Alpha",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11650,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "sky-piercer",
+      "queens-wings",
+      "blade-of-despair",
+      "brute-force-breastplate"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "impure-rage"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-08"
+    },
+    {
+     "id": "8d160fac-0948-436b-977e-8be7b5346e2a",
+     "title": "True Damage Supreme",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11610,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "sky-piercer",
+      "queens-wings",
+      "blade-of-despair",
+      "rose-gold-meteor"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "war-cry"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "7da65c11-d4ad-4513-8dcd-a5f835873f30",
@@ -2146,6 +2258,35 @@
      "published": "2026-07-03"
     },
     {
+     "id": "7d608166-7951-4514-bf21-6f169ce2ccfd",
+     "title": "Best build exp/gold",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12750,
+     "items": [
+      "haass-claws",
+      "berserkers-fury",
+      "corrosion-scythe",
+      "sea-halberd",
+      "demon-hunter-sword",
+      "malefic-roar"
+     ],
+     "core": [
+      "berserkers-fury"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "bargain-hunter",
+      "war-cry"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-08"
+    },
+    {
      "id": "cc92667b-5c19-48b4-8078-01debd00303a",
      "title": "One-shot kill",
      "lane": "EXP Lane",
@@ -2469,6 +2610,66 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "328961e3-38e4-41c2-85ef-ee2078b40aa9",
+     "title": "Exp de Daño",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11120,
+     "items": [
+      "tough-boots",
+      "hunter-strike",
+      "sea-halberd",
+      "queens-wings",
+      "rose-gold-meteor",
+      "malefic-roar"
+     ],
+     "core": [
+      "hunter-strike",
+      "sea-halberd",
+      "rose-gold-meteor"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "lethal-ignition"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
+    {
+     "id": "7992c860-d760-4a99-86ce-340379f5b76d",
+     "title": "Front",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10740,
+     "items": [
+      "antique-cuirass",
+      "tough-boots",
+      "oracle",
+      "dominance-ice",
+      "chastise-pauldron",
+      "radiant-armor"
+     ],
+     "core": [
+      "oracle"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "f7becaab-e1da-424e-acd4-eaa485359da3",
@@ -3483,6 +3684,33 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "a761c4b0-b340-4180-b1c0-f9919876f532",
+     "title": "Ice empress",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12090,
+     "items": [
+      "arcane-boots",
+      "glowing-wand",
+      "blood-wings",
+      "holy-crystal",
+      "wishing-lantern",
+      "divine-glaive"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "thrill",
+      "weapon-master",
+      "impure-rage"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "164cee33-bbd7-4d3b-8a2e-8d5eb0171348",
@@ -5342,6 +5570,67 @@
   },
   "benedetta": {
    "builds": [
+    {
+     "id": "1cafe835-8a9d-4eaf-9aa5-aac473ed574b",
+     "title": "Standard Build",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11060,
+     "items": [
+      "blade-of-the-heptaseas",
+      "tough-boots",
+      "sea-halberd",
+      "malefic-roar",
+      "rose-gold-meteor",
+      "queens-wings"
+     ],
+     "core": [
+      "blade-of-the-heptaseas",
+      "sea-halberd",
+      "malefic-roar"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "lethal-ignition"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
+    {
+     "id": "98b10785-37e5-4f2e-a026-8424227dad54",
+     "title": "Semi Tank",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10820,
+     "items": [
+      "war-axe",
+      "tough-boots",
+      "hunter-strike",
+      "dominance-ice",
+      "oracle",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "hunter-strike"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "concussive-blast"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
     {
      "id": "1f4b3390-3257-4295-ab2a-8c8c2d469293",
      "title": "Jungle Assassin",
@@ -8988,6 +9277,35 @@
      "published": "2026-06-22"
     },
     {
+     "id": "05eb25fc-4f91-4d91-ad69-8a5bd6c1d7ae",
+     "title": "Frontline Carry",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11130,
+     "items": [
+      "dominance-ice",
+      "tough-boots",
+      "antique-cuirass",
+      "chastise-pauldron",
+      "radiant-armor",
+      "queens-wings"
+     ],
+     "core": [
+      "dominance-ice"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "firmness",
+      "festival-of-blood",
+      "concussive-blast"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-07"
+    },
+    {
      "id": "3f47205e-9d51-4dd6-bba2-3e8a4aaf3cd6",
      "title": "late game core",
      "lane": "EXP Lane",
@@ -10689,37 +11007,6 @@
      "published": "2026-06-22"
     },
     {
-     "id": "10ac13a9-15f0-42e8-b3a8-2cecd59568b5",
-     "title": "Roam Anti-Physical Vengeance",
-     "lane": "Roam",
-     "source": "curated",
-     "official": null,
-     "cost": 11430,
-     "items": [
-      "warrior-boots",
-      "dominance-ice",
-      "blade-armor",
-      "antique-cuirass",
-      "guardian-helmet",
-      "immortality"
-     ],
-     "core": [
-      "dominance-ice",
-      "blade-armor",
-      "antique-cuirass"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "agility",
-      "tenacity",
-      "concussive-blast"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.23",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
      "id": "f12bc64d-28ac-41f7-937a-9204d00f226e",
      "title": "Roam Frontline Tank",
      "lane": "Roam",
@@ -10746,6 +11033,37 @@
       "concussive-blast"
      ],
      "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "10ac13a9-15f0-42e8-b3a8-2cecd59568b5",
+     "title": "Roam Anti-Physical Vengeance",
+     "lane": "Roam",
+     "source": "curated",
+     "official": null,
+     "cost": 11430,
+     "items": [
+      "warrior-boots",
+      "dominance-ice",
+      "blade-armor",
+      "antique-cuirass",
+      "guardian-helmet",
+      "immortality"
+     ],
+     "core": [
+      "dominance-ice",
+      "blade-armor",
+      "antique-cuirass"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "agility",
+      "tenacity",
+      "concussive-blast"
+     ],
+     "spell": "vengeance",
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
@@ -13285,6 +13603,37 @@
   },
   "hanzo": {
    "builds": [
+    {
+     "id": "26097b6d-0c13-4f5b-b1f4-e07fb282a18d",
+     "title": "Hanzo new semi-tank build",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 10930,
+     "items": [
+      "magic-boots",
+      "golden-staff",
+      "war-axe",
+      "brute-force-breastplate",
+      "demon-hunter-sword",
+      "oracle"
+     ],
+     "core": [
+      "golden-staff",
+      "brute-force-breastplate",
+      "demon-hunter-sword"
+     ],
+     "emblem": "support",
+     "talents": [
+      "swift",
+      "bargain-hunter",
+      "concussive-blast"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
     {
      "id": "fd515fc5-812a-49c0-aca9-8a7419d06102",
      "title": "carry",
@@ -18804,6 +19153,35 @@
   "lapu-lapu": {
    "builds": [
     {
+     "id": "a2143ad7-e5b7-4ca8-9ebf-711cab6814d9",
+     "title": "Front",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 9400,
+     "items": [
+      "fury-hammer",
+      "tough-boots",
+      "dominance-ice",
+      "oracle",
+      "chastise-pauldron",
+      "radiant-armor"
+     ],
+     "core": [
+      "fury-hammer"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "agility",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
+    {
      "id": "4ce616fc-0931-4a93-8c1f-c05d57e20692",
      "title": "frontline w heal roam",
      "lane": "EXP Lane",
@@ -21302,6 +21680,33 @@
      "published": "2026-06-22"
     },
     {
+     "id": "b25078bc-8c29-46e8-ae4f-168a5459ef25",
+     "title": "Daño y aguante",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11630,
+     "items": [
+      "queens-wings",
+      "sky-piercer",
+      "thunder-belt",
+      "war-axe",
+      "oracle",
+      "chastise-pauldron"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "swift",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "execute",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-08"
+    },
+    {
      "id": "836d142a-306b-4a74-91b0-7b3d3d9fab7b",
      "title": "EXP Execute Snowball",
      "lane": "EXP",
@@ -21756,6 +22161,33 @@
   },
   "mathilda": {
    "builds": [
+    {
+     "id": "cb314905-a764-4f4c-aa9e-52b1b32be7b0",
+     "title": "Lonely pilgrim",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11350,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "flask-of-the-oasis",
+      "holy-crystal",
+      "blood-wings",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "quantum-charge"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
+    },
     {
      "id": "26396618-d98a-4e8b-8b90-402ed5de1859",
      "title": "Burst with penetration damage",
@@ -24378,6 +24810,33 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "bc00895e-5c39-42e1-b91f-c30aefc0944e",
+     "title": "Sniper",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11540,
+     "items": [
+      "arcane-boots",
+      "sky-piercer",
+      "lightning-truncheon",
+      "holy-crystal",
+      "blood-wings",
+      "divine-glaive"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "impure-rage"
+     ],
+     "spell": "sprint",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "a3170274-e3f4-4bd1-afe7-868898f2a653",
@@ -28098,6 +28557,33 @@
      "published": "2026-06-22"
     },
     {
+     "id": "4b7e7aa0-3ca4-4f60-89df-bdf74e2c2bb2",
+     "title": "Roam SUN (Tank build)",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10390,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "dominance-ice",
+      "oracle",
+      "chastise-pauldron",
+      "radiant-armor"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "quantum-charge"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-08"
+    },
+    {
      "id": "9e6e5d1f-cd59-4b00-a3d2-5f8fb5f3f309",
      "title": "Push & killer tank squishy.",
      "lane": "EXP Lane",
@@ -29739,6 +30225,38 @@
      "patch": "2.2.23",
      "stale": false,
      "published": "2026-06-22"
+    },
+    {
+     "id": "21760beb-158d-4811-a1fc-36d79911bb3f",
+     "title": "counter exp",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10980,
+     "items": [
+      "antique-cuirass",
+      "tough-boots",
+      "oracle",
+      "queens-wings",
+      "brute-force-breastplate",
+      "winter-crown"
+     ],
+     "core": [
+      "oracle",
+      "brute-force-breastplate",
+      "queens-wings",
+      "winter-crown"
+     ],
+     "emblem": "common",
+     "talents": [
+      "inspire",
+      "wilderness-blessing",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.23",
+     "stale": false,
+     "published": "2026-12-06"
     },
     {
      "id": "0b2287ad-22fc-40bc-87ca-2925e96dd60f",

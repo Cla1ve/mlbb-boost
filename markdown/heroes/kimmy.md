@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,92% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,86% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -61,11 +61,11 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ A
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -375,7 +375,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Кого контрит Кимми
 
@@ -436,7 +436,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Уранус и Хильда.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Уранус и Ханзо.
 
 Как играть за Кимми?
 
@@ -444,7 +444,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-47,92% в Мифической славе за последние 7 дней и 48,20% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+47,86% в Мифической славе за последние 7 дней и 48,11% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -452,7 +452,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 0,5%) и выигрывает 47,9%.
+Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 0,5%) и выигрывает 47,9%.
 
 Какая сборка на Кимми лучшая?
 

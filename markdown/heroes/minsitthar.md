@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,18% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,20% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -60,17 +60,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -341,7 +341,7 @@ D
 
 ### Кто контрит Минситтара
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Минситтар
 
@@ -436,7 +436,7 @@ D
 
 Кто контрит Минситтара в MLBB?
 
-За последние 30 дней Минситтара чаще всего обыгрывают Фрейя, Фовиус, Харит, Мартис и Кэрри.
+За последние 30 дней Минситтара чаще всего обыгрывают Фрейя, Фовиус, Мартис, Харит и Кэрри.
 
 Как играть за Минситтара?
 
@@ -444,7 +444,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,18% в Мифической славе за последние 7 дней и 52,48% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+52,20% в Мифической славе за последние 7 дней и 52,53% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 

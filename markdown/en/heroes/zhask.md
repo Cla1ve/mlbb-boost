@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.62% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.69% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.6%
+51.7%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#122**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#123**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#29**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#27**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -62,14 +62,14 @@ Mythical Glory, 7 days
 
 1.  **53.1%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhask[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
@@ -319,7 +319,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Zhask
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Zhask counters
 
@@ -384,7 +384,7 @@ Zhask went to ground, waiting for the right opportunity. But the situation was a
 
 Who counters Zhask in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Diggie, Arlott, Kaja and Yin.
+Over the last 30 days the toughest opponents are Diggie, Lolita, Arlott, Kaja and Yin.
 
 How do you play Zhask?
 
@@ -392,7 +392,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.62% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 6 December 2026.
+51.69% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Zhask play?
 
@@ -400,7 +400,7 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #122 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 51.6%.
+Tier D, #123 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 51.7%.
 
 What is the best build for Zhask?
 

@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.44% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-34.8%
+35.2%
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#10**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#33**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#9**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -342,7 +342,7 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 ### Who Estes counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Best teammates for Estes
 
@@ -383,15 +383,15 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.44% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 6 December 2026.
+52.41% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Estes play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (40%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (47%) of the hero's picks over 60 days.
 
 Is Estes strong in the current meta?
 
-Tier B, #34 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.9% of matches (banned in 34.8%) and wins 52.4%.
+Tier B, #33 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 41.2% of matches (banned in 35.2%) and wins 52.4%.
 
 What is the best build for Estes?
 

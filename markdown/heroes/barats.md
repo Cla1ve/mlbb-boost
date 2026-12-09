@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,4%
+2,3%
 
 Мифическая слава, 7 дней
 
@@ -325,7 +325,7 @@ A
 
 ### Кого контрит Бартс
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бартс выигрывает чаще
 
@@ -396,7 +396,7 @@ A
 
 Какой процент побед у Бартса сейчас?
 
-51,96% в Мифической славе за последние 7 дней и 51,65% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,96% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -404,7 +404,7 @@ A
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 19-е место из 133 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 42,7% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 2,4%) и выигрывает 52,0%.
+Тир A, 19-е место из 133 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 42,7% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 2,3%) и выигрывает 52,0%.
 
 Какая сборка на Бартса лучшая?
 

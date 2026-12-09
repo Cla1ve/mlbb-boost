@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,72% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,67% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-1,4%
+1,5%
 
 Мифическая слава, 7 дней
 
@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **47,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эсмеральду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -367,7 +367,7 @@ S
 
 ### Кого контрит Эсмеральда
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### С кем Эсмеральда выигрывает чаще
 
@@ -408,7 +408,7 @@ S
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,72% в Мифической славе за последние 7 дней и 47,16% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+46,67% в Мифической славе за последние 7 дней и 47,19% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -416,7 +416,7 @@ S
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир S, 9-е место из 133 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 1,4%) и выигрывает 46,7%.
+Тир S, 9-е место из 133 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 1,5%) и выигрывает 46,7%.
 
 Какая сборка на Эсмеральду лучшая?
 

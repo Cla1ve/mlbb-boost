@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.32% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.34% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -30,7 +30,6 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#57**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -72,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -352,11 +351,11 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who counters Dyrroth
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Who Dyrroth counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Dyrroth
 
@@ -419,7 +418,7 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 Who counters Dyrroth in MLBB?
 
-Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Moskov and Valentina.
+Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Moskov and Bruno.
 
 How do you play Dyrroth?
 
@@ -427,7 +426,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.32% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 6 December 2026.
+51.34% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Dyrroth play?
 

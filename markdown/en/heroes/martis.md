@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.51% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.58% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.5%
+47.6%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#27**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Martis build
 
-Build 1standardBuild 2early gameBuild 3durability
+Build 1standardBuild 2early gameBuild 3durabilityBuild 4standard
 
 ### Jungle · standard
 
@@ -187,6 +187,36 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### EXP · standard
+
+11,630 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
 
 ## How to play Martis
 
@@ -334,7 +364,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.51% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 6 December 2026.
+47.58% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Martis play?
 
@@ -342,7 +372,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #111 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 47.5%.
+Tier D, #111 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.6%.
 
 What is the best build for Martis?
 

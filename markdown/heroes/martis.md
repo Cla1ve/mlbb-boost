@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,51% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,5%
+47,6%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№111**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№28**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№27**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -64,7 +64,7 @@ D
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Мартиса
 
-Сборка 1стандартСборка 2ранний темпСборка 3живучесть
+Сборка 1стандартСборка 2ранний темпСборка 3живучестьСборка 4стандарт
 
 ### Лес · стандарт
 
@@ -187,6 +187,36 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Опыт · стандарт
+
+11 630 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
 
 ## Как играть за Мартиса
 
@@ -334,7 +364,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-47,51% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+47,58% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -342,7 +372,7 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 111-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,2%) и выигрывает 47,5%.
+Тир D, 111-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 47,6%.
 
 Какая сборка на Мартиса лучшая?
 

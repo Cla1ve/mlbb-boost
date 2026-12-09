@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.4%
+2.3%
 
 Mythical Glory, 7 days
 
@@ -325,7 +325,7 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 ### Who Barats counters
 
-[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Barats
 
@@ -396,7 +396,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-51.96% at Mythical Glory over the last 7 days and 51.65% across all ranks over 30 days, as of 6 December 2026.
+51.96% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Barats play?
 
@@ -404,7 +404,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 2.4%) and wins 52.0%.
+Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 2.3%) and wins 52.0%.
 
 What is the best build for Barats?
 

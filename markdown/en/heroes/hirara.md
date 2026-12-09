@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.69% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.79% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.7%
+49.8%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-83.7%
+83.4%
 
 Mythical Glory, 7 days
 
 -   [**#3**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#1**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#1**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#1**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hirara[All counters](https://boostmlbb.ru/#draft)
 
@@ -451,7 +451,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.69% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 6 December 2026.
+49.79% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Hirara play?
 
@@ -459,7 +459,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.3% of matches (banned in 83.7%) and wins 49.7%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.0% of matches (banned in 83.4%) and wins 49.8%.
 
 What is the best build for Hirara?
 

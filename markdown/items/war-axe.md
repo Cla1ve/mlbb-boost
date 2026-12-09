@@ -69,13 +69,13 @@ War Axe
 -   [![](/images/heroes/thamuz.webp)Тамуз55,3%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/ruby.webp)Руби56,7%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,3%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/bane.webp)Бэйн51,2%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/terizla.webp)Тэризла57,4%](https://boostmlbb.ru/heroes/terizla.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн51,2%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/martis.webp)Мартис56,9%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/yin.webp)Инь53,2%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард59,8%](https://boostmlbb.ru/heroes/alucard.html#build)
--   [![](/images/heroes/lancelot.webp)Ланселот44,4%](https://boostmlbb.ru/heroes/lancelot.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд53,5%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/lancelot.webp)Ланселот44,4%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
 ## Изменения в патчах
 

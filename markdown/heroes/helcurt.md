@@ -1,6 +1,6 @@
 ---
 title: "Хелкарт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,79% побед, тир D."
+description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/helcurt.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,8%
+46,7%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-2,7%
+2,8%
 
 Мифическая слава, 7 дней
 
--   [**№95**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№22**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -64,7 +64,7 @@ D
 1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хелкарта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -385,7 +385,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-46,79% в Мифической славе за последние 7 дней и 47,86% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+46,74% в Мифической славе за последние 7 дней и 47,88% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -393,7 +393,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 95-е место из 133 героев и 21-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,4% матчей (бан 2,7%) и выигрывает 46,8%.
+Тир D, 93-е место из 133 героев и 19-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 2,8%) и выигрывает 46,7%.
 
 Какая сборка на Хелкарта лучшая?
 

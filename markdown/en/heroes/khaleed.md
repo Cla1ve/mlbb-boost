@@ -1,6 +1,6 @@
 ---
 title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.39% win rate, tier D."
+description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#104**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#25**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **52.9%**![](/images/ranks/Legend.webp)Legend
+2.  **52.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khaleed[All counters](https://boostmlbb.ru/#draft)
 
@@ -443,7 +443,7 @@ Level "Desert Tornado" first and take the ultimate whenever it is available. Eve
 
 What is Khaleed’s win rate right now?
 
-49.39% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 6 December 2026.
+49.43% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Khaleed play?
 
@@ -451,7 +451,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Khaleed strong in the current meta?
 
-Tier D, #102 of 133 heroes and #34 among fighters. In professional games over the last month Khaleed is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.1%) and wins 49.4%.
+Tier D, #104 of 133 heroes and #34 among fighters. In professional games over the last month Khaleed is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.1%) and wins 49.4%.
 
 What is the best build for Khaleed?
 

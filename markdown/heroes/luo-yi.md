@@ -1,6 +1,6 @@
 ---
 title: "Ло Йи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,07% побед, тир D."
+description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,00% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/luo-yi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,1%
+46,0%
 
 Выбор
 
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Ло Йи
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Ло Йи
 
@@ -376,7 +376,7 @@ D
 
 Кто контрит Ло Йи в MLBB?
 
-За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Чип, Фарамис, Уранус и Фредрин.
+За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Чип, Уранус, Фредрин и Баксий.
 
 Как играть за Ло Йи?
 
@@ -384,7 +384,7 @@ D
 
 Какой процент побед у Ло Йи сейчас?
 
-46,07% в Мифической славе за последние 7 дней и 46,94% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+46,00% в Мифической славе за последние 7 дней и 46,86% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Ло Йи?
 
@@ -392,7 +392,7 @@ D
 
 Стоит ли брать Ло Йи в текущей мете?
 
-Тир D, 127-е место из 133 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,0%) и выигрывает 46,1%.
+Тир D, 127-е место из 133 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 46,0%.
 
 Какая сборка на Ло Йи лучшая?
 

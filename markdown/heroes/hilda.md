@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 48,89% побед, тир C."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 49,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,9%
+49,0%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-5,2%
+5,4%
 
 Мифическая слава, 7 дней
 
@@ -63,9 +63,9 @@ C
 
 1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хильду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -359,7 +359,7 @@ C
 
 ### Кого контрит Хильда
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Хильда выигрывает чаще
 
@@ -426,7 +426,7 @@ C
 
 Какой процент побед у Хильды сейчас?
 
-48,89% в Мифической славе за последние 7 дней и 51,15% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,02% в Мифической славе за последние 7 дней и 51,18% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -434,7 +434,7 @@ C
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир C, 71-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 5,2%) и выигрывает 48,9%.
+Тир C, 71-е место из 133 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 5,4%) и выигрывает 49,0%.
 
 Какая сборка на Хильду лучшая?
 

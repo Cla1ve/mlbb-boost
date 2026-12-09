@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,26% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -63,8 +63,8 @@ C
 1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **54,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **55,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **55,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -379,7 +379,7 @@ C
 
 Какой процент побед у Хуфры сейчас?
 
-55,26% в Мифической славе за последние 7 дней и 54,94% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+55,31% в Мифической славе за последние 7 дней и 54,99% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 

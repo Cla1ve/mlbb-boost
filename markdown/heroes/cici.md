@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,17% побед, тир A."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,16% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -29,7 +29,7 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№27**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ A
 1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чичи[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -422,7 +422,7 @@ A
 
 ### Кого контрит Чичи
 
-[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### С кем Чичи выигрывает чаще
 
@@ -557,15 +557,15 @@ A
 
 Какой процент побед у Чичи сейчас?
 
-48,17% в Мифической славе за последние 7 дней и 49,07% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+48,16% в Мифической славе за последние 7 дней и 49,02% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
-Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (62%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (63%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир A, 28-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 0,7%) и выигрывает 48,2%.
+Тир A, 27-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,8% матчей (бан 0,7%) и выигрывает 48,2%.
 
 Какая сборка на Чичи лучшая?
 

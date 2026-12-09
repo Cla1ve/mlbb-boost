@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.45% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.40% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -17,15 +17,15 @@ B
 
 Win rate
 
-53.5%
+53.4%
 
 Pick rate
 
-0.8%
+0.7%
 
 Ban rate
 
-7.9%
+7.7%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.2%**![](/images/ranks/Legend.webp)Legend
 3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
@@ -445,15 +445,15 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.45% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 6 December 2026.
+53.40% at Mythical Glory over the last 7 days and 53.95% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (51%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (52%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #41 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 7.9%) and wins 53.5%.
+Tier B, #41 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 7.7%) and wins 53.4%.
 
 What is the best build for Rafaela?
 

@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 48,95% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,09% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,0%
+49,1%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№21**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Эймона
 
-Сборка 1взрывной уронСборка 2ранний темпСборка 3урон
+Сборка 1взрывной уронСборка 2ранний темпСборка 3уронСборка 4стандарт
 
 ### Лес · взрывной урон
 
@@ -182,6 +182,42 @@ D
 -   ![](/images/mlbb/talents/122.webp)
 
     Опытный охотник
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 970 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -359,7 +395,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-48,95% в Мифической славе за последние 7 дней и 49,65% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,09% в Мифической славе за последние 7 дней и 49,57% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -367,7 +403,7 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 87-е место из 133 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 1,4%) и выигрывает 49,0%.
+Тир D, 90-е место из 133 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 1,4%) и выигрывает 49,1%.
 
 Какая сборка на Эймона лучшая?
 

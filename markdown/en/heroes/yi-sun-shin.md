@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.48% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.43% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.5%
+48.4%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#13**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
 
@@ -450,7 +450,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.48% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 6 December 2026.
+48.43% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -458,7 +458,7 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #66 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 1.4%) and wins 48.5%.
+Tier C, #66 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 1.4%) and wins 48.4%.
 
 What is the best build for Yi Sun-shin?
 

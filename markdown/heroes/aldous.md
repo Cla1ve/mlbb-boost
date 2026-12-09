@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 53,13% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 53,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-53,1%
+53,0%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№107**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,17 +59,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
@@ -83,7 +83,7 @@ D
 
 ## Сборка на Алдоса
 
-Сборка 1стандартСборка 2взрывной урон, ловляСборка 3стандартСборка 4взрывной урон, урон
+Сборка 1стандартСборка 2взрывной урон, ловляСборка 3стандартСборка 4стандарт
 
 ### Опыт · стандарт
 
@@ -193,41 +193,41 @@ D
 
 Возмездие
 
-### Опыт · взрывной урон, урон
+### Роум · стандарт
 
-10 720 золота · патч 2.2.23
+9 990 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-5.  [_5_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Эмблема убийцы
+Эмблема поддержки
 
--   ![](/images/mlbb/talents/811.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Ловкость
+    Вдохновение
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Благословение природы
+    Мастер оружий
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/531.webp)
 
-    Квантовый заряд
+    Убийственный пир
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20040.webp)
 
-Вспышка
+Спринт
 
 ## Как играть за Алдоса
 
@@ -359,7 +359,7 @@ D
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Кого контрит Алдос
 
@@ -398,7 +398,7 @@ D
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Хелкарт, Ханзо, Ксавьер и Гатоткача.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Хелкарт, Ксавьер и Гатоткача.
 
 Как играть за Алдоса?
 
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-53,13% в Мифической славе за последние 7 дней и 53,15% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+53,02% в Мифической славе за последние 7 дней и 53,31% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -414,7 +414,7 @@ D
 
 Стоит ли брать Алдоса в текущей мете?
 
-Тир D, 107-е место из 133 героев и 36-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,0% матчей (бан 0,4%) и выигрывает 53,1%.
+Тир D, 107-е место из 133 героев и 35-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,0% матчей (бан 0,4%) и выигрывает 53,0%.
 
 Какая сборка на Алдоса лучшая?
 

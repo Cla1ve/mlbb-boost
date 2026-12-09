@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,77% побед, тир B."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,82% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -62,7 +62,7 @@ B
 1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **54,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
@@ -364,6 +364,10 @@ B
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
+### Кого контрит Минотавр
+
+[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+
 ### С кем Минотавр выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -435,7 +439,7 @@ B
 
 Какой процент побед у Минотавра сейчас?
 
-53,77% в Мифической славе за последние 7 дней и 53,92% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+53,82% в Мифической славе за последние 7 дней и 53,96% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -443,7 +447,7 @@ B
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир B, 25-е место из 133 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 26,7% игр; в Мифической славе за 7 дней герой попадает в драфт 23,6% матчей (бан 10,8%) и выигрывает 53,8%.
+Тир B, 25-е место из 133 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 26,7% игр; в Мифической славе за 7 дней герой попадает в драфт 23,4% матчей (бан 10,8%) и выигрывает 53,8%.
 
 Какая сборка на Минотавра лучшая?
 

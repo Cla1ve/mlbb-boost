@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,97% побед, тир B."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -25,12 +25,12 @@ B
 
 Баны
 
-20,0%
+18,6%
 
 Мифическая слава, 7 дней
 
 -   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№11**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лукаса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -526,7 +526,7 @@ B
 
 Какой процент побед у Лукаса сейчас?
 
-50,97% в Мифической славе за последние 7 дней и 51,13% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,02% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -534,7 +534,7 @@ B
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир B, 45-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 27,9% матчей (бан 20,0%) и выигрывает 51,0%.
+Тир B, 45-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 26,2% матчей (бан 18,6%) и выигрывает 51,0%.
 
 Какая сборка на Лукаса лучшая?
 

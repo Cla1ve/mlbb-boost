@@ -1,6 +1,6 @@
 ---
 title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,49% побед, тир D."
+description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,52% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№125**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№34**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№33**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№23**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№42**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -61,11 +61,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Роджера[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -349,7 +349,7 @@ D
 
 Какой процент побед у Роджера сейчас?
 
-46,49% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+46,52% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Роджера?
 

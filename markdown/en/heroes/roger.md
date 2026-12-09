@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.49% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#34**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#33**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **46.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Roger[All counters](https://boostmlbb.ru/#draft)
 
@@ -349,7 +349,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.49% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 6 December 2026.
+46.52% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Roger play?
 

@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№74**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№75**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№14**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Кэрри
 
@@ -452,7 +452,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,71% в Мифической славе за последние 7 дней и 49,18% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,71% в Мифической славе за последние 7 дней и 49,23% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -460,7 +460,7 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 74-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,7%) и выигрывает 49,7%.
+Тир D, 75-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Кэрри лучшая?
 

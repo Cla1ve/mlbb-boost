@@ -50,8 +50,8 @@ Parts cost 1,390, assembly adds 730 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
--   [![](/images/heroes/clint.webp)Clint51.9%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/brody.webp)Brody53.4%](https://boostmlbb.ru/en/heroes/brody.html#build)
+-   [![](/images/heroes/clint.webp)Clint51.9%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley56.9%](https://boostmlbb.ru/en/heroes/lesley.html#build)
 -   [![](/images/heroes/beatrix.webp)Beatrix55.5%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia55.9%](https://boostmlbb.ru/en/heroes/ixia.html#build)
@@ -80,4 +80,4 @@ What does Malefic Gun give?
 
 Which heroes build Malefic Gun?
 
-It is in the popular ranked builds of 6 heroes, among them Bruno, Clint, Brody, Lesley, Beatrix and Ixia.
+It is in the popular ranked builds of 6 heroes, among them Bruno, Brody, Clint, Lesley, Beatrix and Ixia.

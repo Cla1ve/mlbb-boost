@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 58,97% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,05% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-63,1%
+62,3%
 
 Мифическая слава, 7 дней
 
@@ -61,19 +61,19 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **58,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **59,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **59,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **53,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **59,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **59,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -420,7 +420,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 ### Кто контрит Машу
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Маша
 
@@ -459,7 +459,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Кто контрит Машу в MLBB?
 
-За последние 30 дней Машу чаще всего обыгрывают Лесли, Эйдора, Эймон, Глу и Чичи.
+За последние 30 дней Машу чаще всего обыгрывают Лесли, Эйдора, Эймон, Чичи и Глу.
 
 Как играть за Машу?
 
@@ -467,7 +467,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Какой процент побед у Маши сейчас?
 
-58,97% в Мифической славе за последние 7 дней и 59,14% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+59,05% в Мифической славе за последние 7 дней и 58,91% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
@@ -475,7 +475,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 69,3% матчей (бан 63,1%) и выигрывает 59,0%.
+Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 68,5% матчей (бан 62,3%) и выигрывает 59,0%.
 
 Какая сборка на Машу лучшая?
 

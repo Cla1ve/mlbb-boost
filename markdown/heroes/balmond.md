@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,26% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№130**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№36**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№34**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бальмонда[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Бальмонд
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Лукас, Бартс, Чип и Фовиус.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Лукас, Бартс, Чип и Фредрин.
 
 Как играть за Бальмонда?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,26% в Мифической славе за последние 7 дней и 46,45% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+45,27% в Мифической славе за последние 7 дней и 46,43% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 130-е место из 133 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 45,3%.
+Тир D, 129-е место из 133 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 45,3%.
 
 Какая сборка на Бальмонда лучшая?
 

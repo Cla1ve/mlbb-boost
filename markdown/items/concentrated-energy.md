@@ -56,8 +56,8 @@ Concentrated Energy
 -   [![](/images/heroes/cyclops.webp)Циклоп57,5%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана56,8%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан52,4%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Натан54,1%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/joy.webp)Джой55,5%](https://boostmlbb.ru/heroes/joy.html#build)
+-   [![](/images/heroes/natan.webp)Натан54,1%](https://boostmlbb.ru/heroes/natan.html#build)
 
 ## Изменения в патчах
 

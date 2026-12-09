@@ -1,6 +1,6 @@
 ---
 title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,62% побед, тир D."
+description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,69% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,6%
+51,7%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№123**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№29**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№27**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,14 +62,14 @@ D
 
 1.  **53,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Заска[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
@@ -319,7 +319,7 @@ D
 
 ### Кто контрит Заска
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Заск
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Заска в MLBB?
 
-За последние 30 дней Заска чаще всего обыгрывают Лолита, Дигги, Арлотт, Кайя и Инь.
+За последние 30 дней Заска чаще всего обыгрывают Дигги, Лолита, Арлотт, Кайя и Инь.
 
 Как играть за Заска?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Заска сейчас?
 
-51,62% в Мифической славе за последние 7 дней и 52,59% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,69% в Мифической славе за последние 7 дней и 52,60% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Заска?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Заска в текущей мете?
 
-Тир D, 122-е место из 133 героев и 29-е среди магов. В турнирах за последний месяц Заска берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,1%) и выигрывает 51,6%.
+Тир D, 123-е место из 133 героев и 29-е среди магов. В турнирах за последний месяц Заска берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,1%) и выигрывает 51,7%.
 
 Какая сборка на Заска лучшая?
 

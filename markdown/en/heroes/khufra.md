@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.26% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.31% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **55.0%**![](/images/ranks/Epic.webp)Epic
 2.  **54.7%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **55.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
@@ -379,7 +379,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.26% at Mythical Glory over the last 7 days and 54.94% across all ranks over 30 days, as of 6 December 2026.
+55.31% at Mythical Glory over the last 7 days and 54.99% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Khufra play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,75% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,72% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,8%
+49,7%
 
 Выбор
 
@@ -62,8 +62,8 @@ A
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -401,7 +401,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Кого контрит Чжусинь
 
@@ -488,7 +488,7 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Хилос и Леоморд.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Хилос и Обсидия.
 
 Как играть за Чжусинь?
 
@@ -496,7 +496,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,75% в Мифической славе за последние 7 дней и 49,15% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+49,72% в Мифической славе за последние 7 дней и 49,10% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -504,7 +504,7 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,4%) и выигрывает 49,8%.
+Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,4%) и выигрывает 49,7%.
 
 Какая сборка на Чжусинь лучшая?
 

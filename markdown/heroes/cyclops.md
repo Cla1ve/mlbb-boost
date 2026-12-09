@@ -1,6 +1,6 @@
 ---
 title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,03% побед, тир D."
+description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,0%
+51,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,6%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№89**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№21**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№20**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,7 +62,7 @@ D
 
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -300,7 +300,7 @@ D
 
 ### Кого контрит Циклоп
 
-[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Циклоп выигрывает чаще
 
@@ -339,7 +339,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-51,03% в Мифической славе за последние 7 дней и 51,76% на всех рангах за 30 дней, данные на 6 декабря 2026 года.
+51,06% в Мифической славе за последние 7 дней и 51,78% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 
@@ -347,7 +347,7 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 90-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 0,6%) и выигрывает 51,0%.
+Тир D, 89-е место из 133 героев и 21-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,5%) и выигрывает 51,1%.
 
 Какая сборка на Циклопа лучшая?
 

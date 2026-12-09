@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T11:44:29.249Z",
+  "checkedAt": "2026-12-09T15:02:16.692Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -283,11 +283,37 @@
     }
   ],
   "reviewStats": {
-    "count": 1359,
+    "count": 1361,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2420,
+      "rating": 5,
+      "text": "Все очень быстро, четко, с хорошим вр",
+      "messageLink": "https://t.me/Cla1ve_boost/2360",
+      "boostType": "standard",
+      "rankFrom": "Мифический бессмертный, 579⭐",
+      "rankTo": "Мифический бессмертный, 594⭐",
+      "hero": null,
+      "duration": "7ч 55м после оплаты",
+      "booster": "Seizure",
+      "published": "2026-12-08"
+    },
+    {
+      "id": 2419,
+      "rating": 5,
+      "text": "Выполнил быстро и качественно + вежливое и уважительное отношение к клиенту, рекомендую",
+      "messageLink": "https://t.me/Cla1ve_boost/2358",
+      "boostType": "standard",
+      "rankFrom": "Мифический бессмертный, 140⭐",
+      "rankTo": "Мифический бессмертный, 212⭐",
+      "hero": null,
+      "duration": "2д 6ч 43м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-07"
+    },
     {
       "id": 2416,
       "rating": 5,
@@ -1040,32 +1066,6 @@
       "hero": null,
       "duration": "19ч 58м после оплаты",
       "booster": "Amoral",
-      "published": "2026-11-12"
-    },
-    {
-      "id": 2307,
-      "rating": 5,
-      "text": "С удовольствием покатала в отличной команде 🔥",
-      "messageLink": "https://t.me/Cla1ve_boost/2219",
-      "boostType": "party",
-      "rankFrom": "Мифический бессмертный, 105⭐",
-      "rankTo": "Мифический бессмертный, 111⭐",
-      "hero": null,
-      "duration": "2ч 37м после оплаты",
-      "booster": "tomioka",
-      "published": "2026-11-12"
-    },
-    {
-      "id": 2302,
-      "rating": 5,
-      "text": "быстро чотенько",
-      "messageLink": "https://t.me/Cla1ve_boost/2214",
-      "boostType": "standard",
-      "rankFrom": "Мифическая честь, 40⭐",
-      "rankTo": "Мифическая слава, 50⭐",
-      "hero": null,
-      "duration": "3ч 18м после оплаты",
-      "booster": "Mitsu",
       "published": "2026-11-12"
     }
   ]

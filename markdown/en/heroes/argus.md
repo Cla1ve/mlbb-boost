@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.35% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.33% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-57.4%
+57.3%
 
 Pick rate
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.4%**![](/images/ranks/Epic.webp)Epic
+1.  **55.3%**![](/images/ranks/Epic.webp)Epic
 2.  **56.6%**![](/images/ranks/Legend.webp)Legend
 3.  **57.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **57.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Argus build
 
-Build 1crit, pushBuild 2critBuild 3burst, control
+Build 1crit, pushBuild 2critBuild 3burst, controlBuild 4standard
 
 ### EXP · crit, push
 
@@ -192,6 +192,42 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### EXP · standard
+
+12,750 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
 
 ## How to play Argus
 
@@ -474,7 +510,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.35% at Mythical Glory over the last 7 days and 57.07% across all ranks over 30 days, as of 6 December 2026.
+57.33% at Mythical Glory over the last 7 days and 57.12% across all ranks over 30 days, as of 8 December 2026.
 
 What role and lane does Argus play?
 
@@ -482,7 +518,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.3%.
 
 What is the best build for Argus?
 
