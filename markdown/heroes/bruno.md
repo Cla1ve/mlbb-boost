@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,11% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,13% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -71,7 +71,7 @@ A
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -395,20 +395,20 @@ A
 
 ### Кто контрит Бруно
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Кого контрит Бруно
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Бруно выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,3%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+3,0%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,5%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,3%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Харит+2,8%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,5%](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Скины Бруно
 
@@ -492,7 +492,7 @@ A
 
 Кто контрит Бруно в MLBB?
 
-За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Фанни, Джой и Бенедетта.
+За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Фанни, Джой и Обсидия.
 
 Как играть за Бруно?
 
@@ -500,7 +500,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,11% в Мифической славе за последние 7 дней и 54,16% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+55,13% в Мифической славе за последние 7 дней и 54,19% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -512,7 +512,7 @@ A
 
 Какая сборка на Бруно лучшая?
 
-Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 61,62% матчей.
+Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 61,69% матчей.
 
 Когда последний раз меняли Бруно?
 

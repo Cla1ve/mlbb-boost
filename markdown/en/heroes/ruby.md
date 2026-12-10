@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -369,10 +369,10 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/faramis.webp)Faramis+1.6%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.5%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/julian.webp)Julian+1.4%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Ruby skins
 
@@ -410,7 +410,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.09% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 8 December 2026.
+49.09% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Ruby play?
 

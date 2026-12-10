@@ -1,6 +1,6 @@
 ---
 title: "Защитный шлем в MLBB: цена 2500, сборка и эффект | MLBB Boost"
-description: "Защитный шлем (Guardian Helmet) в Mobile Legends: 2 500 золота, +1800 ОЗ, +20 регенерация ОЗ. Собирается из: Пояс Ареса ×2. Собирают Маша, Белерик и Дигги."
+description: "Защитный шлем (Guardian Helmet) в Mobile Legends: 2 500 золота, +1800 ОЗ, +20 регенерация ОЗ. Собирается из: Пояс Ареса ×2. Собирают Маша, Калеа и Белерик."
 canonical: https://boostmlbb.ru/items/guardian-helmet.html
 language: ru
 ---
@@ -51,11 +51,12 @@ Guardian Helmet
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша63,6%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/belerick.webp)Белерик60,7%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,6%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/masha.webp)Маша63,9%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа55,4%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик60,5%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/akai.webp)Акай55,5%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Лолита58,4%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## Изменения в патчах
 
@@ -99,4 +100,4 @@ Guardian Helmet
 
 Каким героям собирать предмет «Защитный шлем»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Маша, Белерик, Дигги, Акай и Лолита.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Маша, Калеа, Белерик, Дигги, Акай и Лолита.

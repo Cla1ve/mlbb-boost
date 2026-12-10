@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,56% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,58% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -25,11 +25,11 @@ C
 
 Баны
 
-1,8%
+1,9%
 
 Мифическая слава, 7 дней
 
--   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№50**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -398,18 +398,18 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Кого контрит Ханаби
 
-[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Ханаби выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/franco.webp)Франко+2,1%](https://boostmlbb.ru/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд+1,7%](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
 
@@ -483,7 +483,7 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Акай и Чип.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Чип и Акай.
 
 Как играть за Ханаби?
 
@@ -491,7 +491,7 @@ C
 
 Какой процент побед у Ханаби сейчас?
 
-51,56% в Мифической славе за последние 7 дней и 52,91% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,58% в Мифической славе за последние 7 дней и 52,93% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -499,11 +499,11 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,8% матчей (бан 1,8%) и выигрывает 51,6%.
+Тир C, 50-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,0% матчей (бан 1,9%) и выигрывает 51,6%.
 
 Какая сборка на Ханаби лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,45% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,49% матчей.
 
 Когда последний раз меняли Ханаби?
 

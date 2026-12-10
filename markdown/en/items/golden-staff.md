@@ -50,17 +50,16 @@ Parts cost 1,100, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/freya.webp)Freya60.1%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/claude.webp)Claude53.3%](https://boostmlbb.ru/en/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Sun58.2%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Melissa54.1%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/freya.webp)Freya60.2%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/claude.webp)Claude53.1%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/sun.webp)Sun58.0%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa54.2%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi59.5%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/badang.webp)Badang58.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/moskov.webp)Moskov56.1%](https://boostmlbb.ru/en/heroes/moskov.html#build)
--   [![](/images/heroes/karrie.webp)Karrie56.4%](https://boostmlbb.ru/en/heroes/karrie.html#build)
--   [![](/images/heroes/minsitthar.webp)Minsitthar59.8%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov56.2%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie56.5%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar59.7%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo54.4%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa53.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa53.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 
 ## Story
 
@@ -86,4 +85,4 @@ What does Golden Staff give?
 
 Which heroes build Golden Staff?
 
-It is in the popular ranked builds of 11 heroes, among them Freya, Claude, Sun, Melissa, Hanabi and Badang.
+It is in the popular ranked builds of 10 heroes, among them Freya, Claude, Sun, Melissa, Hanabi and Moskov.

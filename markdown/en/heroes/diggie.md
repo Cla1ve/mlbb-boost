@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.96% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.97% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-6.1%
+6.2%
 
 Mythical Glory, 7 days
 
--   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#71**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -306,10 +306,10 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+10.9%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+8.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+7.9%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Ixia+7.4%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+11.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+9.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+8.3%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.5%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Diggie skins
 
@@ -339,7 +339,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-55.96% at Mythical Glory over the last 7 days and 54.80% across all ranks over 30 days, as of 8 December 2026.
+55.97% at Mythical Glory over the last 7 days and 54.84% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Diggie play?
 
@@ -347,11 +347,11 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #70 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 6.1%) and wins 56.0%.
+Tier D, #71 of 133 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 6.2%) and wins 56.0%.
 
 What is the best build for Diggie?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.59% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Enchanted Talisman, Lightning Truncheon and Blood Wings, the Support emblem with Inspire, Pull Yourself Together and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.55% of matches.
 
 When was Diggie last changed?
 

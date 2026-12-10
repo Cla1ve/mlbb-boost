@@ -1,6 +1,6 @@
 ---
 title: "Эйдора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 50,52% побед, тир A."
+description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 50,53% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/eudora.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-31,6%
+31,5%
 
 Мифическая слава, 7 дней
 
@@ -451,14 +451,14 @@ A
 
 ### Кого контрит Эйдора
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Эйдора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+2,4%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,9%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Флорин+1,7%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/harley.webp)Харли+1,6%](https://boostmlbb.ru/heroes/harley.html)
 
@@ -518,7 +518,7 @@ A
 
 Какой процент побед у Эйдоры сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 50,23% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+50,53% в Мифической славе за последние 7 дней и 50,23% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Эйдоры?
 
@@ -526,11 +526,11 @@ A
 
 Стоит ли брать Эйдору в текущей мете?
 
-Тир A, 18-е место из 133 героев и 5-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 35,6% игр; в Мифической славе за 7 дней герой попадает в драфт 47,8% матчей (бан 31,6%) и выигрывает 50,5%.
+Тир A, 18-е место из 133 героев и 5-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 35,6% игр; в Мифической славе за 7 дней герой попадает в драфт 47,6% матчей (бан 31,5%) и выигрывает 50,5%.
 
 Какая сборка на Эйдору лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Кровавые крылья» и «Пылающий жезл»; эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Кровавые крылья» выигрывают 54,41% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Кровавые крылья» и «Пылающий жезл»; эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Пылающий жезл» выигрывают 56,16% матчей.
 
 Когда последний раз меняли Эйдору?
 

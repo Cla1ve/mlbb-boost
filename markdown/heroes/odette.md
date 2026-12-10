@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,01% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 51,00% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -313,20 +313,20 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Одетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+9,1%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Чип+5,2%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Матильда+3,3%](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,6%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+8,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Чип+5,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+3,4%](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Скины Одетты
 
@@ -380,7 +380,7 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Рафаэль и Чип.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Чип и Рафаэль.
 
 Как играть за Одетту?
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-51,01% в Мифической славе за последние 7 дней и 49,93% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,00% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -400,7 +400,7 @@ D
 
 Какая сборка на Одетту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,31% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,22% матчей.
 
 Когда последний раз меняли Одетту?
 

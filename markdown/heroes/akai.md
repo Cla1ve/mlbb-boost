@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -317,7 +317,7 @@ D
 
 ### Кто контрит Акая
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Кого контрит Акай
 
@@ -328,9 +328,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,5%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,2%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+3,0%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,9%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,3%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,5%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Скины Акая
 
@@ -436,7 +436,7 @@ D
 
 Кто контрит Акая в MLBB?
 
-За последние 30 дней Акая чаще всего обыгрывают Алукард, Грейнджер, Харит, Сильвана и Нана.
+За последние 30 дней Акая чаще всего обыгрывают Алукард, Грейнджер, Сильвана, Харит и Нана.
 
 Как играть за Акая?
 
@@ -444,7 +444,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,78% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,78% в Мифической славе за последние 7 дней и 50,29% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -456,7 +456,7 @@ D
 
 Какая сборка на Акая лучшая?
 
-Полная сборка: «Прочные сапоги», «Проклятый шлем», «Защитный шлем», «Господство льда», «Древняя кираса» и «Бессмертие»; эмблема танка с талантами «Прочность», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,46% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Защитный шлем», «Господство льда», «Древняя кираса» и «Бессмертие»; эмблема танка с талантами «Прочность», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,48% матчей.
 
 Когда последний раз меняли Акая?
 

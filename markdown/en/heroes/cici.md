@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -422,15 +422,15 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 ### Who Cici counters
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Best teammates for Cici
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Cici skins
@@ -557,19 +557,19 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even t
 
 What is Cici’s win rate right now?
 
-48.16% at Mythical Glory over the last 7 days and 49.02% across all ranks over 30 days, as of 8 December 2026.
+48.16% at Mythical Glory over the last 7 days and 49.00% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (63%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (62%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier A, #27 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #27 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.7%) and wins 48.2%.
 
 What is the best build for Cici?
 
-A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.89% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.80% of matches.
 
 When was Cici last changed?
 

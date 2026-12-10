@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.97% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.2%**![](/images/ranks/Legend.webp)Legend
+3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -435,16 +435,16 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 ### Who Alpha counters
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Alpha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/khaleed.webp)Khaleed+1.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.7%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.7%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alpha skins
 
@@ -522,7 +522,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-47.97% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 8 December 2026.
+47.95% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Alpha play?
 
@@ -534,7 +534,7 @@ Tier D, #78 of 133 heroes and #23 among fighters. In professional games over the
 
 What is the best build for Alpha?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 55.10% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 54.98% of matches.
 
 When was Alpha last changed?
 

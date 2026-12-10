@@ -1,6 +1,6 @@
 ---
 title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.43% win rate, tier D."
+description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.42% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#104**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#25**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#26**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **52.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -374,16 +374,16 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 ### Who counters Khaleed
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Best teammates for Khaleed
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+2.3%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.9%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.8%](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.8%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/saber.webp)Saber+2.2%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.0%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.9%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.7%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Khaleed skins
 
@@ -435,7 +435,7 @@ His old friend, Moskov, had returned.
 
 Who counters Khaleed in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Helcurt, Vale, Hanabi and Johnson.
+Over the last 30 days the toughest opponents are Yin, Helcurt, Hanabi, Vale and Johnson.
 
 How do you play Khaleed?
 
@@ -443,7 +443,7 @@ Level "Desert Tornado" first and take the ultimate whenever it is available. Eve
 
 What is Khaleed’s win rate right now?
 
-49.43% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 8 December 2026.
+49.42% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Khaleed play?
 
@@ -455,7 +455,7 @@ Tier D, #104 of 133 heroes and #34 among fighters. In professional games over th
 
 What is the best build for Khaleed?
 
-A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 56.10% of matches.
+A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 56.55% of matches.
 
 When was Khaleed last changed?
 

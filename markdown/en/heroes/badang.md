@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.84% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.83% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -292,10 +292,10 @@ Badang is immune to control effects for the duration.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+1.5%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.3%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/saber.webp)Saber+1.6%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.4%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/argus.webp)Argus+1.3%](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Badang skins
 
@@ -357,7 +357,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.84% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 8 December 2026.
+49.83% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Badang play?
 
@@ -365,11 +365,11 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #53 of 133 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 20.6% of matches (banned in 5.8%) and wins 49.8%.
+Tier C, #53 of 133 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 20.5% of matches (banned in 5.8%) and wins 49.8%.
 
 What is the best build for Badang?
 
-A full build: Warrior Boots, Sea Halberd, Demon Hunter Sword, Corrosion Scythe, Malefic Roar and Immortality, the Fighter emblem with Firmness, Weapons Master and War Cry and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 57.16% of matches.
+A full build: Warrior Boots, Sea Halberd, Demon Hunter Sword, Corrosion Scythe, Malefic Roar and Immortality, the Fighter emblem with Firmness, Weapons Master and War Cry and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 57.14% of matches.
 
 When was Badang last changed?
 

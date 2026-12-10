@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.20% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.9%**![](/images/ranks/Epic.webp)Epic
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
 
@@ -353,8 +353,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Minsitthar skins
 
@@ -444,7 +444,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.20% at Mythical Glory over the last 7 days and 52.53% across all ranks over 30 days, as of 8 December 2026.
+52.22% at Mythical Glory over the last 7 days and 52.58% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -456,7 +456,7 @@ Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the
 
 What is the best build for Minsitthar?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.78% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.73% of matches.
 
 When was Minsitthar last changed?
 

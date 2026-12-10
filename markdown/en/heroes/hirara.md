@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-83.4%
+83.3%
 
 Mythical Glory, 7 days
 
@@ -386,8 +386,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/granger.webp)Granger+1.0%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.1%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/joy.webp)Joy+1.0%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Hirara skins
 
@@ -451,7 +451,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.79% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 8 December 2026.
+49.79% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Hirara play?
 
@@ -459,11 +459,11 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 91.0% of matches (banned in 83.4%) and wins 49.8%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 90.9% of matches (banned in 83.3%) and wins 49.8%.
 
 What is the best build for Hirara?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.02% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.00% of matches.
 
 When was Hirara last changed?
 

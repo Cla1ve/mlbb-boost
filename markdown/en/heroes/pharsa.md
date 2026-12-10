@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.92% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -353,8 +353,8 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+4.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/harley.webp)Harley+1.1%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Pharsa skins
@@ -387,7 +387,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.92% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 8 December 2026.
+46.93% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -399,7 +399,7 @@ Tier D, #97 of 133 heroes and #22 among mages. In professional games over the la
 
 What is the best build for Pharsa?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.70% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.69% of matches.
 
 When was Pharsa last changed?
 

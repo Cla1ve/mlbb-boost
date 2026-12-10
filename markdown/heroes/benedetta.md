@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,43% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -60,16 +60,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бенедетту[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
@@ -328,20 +328,20 @@ D
 
 ### Кто контрит Бенедетту
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Кого контрит Бенедетта
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Бенедетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,4%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,6%](https://boostmlbb.ru/heroes/julian.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+1,6%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,7%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,6%](https://boostmlbb.ru/heroes/thamuz.html)
 
 ## Скины Бенедетты
 
@@ -393,7 +393,7 @@ D
 
 Кто контрит Бенедетту в MLBB?
 
-За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Иксия и Атлас.
+За последние 30 дней Бенедетту чаще всего обыгрывают Икс.Борг, Альфа, Сильвана, Иксия и Атлас.
 
 Как играть за Бенедетту?
 
@@ -401,7 +401,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-51,43% в Мифической славе за последние 7 дней и 52,00% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,39% в Мифической славе за последние 7 дней и 51,98% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -413,7 +413,7 @@ D
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 53,91% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,15% матчей.
 
 Когда последний раз меняли Бенедетту?
 

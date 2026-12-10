@@ -43,8 +43,9 @@ Parts cost 1,250, assembly adds 660 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/odette.webp)Odette52.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/franco.webp)Franco44.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere52.8%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/odette.webp)Odette52.2%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/franco.webp)Franco45.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 
@@ -70,4 +71,4 @@ What does Winter Crown give?
 
 Which heroes build Winter Crown?
 
-It is in the popular ranked builds of 2 heroes, among them Odette and Franco.
+It is in the popular ranked builds of 3 heroes, among them Guinevere, Odette and Franco.

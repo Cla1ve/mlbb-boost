@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mid laners
 
-30 heroes · Updated 8 December
+30 heroes · Updated 9 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -143,17 +143,9 @@ Pick rate
 
 Ban rate
 
-31.6%
+31.5%
 
 [
-
-![](/images/mlbb/items/2014.webp)
-
-Sky Piercer
-
-
-
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
 
 ![](/images/mlbb/items/3111.webp)
 
@@ -163,13 +155,21 @@ Genius Wand
 
 ](https://boostmlbb.ru/en/items/genius-wand.html)[
 
-![](/images/mlbb/items/3108.webp)
+![](/images/mlbb/items/3110.webp)
 
-Blood Wings
+Lightning Truncheon
 
 
 
-](https://boostmlbb.ru/en/items/blood-wings.html)
+](https://boostmlbb.ru/en/items/lightning-truncheon.html)[
+
+![](/images/mlbb/items/3105.webp)
+
+Glowing Wand
+
+
+
+](https://boostmlbb.ru/en/items/glowing-wand.html)
 
 ![](/images/mlbb/emblems/20005.webp)
 
@@ -235,7 +235,7 @@ A
 
 1.6%
 
-31.6%
+31.5%
 
 35.6%
 
@@ -291,7 +291,7 @@ B
 
 1.4%
 
-5.6%
+5.7%
 
 27.6%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-44.5%
+44.4%
 
 0.2%
 
@@ -319,7 +319,7 @@ B
 
 0.6%
 
-35.2%
+35.4%
 
 9.3%
 
@@ -375,7 +375,7 @@ C
 
 2.1%
 
-2.2%
+2.3%
 
 4.8%
 
@@ -441,7 +441,7 @@ D
 
 D
 
-50.5%
+50.6%
 
 1.0%
 
@@ -513,7 +513,7 @@ D
 
 48.5%
 
-0.5%
+0.6%
 
 0.1%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50.8%
+50.7%
 
 0.1%
 
@@ -619,12 +619,12 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand21 of 30](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand22 of 30](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon13 of 30](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 -   [![](/images/mlbb/items/3101.webp)Divine Glaive12 of 30](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon12 of 30](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman8 of 30](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/3111.webp)Genius Wand8 of 30](https://boostmlbb.ru/en/items/genius-wand.html)
--   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 30](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 30](https://boostmlbb.ru/en/items/wishing-lantern.html)
+-   [![](/images/mlbb/items/2112.webp)Wishing Lantern6 of 30](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 3. Mage on 19, Assassin on 6.
 
@@ -647,14 +647,14 @@ How many heroes of this list it beats, by official counters.
 2.  [![](/images/heroes/alice.webp)Alice5 of 30](https://boostmlbb.ru/en/heroes/alice.html)
 3.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
 4.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
-5.  [![](/images/heroes/x-borg.webp)X.Borg5 of 30](https://boostmlbb.ru/en/heroes/x-borg.html)
-6.  [![](/images/heroes/atlas.webp)Atlas4 of 30](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/odette.webp)Odette5 of 30](https://boostmlbb.ru/en/heroes/odette.html)
+6.  [![](/images/heroes/x-borg.webp)X.Borg5 of 30](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Frequently asked questions
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.7% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 8 December 2026.
+Zhuxin: tier A, 49.7% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 9 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -662,12 +662,12 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (35.2%), Eudora (31.6%) and Rafaela (7.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (35.4%), Eudora (31.5%) and Rafaela (7.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-30 of 133 heroes as of 8 December 2026. The list has every hero that plays the mid lane, according to the game.
+30 of 133 heroes as of 9 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 
-The most common builds most often include Glowing Wand (21 of 30), Divine Glaive (12 of 30) and Lightning Truncheon (12 of 30). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (22 of 30), Lightning Truncheon (13 of 30) and Divine Glaive (12 of 30). Every hero’s full build is on its page, in the Build tab.

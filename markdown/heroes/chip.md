@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,38% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,37% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -349,20 +349,20 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Чип выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+8,9%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+5,4%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/odette.webp)Одетта+5,2%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/kalea.webp)Калеа+4,5%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Флорин+9,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/odette.webp)Одетта+5,3%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+5,1%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Скины Чипа
 
@@ -422,7 +422,7 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Зилонг, Селена, Матильда и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Зилонг, Матильда и Лолита.
 
 Как играть за Чипа?
 
@@ -430,7 +430,7 @@ D
 
 Какой процент побед у Чипа сейчас?
 
-48,38% в Мифической славе за последние 7 дней и 47,82% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,37% в Мифической славе за последние 7 дней и 47,82% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -442,7 +442,7 @@ D
 
 Какая сборка на Чипа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,72% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,92% матчей.
 
 Когда последний раз меняли Чипа?
 

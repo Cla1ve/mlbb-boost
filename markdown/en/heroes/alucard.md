@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.49% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -308,9 +308,9 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.8%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/joy.webp)Joy+1.6%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.4%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.2%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Alucard skins
 
@@ -358,7 +358,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.49% at Mythical Glory over the last 7 days and 49.25% across all ranks over 30 days, as of 8 December 2026.
+49.51% at Mythical Glory over the last 7 days and 49.27% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Alucard play?
 
@@ -370,7 +370,7 @@ Tier D, #119 of 133 heroes and #40 among fighters. In professional games over th
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.78% of matches.
+A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 59.93% of matches.
 
 When was Alucard last changed?
 

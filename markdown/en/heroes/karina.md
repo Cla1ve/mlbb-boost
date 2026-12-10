@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.37% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.5%
+7.8%
 
 Mythical Glory, 7 days
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
 
@@ -301,16 +301,16 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 ### Who Karina counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Best teammates for Karina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Chip+1.7%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar+1.0%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/joy.webp)Joy+2.4%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.3%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.1%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## Karina skins
 
@@ -376,7 +376,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-49.37% at Mythical Glory over the last 7 days and 49.26% across all ranks over 30 days, as of 8 December 2026.
+49.40% at Mythical Glory over the last 7 days and 49.31% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Karina play?
 
@@ -384,11 +384,11 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.6% of matches (banned in 7.5%) and wins 49.4%.
+Tier D, #68 of 133 heroes and #14 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 7.8%) and wins 49.4%.
 
 What is the best build for Karina?
 
-A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.11% of matches.
+A full build: Tough Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Queen's Wings and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.15% of matches.
 
 When was Karina last changed?
 

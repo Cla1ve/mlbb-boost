@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ The experimental changes to Ixia were reverted.
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Кого контрит Иксия
 
@@ -351,9 +351,9 @@ The experimental changes to Ixia were reverted.
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,4%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Харит+5,0%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Баксий+4,1%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Баксий+3,8%](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/estes.webp)Эстес+2,8%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Иксии
@@ -426,7 +426,7 @@ The experimental changes to Ixia were reverted.
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Циклоп и Флорин.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Флорин и Циклоп.
 
 Как играть за Иксию?
 
@@ -434,7 +434,7 @@ The experimental changes to Ixia were reverted.
 
 Какой процент побед у Иксии сейчас?
 
-50,38% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+50,38% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -446,7 +446,7 @@ The experimental changes to Ixia were reverted.
 
 Какая сборка на Иксию лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Коса коррозии», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,86% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Коса коррозии», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,87% матчей.
 
 Когда последний раз меняли Иксию?
 

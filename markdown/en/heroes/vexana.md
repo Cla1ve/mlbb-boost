@@ -345,10 +345,10 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.3%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Vexana skins
 
@@ -456,7 +456,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.60% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 8 December 2026.
+48.60% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Vexana play?
 
@@ -464,11 +464,11 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.4%) and wins 48.6%.
+Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 0.4%) and wins 48.6%.
 
 What is the best build for Vexana?
 
-A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.87% of matches.
+A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.89% of matches.
 
 When was Vexana last changed?
 

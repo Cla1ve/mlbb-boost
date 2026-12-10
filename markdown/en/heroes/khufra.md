@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **55.0%**![](/images/ranks/Epic.webp)Epic
 2.  **54.7%**![](/images/ranks/Legend.webp)Legend
-3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -338,10 +338,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/saber.webp)Saber+2.5%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Saber+2.6%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Khufra skins
 
@@ -379,7 +379,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.31% at Mythical Glory over the last 7 days and 54.99% across all ranks over 30 days, as of 8 December 2026.
+55.31% at Mythical Glory over the last 7 days and 55.01% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Khufra play?
 
@@ -387,11 +387,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #65 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 4.8%) and wins 55.3%.
+Tier C, #65 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.8%) and wins 55.3%.
 
 What is the best build for Khufra?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.80% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.84% of matches.
 
 When was Khufra last changed?
 

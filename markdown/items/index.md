@@ -59,12 +59,12 @@ language: ru
 
 ## Чаще всего в сборках
 
--   [![](/images/mlbb/items/2014.webp)Пронзающий небесав сборках 36 героев](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/3206.webp)Господство льдав сборках 31 героя](https://boostmlbb.ru/items/dominance-ice.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесав сборках 34 героев](https://boostmlbb.ru/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3206.webp)Господство льдав сборках 32 героев](https://boostmlbb.ru/items/dominance-ice.html)
 -   [![](/images/mlbb/items/3105.webp)Пылающий жезлв сборках 29 героев](https://boostmlbb.ru/items/glowing-wand.html)
 -   [![](/images/mlbb/items/2013.webp)Топор войныв сборках 28 героев](https://boostmlbb.ru/items/war-axe.html)
 -   [![](/images/mlbb/items/3009.webp)Удар охотникав сборках 22 героев](https://boostmlbb.ru/items/hunter-strike.html)
--   [![](/images/mlbb/items/3204.webp)Оракулв сборках 21 героя](https://boostmlbb.ru/items/oracle.html)
--   [![](/images/mlbb/items/2208.webp)Крылья королевыв сборках 20 героев](https://boostmlbb.ru/items/queens-wings.html)
+-   [![](/images/mlbb/items/3204.webp)Оракулв сборках 22 героев](https://boostmlbb.ru/items/oracle.html)
+-   [![](/images/mlbb/items/2208.webp)Крылья королевыв сборках 19 героев](https://boostmlbb.ru/items/queens-wings.html)
 -   [![](/images/mlbb/items/2008.webp)Коса коррозиив сборках 18 героев](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [![](/images/mlbb/items/3111.webp)Палочка генияв сборках 17 героев](https://boostmlbb.ru/items/genius-wand.html)
+-   [![](/images/mlbb/items/3111.webp)Палочка генияв сборках 18 героев](https://boostmlbb.ru/items/genius-wand.html)

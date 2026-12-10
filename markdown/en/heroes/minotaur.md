@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.82% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.85% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -13,11 +13,11 @@ language: en
 
 B
 
-![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
+![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/exp.webp)EXP Lanepro
 
 Win rate
 
-53.8%
+53.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-10.8%
+10.7%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **53.7%**![](/images/ranks/Epic.webp)Epic
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **55.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minotaur[All counters](https://boostmlbb.ru/#draft)
 
@@ -373,7 +373,7 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/kalea.webp)Kalea+3.6%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+3.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/saber.webp)Saber+3.2%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/arlott.webp)Arlott+1.8%](https://boostmlbb.ru/en/heroes/arlott.html)
 
@@ -439,19 +439,19 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.82% at Mythical Glory over the last 7 days and 53.96% across all ranks over 30 days, as of 8 December 2026.
+53.85% at Mythical Glory over the last 7 days and 53.98% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Minotaur play?
 
-Tank and support, played on roam.
+Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (27%) of the hero's picks over 60 days.
 
 Is Minotaur strong in the current meta?
 
-Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.4% of matches (banned in 10.8%) and wins 53.8%.
+Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.2% of matches (banned in 10.7%) and wins 53.9%.
 
 What is the best build for Minotaur?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.55% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.53% of matches.
 
 When was Minotaur last changed?
 

@@ -55,17 +55,17 @@ Sea Halberd
 
 -   [![](/images/heroes/paquito.webp)Пакито53,2%](https://boostmlbb.ru/heroes/paquito.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,9%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/lesley.webp)Лесли52,5%](https://boostmlbb.ru/heroes/lesley.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли52,4%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,2%](https://boostmlbb.ru/heroes/arlott.html#build)
--   [![](/images/heroes/granger.webp)Грейнджер39,9%](https://boostmlbb.ru/heroes/granger.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис55,5%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/granger.webp)Грейнджер40,0%](https://boostmlbb.ru/heroes/granger.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис55,4%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия55,9%](https://boostmlbb.ru/heroes/ixia.html#build)
--   [![](/images/heroes/bane.webp)Бэйн51,2%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/martis.webp)Мартис49,3%](https://boostmlbb.ru/heroes/martis.html#build)
--   [![](/images/heroes/natalia.webp)Наталья56,3%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн53,7%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/martis.webp)Мартис49,4%](https://boostmlbb.ru/heroes/martis.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,2%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/jawhead.webp)Кусака50,9%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/jawhead.webp)Кусака51,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История
 

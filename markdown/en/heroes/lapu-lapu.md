@@ -379,16 +379,16 @@ New: Damage Dealt -6%
 
 ### Who Lapu-Lapu counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Lapu-Lapu
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+2.2%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/masha.webp)Masha+1.6%](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/bane.webp)Bane+1.5%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Lapu-Lapu skins
 
@@ -448,7 +448,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.12% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 8 December 2026.
+47.12% at Mythical Glory over the last 7 days and 47.80% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -460,7 +460,7 @@ Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.32% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.24% of matches.
 
 When was Lapu-Lapu last changed?
 

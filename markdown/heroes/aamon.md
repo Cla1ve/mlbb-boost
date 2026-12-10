@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№20**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№91**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№21**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ D
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
@@ -342,10 +342,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/lolita.webp)Лолита+1,3%](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,2%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/akai.webp)Акай+1,1%](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/marcel.webp)Марсель+1,1%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/belerick.webp)Белерик+1,0%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/grock.webp)Грок+1,1%](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/akai.webp)Акай+1,0%](https://boostmlbb.ru/heroes/akai.html)
 
 ## Скины Эймона
 
@@ -395,7 +395,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-49,09% в Мифической славе за последние 7 дней и 49,57% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,09% в Мифической славе за последние 7 дней и 49,53% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -403,7 +403,7 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 90-е место из 133 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 1,4%) и выигрывает 49,1%.
+Тир D, 91-е место из 133 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 1,4%) и выигрывает 49,1%.
 
 Какая сборка на Эймона лучшая?
 

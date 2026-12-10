@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.19% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.18% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.4%**![](/images/ranks/Epic.webp)Epic
+1.  **47.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -442,10 +442,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+5.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+5.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.4%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Clint skins
 
@@ -503,7 +503,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.19% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 8 December 2026.
+50.18% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Clint play?
 
@@ -515,7 +515,7 @@ Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the 
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.88% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Endless Battle, Sky Piercer and Malefic Gun first win 54.84% of matches.
 
 When was Clint last changed?
 

@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -313,10 +313,10 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/khufra.webp)Хуфра+3,8%](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/floryn.webp)Флорин+3,8%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/khufra.webp)Хуфра+3,5%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/hylos.webp)Хилос+3,3%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Акай+2,9%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Хилос+3,4%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Акай+3,2%](https://boostmlbb.ru/heroes/akai.html)
 
 ## Скины Натальи
 
@@ -344,7 +344,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Какой процент побед у Натальи сейчас?
 
-50,23% в Мифической славе за последние 7 дней и 51,25% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+50,23% в Мифической славе за последние 7 дней и 51,26% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -356,7 +356,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Какая сборка на Наталью лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,83% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 61,09% матчей.
 
 Когда последний раз меняли Наталью?
 

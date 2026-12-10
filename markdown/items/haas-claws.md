@@ -48,18 +48,18 @@ Haas's Claws
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша58,8%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/obsidia.webp)Обсидия55,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
--   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/masha.webp)Маша59,0%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия57,7%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/bruno.webp)Бруно61,7%](https://boostmlbb.ru/heroes/bruno.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Аргус62,4%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/ling.webp)Линг57,6%](https://boostmlbb.ru/heroes/ling.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,6%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/argus.webp)Аргус68,9%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/ling.webp)Линг57,5%](https://boostmlbb.ru/heroes/ling.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,5%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван58,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван61,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,9%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,3%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 

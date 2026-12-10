@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.27% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -322,7 +322,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+1.7%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar+1.6%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.5%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## Balmond skins
 
@@ -392,7 +392,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.27% at Mythical Glory over the last 7 days and 46.43% across all ranks over 30 days, as of 8 December 2026.
+45.32% at Mythical Glory over the last 7 days and 46.42% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Balmond play?
 
@@ -404,7 +404,7 @@ Tier D, #129 of 133 heroes and #43 among fighters. In professional games over th
 
 What is the best build for Balmond?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 52.30% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 52.44% of matches.
 
 When was Balmond last changed?
 

@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -369,10 +369,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/faramis.webp)Фарамис+1,6%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,5%](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,4%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Руби
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Руби сейчас?
 
-49,09% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,09% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Руби?
 

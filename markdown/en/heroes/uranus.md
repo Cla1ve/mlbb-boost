@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.99% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.01% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -58,8 +58,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+1.  **51.9%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -328,9 +328,9 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.7%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Bane+2.5%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Angela+3.8%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Bane+2.2%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/alpha.webp)Alpha+1.4%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Uranus skins
@@ -359,7 +359,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.99% at Mythical Glory over the last 7 days and 49.54% across all ranks over 30 days, as of 8 December 2026.
+49.01% at Mythical Glory over the last 7 days and 49.55% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Uranus play?
 
@@ -371,7 +371,7 @@ Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the las
 
 What is the best build for Uranus?
 
-A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.88% of matches.
+A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.86% of matches.
 
 When was Uranus last changed?
 

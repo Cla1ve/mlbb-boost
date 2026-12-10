@@ -59,7 +59,7 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -422,15 +422,15 @@ A
 
 ### Кого контрит Чичи
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### С кем Чичи выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,5%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/sun.webp)Сан+2,0%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,9%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,8%](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Скины Чичи
@@ -557,19 +557,19 @@ A
 
 Какой процент побед у Чичи сейчас?
 
-48,16% в Мифической славе за последние 7 дней и 49,02% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,16% в Мифической славе за последние 7 дней и 49,00% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
-Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (63%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (62%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир A, 27-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,8% матчей (бан 0,7%) и выигрывает 48,2%.
+Тир A, 27-е место из 133 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,7%) и выигрывает 48,2%.
 
 Какая сборка на Чичи лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Топор войны», «Кираса грубой силы», «Удар охотника», «Оракул» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Удар охотника» выигрывают 57,89% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Кираса грубой силы», «Удар охотника», «Оракул» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Удар охотника» выигрывают 57,80% матчей.
 
 Когда последний раз меняли Чичи?
 

@@ -45,15 +45,16 @@ Parts cost 1,570, assembly adds 280 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/marcel.webp)Marcel57.6%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/marcel.webp)Marcel57.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea55.4%](https://boostmlbb.ru/en/heroes/kalea.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.5%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
 -   [![](/images/heroes/estes.webp)Estes58.6%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela61.6%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela59.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Floryn53.8%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.6%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda52.5%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/lolita.webp)Lolita58.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.5%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda52.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita58.5%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story
 
@@ -79,4 +80,4 @@ What does Flask of the Oasis give?
 
 Which heroes build Flask of the Oasis?
 
-It is in the popular ranked builds of 9 heroes, among them Marcel, Minotaur, Estes, Rafaela, Angela and Floryn.
+It is in the popular ranked builds of 10 heroes, among them Marcel, Kalea, Minotaur, Estes, Rafaela and Angela.

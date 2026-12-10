@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.64% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.67% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.6%
+47.7%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -76,10 +76,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Jawhead
 
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/belerick.webp)Belerick+1.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.8%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.8%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### More fighters on this lane
 
@@ -292,10 +292,10 @@ Jawhead has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/belerick.webp)Belerick+1.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.8%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.8%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Jawhead skins
 
@@ -327,7 +327,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.64% at Mythical Glory over the last 7 days and 47.96% across all ranks over 30 days, as of 8 December 2026.
+47.67% at Mythical Glory over the last 7 days and 47.96% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -335,8 +335,8 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #124 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 47.6%.
+Tier D, #124 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.53% of matches.
+A full build: Rapid Boots, Hunter Strike, Blade of the Heptaseas, Malefic Roar, Blade of Despair and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.66% of matches.

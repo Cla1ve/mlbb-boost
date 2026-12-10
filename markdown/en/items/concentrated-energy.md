@@ -45,17 +45,17 @@ Parts cost 1,620, assembly adds 400 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/alice.webp)Alice57.2%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/kimmy.webp)Kimmy54.0%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca54.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/alice.webp)Alice57.0%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/kimmy.webp)Kimmy54.3%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca54.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/harley.webp)Harley44.9%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/karina.webp)Karina62.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/guinevere.webp)Guinevere55.3%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
--   [![](/images/heroes/cyclops.webp)Cyclops57.5%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.7%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere55.4%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops57.6%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.8%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Julian52.4%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/joy.webp)Joy55.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
--   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/joy.webp)Joy56.3%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.3%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 
 ## Patch changes
 

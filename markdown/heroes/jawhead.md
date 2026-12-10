@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,64% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,67% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,6%
+47,7%
 
 Выбор
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -76,10 +76,10 @@ D
 
 ### С кем Кусака выигрывает чаще
 
--   [![](/images/heroes/lolita.webp)Лолита+2,0%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/belerick.webp)Белерик+1,8%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+1,8%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Сан+2,0%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,9%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,8%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Марсель+1,8%](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Другие бойцы этой линии
 
@@ -292,10 +292,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lolita.webp)Лолита+2,0%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/belerick.webp)Белерик+1,8%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+1,8%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/sun.webp)Сан+2,0%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,9%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,8%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Марсель+1,8%](https://boostmlbb.ru/heroes/marcel.html)
 
 ## Скины Кусаки
 
@@ -327,7 +327,7 @@ D
 
 Какой процент побед у Кусаки сейчас?
 
-47,64% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,67% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -335,8 +335,8 @@ D
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 124-е место из 133 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 47,6%.
+Тир D, 124-е место из 133 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 47,7%.
 
 Какая сборка на Кусаку лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Удар охотника», «Клинок семи морей», «Злобный рык», «Клинок отчаяния» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 56,53% матчей.
+Полная сборка: «Сапоги-скороходы», «Удар охотника», «Клинок семи морей», «Злобный рык», «Клинок отчаяния» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 56,66% матчей.

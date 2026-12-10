@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 8 December
+25 heroes · Updated 9 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.0% of Mythical Glory games over 7 days and is banned in 62.3% of them. The list has 25 heroes, 9 of them in tier S or A.
+Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.1% of Mythical Glory games over 7 days and is banned in 61.7% of them. The list has 25 heroes, 9 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-59.0%
+59.1%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-62.3%
+61.7%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-36.1%
+35.9%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-6.7%
+6.6%
 
 [
 
@@ -203,11 +203,11 @@ Pro
 
 S
 
-59.0%
+59.1%
 
 0.6%
 
-62.3%
+61.7%
 
 98.6%
 
@@ -221,7 +221,7 @@ S
 
 1.6%
 
-36.1%
+35.9%
 
 66.3%
 
@@ -235,7 +235,7 @@ S
 
 0.9%
 
-6.7%
+6.6%
 
 77.8%
 
@@ -245,7 +245,7 @@ S
 
 S
 
-46.7%
+46.6%
 
 0.9%
 
@@ -263,7 +263,7 @@ S
 
 1.6%
 
-57.3%
+57.4%
 
 46.0%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-53.8%
+53.9%
 
 1.3%
 
-10.8%
+10.7%
 
 26.7%
 
@@ -329,11 +329,11 @@ B
 
 A
 
-50.5%
+50.6%
 
-0.8%
+0.7%
 
-33.0%
+32.9%
 
 25.9%
 
@@ -343,7 +343,7 @@ A
 
 B
 
-44.2%
+44.3%
 
 0.3%
 
@@ -375,7 +375,7 @@ C
 
 0.5%
 
-5.4%
+5.5%
 
 1.5%
 
@@ -385,7 +385,7 @@ C
 
 D
 
-47.3%
+47.4%
 
 0.3%
 
@@ -431,7 +431,7 @@ D
 
 1.7%
 
-5.8%
+5.9%
 
 0.2%
 
@@ -441,7 +441,7 @@ D
 
 D
 
-48.2%
+48.1%
 
 0.6%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-52.8%
+52.9%
 
 0.1%
 
@@ -539,17 +539,17 @@ D
 
 D
 
-42.4%
+42.5%
 
 0.8%
 
-2.1%
+2.2%
 
 0.0%
 
 ## What they build most
 
--   [![](/images/mlbb/items/3206.webp)Dominance Ice14 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Dominance Ice15 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
 -   [![](/images/mlbb/items/3204.webp)Oracle7 of 25](https://boostmlbb.ru/en/items/oracle.html)
 -   [![](/images/mlbb/items/2212.webp)Thunder Belt6 of 25](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/3203.webp)Antique Cuirass6 of 25](https://boostmlbb.ru/en/items/antique-cuirass.html)
@@ -565,7 +565,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 1.  [![](/images/heroes/minotaur.webp)Minotaur54.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
 3.  [![](/images/heroes/edith.webp)Edith54.2%](https://boostmlbb.ru/en/heroes/edith.html)
-4.  [![](/images/heroes/hilda.webp)Hilda53.4%](https://boostmlbb.ru/en/heroes/hilda.html)
+4.  [![](/images/heroes/hilda.webp)Hilda53.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 5.  [![](/images/heroes/atlas.webp)Atlas53.0%](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/terizla.webp)Terizla51.6%](https://boostmlbb.ru/en/heroes/terizla.html)
 
@@ -574,17 +574,17 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/silvanna.webp)Silvanna7 of 25](https://boostmlbb.ru/en/heroes/silvanna.html)
-2.  [![](/images/heroes/alucard.webp)Alucard5 of 25](https://boostmlbb.ru/en/heroes/alucard.html)
-3.  [![](/images/heroes/argus.webp)Argus5 of 25](https://boostmlbb.ru/en/heroes/argus.html)
-4.  [![](/images/heroes/johnson.webp)Johnson5 of 25](https://boostmlbb.ru/en/heroes/johnson.html)
-5.  [![](/images/heroes/lolita.webp)Lolita5 of 25](https://boostmlbb.ru/en/heroes/lolita.html)
+2.  [![](/images/heroes/johnson.webp)Johnson6 of 25](https://boostmlbb.ru/en/heroes/johnson.html)
+3.  [![](/images/heroes/lolita.webp)Lolita6 of 25](https://boostmlbb.ru/en/heroes/lolita.html)
+4.  [![](/images/heroes/alucard.webp)Alucard5 of 25](https://boostmlbb.ru/en/heroes/alucard.html)
+5.  [![](/images/heroes/argus.webp)Argus5 of 25](https://boostmlbb.ru/en/heroes/argus.html)
 6.  [![](/images/heroes/saber.webp)Saber5 of 25](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Frequently asked questions
 
 Who is the best tank in MLBB right now?
 
-Masha: tier S, 59.0% win rate, banned in 62.3% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 8 December 2026.
+Masha: tier S, 59.1% win rate, banned in 61.7% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 9 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -592,12 +592,12 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which tanks get banned most?
 
-Masha (62.3%), Belerick (57.3%) and Carmilla (36.1%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Masha (61.7%), Belerick (57.4%) and Carmilla (35.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many tanks are there in Mobile Legends?
 
-25 of 133 heroes as of 8 December 2026. The list has every hero with the Tank role.
+25 of 133 heroes as of 9 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 
-The most common builds most often include Dominance Ice (14 of 25), Oracle (7 of 25) and Thunder Belt (6 of 25). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Dominance Ice (15 of 25), Oracle (7 of 25) and Thunder Belt (6 of 25). Every hero’s full build is on its page, in the Build tab.

@@ -1,6 +1,6 @@
 ---
 title: "Фляга Оазиса в MLBB: цена 1850, сборка и эффект | MLBB Boost"
-description: "Фляга Оазиса (Flask of the Oasis) в Mobile Legends: 1 850 золота, +12% эффект лечения, +60 магическая сила, +300 ОЗ. Собирают Марсель, Минотавр и Эстес."
+description: "Фляга Оазиса (Flask of the Oasis) в Mobile Legends: 1 850 золота, +12% эффект лечения, +60 магическая сила, +300 ОЗ. Собирают Марсель, Калеа и Минотавр."
 canonical: https://boostmlbb.ru/items/flask-of-the-oasis.html
 language: ru
 ---
@@ -47,15 +47,16 @@ Flask of the Oasis
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель57,6%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель57,5%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа55,4%](https://boostmlbb.ru/heroes/kalea.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,5%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/estes.webp)Эстес58,6%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,6%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль59,4%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин53,8%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,6%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,5%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/lolita.webp)Лолита58,4%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда52,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
 
@@ -81,4 +82,4 @@ Flask of the Oasis
 
 Каким героям собирать предмет «Фляга Оазиса»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Марсель, Минотавр, Эстес, Рафаэль, Ангела и Флорин.
+Предмет есть в популярных сборках 10 героев в рейтинге, среди них Марсель, Калеа, Минотавр, Эстес, Рафаэль и Ангела.

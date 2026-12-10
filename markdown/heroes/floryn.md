@@ -1,6 +1,6 @@
 ---
 title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 54,01% побед, тир C."
+description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 54,05% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
 ---
@@ -25,11 +25,11 @@ C
 
 Баны
 
-15,8%
+16,0%
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№55**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№16**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -300,16 +300,16 @@ C
 
 ### Кого контрит Флорин
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### С кем Флорин выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+8,9%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/atlas.webp)Атлас+7,5%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/baxia.webp)Баксий+7,2%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Калеа+7,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Чип+9,8%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/atlas.webp)Атлас+7,7%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/baxia.webp)Баксий+7,3%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+7,1%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Флорин
 
@@ -383,7 +383,7 @@ C
 
 Какой процент побед у Флорин сейчас?
 
-54,01% в Мифической славе за последние 7 дней и 54,00% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+54,05% в Мифической славе за последние 7 дней и 54,01% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Флорин?
 
@@ -391,11 +391,11 @@ C
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир C, 56-е место из 133 героев и 9-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 28,4% матчей (бан 15,8%) и выигрывает 54,0%.
+Тир C, 55-е место из 133 героев и 9-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 28,7% матчей (бан 16,0%) и выигрывает 54,0%.
 
 Какая сборка на Флорин лучшая?
 
-Полная сборка: «Фонарь надежды», «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время» выигрывают 53,79% матчей.
+Полная сборка: «Фонарь надежды», «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фонарь надежды», «Фляга Оазиса» и «Мимолетное время» выигрывают 53,77% матчей.
 
 Когда последний раз меняли Флорин?
 

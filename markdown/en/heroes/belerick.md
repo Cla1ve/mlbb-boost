@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.63% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.64% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-57.3%
+57.4%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **55.7%**![](/images/ranks/Epic.webp)Epic
+2.  **55.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
@@ -339,9 +339,9 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/natalia.webp)Natalia+2.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.8%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Zilong+2.8%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Belerick skins
 
@@ -389,7 +389,7 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.63% at Mythical Glory over the last 7 days and 51.95% across all ranks over 30 days, as of 8 December 2026.
+50.64% at Mythical Glory over the last 7 days and 51.96% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Belerick play?
 
@@ -397,11 +397,11 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.6% of matches (banned in 57.3%) and wins 50.6%.
+Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.6% of matches (banned in 57.4%) and wins 50.6%.
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 60.67% of matches.
+A full build: Rapid Boots, Dominance Ice, Blade Armor, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Guardian Helmet first win 60.54% of matches.
 
 When was Belerick last changed?
 

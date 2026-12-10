@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.54% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.56% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.5%
+50.6%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
 2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -330,9 +330,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+12.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.8%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Harley+1.7%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/granger.webp)Granger+1.8%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Kagura skins
 
@@ -396,7 +396,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-50.54% at Mythical Glory over the last 7 days and 50.63% across all ranks over 30 days, as of 8 December 2026.
+50.56% at Mythical Glory over the last 7 days and 50.63% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Kagura play?
 
@@ -404,11 +404,11 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.5% of matches (banned in 1.5%) and wins 50.5%.
+Tier D, #77 of 133 heroes and #19 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 1.5%) and wins 50.6%.
 
 What is the best build for Kagura?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.68% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.65% of matches.
 
 When was Kagura last changed?
 

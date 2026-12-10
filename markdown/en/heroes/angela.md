@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.36% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.35% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -389,10 +389,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.8%](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.5%](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Angela skins
 
@@ -424,7 +424,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 8 December 2026.
+49.35% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Angela play?
 
@@ -436,7 +436,7 @@ Tier C, #48 of 133 heroes and #7 among supports. In professional games over the 
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.70% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.67% of matches.
 
 When was Angela last changed?
 

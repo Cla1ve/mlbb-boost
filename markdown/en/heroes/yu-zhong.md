@@ -1,6 +1,6 @@
 ---
 title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.83% win rate, tier B."
+description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.85% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.8%
+48.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -356,10 +356,10 @@ Slightly reduced his dominance in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.4%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/bane.webp)Bane+2.1%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## Yu Zhong skins
 
@@ -417,7 +417,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.83% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 8 December 2026.
+48.85% at Mythical Glory over the last 7 days and 48.84% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -425,11 +425,11 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.3%) and wins 48.8%.
+Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.4%) and wins 48.9%.
 
 What is the best build for Yu Zhong?
 
-A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Queen's Wings and Oracle first win 55.15% of matches.
+A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and War Cry and Petrify. Ranked players who build War Axe, Queen's Wings and Oracle first win 55.10% of matches.
 
 When was Yu Zhong last changed?
 

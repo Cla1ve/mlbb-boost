@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.11% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.14% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.8%
+8.6%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -406,10 +406,10 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+1.4%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/yve.webp)Yve+1.0%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/masha.webp)Masha+0.9%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/natan.webp)Natan+0.9%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/yve.webp)Yve+0.9%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+0.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## Paquito skins
 
@@ -465,15 +465,15 @@ Level "Jab" first and take the ultimate whenever it is available. Stronger early
 
 What is Paquito’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 8 December 2026.
+50.14% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (47%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (50%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.7% of matches (banned in 8.8%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.4% of matches (banned in 8.6%) and wins 50.1%.
 
 What is the best build for Paquito?
 

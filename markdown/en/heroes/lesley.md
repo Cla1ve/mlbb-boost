@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.65% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.64% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.8%
+7.0%
 
 Mythical Glory, 7 days
 
@@ -353,7 +353,7 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/roger.webp)Roger+2.2%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
@@ -388,7 +388,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.65% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 8 December 2026.
+48.64% at Mythical Glory over the last 7 days and 48.39% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Lesley play?
 
@@ -396,11 +396,11 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #54 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 28.2% of matches (banned in 6.8%) and wins 48.6%.
+Tier C, #54 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 28.5% of matches (banned in 7.0%) and wins 48.6%.
 
 What is the best build for Lesley?
 
-A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.85% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.89% of matches.
 
 When was Lesley last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.56% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.58% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.9%
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#50**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -398,18 +398,18 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Hanabi
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Who Hanabi counters
 
-[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Best teammates for Hanabi
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/franco.webp)Franco+2.1%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Balmond+1.7%](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -483,7 +483,7 @@ She raised her head and looked up at the night sky. The moon was beautiful tonig
 
 Who counters Hanabi in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Kalea, Moskov, Akai and Chip.
+Over the last 30 days the toughest opponents are Saber, Kalea, Moskov, Chip and Akai.
 
 How do you play Hanabi?
 
@@ -491,7 +491,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.56% at Mythical Glory over the last 7 days and 52.91% across all ranks over 30 days, as of 8 December 2026.
+51.58% at Mythical Glory over the last 7 days and 52.93% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -499,11 +499,11 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.8% of matches (banned in 1.8%) and wins 51.6%.
+Tier C, #50 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.0% of matches (banned in 1.9%) and wins 51.6%.
 
 What is the best build for Hanabi?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.45% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.49% of matches.
 
 When was Hanabi last changed?
 

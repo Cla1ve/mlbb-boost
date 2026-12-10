@@ -49,8 +49,8 @@ Starlium Scythe
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена53,7%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/harith.webp)Харит54,9%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/selena.webp)Селена54,1%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/harith.webp)Харит54,8%](https://boostmlbb.ru/heroes/harith.html#build)
 -   [![](/images/heroes/karina.webp)Карина56,1%](https://boostmlbb.ru/heroes/karina.html#build)
 
 ## Изменения в патчах

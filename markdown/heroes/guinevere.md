@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,17% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,21% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -75,10 +75,10 @@ C
 
 ### С кем Гвиневра выигрывает чаще
 
--   [![](/images/heroes/thamuz.webp)Тамуз+1,8%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/aulus.webp)Аулус+1,6%](https://boostmlbb.ru/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Алиса+1,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,9%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Аулус+1,7%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/lukas.webp)Лукас+1,7%](https://boostmlbb.ru/heroes/lukas.html)
 
 ### Другие бойцы этой линии
 
@@ -312,16 +312,16 @@ C
 
 ### Кого контрит Гвиневра
 
-[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### С кем Гвиневра выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+1,8%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/aulus.webp)Аулус+1,6%](https://boostmlbb.ru/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Алиса+1,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,9%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Аулус+1,7%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/lukas.webp)Лукас+1,7%](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Скины Гвиневры
 
@@ -355,7 +355,7 @@ C
 
 Какой процент побед у Гвиневры сейчас?
 
-51,17% в Мифической славе за последние 7 дней и 51,13% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,21% в Мифической славе за последние 7 дней и 51,14% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -363,8 +363,8 @@ C
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 69-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 13,2% матчей (бан 1,5%) и выигрывает 51,2%.
+Тир C, 69-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 13,3% матчей (бан 1,5%) и выигрывает 51,2%.
 
 Какая сборка на Гвиневру лучшая?
 
-Полная сборка: «Магические ботинки», «Концентрированная энергия», «Крылья королевы», «Зимняя корона», «Кираса грубой силы» и «Божественный меч»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Кираса грубой силы» выигрывают 55,26% матчей.
+Полная сборка: «Магические ботинки», «Концентрированная энергия», «Крылья королевы», «Зимняя корона», «Кираса грубой силы» и «Божественный меч»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Кираса грубой силы» выигрывают 55,39% матчей.

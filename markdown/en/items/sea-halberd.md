@@ -53,17 +53,17 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/paquito.webp)Paquito53.2%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/lesley.webp)Lesley52.5%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley52.4%](https://boostmlbb.ru/en/heroes/lesley.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott53.2%](https://boostmlbb.ru/en/heroes/arlott.html#build)
--   [![](/images/heroes/granger.webp)Granger39.9%](https://boostmlbb.ru/en/heroes/granger.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix55.5%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/granger.webp)Granger40.0%](https://boostmlbb.ru/en/heroes/granger.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix55.4%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia55.9%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/bane.webp)Bane51.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/martis.webp)Martis49.3%](https://boostmlbb.ru/en/heroes/martis.html#build)
--   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/bane.webp)Bane53.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/martis.webp)Martis49.4%](https://boostmlbb.ru/en/heroes/martis.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia56.2%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin54.0%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/jawhead.webp)Jawhead50.9%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/jawhead.webp)Jawhead51.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 
 ## Story
 

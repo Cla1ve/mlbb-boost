@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,70% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,68% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -59,10 +59,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ B
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -349,7 +349,7 @@ B
 
 ### Кто контрит Фовиуса
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Кого контрит Фовиус
 
@@ -359,10 +359,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+2,1%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/lukas.webp)Лукас+1,6%](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/saber.webp)Сабер+1,4%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/lukas.webp)Лукас+1,5%](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/sun.webp)Сан+1,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,4%](https://boostmlbb.ru/heroes/julian.html)
 
 ## Скины Фовиуса
 
@@ -434,7 +434,7 @@ B
 
 Кто контрит Фовиуса в MLBB?
 
-За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Бенедетта и Валентина.
+За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Валентина и Бенедетта.
 
 Как играть за Фовиуса?
 
@@ -442,7 +442,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,70% в Мифической славе за последние 7 дней и 48,38% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,68% в Мифической славе за последние 7 дней и 48,41% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -454,7 +454,7 @@ B
 
 Какая сборка на Фовиуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,13% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Оракул» и «Крылья королевы» выигрывают 57,23% матчей.
 
 Когда последний раз меняли Фовиуса?
 

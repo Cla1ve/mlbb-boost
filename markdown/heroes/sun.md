@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,59% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,52% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,6%
+52,5%
 
 Выбор
 
@@ -64,7 +64,7 @@ B
 2.  **55,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -379,9 +379,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг+2,4%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/terizla.webp)Тэризла+2,4%](https://boostmlbb.ru/heroes/terizla.html)
+-   [![](/images/heroes/terizla.webp)Тэризла+2,3%](https://boostmlbb.ru/heroes/terizla.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд+2,3%](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,3%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,2%](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Скины Сана
 
@@ -477,7 +477,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,59% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+52,52% в Мифической славе за последние 7 дней и 54,03% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -485,7 +485,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,8% матчей (бан 62,0%) и выигрывает 52,6%.
+Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,9% матчей (бан 62,0%) и выигрывает 52,5%.
 
 Какая сборка на Сана лучшая?
 

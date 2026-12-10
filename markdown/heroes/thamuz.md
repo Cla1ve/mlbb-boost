@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,42% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -349,7 +349,7 @@ D
 
 ### Кто контрит Тамуза
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Кого контрит Тамуз
 
@@ -359,10 +359,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/yu-zhong.webp)Чонг+2,5%](https://boostmlbb.ru/heroes/yu-zhong.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,5%](https://boostmlbb.ru/heroes/lapu-lapu.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,8%](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/yu-zhong.webp)Чонг+2,4%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,9%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,7%](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Скины Тамуза
 
@@ -406,7 +406,7 @@ D
 
 Кто контрит Тамуза в MLBB?
 
-За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Одетта, Сабер и Фарамис.
+За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Одетта, Фарамис и Сабер.
 
 Как играть за Тамуза?
 
@@ -414,7 +414,7 @@ D
 
 Какой процент побед у Тамуза сейчас?
 
-48,42% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,43% в Мифической славе за последние 7 дней и 48,82% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -426,7 +426,7 @@ D
 
 Какая сборка на Тамуза лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,29% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,32% матчей.
 
 Когда последний раз меняли Тамуза?
 

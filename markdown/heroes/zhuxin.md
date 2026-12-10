@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,72% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,71% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -60,19 +60,19 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -401,7 +401,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Кого контрит Чжусинь
 
@@ -412,9 +412,9 @@ A
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/kagura.webp)Кагура+12,3%](https://boostmlbb.ru/heroes/kagura.html)
--   [![](/images/heroes/valentina.webp)Валентина+12,0%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/yve.webp)Ив+11,7%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/odette.webp)Одетта+9,1%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/valentina.webp)Валентина+11,9%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Ив+10,8%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/odette.webp)Одетта+8,6%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Чжусинь
 
@@ -488,7 +488,7 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Хилос и Обсидия.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Леоморд.
 
 Как играть за Чжусинь?
 
@@ -496,7 +496,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,72% в Мифической славе за последние 7 дней и 49,10% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,71% в Мифической славе за последние 7 дней и 49,09% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -508,7 +508,7 @@ A
 
 Какая сборка на Чжусинь лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,28% матчей.
+Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,16% матчей.
 
 Когда последний раз меняли Чжусинь?
 

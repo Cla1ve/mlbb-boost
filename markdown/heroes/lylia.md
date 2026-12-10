@@ -62,9 +62,9 @@ A
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лилию[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -383,7 +383,7 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Кого контрит Лилия
 
@@ -393,10 +393,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,9%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+3,4%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+5,5%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,8%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/harley.webp)Харли+2,3%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Лилии
 
@@ -432,7 +432,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Алиса.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Бартс.
 
 Как играть за Лилию?
 
@@ -440,7 +440,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,71% в Мифической славе за последние 7 дней и 48,80% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,71% в Мифической славе за последние 7 дней и 48,78% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -452,7 +452,7 @@ A
 
 Какая сборка на Лилию лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,47% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,74% матчей.
 
 Когда последний раз меняли Лилию?
 

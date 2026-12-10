@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,91% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -77,10 +77,10 @@ D
 
 ### С кем Госсен выигрывает чаще
 
--   [![](/images/heroes/lylia.webp)Лилия+1,4%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/lylia.webp)Лилия+1,3%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+1,2%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Другие убийцы этой линии
 
@@ -337,10 +337,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lylia.webp)Лилия+1,4%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/lylia.webp)Лилия+1,3%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+1,2%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Скины Госсена
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-48,91% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,87% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -424,4 +424,4 @@ D
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 54,49% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 54,44% матчей.

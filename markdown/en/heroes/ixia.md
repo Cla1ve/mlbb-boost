@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who counters Ixia
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Who Ixia counters
 
@@ -351,9 +351,9 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.4%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Harith+5.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Baxia+4.1%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.5%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Baxia+3.8%](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ixia skins
@@ -426,7 +426,7 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 Who counters Ixia in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Lolita, Yve, Cyclops and Floryn.
+Over the last 30 days the toughest opponents are Estes, Lolita, Yve, Floryn and Cyclops.
 
 How do you play Ixia?
 
@@ -434,7 +434,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.38% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 8 December 2026.
+50.38% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Ixia play?
 
@@ -446,7 +446,7 @@ Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the
 
 What is the best build for Ixia?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 55.86% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 55.87% of matches.
 
 When was Ixia last changed?
 

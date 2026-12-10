@@ -47,8 +47,8 @@ Parts cost 1,870, assembly adds 250 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/selena.webp)Selena53.7%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/harith.webp)Harith54.9%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/selena.webp)Selena54.1%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/harith.webp)Harith54.8%](https://boostmlbb.ru/en/heroes/harith.html#build)
 -   [![](/images/heroes/karina.webp)Karina56.1%](https://boostmlbb.ru/en/heroes/karina.html#build)
 
 ## Patch changes

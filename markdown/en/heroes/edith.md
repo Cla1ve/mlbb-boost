@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.18% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.5%**![](/images/ranks/Epic.webp)Epic
-2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **54.6%**![](/images/ranks/Epic.webp)Epic
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
+3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Edith[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -363,7 +363,7 @@ Slightly increased the hero's mid-to-late game mobility.
 
 ### Who counters Edith
 
-[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Edith counters
 
@@ -373,10 +373,10 @@ Slightly increased the hero's mid-to-late game mobility.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/saber.webp)Saber+1.3%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/estes.webp)Estes+1.9%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Saber+1.4%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Edith skins
 
@@ -466,7 +466,7 @@ In between battles, the girl would detach from "Phylax" and gaze at the far dist
 
 Who counters Edith in MLBB?
 
-Over the last 30 days the toughest opponents are Harith, Alice, Silvanna, Faramis and Mathilda.
+Over the last 30 days the toughest opponents are Harith, Alice, Silvanna, Faramis and Odette.
 
 How do you play Edith?
 
@@ -474,7 +474,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.18% at Mythical Glory over the last 7 days and 53.07% across all ranks over 30 days, as of 8 December 2026.
+52.16% at Mythical Glory over the last 7 days and 53.10% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Edith play?
 
@@ -486,7 +486,7 @@ Tier D, #122 of 133 heroes and #23 among tanks. In professional games over the l
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 60.11% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 60.16% of matches.
 
 When was Edith last changed?
 

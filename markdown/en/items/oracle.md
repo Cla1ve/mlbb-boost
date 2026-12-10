@@ -44,27 +44,28 @@ Parts cost 1,200, assembly adds 660 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kalea.webp)Kalea51.8%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea52.1%](https://boostmlbb.ru/en/heroes/kalea.html#build)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.2%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
--   [![](/images/heroes/belerick.webp)Belerick58.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/alice.webp)Alice57.2%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick58.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/alice.webp)Alice57.0%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.9%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/gloo.webp)Gloo57.4%](https://boostmlbb.ru/en/heroes/gloo.html#build)
--   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/gloo.webp)Gloo57.5%](https://boostmlbb.ru/en/heroes/gloo.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.5%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong55.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus57.1%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus57.2%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.0%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/hilda.webp)Hilda58.1%](https://boostmlbb.ru/en/heroes/hilda.html#build)
--   [![](/images/heroes/x-borg.webp)X.Borg54.1%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda58.9%](https://boostmlbb.ru/en/heroes/hilda.html#build)
+-   [![](/images/heroes/alpha.webp)Alpha57.5%](https://boostmlbb.ru/en/heroes/alpha.html#build)
+-   [![](/images/heroes/x-borg.webp)X.Borg54.0%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
 -   [![](/images/heroes/thamuz.webp)Thamuz55.3%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby56.7%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu56.2%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn60.7%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed56.4%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda54.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/khaleed.webp)Khaleed56.0%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla57.4%](https://boostmlbb.ru/en/heroes/terizla.html#build)
--   [![](/images/heroes/balmond.webp)Balmond52.3%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.4%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
 ## Patch changes
 
@@ -100,4 +101,4 @@ What does Oracle give?
 
 Which heroes build Oracle?
 
-It is in the popular ranked builds of 21 heroes, among them Kalea, Esmeralda, Belerick, Alice, Uranus and Gloo.
+It is in the popular ranked builds of 22 heroes, among them Kalea, Esmeralda, Belerick, Alice, Uranus and Gloo.

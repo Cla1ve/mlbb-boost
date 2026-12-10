@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.00% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 45.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **47.8%**![](/images/ranks/Legend.webp)Legend
-3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Luo Yi[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Luo Yi
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Luo Yi counters
 
@@ -319,10 +319,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.1%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/estes.webp)Estes+1.2%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.1%](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## Luo Yi skins
 
@@ -376,7 +376,7 @@ Since then, Luo Yi has closely connected her life with Yu Zhong. No matter where
 
 Who counters Luo Yi in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Chip, Uranus, Fredrinn and Baxia.
+Over the last 30 days the toughest opponents are Estes, Chip, Baxia, Uranus and Fredrinn.
 
 How do you play Luo Yi?
 
@@ -384,7 +384,7 @@ Level "Dispersion" first and take the ultimate whenever it is available. Stronge
 
 What is Luo Yi’s win rate right now?
 
-46.00% at Mythical Glory over the last 7 days and 46.86% across all ranks over 30 days, as of 8 December 2026.
+45.96% at Mythical Glory over the last 7 days and 46.82% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Luo Yi play?
 
@@ -396,7 +396,7 @@ Tier D, #127 of 133 heroes and #31 among mages. In professional games over the l
 
 What is the best build for Luo Yi?
 
-A full build: Arcane Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition and Flameshot. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 48.93% of matches.
+A full build: Arcane Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition and Flameshot. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 48.82% of matches.
 
 When was Luo Yi last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.58% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+1.  **46.8%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -333,7 +333,7 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.2%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.3%](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+1.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ## Martis skins
@@ -364,7 +364,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.58% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 8 December 2026.
+47.62% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Martis play?
 
@@ -376,7 +376,7 @@ Tier D, #111 of 133 heroes and #38 among fighters. In professional games over th
 
 What is the best build for Martis?
 
-A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.91% of matches.
+A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.85% of matches.
 
 When was Martis last changed?
 

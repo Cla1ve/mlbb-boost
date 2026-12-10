@@ -46,21 +46,20 @@ Windtalker
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша58,8%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/obsidia.webp)Обсидия55,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/masha.webp)Маша59,0%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия57,7%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,9%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса61,5%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса61,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Аргус63,5%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,6%](https://boostmlbb.ru/heroes/layla.html#build)
--   [![](/images/heroes/minsitthar.webp)Минситтар56,5%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/julian.webp)Джулиан52,4%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/argus.webp)Аргус63,7%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,5%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан52,3%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/natan.webp)Натан54,1%](https://boostmlbb.ru/heroes/natan.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван49,9%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван61,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,1%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,3%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 
@@ -86,4 +85,4 @@ Windtalker
 
 Каким героям собирать предмет «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Маша, Обсидия, Сан, Мелисса, Мия и Аргус.
+Предмет есть в популярных сборках 14 героев в рейтинге, среди них Маша, Обсидия, Сан, Мелисса, Мия и Аргус.

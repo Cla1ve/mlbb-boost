@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,18% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,20% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -360,18 +360,18 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### С кем Леоморд выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+4,1%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/joy.webp)Джой+3,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Ангела+1,1%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/kaja.webp)Кайя+1,0%](https://boostmlbb.ru/heroes/kaja.html)
 
@@ -463,7 +463,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Пополь и Купа и Наталья.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Эйдора и Пополь и Купа.
 
 Как играть за Леоморда?
 
@@ -471,7 +471,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,18% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+50,20% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -483,7 +483,7 @@ C
 
 Какая сборка на Леоморда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Трезубец», «Кираса грубой силы», «Бесконечная битва» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,27% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Трезубец», «Кираса грубой силы», «Бесконечная битва» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,30% матчей.
 
 Когда последний раз меняли Леоморда?
 

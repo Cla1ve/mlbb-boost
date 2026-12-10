@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 47,97% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 47,95% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -435,16 +435,16 @@ D
 
 ### Кого контрит Альфа
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Альфа выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/khaleed.webp)Халид+1,8%](https://boostmlbb.ru/heroes/khaleed.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,8%](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,6%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,7%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,7%](https://boostmlbb.ru/heroes/benedetta.html)
 
 ## Скины Альфы
 
@@ -522,7 +522,7 @@ D
 
 Какой процент побед у Альфы сейчас?
 
-47,97% в Мифической славе за последние 7 дней и 48,87% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,95% в Мифической славе за последние 7 дней и 48,87% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -534,7 +534,7 @@ D
 
 Какая сборка на Альфу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 55,10% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 54,98% матчей.
 
 Когда последний раз меняли Альфу?
 

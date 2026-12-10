@@ -1,6 +1,6 @@
 ---
 title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,43% побед, тир D."
+description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,42% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
 ---
@@ -31,7 +31,7 @@ D
 
 -   [**№104**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№26**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -374,16 +374,16 @@ D
 
 ### Кто контрит Халида
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### С кем Халид выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+2,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/silvanna.webp)Сильвана+1,9%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,8%](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,8%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,2%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+2,0%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+1,9%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,7%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Халида
 
@@ -435,7 +435,7 @@ D
 
 Кто контрит Халида в MLBB?
 
-За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Вэйл, Ханаби и Джонсон.
+За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Ханаби, Вэйл и Джонсон.
 
 Как играть за Халида?
 
@@ -443,7 +443,7 @@ D
 
 Какой процент побед у Халида сейчас?
 
-49,43% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,42% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Халида?
 
@@ -455,7 +455,7 @@ D
 
 Какая сборка на Халида лучшая?
 
-Полная сборка: «Сапоги воина», «Топор войны», «Штормовой пояс», «Оракул», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 56,10% матчей.
+Полная сборка: «Сапоги воина», «Топор войны», «Штормовой пояс», «Оракул», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 56,55% матчей.
 
 Когда последний раз меняли Халида?
 

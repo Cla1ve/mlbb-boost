@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,88% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,81% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,9%
+47,8%
 
 Выбор
 
@@ -63,7 +63,7 @@ C
 1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -407,16 +407,16 @@ C
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+4,1%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,4%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/chip.webp)Чип+3,7%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,6%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/aulus.webp)Аулус+2,3%](https://boostmlbb.ru/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Алиса+1,9%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,0%](https://boostmlbb.ru/heroes/alice.html)
 
 ## Скины Арлотта
 
@@ -514,7 +514,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-47,88% в Мифической славе за последние 7 дней и 47,53% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,81% в Мифической славе за последние 7 дней и 47,53% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -522,11 +522,11 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 60-е место из 133 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 1,2%) и выигрывает 47,9%.
+Тир C, 60-е место из 133 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 1,2%) и выигрывает 47,8%.
 
 Какая сборка на Арлотта лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,21% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,18% матчей.
 
 Когда последний раз меняли Арлотта?
 

@@ -78,9 +78,9 @@ Mythical Glory, 7 days
 ### Best teammates for Helcurt
 
 -   [![](/images/heroes/akai.webp)Akai+3.0%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.8%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/khufra.webp)Khufra+2.7%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
 
@@ -303,9 +303,9 @@ Helcurt has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/akai.webp)Akai+3.0%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.7%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/khufra.webp)Khufra+2.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.8%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/khufra.webp)Khufra+2.7%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Helcurt skins
 
@@ -385,7 +385,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.74% at Mythical Glory over the last 7 days and 47.88% across all ranks over 30 days, as of 8 December 2026.
+46.74% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -393,8 +393,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #93 of 133 heroes and #19 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 2.8%) and wins 46.7%.
+Tier D, #93 of 133 heroes and #19 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 2.8%) and wins 46.7%.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.83% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.91% of matches.

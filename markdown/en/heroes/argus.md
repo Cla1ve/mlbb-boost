@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -421,7 +421,7 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who counters Argus
 
-[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Who Argus counters
 
@@ -431,10 +431,10 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.3%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
 
@@ -502,7 +502,7 @@ Now, he’s Argus: the only Dark Angel in this world.
 
 Who counters Argus in MLBB?
 
-Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Saber.
+Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Arlott.
 
 How do you play Argus?
 
@@ -510,7 +510,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.33% at Mythical Glory over the last 7 days and 57.12% across all ranks over 30 days, as of 8 December 2026.
+57.33% at Mythical Glory over the last 7 days and 57.14% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Argus play?
 
@@ -522,7 +522,7 @@ Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.47% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.66% of matches.
 
 When was Argus last changed?
 

@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 8 декабря
+23 героя · Обновлено 9 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -39,21 +39,13 @@ S
 
 [
 
-![](/images/mlbb/items/3005.webp)
+![](/images/mlbb/items/2008.webp)
 
-Говорящий с ветром
-
-
-
-](https://boostmlbb.ru/items/windtalker.html)[
-
-![](/images/mlbb/items/3002.webp)
-
-Когти Хааса
+Коса коррозии
 
 
 
-](https://boostmlbb.ru/items/haas-claws.html)[
+](https://boostmlbb.ru/items/corrosion-scythe.html)[
 
 ![](/images/mlbb/items/2014.webp)
 
@@ -61,7 +53,15 @@ S
 
 
 
-](https://boostmlbb.ru/items/sky-piercer.html)
+](https://boostmlbb.ru/items/sky-piercer.html)[
+
+![](/images/mlbb/items/2006.webp)
+
+Меч охотника на демонов
+
+
+
+](https://boostmlbb.ru/items/demon-hunter-sword.html)
 
 ![](/images/mlbb/emblems/20007.webp)
 
@@ -259,7 +259,7 @@ B
 
 B
 
-50,1%
+50,2%
 
 1,0%
 
@@ -287,7 +287,7 @@ B
 
 C
 
-51,9%
+51,8%
 
 0,4%
 
@@ -305,7 +305,7 @@ C
 
 1,7%
 
-1,8%
+1,9%
 
 5,8%
 
@@ -319,7 +319,7 @@ C
 
 2,1%
 
-6,8%
+7,0%
 
 2,1%
 
@@ -399,7 +399,7 @@ D
 
 D
 
-50,3%
+50,2%
 
 0,8%
 
@@ -437,25 +437,11 @@ D
 
 18
 
-[![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
-
-D
-
-53,4%
-
-0,5%
-
-0,1%
-
-0,1%
-
-19
-
 [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 D
 
-51,2%
+51,3%
 
 0,4%
 
@@ -463,13 +449,27 @@ D
 
 0,5%
 
+19
+
+[![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+
+D
+
+53,3%
+
+0,5%
+
+0,1%
+
+0,1%
+
 20
 
 [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 D
 
-47,1%
+47,0%
 
 0,2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-50,9%
+51,0%
 
 0,3%
 
@@ -521,14 +521,14 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/2008.webp)Коса коррозииу 8 из 23](https://boostmlbb.ru/items/corrosion-scythe.html)
+-   [![](/images/mlbb/items/2008.webp)Коса коррозииу 9 из 23](https://boostmlbb.ru/items/corrosion-scythe.html)
 -   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 8 из 23](https://boostmlbb.ru/items/sky-piercer.html)
 -   [![](/images/mlbb/items/2006.webp)Меч охотника на демонову 7 из 23](https://boostmlbb.ru/items/demon-hunter-sword.html)
--   [![](/images/mlbb/items/3005.webp)Говорящий с ветрому 7 из 23](https://boostmlbb.ru/items/windtalker.html)
 -   [![](/images/mlbb/items/2009.webp)Золотой посоху 6 из 23](https://boostmlbb.ru/items/golden-staff.html)
--   [![](/images/mlbb/items/3015.webp)Губительный пулемету 6 из 23](https://boostmlbb.ru/items/malefic-gun.html)
+-   [![](/images/mlbb/items/3003.webp)Ярость берсеркау 6 из 23](https://boostmlbb.ru/items/berserkers-fury.html)
+-   [![](/images/mlbb/items/3005.webp)Говорящий с ветрому 6 из 23](https://boostmlbb.ru/items/windtalker.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 12 и «Вдохновение» у 4. Эмблема стрелка у 8, эмблема убийцы у 7.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 12 и «Вдохновение» у 4. Эмблема стрелка у 8, эмблема бойца у 7.
 
 ## Кого брать в соло
 
@@ -538,7 +538,7 @@ D
 2.  [![](/images/heroes/hanabi.webp)Ханаби54,1%](https://boostmlbb.ru/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
 4.  [![](/images/heroes/bruno.webp)Бруно52,3%](https://boostmlbb.ru/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/natan.webp)Натан50,8%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
@@ -546,17 +546,17 @@ D
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
 1.  [![](/images/heroes/lolita.webp)Лолита5 из 23](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/belerick.webp)Белерик4 из 23](https://boostmlbb.ru/heroes/belerick.html)
-3.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 23](https://boostmlbb.ru/heroes/benedetta.html)
-4.  [![](/images/heroes/yin.webp)Инь4 из 23](https://boostmlbb.ru/heroes/yin.html)
-5.  [![](/images/heroes/beatrix.webp)Беатрис3 из 23](https://boostmlbb.ru/heroes/beatrix.html)
+2.  [![](/images/heroes/yin.webp)Инь5 из 23](https://boostmlbb.ru/heroes/yin.html)
+3.  [![](/images/heroes/belerick.webp)Белерик4 из 23](https://boostmlbb.ru/heroes/belerick.html)
+4.  [![](/images/heroes/beatrix.webp)Беатрис3 из 23](https://boostmlbb.ru/heroes/beatrix.html)
+5.  [![](/images/heroes/benedetta.webp)Бенедетта3 из 23](https://boostmlbb.ru/heroes/benedetta.html)
 6.  [![](/images/heroes/gloo.webp)Глу3 из 23](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Частые вопросы
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир S, 52,5% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 8 декабря 2026 года.
+Обсидия: тир S, 52,5% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 9 декабря 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -564,12 +564,12 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (66,8%), Лесли (6,8%) и Ханаби (1,8%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (66,8%), Лесли (7,0%) и Ханаби (1,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 133 героев на 8 декабря 2026 года. В списке все герои роли «Стрелок».
+23 из 133 героев на 9 декабря 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 
-В самой частой сборке героя чаще всего встречаются «Коса коррозии» (у 8 из 23), «Пронзающий небеса» (у 8 из 23) и «Меч охотника на демонов» (у 7 из 23). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Коса коррозии» (у 9 из 23), «Пронзающий небеса» (у 8 из 23) и «Меч охотника на демонов» (у 7 из 23). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

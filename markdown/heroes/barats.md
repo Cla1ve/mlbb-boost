@@ -1,6 +1,6 @@
 ---
 title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 51,96% побед, тир A."
+description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 52,01% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
 ---
@@ -325,16 +325,16 @@ A
 
 ### Кого контрит Бартс
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бартс выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+2,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Эстес+2,0%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/angela.webp)Ангела+1,5%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль+1,5%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,5%](https://boostmlbb.ru/heroes/angela.html)
 
 ## Скины Бартса
 
@@ -396,7 +396,7 @@ A
 
 Какой процент побед у Бартса сейчас?
 
-51,96% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+52,01% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -408,7 +408,7 @@ A
 
 Какая сборка на Бартса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Кираса грубой силы» выигрывают 59,33% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Крылья королевы» выигрывают 59,81% матчей.
 
 Когда последний раз меняли Бартса?
 

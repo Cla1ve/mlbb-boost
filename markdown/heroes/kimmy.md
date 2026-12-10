@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,86% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,90% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -64,7 +64,7 @@ A
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ A
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -375,7 +375,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Кимми
 
@@ -385,10 +385,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/estes.webp)Эстес+2,6%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,0%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,7%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,2%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/ixia.webp)Иксия+1,7%](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+1,4%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,4%](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ## Скины Кимми
 
@@ -436,7 +436,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Уранус и Ханзо.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Уранус и Инь.
 
 Как играть за Кимми?
 
@@ -444,7 +444,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-47,86% в Мифической славе за последние 7 дней и 48,11% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,90% в Мифической славе за последние 7 дней и 48,07% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -452,11 +452,11 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 0,5%) и выигрывает 47,9%.
+Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,5%) и выигрывает 47,9%.
 
 Какая сборка на Кимми лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Райское перо», «Пронзающий небеса», «Божественный меч», «Концентрированная энергия» и «Золотой посох»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Точно в цель»; заклинание «Очищение». В рейтинге с ключевыми предметами «Райское перо», «Пронзающий небеса» и «Концентрированная энергия» выигрывают 54,05% матчей.
+Полная сборка: «Сапоги-скороходы», «Райское перо», «Пронзающий небеса», «Божественный меч», «Концентрированная энергия» и «Золотой посох»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Точно в цель»; заклинание «Очищение». В рейтинге с ключевыми предметами «Райское перо», «Пронзающий небеса» и «Концентрированная энергия» выигрывают 54,28% матчей.
 
 Когда последний раз меняли Кимми?
 

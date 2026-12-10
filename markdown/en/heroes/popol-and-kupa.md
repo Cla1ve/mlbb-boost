@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 50.89% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.00% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.9%
+51.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#32**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **52.6%**![](/images/ranks/Epic.webp)Epic
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
@@ -387,8 +387,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/lesley.webp)Lesley+2.4%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/granger.webp)Granger+2.2%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/layla.webp)Layla+2.0%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/brody.webp)Brody+1.9%](https://boostmlbb.ru/en/heroes/brody.html)
+-   [![](/images/heroes/brody.webp)Brody+2.0%](https://boostmlbb.ru/en/heroes/brody.html)
+-   [![](/images/heroes/layla.webp)Layla+1.9%](https://boostmlbb.ru/en/heroes/layla.html)
 
 ## Popol and Kupa skins
 
@@ -448,7 +448,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-50.89% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 8 December 2026.
+51.00% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -456,11 +456,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #121 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.4%) and wins 50.9%.
+Tier D, #120 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.0%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 53.30% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 53.76% of matches.
 
 When was Popol and Kupa last changed?
 

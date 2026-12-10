@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.17% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -75,10 +75,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Guinevere
 
--   [![](/images/heroes/thamuz.webp)Thamuz+1.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.9%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.7%](https://boostmlbb.ru/en/heroes/aulus.html)
+-   [![](/images/heroes/lukas.webp)Lukas+1.7%](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ### More fighters on this lane
 
@@ -312,16 +312,16 @@ Guinevere has not changed on the live server since November 4, 2025.
 
 ### Who Guinevere counters
 
-[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Guinevere
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+1.8%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/aulus.webp)Aulus+1.6%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.9%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.7%](https://boostmlbb.ru/en/heroes/aulus.html)
+-   [![](/images/heroes/lukas.webp)Lukas+1.7%](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Guinevere skins
 
@@ -353,7 +353,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.17% at Mythical Glory over the last 7 days and 51.13% across all ranks over 30 days, as of 8 December 2026.
+51.21% at Mythical Glory over the last 7 days and 51.14% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -361,8 +361,8 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 13.2% of matches (banned in 1.5%) and wins 51.2%.
+Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 13.3% of matches (banned in 1.5%) and wins 51.2%.
 
 What is the best build for Guinevere?
 
-A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.26% of matches.
+A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.39% of matches.

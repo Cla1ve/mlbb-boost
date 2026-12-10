@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.10% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 47.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.1%
+47.0%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **45.1%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ Slightly increased the hero's early-game laning capability.
 
 ### Who counters Wanwan
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Who Wanwan counters
 
@@ -351,10 +351,10 @@ Slightly increased the hero's early-game laning capability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+4.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Wanwan skins
 
@@ -380,7 +380,7 @@ At the beginning of her journey, Wanwan heard a piece of astonishing news - The 
 
 Who counters Wanwan in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Gloo and Guinevere.
+Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Gloo and Hanabi.
 
 How do you play Wanwan?
 
@@ -388,7 +388,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-47.10% at Mythical Glory over the last 7 days and 47.32% across all ranks over 30 days, as of 8 December 2026.
+47.05% at Mythical Glory over the last 7 days and 47.29% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -396,11 +396,11 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #118 of 133 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #118 of 133 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 47.0%.
 
 What is the best build for Wanwan?
 
-A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Sky Piercer and Demon Hunter Sword first win 49.85% of matches.
+A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 61.83% of matches.
 
 When was Wanwan last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.72% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.71% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -401,7 +401,7 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who counters Zhuxin
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ### Who Zhuxin counters
 
@@ -412,9 +412,9 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/kagura.webp)Kagura+12.3%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/valentina.webp)Valentina+12.0%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/yve.webp)Yve+11.7%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/odette.webp)Odette+9.1%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/valentina.webp)Valentina+11.9%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve+10.8%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/odette.webp)Odette+8.6%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Zhuxin skins
 
@@ -488,7 +488,7 @@ Her existence was undoubtedly worthy of such a wish.
 
 Who counters Zhuxin in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Hylos and Obsidia.
+Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Leomord.
 
 How do you play Zhuxin?
 
@@ -496,7 +496,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.72% at Mythical Glory over the last 7 days and 49.10% across all ranks over 30 days, as of 8 December 2026.
+49.71% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -508,7 +508,7 @@ Tier A, #14 of 133 heroes and #2 among mages. In professional games over the las
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.28% of matches.
+A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.16% of matches.
 
 When was Zhuxin last changed?
 

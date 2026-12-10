@@ -45,22 +45,22 @@ Parts cost 1,140, assembly adds 680 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha63.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/marcel.webp)Marcel57.6%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/belerick.webp)Belerick60.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Uranus58.8%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/sun.webp)Sun59.6%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.3%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/masha.webp)Masha63.9%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/marcel.webp)Marcel57.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick60.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus58.9%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.5%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.4%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/kaja.webp)Kaja55.7%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/badang.webp)Badang57.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja55.8%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/badang.webp)Badang57.1%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.8%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/hilda.webp)Hilda58.1%](https://boostmlbb.ru/en/heroes/hilda.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda58.9%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos55.0%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/grock.webp)Grock53.3%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo54.1%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed56.1%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/aldous.webp)Aldous62.9%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo50.4%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
+-   [![](/images/heroes/khaleed.webp)Khaleed56.5%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous61.4%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 
 ## Story
 

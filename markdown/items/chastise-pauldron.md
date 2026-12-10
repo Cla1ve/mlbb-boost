@@ -53,21 +53,20 @@ Chastise Pauldron
 
 -   [![](/images/heroes/carmilla.webp)Кармилла58,2%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Атлас55,8%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/belerick.webp)Белерик61,2%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик58,5%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,9%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр63,2%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/sora.webp)Сора57,0%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра60,4%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра60,5%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос54,8%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/grock.webp)Грок50,9%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,1%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/fredrinn.webp)Фредрин60,3%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/khaleed.webp)Халид56,1%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/akai.webp)Акай56,0%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/baxia.webp)Баксий54,6%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Чип52,7%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/lolita.webp)Лолита58,4%](https://boostmlbb.ru/heroes/lolita.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд52,3%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/fredrinn.webp)Фредрин60,5%](https://boostmlbb.ru/heroes/fredrinn.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид56,5%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/akai.webp)Акай56,1%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий54,9%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Чип52,9%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд52,4%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## Изменения в патчах
 
@@ -103,4 +102,4 @@ Chastise Pauldron
 
 Каким героям собирать предмет «Наплечник наказания»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Кармилла, Атлас, Белерик, Уранус, Минотавр и Сора.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Кармилла, Атлас, Белерик, Уранус, Минотавр и Хуфра.

@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 8 December
+32 heroes · Updated 9 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.5% of them. The list has 32 heroes, 8 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.6% of Mythical Glory games over 7 days and is banned in 1.5% of them. The list has 32 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-46.7%
+46.6%
 
 Pick rate
 
@@ -203,7 +203,7 @@ Pro
 
 S
 
-46.7%
+46.6%
 
 0.9%
 
@@ -263,7 +263,7 @@ A
 
 1.6%
 
-31.6%
+31.5%
 
 35.6%
 
@@ -319,7 +319,7 @@ B
 
 1.4%
 
-5.6%
+5.7%
 
 27.6%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-44.5%
+44.4%
 
 0.2%
 
@@ -343,7 +343,7 @@ B
 
 B
 
-48.6%
+48.5%
 
 0.6%
 
@@ -389,7 +389,7 @@ C
 
 2.1%
 
-2.2%
+2.3%
 
 4.8%
 
@@ -399,7 +399,7 @@ C
 
 C
 
-48.6%
+48.5%
 
 0.2%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50.5%
+50.6%
 
 1.0%
 
@@ -527,7 +527,7 @@ D
 
 48.5%
 
-0.5%
+0.6%
 
 0.1%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-51.6%
+51.7%
 
 0.5%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50.8%
+50.7%
 
 0.1%
 
@@ -647,12 +647,12 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand21 of 32](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand22 of 32](https://boostmlbb.ru/en/items/glowing-wand.html)
 -   [![](/images/mlbb/items/3101.webp)Divine Glaive12 of 32](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon11 of 32](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 32](https://boostmlbb.ru/en/items/wishing-lantern.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon12 of 32](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 32](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 32](https://boostmlbb.ru/en/items/genius-wand.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer6 of 32](https://boostmlbb.ru/en/items/sky-piercer.html)
+-   [![](/images/mlbb/items/2112.webp)Wishing Lantern6 of 32](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 4. Mage on 19, Assassin on 8.
 
@@ -673,16 +673,16 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita15 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
-3.  [![](/images/heroes/alice.webp)Alice5 of 32](https://boostmlbb.ru/en/heroes/alice.html)
-4.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
-5.  [![](/images/heroes/odette.webp)Odette5 of 32](https://boostmlbb.ru/en/heroes/odette.html)
-6.  [![](/images/heroes/barats.webp)Barats4 of 32](https://boostmlbb.ru/en/heroes/barats.html)
+3.  [![](/images/heroes/odette.webp)Odette6 of 32](https://boostmlbb.ru/en/heroes/odette.html)
+4.  [![](/images/heroes/barats.webp)Barats5 of 32](https://boostmlbb.ru/en/heroes/barats.html)
+5.  [![](/images/heroes/alice.webp)Alice4 of 32](https://boostmlbb.ru/en/heroes/alice.html)
+6.  [![](/images/heroes/atlas.webp)Atlas4 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Frequently asked questions
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.7% win rate, banned in 1.5% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 8 December 2026.
+Esmeralda: tier S, 46.6% win rate, banned in 1.5% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 9 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -690,12 +690,12 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (31.6%), Alice (7.8%) and Valir (5.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (31.5%), Alice (7.8%) and Valir (5.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 8 December 2026. The list has every hero with the Mage role.
+32 of 133 heroes as of 9 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 
-The most common builds most often include Glowing Wand (21 of 32), Divine Glaive (12 of 32) and Lightning Truncheon (11 of 32). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (22 of 32), Divine Glaive (12 of 32) and Lightning Truncheon (12 of 32). Every hero’s full build is on its page, in the Build tab.

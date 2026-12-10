@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,63% побед, тир C."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,69% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-49,6%
+49,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-27,2%
+27,0%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ C
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -366,7 +366,7 @@ C
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кайя
 
@@ -376,10 +376,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+4,5%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,6%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,3%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+2,6%](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/saber.webp)Сабер+2,6%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/aurora.webp)Аврора+2,5%](https://boostmlbb.ru/heroes/aurora.html)
 
 ## Скины Кайи
 
@@ -449,7 +449,7 @@ C
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Альфа.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Глу.
 
 Как играть за Кайю?
 
@@ -457,7 +457,7 @@ C
 
 Какой процент побед у Кайи сейчас?
 
-49,63% в Мифической славе за последние 7 дней и 49,64% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,69% в Мифической славе за последние 7 дней и 49,65% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -465,11 +465,11 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 49-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 35,4% матчей (бан 27,2%) и выигрывает 49,6%.
+Тир C, 49-е место из 133 героев и 8-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 35,2% матчей (бан 27,0%) и выигрывает 49,7%.
 
 Какая сборка на Кайю лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Господство льда» выигрывают 55,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Господство льда» выигрывают 55,79% матчей.
 
 Когда последний раз меняли Кайю?
 

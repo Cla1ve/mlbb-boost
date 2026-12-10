@@ -45,17 +45,17 @@ Parts cost 1,480, assembly adds 470 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/nolan.webp)Nolan52.3%](https://boostmlbb.ru/en/heroes/nolan.html#build)
--   [![](/images/heroes/fanny.webp)Fanny48.5%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Brody53.4%](https://boostmlbb.ru/en/heroes/brody.html#build)
--   [![](/images/heroes/chou.webp)Chou51.3%](https://boostmlbb.ru/en/heroes/chou.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth60.8%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/helcurt.webp)Helcurt53.8%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
--   [![](/images/heroes/benedetta.webp)Benedetta53.9%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
--   [![](/images/heroes/aldous.webp)Aldous59.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Natalia60.8%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/nolan.webp)Nolan52.4%](https://boostmlbb.ru/en/heroes/nolan.html#build)
+-   [![](/images/heroes/fanny.webp)Fanny45.4%](https://boostmlbb.ru/en/heroes/fanny.html#build)
+-   [![](/images/heroes/brody.webp)Brody56.0%](https://boostmlbb.ru/en/heroes/brody.html#build)
+-   [![](/images/heroes/chou.webp)Chou48.4%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
+-   [![](/images/heroes/helcurt.webp)Helcurt53.9%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
+-   [![](/images/heroes/benedetta.webp)Benedetta54.1%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous58.9%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia61.1%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin54.0%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/jawhead.webp)Jawhead56.5%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/jawhead.webp)Jawhead56.7%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 
 ## Story
 

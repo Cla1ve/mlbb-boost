@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Lunox[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
@@ -377,7 +377,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Lunox
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Who Lunox counters
 
@@ -387,10 +387,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/chip.webp)Chip+4.6%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+4.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+4.3%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.1%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/granger.webp)Granger+2.0%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Lunox skins
 
@@ -414,7 +414,7 @@ One day, a sound whispered to her and told her to balance the two powers with he
 
 Who counters Lunox in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Wanwan, Kaja, Karina and Esmeralda.
+Over the last 30 days the toughest opponents are Gloo, Kaja, Wanwan, Karina and Esmeralda.
 
 How do you play Lunox?
 
@@ -422,7 +422,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.99% at Mythical Glory over the last 7 days and 51.89% across all ranks over 30 days, as of 8 December 2026.
+51.99% at Mythical Glory over the last 7 days and 51.93% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Lunox play?
 
@@ -434,7 +434,7 @@ Tier C, #44 of 133 heroes and #12 among mages. In professional games over the la
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.37% of matches.
+A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.44% of matches.
 
 When was Lunox last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,31% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№121**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№28**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№26**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,7 +62,7 @@ D
 
 1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -295,7 +295,7 @@ D
 
 ### Кто контрит Вэйла
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Вэйл
 
@@ -305,10 +305,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,5%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,6%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/roger.webp)Роджер+1,4%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/hylos.webp)Хилос+1,3%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/alucard.webp)Алукард+1,2%](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,1%](https://boostmlbb.ru/heroes/balmond.html)
 
 ## Скины Вэйла
 
@@ -332,7 +332,7 @@ D
 
 Кто контрит Вэйла в MLBB?
 
-За последние 30 дней Вэйла чаще всего обыгрывают Одетта, Эстес, Мелисса, Рафаэль и Сабер.
+За последние 30 дней Вэйла чаще всего обыгрывают Одетта, Эстес, Мелисса, Рафаэль и Сильвана.
 
 Как играть за Вэйла?
 
@@ -340,7 +340,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-49,31% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,30% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -348,11 +348,11 @@ D
 
 Стоит ли брать Вэйла в текущей мете?
 
-Тир D, 120-е место из 133 героев и 28-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 49,3%.
+Тир D, 121-е место из 133 героев и 28-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 49,3%.
 
 Какая сборка на Вэйла лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,34% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,35% матчей.
 
 Когда последний раз меняли Вэйла?
 

@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,45% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,47% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -460,16 +460,16 @@ S
 
 ### Кого контрит Обсидия
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Обсидия выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,9%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,2%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/fanny.webp)Фанни+0,7%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/odette.webp)Одетта+0,7%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/harith.webp)Харит+3,6%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/fanny.webp)Фанни+0,8%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/vexana.webp)Вексана+0,7%](https://boostmlbb.ru/heroes/vexana.html)
 
 ## Скины Обсидии
 
@@ -545,7 +545,7 @@ S
 
 Какой процент побед у Обсидии сейчас?
 
-52,45% в Мифической славе за последние 7 дней и 52,91% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+52,47% в Мифической славе за последние 7 дней и 52,90% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -553,11 +553,11 @@ S
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 11-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,0% игр; в Мифической славе за 7 дней герой попадает в драфт 88,9% матчей (бан 66,8%) и выигрывает 52,5%.
+Тир S, 11-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,0% игр; в Мифической славе за 7 дней герой попадает в драфт 88,8% матчей (бан 66,8%) и выигрывает 52,5%.
 
 Какая сборка на Обсидию лучшая?
 
-Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Пронзающий небеса» выигрывают 55,27% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 56,52% матчей.
 
 Когда последний раз меняли Обсидию?
 

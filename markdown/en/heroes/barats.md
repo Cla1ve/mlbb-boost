@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.96% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.01% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -325,16 +325,16 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 ### Who Barats counters
 
-[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Barats
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/angela.webp)Angela+1.5%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/angela.webp)Angela+1.5%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Barats skins
 
@@ -396,7 +396,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-51.96% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 8 December 2026.
+52.01% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Barats play?
 
@@ -408,7 +408,7 @@ Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the las
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Queen's Wings and Brute Force Breastplate first win 59.33% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 59.81% of matches.
 
 When was Barats last changed?
 

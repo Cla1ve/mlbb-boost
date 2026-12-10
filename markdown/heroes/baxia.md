@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,24% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -296,16 +296,16 @@ D
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Баксий выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+10,9%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Грейнджер+7,8%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Флорин+7,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/ixia.webp)Иксия+4,1%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/diggie.webp)Дигги+11,2%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+7,7%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Флорин+7,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Иксия+3,8%](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Скины Баксия
 
@@ -339,7 +339,7 @@ D
 
 Какой процент побед у Баксия сейчас?
 
-45,24% в Мифической славе за последние 7 дней и 45,83% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+45,22% в Мифической славе за последние 7 дней и 45,86% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -351,7 +351,7 @@ D
 
 Какая сборка на Баксия лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,64% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,90% матчей.
 
 Когда последний раз меняли Баксия?
 

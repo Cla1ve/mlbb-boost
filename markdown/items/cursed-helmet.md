@@ -52,11 +52,12 @@ Cursed Helmet
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/carmilla.webp)Кармилла57,0%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,4%](https://boostmlbb.ru/heroes/gloo.html#build)
+-   [![](/images/heroes/carmilla.webp)Кармилла57,1%](https://boostmlbb.ru/heroes/carmilla.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,5%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,8%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/baxia.webp)Баксий54,6%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд52,3%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/akai.webp)Акай53,5%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий54,9%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд52,4%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## История
 
@@ -82,4 +83,4 @@ Cursed Helmet
 
 Каким героям собирать предмет «Проклятый шлем»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Глу, Хуфра, Баксий и Бальмонд.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Кармилла, Глу, Хуфра, Акай, Баксий и Бальмонд.

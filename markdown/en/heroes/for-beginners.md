@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB heroes for beginners
 
-34 heroes · Updated 8 December
+34 heroes · Updated 9 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-56.6%
+56.5%
 
 Difficulty
 
@@ -81,11 +81,11 @@ S
 
 Win, Epic
 
-55.8%
+55.7%
 
 Win, Legend
 
-54.9%
+55.0%
 
 Difficulty
 
@@ -185,16 +185,16 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
-1.  [![](/images/heroes/belerick.webp)Belerick55.4%](https://boostmlbb.ru/en/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Masha54.6%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/belerick.webp)Belerick55.3%](https://boostmlbb.ru/en/heroes/belerick.html)
+2.  [![](/images/heroes/masha.webp)Masha54.4%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha54.6%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha54.4%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.6%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.7%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Silvanna52.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
@@ -203,7 +203,7 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
-1.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Valir54.0%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
 3.  [![](/images/heroes/zetian.webp)Zetian51.3%](https://boostmlbb.ru/en/heroes/zetian.html)
 4.  [![](/images/heroes/vale.webp)Vale51.3%](https://boostmlbb.ru/en/heroes/vale.html)
@@ -246,7 +246,7 @@ support
 
 55.3%
 
-56.6%
+56.5%
 
 0.3%
 
@@ -256,9 +256,9 @@ tank
 
 10
 
-55.8%
+55.7%
 
-54.9%
+55.0%
 
 1.6%
 
@@ -280,9 +280,9 @@ tank, fighter
 
 30
 
-53.0%
+52.9%
 
-56.2%
+56.0%
 
 0.5%
 
@@ -364,7 +364,7 @@ fighter
 
 30
 
-53.9%
+54.0%
 
 53.3%
 
@@ -376,7 +376,7 @@ mage
 
 30
 
-52.5%
+52.4%
 
 52.5%
 
@@ -412,9 +412,9 @@ tank
 
 20
 
-51.8%
+51.9%
 
-51.2%
+51.3%
 
 0.3%
 
@@ -454,18 +454,6 @@ mage
 
 0.5%
 
-[![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
-
-tank
-
-30
-
-51.3%
-
-51.2%
-
-0.3%
-
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 tank, fighter
@@ -475,6 +463,18 @@ tank, fighter
 50.9%
 
 51.6%
+
+0.3%
+
+[![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+
+tank
+
+30
+
+51.3%
+
+51.2%
 
 0.3%
 
@@ -524,7 +524,7 @@ marksman
 
 50.2%
 
-1.7%
+1.6%
 
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
@@ -544,9 +544,9 @@ fighter
 
 30
 
-50.1%
+50.0%
 
-50.4%
+50.3%
 
 0.7%
 
@@ -580,7 +580,7 @@ fighter
 
 20
 
-49.8%
+49.7%
 
 50.0%
 
@@ -606,7 +606,7 @@ marksman
 
 49.4%
 
-50.0%
+49.9%
 
 0.8%
 
@@ -618,7 +618,7 @@ fighter
 
 50.1%
 
-49.1%
+49.2%
 
 1.3%
 

@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.23% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.19% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
 
@@ -447,10 +447,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ## Novaria skins
 
@@ -530,7 +530,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-48.23% at Mythical Glory over the last 7 days and 48.98% across all ranks over 30 days, as of 8 December 2026.
+48.19% at Mythical Glory over the last 7 days and 48.94% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Novaria play?
 
@@ -542,7 +542,7 @@ Tier C, #58 of 133 heroes and #16 among mages. In professional games over the la
 
 What is the best build for Novaria?
 
-A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.54% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.59% of matches.
 
 When was Novaria last changed?
 

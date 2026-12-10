@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,10% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 47,05% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,1%
+47,0%
 
 Выбор
 
@@ -61,7 +61,7 @@ D
 
 1.  **45,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 ### Кто контрит Ванван
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Кого контрит Ванван
 
@@ -351,10 +351,10 @@ Wanwan gains more damage in the mid-to-late game.
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+4,0%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+4,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,2%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Ванван
 
@@ -380,7 +380,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Кто контрит Ванван в MLBB?
 
-За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Гвиневра.
+За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Глу и Ханаби.
 
 Как играть за Ванван?
 
@@ -388,7 +388,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Какой процент побед у Ванван сейчас?
 
-47,10% в Мифической славе за последние 7 дней и 47,32% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+47,05% в Мифической славе за последние 7 дней и 47,29% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -396,11 +396,11 @@ Wanwan gains more damage in the mid-to-late game.
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 118-е место из 133 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 47,1%.
+Тир D, 118-е место из 133 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 47,0%.
 
 Какая сборка на Ванван лучшая?
 
-Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 49,85% матчей.
+Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 61,83% матчей.
 
 Когда последний раз меняли Ванван?
 

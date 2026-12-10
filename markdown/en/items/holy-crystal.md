@@ -44,15 +44,16 @@ Parts cost 2,460, assembly adds 540 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/harith.webp)Harith54.9%](https://boostmlbb.ru/en/heroes/harith.html#build)
--   [![](/images/heroes/novaria.webp)Novaria53.4%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/harith.webp)Harith54.8%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/novaria.webp)Novaria53.5%](https://boostmlbb.ru/en/heroes/novaria.html#build)
 -   [![](/images/heroes/karina.webp)Karina56.1%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/gusion.webp)Gusion54.5%](https://boostmlbb.ru/en/heroes/gusion.html#build)
--   [![](/images/heroes/kadita.webp)Kadita56.7%](https://boostmlbb.ru/en/heroes/kadita.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion54.4%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/kadita.webp)Kadita56.9%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.7%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/joy.webp)Joy55.5%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/joy.webp)Joy56.3%](https://boostmlbb.ru/en/heroes/joy.html#build)
 -   [![](/images/heroes/odette.webp)Odette57.6%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/zhask.webp)Zhask58.1%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.7%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/zhask.webp)Zhask58.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/change.webp)Chang'e55.9%](https://boostmlbb.ru/en/heroes/change.html#build)
 
 ## Patch changes
@@ -89,4 +90,4 @@ What does Holy Crystal give?
 
 Which heroes build Holy Crystal?
 
-It is in the popular ranked builds of 10 heroes, among them Harith, Novaria, Karina, Gusion, Kadita and Aamon.
+It is in the popular ranked builds of 11 heroes, among them Harith, Novaria, Karina, Gusion, Kadita and Aamon.

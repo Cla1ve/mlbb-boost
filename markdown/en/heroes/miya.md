@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.18% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.16% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Miya[All counters](https://boostmlbb.ru/#draft)
@@ -473,8 +473,8 @@ Increased her early to mid game mobility and mid to late game damage.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/gloo.webp)Gloo+2.1%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/roger.webp)Roger+1.6%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.4%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/roger.webp)Roger+1.5%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/belerick.webp)Belerick+1.3%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ## Miya skins
@@ -561,7 +561,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-50.18% at Mythical Glory over the last 7 days and 49.62% across all ranks over 30 days, as of 8 December 2026.
+50.16% at Mythical Glory over the last 7 days and 49.61% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Miya play?
 
@@ -573,7 +573,7 @@ Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the
 
 What is the best build for Miya?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 55.98% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 55.97% of matches.
 
 When was Miya last changed?
 

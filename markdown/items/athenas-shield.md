@@ -48,9 +48,9 @@ Athena's Shield
 
 -   [![](/images/heroes/carmilla.webp)Кармилла58,2%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,5%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон52,5%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/franco.webp)Франко48,7%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил48,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон52,6%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/franco.webp)Франко48,9%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 

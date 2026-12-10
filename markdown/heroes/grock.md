@@ -62,18 +62,18 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грока[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -292,7 +292,7 @@ D
 
 ### Кто контрит Грока
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Грок
 
@@ -304,8 +304,8 @@ D
 
 -   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана+1,8%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/chou.webp)Чу+1,5%](https://boostmlbb.ru/heroes/chou.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,7%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+1,5%](https://boostmlbb.ru/heroes/zilong.html)
 
 ## Скины Грока
 
@@ -345,7 +345,7 @@ D
 
 Кто контрит Грока в MLBB?
 
-За последние 30 дней Грока чаще всего обыгрывают Джонсон, Инь, Лолита, Лейла и Одетта.
+За последние 30 дней Грока чаще всего обыгрывают Джонсон, Инь, Лейла, Одетта и Лолита.
 
 Как играть за Грока?
 
@@ -353,7 +353,7 @@ D
 
 Какой процент побед у Грока сейчас?
 
-45,97% в Мифической славе за последние 7 дней и 46,78% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+45,97% в Мифической славе за последние 7 дней и 46,80% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Грока?
 
@@ -365,7 +365,7 @@ D
 
 Какая сборка на Грока лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Сияющая броня», «Защитный шлем» и «Наплечник наказания»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 53,26% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Сияющая броня», «Защитный шлем» и «Наплечник наказания»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 53,25% матчей.
 
 Когда последний раз меняли Грока?
 

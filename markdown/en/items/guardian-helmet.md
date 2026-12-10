@@ -49,11 +49,12 @@ Parts cost 1,400, assembly adds 1,100 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha63.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/belerick.webp)Belerick60.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.6%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/masha.webp)Masha63.9%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea55.4%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick60.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.5%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.5%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Lolita58.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita58.5%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Patch changes
 
@@ -97,4 +98,4 @@ What does Guardian Helmet give?
 
 Which heroes build Guardian Helmet?
 
-It is in the popular ranked builds of 5 heroes, among them Masha, Belerick, Diggie, Akai and Lolita.
+It is in the popular ranked builds of 6 heroes, among them Masha, Kalea, Belerick, Diggie, Akai and Lolita.

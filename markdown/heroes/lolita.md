@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,76% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 52,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,8%
+52,9%
 
 Выбор
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **54,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лолиту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -306,16 +306,16 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 ### С кем Лолита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,2%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+2,2%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/jawhead.webp)Кусака+2,0%](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,8%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+2,1%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+2,0%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Скины Лолиты
 
@@ -415,7 +415,7 @@ D
 
 Какой процент побед у Лолиты сейчас?
 
-52,76% в Мифической славе за последние 7 дней и 53,54% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+52,92% в Мифической славе за последние 7 дней и 53,60% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -423,11 +423,11 @@ D
 
 Стоит ли брать Лолиту в текущей мете?
 
-Тир D, 128-е место из 133 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,2%) и выигрывает 52,8%.
+Тир D, 128-е место из 133 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,2%) и выигрывает 52,9%.
 
 Какая сборка на Лолиту лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,36% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Наплечник наказания» и «Защитный шлем» выигрывают 58,46% матчей.
 
 Когда последний раз меняли Лолиту?
 

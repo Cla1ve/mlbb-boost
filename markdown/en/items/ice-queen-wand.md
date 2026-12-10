@@ -46,10 +46,10 @@ Parts cost 1,400, assembly adds 640 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.3%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/valir.webp)Valir59.3%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.2%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/valir.webp)Valir59.2%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela59.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Gord57.7%](https://boostmlbb.ru/en/heroes/gord.html#build)
+-   [![](/images/heroes/gord.webp)Gord56.0%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
 ## Patch changes
 

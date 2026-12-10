@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,36% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,35% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -25,12 +25,12 @@ C
 
 Баны
 
-17,3%
+17,6%
 
 Мифическая слава, 7 дней
 
 -   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -402,16 +402,16 @@ C
 
 ### Кого контрит Сабер
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### С кем Сабер выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,9%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Дигги+8,3%](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/marcel.webp)Марсель+4,3%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+3,8%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Флорин+3,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,9%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,3%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Сабера
 
@@ -471,7 +471,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-53,36% в Мифической славе за последние 7 дней и 51,48% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+53,35% в Мифической славе за последние 7 дней и 51,51% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -479,11 +479,11 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 52-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 26,3% матчей (бан 17,3%) и выигрывает 53,4%.
+Тир C, 52-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 26,7% матчей (бан 17,6%) и выигрывает 53,4%.
 
 Какая сборка на Сабера лучшая?
 
-Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Злобный рык», «Бесконечная битва» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,67% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Злобный рык», «Бесконечная битва» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,75% матчей.
 
 Когда последний раз меняли Сабера?
 

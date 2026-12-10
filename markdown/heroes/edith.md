@@ -1,6 +1,6 @@
 ---
 title: "Эдит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,18% побед, тир D."
+description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
 ---
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эдит[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -363,7 +363,7 @@ D
 
 ### Кто контрит Эдит
 
-[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Кого контрит Эдит
 
@@ -373,10 +373,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/estes.webp)Эстес+1,8%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/sun.webp)Сан+1,5%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/saber.webp)Сабер+1,3%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,9%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,4%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Эдит
 
@@ -466,7 +466,7 @@ D
 
 Кто контрит Эдит в MLBB?
 
-За последние 30 дней Эдит чаще всего обыгрывают Харит, Алиса, Сильвана, Фарамис и Матильда.
+За последние 30 дней Эдит чаще всего обыгрывают Харит, Алиса, Сильвана, Фарамис и Одетта.
 
 Как играть за Эдит?
 
@@ -474,7 +474,7 @@ D
 
 Какой процент побед у Эдит сейчас?
 
-52,18% в Мифической славе за последние 7 дней и 53,07% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+52,16% в Мифической славе за последние 7 дней и 53,10% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Эдит?
 
@@ -486,7 +486,7 @@ D
 
 Какая сборка на Эдит лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Сияющая броня», «Райское перо», «Концентрированная энергия» и «Золотой посох»; эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Господство льда», «Райское перо» и «Сияющая броня» выигрывают 60,11% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Сияющая броня», «Райское перо», «Концентрированная энергия» и «Золотой посох»; эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Господство льда», «Райское перо» и «Сияющая броня» выигрывают 60,16% матчей.
 
 Когда последний раз меняли Эдит?
 

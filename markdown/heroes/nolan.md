@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,62% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,59% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-46,3%
+46,4%
 
 Мифическая слава, 7 дней
 
@@ -69,8 +69,8 @@ S
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
@@ -381,7 +381,7 @@ S
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Нолан
 
@@ -391,10 +391,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,9%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Ив+1,8%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,6%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/joy.webp)Джой+3,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+1,6%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,6%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Нолана
 
@@ -496,7 +496,7 @@ S
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Баксий, Икс.Борг, Флорин и Ив.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Икс.Борг, Баксий, Флорин и Ив.
 
 Как играть за Нолана?
 
@@ -504,7 +504,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,62% в Мифической славе за последние 7 дней и 49,93% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+50,59% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -512,11 +512,11 @@ S
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 66,7% матчей (бан 46,3%) и выигрывает 50,6%.
+Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 66,7% матчей (бан 46,4%) и выигрывает 50,6%.
 
 Какая сборка на Нолана лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Клинок отчаяния», «Злобный рык» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,34% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Клинок отчаяния», «Злобный рык» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,38% матчей.
 
 Когда последний раз меняли Нолана?
 

@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.82% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.8%
+50.7%
 
 Pick rate
 
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.8%**![](/images/ranks/Legend.webp)Legend
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
 
@@ -348,10 +348,10 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+3.1%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/kaja.webp)Kaja+2.4%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/moskov.webp)Moskov+2.2%](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.6%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/chip.webp)Chip+2.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/moskov.webp)Moskov+2.3%](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/saber.webp)Saber+2.3%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Faramis skins
 
@@ -419,7 +419,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.82% at Mythical Glory over the last 7 days and 50.47% across all ranks over 30 days, as of 8 December 2026.
+50.74% at Mythical Glory over the last 7 days and 50.44% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Faramis play?
 
@@ -427,11 +427,11 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #117 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.4%) and wins 50.8%.
+Tier D, #117 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.4%) and wins 50.7%.
 
 What is the best build for Faramis?
 
-A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.49% of matches.
+A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.34% of matches.
 
 When was Faramis last changed?
 

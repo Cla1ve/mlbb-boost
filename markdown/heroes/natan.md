@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,21% побед, тир D."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,2%
+51,3%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№105**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -336,10 +336,10 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+4,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/fanny.webp)Фанни+1,9%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/baxia.webp)Баксий+1,9%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/faramis.webp)Фарамис+1,6%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/diggie.webp)Дигги+4,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,9%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/fanny.webp)Фанни+1,8%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,4%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Натана
 
@@ -423,7 +423,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Какой процент побед у Натана сейчас?
 
-51,21% в Мифической славе за последние 7 дней и 51,28% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,28% в Мифической славе за последние 7 дней и 51,28% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -431,11 +431,11 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Стоит ли брать Натана в текущей мете?
 
-Тир D, 105-е место из 133 героев и 19-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,2%.
+Тир D, 105-е место из 133 героев и 18-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,3%.
 
 Какая сборка на Натана лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,11% матчей.
+Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,19% матчей.
 
 Когда последний раз меняли Натана?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#91**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
@@ -342,10 +342,10 @@ Fixed some issues and reduced his damage against high-HP targets.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/lolita.webp)Lolita+1.3%](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/gloo.webp)Gloo+1.2%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/akai.webp)Akai+1.1%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/belerick.webp)Belerick+1.0%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/grock.webp)Grock+1.1%](https://boostmlbb.ru/en/heroes/grock.html)
+-   [![](/images/heroes/akai.webp)Akai+1.0%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Aamon skins
 
@@ -397,7 +397,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Even t
 
 What is Aamon’s win rate right now?
 
-49.09% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 8 December 2026.
+49.09% at Mythical Glory over the last 7 days and 49.53% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Aamon play?
 
@@ -405,7 +405,7 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #90 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 1.4%) and wins 49.1%.
+Tier D, #91 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 1.4%) and wins 49.1%.
 
 What is the best build for Aamon?
 

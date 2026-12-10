@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 48,46% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 48,54% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,5%
+0,6%
 
 Баны
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№24**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№23**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,7 +62,7 @@ D
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -381,9 +381,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/kaja.webp)Кайя+2,5%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/roger.webp)Роджер+1,1%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Роджер+0,9%](https://boostmlbb.ru/heroes/roger.html)
 
 ## Скины Авроры
 
@@ -535,7 +535,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-48,46% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+48,54% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -543,7 +543,7 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 102-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,5% матчей (бан 0,1%) и выигрывает 48,5%.
+Тир D, 100-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,1%) и выигрывает 48,5%.
 
 Какая сборка на Аврору лучшая?
 

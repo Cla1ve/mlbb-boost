@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.15% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -328,7 +328,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/hilda.webp)Hilda+2.3%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.1%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.2%](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Zilong skins
 
@@ -376,7 +376,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-45.15% at Mythical Glory over the last 7 days and 46.29% across all ranks over 30 days, as of 8 December 2026.
+45.12% at Mythical Glory over the last 7 days and 46.29% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Zilong play?
 
@@ -384,11 +384,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.3%) and wins 45.1%.
+Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.3%) and wins 45.1%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.40% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.33% of matches.
 
 When was Zilong last changed?
 

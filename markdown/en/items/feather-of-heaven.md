@@ -51,12 +51,12 @@ Parts cost 1,450, assembly adds 580 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kimmy.webp)Kimmy54.0%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/harith.webp)Harith54.9%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/kimmy.webp)Kimmy54.3%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
+-   [![](/images/heroes/harith.webp)Harith54.8%](https://boostmlbb.ru/en/heroes/harith.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna56.8%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Julian52.4%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
--   [![](/images/heroes/edith.webp)Edith60.1%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.3%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/edith.webp)Edith60.2%](https://boostmlbb.ru/en/heroes/edith.html#build)
 
 ## Patch changes
 

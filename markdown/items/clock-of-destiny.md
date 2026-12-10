@@ -53,10 +53,10 @@ Clock of Destiny
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь56,3%](https://boostmlbb.ru/heroes/zhuxin.html#build)
--   [![](/images/heroes/alice.webp)Алиса57,2%](https://boostmlbb.ru/heroes/alice.html#build)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь56,2%](https://boostmlbb.ru/heroes/zhuxin.html#build)
+-   [![](/images/heroes/alice.webp)Алиса57,0%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/cecilion.webp)Сесилион55,2%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/karina.webp)Карина62,8%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/karina.webp)Карина62,7%](https://boostmlbb.ru/heroes/karina.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос55,0%](https://boostmlbb.ru/heroes/hylos.html#build)
 
 ## История

@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **47.7%**![](/images/ranks/Legend.webp)Legend
 3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hayabusa[All counters](https://boostmlbb.ru/#draft)
@@ -409,9 +409,9 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+2.5%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/edith.webp)Edith+1.1%](https://boostmlbb.ru/en/heroes/edith.html)
+-   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda+1.0%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## Hayabusa skins
@@ -480,7 +480,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-48.02% at Mythical Glory over the last 7 days and 48.16% across all ranks over 30 days, as of 8 December 2026.
+48.02% at Mythical Glory over the last 7 days and 48.15% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -492,7 +492,7 @@ Tier C, #67 of 133 heroes and #13 among assassins. In professional games over th
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.44% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.41% of matches.
 
 When was Hayabusa last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.50% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -428,16 +428,16 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 ### Who Hanzo counters
 
-[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Hanzo
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.5%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/valir.webp)Valir+1.5%](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/valir.webp)Valir+1.4%](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## Hanzo skins
 
@@ -503,7 +503,7 @@ Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is availab
 
 What is Hanzo’s win rate right now?
 
-49.50% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 8 December 2026.
+49.51% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -515,7 +515,7 @@ Tier D, #96 of 133 heroes and #21 among assassins. In professional games over th
 
 What is the best build for Hanzo?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sky Piercer and Malefic Roar, the Support emblem with Inspire, Wilderness Blessing and Killing Spree and Retribution. Ranked players who build Sky Piercer, Golden Staff and Corrosion Scythe first win 54.37% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sky Piercer and Malefic Roar, the Support emblem with Inspire, Wilderness Blessing and Killing Spree and Retribution. Ranked players who build Sky Piercer, Golden Staff and Corrosion Scythe first win 54.38% of matches.
 
 When was Hanzo last changed?
 

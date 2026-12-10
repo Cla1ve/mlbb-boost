@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.02% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.03% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-5.4%
+5.5%
 
 Mythical Glory, 7 days
 
--   [**#71**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#19**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.7%**![](/images/ranks/Legend.webp)Legend
-3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
@@ -367,8 +367,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/silvanna.webp)Silvanna+2.6%](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/zilong.webp)Zilong+2.3%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/yin.webp)Yin+1.9%](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/yin.webp)Yin+2.0%](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/vale.webp)Vale+1.8%](https://boostmlbb.ru/en/heroes/vale.html)
 
 ## Hilda skins
 
@@ -426,7 +426,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.02% at Mythical Glory over the last 7 days and 51.18% across all ranks over 30 days, as of 8 December 2026.
+49.03% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Hilda play?
 
@@ -434,11 +434,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #71 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 5.4%) and wins 49.0%.
+Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 5.5%) and wins 49.0%.
 
 What is the best build for Hilda?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.13% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.92% of matches.
 
 When was Hilda last changed?
 

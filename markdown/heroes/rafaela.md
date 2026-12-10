@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,40% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,39% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -62,7 +62,7 @@ B
 
 1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ B
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -360,7 +360,7 @@ B
 
 ### Кто контрит Рафаэль
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Рафаэль
 
@@ -370,9 +370,9 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+4,4%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,2%](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/atlas.webp)Атлас+3,9%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+3,3%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,2%](https://boostmlbb.ru/heroes/carmilla.html)
 -   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Рафаэль
@@ -437,7 +437,7 @@ B
 
 Кто контрит Рафаэль в MLBB?
 
-За последние 30 дней Рафаэль чаще всего обыгрывают Валир, Наталья, Марсель, Хилос и Чичи.
+За последние 30 дней Рафаэль чаще всего обыгрывают Валир, Наталья, Марсель, Хилос и Алиса.
 
 Как играть за Рафаэль?
 
@@ -445,11 +445,11 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,40% в Мифической славе за последние 7 дней и 53,95% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+53,39% в Мифической славе за последние 7 дней и 53,93% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (52%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (50%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
@@ -457,7 +457,7 @@ B
 
 Какая сборка на Рафаэль лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Фляга Оазиса», «Жезл снежной королевы», «Кровавые крылья» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка»; заклинание «Спринт». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Крылья королевы» выигрывают 61,63% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Фляга Оазиса», «Жезл снежной королевы», «Кровавые крылья» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка»; заклинание «Спринт». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Жезл снежной королевы» выигрывают 59,37% матчей.
 
 Когда последний раз меняли Рафаэль?
 

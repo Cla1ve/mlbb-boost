@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **52.3%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -313,10 +313,10 @@ Natalia has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/khufra.webp)Khufra+3.8%](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/khufra.webp)Khufra+3.5%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/hylos.webp)Hylos+3.3%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.4%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+3.2%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Natalia skins
 
@@ -344,7 +344,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-50.23% at Mythical Glory over the last 7 days and 51.25% across all ranks over 30 days, as of 8 December 2026.
+50.23% at Mythical Glory over the last 7 days and 51.26% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Natalia play?
 
@@ -356,7 +356,7 @@ Tier D, #112 of 133 heroes and #25 among assassins. In professional games over t
 
 What is the best build for Natalia?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 60.83% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 61.09% of matches.
 
 When was Natalia last changed?
 

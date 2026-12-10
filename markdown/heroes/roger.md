@@ -1,6 +1,6 @@
 ---
 title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,52% побед, тир D."
+description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 46,54% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
 ---
@@ -73,14 +73,14 @@ D
 -   [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### С кем Роджер выигрывает чаще
 
 -   [![](/images/heroes/ixia.webp)Иксия+2,5%](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Лейла+2,3%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Лейла+2,4%](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Лесли+2,2%](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/clint.webp)Клинт+2,0%](https://boostmlbb.ru/heroes/clint.html)
 
 ### Другие бойцы этой линии
 
@@ -294,16 +294,16 @@ D
 
 ### Кто контрит Роджера
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### С кем Роджер выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/ixia.webp)Иксия+2,5%](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Лейла+2,3%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Лейла+2,4%](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/lesley.webp)Лесли+2,2%](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/clint.webp)Клинт+2,0%](https://boostmlbb.ru/heroes/clint.html)
 
 ## Скины Роджера
 
@@ -341,7 +341,7 @@ D
 
 Кто контрит Роджера в MLBB?
 
-За последние 30 дней Роджера чаще всего обыгрывают Харли, Госсен, Сильвана, Инь и Хелкарт.
+За последние 30 дней Роджера чаще всего обыгрывают Харли, Госсен, Сильвана, Инь и Сабер.
 
 Как играть за Роджера?
 
@@ -349,7 +349,7 @@ D
 
 Какой процент побед у Роджера сейчас?
 
-46,52% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+46,54% в Мифической славе за последние 7 дней и 48,22% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Роджера?
 
@@ -361,4 +361,4 @@ D
 
 Какая сборка на Роджера лучшая?
 
-Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка», «Копье Великого дракона» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор» выигрывают 55,08% матчей.
+Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка», «Копье Великого дракона» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор» выигрывают 55,06% матчей.

@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.59% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.52% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.6%
+52.5%
 
 Pick rate
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **55.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
 
@@ -379,9 +379,9 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/terizla.webp)Terizla+2.3%](https://boostmlbb.ru/en/heroes/terizla.html)
 -   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.2%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## Sun skins
 
@@ -477,7 +477,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.59% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 8 December 2026.
+52.52% at Mythical Glory over the last 7 days and 54.03% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Sun play?
 
@@ -485,7 +485,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.8% of matches (banned in 62.0%) and wins 52.6%.
+Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.9% of matches (banned in 62.0%) and wins 52.5%.
 
 What is the best build for Sun?
 

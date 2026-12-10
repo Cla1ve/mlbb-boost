@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 49,37% побед, тир D."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 49,40% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -25,7 +25,7 @@ D
 
 Баны
 
-7,5%
+7,8%
 
 Мифическая слава, 7 дней
 
@@ -62,9 +62,9 @@ D
 
 1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Карину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -301,16 +301,16 @@ D
 
 ### Кого контрит Карина
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Карина выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+1,8%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Чип+1,7%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар+1,0%](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/joy.webp)Джой+2,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Чип+1,8%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,3%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар+1,1%](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ## Скины Карины
 
@@ -376,7 +376,7 @@ D
 
 Какой процент побед у Карины сейчас?
 
-49,37% в Мифической славе за последние 7 дней и 49,26% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+49,40% в Мифической славе за последние 7 дней и 49,31% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -384,11 +384,11 @@ D
 
 Стоит ли брать Карину в текущей мете?
 
-Тир D, 68-е место из 133 героев и 14-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 16,6% матчей (бан 7,5%) и выигрывает 49,4%.
+Тир D, 68-е место из 133 героев и 14-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 16,9% матчей (бан 7,8%) и выигрывает 49,4%.
 
 Какая сборка на Карину лучшая?
 
-Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,11% матчей.
+Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,15% матчей.
 
 Когда последний раз меняли Карину?
 

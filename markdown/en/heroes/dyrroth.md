@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.34% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.29% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **47.6%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dyrroth[All counters](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
--   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -351,7 +351,7 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who counters Dyrroth
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Who Dyrroth counters
 
@@ -361,10 +361,10 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lolita.webp)Lolita+2.2%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.1%](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Ling+1.9%](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.8%](https://boostmlbb.ru/en/heroes/minotaur.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.7%](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Dyrroth skins
 
@@ -418,7 +418,7 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 Who counters Dyrroth in MLBB?
 
-Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Moskov and Bruno.
+Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Valentina and Moskov.
 
 How do you play Dyrroth?
 
@@ -426,7 +426,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.34% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 8 December 2026.
+51.29% at Mythical Glory over the last 7 days and 49.43% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -438,7 +438,7 @@ Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the
 
 What is the best build for Dyrroth?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Hunter Strike and Brute Force Breastplate first win 55.96% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Hunter Strike and Rose Gold Meteor first win 54.17% of matches.
 
 When was Dyrroth last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.91% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.88% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -68,18 +68,18 @@ Mythical Glory, 7 days
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+-   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/joy.webp)Joy+2.3%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.5%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### More assassins on this lane
 
@@ -377,20 +377,20 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Who Fanny counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Best teammates for Fanny
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.3%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.5%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Fanny skins
 
@@ -426,7 +426,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Gloo, Yve, Clint and Kimmy.
+Over the last 30 days the toughest opponents are Gloo, Granger, Yve, Kimmy and Clint.
 
 How do you play Fanny?
 
@@ -434,7 +434,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.91% at Mythical Glory over the last 7 days and 42.89% across all ranks over 30 days, as of 8 December 2026.
+42.88% at Mythical Glory over the last 7 days and 42.89% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Fanny play?
 
@@ -446,4 +446,4 @@ Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Rose Gold Meteor first win 48.47% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.36% of matches.

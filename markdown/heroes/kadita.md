@@ -1,6 +1,6 @@
 ---
 title: "Кадита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 51,11% побед, тир D."
+description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 51,08% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kadita.html
 language: ru
 ---
@@ -63,9 +63,9 @@ D
 
 1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кадиту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -308,13 +308,13 @@ D
 
 ### Кто контрит Кадиту
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### С кем Кадита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/mathilda.webp)Матильда+1,9%](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/angela.webp)Ангела+1,9%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль+1,3%](https://boostmlbb.ru/heroes/rafaela.html)
@@ -405,7 +405,7 @@ D
 
 Кто контрит Кадиту в MLBB?
 
-За последние 30 дней Кадиту чаще всего обыгрывают Лолита, Иксия, Джонсон, Сильвана и Атлас.
+За последние 30 дней Кадиту чаще всего обыгрывают Лолита, Иксия, Джонсон, Сильвана и Одетта.
 
 Как играть за Кадиту?
 
@@ -413,7 +413,7 @@ D
 
 Какой процент побед у Кадиты сейчас?
 
-51,11% в Мифической славе за последние 7 дней и 50,89% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+51,08% в Мифической славе за последние 7 дней и 50,86% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Кадиты?
 
@@ -425,7 +425,7 @@ D
 
 Какая сборка на Кадиту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 56,72% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 56,93% матчей.
 
 Когда последний раз меняли Кадиту?
 

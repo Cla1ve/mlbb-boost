@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 8 декабря
+34 героя · Обновлено 9 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ S
 
 Победы, Легенда
 
-56,6%
+56,5%
 
 Сложность
 
@@ -81,11 +81,11 @@ S
 
 Победы, Эпик
 
-55,8%
+55,7%
 
 Победы, Легенда
 
-54,9%
+55,0%
 
 Сложность
 
@@ -185,16 +185,16 @@ C
 
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
-1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
-2.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/belerick.webp)Белерик55,3%](https://boostmlbb.ru/heroes/belerick.html)
+2.  [![](/images/heroes/masha.webp)Маша54,4%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша54,4%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Минситтар53,6%](https://boostmlbb.ru/heroes/minsitthar.html)
+3.  [![](/images/heroes/minsitthar.webp)Минситтар53,7%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
@@ -203,7 +203,7 @@ C
 
 ### ![](/images/mlbb/filters/mage.webp)Простые маги
 
-1.  [![](/images/heroes/valir.webp)Валир54,1%](https://boostmlbb.ru/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Валир54,0%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Горд52,5%](https://boostmlbb.ru/heroes/gord.html)
 3.  [![](/images/heroes/zetian.webp)Цзэтянь51,3%](https://boostmlbb.ru/heroes/zetian.html)
 4.  [![](/images/heroes/vale.webp)Вэйл51,3%](https://boostmlbb.ru/heroes/vale.html)
@@ -246,7 +246,7 @@ C
 
 55,3%
 
-56,6%
+56,5%
 
 0,3%
 
@@ -256,9 +256,9 @@ C
 
 10
 
-55,8%
+55,7%
 
-54,9%
+55,0%
 
 1,6%
 
@@ -280,9 +280,9 @@ C
 
 30
 
-53,0%
+52,9%
 
-56,2%
+56,0%
 
 0,5%
 
@@ -364,7 +364,7 @@ C
 
 30
 
-53,9%
+54,0%
 
 53,3%
 
@@ -376,7 +376,7 @@ C
 
 30
 
-52,5%
+52,4%
 
 52,5%
 
@@ -412,9 +412,9 @@ C
 
 20
 
-51,8%
+51,9%
 
-51,2%
+51,3%
 
 0,3%
 
@@ -454,18 +454,6 @@ C
 
 0,5%
 
-[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
-
-танк
-
-30
-
-51,3%
-
-51,2%
-
-0,3%
-
 [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 танк, боец
@@ -475,6 +463,18 @@ C
 50,9%
 
 51,6%
+
+0,3%
+
+[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+
+танк
+
+30
+
+51,3%
+
+51,2%
 
 0,3%
 
@@ -524,7 +524,7 @@ C
 
 50,2%
 
-1,7%
+1,6%
 
 [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
@@ -544,9 +544,9 @@ C
 
 30
 
-50,1%
+50,0%
 
-50,4%
+50,3%
 
 0,7%
 
@@ -580,7 +580,7 @@ C
 
 20
 
-49,8%
+49,7%
 
 50,0%
 
@@ -606,7 +606,7 @@ C
 
 49,4%
 
-50,0%
+49,9%
 
 0,8%
 
@@ -618,7 +618,7 @@ C
 
 50,1%
 
-49,1%
+49,2%
 
 1,3%
 

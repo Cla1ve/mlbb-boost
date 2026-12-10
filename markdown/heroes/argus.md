@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -421,7 +421,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 ### Кто контрит Аргуса
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Кого контрит Аргус
 
@@ -431,10 +431,10 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,3%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,4%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,8%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/chip.webp)Чип+1,6%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,5%](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Скины Аргуса
 
@@ -502,7 +502,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Кто контрит Аргуса в MLBB?
 
-За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Гвиневра и Сабер.
+За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Гвиневра и Арлотт.
 
 Как играть за Аргуса?
 
@@ -510,7 +510,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,33% в Мифической славе за последние 7 дней и 57,12% на всех рангах за 30 дней, данные на 8 декабря 2026 года.
+57,33% в Мифической славе за последние 7 дней и 57,14% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -522,7 +522,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какая сборка на Аргуса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка» и «Злобный рык»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Коса коррозии» и «Ярость берсерка» выигрывают 63,47% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка» и «Злобный рык»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Коса коррозии» и «Ярость берсерка» выигрывают 63,66% матчей.
 
 Когда последний раз меняли Аргуса?
 

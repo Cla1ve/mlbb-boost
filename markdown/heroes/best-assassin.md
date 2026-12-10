@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 8 декабря
+29 героев · Обновлено 9 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 49,8% побед и бан в 83,4% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 49,8% побед и бан в 83,3% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-83,4%
+83,3%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-46,3%
+46,4%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-8,8%
+8,6%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,8%
 
-83,4%
+83,3%
 
 71,2%
 
@@ -221,7 +221,7 @@ S
 
 2,0%
 
-46,3%
+46,4%
 
 76,3%
 
@@ -235,7 +235,7 @@ S
 
 1,3%
 
-8,8%
+8,6%
 
 67,6%
 
@@ -275,9 +275,9 @@ A
 
 48,9%
 
-2,5%
+2,4%
 
-3,9%
+4,1%
 
 28,4%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-48,6%
+48,5%
 
 0,6%
 
@@ -319,7 +319,7 @@ C
 
 0,9%
 
-17,3%
+17,6%
 
 3,4%
 
@@ -333,7 +333,7 @@ C
 
 2,1%
 
-6,8%
+7,0%
 
 2,1%
 
@@ -343,7 +343,7 @@ C
 
 C
 
-47,9%
+47,8%
 
 0,7%
 
@@ -389,7 +389,7 @@ D
 
 0,9%
 
-7,5%
+7,8%
 
 0,1%
 
@@ -493,11 +493,25 @@ D
 
 22
 
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+50,8%
+
+0,3%
+
+0,5%
+
+0,8%
+
+23
+
 [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
 D
 
-49,1%
+49,2%
 
 0,6%
 
@@ -505,31 +519,17 @@ D
 
 0,0%
 
-23
-
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-50,7%
-
-0,3%
-
-0,4%
-
-0,8%
-
 24
 
 [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 D
 
-44,9%
+44,8%
 
-0,2%
+0,3%
 
-0,5%
+0,6%
 
 3,9%
 
@@ -605,12 +605,12 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3009.webp)Удар охотникау 9 из 29](https://boostmlbb.ru/items/hunter-strike.html)
 -   [![](/images/mlbb/items/3001.webp)Злобный рыку 8 из 29](https://boostmlbb.ru/items/malefic-roar.html)
+-   [![](/images/mlbb/items/3009.webp)Удар охотникау 8 из 29](https://boostmlbb.ru/items/hunter-strike.html)
+-   [![](/images/mlbb/items/2013.webp)Топор войныу 7 из 29](https://boostmlbb.ru/items/war-axe.html)
 -   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 7 из 29](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/2013.webp)Топор войныу 6 из 29](https://boostmlbb.ru/items/war-axe.html)
 -   [![](/images/mlbb/items/3007.webp)Клинок семи морейу 6 из 29](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
--   [![](/images/mlbb/items/3102.webp)Священный кристаллу 5 из 29](https://boostmlbb.ru/items/holy-crystal.html)
+-   [![](/images/mlbb/items/3004.webp)Бесконечная битвау 5 из 29](https://boostmlbb.ru/items/endless-battle.html)
 
 Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Возмездие» у 16 и «Оцепенение» у 5. Эмблема убийцы у 16, эмблема мага у 7.
 
@@ -620,7 +620,7 @@ D
 
 1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
 2.  [![](/images/heroes/benedetta.webp)Бенедетта52,9%](https://boostmlbb.ru/heroes/benedetta.html)
-3.  [![](/images/heroes/natalia.webp)Наталья52,2%](https://boostmlbb.ru/heroes/natalia.html)
+3.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
 4.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Сабер50,4%](https://boostmlbb.ru/heroes/saber.html)
 6.  [![](/images/heroes/julian.webp)Джулиан50,2%](https://boostmlbb.ru/heroes/julian.html)
@@ -629,18 +629,18 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг16 из 29](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг15 из 29](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья7 из 29](https://boostmlbb.ru/heroes/natalia.html)
 3.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
 4.  [![](/images/heroes/yve.webp)Ив5 из 29](https://boostmlbb.ru/heroes/yve.html)
-5.  [![](/images/heroes/atlas.webp)Атлас4 из 29](https://boostmlbb.ru/heroes/atlas.html)
-6.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
+5.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
+6.  [![](/images/heroes/hanzo.webp)Ханзо4 из 29](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Частые вопросы
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 49,8% побед, бан в 83,4% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 8 декабря 2026 года.
+Хирара: тир S, 49,8% побед, бан в 83,3% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 9 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -648,12 +648,12 @@ D
 
 Каких убийц чаще всего банят?
 
-Хирара (83,4%), Нолан (46,3%) и Сабер (17,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (83,3%), Нолан (46,4%) и Сабер (17,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько убийц в Mobile Legends?
 
-29 из 133 героев на 8 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 133 героев на 9 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 
-В самой частой сборке героя чаще всего встречаются «Удар охотника» (у 9 из 29), «Злобный рык» (у 8 из 29) и «Пронзающий небеса» (у 7 из 29). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Злобный рык» (у 8 из 29), «Удар охотника» (у 8 из 29) и «Топор войны» (у 7 из 29). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

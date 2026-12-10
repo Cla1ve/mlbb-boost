@@ -47,17 +47,17 @@ Blade of the Heptaseas
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/nolan.webp)Нолан52,3%](https://boostmlbb.ru/heroes/nolan.html#build)
--   [![](/images/heroes/fanny.webp)Фанни48,5%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Броуди53,4%](https://boostmlbb.ru/heroes/brody.html#build)
--   [![](/images/heroes/chou.webp)Чу51,3%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/dyrroth.webp)Дариус60,8%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт53,8%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта53,9%](https://boostmlbb.ru/heroes/benedetta.html#build)
--   [![](/images/heroes/aldous.webp)Алдос59,0%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Наталья60,8%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/nolan.webp)Нолан52,4%](https://boostmlbb.ru/heroes/nolan.html#build)
+-   [![](/images/heroes/fanny.webp)Фанни45,4%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/brody.webp)Броуди56,0%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/chou.webp)Чу48,4%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/dyrroth.webp)Дариус57,4%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт53,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/benedetta.webp)Бенедетта54,1%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос58,9%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья61,1%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
--   [![](/images/heroes/jawhead.webp)Кусака56,5%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/jawhead.webp)Кусака56,7%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История
 

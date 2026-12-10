@@ -44,21 +44,20 @@ Parts cost 1,180, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha58.8%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/obsidia.webp)Obsidia55.3%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
+-   [![](/images/heroes/masha.webp)Masha59.0%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia57.7%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Melissa61.5%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa61.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Argus63.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/layla.webp)Layla54.6%](https://boostmlbb.ru/en/heroes/layla.html#build)
--   [![](/images/heroes/minsitthar.webp)Minsitthar56.5%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
--   [![](/images/heroes/julian.webp)Julian52.4%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.7%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/layla.webp)Layla54.5%](https://boostmlbb.ru/en/heroes/layla.html#build)
+-   [![](/images/heroes/julian.webp)Julian52.3%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.7%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/natan.webp)Natan54.1%](https://boostmlbb.ru/en/heroes/natan.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan49.9%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan61.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.1%](https://boostmlbb.ru/en/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.4%](https://boostmlbb.ru/en/heroes/zilong.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.3%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
 
@@ -84,4 +83,4 @@ What does Windtalker give?
 
 Which heroes build Windtalker?
 
-It is in the popular ranked builds of 15 heroes, among them Masha, Obsidia, Sun, Melissa, Miya and Argus.
+It is in the popular ranked builds of 14 heroes, among them Masha, Obsidia, Sun, Melissa, Miya and Argus.

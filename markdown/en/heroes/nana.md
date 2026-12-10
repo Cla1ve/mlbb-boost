@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.45% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.47% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -324,8 +324,8 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.5%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -395,7 +395,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.45% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 8 December 2026.
+45.47% at Mythical Glory over the last 7 days and 47.11% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Nana play?
 
@@ -407,7 +407,7 @@ Tier D, #132 of 133 heroes and #32 among mages. In professional games over the l
 
 What is the best build for Nana?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.99% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 51.02% of matches.
 
 When was Nana last changed?
 

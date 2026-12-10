@@ -172,7 +172,7 @@ place 8
 
 $4,700
 
-2025-05-25
+2025-06-15
 
 MPL Malaysia Season 15
 

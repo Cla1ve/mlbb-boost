@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.57% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.55% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.6%
+48.5%
 
 Pick rate
 
@@ -419,10 +419,10 @@ Enhanced his mobility and the controls of his Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/zhask.webp)Zhask+2.5%](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/lylia.webp)Lylia+2.3%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.2%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/zetian.webp)Zetian+2.1%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/zetian.webp)Zetian+2.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Harley skins
 
@@ -518,7 +518,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.57% at Mythical Glory over the last 7 days and 48.41% across all ranks over 30 days, as of 8 December 2026.
+48.55% at Mythical Glory over the last 7 days and 48.41% across all ranks over 30 days, as of 9 December 2026.
 
 What role and lane does Harley play?
 
@@ -526,11 +526,11 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.9%) and wins 48.6%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.9%) and wins 48.5%.
 
 What is the best build for Harley?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 44.94% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 44.92% of matches.
 
 When was Harley last changed?
 
