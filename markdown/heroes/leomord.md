@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№61**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№62**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -360,7 +360,7 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 ### Кого контрит Леоморд
 
@@ -463,7 +463,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Эйдора и Пополь и Купа.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Эйдора и Роджер.
 
 Как играть за Леоморда?
 
@@ -471,7 +471,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,20% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+50,20% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -479,7 +479,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 61-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 50,2%.
+Тир C, 62-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,2%) и выигрывает 50,2%.
 
 Какая сборка на Леоморда лучшая?
 

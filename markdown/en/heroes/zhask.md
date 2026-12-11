@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.69% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.1%**![](/images/ranks/Epic.webp)Epic
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -323,7 +323,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Zhask counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Zhask
 
@@ -392,7 +392,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.69% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 9 December 2026.
+51.74% at Mythical Glory over the last 7 days and 52.61% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Zhask play?
 

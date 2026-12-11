@@ -57,8 +57,8 @@ Glowing Wand
 -   [![](/images/heroes/selena.webp)Селена53,0%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,6%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,7%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,5%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,2%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,5%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина48,3%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/harley.webp)Харли50,1%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс55,4%](https://boostmlbb.ru/heroes/lunox.html#build)
@@ -68,12 +68,12 @@ Glowing Wand
 -   [![](/images/heroes/novaria.webp)Новария54,6%](https://boostmlbb.ru/heroes/novaria.html#build)
 -   [![](/images/heroes/cecilion.webp)Сесилион54,9%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита53,2%](https://boostmlbb.ru/heroes/kadita.html#build)
--   [![](/images/heroes/kagura.webp)Кагура52,1%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана54,9%](https://boostmlbb.ru/heroes/vexana.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура52,1%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,6%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша51,7%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/gord.webp)Горд56,0%](https://boostmlbb.ru/heroes/gord.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,7%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша51,7%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/odette.webp)Одетта56,0%](https://boostmlbb.ru/heroes/odette.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис57,3%](https://boostmlbb.ru/heroes/faramis.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл55,4%](https://boostmlbb.ru/heroes/vale.html#build)
@@ -121,4 +121,4 @@ Glowing Wand
 
 Каким героям собирать предмет «Пылающий жезл»?
 
-Предмет есть в популярных сборках 29 героев в рейтинге, среди них Чжусинь, Эйдора, Селена, Цзэтянь, Лилия и Глу.
+Предмет есть в популярных сборках 29 героев в рейтинге, среди них Чжусинь, Эйдора, Селена, Цзэтянь, Лилия и Валир.

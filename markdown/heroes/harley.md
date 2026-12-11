@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,55% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,48% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -30,7 +30,7 @@ B
 Мифическая слава, 7 дней
 
 -   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -63,15 +63,15 @@ B
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Харли
 
@@ -409,7 +409,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Кого контрит Харли
 
@@ -510,7 +510,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Джой, Мелисса и Горд.
+За последние 30 дней Харли чаще всего обыгрывают Алиса, Джой, Валир, Мелисса и Горд.
 
 Как играть за Харли?
 
@@ -518,7 +518,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,55% в Мифической славе за последние 7 дней и 48,41% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,48% в Мифической славе за последние 7 дней и 48,40% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Харли?
 

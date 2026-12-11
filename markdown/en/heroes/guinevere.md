@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.21% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.34% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.2%
+51.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.5%
+1.6%
 
 Mythical Glory, 7 days
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -353,7 +353,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.21% at Mythical Glory over the last 7 days and 51.14% across all ranks over 30 days, as of 9 December 2026.
+51.34% at Mythical Glory over the last 7 days and 51.16% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -361,7 +361,7 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 13.3% of matches (banned in 1.5%) and wins 51.2%.
+Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 13.8% of matches (banned in 1.6%) and wins 51.3%.
 
 What is the best build for Guinevere?
 

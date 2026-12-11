@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.93% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.89% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#103**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#23**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
--   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -346,7 +346,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Best teammates for Pharsa
 
@@ -379,7 +379,7 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Melissa, Diggie, Hanabi and Dyrroth.
+Over the last 30 days the toughest opponents are Lolita, Melissa, Hanabi, Diggie and Dyrroth.
 
 How do you play Pharsa?
 
@@ -387,7 +387,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.93% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 9 December 2026.
+46.89% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -395,7 +395,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #97 of 133 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 46.9%.
+Tier D, #103 of 133 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Pharsa?
 

@@ -60,17 +60,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
@@ -377,7 +377,7 @@ C
 
 ### Кто контрит Люнокс
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Люнокс
 
@@ -414,7 +414,7 @@ C
 
 Кто контрит Люнокс в MLBB?
 
-За последние 30 дней Люнокс чаще всего обыгрывают Глу, Кайя, Ванван, Карина и Эсмеральда.
+За последние 30 дней Люнокс чаще всего обыгрывают Глу, Ванван, Кайя, Карина и Эсмеральда.
 
 Как играть за Люнокс?
 
@@ -422,7 +422,7 @@ C
 
 Какой процент побед у Люнокс сейчас?
 
-51,99% в Мифической славе за последние 7 дней и 51,93% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+51,99% в Мифической славе за последние 7 дней и 51,98% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 

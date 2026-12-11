@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,52% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,42% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,5%
+52,4%
 
 Выбор
 
@@ -25,12 +25,12 @@ B
 
 Баны
 
-62,0%
+61,9%
 
 Мифическая слава, 7 дней
 
 -   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№8**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **55,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ B
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -368,7 +368,7 @@ B
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Кого контрит Сан
 
@@ -469,7 +469,7 @@ B
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Дигги, Харли, Сабер и Кэрри.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Дигги, Харли, Сабер и Лейла.
 
 Как играть за Сана?
 
@@ -477,7 +477,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,52% в Мифической славе за последние 7 дней и 54,03% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+52,42% в Мифической славе за последние 7 дней и 54,02% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -485,7 +485,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,9% матчей (бан 62,0%) и выигрывает 52,5%.
+Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,9% матчей (бан 61,9%) и выигрывает 52,4%.
 
 Какая сборка на Сана лучшая?
 

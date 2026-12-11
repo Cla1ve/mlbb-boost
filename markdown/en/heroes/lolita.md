@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 52.92% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.10% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.9%
+53.1%
 
 Pick rate
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **54.6%**![](/images/ranks/Epic.webp)Epic
 2.  **55.3%**![](/images/ranks/Legend.webp)Legend
 3.  **55.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **54.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
 
@@ -415,7 +415,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Even 
 
 What is Lolita’s win rate right now?
 
-52.92% at Mythical Glory over the last 7 days and 53.60% across all ranks over 30 days, as of 9 December 2026.
+53.10% at Mythical Glory over the last 7 days and 53.65% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Lolita play?
 
@@ -423,7 +423,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 52.9%.
+Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 53.1%.
 
 What is the best build for Lolita?
 

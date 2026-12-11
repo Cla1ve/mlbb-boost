@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 48,54% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 48,68% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,5%
+48,7%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,1%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№100**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№23**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№23**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№22**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
--   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -374,7 +374,7 @@ D
 
 ### Кто контрит Аврору
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### С кем Аврора выигрывает чаще
 
@@ -527,7 +527,7 @@ D
 
 Кто контрит Аврору в MLBB?
 
-За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Эйдора и Эстес.
+За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Эйдора и Фредрин.
 
 Как играть за Аврору?
 
@@ -535,7 +535,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-48,54% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,68% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -543,7 +543,7 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 100-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,1%) и выигрывает 48,5%.
+Тир D, 99-е место из 133 героев и 23-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,2%) и выигрывает 48,7%.
 
 Какая сборка на Аврору лучшая?
 

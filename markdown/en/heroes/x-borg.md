@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.84% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.86% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.8%
+48.9%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -380,7 +380,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-48.84% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 9 December 2026.
+48.86% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -388,7 +388,7 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #81 of 133 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 1.1%) and wins 48.8%.
+Tier D, #81 of 133 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 1.1%) and wins 48.9%.
 
 What is the best build for X.Borg?
 

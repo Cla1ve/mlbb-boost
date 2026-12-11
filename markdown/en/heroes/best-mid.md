@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mid laners
 
-30 heroes · Updated 9 December
+30 heroes · Updated 11 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Zhuxin, Kimmy and Eudora lead the mid laners right now. Zhuxin wins 49.7% of Mythical Glory games over 7 days and is banned in 0.4% of them. The list has 30 heroes, 6 of them in tier S or A.
+Zhuxin, Kimmy and Eudora lead the mid laners right now. Zhuxin wins 49.8% of Mythical Glory games over 7 days and is banned in 0.4% of them. The list has 30 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ A
 
 Win rate
 
-49.7%
+49.8%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-31.5%
+31.1%
 
 [
 
@@ -203,7 +203,7 @@ Pro
 
 A
 
-49.7%
+49.8%
 
 0.3%
 
@@ -235,7 +235,7 @@ A
 
 1.6%
 
-31.5%
+31.1%
 
 35.6%
 
@@ -249,7 +249,7 @@ A
 
 1.3%
 
-2.8%
+2.7%
 
 36.2%
 
@@ -291,7 +291,7 @@ B
 
 1.4%
 
-5.7%
+5.9%
 
 27.6%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-44.4%
+44.2%
 
 0.2%
 
@@ -315,11 +315,11 @@ B
 
 B
 
-52.4%
+52.5%
 
 0.6%
 
-35.4%
+35.7%
 
 9.3%
 
@@ -333,7 +333,7 @@ B
 
 0.7%
 
-7.7%
+7.5%
 
 14.7%
 
@@ -371,11 +371,11 @@ B
 
 C
 
-52.8%
-
-2.1%
+52.7%
 
 2.3%
+
+2.6%
 
 4.8%
 
@@ -385,11 +385,11 @@ C
 
 C
 
-48.2%
+48.1%
 
 1.2%
 
-2.2%
+2.3%
 
 5.2%
 
@@ -413,7 +413,7 @@ C
 
 D
 
-48.9%
+48.7%
 
 1.2%
 
@@ -431,25 +431,11 @@ D
 
 0.9%
 
-1.9%
+2.0%
 
 0.8%
 
 18
-
-[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
-
-D
-
-50.6%
-
-1.0%
-
-1.5%
-
-0.2%
-
-19
 
 [![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
 
@@ -463,13 +449,27 @@ D
 
 0.4%
 
+19
+
+[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
+
+D
+
+50.6%
+
+1.0%
+
+1.4%
+
+0.2%
+
 20
 
 [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 D
 
-51.1%
+51.2%
 
 0.8%
 
@@ -478,6 +478,34 @@ D
 0.0%
 
 21
+
+[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+
+D
+
+51.9%
+
+0.4%
+
+0.2%
+
+0.6%
+
+22
+
+[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
+
+D
+
+48.7%
+
+0.6%
+
+0.2%
+
+0.2%
+
+23
 
 [![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
@@ -490,34 +518,6 @@ D
 0.1%
 
 1.3%
-
-22
-
-[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
-
-D
-
-52.0%
-
-0.5%
-
-0.2%
-
-0.6%
-
-23
-
-[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
-
-D
-
-48.5%
-
-0.6%
-
-0.1%
-
-0.2%
 
 24
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49.3%
+49.2%
 
 0.3%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-46.1%
+46.2%
 
 0.4%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-46.0%
+46.1%
 
 0.1%
 
@@ -632,29 +632,29 @@ The three core items of every hero’s most common build. Spell: Flicker on 21 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/rafaela.webp)Rafaela54.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
-2.  [![](/images/heroes/valir.webp)Valir54.2%](https://boostmlbb.ru/en/heroes/valir.html)
+1.  [![](/images/heroes/rafaela.webp)Rafaela54.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
+2.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
 3.  [![](/images/heroes/zhask.webp)Zhask53.5%](https://boostmlbb.ru/en/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
 5.  [![](/images/heroes/cyclops.webp)Cyclops52.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
-6.  [![](/images/heroes/zetian.webp)Zetian52.0%](https://boostmlbb.ru/en/heroes/zetian.html)
+6.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Who beats mid laners
 
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita13 of 30](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Alice5 of 30](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
-4.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
-5.  [![](/images/heroes/odette.webp)Odette5 of 30](https://boostmlbb.ru/en/heroes/odette.html)
-6.  [![](/images/heroes/x-borg.webp)X.Borg5 of 30](https://boostmlbb.ru/en/heroes/x-borg.html)
+2.  [![](/images/heroes/alice.webp)Alice6 of 30](https://boostmlbb.ru/en/heroes/alice.html)
+3.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 30](https://boostmlbb.ru/en/heroes/fredrinn.html)
+4.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
+5.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
+6.  [![](/images/heroes/odette.webp)Odette5 of 30](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Frequently asked questions
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.7% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 9 December 2026.
+Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 11 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -662,11 +662,11 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (35.4%), Eudora (31.5%) and Rafaela (7.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (35.7%), Eudora (31.1%) and Rafaela (7.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-30 of 133 heroes as of 9 December 2026. The list has every hero that plays the mid lane, according to the game.
+30 of 133 heroes as of 11 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 

@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.37% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -61,18 +61,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.5%**![](/images/ranks/Epic.webp)Epic
-2.  **47.1%**![](/images/ranks/Legend.webp)Legend
-3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **47.2%**![](/images/ranks/Legend.webp)Legend
+3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -349,11 +349,11 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Chip counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Chip
 
@@ -422,7 +422,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Selena, Zilong, Mathilda and Lolita.
+Over the last 30 days the toughest opponents are Helcurt, Selena, Zilong, Lolita and Floryn.
 
 How do you play Chip?
 
@@ -430,7 +430,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Stronger 
 
 What is Chip’s win rate right now?
 
-48.37% at Mythical Glory over the last 7 days and 47.82% across all ranks over 30 days, as of 9 December 2026.
+48.40% at Mythical Glory over the last 7 days and 47.85% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Chip play?
 

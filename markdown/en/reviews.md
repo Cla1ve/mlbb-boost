@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1361 Reviews
+1364 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1361 published reviews with screenshots
+1364 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,85 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1361 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1364 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+K
+
+Booster
+
+Koldunishkawkwk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 80⭐
+
+лютый монстр с 100% вин
+
+Time1д 23ч 59м после оплаты
+
+11 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2364)
+
+Z
+
+Booster
+
+ZOMBIE
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Legend.webp)Легенда III, 2⭐
+
+Target![](/images/ranks/Legend.webp)Легенда II, 2⭐
+
+Все отлично, первый буст прошел замечательно, спасибо всем причастным
+
+Time2ч 50м после оплаты
+
+10 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2362)
+
+K
+
+Booster
+
+Kris
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 23⭐
+
+очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!! все оч понравилось :3
+
+Time2ч 19м после оплаты
+
+10 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2361)
 
 S
 
@@ -1556,83 +1634,3 @@ Time1д 21ч 14м после оплаты
 13 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2231)
-
-B
-
-Booster
-
-britanskiy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 81⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 140⭐
-
-Быстро и качественно!
-
-HeroХаябуса
-
-Time3д 52м после оплаты
-
-13 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2223)
-
-Y
-
-Booster
-
-Yandigo
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Буст был выполнен быстро и качественно, результатом очень довольна. Выдал три саваги и несколько маньяков, чудесно керрил 5 игр подряд. Очень рекомендую как бустера.
-
-Time1ч 48м после оплаты
-
-12 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2222)
-
-A
-
-Booster
-
-Amoral
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 65⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 77⭐
-
-Всё отлично, быстро нашли компромисс в ситуации, результатом полностью доволен. Спасибо, Amoral.
-
-Time19ч 58м после оплаты
-
-12 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2220)

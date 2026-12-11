@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.76% win rate, tier D."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-49.8%
+49.6%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#30**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -307,7 +307,7 @@ We're optimizing Yin's Ultimate experience by enhancing interaction within his d
 
 ### Who Yin counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Best teammates for Yin
 
@@ -416,7 +416,7 @@ Level "Charged Punch" first and take the ultimate whenever it is available. Stro
 
 What is Yin’s win rate right now?
 
-49.76% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 9 December 2026.
+49.64% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Yin play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Yin strong in the current meta?
 
-Tier D, #114 of 133 heroes and #39 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.6%) and wins 49.8%.
+Tier D, #114 of 133 heroes and #39 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.6%) and wins 49.6%.
 
 What is the best build for Yin?
 

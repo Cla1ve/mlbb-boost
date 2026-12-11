@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,13% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,20% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-55,1%
+55,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-0,9%
+1,0%
 
 Мифическая слава, 7 дней
 
@@ -59,11 +59,11 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **54,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **54,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -399,7 +399,7 @@ A
 
 ### Кого контрит Бруно
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Бруно выигрывает чаще
 
@@ -500,7 +500,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,13% в Мифической славе за последние 7 дней и 54,19% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+55,20% в Мифической славе за последние 7 дней и 54,24% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -508,7 +508,7 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 11,6% матчей (бан 0,9%) и выигрывает 55,1%.
+Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 11,8% матчей (бан 1,0%) и выигрывает 55,2%.
 
 Какая сборка на Бруно лучшая?
 

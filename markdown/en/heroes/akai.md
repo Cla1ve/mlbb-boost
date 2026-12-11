@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.78% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -64,12 +64,12 @@ Mythical Glory, 7 days
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Akai[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
@@ -317,7 +317,7 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who counters Akai
 
-[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Who Akai counters
 
@@ -436,7 +436,7 @@ Once the threat was settled and done, the master and disciple fish together by t
 
 Who counters Akai in MLBB?
 
-Over the last 30 days the toughest opponents are Alucard, Granger, Silvanna, Harith and Nana.
+Over the last 30 days the toughest opponents are Granger, Alucard, Silvanna, Harith and Nana.
 
 How do you play Akai?
 
@@ -444,7 +444,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.78% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 9 December 2026.
+49.79% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Akai play?
 

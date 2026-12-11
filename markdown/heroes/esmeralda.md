@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,61% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,60% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -367,7 +367,7 @@ S
 
 ### Кого контрит Эсмеральда
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### С кем Эсмеральда выигрывает чаще
 
@@ -408,7 +408,7 @@ S
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,61% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+46,60% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 

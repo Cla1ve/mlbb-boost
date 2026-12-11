@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,78% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -64,12 +64,12 @@ D
 2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Акая[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
@@ -317,7 +317,7 @@ D
 
 ### Кто контрит Акая
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### Кого контрит Акай
 
@@ -436,7 +436,7 @@ D
 
 Кто контрит Акая в MLBB?
 
-За последние 30 дней Акая чаще всего обыгрывают Алукард, Грейнджер, Сильвана, Харит и Нана.
+За последние 30 дней Акая чаще всего обыгрывают Грейнджер, Алукард, Сильвана, Харит и Нана.
 
 Как играть за Акая?
 
@@ -444,7 +444,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,78% в Мифической славе за последние 7 дней и 50,29% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+49,79% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Акая?
 

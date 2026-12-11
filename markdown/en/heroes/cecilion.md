@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#61**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#15**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cecilion[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -358,7 +358,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Best teammates for Cecilion
 
@@ -411,7 +411,7 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Grock and Cyclops.
+Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Cyclops and Phoveus.
 
 How do you play Cecilion?
 
@@ -419,7 +419,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.67% at Mythical Glory over the last 7 days and 50.56% across all ranks over 30 days, as of 9 December 2026.
+50.67% at Mythical Glory over the last 7 days and 50.55% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -427,7 +427,7 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #62 of 133 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.1%) and wins 50.7%.
+Tier C, #61 of 133 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.1%) and wins 50.7%.
 
 What is the best build for Cecilion?
 

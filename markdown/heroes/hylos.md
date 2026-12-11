@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,35% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -13,15 +13,15 @@ language: ru
 
 D
 
-![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/exp.webp)Линия опытав турнирах
+![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-47,4%
+47,5%
 
 Выбор
 
-0,3%
+0,2%
 
 Баны
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -322,11 +322,11 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Хилос
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### С кем Хилос выигрывает чаще
 
@@ -357,7 +357,7 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Вэйл, Нана, Инь и Сильвана.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Вэйл, Нана, Инь и Джонсон.
 
 Как играть за Хилоса?
 
@@ -365,15 +365,15 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-47,35% в Мифической славе за последние 7 дней и 48,58% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+47,51% в Мифической славе за последние 7 дней и 48,59% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (33%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме.
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 73-е место из 133 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 47,4%.
+Тир D, 73-е место из 133 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 47,5%.
 
 Какая сборка на Хилоса лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.43% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.39% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#83**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -64,14 +64,14 @@ Mythical Glory, 7 days
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -349,7 +349,7 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 ### Who counters Thamuz
 
-[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Thamuz counters
 
@@ -406,7 +406,7 @@ I will become the new sun of the Abyss, and my blood will ensure that the lava b
 
 Who counters Thamuz in MLBB?
 
-Over the last 30 days the toughest opponents are Alucard, Alice, Odette, Faramis and Saber.
+Over the last 30 days the toughest opponents are Alucard, Alice, Faramis, Odette and Saber.
 
 How do you play Thamuz?
 
@@ -414,7 +414,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.43% at Mythical Glory over the last 7 days and 48.82% across all ranks over 30 days, as of 9 December 2026.
+48.39% at Mythical Glory over the last 7 days and 48.80% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Thamuz play?
 

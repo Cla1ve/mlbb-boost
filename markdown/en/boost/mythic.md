@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,361**reviews on Telegram
+**1,364**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,6 +140,58 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+K
+
+Booster
+
+Koldunishkawkwk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 80⭐
+
+лютый монстр с 100% вин
+
+Time1д 23ч 59м после оплаты
+
+11 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2364)
+
+K
+
+Booster
+
+Kris
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 23⭐
+
+очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!! все оч понравилось :3
+
+Time2ч 19м после оплаты
+
+10 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2361)
+
 S
 
 Booster
@@ -165,58 +217,6 @@ Time7ч 55м после оплаты
 8 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2360)
-
-T
-
-Booster
-
-tomioka
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 52⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 65⭐
-
-Супер, быстро и чётко прошёл буст. Рекомендую
-
-Time5ч 56м после оплаты
-
-7 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2357)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-как всегда на высшем уровне
-
-Time23ч 50м после оплаты
-
-6 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2355)
 
 ## Price your route
 

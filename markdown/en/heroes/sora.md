@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.53% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.56% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.5%
+49.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.4%
+3.5%
 
 Mythical Glory, 7 days
 
@@ -460,7 +460,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.53% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 9 December 2026.
+49.56% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Sora play?
 
@@ -468,7 +468,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 3.4%) and wins 49.5%.
+Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.5%) and wins 49.6%.
 
 What is the best build for Sora?
 

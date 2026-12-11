@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-V
+K
 
 Booster
 
-VenomSkie.
+Kris
 
 Verified booster
 
@@ -106,19 +106,19 @@ Verified booster
 
 Client rating
 
-In a party
+Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 23⭐
 
-как всегда на высшем уровне
+очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!! все оч понравилось :3
 
-Time23ч 50м после оплаты
+Time2ч 19м после оплаты
 
-6 December 2026
+10 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2355)
+[Open review](https://t.me/Cla1ve_boost/2361)
 
 Р
 
@@ -146,11 +146,11 @@ Time1ч 54м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2282)
 
-Т
+V
 
 Booster
 
-Терпение
+VenomSkie.
 
 Verified booster
 
@@ -158,19 +158,19 @@ Verified booster
 
 Client rating
 
-Standard
+In a party
 
-Start![](/images/ranks/Mythic.webp)Мифик, 22⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 27⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Сделал все быстро, красава
+как всегда на высшем уровне
 
-Time2ч 40м после оплаты
+Time23ч 50м после оплаты
 
-4 December 2026
+6 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2351)
+[Open review](https://t.me/Cla1ve_boost/2355)
 
 ## Price your placement
 

@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.16% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **54.4%**![](/images/ranks/Legend.webp)Legend
+1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+2.  **54.5%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Edith[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -363,7 +363,7 @@ Slightly increased the hero's mid-to-late game mobility.
 
 ### Who counters Edith
 
-[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Edith counters
 
@@ -466,7 +466,7 @@ In between battles, the girl would detach from "Phylax" and gaze at the far dist
 
 Who counters Edith in MLBB?
 
-Over the last 30 days the toughest opponents are Harith, Alice, Silvanna, Faramis and Odette.
+Over the last 30 days the toughest opponents are Harith, Silvanna, Alice, Faramis and Odette.
 
 How do you play Edith?
 
@@ -474,7 +474,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.16% at Mythical Glory over the last 7 days and 53.10% across all ranks over 30 days, as of 9 December 2026.
+52.21% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Edith play?
 

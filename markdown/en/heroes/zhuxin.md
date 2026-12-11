@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.71% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.79% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.7%
+49.8%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -496,7 +496,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.71% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 9 December 2026.
+49.79% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -504,7 +504,7 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.4%) and wins 49.7%.
+Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.4%) and wins 49.8%.
 
 What is the best build for Zhuxin?
 

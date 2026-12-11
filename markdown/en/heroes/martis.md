@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.62% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#111**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#27**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#28**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -364,7 +364,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.62% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 9 December 2026.
+47.64% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Martis play?
 
@@ -372,7 +372,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #111 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.6%.
+Tier D, #111 of 133 heroes and #38 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.2%) and wins 47.6%.
 
 What is the best build for Martis?
 

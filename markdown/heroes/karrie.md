@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,68% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,67% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -63,7 +63,7 @@ D
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -413,7 +413,7 @@ D
 
 ### Кого контрит Кэрри
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### С кем Кэрри выигрывает чаще
 
@@ -452,7 +452,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,68% в Мифической славе за последние 7 дней и 49,25% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+49,67% в Мифической славе за последние 7 дней и 49,28% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -460,7 +460,7 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 75-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,7%) и выигрывает 49,7%.
+Тир D, 75-е место из 133 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Кэрри лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,35% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,41% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -25,12 +25,12 @@ C
 
 Баны
 
-17,6%
+18,4%
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№11**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№49**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Сабера
 
@@ -471,7 +471,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-53,35% в Мифической славе за последние 7 дней и 51,51% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+53,41% в Мифической славе за последние 7 дней и 51,53% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -479,7 +479,7 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 52-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 26,7% матчей (бан 17,6%) и выигрывает 53,4%.
+Тир C, 49-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,6% матчей (бан 18,4%) и выигрывает 53,4%.
 
 Какая сборка на Сабера лучшая?
 

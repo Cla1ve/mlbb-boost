@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.85% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.88% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -469,7 +469,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-47.85% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 9 December 2026.
+47.88% at Mythical Glory over the last 7 days and 48.59% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Claude play?
 

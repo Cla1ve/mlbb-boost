@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,30% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,3%
+49,2%
 
 Выбор
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -295,11 +295,11 @@ D
 
 ### Кто контрит Вэйла
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Кого контрит Вэйл
 
-[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Вэйл выигрывает чаще
 
@@ -332,7 +332,7 @@ D
 
 Кто контрит Вэйла в MLBB?
 
-За последние 30 дней Вэйла чаще всего обыгрывают Одетта, Эстес, Мелисса, Рафаэль и Сильвана.
+За последние 30 дней Вэйла чаще всего обыгрывают Одетта, Эстес, Мелисса, Рафаэль и Сабер.
 
 Как играть за Вэйла?
 
@@ -340,7 +340,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-49,30% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+49,22% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -348,7 +348,7 @@ D
 
 Стоит ли брать Вэйла в текущей мете?
 
-Тир D, 121-е место из 133 героев и 28-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 49,3%.
+Тир D, 121-е место из 133 героев и 28-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 49,2%.
 
 Какая сборка на Вэйла лучшая?
 

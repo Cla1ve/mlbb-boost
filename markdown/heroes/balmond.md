@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,32% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№34**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№35**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -313,7 +313,7 @@ D
 
 ### Кого контрит Бальмонд
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бальмонд выигрывает чаще
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,32% в Мифической славе за последние 7 дней и 46,42% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+45,30% в Мифической славе за последние 7 дней и 46,41% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 129-е место из 133 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 45,3%.
+Тир D, 129-е место из 133 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,2%) и выигрывает 45,3%.
 
 Какая сборка на Бальмонда лучшая?
 

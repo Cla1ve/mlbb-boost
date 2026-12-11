@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.34% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.37% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.3%
+53.4%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -303,7 +303,7 @@ Decreased Irithel's mid-to-late game damage potential.
 
 ### Who counters Irithel
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Who Irithel counters
 
@@ -392,7 +392,7 @@ Leo leaned against her, the feeling warm and familiar. Beneath her fingers, her 
 
 Who counters Irithel in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Yin, Beatrix, Benedetta and X.Borg.
+Over the last 30 days the toughest opponents are Wanwan, Yin, Beatrix, X.Borg and Benedetta.
 
 How do you play Irithel?
 
@@ -400,7 +400,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.34% at Mythical Glory over the last 7 days and 53.12% across all ranks over 30 days, as of 9 December 2026.
+53.37% at Mythical Glory over the last 7 days and 53.14% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Irithel play?
 
@@ -408,7 +408,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier D, #106 of 133 heroes and #19 among marksmen. In professional games over the last month Irithel is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.1%) and wins 53.3%.
+Tier D, #106 of 133 heroes and #19 among marksmen. In professional games over the last month Irithel is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.1%) and wins 53.4%.
 
 What is the best build for Irithel?
 

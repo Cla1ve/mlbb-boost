@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,22% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,57% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,2%
+45,6%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№115**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№31**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№29**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -61,19 +61,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **45,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -292,11 +292,11 @@ D
 
 ### Кто контрит Баксия
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Баксий выигрывает чаще
 
@@ -331,7 +331,7 @@ D
 
 Кто контрит Баксия в MLBB?
 
-За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Сабер, Алиса, Заск и Аргус.
+За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Сабер, Алиса, Чип и Минситтар.
 
 Как играть за Баксия?
 
@@ -339,7 +339,7 @@ D
 
 Какой процент побед у Баксия сейчас?
 
-45,22% в Мифической славе за последние 7 дней и 45,86% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+45,57% в Мифической славе за последние 7 дней и 45,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -347,7 +347,7 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 115-е место из 133 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 45,2%.
+Тир D, 115-е место из 133 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 45,6%.
 
 Какая сборка на Баксия лучшая?
 

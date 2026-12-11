@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.75% win rate, tier C."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.68% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -17,15 +17,15 @@ C
 
 Win rate
 
-52.8%
+52.7%
 
 Pick rate
 
-2.1%
+2.3%
 
 Ban rate
 
-2.3%
+2.6%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -344,7 +344,7 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 ### Who counters Xavier
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Who Xavier counters
 
@@ -421,7 +421,7 @@ Xavier said to himself, "This time, the choice is mine."
 
 Who counters Xavier in MLBB?
 
-Over the last 30 days the toughest opponents are Belerick, Atlas, Uranus, Gloo and Marcel.
+Over the last 30 days the toughest opponents are Belerick, Atlas, Uranus, Gloo and Barats.
 
 How do you play Xavier?
 
@@ -429,7 +429,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.75% at Mythical Glory over the last 7 days and 52.53% across all ranks over 30 days, as of 9 December 2026.
+52.68% at Mythical Glory over the last 7 days and 52.55% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Xavier play?
 
@@ -437,7 +437,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #47 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 23.8% of matches (banned in 2.3%) and wins 52.8%.
+Tier C, #47 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 25.2% of matches (banned in 2.6%) and wins 52.7%.
 
 What is the best build for Xavier?
 

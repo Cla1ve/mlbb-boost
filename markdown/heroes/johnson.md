@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,14% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 48,05% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,1%
+48,0%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,8%
+0,9%
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -62,9 +62,9 @@ D
 
 1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -301,7 +301,7 @@ D
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Джонсон выигрывает чаще
 
@@ -388,7 +388,7 @@ D
 
 Какой процент побед у Джонсона сейчас?
 
-48,14% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,05% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -396,7 +396,7 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 102-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,8%) и выигрывает 48,1%.
+Тир D, 101-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,5% матчей (бан 0,9%) и выигрывает 48,0%.
 
 Какая сборка на Джонсона лучшая?
 

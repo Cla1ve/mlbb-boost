@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 9 December
+29 heroes · Updated 11 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.8% of Mythical Glory games over 7 days and is banned in 83.3% of them. The list has 29 heroes, 6 of them in tier S or A.
+Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.9% of Mythical Glory games over 7 days and is banned in 83.1% of them. The list has 29 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-49.8%
+49.9%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-83.3%
+83.1%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-46.4%
+46.9%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-8.6%
+8.4%
 
 [
 
@@ -203,11 +203,11 @@ Pro
 
 S
 
-49.8%
+49.9%
 
 0.8%
 
-83.3%
+83.1%
 
 71.2%
 
@@ -221,7 +221,7 @@ S
 
 2.0%
 
-46.4%
+46.9%
 
 76.3%
 
@@ -235,11 +235,25 @@ S
 
 1.3%
 
-8.6%
+8.4%
 
 67.6%
 
 4
+
+[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+
+A
+
+42.8%
+
+0.8%
+
+1.7%
+
+43.1%
+
+5
 
 [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 
@@ -249,23 +263,9 @@ A
 
 1.3%
 
-2.8%
+2.7%
 
 36.2%
-
-5
-
-[![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
-
-A
-
-42.9%
-
-0.8%
-
-1.7%
-
-43.1%
 
 6
 
@@ -277,7 +277,7 @@ A
 
 2.4%
 
-4.1%
+4.3%
 
 28.4%
 
@@ -287,11 +287,11 @@ A
 
 B
 
-49.5%
+49.6%
 
 0.9%
 
-3.4%
+3.5%
 
 19.4%
 
@@ -319,7 +319,7 @@ C
 
 0.9%
 
-17.6%
+18.4%
 
 3.4%
 
@@ -331,9 +331,9 @@ C
 
 48.6%
 
-2.1%
+2.2%
 
-7.0%
+7.3%
 
 2.1%
 
@@ -367,20 +367,6 @@ C
 
 13
 
-[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
-
-C
-
-48.0%
-
-0.8%
-
-0.6%
-
-3.8%
-
-14
-
 [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 D
@@ -389,9 +375,23 @@ D
 
 0.9%
 
-7.8%
+8.2%
 
 0.1%
+
+14
+
+[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+
+C
+
+48.0%
+
+0.8%
+
+0.7%
+
+3.8%
 
 15
 
@@ -399,7 +399,7 @@ D
 
 D
 
-48.9%
+48.7%
 
 1.2%
 
@@ -417,7 +417,7 @@ D
 
 0.9%
 
-1.9%
+2.0%
 
 0.8%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-51.7%
+51.6%
 
 0.9%
 
@@ -451,25 +451,11 @@ D
 
 19
 
-[![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
-
-D
-
-46.7%
-
-0.5%
-
-2.8%
-
-—
-
-20
-
 [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 D
 
-51.4%
+51.3%
 
 0.5%
 
@@ -477,7 +463,7 @@ D
 
 0.6%
 
-21
+20
 
 [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
@@ -487,9 +473,23 @@ D
 
 0.4%
 
-3.1%
+3.2%
 
 0.1%
+
+21
+
+[![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+
+D
+
+46.7%
+
+0.5%
+
+2.9%
+
+—
 
 22
 
@@ -497,11 +497,11 @@ D
 
 D
 
-50.8%
+50.5%
 
-0.3%
+0.4%
 
-0.5%
+0.6%
 
 0.8%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49.2%
+49.3%
 
 0.6%
 
@@ -525,11 +525,11 @@ D
 
 D
 
-44.8%
+44.7%
 
 0.3%
 
-0.6%
+0.8%
 
 3.9%
 
@@ -553,9 +553,9 @@ D
 
 D
 
-49.8%
+49.6%
 
-0.3%
+0.4%
 
 0.6%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-42.1%
+42.0%
 
 0.5%
 
@@ -629,18 +629,18 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/x-borg.webp)X.Borg15 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)X.Borg16 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Natalia7 of 29](https://boostmlbb.ru/en/heroes/natalia.html)
 3.  [![](/images/heroes/ixia.webp)Ixia5 of 29](https://boostmlbb.ru/en/heroes/ixia.html)
 4.  [![](/images/heroes/yve.webp)Yve5 of 29](https://boostmlbb.ru/en/heroes/yve.html)
-5.  [![](/images/heroes/benedetta.webp)Benedetta4 of 29](https://boostmlbb.ru/en/heroes/benedetta.html)
-6.  [![](/images/heroes/hanzo.webp)Hanzo4 of 29](https://boostmlbb.ru/en/heroes/hanzo.html)
+5.  [![](/images/heroes/atlas.webp)Atlas4 of 29](https://boostmlbb.ru/en/heroes/atlas.html)
+6.  [![](/images/heroes/benedetta.webp)Benedetta4 of 29](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Frequently asked questions
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 49.8% win rate, banned in 83.3% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 9 December 2026.
+Hirara: tier S, 49.9% win rate, banned in 83.1% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 11 December 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -648,11 +648,11 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (83.3%), Nolan (46.4%) and Saber (17.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (83.1%), Nolan (46.9%) and Saber (18.4%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 9 December 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 11 December 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 

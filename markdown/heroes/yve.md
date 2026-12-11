@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,18% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 51,20% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№46**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№12**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -63,7 +63,7 @@ B
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -388,7 +388,7 @@ B
 
 ### Кто контрит Ив
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Ив
 
@@ -451,7 +451,7 @@ B
 
 Кто контрит Ив в MLBB?
 
-За последние 30 дней Ив чаще всего обыгрывают Лолита, Бартс, Икс.Борг, Хилос и Алиса.
+За последние 30 дней Ив чаще всего обыгрывают Лолита, Бартс, Икс.Борг, Бальмонд и Алиса.
 
 Как играть за Ив?
 
@@ -459,7 +459,7 @@ B
 
 Какой процент побед у Ив сейчас?
 
-51,18% в Мифической славе за последние 7 дней и 51,54% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+51,20% в Мифической славе за последние 7 дней и 51,50% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ив?
 
@@ -467,7 +467,7 @@ B
 
 Стоит ли брать Ив в текущей мете?
 
-Тир B, 46-е место из 133 героев и 13-е среди магов. В турнирах за последний месяц Ив берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 51,2%.
+Тир B, 45-е место из 133 героев и 13-е среди магов. В турнирах за последний месяц Ив берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 51,2%.
 
 Какая сборка на Ив лучшая?
 

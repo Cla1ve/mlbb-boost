@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-8.6%
+8.4%
 
 Mythical Glory, 7 days
 
 -   [**#12**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#4**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#4**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -402,6 +402,10 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 [![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
+### Who Paquito counters
+
+[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+
 ### Best teammates for Paquito
 
 Win rate gain with this hero on the team, 30 days.
@@ -465,7 +469,7 @@ Level "Jab" first and take the ultimate whenever it is available. Stronger early
 
 What is Paquito’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 9 December 2026.
+50.14% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Paquito play?
 
@@ -473,7 +477,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.4% of matches (banned in 8.6%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.1% of matches (banned in 8.4%) and wins 50.1%.
 
 What is the best build for Paquito?
 

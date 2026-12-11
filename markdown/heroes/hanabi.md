@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,58% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,56% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№52**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ C
 1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -398,7 +398,7 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Кого контрит Ханаби
 
@@ -483,7 +483,7 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Чип и Акай.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Акай и Чип.
 
 Как играть за Ханаби?
 
@@ -491,7 +491,7 @@ C
 
 Какой процент побед у Ханаби сейчас?
 
-51,58% в Мифической славе за последние 7 дней и 52,93% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+51,56% в Мифической славе за последние 7 дней и 52,94% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -499,7 +499,7 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 50-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,0% матчей (бан 1,9%) и выигрывает 51,6%.
+Тир C, 52-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,0% матчей (бан 1,9%) и выигрывает 51,6%.
 
 Какая сборка на Ханаби лучшая?
 

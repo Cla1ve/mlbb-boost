@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,39% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,36% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -25,7 +25,7 @@ B
 
 Баны
 
-7,7%
+7,5%
 
 Мифическая слава, 7 дней
 
@@ -60,16 +60,16 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Рафаэль[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
@@ -360,7 +360,7 @@ B
 
 ### Кто контрит Рафаэль
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Рафаэль
 
@@ -437,7 +437,7 @@ B
 
 Кто контрит Рафаэль в MLBB?
 
-За последние 30 дней Рафаэль чаще всего обыгрывают Валир, Наталья, Марсель, Хилос и Алиса.
+За последние 30 дней Рафаэль чаще всего обыгрывают Наталья, Валир, Марсель, Хилос и Алиса.
 
 Как играть за Рафаэль?
 
@@ -445,15 +445,15 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,39% в Мифической славе за последние 7 дней и 53,93% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+53,36% в Мифической славе за последние 7 дней и 53,90% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (50%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (43%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 41-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,1% матчей (бан 7,7%) и выигрывает 53,4%.
+Тир B, 41-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,7% игр; в Мифической славе за 7 дней герой попадает в драфт 14,8% матчей (бан 7,5%) и выигрывает 53,4%.
 
 Какая сборка на Рафаэль лучшая?
 

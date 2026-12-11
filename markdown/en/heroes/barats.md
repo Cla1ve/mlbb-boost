@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.01% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.02% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.3%
+2.2%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Barats[All counters](https://boostmlbb.ru/#draft)
 
@@ -325,7 +325,7 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 ### Who Barats counters
 
-[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Barats
 
@@ -396,7 +396,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.01% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 9 December 2026.
+52.02% at Mythical Glory over the last 7 days and 51.70% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Barats play?
 
@@ -404,7 +404,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 2.3%) and wins 52.0%.
+Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 2.2%) and wins 52.0%.
 
 What is the best build for Barats?
 

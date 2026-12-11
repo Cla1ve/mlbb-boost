@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№88**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№87**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -375,7 +375,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -440,7 +440,7 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Пополь и Купа, Вэйл и Аргус.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Пополь и Купа и Аргус.
 
 Как играть за Лапу-Лапу?
 
@@ -448,7 +448,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,12% в Мифической славе за последние 7 дней и 47,80% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+47,12% в Мифической славе за последние 7 дней и 47,77% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -456,7 +456,7 @@ D
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 88-е место из 133 героев и 29-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,1%) и выигрывает 47,1%.
+Тир D, 87-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,1%.
 
 Какая сборка на Лапу-Лапу лучшая?
 

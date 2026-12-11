@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,84% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,71% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,8%
+44,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,6%
+0,8%
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -362,7 +362,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### С кем Матильда выигрывает чаще
 
@@ -431,7 +431,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какой процент побед у Матильды сейчас?
 
-44,84% в Мифической славе за последние 7 дней и 44,60% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+44,71% в Мифической славе за последние 7 дней и 44,62% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -439,7 +439,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 103-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 44,8%.
+Тир D, 102-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,8%) и выигрывает 44,7%.
 
 Какая сборка на Матильду лучшая?
 

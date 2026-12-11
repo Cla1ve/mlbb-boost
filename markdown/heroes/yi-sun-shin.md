@@ -1,6 +1,6 @@
 ---
 title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,38% побед, тир C."
+description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,36% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
 ---
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№13**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,9 +61,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Ли Сун-Сина
 
@@ -452,7 +452,7 @@ C
 
 Какой процент побед у Ли Сун-Сина сейчас?
 
-48,38% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,36% в Мифической славе за последние 7 дней и 48,73% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ли Сун-Сина?
 
@@ -460,7 +460,7 @@ C
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир C, 66-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,4%) и выигрывает 48,4%.
+Тир C, 65-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,8% матчей (бан 1,4%) и выигрывает 48,4%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 

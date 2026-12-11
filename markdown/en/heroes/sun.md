@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.52% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.42% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.5%
+52.4%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-62.0%
+61.9%
 
 Mythical Glory, 7 days
 
 -   [**#32**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#8**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#8**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.8%**![](/images/ranks/Legend.webp)Legend
+2.  **55.9%**![](/images/ranks/Legend.webp)Legend
 3.  **55.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+-   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -368,7 +368,7 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who counters Sun
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Who Sun counters
 
@@ -469,7 +469,7 @@ Sometimes, Sun would still get lost in thought, not realizing whether a few mome
 
 Who counters Sun in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Diggie, Harley, Saber and Karrie.
+Over the last 30 days the toughest opponents are Jawhead, Diggie, Harley, Saber and Layla.
 
 How do you play Sun?
 
@@ -477,7 +477,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.52% at Mythical Glory over the last 7 days and 54.03% across all ranks over 30 days, as of 9 December 2026.
+52.42% at Mythical Glory over the last 7 days and 54.02% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Sun play?
 
@@ -485,7 +485,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.9% of matches (banned in 62.0%) and wins 52.5%.
+Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.9% of matches (banned in 61.9%) and wins 52.4%.
 
 What is the best build for Sun?
 

@@ -45,9 +45,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/eudora.webp)Eudora54.6%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina52.2%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/yve.webp)Yve52.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa53.2%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora54.5%](https://boostmlbb.ru/en/heroes/aurora.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda52.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa53.2%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis57.7%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/nana.webp)Nana52.4%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
@@ -75,4 +75,4 @@ What does Blood Wings give?
 
 Which heroes build Blood Wings?
 
-It is in the popular ranked builds of 8 heroes, among them Eudora, Valentina, Yve, Pharsa, Aurora and Mathilda.
+It is in the popular ranked builds of 8 heroes, among them Eudora, Valentina, Yve, Aurora, Mathilda and Pharsa.

@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,26% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,24% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,3%
+48,2%
 
 Выбор
 
@@ -311,7 +311,7 @@ D
 
 ### Кого контрит Лейла
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Лейла выигрывает чаще
 
@@ -384,7 +384,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,26% в Мифической славе за последние 7 дней и 49,45% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,24% в Мифической славе за последние 7 дней и 49,44% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -392,7 +392,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 84-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,6% матчей (бан 0,6%) и выигрывает 48,3%.
+Тир D, 84-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,6% матчей (бан 0,6%) и выигрывает 48,2%.
 
 Какая сборка на Лейлу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.70% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-51.7%
+51.9%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.7%**![](/images/ranks/Legend.webp)Legend
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
 
@@ -368,7 +368,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.70% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 9 December 2026.
+51.87% at Mythical Glory over the last 7 days and 51.64% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Bane play?
 
@@ -376,7 +376,7 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #110 of 133 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.1%) and wins 51.7%.
+Tier D, #110 of 133 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.1%) and wins 51.9%.
 
 What is the best build for Bane?
 

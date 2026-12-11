@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 55,97% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,04% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№70**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№18**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -300,7 +300,7 @@ D
 
 ### Кого контрит Дигги
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Дигги выигрывает чаще
 
@@ -339,7 +339,7 @@ D
 
 Какой процент побед у Дигги сейчас?
 
-55,97% в Мифической славе за последние 7 дней и 54,84% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+56,04% в Мифической славе за последние 7 дней и 54,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -347,7 +347,7 @@ D
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир D, 71-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 6,2%) и выигрывает 56,0%.
+Тир D, 70-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 6,2%) и выигрывает 56,0%.
 
 Какая сборка на Дигги лучшая?
 

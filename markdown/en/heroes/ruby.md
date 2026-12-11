@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.09% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -410,7 +410,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.09% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 9 December 2026.
+49.06% at Mythical Glory over the last 7 days and 49.16% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Ruby play?
 
@@ -418,7 +418,7 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier D, #87 of 133 heroes and #28 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.1%.
+Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.1%.
 
 What is the best build for Ruby?
 

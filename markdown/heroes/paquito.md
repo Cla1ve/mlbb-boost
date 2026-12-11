@@ -25,12 +25,12 @@ S
 
 Баны
 
-8,6%
+8,4%
 
 Мифическая слава, 7 дней
 
 -   [**№12**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№4**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№4**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ S
 
 1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -402,6 +402,10 @@ S
 
 [![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
+### Кого контрит Пакито
+
+[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+
 ### С кем Пакито выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -465,7 +469,7 @@ S
 
 Какой процент побед у Пакито сейчас?
 
-50,14% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+50,14% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 
@@ -473,7 +477,7 @@ S
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир S, 12-е место из 133 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 67,6% игр; в Мифической славе за 7 дней герой попадает в драфт 21,4% матчей (бан 8,6%) и выигрывает 50,1%.
+Тир S, 12-е место из 133 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 67,6% игр; в Мифической славе за 7 дней герой попадает в драфт 21,1% матчей (бан 8,4%) и выигрывает 50,1%.
 
 Какая сборка на Пакито лучшая?
 

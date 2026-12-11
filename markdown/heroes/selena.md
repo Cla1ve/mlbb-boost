@@ -25,13 +25,13 @@ A
 
 Баны
 
-2,8%
+2,7%
 
 Мифическая слава, 7 дней
 
--   [**№21**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№22**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№6**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№4**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ A
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -351,7 +351,7 @@ A
 
 ### Кто контрит Селену
 
-[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Кого контрит Селена
 
@@ -388,7 +388,7 @@ A
 
 Кто контрит Селену в MLBB?
 
-За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Икс.Борг, Хелкарт и Вэйл.
+За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Хелкарт, Икс.Борг и Вэйл.
 
 Как играть за Селену?
 
@@ -396,7 +396,7 @@ A
 
 Какой процент побед у Селены сейчас?
 
-48,30% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,30% в Мифической славе за последние 7 дней и 48,70% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Селены?
 
@@ -404,7 +404,7 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 21-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Селену берут или банят в 36,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 2,8%) и выигрывает 48,3%.
+Тир A, 22-е место из 133 героев и 5-е среди убийц. В турнирах за последний месяц Селену берут или банят в 36,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 2,7%) и выигрывает 48,3%.
 
 Какая сборка на Селену лучшая?
 

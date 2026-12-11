@@ -52,8 +52,8 @@ Blade of the Heptaseas
 -   [![](/images/heroes/brody.webp)Броуди56,0%](https://boostmlbb.ru/heroes/brody.html#build)
 -   [![](/images/heroes/chou.webp)Чу48,4%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус57,4%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт53,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта54,1%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт53,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,9%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья61,1%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
@@ -83,4 +83,4 @@ Blade of the Heptaseas
 
 Каким героям собирать предмет «Клинок семи морей»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Хелкарт.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Бенедетта.

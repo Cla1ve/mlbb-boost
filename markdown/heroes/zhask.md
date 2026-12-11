@@ -1,6 +1,6 @@
 ---
 title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,69% побед, тир D."
+description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -323,7 +323,7 @@ D
 
 ### Кого контрит Заск
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Заск выигрывает чаще
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Заска сейчас?
 
-51,69% в Мифической славе за последние 7 дней и 52,60% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+51,74% в Мифической славе за последние 7 дней и 52,61% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Заска?
 

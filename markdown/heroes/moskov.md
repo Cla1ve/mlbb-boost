@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,97% побед, тир C."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,95% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
+2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -383,7 +383,7 @@ C
 
 ### Кого контрит Москов
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### С кем Москов выигрывает чаще
 
@@ -470,7 +470,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-50,97% в Мифической славе за последние 7 дней и 50,29% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+50,95% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -478,7 +478,7 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 56-е место из 133 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 0,2%) и выигрывает 51,0%.
+Тир C, 56-е место из 133 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 0,2%) и выигрывает 51,0%.
 
 Какая сборка на Москова лучшая?
 

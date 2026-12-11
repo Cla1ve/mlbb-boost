@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T15:02:16.692Z",
+  "checkedAt": "2026-12-11T18:21:22.260Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -283,11 +283,50 @@
     }
   ],
   "reviewStats": {
-    "count": 1361,
+    "count": 1364,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2424,
+      "rating": 5,
+      "text": "лютый монстр с 100% вин",
+      "messageLink": "https://t.me/Cla1ve_boost/2364",
+      "boostType": "party",
+      "rankFrom": "Мифическая честь, 40⭐",
+      "rankTo": "Мифическая слава, 80⭐",
+      "hero": null,
+      "duration": "1д 23ч 59м после оплаты",
+      "booster": "Koldunishkawkwk",
+      "published": "2026-12-11"
+    },
+    {
+      "id": 2422,
+      "rating": 5,
+      "text": "Все отлично, первый буст прошел замечательно, спасибо всем причастным",
+      "messageLink": "https://t.me/Cla1ve_boost/2362",
+      "boostType": "standard",
+      "rankFrom": "Легенда III, 2⭐",
+      "rankTo": "Легенда II, 2⭐",
+      "hero": null,
+      "duration": "2ч 50м после оплаты",
+      "booster": "ZOMBIE",
+      "published": "2026-12-10"
+    },
+    {
+      "id": 2421,
+      "rating": 5,
+      "text": "очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!!\nвсе оч понравилось :3",
+      "messageLink": "https://t.me/Cla1ve_boost/2361",
+      "boostType": "standard",
+      "rankFrom": "Мифик, 18⭐",
+      "rankTo": "Мифик, 23⭐",
+      "hero": null,
+      "duration": "2ч 19м после оплаты",
+      "booster": "Kris",
+      "published": "2026-12-10"
+    },
     {
       "id": 2420,
       "rating": 5,
@@ -1028,45 +1067,6 @@
       "duration": "1д 21ч 14м после оплаты",
       "booster": "Izy",
       "published": "2026-11-13"
-    },
-    {
-      "id": 2311,
-      "rating": 5,
-      "text": "Быстро и качественно!",
-      "messageLink": "https://t.me/Cla1ve_boost/2223",
-      "boostType": "hero",
-      "rankFrom": "Мифическая слава, 81⭐",
-      "rankTo": "Мифический бессмертный, 140⭐",
-      "hero": "Хаябуса",
-      "duration": "3д 52м после оплаты",
-      "booster": "britanskiy",
-      "published": "2026-11-13"
-    },
-    {
-      "id": 2310,
-      "rating": 5,
-      "text": "Буст был выполнен быстро и качественно, результатом очень довольна. Выдал три саваги и несколько маньяков, чудесно керрил 5 игр подряд. Очень рекомендую как бустера.",
-      "messageLink": "https://t.me/Cla1ve_boost/2222",
-      "boostType": "party",
-      "rankFrom": "Мифик, 20⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": null,
-      "duration": "1ч 48м после оплаты",
-      "booster": "Yandigo",
-      "published": "2026-11-12"
-    },
-    {
-      "id": 2308,
-      "rating": 5,
-      "text": "Всё отлично, быстро нашли компромисс в ситуации, результатом полностью доволен. Спасибо, Amoral.",
-      "messageLink": "https://t.me/Cla1ve_boost/2220",
-      "boostType": "standard",
-      "rankFrom": "Мифическая слава, 65⭐",
-      "rankTo": "Мифическая слава, 77⭐",
-      "hero": null,
-      "duration": "19ч 58м после оплаты",
-      "booster": "Amoral",
-      "published": "2026-11-12"
     }
   ]
 }

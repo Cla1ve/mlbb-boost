@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,28% побед, тир D."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,3%
+51,2%
 
 Выбор
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -326,7 +326,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 ### Кто контрит Натана
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Натан
 
@@ -415,7 +415,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Кто контрит Натана в MLBB?
 
-За последние 30 дней Натана чаще всего обыгрывают Сан, Глу, Заск, Эсмеральда и Джонсон.
+За последние 30 дней Натана чаще всего обыгрывают Сан, Глу, Заск, Эсмеральда и Пополь и Купа.
 
 Как играть за Натана?
 
@@ -423,7 +423,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Какой процент побед у Натана сейчас?
 
-51,28% в Мифической славе за последние 7 дней и 51,28% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+51,23% в Мифической славе за последние 7 дней и 51,27% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -431,7 +431,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Стоит ли брать Натана в текущей мете?
 
-Тир D, 105-е место из 133 героев и 18-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,3%.
+Тир D, 105-е место из 133 героев и 18-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 51,2%.
 
 Какая сборка на Натана лучшая?
 

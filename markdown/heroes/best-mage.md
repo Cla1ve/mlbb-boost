@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие маги MLBB
 
-32 героя · Обновлено 9 декабря
+32 героя · Обновлено 11 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -81,7 +81,7 @@ A
 
 Победы
 
-49,7%
+49,8%
 
 Выбор
 
@@ -217,7 +217,7 @@ S
 
 A
 
-49,7%
+49,8%
 
 0,3%
 
@@ -263,7 +263,7 @@ A
 
 1,6%
 
-31,5%
+31,1%
 
 35,6%
 
@@ -277,7 +277,7 @@ A
 
 1,3%
 
-2,8%
+2,7%
 
 36,2%
 
@@ -319,7 +319,7 @@ B
 
 1,4%
 
-5,7%
+5,9%
 
 27,6%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-44,4%
+44,2%
 
 0,2%
 
@@ -385,11 +385,11 @@ B
 
 C
 
-52,8%
-
-2,1%
+52,7%
 
 2,3%
+
+2,6%
 
 4,8%
 
@@ -399,9 +399,9 @@ C
 
 C
 
-48,5%
+48,4%
 
-0,2%
+0,3%
 
 0,1%
 
@@ -413,11 +413,11 @@ C
 
 C
 
-48,2%
+48,1%
 
 1,2%
 
-2,2%
+2,3%
 
 5,2%
 
@@ -445,25 +445,11 @@ D
 
 0,9%
 
-1,9%
+2,0%
 
 0,8%
 
 19
-
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-D
-
-50,6%
-
-1,0%
-
-1,5%
-
-0,2%
-
-20
 
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
@@ -477,13 +463,27 @@ D
 
 0,4%
 
+20
+
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+D
+
+50,6%
+
+1,0%
+
+1,4%
+
+0,2%
+
 21
 
 [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 D
 
-51,1%
+51,2%
 
 0,8%
 
@@ -492,6 +492,34 @@ D
 0,0%
 
 22
+
+[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+
+D
+
+51,9%
+
+0,4%
+
+0,2%
+
+0,6%
+
+23
+
+[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
+
+D
+
+48,7%
+
+0,6%
+
+0,2%
+
+0,2%
+
+24
 
 [![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
@@ -504,34 +532,6 @@ D
 0,1%
 
 1,3%
-
-23
-
-[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
-
-D
-
-52,0%
-
-0,5%
-
-0,2%
-
-0,6%
-
-24
-
-[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
-
-D
-
-48,5%
-
-0,6%
-
-0,1%
-
-0,2%
 
 25
 
@@ -553,9 +553,9 @@ D
 
 D
 
-51,7%
+51,9%
 
-0,5%
+0,4%
 
 0,1%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49,3%
+49,2%
 
 0,3%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-46,1%
+46,2%
 
 0,4%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-46,0%
+46,1%
 
 0,1%
 
@@ -660,11 +660,11 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/valir.webp)Валир54,2%](https://boostmlbb.ru/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Валир54,1%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Заск53,5%](https://boostmlbb.ru/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Горд52,6%](https://boostmlbb.ru/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Циклоп52,5%](https://boostmlbb.ru/heroes/cyclops.html)
-5.  [![](/images/heroes/zetian.webp)Цзэтянь52,0%](https://boostmlbb.ru/heroes/zetian.html)
+5.  [![](/images/heroes/zetian.webp)Цзэтянь51,9%](https://boostmlbb.ru/heroes/zetian.html)
 6.  [![](/images/heroes/bane.webp)Бэйн51,6%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Кто обыгрывает магов
@@ -674,15 +674,15 @@ D
 1.  [![](/images/heroes/lolita.webp)Лолита15 из 32](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
 3.  [![](/images/heroes/odette.webp)Одетта6 из 32](https://boostmlbb.ru/heroes/odette.html)
-4.  [![](/images/heroes/barats.webp)Бартс5 из 32](https://boostmlbb.ru/heroes/barats.html)
-5.  [![](/images/heroes/alice.webp)Алиса4 из 32](https://boostmlbb.ru/heroes/alice.html)
-6.  [![](/images/heroes/atlas.webp)Атлас4 из 32](https://boostmlbb.ru/heroes/atlas.html)
+4.  [![](/images/heroes/alice.webp)Алиса5 из 32](https://boostmlbb.ru/heroes/alice.html)
+5.  [![](/images/heroes/barats.webp)Бартс5 из 32](https://boostmlbb.ru/heroes/barats.html)
+6.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Эсмеральда: тир S, 46,6% побед, бан в 1,5% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 9 декабря 2026 года.
+Эсмеральда: тир S, 46,6% побед, бан в 1,5% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 11 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -690,11 +690,11 @@ D
 
 Каких магов чаще всего банят?
 
-Эйдора (31,5%), Алиса (7,8%) и Валир (5,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эйдора (31,1%), Алиса (7,8%) и Валир (5,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
-32 из 133 героев на 9 декабря 2026 года. В списке все герои роли «Маг».
+32 из 133 героев на 11 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 

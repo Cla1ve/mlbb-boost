@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,87% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,73% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,9%
+48,7%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№16**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№16**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -84,7 +84,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ## Сборка на Госсена
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-48,87% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 9 декабря 2026 года.
+48,73% в Мифической славе за последние 7 дней и 48,71% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -420,7 +420,7 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 72-е место из 133 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 13,9% матчей (бан 2,0%) и выигрывает 48,9%.
+Тир D, 72-е место из 133 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 2,0%) и выигрывает 48,7%.
 
 Какая сборка на Госсена лучшая?
 
