@@ -72,7 +72,7 @@
 
   <link crossorigin="" type="font/woff2" as="font" href="/fonts/golos-cyrillic.woff2" rel="preload"><link rel="stylesheet" href="/styles/main.css?v=placement-form-2">
   <link rel="stylesheet" href="/styles/animations.css">
-  <link rel="stylesheet" href="/styles/contact.css?v=order-qr-3">
+  <link rel="stylesheet" href="/styles/contact.css?v=party-role-4">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
   <!-- i18n: RU/EN language switcher -->
@@ -491,8 +491,20 @@
                   </div>
                 </div>
               </div>
+              <div id="party-options" class="party-options hidden">
+                <label for="party-role">Ваша роль в пати</label>
+                <select id="party-role" class="rank-select" aria-describedby="party-hint">
+                  <option value="">Пока не выбрал</option>
+                  <option value="fighter">Боец</option>
+                  <option value="mage">Мидер</option>
+                  <option value="roamer">Роумер</option>
+                  <option value="marksman">Стрелок (+20%)</option>
+                  <option value="jungler">Лесник (+30%)</option>
+                </select>
+                <p id="party-hint">Стрелок +20%, лесник +30%. Остальные роли без доплаты.</p>
+              </div>
               <!-- Weak Account Checkbox - Premium Toggle -->
-              <div class="weak-account-option">
+              <div class="weak-account-option" id="weak-option">
                 <label class="toggle-container">
                   <input type="checkbox" id="weak-account">
                   <span class="toggle-slider"></span>
@@ -685,15 +697,16 @@
               </div>
             </div>
 
+            <p class="party-note hidden" id="party-note" data-i18n-skip="" aria-live="polite"></p>
             <!-- Price Block - Premium -->
             <div class="price-block">
               <div class="price-original">
                 <span class="price-old-label">Без скидки:</span>
-                <span class="price-old-value" id="original-price" data-i18n-skip="">0 ₽</span>
+                <span class="party-from hidden">от</span> <span class="price-old-value" id="original-price" data-i18n-skip="">0 ₽</span>
               </div>
               <div class="price-final">
                 <span class="price-new-label">Ваша цена:</span>
-                <span class="price-new-value" id="discounted-price" data-i18n-skip="">
+                <span class="party-from hidden">от</span> <span class="price-new-value" id="discounted-price" data-i18n-skip="">
                   <span class="price-number">0</span>
                   <span class="price-currency">₽</span>
                 </span>
@@ -841,7 +854,7 @@
 
   <script src="/js/animations.js"></script>
   <script src="/js/main.js?v=30"></script>
-  <script src="/js/calculator.js?v=37"></script>
+  <script src="/js/calculator.js?v=38"></script>
   <script src="/js/consent.js?v=37"></script>
 </body>
 </html>

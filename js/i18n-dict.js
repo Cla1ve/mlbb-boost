@@ -7,6 +7,15 @@
  * (e.g. "красава" -> "legend", "тащил" -> "carried", "катка" -> "match").
  */
 window.MLBB_DICT = {
+  'Стрелок +20%, лесник +30%. Остальные роли без доплаты.': 'Marksman +20%, jungler +30%. Other roles cost no extra.',
+  'от': 'from',
+  'Лесник (+30%)': 'Jungler (+30%)',
+  'Стрелок (+20%)': 'Marksman (+20%)',
+  'Роумер': 'Roamer',
+  'Мидер': 'Mid laner',
+  'Боец': 'Fighter',
+  'Пока не выбрал': 'Decide later',
+  'Ваша роль в пати': 'Your party role',
   /* ===================== NAVIGATION ===================== */
   'Главная': 'Home',
   'Услуги': 'Services',

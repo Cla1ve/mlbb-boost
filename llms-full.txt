@@ -361,6 +361,10 @@ How many placement matches have you played? Select the exact number
 
 How many of those matches did you win? Select the exact number
 
+Your party role Decide later Fighter Mid laner Roamer Marksman (+20%) Jungler (+30%)
+
+Marksman +20%, jungler +30%. Other roles cost no extra.
+
 Weak account +10%
 
 Few heroes or weak emblems
@@ -421,9 +425,9 @@ Completion timing to be confirmed
 
 Estimated win rate to be confirmed
 
-Without discount: 0 ₽
+Without discount: from 0 ₽
 
-Your price: 0 ₽
+Your price: from 0 ₽
 
 Discount **10%** on your first order!
 

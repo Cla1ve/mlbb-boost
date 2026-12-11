@@ -2563,3 +2563,14 @@
 }
 .desc-text p.hero-chosen { margin-top: 0.5rem; color: var(--accent-green); font-weight: 600; }
 .desc-text p.hero-chosen.hidden { display: none; }
+
+/* Only the party calculator needs the client's role. */
+.party-options { width:100%; min-width:0; display:grid; gap:9px; }
+.party-options label { color:#e7f2fd; font-weight:600; }
+.party-options .rank-select { width:100%; min-width:0; max-width:100%; }
+#party-hint, .party-note { margin:0; font-size:.91rem; line-height:1.45; color:#bcd1e7; }
+.party-note { margin:0 0 16px; }
+.party-from { margin-left:auto; margin-right:6px; font-weight:600; color:inherit; }
+#party-role { appearance:auto; color-scheme:dark; cursor:pointer; padding-right:12px; }
+.price-final:has(.party-from:not(.hidden)), .price-original:has(.party-from:not(.hidden)) { flex-wrap:wrap; }
+#weak-option.hidden, .party-options.hidden, .party-note.hidden, .party-from.hidden { display:none; }

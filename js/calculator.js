@@ -66,7 +66,7 @@ function visibleText(id) {
   return (document.getElementById(id)?.textContent || '').replace(/\s+/g, ' ').trim();
 }
 function englishOrderMessage() {
-  const details = [visibleText('result-type'), visibleText('result-route'), visibleText('discounted-price')].filter(Boolean);
+  const details = [visibleText('result-type'), visibleText('result-route'), visibleText('party-note'), visibleText('discounted-price')].filter(Boolean);
   return details.length ? ownerMessageUrl(`Hello! I'd like to order: ${details.join(', ')}.`) : OWNER_DM_URL;
 }
 
@@ -137,6 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 function initCalculator() {
+  updatePartyOptions(currentBoostType);
   generateRankOptions();
   for (const eventName of ['change', 'input']) {
     document.getElementById('calculator-form')?.addEventListener(eventName, () => {
@@ -830,8 +831,36 @@ function applyRankParam(type, rankParam, starsParam) {
   return true;
 }
 
+const PARTY_RATES = Object.freeze({ fighter: 0, mage: 0, roamer: 0, marksman: 20, jungler: 30 });
+function partyRole(type) {
+  const role = document.getElementById('party-role')?.value;
+  return type === 'party' && Object.hasOwn(PARTY_RATES, role) ? role : '';
+}
+function orderAmounts(base, role) {
+  const markup = Math.round(base * (PARTY_RATES[role] || 0) / 100);
+  const total = base + markup;
+  // Same whole-ruble discount as the bot: round the discount before subtracting it.
+  return { total, payable: total - Math.round(total * DISCOUNT_PERCENT / 100) };
+}
+function updatePartyOptions(type) {
+  document.getElementById('party-options')?.classList.toggle('hidden', type !== 'party');
+  document.getElementById('weak-option')?.classList.toggle('hidden', type === 'party');
+}
+function renderPartyResult() {
+  const party = currentBoostType === 'party';
+  const role = partyRole(currentBoostType);
+  document.querySelectorAll('.party-from').forEach(el => el.classList.toggle('hidden', !party || !!role));
+  const note = document.getElementById('party-note');
+  if (!note) return;
+  note.classList.toggle('hidden', !party);
+  note.textContent = !party ? '' : role
+    ? (isEnglishPage() ? 'Your role: ' : 'Ваша роль: ') + document.getElementById('party-role').selectedOptions[0].textContent
+    : document.getElementById('party-hint').textContent;
+}
+
 function selectBoostType(type) {
   currentBoostType = type;
+  updatePartyOptions(type);
   
   document.querySelectorAll('.boost-type-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.type === type);
@@ -927,7 +956,7 @@ async function calculatePrice() {
   hideError();
   const rankFrom = buildRankString('from');
   const rankTo = buildRankString('to', requestedCalibrationTargetStars);
-  const isWeakAccount = document.getElementById('weak-account')?.checked || false;
+  const isWeakAccount = boostType !== 'party' && !!document.getElementById('weak-account')?.checked;
 
   if (!rankFrom) {
     reportError('current_rank');
@@ -1068,7 +1097,8 @@ function buildBotOrderUrl(boostType, weakAccount, calibration) {
   const type = { standard: 's', role: 'r', party: 'p', hero: 'h' }[boostType];
   const status = { passed: 'p', active: 'a' }[calibration?.status] || 'n';
   const payload = `siteq1_${type}_${rankToken('from')}_${rankToken('to', requestedCalibrationTargetStars)}_${weakAccount && boostType !== 'party' ? 1 : 0}_${status}_${calibration?.matches_played || 0}_${calibration?.wins_played || 0}${boostType === 'hero' && selectedHero ? `_${selectedHero.slug}` : ''}`;
-  return `https://t.me/cla1ve_boost_bot?start=${payload}`;
+  const role = partyRole(boostType);
+  return `https://t.me/cla1ve_boost_bot?start=${payload}${role ? '_' + role : ''}`;
 }
 
 function formatResultRank(rank, fallback) {
@@ -1085,7 +1115,10 @@ function displayResult(originalPrice, rankFrom, rankTo, estimatedTime, winrate, 
   const resultTime = document.getElementById('result-time');
   const resultWinrate = document.getElementById('result-winrate');
 
-  const discountedPrice = Math.round(originalPrice * (1 - DISCOUNT_PERCENT / 100));
+  const amounts = orderAmounts(originalPrice, partyRole(currentBoostType));
+  originalPrice = amounts.total;
+  const discountedPrice = amounts.payable;
+  renderPartyResult();
 
   // Remember raw RUB amounts so we can re-render on language/rate change.
   if (originalPriceEl) originalPriceEl.dataset.rub = originalPrice;
@@ -1176,6 +1209,7 @@ document.addEventListener('mlbb:ratechange', refreshResultCurrency);
 document.addEventListener('mlbb:langchange', refreshResultCurrency);
 document.addEventListener('mlbb:langchange', () => {
   updateCalibrationFields();
+  renderPartyResult();
   renderResultTargetNote();
 });
 

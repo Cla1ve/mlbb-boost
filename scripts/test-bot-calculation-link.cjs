@@ -35,6 +35,21 @@ function route(from, to, fromStars = 0, toStars = 0) {
     fields[`stars-${side}`].value = String(stars);
   }
 }
+// The bot rounds the discount itself (not 90% of the total).
+assert.equal(vm.runInContext("orderAmounts(475, '').payable", context), 427);
+for (const [role, total, payable] of [
+  ['fighter',1850,1665], ['mage',1850,1665], ['roamer',1850,1665],
+  ['marksman',2220,1998], ['jungler',2405,2164],
+]) {
+  route('legend', 'mythic');
+  fields['party-role'] = {value:role};
+  assert.deepEqual({...vm.runInContext(`orderAmounts(1850, '${role}')`,context)}, {total,payable});
+  const link = type => new URL(vm.runInContext(`buildBotOrderUrl('${type}',true,null)`,context)).searchParams.get('start');
+  assert.ok(link('party').endsWith('_0_n_0_0_'+role));
+  assert.ok(!link('standard').endsWith(role));
+  assert.ok(link('party').length <= 64);
+}
+delete fields['party-role'];
 const payloads = [];
 for (const lang of ['ru', 'en']) {
   context.document.documentElement.lang = lang;
