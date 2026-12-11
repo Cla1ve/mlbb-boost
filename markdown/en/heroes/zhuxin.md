@@ -484,6 +484,8 @@ Although Zhuxin has yet to find her own wish, she understood now that it must be
 
 Her existence was undoubtedly worthy of such a wish.
 
+[Calculate a boost on Zhuxin](https://boostmlbb.ru/en/order.html?type=hero&hero=zhuxin&hn=Zhuxin)
+
 ## Frequently asked questions
 
 Who counters Zhuxin in MLBB?

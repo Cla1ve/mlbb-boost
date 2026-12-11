@@ -371,6 +371,8 @@ The elven king of the current generation is the unique Estes, who was badly hurt
 
 However, the dominator of dark Abyss is thirsty for more believers and the dark force has been growing stronger in secret. Seduced by the Blood Queen, Alice, some young elves have fallen. The race of moon elves was once again at stake which outraged the great elven king! During a night of great thunder and lightning, Estes woke up. He's strict but benevolent, and empowered with the strength by the sacred moonlight to protect his people and to support his allies. With the Code of Moonlight in his hands, he swore to repel every enemy who dares to violate his homeland.
 
+[Calculate a boost on Estes](https://boostmlbb.ru/en/order.html?type=hero&hero=estes&hn=Estes)
+
 ## Frequently asked questions
 
 Who counters Estes in MLBB?

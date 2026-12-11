@@ -439,6 +439,8 @@ Ah, it was everything Hirara had dreamed of. She unfurled her fans, adorned hers
 
 "Please, kill me!" Hirara screamed in bliss, offering her frantically beating heart to the blade's edge. Her fans merged in embrace and thrusted toward Hanabi— Now that I've received your kindness, please... accept my devotion, Hanabi-sama!
 
+[Calculate a boost on Hirara](https://boostmlbb.ru/en/order.html?type=hero&hero=hirara&hn=Hirara)
+
 ## Frequently asked questions
 
 Who counters Hirara in MLBB?

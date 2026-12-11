@@ -444,6 +444,8 @@ Vexana firmly believed that one day, she would find a way to revert the curse…
 
 These are the southern lands blessed by the old gods, where rainstorms come and go, and silvery grass bathes in the moonlight's glow.
 
+[Calculate a boost on Vexana](https://boostmlbb.ru/en/order.html?type=hero&hero=vexana&hn=Vexana)
+
 ## Frequently asked questions
 
 Who counters Vexana in MLBB?

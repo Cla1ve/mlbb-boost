@@ -458,6 +458,8 @@ Burn! A vengeful soul burns the brightest. Return to the battlefield once more. 
 
 Go! Embrace the darkness and silence this desert for eternity.
 
+[Calculate a boost on Moskov](https://boostmlbb.ru/en/order.html?type=hero&hero=moskov&hn=Moskov)
+
 ## Frequently asked questions
 
 Who counters Moskov in MLBB?

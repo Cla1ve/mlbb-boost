@@ -549,6 +549,8 @@ The Moon Elves rushed out from the trees and caught the Abyss legion completely 
 
 "Peace, benevolence, and purity are what you wished for, but if we lose our home, our way of life, then all our efforts will be for naught. If war is already upon our doorstep, then we will meet it head on. We are prepared to sacrifice everything for our home. Give me the strength, courage and faith to protect our people, and our homeland!"
 
+[Calculate a boost on Miya](https://boostmlbb.ru/en/order.html?type=hero&hero=miya&hn=Miya)
+
 ## Frequently asked questions
 
 Who counters Miya in MLBB?

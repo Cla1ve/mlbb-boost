@@ -436,6 +436,8 @@ Now, with both fightingd side by side, Popol and Kupa demonstrate incredible syn
 
 They travelled the frozen land and together, began a new chapter of adventure.
 
+[Calculate a boost on Popol and Kupa](https://boostmlbb.ru/en/order.html?type=hero&hero=popol-and-kupa&hn=Popol+and+Kupa)
+
 ## Frequently asked questions
 
 Who counters Popol and Kupa in MLBB?

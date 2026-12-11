@@ -468,6 +468,8 @@ C
 
 Я должен стать Акакагэ!»
 
+[Рассчитать буст на Хаябусу](https://boostmlbb.ru/order.html?type=hero&hero=hayabusa&hn=Хаябуса)
+
 ## Частые вопросы
 
 Кто контрит Хаябусу в MLBB?

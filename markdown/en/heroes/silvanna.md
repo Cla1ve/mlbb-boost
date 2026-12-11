@@ -331,6 +331,8 @@ But that wasn't necessary, Silvanna's determination impressed the God of Light a
 
 With power, courage, and royalty in her blood, she took over as the Princess of the Moniyan Empire and perhaps… also as its protector.
 
+[Calculate a boost on Silvanna](https://boostmlbb.ru/en/order.html?type=hero&hero=silvanna&hn=Silvanna)
+
 ## Frequently asked questions
 
 Who counters Silvanna in MLBB?

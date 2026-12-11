@@ -435,6 +435,8 @@ She is the Queen of the Blood Demons, the Mistress of the Sanguine Lair, the wra
 
 Love and hatred are long dead; only power and desire can forge eternity.
 
+[Calculate a boost on Alice](https://boostmlbb.ru/en/order.html?type=hero&hero=alice&hn=Alice)
+
 ## Frequently asked questions
 
 Who counters Alice in MLBB?

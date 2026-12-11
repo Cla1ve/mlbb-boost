@@ -493,6 +493,8 @@ But fortunately, he still has someone to protect.
 
 Brody will fight on for his second homeland.
 
+[Calculate a boost on Brody](https://boostmlbb.ru/en/order.html?type=hero&hero=brody&hn=Brody)
+
 ## Frequently asked questions
 
 Who counters Brody in MLBB?

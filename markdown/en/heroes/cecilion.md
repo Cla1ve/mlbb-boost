@@ -407,6 +407,8 @@ After that day, the people of Castle Aberleen never saw Cecilion or Carmilla aga
 
 When the night came, Carmilla nestled in Cecilion's arms above the top tower of Castle Aberleen, as if time had stood still.
 
+[Calculate a boost on Cecilion](https://boostmlbb.ru/en/order.html?type=hero&hero=cecilion&hn=Cecilion)
+
 ## Frequently asked questions
 
 Who counters Cecilion in MLBB?

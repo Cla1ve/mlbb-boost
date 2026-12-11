@@ -436,6 +436,8 @@ But in the middle of the night while the Moniyans were sleeping sweetly waiting 
 
 After this battle, the Moniyan invaders, who had lost their leader, were unable to recover, and the surging resistance forces under the leadership of Lapu-Lapu drove them back to the mainland. The Vonetis Islands had once again become a bright and free paradise.
 
+[Calculate a boost on Lapu-Lapu](https://boostmlbb.ru/en/order.html?type=hero&hero=lapu-lapu&hn=Lapu-Lapu)
+
 ## Frequently asked questions
 
 Who counters Lapu-Lapu in MLBB?

@@ -385,6 +385,8 @@ The situation didn't allow Aamon to hesitate any longer, so he made the decision
 
 The young Duke Paxley let out a sigh and decided to do it himself—to find the root of the dark-mark curse and save his brother, while putting an end to the fetters of tragedies that had confined their family for centuries.
 
+[Calculate a boost on Aamon](https://boostmlbb.ru/en/order.html?type=hero&hero=aamon&hn=Aamon)
+
 ## Frequently asked questions
 
 Who counters Aamon in MLBB?

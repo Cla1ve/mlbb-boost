@@ -474,6 +474,8 @@ As Captain Bane and his Black Shark Pirates rose, the world of Northern Vale shi
 
 There, she would find all the answers she sought, and she would protect her homeland at all cost as a Valkyrie of Northern Vale.
 
+[Calculate a boost on Freya](https://boostmlbb.ru/en/order.html?type=hero&hero=freya&hn=Freya)
+
 ## Frequently asked questions
 
 Who counters Freya in MLBB?

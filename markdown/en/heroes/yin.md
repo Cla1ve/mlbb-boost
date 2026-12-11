@@ -404,6 +404,8 @@ With a final glance at the place where he'd lived for seventeen years, Yin said 
 
 As so, the youngster left Floral Falls alone in seeking a way to rid himself of the Evil God …
 
+[Calculate a boost on Yin](https://boostmlbb.ru/en/order.html?type=hero&hero=yin&hn=Yin)
+
 ## Frequently asked questions
 
 Who counters Yin in MLBB?

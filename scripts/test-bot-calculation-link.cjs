@@ -54,6 +54,28 @@ for (const lang of ['ru', 'en']) {
   payloads.push(new URL(url).searchParams.get('start'));
 }
 
+// A hero chosen on its profile page goes to the bot after the route (only for the hero type; the bot checks the slug).
+context.document.documentElement.lang = 'ru';
+route('epic', 'legend');
+vm.runInContext('requestedCalibrationTargetStars = null', context);
+const readHero = query => {
+  vm.runInContext(`readHeroParam(new URLSearchParams(${JSON.stringify(query)}))`, context);
+  return vm.runInContext('selectedHero', context);
+};
+assert.deepEqual({ ...readHero('type=hero&hero=fanny&hn=%D0%A4%D0%B0%D0%BD%D0%BD%D0%B8') }, { slug: 'fanny', name: 'Фанни' });
+assert.deepEqual({ ...readHero('type=hero&hero=x-borg&hn=%3Cb%3E') }, { slug: 'x-borg', name: '' }, 'a name with markup is not shown');
+assert.equal(readHero('type=hero&hero=Fanny'), null, 'an upper-case slug is refused');
+assert.equal(readHero('type=hero&hero=a'), null, 'a one-letter slug is refused');
+assert.equal(readHero('type=hero&hero=' + 'a'.repeat(17)), null, 'a long slug is refused');
+readHero('type=hero&hero=fanny&hn=%D0%A4%D0%B0%D0%BD%D0%BD%D0%B8');
+assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", context)).searchParams.get('start'), 'siteq1_h_4-4-0_5-1-0_1_n_0_0_fanny');
+for (const type of ['standard', 'role', 'party']) {
+  assert.doesNotMatch(new URL(vm.runInContext(`buildBotOrderUrl('${type}', true, null)`, context)).searchParams.get('start'), /fanny/);
+}
+assert.ok(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", context)).searchParams.get('start').length <= 64);
+vm.runInContext('selectedHero = null', context);
+assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", context)).searchParams.get('start'), payloads[3], 'no hero, no suffix');
+
 (async () => {
   context.document.documentElement.lang = 'ru';
   route('epic', 'legend');

@@ -356,6 +356,8 @@ On the Northern Vale's shores, the coming and going merchant ships were busily l
 
 The game was only just beginning.
 
+[Calculate a boost on Bane](https://boostmlbb.ru/en/order.html?type=hero&hero=bane&hn=Bane)
+
 ## Frequently asked questions
 
 Who counters Bane in MLBB?

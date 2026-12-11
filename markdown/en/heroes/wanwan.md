@@ -376,6 +376,8 @@ Ten years later, Wanwan grew up. Her skills with the darts became more pronounce
 
 At the beginning of her journey, Wanwan heard a piece of astonishing news - The Black Dragon wanted to destroy the Dragon Altar and dominate the Cadia Riverlands. Wanwan couldn’t believe that the once closest friend would do such a thing. She decided to find the Black Dragon and seek out the truth.
 
+[Calculate a boost on Wanwan](https://boostmlbb.ru/en/order.html?type=hero&hero=wanwan&hn=Wanwan)
+
 ## Frequently asked questions
 
 Who counters Wanwan in MLBB?

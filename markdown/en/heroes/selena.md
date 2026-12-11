@@ -382,6 +382,8 @@ One day, Selena, a young dark elf, was sacrificed by fanatic dark elves in excha
 
 The God of Darkness then spoke: "This dark elf is special. A great power dwells within, inherited from her ancestry, from her blood." An ancient and deep voice echoed through the minds of the demons, "Leave this girl to me. She will become the new master of the darkness!" The Demons obeyed the commands and left Selena as she was. When Selena stood before the demonic inhabitants of the Abyss, with the Abyssal Demons at her side, she quickly discovered that she could manipulate the dark magic of the Abyss. She could absorb the power of the Abyss into her body to transform herself into a full demon, capable of tearing her enemies into shreds. The God of Darkness appointed her as its voice, giving Selena uncontested rule over the demons of the Abyss. Even Alice, the proud Queen of Blood, felt unsettled when she laid eyes upon this dark elf girl. Alice could sense a terrifying power slumbering within this mischievous maiden.
 
+[Calculate a boost on Selena](https://boostmlbb.ru/en/order.html?type=hero&hero=selena&hn=Selena)
+
 ## Frequently asked questions
 
 Who counters Selena in MLBB?

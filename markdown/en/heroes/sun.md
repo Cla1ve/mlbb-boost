@@ -465,6 +465,8 @@ After muttering to himself for a while, Sun settled back on the same rock. This 
 
 Sometimes, Sun would still get lost in thought, not realizing whether a few moments had slipped by, or ten millennia.
 
+[Calculate a boost on Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
 ## Frequently asked questions
 
 Who counters Sun in MLBB?

@@ -461,6 +461,8 @@ Standing in front of a wall of clues, Fredrinn stared at the magic compass in hi
 
 "As long as the pointer's still spinning, I will not give up."
 
+[Calculate a boost on Fredrinn](https://boostmlbb.ru/en/order.html?type=hero&hero=fredrinn&hn=Fredrinn)
+
 ## Frequently asked questions
 
 Who counters Fredrinn in MLBB?

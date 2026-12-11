@@ -352,6 +352,8 @@ However, in the innumerable eons of Shura history, none managed to conquer the f
 
 No one knows how many years passed before Martis reached the final secret world, but his desire for glory drove him onwards. After numerous defeats, he fell into despair, but even then, he refused to give up. He transformed his sheer thirst for victory into twin blades of righteous fury, now known as the Asura's Teeth, and for countless days and nights, battled against the demons of the final world with strength and determination never seen before on the mortal plane. He finally became the first Asura to defeat the three thousand secret worlds and has since been regarded as 'King Asura', ruling tens of millions of aspiring Asura.
 
+[Calculate a boost on Martis](https://boostmlbb.ru/en/order.html?type=hero&hero=martis&hn=Martis)
+
 ## Frequently asked questions
 
 Who counters Martis in MLBB?

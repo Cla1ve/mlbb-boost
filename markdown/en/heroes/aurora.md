@@ -523,6 +523,8 @@ In Her presence, O souls, your wishes implore, for your spirits' safe haven, for
 
 She shall grant you snow, ice and warmth, in Her embrace, your essence shall restore, a home in eternity, forever to adore...
 
+[Calculate a boost on Aurora](https://boostmlbb.ru/en/order.html?type=hero&hero=aurora&hn=Aurora)
+
 ## Frequently asked questions
 
 Who counters Aurora in MLBB?

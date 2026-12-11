@@ -435,6 +435,8 @@ However, deep in the shadow, a familiar figure lurked and spied on Khaleed’s e
 
 His old friend, Moskov, had returned.
 
+[Calculate a boost on Khaleed](https://boostmlbb.ru/en/order.html?type=hero&hero=khaleed&hn=Khaleed)
+
 ## Frequently asked questions
 
 Who counters Khaleed in MLBB?

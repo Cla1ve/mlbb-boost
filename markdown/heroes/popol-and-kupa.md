@@ -436,6 +436,8 @@ The patch notes say this change is already live on all servers.
 
 Они странствовали по мёрзлой земле и вместе начали новую главу приключений.
 
+[Рассчитать буст на Пополя и Купу](https://boostmlbb.ru/order.html?type=hero&hero=popol-and-kupa&hn=Пополь+и+Купа)
+
 ## Частые вопросы
 
 Кто контрит Пополя и Купу в MLBB?

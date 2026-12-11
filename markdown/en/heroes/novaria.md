@@ -518,6 +518,8 @@ As the night faded, the stars could only reply with silence.
 
 Novaria shook off the star fragments and walked towards the dawn.
 
+[Calculate a boost on Novaria](https://boostmlbb.ru/en/order.html?type=hero&hero=novaria&hn=Novaria)
+
 ## Frequently asked questions
 
 Who counters Novaria in MLBB?

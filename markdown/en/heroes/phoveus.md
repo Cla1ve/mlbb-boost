@@ -430,6 +430,8 @@ The cage burst into pieces to reveal Phoveus, covered in chains and pulsing with
 
 The monolith now imprisoned two souls, yet Phoveus had never felt more liberated, for he had finally obtained the power to save his people.
 
+[Calculate a boost on Phoveus](https://boostmlbb.ru/en/order.html?type=hero&hero=phoveus&hn=Phoveus)
+
 ## Frequently asked questions
 
 Who counters Phoveus in MLBB?

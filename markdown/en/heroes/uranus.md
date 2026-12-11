@@ -347,6 +347,8 @@ The Celestial Palace - legend foretold that this city floating above the skies o
 
 When scholars from the Land of Dawn found and opened the gates to the Celestial Palace, the battle between the Dawn Zenith and the Dark Abyss quickly spread throughout the realm, disrupting the quietude of this ancient city. The two camps sought to occupy the Celestial Palace as a symbol of victory, their heroes unleashing the full extent of their power before finally reaching an impasse. The massive energy released throughout their incessant battles eventually awakened the ancient city's defense system, and was converted directly into lighting power which fed and reawakened Uranus, who lay dormant in depths of the Celestial Palace. "Leave now, intruders!" he roared upon awakening, and then charged to the battlefield, fueled by lightning, aether, and boundless rage. The guardian has returned, and is now ready to fulfill his destiny. His goal -- to expel these savage intruders disturbing the tranquility of the Celestial Palace.
 
+[Calculate a boost on Uranus](https://boostmlbb.ru/en/order.html?type=hero&hero=uranus&hn=Uranus)
+
 ## Frequently asked questions
 
 Who counters Uranus in MLBB?

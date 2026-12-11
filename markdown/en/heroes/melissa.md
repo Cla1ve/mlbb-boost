@@ -528,6 +528,8 @@ Not long after she opened the shop, even the nobles begin to talk about it—"Ha
 
 If you also find yourself in trouble in the Lumina City, just go to Melissa's Tailor and find its owner, Melissa...
 
+[Calculate a boost on Melissa](https://boostmlbb.ru/en/order.html?type=hero&hero=melissa&hn=Melissa)
+
 ## Frequently asked questions
 
 Who counters Melissa in MLBB?

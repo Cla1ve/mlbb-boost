@@ -422,6 +422,8 @@ The experimental changes to Ixia were reverted.
 
 «Свой путь надо прокладывать самому, как вечно движущиеся пески».
 
+[Рассчитать буст на Иксию](https://boostmlbb.ru/order.html?type=hero&hero=ixia&hn=Иксия)
+
 ## Частые вопросы
 
 Кто контрит Иксию в MLBB?

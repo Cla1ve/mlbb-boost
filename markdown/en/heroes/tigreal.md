@@ -355,6 +355,8 @@ After this battle, in order to cover up their mistakes, the high-levels of the K
 
 After that, Tigreal returned to Moniyan, returned to the Knights of Light, and became the leader of the Knights over the years, guarding everything in Moniyan with determination and bravery day after day. In folklore, as long as there is a place where darkness invades, there will be the fearless Warrior of Dawn to lead everyone in driving away the darkness.
 
+[Calculate a boost on Tigreal](https://boostmlbb.ru/en/order.html?type=hero&hero=tigreal&hn=Tigreal)
+
 ## Frequently asked questions
 
 Who counters Tigreal in MLBB?

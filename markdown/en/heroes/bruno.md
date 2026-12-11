@@ -488,6 +488,8 @@ That is where the story ends.
 
 Bruno is no longer traveling these days, but he has never strayed from the path to true freedom.
 
+[Calculate a boost on Bruno](https://boostmlbb.ru/en/order.html?type=hero&hero=bruno&hn=Bruno)
+
 ## Frequently asked questions
 
 Who counters Bruno in MLBB?

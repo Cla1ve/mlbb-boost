@@ -479,6 +479,8 @@ While she was unsure exactly how to proceed, she also knew she no longer needed 
 
 She raised her head and looked up at the night sky. The moon was beautiful tonight.
 
+[Calculate a boost on Hanabi](https://boostmlbb.ru/en/order.html?type=hero&hero=hanabi&hn=Hanabi)
+
 ## Frequently asked questions
 
 Who counters Hanabi in MLBB?

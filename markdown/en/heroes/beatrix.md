@@ -410,6 +410,8 @@ With Beatrix's aid, the Eruditio City Guard managed to beat back the robot force
 
 Responsible for averting a crisis in Eruditio, Beatrix finally earned herself an audience with Dr. Rooney. Under his tutelage she managed to understand the true essence of technology. In the days that followed she gifted her "Survival: Nexus" terminal system to the Scholars' Union and eventually decided to remain at Eruditio to continue her studies. And this time, the doors to the Leviathan Workshop—an embodiment of the peak of technology itself—were closed to Beatrix no more.
 
+[Calculate a boost on Beatrix](https://boostmlbb.ru/en/order.html?type=hero&hero=beatrix&hn=Beatrix)
+
 ## Frequently asked questions
 
 Who counters Beatrix in MLBB?

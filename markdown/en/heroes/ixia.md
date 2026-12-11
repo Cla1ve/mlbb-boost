@@ -422,6 +422,8 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 "You have to make your own way, just like the ever-shifting sands."
 
+[Calculate a boost on Ixia](https://boostmlbb.ru/en/order.html?type=hero&hero=ixia&hn=Ixia)
+
 ## Frequently asked questions
 
 Who counters Ixia in MLBB?

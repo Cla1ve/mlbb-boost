@@ -377,6 +377,8 @@ The fire blazed harder, with no sign of stopping. Belerick's body grew a charcoa
 
 Lunox and Belerick bade the Elves their farewell, and set off once more upon their journey to seek out the other Twilight Orbs. With his new, reinvigorated body, Belerick's faith had grown only stronger, and he knew that the true meaning of life was to help others, with all his strength.
 
+[Calculate a boost on Belerick](https://boostmlbb.ru/en/order.html?type=hero&hero=belerick&hn=Belerick)
+
 ## Frequently asked questions
 
 Who counters Belerick in MLBB?

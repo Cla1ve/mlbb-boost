@@ -399,6 +399,8 @@ She turned back to look at Kalea and Badang with a gentle smile upon her face:
 
 "The sea is still calling. Let us answer it, together."
 
+[Calculate a boost on Kadita](https://boostmlbb.ru/en/order.html?type=hero&hero=kadita&hn=Kadita)
+
 ## Frequently asked questions
 
 Who counters Kadita in MLBB?

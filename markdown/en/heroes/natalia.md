@@ -332,6 +332,8 @@ The chief assassin of the Church of Light. She once made a mistake during an ass
 
 Natalia was orphaned from the war and she was raised as a little girl by the Monastery of Light. Natalia was trained into becoming one of the Light assassins. This young phenom had risen to become the top assassin for the Monastery, via her outstanding talents. However, on one assassination mission, she failed in her execution, causing her companions to meet with unprecedented disaster and death. Although she managed to escape danger, with Tigreal's help, this was undoubtedly a severe blow to Natalia's pride. To prove herself again, she exiled herself to the outskirts of the land, far from the Moniyan Empire and the Monastery of Light, to carry out more dangerous missions. It is never known who her target is or where she might strike next. All that people know is that Natalia intends to win back all that she once possessed.
 
+[Calculate a boost on Natalia](https://boostmlbb.ru/en/order.html?type=hero&hero=natalia&hn=Natalia)
+
 ## Frequently asked questions
 
 Who counters Natalia in MLBB?

@@ -343,6 +343,8 @@ The young wizard buried himself in the book and launched his study without respe
 
 Elward encouraged Gord until he finally got back on his feet. Elward then invited Gord to continue his career as a wizard and invited him to teach at the academy. After careful consideration, Gord accepted the offer. He wished to find a student who will carry on his studies without making the same mistakes. From that day, Gord started a new life as the strictest professor in the magic academy.
 
+[Calculate a boost on Gord](https://boostmlbb.ru/en/order.html?type=hero&hero=gord&hn=Gord)
+
 ## Frequently asked questions
 
 Who counters Gord in MLBB?

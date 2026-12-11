@@ -367,6 +367,8 @@ He asked Esmeralda to give all the spells to him. He must completely eliminate t
 
 However, hundreds of years later, a cataclysmic event occurred in the Western Desert. A wave of energy from an orb awakened Khufra from his slumber, who swelled with hatred and anger. Returning to the world. Khufra could not accept the betrayal of his lover in the past. His abilities and desires were stronger than ever before. He vowed to find Esmeralda and continue to conquer the centuries-old wish to hold the Land of Dawn within his hands.
 
+[Calculate a boost on Khufra](https://boostmlbb.ru/en/order.html?type=hero&hero=khufra&hn=Khufra)
+
 ## Frequently asked questions
 
 Who counters Khufra in MLBB?

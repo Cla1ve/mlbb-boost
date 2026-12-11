@@ -428,6 +428,8 @@ No matter what Lylia did, she couldn't stop those magicians from attacking Gloom
 
 Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fun time, commanding around the void monsters and running everything like she was in charge. That's when Eudora realised that this was the powerful, ancient Alien Space Summoning magic and that, there was much more crisis to face. She warned the other professors of this invasion and along with the remaining magicians, tried fending off the monsters. However, the monsters regrouped, as a huge wave of new ones appeared from the rift, and launched an attack on Eudora. Even though, Lylia wanted everyone to suffer for distrusting her and treating her poorly, she realised what she was doing was absolutely wrong. As the monsters charged onward to devour Eudora and the rest of the Magic Academy, in a hurry, Lylia dived, in front of Eudora and used her Black Power to seal those monsters into Gloom. Lylia managed to save Eudora's life. Since then, Eudora found out, that despite how indifferent Lylia was, she was much more brave and powerful with magic. She also knew that Lylia's understanding of Dark Magic was superior to others, and realized that good and evil was determined by those who wield the magic, and not the nature of the magic itself.
 
+[Calculate a boost on Lylia](https://boostmlbb.ru/en/order.html?type=hero&hero=lylia&hn=Lylia)
+
 ## Frequently asked questions
 
 Who counters Lylia in MLBB?

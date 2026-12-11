@@ -402,6 +402,8 @@ His pride would not allow him to forget that promise—
 
 I will become the new sun of the Abyss, and my blood will ensure that the lava burns eternal!
 
+[Calculate a boost on Thamuz](https://boostmlbb.ru/en/order.html?type=hero&hero=thamuz&hn=Thamuz)
+
 ## Frequently asked questions
 
 Who counters Thamuz in MLBB?

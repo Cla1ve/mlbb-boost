@@ -448,6 +448,8 @@ Now Sora carries clouds that will never fade in his palms, as eternal as the det
 
 "Ninety-nine oases crossed, ninety-nine sandstorms weathered..."
 
+[Calculate a boost on Sora](https://boostmlbb.ru/en/order.html?type=hero&hero=sora&hn=Sora)
+
 ## Frequently asked questions
 
 Who counters Sora in MLBB?

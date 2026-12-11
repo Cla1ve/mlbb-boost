@@ -363,6 +363,8 @@ The memory of training together and encouraging each other filled Ling’s heart
 
 Zilong knew that Ling’s confusion had been resolved and Ling could now fly through the sky like a real Cyan Finch. However, Zilong also knew that Ling’s raid indicated the coming of the true crisis - The Black Dragon was coming.
 
+[Calculate a boost on Ling](https://boostmlbb.ru/en/order.html?type=hero&hero=ling&hn=Ling)
+
 ## Frequently asked questions
 
 Who counters Ling in MLBB?

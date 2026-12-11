@@ -415,6 +415,8 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 "I awoke from the Abyss to extinguish the Light."
 
+[Calculate a boost on Dyrroth](https://boostmlbb.ru/en/order.html?type=hero&hero=dyrroth&hn=Dyrroth)
+
 ## Frequently asked questions
 
 Who counters Dyrroth in MLBB?

@@ -373,6 +373,8 @@ He was born a traitor.
 
 He had always been a traitor.
 
+[Calculate a boost on Helcurt](https://boostmlbb.ru/en/order.html?type=hero&hero=helcurt&hn=Helcurt)
+
 ## Frequently asked questions
 
 Who counters Helcurt in MLBB?

@@ -506,6 +506,8 @@ She now knew herself, and had finally learned to face herself with peace in her 
 
 Eudora cut her long hair, which she had been growing for many years, and raised her Elven ears high and proud. She vowed to return to Ulturia School and tell all those who could not accept her: I know who I am, and you will one day find out who I am going to become.
 
+[Calculate a boost on Eudora](https://boostmlbb.ru/en/order.html?type=hero&hero=eudora&hn=Eudora)
+
 ## Frequently asked questions
 
 Who counters Eudora in MLBB?

@@ -407,6 +407,8 @@ Faramis let go of the protection of his staff, finally basking in the blight of 
 
 This time, it was his turn to pull Vexana out of the misery she was in.
 
+[Calculate a boost on Faramis](https://boostmlbb.ru/en/order.html?type=hero&hero=faramis&hn=Faramis)
+
 ## Frequently asked questions
 
 Who counters Faramis in MLBB?

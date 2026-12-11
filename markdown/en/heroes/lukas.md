@@ -514,6 +514,8 @@ The statue, which had stood there for a thousand years, was finally able to reve
 
 In front of the emblem of the sun and sword was a golden-horned beast with its head held high, watching ever so vigilantly over Lumina City.
 
+[Calculate a boost on Lukas](https://boostmlbb.ru/en/order.html?type=hero&hero=lukas&hn=Lukas)
+
 ## Frequently asked questions
 
 Who counters Lukas in MLBB?

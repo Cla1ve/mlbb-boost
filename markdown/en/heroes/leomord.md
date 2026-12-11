@@ -459,6 +459,8 @@ Leomord could sometimes be seen standing on one of its towers, gazing far into t
 
 From that day a hundred years ago, his life no longer belonged to himself, but to Ridgeburg. As long as there was still one soul in the city, he would guard them until his last breath.
 
+[Calculate a boost on Leomord](https://boostmlbb.ru/en/order.html?type=hero&hero=leomord&hn=Leomord)
+
 ## Frequently asked questions
 
 Who counters Leomord in MLBB?

@@ -414,6 +414,8 @@ C
 
 Но однажды найдёт.
 
+[Рассчитать буст на Хильду](https://boostmlbb.ru/order.html?type=hero&hero=hilda&hn=Хильда)
+
 ## Частые вопросы
 
 Кто контрит Хильду в MLBB?

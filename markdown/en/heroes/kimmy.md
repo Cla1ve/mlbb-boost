@@ -432,6 +432,8 @@ As Kimmy evacuated the prisoners, an older officer, slowed due to his injuries, 
 
 New missions awaited on the horizon. Kimmy looked to the sky, knowing that her wings now carried her father's expectations. She was bound for even greater heights.
 
+[Calculate a boost on Kimmy](https://boostmlbb.ru/en/order.html?type=hero&hero=kimmy&hn=Kimmy)
+
 ## Frequently asked questions
 
 Who counters Kimmy in MLBB?

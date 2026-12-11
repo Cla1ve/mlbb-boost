@@ -488,12 +488,15 @@ export function heroGuides(data, academy = null, storyFallbacks = {}, { play = n
       const lead = short && !repeats ? `<p class="lore__lead">${esc(short)}</p>` : '';
       if (short || story) add('lore', t(`История ${gen(hero)}`, `${hero.en} story`), `<article class="lore">${quote}${lead}${story ? story.paragraphs.map(text => `<p>${esc(text)}</p>`).join('') : ''}</article>`, t('История', 'Story'));
       const heroName = en ? hero.en : `«${hero.ru}»`;
+      // The hero goes to the calculator and on to the bot (?hero=<slug>), so nobody has to name it a second time.
+      const orderHref = `${BOT_PRICE}&hero=${hero.slug}&hn=${encodeURIComponent(en ? hero.en : hero.ru)}`;
       const wanted = ['overview', 'build', 'howto', 'skills', 'patches', 'draft', 'skins', 'lore'];
       sections.sort((a, b) => wanted.indexOf(a.id) - wanted.indexOf(b.id));
       return `<nav class="atlas-nav" aria-label="${t('Разделы профиля', 'Profile sections')}">${sections.map(({ id, tab }, i) => `<a href="#${id}"${i === 0 ? ' aria-current="location"' : ''}>${tab}</a>`).join('')}</nav>
         <div class="atlas-chapters">${sections.map(({ id, title, inner }) => section(id, title, inner)).join('')}</div>
-        <aside class="hero-cta"><div><strong>${t(`Сколько стоит буст на герое ${heroName}?`, `How much is a boost on ${hero.en}?`)}</strong><span>${t('Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.', "A booster can raise the hero's rating for the server top. The calculator shows the price.")}</span></div><a class="calc-btn" href="${BOT_PRICE}">${t('Рассчитать цену', 'Calculate price')}</a></aside>
-        <script src="/js/hero-profile.js?v=7" defer></script>`;
+        <aside class="hero-cta"><div><strong>${t(`Сколько стоит буст на герое ${heroName}?`, `How much is a boost on ${hero.en}?`)}</strong><span>${t('Бустер поднимет рейтинг героя для топа сервера. Цену покажет калькулятор.', "A booster can raise the hero's rating for the server top. The calculator shows the price.")}</span></div><a class="calc-btn" href="${orderHref}">${t('Рассчитать цену', 'Calculate price')}</a></aside>
+        <div class="hero-sticky" data-rank-offer="profile" data-offer-position="sticky" hidden><a class="calc-btn" href="${orderHref}">${t(`Рассчитать буст на ${acc(hero)}`, `Calculate a boost on ${hero.en}`)}</a></div>
+        <script src="/js/hero-profile.js?v=8" defer></script>`;
     };
     const buildFaq = lang => {
       const en = lang === 'en';

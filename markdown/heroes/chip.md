@@ -418,6 +418,8 @@ D
 
 — Ваш хороший друг, Чип
 
+[Рассчитать буст на Чипа](https://boostmlbb.ru/order.html?type=hero&hero=chip&hn=Чип)
+
 ## Частые вопросы
 
 Кто контрит Чипа в MLBB?

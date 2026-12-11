@@ -2561,3 +2561,5 @@
 .hidden {
   display: none !important;
 }
+.desc-text p.hero-chosen { margin-top: 0.5rem; color: var(--accent-green); font-weight: 600; }
+.desc-text p.hero-chosen.hidden { display: none; }

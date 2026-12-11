@@ -459,6 +459,8 @@ Late one night, tormented by shards of his memories, Saber severed the neural co
 
 In the years that followed, Laboratory 1718 never gave up their pursuit of what they saw as a failed product. Through the constant fighting and wandering that followed, Saber was determined to rediscover his name and origin. The fragments of his memory constantly bubbled to the surface, guiding him to slowly find his past. There was one thing he was certain of - he knew he had not yet become a truly invincible swordsman, and that he still had a destined opponent awaiting his next challenge.
 
+[Calculate a boost on Saber](https://boostmlbb.ru/en/order.html?type=hero&hero=saber&hn=Saber)
+
 ## Frequently asked questions
 
 Who counters Saber in MLBB?

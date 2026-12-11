@@ -45,6 +45,8 @@ const BOOST_TYPES = {
 };
 
 let currentBoostType = 'standard';
+// The hero a visitor chose on its profile page: ?type=hero&hero=fanny&hn=Фанни. The bot gets the slug, so it does not ask again.
+let selectedHero = null;
 let requestedCalibrationTargetStars = null;
 let calculationRevision = 0;
 const BOT_ORDER_URL = 'https://t.me/cla1ve_boost_bot?start=site';
@@ -772,6 +774,7 @@ function parseUrlParams() {
   const params = new URLSearchParams(window.location.search);
   const type = params.get('type');
   
+  if (type === 'hero') readHeroParam(params);
   if (type && BOOST_TYPES[type]) {
     selectBoostType(type);
   }
@@ -785,6 +788,27 @@ function parseUrlParams() {
     else if (toApplied && !fromApplied) setTimeout(() => document.getElementById('rank-from')?.focus({ preventScroll: true }), 0);
     else if (fromApplied && !toApplied) setTimeout(() => document.getElementById('rank-to')?.focus({ preventScroll: true }), 0);
   }
+}
+
+// The slug is passed to the bot as is (the bot checks it against its own hero list); the name is only shown.
+function readHeroParam(params) {
+  const slug = params.get('hero') || '';
+  if (!/^[a-z0-9-]{2,16}$/.test(slug)) { selectedHero = null; return; }
+  const name = (params.get('hn') || '').trim();
+  selectedHero = { slug, name: /^[\p{L}\p{M}0-9 .'’-]{2,30}$/u.test(name) ? name : '' };
+}
+
+function activeHeroName() {
+  return currentBoostType === 'hero' && selectedHero ? selectedHero.name : '';
+}
+
+// «Герой: Фанни» under the type description, only while the hero type is open.
+function renderHeroChip() {
+  const chip = document.getElementById('hero-chosen');
+  if (!chip) return;
+  const name = activeHeroName();
+  chip.textContent = name ? `${isEnglishPage() ? 'Hero' : 'Герой'}: ${name}` : '';
+  chip.classList.toggle('hidden', !name);
 }
 
 function applyRankParam(type, rankParam, starsParam) {
@@ -829,6 +853,7 @@ function selectBoostType(type) {
     risingCalculator?.classList.add('hidden');
   }
   
+  renderHeroChip();
   hideResult();
   updateCalibrationFields();
 }
@@ -1042,7 +1067,7 @@ function buildBotOrderUrl(boostType, weakAccount, calibration) {
   };
   const type = { standard: 's', role: 'r', party: 'p', hero: 'h' }[boostType];
   const status = { passed: 'p', active: 'a' }[calibration?.status] || 'n';
-  const payload = `siteq1_${type}_${rankToken('from')}_${rankToken('to', requestedCalibrationTargetStars)}_${weakAccount && boostType !== 'party' ? 1 : 0}_${status}_${calibration?.matches_played || 0}_${calibration?.wins_played || 0}`;
+  const payload = `siteq1_${type}_${rankToken('from')}_${rankToken('to', requestedCalibrationTargetStars)}_${weakAccount && boostType !== 'party' ? 1 : 0}_${status}_${calibration?.matches_played || 0}_${calibration?.wins_played || 0}${boostType === 'hero' && selectedHero ? `_${selectedHero.slug}` : ''}`;
   return `https://t.me/cla1ve_boost_bot?start=${payload}`;
 }
 

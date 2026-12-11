@@ -389,6 +389,8 @@ When Carmilla awoke, she found herself once again in Cecilion’s arms. His eyes
 
 After that day, the people of Castle Aberleen never saw Cecilion or Carmilla again, only the legendary tales of the night, which passed from mouth to mouth over time. When night came, Carmilla nestled in Cecilion's arms above the top tower of Castle Aberleen, as if time stood still.
 
+[Calculate a boost on Carmilla](https://boostmlbb.ru/en/order.html?type=hero&hero=carmilla&hn=Carmilla)
+
 ## Frequently asked questions
 
 Who counters Carmilla in MLBB?

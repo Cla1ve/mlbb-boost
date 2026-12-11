@@ -422,6 +422,8 @@ With her outstanding performance in the garrison, Fanny finally obtained the qua
 
 Travelers on the Land of Dawn, if you see a person flying by in the mountains and forests like a free bird, you must have seen Fanny's graceful and swift figure.
 
+[Calculate a boost on Fanny](https://boostmlbb.ru/en/order.html?type=hero&hero=fanny&hn=Fanny)
+
 ## Frequently asked questions
 
 Who counters Fanny in MLBB?

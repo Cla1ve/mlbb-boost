@@ -492,6 +492,8 @@ As the sun rose, Nolan felt a familiar warmth. This was the feeling that belonge
 
 Standing before the nameless grave, he reached out to the dawn and embraced it.
 
+[Calculate a boost on Nolan](https://boostmlbb.ru/en/order.html?type=hero&hero=nolan&hn=Nolan)
+
 ## Frequently asked questions
 
 Who counters Nolan in MLBB?

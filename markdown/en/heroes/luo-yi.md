@@ -372,6 +372,8 @@ She knows that her waiting has finally come to an end when seeing Yu Zhong appea
 
 Since then, Luo Yi has closely connected her life with Yu Zhong. No matter where she is, she is always with Yu Zhong, helping him to gather strength and prepare to make a comeback. Now, what she must do first is to help Yu Zhong get back the reverse scale from the Forbidden Area of Dragon Soul, and fulfill the long-standing mission to complete the Black Dragon’s reincarnation.
 
+[Calculate a boost on Luo Yi](https://boostmlbb.ru/en/order.html?type=hero&hero=luo-yi&hn=Luo+Yi)
+
 ## Frequently asked questions
 
 Who counters Luo Yi in MLBB?

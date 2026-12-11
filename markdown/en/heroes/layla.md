@@ -372,6 +372,8 @@ Thomas handed Layla the gun he had locked away in the cabinet—a prototype gun 
 
 With the malefic gun in Layla's hands, no evil stands a chance in front of her, as if the stars would always guide her. Whenever Layla is holding her gun, she felt that Lillian is just beside her. Even that nameless man, too, is there for her.
 
+[Calculate a boost on Layla](https://boostmlbb.ru/en/order.html?type=hero&hero=layla&hn=Layla)
+
 ## Frequently asked questions
 
 Who counters Layla in MLBB?

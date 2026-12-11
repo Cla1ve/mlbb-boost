@@ -533,6 +533,8 @@ S
 
 «Я и есть Бездна».
 
+[Рассчитать буст на Обсидию](https://boostmlbb.ru/order.html?type=hero&hero=obsidia&hn=Обсидия)
+
 ## Частые вопросы
 
 Кто контрит Обсидию в MLBB?

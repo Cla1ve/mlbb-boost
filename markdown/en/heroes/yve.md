@@ -447,6 +447,8 @@ The hunters of Mithlora won't allow every destroyer of harmony in the universe t
 
 She knows that she and her destined nemesis will fight their final battle here.
 
+[Calculate a boost on Yve](https://boostmlbb.ru/en/order.html?type=hero&hero=yve&hn=Yve)
+
 ## Frequently asked questions
 
 Who counters Yve in MLBB?

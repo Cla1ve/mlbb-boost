@@ -399,6 +399,8 @@ Despite having faced a battalion of demons, the Demon Queen herself, and unwitti
 
 He finally found himself and learned to smile genuinely again.
 
+[Calculate a boost on Julian](https://boostmlbb.ru/en/order.html?type=hero&hero=julian&hn=Julian)
+
 ## Frequently asked questions
 
 Who counters Julian in MLBB?

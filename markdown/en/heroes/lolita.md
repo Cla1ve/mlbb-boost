@@ -403,6 +403,8 @@ That's no longer important.
 
 Because her courage and gentleness have become stronger than steel, forever protecting the city.
 
+[Calculate a boost on Lolita](https://boostmlbb.ru/en/order.html?type=hero&hero=lolita&hn=Lolita)
+
 ## Frequently asked questions
 
 Who counters Lolita in MLBB?

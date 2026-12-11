@@ -430,6 +430,8 @@ The Will of the Heavens and the people's hearts became one. With her great work 
 
 By Heaven's decree, Empress Zetian ascends her throne.
 
+[Calculate a boost on Zetian](https://boostmlbb.ru/en/order.html?type=hero&hero=zetian&hn=Zetian)
+
 ## Frequently asked questions
 
 Who counters Zetian in MLBB?

@@ -376,6 +376,8 @@ Lesley was adopted by the Vance family, with the patriarch of the noble house ev
 
 After hearing about how Harley had travelled to the dangerous Land of Dawn after defeating the Boss of Dark Magic, Lesley followed him, along with her trusty heirloom rifle. After she found Harley through a long arduous journey, she discovered that the once immature young boy \[has\] changed through the numerous life experiences he had gone through. She decided it would be best to have her adopted little brother train, alone, while she would silently protect him from within the shadows. From that day on, all the monsters that were inflicted with Harley's magic would also be struck with a black bullet, that would impeccably pierce through their heart. The stories of the magical youngster who was followed by a mysterious black sniper, soon spread across the Land of Dawn, like wild fire.
 
+[Calculate a boost on Lesley](https://boostmlbb.ru/en/order.html?type=hero&hero=lesley&hn=Lesley)
+
 ## Frequently asked questions
 
 Who counters Lesley in MLBB?

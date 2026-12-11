@@ -447,6 +447,8 @@ S
 
 «Смотрите! Это Калеа!»
 
+[Рассчитать буст на Калеа](https://boostmlbb.ru/order.html?type=hero&hero=kalea&hn=Калеа)
+
 ## Частые вопросы
 
 Кто контрит Калеа в MLBB?

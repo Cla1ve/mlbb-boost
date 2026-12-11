@@ -502,6 +502,8 @@ The starlight reflected off of his pikes. He stroked the necklace that she had g
 
 "Look, Mila. The stars are shining for you."
 
+[Calculate a boost on Arlott](https://boostmlbb.ru/en/order.html?type=hero&hero=arlott&hn=Arlott)
+
 ## Frequently asked questions
 
 Who counters Arlott in MLBB?

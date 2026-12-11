@@ -341,6 +341,8 @@ Even though Grock did not fully understand, it did not forget its teacher's sayi
 
 "For time stands on the stones' side."
 
+[Calculate a boost on Grock](https://boostmlbb.ru/en/order.html?type=hero&hero=grock&hn=Grock)
+
 ## Frequently asked questions
 
 Who counters Grock in MLBB?

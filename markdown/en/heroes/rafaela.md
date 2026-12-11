@@ -433,6 +433,8 @@ From then on he would only fall further into the darkness of the Abyss. Constant
 
 Time passes, never to return. No matter human or angel, none can turn back the hands of time.
 
+[Calculate a boost on Rafaela](https://boostmlbb.ru/en/order.html?type=hero&hero=rafaela&hn=Rafaela)
+
 ## Frequently asked questions
 
 Who counters Rafaela in MLBB?

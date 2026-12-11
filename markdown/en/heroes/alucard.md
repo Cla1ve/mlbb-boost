@@ -346,6 +346,8 @@ In the following years, Alucard began wandering the Land of Dawn, annihilating d
 
 After a string of epic battles, Alucard became known as one of the most legendary fighters in Moniyan. Soon, everyone knew that wherever demons ran rampant, the demon hunter with the dark right hand would no doubt descend from the sky and leave none alive.
 
+[Calculate a boost on Alucard](https://boostmlbb.ru/en/order.html?type=hero&hero=alucard&hn=Alucard)
+
 ## Frequently asked questions
 
 Who counters Alucard in MLBB?

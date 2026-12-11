@@ -364,6 +364,8 @@ But just when everyone thought that Zilong could truly take over the mantle of t
 
 Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he unexpectedly recovered the reversed scale of the Black Dragon and returned with a vengeance. Under the guidance of the Great Dragon, Zilong, together with Baxia, Ling, and Wanwan, formed the Oriental Fighters, shouldering the heavy responsibility of protecting this peaceful and beautiful land from those who would destroy it.
 
+[Calculate a boost on Zilong](https://boostmlbb.ru/en/order.html?type=hero&hero=zilong&hn=Zilong)
+
 ## Frequently asked questions
 
 Who counters Zilong in MLBB?

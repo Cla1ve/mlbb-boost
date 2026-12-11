@@ -643,3 +643,21 @@ a.kit__item:hover span, a.kit__item:focus-visible span { color: var(--arena-acce
   .build-switch button { flex: 1 1 140px; flex-direction: column; gap: 2px; padding: 8px 10px; white-space: normal; line-height: 1.25; text-align: center; }
   .build-switch button small { margin-left: 0; }
 }
+
+/* ---------- Phones: one price bar on a hero page (shown by js/hero-profile.js) ---------- */
+.hero-sticky { display: none; }
+@media (max-width: 720px) {
+  .hero-sticky:not([hidden]) {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    padding: 20px 16px calc(12px + env(safe-area-inset-bottom));
+    background: linear-gradient(180deg, rgba(10, 26, 47, 0), rgba(10, 26, 47, .94) 38%);
+    pointer-events: none;
+  }
+  .hero-sticky .calc-btn {
+    display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 12px 20px;
+    border-radius: 10px; background: var(--arena-accent, #00ff9d); color: #04271b; font-size: 1.0625rem; font-weight: 650;
+    text-align: center; text-decoration: none; pointer-events: auto; box-shadow: 0 6px 20px rgba(3, 12, 22, .5);
+  }
+  .hero-sticky .calc-btn:active { background: #5cf0b6; }
+  body.has-hero-sticky { padding-bottom: 84px; }
+}

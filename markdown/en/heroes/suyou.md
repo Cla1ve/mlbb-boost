@@ -466,6 +466,8 @@ After passing on the sacred relics and knowledge of the ritual to Suyou, the old
 
 The world always assumes that those who take on great responsibilities must carry heavy burdens and suffer hardships. But Suyou was unfettered, wandering from place to place, appreciating the sights and sounds. Sometimes he would perform the Nuo ritual to reaffirm people's faith, and other times he would draw his sacred blade to cut down evil manifestations. He has seen what the power of faith and the human heart are capable of, and he returns it in kind. His love for the world and faith in others allow him to protect every ray of hope. Just like his name, Suyou, in the Cadian tongue... Exorcist of evil and a wanderer in this world.
 
+[Calculate a boost on Suyou](https://boostmlbb.ru/en/order.html?type=hero&hero=suyou&hn=Suyou)
+
 ## Frequently asked questions
 
 Who counters Suyou in MLBB?

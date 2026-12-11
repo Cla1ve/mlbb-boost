@@ -353,6 +353,8 @@ Amidst the misty mountains within the northern reaches of the Land of Dawn, resi
 
 However, as time went on, the centaurs became tired and attrition soon took hold. It was not until Hylos had arrived, where he threw his mastery of nature's wrath, he was able to crush and punish all the invaders of the fountain. He had become a legendary figure within the annals of the Land of Dawn.
 
+[Calculate a boost on Hylos](https://boostmlbb.ru/en/order.html?type=hero&hero=hylos&hn=Hylos)
+
 ## Frequently asked questions
 
 Who counters Hylos in MLBB?

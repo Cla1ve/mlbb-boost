@@ -480,6 +480,8 @@ Eudora was by no means unaware of Goo’s predicament. At the end of the Moniyan
 
 When the fates of all the peoples become interlinked together, where will the gentle Gloo head to next?
 
+[Calculate a boost on Gloo](https://boostmlbb.ru/en/order.html?type=hero&hero=gloo&hn=Gloo)
+
 ## Frequently asked questions
 
 Who counters Gloo in MLBB?

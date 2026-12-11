@@ -427,6 +427,8 @@ With his father's final entrustment still fresh in his mind, the prince vowed to
 
 In the boundless sands, a set of hoof-prints extended into the horizon...
 
+[Calculate a boost on Minotaur](https://boostmlbb.ru/en/order.html?type=hero&hero=minotaur&hn=Minotaur)
+
 ## Frequently asked questions
 
 Who counters Minotaur in MLBB?

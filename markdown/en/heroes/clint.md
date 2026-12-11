@@ -491,6 +491,8 @@ But Clint only smiled and didn’t answer. That night, Clint rode on his old don
 
 He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
+[Calculate a boost on Clint](https://boostmlbb.ru/en/order.html?type=hero&hero=clint&hn=Clint)
+
 ## Frequently asked questions
 
 Who counters Clint in MLBB?

@@ -373,6 +373,8 @@ He crouched down and gently placed a few coins in front of the child.
 
 As the "Ave Maria" reached its finale, the demon hunter's death sonata was about to begin.
 
+[Calculate a boost on Granger](https://boostmlbb.ru/en/order.html?type=hero&hero=granger&hn=Granger)
+
 ## Frequently asked questions
 
 Who counters Granger in MLBB?

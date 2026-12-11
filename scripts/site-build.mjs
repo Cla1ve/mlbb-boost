@@ -683,12 +683,12 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (!document.querySelector('.skip-link')) { const skip = document.createElement('a'); skip.className = 'skip-link'; skip.href = '#main-content'; skip.textContent = lang === 'en' ? 'Skip to content' : 'Перейти к содержимому'; document.body.prepend(skip); }
     if (!document.querySelector('link[href*="/styles/seo.css"]')) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/styles/seo.css'; document.head.append(style); }
     if (guideOf(file)?.kind === 'esports') {
-      for (const href of ['/styles/arena.css?v=9', '/styles/heroes.css?v=19', '/styles/m8.css?v=8', '/styles/esports.css?v=2']) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style); }
+      for (const href of ['/styles/arena.css?v=9', '/styles/heroes.css?v=20', '/styles/m8.css?v=8', '/styles/esports.css?v=2']) { const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = href; document.head.append(style); }
     }
     if (['hero', 'item', 'skin', 'patch'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
-      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=19';
+      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=20';
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }

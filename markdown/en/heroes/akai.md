@@ -432,6 +432,8 @@ Before Akai could even apologize to his master, the Frog Immortal leaped high an
 
 Once the threat was settled and done, the master and disciple fish together by the creek of Stream Valley, Akai dividing the earthworms: One for fish, one for Master, another for fish, another for Master…
 
+[Calculate a boost on Akai](https://boostmlbb.ru/en/order.html?type=hero&hero=akai&hn=Akai)
+
 ## Frequently asked questions
 
 Who counters Akai in MLBB?

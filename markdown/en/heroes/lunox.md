@@ -410,6 +410,8 @@ The mysterious atmosphere she created then put all of the heroes into dreamlandâ
 
 One day, a sound whispered to her and told her to balance the two powers with her dreamland ability. But the cost would be hunger than ever. For the world she loves, she accepted this fate, channeled the two powers into dreamland and became one of the Twilight Orb, at the cost of falling into an endless sleep. But the sound also told Lunox that one day, she will wake up to proceed with her fate: to find other Twilight Orbs that are forgotten by history
 
+[Calculate a boost on Lunox](https://boostmlbb.ru/en/order.html?type=hero&hero=lunox&hn=Lunox)
+
 ## Frequently asked questions
 
 Who counters Lunox in MLBB?

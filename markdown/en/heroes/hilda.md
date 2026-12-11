@@ -414,6 +414,8 @@ This time, however, Hilda refused their invitation, deciding to set forth once m
 
 One day, however, she would.
 
+[Calculate a boost on Hilda](https://boostmlbb.ru/en/order.html?type=hero&hero=hilda&hn=Hilda)
+
 ## Frequently asked questions
 
 Who counters Hilda in MLBB?

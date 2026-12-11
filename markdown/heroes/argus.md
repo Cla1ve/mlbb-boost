@@ -498,6 +498,8 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Теперь он — Аргус, единственный Тёмный ангел в этом мире.
 
+[Рассчитать буст на Аргуса](https://boostmlbb.ru/order.html?type=hero&hero=argus&hn=Аргус)
+
 ## Частые вопросы
 
 Кто контрит Аргуса в MLBB?

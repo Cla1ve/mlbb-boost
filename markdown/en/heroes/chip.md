@@ -418,6 +418,8 @@ Although it will only reply that it's off duty.
 
 \- Your good friend, Chip
 
+[Calculate a boost on Chip](https://boostmlbb.ru/en/order.html?type=hero&hero=chip&hn=Chip)
+
 ## Frequently asked questions
 
 Who counters Chip in MLBB?

@@ -447,6 +447,8 @@ With the turbulent waves behind her, the shore came into sight. A child hugging 
 
 "Look! It's Kalea!"
 
+[Calculate a boost on Kalea](https://boostmlbb.ru/en/order.html?type=hero&hero=kalea&hn=Kalea)
+
 ## Frequently asked questions
 
 Who counters Kalea in MLBB?

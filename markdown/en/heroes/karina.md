@@ -364,6 +364,8 @@ With that, Karina left the Shadow Swamp to roam the Land of Despair. She was reb
 
 All the while, she held on to that belief: that, one day, she would finally be able to take Selena home again.
 
+[Calculate a boost on Karina](https://boostmlbb.ru/en/order.html?type=hero&hero=karina&hn=Karina)
+
 ## Frequently asked questions
 
 Who counters Karina in MLBB?

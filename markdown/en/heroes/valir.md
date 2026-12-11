@@ -417,6 +417,8 @@ The sacred flame would never be quenched. Valirsuccessfully combined the power o
 
 Valir's flame, Vale's wind, and Gord's arcane power aggravated the volcano, which led to a great collapse. After that, Vale and Gord tried to find Valir, but they couldn't find him. Vale knew that in his heart Valir was still alive, and that their ten-year promise was not yet broken. The five-years made Valir formidable, what was to happen after another five years? Vale knew the next time they encountered each other, it would no longer be as friends and brothers. Rather, it would be about the greatest fight for their lives.
 
+[Calculate a boost on Valir](https://boostmlbb.ru/en/order.html?type=hero&hero=valir&hn=Valir)
+
 ## Frequently asked questions
 
 Who counters Valir in MLBB?

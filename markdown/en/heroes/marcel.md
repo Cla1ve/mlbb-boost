@@ -522,6 +522,8 @@ His mother chose freedom, even if it meant leaving him. He understood her limita
 
 Now, he stands with Clemar, Looking through the view finder, ready to step forward into their future.
 
+[Calculate a boost on Marcel](https://boostmlbb.ru/en/order.html?type=hero&hero=marcel&hn=Marcel)
+
 ## Frequently asked questions
 
 Who counters Marcel in MLBB?

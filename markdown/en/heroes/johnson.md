@@ -376,6 +376,8 @@ Johnson, at this time, had just arrived on a strange new world. To him, this jus
 
 The roar of his engine echoed throughout Eruditio.
 
+[Calculate a boost on Johnson](https://boostmlbb.ru/en/order.html?type=hero&hero=johnson&hn=Johnson)
+
 ## Frequently asked questions
 
 Who counters Johnson in MLBB?

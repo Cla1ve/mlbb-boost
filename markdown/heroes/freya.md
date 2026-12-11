@@ -474,6 +474,8 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Там она найдёт все ответы, которые ищет, и будет любой ценой защищать свою родину как валькирия Северной долины.
 
+[Рассчитать буст на Фрейю](https://boostmlbb.ru/order.html?type=hero&hero=freya&hn=Фрейя)
+
 ## Частые вопросы
 
 Кто контрит Фрейю в MLBB?

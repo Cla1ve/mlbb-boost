@@ -523,6 +523,8 @@ Later, the border squad arrived to check on Aulus. He sat down against a charred
 
 On the road, Brody asked for my name. I thumped my chest and answered with a roar: Aulus! No, I wasn't trying to be him. That was the name I had given myself that night, when the roaring flame saved a scared cub. Aulus was a hero's name.
 
+[Calculate a boost on Aulus](https://boostmlbb.ru/en/order.html?type=hero&hero=aulus&hn=Aulus)
+
 ## Frequently asked questions
 
 Who counters Aulus in MLBB?

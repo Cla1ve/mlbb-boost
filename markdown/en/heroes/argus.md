@@ -498,6 +498,8 @@ Once, human blood had flown within him, and he was blessed by the Gods themselve
 
 Now, he’s Argus: the only Dark Angel in this world.
 
+[Calculate a boost on Argus](https://boostmlbb.ru/en/order.html?type=hero&hero=argus&hn=Argus)
+
 ## Frequently asked questions
 
 Who counters Argus in MLBB?

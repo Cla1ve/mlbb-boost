@@ -510,6 +510,8 @@ Alpha did not give up hope on his revenge. Yet he believed that the secrets to t
 
 When the raging storm finally cleared, Alpha was staggering with Beta in his arms, calculation results flickering wildly throughout his core: the soul, is power. I must find my soul!
 
+[Calculate a boost on Alpha](https://boostmlbb.ru/en/order.html?type=hero&hero=alpha&hn=Alpha)
+
 ## Frequently asked questions
 
 Who counters Alpha in MLBB?

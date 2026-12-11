@@ -419,6 +419,8 @@ The tribe restored the peace it had held in the past and Mathilda was summoned b
 
 For Mathilda, a great adventure had only just begun. In the setting sun, she bid farewell to her family and chose to go on the road with Clint, because she firmly believed that in this world, there were even more oppressed people out there waiting for justice to come, and she would do all she could to help them get it.
 
+[Calculate a boost on Mathilda](https://boostmlbb.ru/en/order.html?type=hero&hero=mathilda&hn=Mathilda)
+
 ## Frequently asked questions
 
 Who counters Mathilda in MLBB?

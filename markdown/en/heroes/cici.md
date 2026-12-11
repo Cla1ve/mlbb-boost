@@ -545,6 +545,8 @@ What a most splendid night it was for Cici!
 
 And so the curtain falls.
 
+[Calculate a boost on Cici](https://boostmlbb.ru/en/order.html?type=hero&hero=cici&hn=Cici)
+
 ## Frequently asked questions
 
 Who counters Cici in MLBB?

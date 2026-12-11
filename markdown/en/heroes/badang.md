@@ -345,6 +345,8 @@ Sails dot the sea. Children chase crabs along the shore. A totem stands at the v
 
 Badang clenched his fist. The power had always been there, within his hands—waiting for the courage in his heart to awaken it.
 
+[Calculate a boost on Badang](https://boostmlbb.ru/en/order.html?type=hero&hero=badang&hn=Badang)
+
 ## Frequently asked questions
 
 Who counters Badang in MLBB?

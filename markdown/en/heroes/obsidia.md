@@ -533,6 +533,8 @@ With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths.
 
 "I, am the Abyss."
 
+[Calculate a boost on Obsidia](https://boostmlbb.ru/en/order.html?type=hero&hero=obsidia&hn=Obsidia)
+
 ## Frequently asked questions
 
 Who counters Obsidia in MLBB?

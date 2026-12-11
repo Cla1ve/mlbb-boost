@@ -383,6 +383,8 @@ She no longer feared losing love... Instead, she would use her life to protect t
 
 "I! AM! JOY!"
 
+[Calculate a boost on Joy](https://boostmlbb.ru/en/order.html?type=hero&hero=joy&hn=Joy)
+
 ## Frequently asked questions
 
 Who counters Joy in MLBB?

@@ -371,6 +371,8 @@ The changes in the environment brought light back to the villagers' eyes. The yo
 
 Now, thanks to Floryn and Dew's unremitting efforts, the Oasis is expanding at a considerable speed. And this greenery will eventually spread across the entire desert, dispersing all desolation and despair.
 
+[Calculate a boost on Floryn](https://boostmlbb.ru/en/order.html?type=hero&hero=floryn&hn=Floryn)
+
 ## Frequently asked questions
 
 Who counters Floryn in MLBB?

@@ -115,3 +115,43 @@
     show(0);
   }
 })();
+
+// Phones: one «Рассчитать буст на <герой>» bar (the page's other order button is the price block at the end).
+// It appears after the first screen, gives way while the price block or the cookie notice is on screen,
+// so there is never a second order button next to another one.
+(() => {
+  const bar = document.querySelector('.hero-sticky');
+  if (!bar) return;
+  const phone = window.matchMedia('(max-width: 720px)');
+  const price = document.querySelector('.bo');
+  let priceVisible = false;
+  let queued = false;
+
+  function consentOpen() {
+    const banner = document.getElementById('consent-banner');
+    return Boolean(banner && banner.classList.contains('active') && !banner.classList.contains('hiding'));
+  }
+  function update() {
+    queued = false;
+    const show = phone.matches && window.scrollY > window.innerHeight * 0.9 && !priceVisible && !consentOpen();
+    if (bar.hidden === show) bar.hidden = !show;
+    document.body.classList.toggle('has-hero-sticky', show);
+  }
+  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+
+  if (price && 'IntersectionObserver' in window) {
+    new IntersectionObserver(entries => { priceVisible = entries.some(entry => entry.isIntersecting); queue(); }, { threshold: 0.2 }).observe(price);
+  }
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  window.addEventListener('mlbb:consent-granted', queue);
+  // The cookie notice is created late and fades out by a class: watch for both.
+  new MutationObserver(queue).observe(document.body, { childList: true });
+  const watchBanner = () => {
+    const banner = document.getElementById('consent-banner');
+    if (banner) new MutationObserver(queue).observe(banner, { attributes: true, attributeFilter: ['class'] });
+  };
+  watchBanner();
+  new MutationObserver(watchBanner).observe(document.body, { childList: true });
+  queue();
+})();

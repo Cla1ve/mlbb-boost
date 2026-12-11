@@ -383,6 +383,8 @@ D
 
 «Я! ДЖОЙ!»
 
+[Рассчитать буст на Джой](https://boostmlbb.ru/order.html?type=hero&hero=joy&hn=Джой)
+
 ## Частые вопросы
 
 Кто контрит Джой в MLBB?

@@ -468,6 +468,8 @@ Just then, lit up by a blinding flash of lightning, Hayabusa caught sight of Han
 
 "I must become the Akakage!"
 
+[Calculate a boost on Hayabusa](https://boostmlbb.ru/en/order.html?type=hero&hero=hayabusa&hn=Hayabusa)
+
 ## Frequently asked questions
 
 Who counters Hayabusa in MLBB?

@@ -389,6 +389,8 @@ Meanwhile, Benedetta had another greater ambition: she would eliminate the monst
 
 This is not just a battle between her and the Abyss, it is also a war between her and the Empire.
 
+[Calculate a boost on Benedetta](https://boostmlbb.ru/en/order.html?type=hero&hero=benedetta&hn=Benedetta)
+
 ## Frequently asked questions
 
 Who counters Benedetta in MLBB?

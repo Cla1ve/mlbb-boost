@@ -368,6 +368,8 @@ Shut up, Rooney! Stop buzzing my ear! It's too late for your lies. Look, it's al
 
 Ah, a crimson morning.
 
+[Calculate a boost on X.Borg](https://boostmlbb.ru/en/order.html?type=hero&hero=x-borg&hn=X.Borg)
+
 ## Frequently asked questions
 
 Who counters X.Borg in MLBB?

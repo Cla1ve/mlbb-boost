@@ -383,6 +383,8 @@ It turned out that learning control was only the beginning of her growth. Nana c
 
 Those who have never forgotten will always survive in another way; those who have never forgotten their hometown will always return to their hometown.
 
+[Calculate a boost on Nana](https://boostmlbb.ru/en/order.html?type=hero&hero=nana&hn=Nana)
+
 ## Frequently asked questions
 
 Who counters Nana in MLBB?

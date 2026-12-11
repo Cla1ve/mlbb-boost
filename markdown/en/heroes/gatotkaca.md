@@ -339,6 +339,8 @@ Gatotkaca once lost in battle and was beaten near death, but he rose again as a 
 
 Gatotkaca, the Knight of Pringgadani, is a symbol of bravery and devotion. Based on 'Garudayana' comic series created by Is Yuniarto and inspired from Indonesian traditional shadow puppets.
 
+[Calculate a boost on Gatotkaca](https://boostmlbb.ru/en/order.html?type=hero&hero=gatotkaca&hn=Gatotkaca)
+
 ## Frequently asked questions
 
 Who counters Gatotkaca in MLBB?

@@ -327,6 +327,8 @@ Scholars and thinkers from all over the world are known to finally gather at the
 
 Through, the use of his "Time Nest," Diggie can control the flow of time. He is also able to release his friends from the physical shackles of time, taking them along with him. Beware though, for if you anger him, be prepared for the taste of a Hoot Hoot "Time Bomb!"
 
+[Calculate a boost on Diggie](https://boostmlbb.ru/en/order.html?type=hero&hero=diggie&hn=Diggie)
+
 ## Frequently asked questions
 
 Who counters Diggie in MLBB?

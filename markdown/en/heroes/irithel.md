@@ -388,6 +388,8 @@ Irithel watched the hunters flee in panic as she gently put her hand on her cros
 
 Leo leaned against her, the feeling warm and familiar. Beneath her fingers, her crossbow gave the same warmth—as though the years between had never passed, and her mother was still there beside them.
 
+[Calculate a boost on Irithel](https://boostmlbb.ru/en/order.html?type=hero&hero=irithel&hn=Irithel)
+
 ## Frequently asked questions
 
 Who counters Irithel in MLBB?

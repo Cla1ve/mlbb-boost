@@ -457,6 +457,8 @@ Pleased with his success, it was then that Claude noticed a line of text upon th
 
 With this 'gift' from Dr. Rooney, Claude and Dexter made tracks for Los Pecados. In this chaotic city of nefarious deals outside of the law, he would make he who had deceived him in the past pay the price.
 
+[Calculate a boost on Claude](https://boostmlbb.ru/en/order.html?type=hero&hero=claude&hn=Claude)
+
 ## Frequently asked questions
 
 Who counters Claude in MLBB?

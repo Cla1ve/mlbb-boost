@@ -506,6 +506,8 @@ He told Lesley to step down, and then he hired some other aides.
 
 "The plan has changed. Our next plan will revolve around Harley..."
 
+[Calculate a boost on Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
+
 ## Frequently asked questions
 
 Who counters Harley in MLBB?

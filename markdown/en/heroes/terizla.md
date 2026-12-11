@@ -363,6 +363,8 @@ Anyone unfortunate enough to find themselves in Terizla's unholy forge would fin
 
 "I will take revenge!"
 
+[Calculate a boost on Terizla](https://boostmlbb.ru/en/order.html?type=hero&hero=terizla&hn=Terizla)
+
 ## Frequently asked questions
 
 Who counters Terizla in MLBB?

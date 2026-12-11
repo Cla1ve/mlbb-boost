@@ -384,6 +384,8 @@ A few months later, Barats showed up at the gate of Los Pecados, riding the inti
 
 In the next couple of years, Barats and Detona traveled between Los Pecados and the desert. They had become the most famous black market trader in this region. There is a story spread across the desert: If you have some good stuff to sell, or if you want to find a way to join the Los Pecados Gang, then you should seek Barats, the Dino Rider. But beware, you have to offer a good price.
 
+[Calculate a boost on Barats](https://boostmlbb.ru/en/order.html?type=hero&hero=barats&hn=Barats)
+
 ## Frequently asked questions
 
 Who counters Barats in MLBB?

@@ -363,6 +363,8 @@ D
 
 «Я отомщу!»
 
+[Рассчитать буст на Тэризлу](https://boostmlbb.ru/order.html?type=hero&hero=terizla&hn=Тэризла)
+
 ## Частые вопросы
 
 Кто контрит Тэризлу в MLBB?

@@ -359,6 +359,8 @@ Out of respect for Franco's glorious achievements, the people of the Northern Va
 
 The battle between them is only just beginning.
 
+[Calculate a boost on Franco](https://boostmlbb.ru/en/order.html?type=hero&hero=franco&hn=Franco)
+
 ## Frequently asked questions
 
 Who counters Franco in MLBB?

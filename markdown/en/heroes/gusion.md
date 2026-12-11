@@ -400,6 +400,8 @@ What would his future be like? Gusion had never thought about it. He felt a heav
 
 Aamon thought to himself as he watched Gusion walk away: "What I can do is to give back your freedom..."
 
+[Calculate a boost on Gusion](https://boostmlbb.ru/en/order.html?type=hero&hero=gusion&hn=Gusion)
+
 ## Frequently asked questions
 
 Who counters Gusion in MLBB?

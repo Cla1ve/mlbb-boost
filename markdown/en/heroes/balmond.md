@@ -380,6 +380,8 @@ Enemies once called the Orcs 'beasts,' out of fear and loathing. But were they w
 
 Only beasts can see through the masks people don, and crush their conspirators to dust. After all, for 'beasts,' survival itself is their truest conviction.
 
+[Calculate a boost on Balmond](https://boostmlbb.ru/en/order.html?type=hero&hero=balmond&hn=Balmond)
+
 ## Frequently asked questions
 
 Who counters Balmond in MLBB?

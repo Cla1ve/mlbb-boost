@@ -457,6 +457,8 @@ It was then that Paquito shouldered his pack and prepared to hit the road once m
 
 He'd rely on his two fists. With them, he'd fight for the hopes and dreams of all who needed him.
 
+[Calculate a boost on Paquito](https://boostmlbb.ru/en/order.html?type=hero&hero=paquito&hn=Paquito)
+
 ## Frequently asked questions
 
 Who counters Paquito in MLBB?

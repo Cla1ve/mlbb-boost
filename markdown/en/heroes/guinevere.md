@@ -341,6 +341,8 @@ World-famous as Baroque family's fencing is, young Guinevere doesn't like it at 
 
 Recently, something has been plaguing Guinevere, making her uneasy. It is said that the Paxley nobles who have a very high magical status have proposed marriage to the Baroque family. Guinevere is undoubtedly the most suitable choice and Guinevere's father seems to be very willing with the marriage. But the reluctant Guinevere suddenly thinks of an idea—she hopes to find her brother Lancelot…
 
+[Calculate a boost on Guinevere](https://boostmlbb.ru/en/order.html?type=hero&hero=guinevere&hn=Guinevere)
+
 ## Frequently asked questions
 
 Who counters Guinevere in MLBB?

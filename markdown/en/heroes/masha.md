@@ -455,6 +455,8 @@ She never forgot the vow of Sarmi - to "Protect the Bears!" She endeavored to fi
 
 She used her own cloth to bind the wounds sustained by the bears and placed them safely in a secret cave. She went back to assist the Bear King who was gravely injured. Those hunters beat him down and tried to capture him. This irritated Masha who descended upon them and tore them up while attempting to save the Bear King. The Bear King then mustered all his remaining strength and unleashed his final "Beast Power". Masha and the Bear King fought together and let the hunters pay in blood for their invasion. It was the first time the Sarmi and the Bears fought together, and the victory belonged to all of Northern Vale. What Masha didn't expect was that the Bear King was down to his final moments. Masha could feel the grateful trust from the Bear King's eyes. It seemed that the King was showing his deepest respect for what she had done. Finally, the King closed his eyes and endowed Masha with powerful energy. Masha felt this energy coursing through her body and she realized that this was the "Beast Power". Her body became extremely powerful. It seemed that she could withstand any kind of attack with this body and could beat any opponent with her superb attack speed. Masha successfully saved the little bears, in hopes that the bears would rise again in future. From that day onwards, Marsha vowed to guard the Northern Vale with her "Beast Power" and no invaders would escape the wrath of her wild fists.
 
+[Calculate a boost on Masha](https://boostmlbb.ru/en/order.html?type=hero&hero=masha&hn=Masha)
+
 ## Frequently asked questions
 
 Who counters Masha in MLBB?

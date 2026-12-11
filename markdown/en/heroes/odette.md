@@ -376,6 +376,8 @@ Until one night, having made up her mind, Odette wrote a letter to her parents b
 
 She would follow the traces Lancelot left behind and search for the love of her life...
 
+[Calculate a boost on Odette](https://boostmlbb.ru/en/order.html?type=hero&hero=odette&hn=Odette)
+
 ## Frequently asked questions
 
 Who counters Odette in MLBB?

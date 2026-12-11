@@ -432,6 +432,8 @@ I offer him the cup of wine, he looks down, there's loneliness in his eyes.
 
 But the bright sun still shines upon the unvarying land of Mahar Pura as always.
 
+[Calculate a boost on Minsitthar](https://boostmlbb.ru/en/order.html?type=hero&hero=minsitthar&hn=Minsitthar)
+
 ## Frequently asked questions
 
 Who counters Minsitthar in MLBB?

@@ -445,6 +445,8 @@ But what did that matter?
 
 Then, like a bolt of lightning tearing across the sky, Kaja began his new journey without hesitation.
 
+[Calculate a boost on Kaja](https://boostmlbb.ru/en/order.html?type=hero&hero=kaja&hn=Kaja)
+
 ## Frequently asked questions
 
 Who counters Kaja in MLBB?
