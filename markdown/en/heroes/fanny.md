@@ -41,9 +41,9 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+3.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 ![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
-2.  **43.8%**![](/images/ranks/Legend.webp)Legend
+2.  **43.9%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **43.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
@@ -87,43 +87,7 @@ Mythical Glory, 7 days
 
 ## Fanny build
 
-Build 1early gameBuild 2pick-offBuild 3durability, sustain
-
-### Jungle · early game
-
-11,270 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
+Build 1pick-offBuild 2durability, sustainBuild 3early game
 
 ### Jungle · pick-off
 
@@ -189,6 +153,42 @@ Fighter
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · early game
+
+11,270 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -316,11 +316,11 @@ In the laning phase, use Fanny's 2nd Skill at walls to quickly maneuver around a
 
 Stronger late: 47.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **34.7**10–12 min
-2.  **40.5**12–14 min
+1.  **34.6**10–12 min
+2.  **40.3**12–14 min
 3.  **42.6**14–16 min
 4.  **45.9**16–18 min
-5.  **46.4**18–20 min
+5.  **46.3**18–20 min
 6.  **47.3**20+ min
 
 ### Level-up priority
@@ -436,7 +436,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.81% at Mythical Glory over the last 7 days and 42.90% across all ranks over 30 days, as of 11 December 2026.
+42.81% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Fanny play?
 
@@ -448,4 +448,4 @@ Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Roar, Rose Gold Meteor and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.36% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Roar, Rose Gold Meteor, Sea Halberd and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.36% of matches.

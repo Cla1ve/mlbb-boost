@@ -40,10 +40,10 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-4.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-5.  [![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
-6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+3.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 ![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,18 +83,18 @@ Mythical Glory, 7 days
 
 ## Brody build
 
-Build 1anti burstBuild 2standardBuild 3burst
+Build 1standardBuild 2anti burstBuild 3burst
 
-### Gold · anti burst
+### Gold · standard
 
-10,850 gold · patch 2.2.23
+10,370 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-5.  [_5_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -121,16 +121,16 @@ Fighter
 
 Flicker
 
-### Gold · standard
+### Gold · anti burst
 
-10,370 gold · patch 2.2.23
+10,850 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -313,14 +313,14 @@ Brody can regularly use his 1st Skill and Basic Attacks to clear lanes and poke 
 
 ### When strongest
 
-Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.2**10–12 min
-2.  **53.8**12–14 min
-3.  **49.6**14–16 min
+1.  **58.7**10–12 min
+2.  **54.1**12–14 min
+3.  **49.7**14–16 min
 4.  **46.2**16–18 min
-5.  **44.1**18–20 min
-6.  **44.4**20+ min
+5.  **44.0**18–20 min
+6.  **44.2**20+ min
 
 ### Level-up priority
 
@@ -503,11 +503,11 @@ Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Nata
 
 How do you play Brody?
 
-Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
+Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
 
 What is Brody’s win rate right now?
 
-50.26% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 11 December 2026.
+50.26% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Brody play?
 
@@ -519,7 +519,7 @@ Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the 
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Gun, Rose Gold Meteor, Wind of Nature and Immortality, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.95% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.95% of matches.
 
 When was Brody last changed?
 

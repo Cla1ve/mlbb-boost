@@ -718,16 +718,16 @@ D
 
 1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
 2.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/aulus.webp)Аулус51,9%](https://boostmlbb.ru/heroes/aulus.html)
-4.  [![](/images/heroes/bane.webp)Бэйн51,6%](https://boostmlbb.ru/heroes/bane.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+3.  [![](/images/heroes/aulus.webp)Аулус51,8%](https://boostmlbb.ru/heroes/aulus.html)
+4.  [![](/images/heroes/bane.webp)Бэйн51,7%](https://boostmlbb.ru/heroes/bane.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Кто обыгрывает лесников
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг11 из 36](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг10 из 36](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья8 из 36](https://boostmlbb.ru/heroes/natalia.html)
 3.  [![](/images/heroes/saber.webp)Сабер8 из 36](https://boostmlbb.ru/heroes/saber.html)
 4.  [![](/images/heroes/alice.webp)Алиса5 из 36](https://boostmlbb.ru/heroes/alice.html)

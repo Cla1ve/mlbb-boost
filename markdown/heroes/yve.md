@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ B
 
 ## Сборка на Ив
 
-Сборка 1контрольСборка 2против взрывного урона, контрольСборка 3живучесть
+Сборка 1контрольСборка 2живучестьСборка 3против взрывного урона, контроль
 
 ### Мид · контроль
 
@@ -122,42 +122,6 @@ B
 
 Вспышка
 
-### Мид · против взрывного урона, контроль
-
-10 810 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ### Мид · живучесть
 
 11 990 золота · патч 2.2.23
@@ -182,6 +146,42 @@ B
 -   ![](/images/mlbb/talents/621.webp)
 
     Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · против взрывного урона, контроль
+
+10 810 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -294,14 +294,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 55,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,3**10–12 мин
-2.  **52,1**12–14 мин
-3.  **49,8**14–16 мин
-4.  **49,0**16–18 мин
-5.  **49,0**18–20 мин
-6.  **48,6**20+ мин
+1.  **55,5**10–12 мин
+2.  **51,8**12–14 мин
+3.  **49,6**14–16 мин
+4.  **48,9**16–18 мин
+5.  **48,9**18–20 мин
+6.  **48,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -392,7 +392,7 @@ B
 
 ### Кого контрит Ив
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### С кем Ив выигрывает чаще
 
@@ -457,11 +457,11 @@ B
 
 Как играть за Ив?
 
-В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
+В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
 
 Какой процент побед у Ив сейчас?
 
-51,20% в Мифической славе за последние 7 дней и 51,50% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,20% в Мифической славе за последние 7 дней и 51,39% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ив?
 

@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,364**reviews on Telegram
+**1,368**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,11 +140,11 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-K
+Т
 
 Booster
 
-Koldunishkawkwk
+Терпение
 
 Verified booster
 
@@ -152,71 +152,73 @@ Verified booster
 
 Client rating
 
-In a party
+On a hero
 
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
 
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 80⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
-лютый монстр с 100% вин
+Машины, спасибо всем причастным в этом провозе
 
-Time1д 23ч 59м после оплаты
+HeroНана
+
+Time2ч 9м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2380)
+
+Я
+
+Booster
+
+Ясик
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 107⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 112⭐
+
+Пробовал тестовый. Быстро +5 звезд. Спасибо!
+
+Time2ч 22м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2373)
+
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Слишком легко для него
+
+Time1ч 38м после оплаты
 
 11 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2364)
-
-K
-
-Booster
-
-Kris
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 23⭐
-
-очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!! все оч понравилось :3
-
-Time2ч 19м после оплаты
-
-10 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2361)
-
-S
-
-Booster
-
-Seizure
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 579⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 594⭐
-
-Все очень быстро, четко, с хорошим вр
-
-Time7ч 55м после оплаты
-
-8 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2360)
+[Open review](https://t.me/Cla1ve_boost/2370)
 
 ## Price your route
 

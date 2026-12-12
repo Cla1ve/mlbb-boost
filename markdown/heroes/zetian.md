@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,7 +84,7 @@ A
 
 ## Сборка на Цзэтянь
 
-Сборка 1контроль, перезарядкаСборка 2контроль, помощь командеСборка 3урон
+Сборка 1контроль, перезарядкаСборка 2уронСборка 3контроль, помощь команде
 
 ### Мид · контроль, перезарядка
 
@@ -96,6 +96,42 @@ A
 4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · урон
+
+12 240 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -158,42 +194,6 @@ A
 
 Очищение
 
-### Мид · урон
-
-12 240 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ### Сборки профи на Цзэтянь
 
 Что собирали игроки MPL в недавних матчах.
@@ -252,12 +252,12 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,7% до 51,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 49,7% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
 1.  **49,7**10–12 мин
 2.  **51,0**12–14 мин
-3.  **51,9**14–16 мин
-4.  **51,4**16–18 мин
+3.  **51,8**14–16 мин
+4.  **51,3**16–18 мин
 5.  **50,8**18–20 мин
 6.  **50,3**20+ мин
 
@@ -440,7 +440,7 @@ A
 
 Как играть за Цзэтянь?
 
-В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 49,7% до 51,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
+В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 49,7% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
 
 Какой процент побед у Цзэтянь сейчас?
 

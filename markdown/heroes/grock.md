@@ -43,11 +43,11 @@ D
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-5.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-6.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
-![](/images/mlbb/emblems/20003.webp)Эмблема танка
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -62,8 +62,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -85,37 +85,7 @@ D
 
 ## Сборка на Грока
 
-Сборка 1Острый удар, живучестьСборка 2ПоощрениеСборка 3взрывной урон
-
-### Роум · Острый удар, живучесть
-
-11 030 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
+Сборка 1ПоощрениеСборка 2Острый удар, живучестьСборка 3взрывной урон
 
 ### Роум · Поощрение
 
@@ -152,6 +122,36 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Роум · Острый удар, живучесть
+
+11 030 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
 
 ### Опыт · взрывной урон
 
@@ -211,11 +211,11 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,3**10–12 мин
+1.  **44,4**10–12 мин
 2.  **45,8**12–14 мин
-3.  **47,1**14–16 мин
-4.  **47,9**16–18 мин
-5.  **48,7**18–20 мин
+3.  **47,2**14–16 мин
+4.  **48,0**16–18 мин
+5.  **48,8**18–20 мин
 6.  **49,3**20+ мин
 
 ### Приоритет прокачки
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Грок
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ### С кем Грок выигрывает чаще
 
@@ -355,7 +355,7 @@ D
 
 Какой процент побед у Грока сейчас?
 
-45,94% в Мифической славе за последние 7 дней и 46,81% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+45,94% в Мифической славе за последние 7 дней и 46,83% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Грока?
 
@@ -367,7 +367,7 @@ D
 
 Какая сборка на Грока лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Сияющая броня», «Защитный шлем» и «Наплечник наказания»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 53,25% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 53,25% матчей.
 
 Когда последний раз меняли Грока?
 

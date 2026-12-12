@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
+2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Pharsa build
 
-Build 1burstBuild 2anti burstBuild 3sustain
+Build 1burstBuild 2sustainBuild 3anti burst
 
 ### Mid · burst
 
@@ -114,6 +114,42 @@ Mage
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · sustain
+
+12,090 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
 #### Battle spell
@@ -157,42 +193,6 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Mid · sustain
-
-12,090 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ### Pro Pharsa builds
 
@@ -253,14 +253,14 @@ Pharsa should start with her 1st Skill to mark the enemy, follow up with her 2nd
 
 ### When strongest
 
-Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.6**10–12 min
+1.  **44.8**10–12 min
 2.  **46.4**12–14 min
-3.  **47.6**14–16 min
-4.  **47.8**16–18 min
-5.  **48.0**18–20 min
-6.  **49.0**20+ min
+3.  **47.8**14–16 min
+4.  **47.9**16–18 min
+5.  **47.9**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -346,7 +346,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Pharsa
 
@@ -381,11 +381,11 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Melissa, Hanabi, Diggie and Dyrroth.
+Over the last 30 days the toughest opponents are Lolita, Melissa, Hanabi, Diggie and Yve.
 
 How do you play Pharsa?
 
-Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
+Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
 
 What is Pharsa’s win rate right now?
 

@@ -41,12 +41,12 @@ B
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -60,10 +60,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лукаса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,43 +84,43 @@ B
 
 ## Сборка на Лукаса
 
-Сборка 1стандартСборка 2против лечения, живучестьСборка 3вампиризм
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3стандарт
 
-### Лес · стандарт
+### Опыт · вампиризм
 
-11 170 золота · патч 2.2.23
+11 150 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема убийцы
+Эмблема бойца
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Опытный охотник
+    Кровавое пиршество
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Временное правление
+    Отвага
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Возмездие
+Месть
 
 ### Опыт · против лечения, живучесть
 
@@ -158,41 +158,41 @@ B
 
 Месть
 
-### Опыт · вампиризм
+### Лес · стандарт
 
-11 150 золота · патч 2.2.23
+11 170 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема бойца
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Отвага
+    Временное правление
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Месть
+Возмездие
 
 ### Сборки профи на Лукаса
 
@@ -300,14 +300,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 51,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 1.  **44,5**10–12 мин
 2.  **48,6**12–14 мин
-3.  **50,6**14–16 мин
+3.  **50,7**14–16 мин
 4.  **51,7**16–18 мин
-5.  **51,8**18–20 мин
-6.  **51,0**20+ мин
+5.  **51,9**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -530,11 +530,11 @@ B
 
 Как играть за Лукаса?
 
-В первую очередь качайте «Комбовспышка», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В форме священного зверя: второй навык, усиленная атака, обычная атака, 2 заряда ярости. Первым дайте урон и контроль и закончите ударной волной по площади.
+В первую очередь качайте «Комбовспышка», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В форме священного зверя: второй навык, усиленная атака, обычная атака, 2 заряда ярости. Первым дайте урон и контроль и закончите ударной волной по площади.
 
 Какой процент побед у Лукаса сейчас?
 
-51,11% в Мифической славе за последние 7 дней и 50,87% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,11% в Мифической славе за последние 7 дней и 50,80% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -546,7 +546,7 @@ B
 
 Какая сборка на Лукаса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Золотой метеор» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 54,60% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 54,60% матчей.
 
 Когда последний раз меняли Лукаса?
 

@@ -41,9 +41,9 @@ A
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+3.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
@@ -61,10 +61,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **43,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **41,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **43,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **42,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -87,43 +87,7 @@ A
 
 ## Сборка на Фанни
 
-Сборка 1ранний темпСборка 2ловляСборка 3живучесть, вампиризм
-
-### Лес · ранний темп
-
-11 270 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
+Сборка 1ловляСборка 2живучесть, вампиризмСборка 3ранний темп
 
 ### Лес · ловля
 
@@ -189,6 +153,42 @@ A
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · ранний темп
+
+11 270 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -316,11 +316,11 @@ A
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 47,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **34,7**10–12 мин
-2.  **40,5**12–14 мин
+1.  **34,6**10–12 мин
+2.  **40,3**12–14 мин
 3.  **42,6**14–16 мин
 4.  **45,9**16–18 мин
-5.  **46,4**18–20 мин
+5.  **46,3**18–20 мин
 6.  **47,3**20+ мин
 
 ### Приоритет прокачки
@@ -436,7 +436,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-42,81% в Мифической славе за последние 7 дней и 42,90% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+42,81% в Мифической славе за последние 7 дней и 42,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -448,4 +448,4 @@ A
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Злобный рык», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Топор войны» и «Злобный рык» выигрывают 45,36% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Злобный рык», «Золотой метеор», «Трезубец» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Топор войны» и «Злобный рык» выигрывают 45,36% матчей.

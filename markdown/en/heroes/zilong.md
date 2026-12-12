@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.1%**![](/images/ranks/Epic.webp)Epic
+1.  **47.0%**![](/images/ranks/Epic.webp)Epic
 2.  **46.8%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -220,10 +220,10 @@ In the laning phase, Zilong should use his 2nd Skill to close in on the target e
 Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **44.9**10–12 min
-2.  **45.8**12–14 min
-3.  **46.3**14–16 min
+2.  **45.7**12–14 min
+3.  **46.4**14–16 min
 4.  **47.9**16–18 min
-5.  **48.8**18–20 min
+5.  **48.7**18–20 min
 6.  **50.2**20+ min
 
 ### Level-up priority

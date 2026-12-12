@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -297,14 +297,14 @@ Link the enemy with her 2nd Skill and use Basic Attacks to deal extra damage. Ch
 
 ### When strongest
 
-Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.8**10–12 min
-2.  **50.5**12–14 min
-3.  **52.7**14–16 min
-4.  **53.8**16–18 min
-5.  **54.2**18–20 min
-6.  **52.8**20+ min
+1.  **47.6**10–12 min
+2.  **50.3**12–14 min
+3.  **52.6**14–16 min
+4.  **53.7**16–18 min
+5.  **54.0**18–20 min
+6.  **52.7**20+ min
 
 ### Level-up priority
 
@@ -445,11 +445,11 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who counters Melissa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Who Melissa counters
 
-[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Melissa
 
@@ -534,15 +534,15 @@ If you also find yourself in trouble in the Lumina City, just go to Melissa's Ta
 
 Who counters Melissa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Popol and Kupa and Ling.
+Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Ling and Popol and Kupa.
 
 How do you play Melissa?
 
-Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
+Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
 
 What is Melissa’s win rate right now?
 
-51.88% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 11 December 2026.
+51.88% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Melissa play?
 

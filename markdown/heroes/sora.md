@@ -40,13 +40,13 @@ B
 ### Сборка на Сору[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
-3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+2.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,43 +84,7 @@ B
 
 ## Сборка на Сору
 
-Сборка 1живучестьСборка 2стандартСборка 3живучесть
-
-### Лес · живучесть
-
-11 170 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Временное правление
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
+Сборка 1стандартСборка 2живучестьСборка 3живучесть
 
 ### Опыт · стандарт
 
@@ -194,6 +158,42 @@ B
 
 Вспышка
 
+### Лес · живучесть
+
+11 170 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ### Сборки профи на Сору
 
 Что собирали игроки MPL в недавних матчах.
@@ -258,13 +258,13 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,3**10–12 мин
+1.  **54,4**10–12 мин
 2.  **51,5**12–14 мин
 3.  **49,7**14–16 мин
-4.  **47,5**16–18 мин
-5.  **46,5**18–20 мин
+4.  **47,4**16–18 мин
+5.  **46,4**18–20 мин
 6.  **46,5**20+ мин
 
 ### Приоритет прокачки
@@ -474,11 +474,11 @@ B
 
 Как играть за Сору?
 
-В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
+В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
 
 Какой процент побед у Соры сейчас?
 
-49,56% в Мифической славе за последние 7 дней и 49,41% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,56% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -490,7 +490,7 @@ B
 
 Какая сборка на Сору лучшая?
 
-Полная сборка: «Прочные сапоги», «Проклятый шлем», «Топор войны», «Кираса грубой силы», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Живучесть», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,25% матчей.
+Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,25% матчей.
 
 Когда последний раз меняли Сору?
 

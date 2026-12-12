@@ -64,8 +64,8 @@ Mythical Glory, 7 days
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Roger[All counters](https://boostmlbb.ru/#draft)
 
@@ -225,14 +225,14 @@ In the laning phase, Roger should poke the enemy while in his Human form. Use hi
 
 ### When strongest
 
-Even through the game, from 47.5% to 51.1%. Pick fights by your items rather than the clock.
+Even through the game, from 47.8% to 51.1%. Pick fights by your items rather than the clock.
 
-1.  **47.5**10–12 min
-2.  **50.7**12–14 min
+1.  **47.8**10–12 min
+2.  **50.6**12–14 min
 3.  **51.1**14–16 min
 4.  **50.8**16–18 min
-5.  **50.1**18–20 min
-6.  **50.0**20+ min
+5.  **50.3**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -351,7 +351,7 @@ Over the last 30 days the toughest opponents are Harley, Gusion, Silvanna, Yin a
 
 How do you play Roger?
 
-Level "Open Fire" first and take the ultimate whenever it is available. Even through the game, from 47.5% to 51.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Roger's 1st Skill to whittle down enemies from afar while using his 2nd Skill to maintain good positioning. When both sides have engaged, use his Ultimate to go for the enemy's back line. Use his 2nd Skill for extra Attack Speed and his 1st Skill to secure the kill.
+Level "Open Fire" first and take the ultimate whenever it is available. Even through the game, from 47.8% to 51.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Roger's 1st Skill to whittle down enemies from afar while using his 2nd Skill to maintain good positioning. When both sides have engaged, use his Ultimate to go for the enemy's back line. Use his 2nd Skill for extra Attack Speed and his 1st Skill to secure the kill.
 
 What is Roger’s win rate right now?
 

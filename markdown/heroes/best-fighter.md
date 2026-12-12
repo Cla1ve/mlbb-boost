@@ -839,12 +839,12 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/saber.webp)Сабер11 из 44](https://boostmlbb.ru/heroes/saber.html)
-2.  [![](/images/heroes/helcurt.webp)Хелкарт8 из 44](https://boostmlbb.ru/heroes/helcurt.html)
+1.  [![](/images/heroes/saber.webp)Сабер10 из 44](https://boostmlbb.ru/heroes/saber.html)
+2.  [![](/images/heroes/helcurt.webp)Хелкарт7 из 44](https://boostmlbb.ru/heroes/helcurt.html)
 3.  [![](/images/heroes/phoveus.webp)Фовиус7 из 44](https://boostmlbb.ru/heroes/phoveus.html)
 4.  [![](/images/heroes/x-borg.webp)Икс.Борг7 из 44](https://boostmlbb.ru/heroes/x-borg.html)
 5.  [![](/images/heroes/argus.webp)Аргус5 из 44](https://boostmlbb.ru/heroes/argus.html)
-6.  [![](/images/heroes/natalia.webp)Наталья5 из 44](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/gloo.webp)Глу5 из 44](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Частые вопросы
 

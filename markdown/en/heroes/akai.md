@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Akai build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-3.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20020.webp)Retribution
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Akai[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,79 +84,7 @@ Mythical Glory, 7 days
 
 ## Akai build
 
-Build 1durability, controlBuild 2Encourage, durabilityBuild 3Conceal, pick-off
-
-### Jungle · durability, control
-
-11,430 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Firmness
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Roam · Encourage, durability
-
-11,600 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
+Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, control
 
 ### Roam · Conceal, pick-off
 
@@ -194,6 +122,78 @@ Support
 
 Flicker
 
+### Roam · Encourage, durability
+
+11,600 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Jungle · durability, control
+
+11,430 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Akai
 
 ### Akai combos
@@ -216,13 +216,13 @@ In the laning phase, Akai should use his 1st Skill to knock back the enemy, and 
 
 ### When strongest
 
-Even through the game, from 49.4% to 50.8%. Pick fights by your items rather than the clock.
+Even through the game, from 49.6% to 50.8%. Pick fights by your items rather than the clock.
 
-1.  **49.6**10–12 min
-2.  **49.4**12–14 min
-3.  **50.1**14–16 min
+1.  **49.8**10–12 min
+2.  **49.6**12–14 min
+3.  **50.2**14–16 min
 4.  **50.0**16–18 min
-5.  **50.0**18–20 min
+5.  **50.2**18–20 min
 6.  **50.8**20+ min
 
 ### Level-up priority
@@ -317,11 +317,11 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who counters Akai
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Who Akai counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Akai
 
@@ -438,15 +438,15 @@ Once the threat was settled and done, the master and disciple fish together by t
 
 Who counters Akai in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Alucard, Silvanna, Harith and Nana.
+Over the last 30 days the toughest opponents are Granger, Alucard, Harith, Silvanna and Nana.
 
 How do you play Akai?
 
-Level "Body Slam" first and take the ultimate whenever it is available. Even through the game, from 49.4% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
+Level "Body Slam" first and take the ultimate whenever it is available. Even through the game, from 49.6% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
 
 What is Akai’s win rate right now?
 
-49.79% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 11 December 2026.
+49.79% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Akai play?
 
@@ -458,7 +458,7 @@ Tier D, #113 of 133 heroes and #20 among tanks. In professional games over the l
 
 What is the best build for Akai?
 
-A full build: Tough Boots, Cursed Helmet, Guardian Helmet, Dominance Ice, Antique Cuirass and Immortality, the Tank emblem with Firmness, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.48% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.48% of matches.
 
 When was Akai last changed?
 

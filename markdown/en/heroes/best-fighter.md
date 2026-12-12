@@ -839,12 +839,12 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/saber.webp)Saber11 of 44](https://boostmlbb.ru/en/heroes/saber.html)
-2.  [![](/images/heroes/helcurt.webp)Helcurt8 of 44](https://boostmlbb.ru/en/heroes/helcurt.html)
+1.  [![](/images/heroes/saber.webp)Saber10 of 44](https://boostmlbb.ru/en/heroes/saber.html)
+2.  [![](/images/heroes/helcurt.webp)Helcurt7 of 44](https://boostmlbb.ru/en/heroes/helcurt.html)
 3.  [![](/images/heroes/phoveus.webp)Phoveus7 of 44](https://boostmlbb.ru/en/heroes/phoveus.html)
 4.  [![](/images/heroes/x-borg.webp)X.Borg7 of 44](https://boostmlbb.ru/en/heroes/x-borg.html)
 5.  [![](/images/heroes/argus.webp)Argus5 of 44](https://boostmlbb.ru/en/heroes/argus.html)
-6.  [![](/images/heroes/natalia.webp)Natalia5 of 44](https://boostmlbb.ru/en/heroes/natalia.html)
+6.  [![](/images/heroes/gloo.webp)Gloo5 of 44](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Frequently asked questions
 

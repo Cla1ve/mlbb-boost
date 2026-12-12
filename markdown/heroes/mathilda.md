@@ -43,10 +43,10 @@ D
 2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Исцеление
 
 ### Характеристики
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,43 @@ D
 
 ## Сборка на Матильду
 
-Сборка 1против лечения, живучестьСборка 2Острый удар, взрывной уронСборка 3БлагосклонностьСборка 4стандарт
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3Острый удар, взрывной уронСборка 4стандарт
+
+### Роум · Благосклонность
+
+10 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
 
 ### Роум · против лечения, живучесть
 
@@ -151,42 +187,6 @@ D
 
     Нечестивая ярость
 
-
-### Роум · Благосклонность
-
-10 720 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
 
 ### Роум · стандарт
 
@@ -267,14 +267,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **38,8**10–12 мин
-2.  **42,4**12–14 мин
-3.  **44,5**14–16 мин
+1.  **40,0**10–12 мин
+2.  **43,0**12–14 мин
+3.  **44,9**14–16 мин
 4.  **47,1**16–18 мин
 5.  **48,4**18–20 мин
-6.  **49,7**20+ мин
+6.  **49,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -358,11 +358,11 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 ### Кто контрит Матильду
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### С кем Матильда выигрывает чаще
 
@@ -425,15 +425,15 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Кто контрит Матильду в MLBB?
 
-За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Бенедетта и Хелкарт.
+За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Хелкарт и Бенедетта.
 
 Как играть за Матильду?
 
-В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
+В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
 
 Какой процент побед у Матильды сейчас?
 
-44,71% в Мифической славе за последние 7 дней и 44,62% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+44,71% в Мифической славе за последние 7 дней и 44,69% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -445,7 +445,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какая сборка на Матильду лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Господство льда» и «Оракул»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,71% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,71% матчей.
 
 Когда последний раз меняли Матильду?
 

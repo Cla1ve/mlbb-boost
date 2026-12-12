@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **46.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.2%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Balmond[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Balmond build
 
-Build 1sustainBuild 2anti healing, durabilityBuild 3durability
+Build 1sustainBuild 2durabilityBuild 3anti healing, durability
 
 ### EXP · sustain
 
@@ -114,42 +114,6 @@ Fighter
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
-
-### EXP · anti healing, durability
-
-11,440 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
 
 
 #### Battle spell
@@ -194,6 +158,42 @@ Tank
 
 Retribution
 
+### EXP · anti healing, durability
+
+11,440 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Balmond
 
 ### Balmond combos
@@ -217,14 +217,14 @@ Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep f
 
 ### When strongest
 
-Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.8**10–12 min
-2.  **44.5**12–14 min
-3.  **46.1**14–16 min
-4.  **46.5**16–18 min
+1.  **42.9**10–12 min
+2.  **44.6**12–14 min
+3.  **46.3**14–16 min
+4.  **46.6**16–18 min
 5.  **47.3**18–20 min
-6.  **48.1**20+ min
+6.  **48.2**20+ min
 
 ### Level-up priority
 
@@ -390,11 +390,11 @@ Over the last 30 days the toughest opponents are Saber, Lukas, Barats, Chip and 
 
 How do you play Balmond?
 
-Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
+Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
 
 What is Balmond’s win rate right now?
 
-45.30% at Mythical Glory over the last 7 days and 46.41% across all ranks over 30 days, as of 11 December 2026.
+45.30% at Mythical Glory over the last 7 days and 46.43% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Balmond play?
 

@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **50.6%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
@@ -288,14 +288,14 @@ When ganking in the early game, use Aulus's 1st Skill for Movement Speed and Con
 
 ### When strongest
 
-Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.6**10–12 min
-2.  **46.5**12–14 min
-3.  **47.8**14–16 min
-4.  **49.3**16–18 min
-5.  **50.0**18–20 min
-6.  **49.9**20+ min
+1.  **44.3**10–12 min
+2.  **46.4**12–14 min
+3.  **47.9**14–16 min
+4.  **49.2**16–18 min
+5.  **49.9**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -533,11 +533,11 @@ Over the last 30 days the toughest opponents are Gloo, Minsitthar, Tigreal, Nata
 
 How do you play Aulus?
 
-Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
+Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 49.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
 
 What is Aulus’s win rate right now?
 
-53.58% at Mythical Glory over the last 7 days and 53.00% across all ranks over 30 days, as of 11 December 2026.
+53.58% at Mythical Glory over the last 7 days and 52.97% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Aulus play?
 

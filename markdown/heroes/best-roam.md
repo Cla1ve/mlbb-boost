@@ -702,9 +702,9 @@ D
 1.  [![](/images/heroes/johnson.webp)Джонсон9 из 34](https://boostmlbb.ru/heroes/johnson.html)
 2.  [![](/images/heroes/alice.webp)Алиса6 из 34](https://boostmlbb.ru/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Сабер6 из 34](https://boostmlbb.ru/heroes/saber.html)
-4.  [![](/images/heroes/helcurt.webp)Хелкарт5 из 34](https://boostmlbb.ru/heroes/helcurt.html)
-5.  [![](/images/heroes/valir.webp)Валир5 из 34](https://boostmlbb.ru/heroes/valir.html)
-6.  [![](/images/heroes/yin.webp)Инь5 из 34](https://boostmlbb.ru/heroes/yin.html)
+4.  [![](/images/heroes/yin.webp)Инь5 из 34](https://boostmlbb.ru/heroes/yin.html)
+5.  [![](/images/heroes/zilong.webp)Зилонг5 из 34](https://boostmlbb.ru/heroes/zilong.html)
+6.  [![](/images/heroes/fanny.webp)Фанни4 из 34](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Частые вопросы
 

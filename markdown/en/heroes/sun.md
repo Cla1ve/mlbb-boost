@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **55.8%**![](/images/ranks/Epic.webp)Epic
 2.  **55.9%**![](/images/ranks/Legend.webp)Legend
-3.  **55.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **55.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Sun build
 
-Build 1standardBuild 2durabilityBuild 3standardBuild 4durability
+Build 1standardBuild 2standardBuild 3durabilityBuild 4durability
 
 ### EXP · standard
 
@@ -122,42 +122,6 @@ Assassin
 
 Flicker
 
-### EXP · durability
-
-11,130 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Firmness
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
-
 ### Jungle · standard
 
 11,030 gold · patch 2.2.23
@@ -193,6 +157,42 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
+
+### EXP · durability
+
+11,130 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ### Roam · durability
 
@@ -254,14 +254,14 @@ Use Sun's 1st Skill to chip away at enemies, and close the distance once they're
 
 ### When strongest
 
-Stronger late: 56.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **48.1**10–12 min
-2.  **50.7**12–14 min
-3.  **52.0**14–16 min
+1.  **47.9**10–12 min
+2.  **50.6**12–14 min
+3.  **51.9**14–16 min
 4.  **55.6**16–18 min
-5.  **56.9**18–20 min
-6.  **56.0**20+ min
+5.  **56.8**18–20 min
+6.  **55.9**20+ min
 
 ### Level-up priority
 
@@ -402,11 +402,11 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who counters Sun
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Who Sun counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Best teammates for Sun
 
@@ -505,15 +505,15 @@ Sometimes, Sun would still get lost in thought, not realizing whether a few mome
 
 Who counters Sun in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Diggie, Harley, Saber and Layla.
+Over the last 30 days the toughest opponents are Jawhead, Diggie, Harley, Saber and Karrie.
 
 How do you play Sun?
 
-Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
+Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
 
 What is Sun’s win rate right now?
 
-52.42% at Mythical Glory over the last 7 days and 54.02% across all ranks over 30 days, as of 11 December 2026.
+52.42% at Mythical Glory over the last 7 days and 53.99% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Sun play?
 

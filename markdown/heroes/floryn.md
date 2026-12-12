@@ -59,11 +59,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **54,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Флорин[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -214,14 +214,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,2**10–12 мин
+1.  **58,3**10–12 мин
 2.  **56,1**12–14 мин
-3.  **54,1**14–16 мин
+3.  **54,0**14–16 мин
 4.  **51,7**16–18 мин
-5.  **49,9**18–20 мин
-6.  **47,1**20+ мин
+5.  **49,8**18–20 мин
+6.  **47,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -300,7 +300,7 @@ C
 
 ### Кого контрит Флорин
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### С кем Флорин выигрывает чаще
 
@@ -381,11 +381,11 @@ C
 
 Как играть за Флорин?
 
-В первую очередь качайте «Посев», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке контролируйте врагов вторым навыком, первым наносите урон и лечите. Когда союзнику совсем плохо, спасайте его ультом.
+В первую очередь качайте «Посев», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке контролируйте врагов вторым навыком, первым наносите урон и лечите. Когда союзнику совсем плохо, спасайте его ультом.
 
 Какой процент побед у Флорин сейчас?
 
-54,16% в Мифической славе за последние 7 дней и 54,02% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+54,16% в Мифической славе за последние 7 дней и 54,06% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Флорин?
 

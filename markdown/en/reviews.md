@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1364 Reviews
+1368 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1364 published reviews with screenshots
+1368 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,87 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1364 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1368 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Машины, спасибо всем причастным в этом провозе
+
+HeroНана
+
+Time2ч 9м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2380)
+
+Я
+
+Booster
+
+Ясик
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 107⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 112⭐
+
+Пробовал тестовый. Быстро +5 звезд. Спасибо!
+
+Time2ч 22м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2373)
+
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Слишком легко для него
+
+Time1ч 38м после оплаты
+
+11 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2370)
 
 K
 
@@ -1556,81 +1636,3 @@ Time15ч 17м после оплаты
 14 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2236)
-
-Z
-
-Booster
-
-Zwihsk
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 55⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
-
-Быстро, качественно
-
-Time5ч 51м после оплаты
-
-14 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2234)
-
-M
-
-Booster
-
-Mitsu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
-
-крутой как обычна спс
-
-Time4ч 26м после оплаты
-
-13 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2233)
-
-I
-
-Booster
-
-Izy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 105⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
-
-Всё прошло отлично, я очень довольна результатом! Буст сделали быстро, без каких-либо проблем. Спасибо большое за работу и приятное общение ❤️ Обязательно обращусь ещё раз!
-
-Time1д 21ч 14м после оплаты
-
-13 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2231)

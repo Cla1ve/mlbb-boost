@@ -61,10 +61,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Селену[Все контрпики](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ A
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -270,12 +270,12 @@ A
 
 Сильнее в долгой игре: на 16–18 минутах выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,3**10–12 мин
-2.  **49,0**12–14 мин
-3.  **49,4**14–16 мин
+1.  **46,2**10–12 мин
+2.  **48,9**12–14 мин
+3.  **49,3**14–16 мин
 4.  **49,3**16–18 мин
 5.  **48,6**18–20 мин
-6.  **49,3**20+ мин
+6.  **49,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -351,7 +351,7 @@ A
 
 ### Кто контрит Селену
 
-[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Селена
 
@@ -390,7 +390,7 @@ A
 
 Кто контрит Селену в MLBB?
 
-За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Хелкарт, Икс.Борг и Вэйл.
+За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Хелкарт, Икс.Борг и Ив.
 
 Как играть за Селену?
 
@@ -398,7 +398,7 @@ A
 
 Какой процент побед у Селены сейчас?
 
-48,30% в Мифической славе за последние 7 дней и 48,70% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,30% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Селены?
 

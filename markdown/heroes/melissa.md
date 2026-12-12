@@ -61,17 +61,17 @@ C
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -297,14 +297,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 54,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,8**10–12 мин
-2.  **50,5**12–14 мин
-3.  **52,7**14–16 мин
-4.  **53,8**16–18 мин
-5.  **54,2**18–20 мин
-6.  **52,8**20+ мин
+1.  **47,6**10–12 мин
+2.  **50,3**12–14 мин
+3.  **52,6**14–16 мин
+4.  **53,7**16–18 мин
+5.  **54,0**18–20 мин
+6.  **52,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -445,11 +445,11 @@ C
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
@@ -534,15 +534,15 @@ C
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Пополь и Купа и Линг.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Пополь и Купа.
 
 Как играть за Мелиссу?
 
-В первую очередь качайте «Падаю!», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Свяжите врагов вторым навыком, чтобы урон был выше. Первым держите их связанными, ультом не подпускайте близко.
+В первую очередь качайте «Падаю!», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Свяжите врагов вторым навыком, чтобы урон был выше. Первым держите их связанными, ультом не подпускайте близко.
 
 Какой процент побед у Мелиссы сейчас?
 
-51,88% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,88% в Мифической славе за последние 7 дней и 51,19% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 

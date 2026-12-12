@@ -40,13 +40,13 @@ Mythical Glory, 7 days
 ### Benedetta build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+2.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
 3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
-![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -60,16 +60,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
+1.  **54.9%**![](/images/ranks/Epic.webp)Epic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
@@ -84,43 +84,7 @@ Mythical Glory, 7 days
 
 ## Benedetta build
 
-Build 1standardBuild 2standardBuild 3anti physicalBuild 4standard
-
-### Jungle · standard
-
-11,090 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
+Build 1standardBuild 2anti physicalBuild 3standardBuild 4standard
 
 ### EXP · standard
 
@@ -194,6 +158,42 @@ Fighter
 
 Petrify
 
+### Jungle · standard
+
+11,090 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ### EXP · standard
 
 11,060 gold · patch 2.2.23
@@ -254,14 +254,14 @@ In the laning phase, gather Sword Intent by holding Benedetta's Basic Attack but
 
 ### When strongest
 
-Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.2**10–12 min
-2.  **53.8**12–14 min
-3.  **51.3**14–16 min
-4.  **50.7**16–18 min
-5.  **50.8**18–20 min
-6.  **51.3**20+ min
+1.  **57.0**10–12 min
+2.  **53.6**12–14 min
+3.  **51.1**14–16 min
+4.  **50.5**16–18 min
+5.  **50.6**18–20 min
+6.  **51.2**20+ min
 
 ### Level-up priority
 
@@ -341,7 +341,7 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 ### Who counters Benedetta
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Who Benedetta counters
 
@@ -408,11 +408,11 @@ This is not just a battle between her and the Abyss, it is also a war between he
 
 Who counters Benedetta in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Alpha, Silvanna, Ixia and Atlas.
+Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Ixia and Atlas.
 
 How do you play Benedetta?
 
-Level "Phantom Slash" first and take the ultimate whenever it is available. Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Swordout Slash to get close to the enemy, then use Benedetta's Ultimate where the enemy is clustered, and follow up with her 1st Skill for additional damage and 2nd Skill to block incoming CC.
+Level "Phantom Slash" first and take the ultimate whenever it is available. Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Swordout Slash to get close to the enemy, then use Benedetta's Ultimate where the enemy is clustered, and follow up with her 1st Skill for additional damage and 2nd Skill to block incoming CC.
 
 What is Benedetta’s win rate right now?
 
@@ -428,7 +428,7 @@ Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the
 
 What is the best build for Benedetta?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Blade of the Heptaseas, Malefic Roar and Queen's Wings, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 54.15% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 54.15% of matches.
 
 When was Benedetta last changed?
 

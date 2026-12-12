@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 1.  **46.8%**![](/images/ranks/Epic.webp)Epic
 2.  **47.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Moskov[All counters](https://boostmlbb.ru/#draft)
 
@@ -296,14 +296,14 @@ In the laning phase, use Moskov's 1st Skill to blink to a position to stun the t
 
 ### When strongest
 
-Stronger late: 52.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.4**10–12 min
-2.  **50.1**12–14 min
-3.  **51.5**14–16 min
-4.  **52.8**16–18 min
+1.  **46.1**10–12 min
+2.  **49.9**12–14 min
+3.  **51.4**14–16 min
+4.  **52.7**16–18 min
 5.  **52.7**18–20 min
-6.  **52.0**20+ min
+6.  **51.9**20+ min
 
 ### Level-up priority
 
@@ -468,11 +468,11 @@ Over the last 30 days the toughest opponents are Gloo, Joy, Fanny, Beatrix and W
 
 How do you play Moskov?
 
-Level "Abyss Walker" first and take the ultimate whenever it is available. Stronger late: 52.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Moskov's Ultimate to slow a target, then activate it again to blink behind them and use his 2nd Skill to knock them into a stun before finishing them off with Basic Attacks.
+Level "Abyss Walker" first and take the ultimate whenever it is available. Stronger late: 52.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Moskov's Ultimate to slow a target, then activate it again to blink behind them and use his 2nd Skill to knock them into a stun before finishing them off with Basic Attacks.
 
 What is Moskov’s win rate right now?
 
-50.95% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 11 December 2026.
+50.95% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Moskov play?
 

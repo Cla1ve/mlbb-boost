@@ -42,10 +42,10 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 3.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 4.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
-![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20030.webp)Inspire
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,43 +83,7 @@ Mythical Glory, 7 days
 
 ## Layla build
 
-Build 1durabilityBuild 2crit, pokeBuild 3anti burst
-
-### Gold · durability
-
-11,120 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20030.webp)
-
-Inspire
+Build 1crit, pokeBuild 2durabilityBuild 3anti burst
 
 ### Gold · crit, poke
 
@@ -156,6 +120,42 @@ Assassin
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Gold · durability
+
+11,120 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
 
 ### Gold · anti burst
 
@@ -218,12 +218,12 @@ In the laning phase, first use Layla's 2nd Skill to apply Magic Mark on the enem
 
 Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.2**10–12 min
-2.  **49.4**12–14 min
+1.  **44.1**10–12 min
+2.  **49.2**12–14 min
 3.  **51.5**14–16 min
 4.  **51.7**16–18 min
 5.  **51.7**18–20 min
-6.  **50.2**20+ min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -307,11 +307,11 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 ### Who counters Layla
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Layla counters
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Layla
 
@@ -378,7 +378,7 @@ With the malefic gun in Layla's hands, no evil stands a chance in front of her, 
 
 Who counters Layla in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Rafaela, Bruno, Phoveus and Faramis.
+Over the last 30 days the toughest opponents are Diggie, Rafaela, Bruno, Faramis and Phoveus.
 
 How do you play Layla?
 
@@ -398,7 +398,7 @@ Tier D, #84 of 133 heroes and #16 among marksmen. In professional games over the
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Roar and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.49% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.49% of matches.
 
 When was Layla last changed?
 

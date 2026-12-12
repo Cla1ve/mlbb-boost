@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **45,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **46,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
--   [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -312,13 +312,13 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 49,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 49,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **49,6**10–12 мин
-2.  **48,0**12–14 мин
-3.  **46,5**14–16 мин
-4.  **46,4**16–18 мин
-5.  **46,5**18–20 мин
+1.  **49,7**10–12 мин
+2.  **48,3**12–14 мин
+3.  **46,8**14–16 мин
+4.  **46,5**16–18 мин
+5.  **46,6**18–20 мин
 6.  **47,3**20+ мин
 
 ### Приоритет прокачки
@@ -416,11 +416,11 @@ C
 
 ### Кто контрит Харита
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
@@ -455,15 +455,15 @@ C
 
 Кто контрит Харита в MLBB?
 
-За последние 30 дней Харита чаще всего обыгрывают Лолита, Ив, Джонсон, Лапу-Лапу и Су Ё.
+За последние 30 дней Харита чаще всего обыгрывают Лолита, Ив, Джонсон, Карина и Лапу-Лапу.
 
 Как играть за Харита?
 
-В первую очередь качайте «Разделение времени», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 49,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке вторым подойдите, ультуйте и спамьте первый и второй. Рывки через зону ульта сокращают перезарядку и дают несколько усиленных атак.
+В первую очередь качайте «Разделение времени», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 49,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке вторым подойдите, ультуйте и спамьте первый и второй. Рывки через зону ульта сокращают перезарядку и дают несколько усиленных атак.
 
 Какой процент побед у Харита сейчас?
 
-48,39% в Мифической славе за последние 7 дней и 47,75% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,39% в Мифической славе за последние 7 дней и 47,79% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Харита?
 

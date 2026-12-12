@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cici[All counters](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -309,13 +309,13 @@ In the laning phase, use Cici's Basic Attacks to stack some Delight before using
 
 ### When strongest
 
-Even through the game, from 48.3% to 49.9%. Pick fights by your items rather than the clock.
+Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **48.3**10–12 min
-2.  **49.0**12–14 min
-3.  **49.5**14–16 min
-4.  **49.5**16–18 min
-5.  **49.7**18–20 min
+1.  **48.0**10–12 min
+2.  **48.8**12–14 min
+3.  **49.3**14–16 min
+4.  **49.3**16–18 min
+5.  **49.6**18–20 min
 6.  **49.9**20+ min
 
 ### Level-up priority
@@ -429,7 +429,7 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 ### Who counters Cici
 
-[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Who Cici counters
 
@@ -562,15 +562,15 @@ And so the curtain falls.
 
 Who counters Cici in MLBB?
 
-Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Hylos and Belerick.
+Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Hylos and Gloo.
 
 How do you play Cici?
 
-Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Even through the game, from 48.3% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
+Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
 
 What is Cici’s win rate right now?
 
-48.18% at Mythical Glory over the last 7 days and 48.98% across all ranks over 30 days, as of 11 December 2026.
+48.18% at Mythical Glory over the last 7 days and 48.93% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Cici play?
 

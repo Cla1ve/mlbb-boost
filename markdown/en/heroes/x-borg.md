@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -214,14 +214,14 @@ In the laning phase, cast X.Borg's 1st Skill then use his 2nd Skill to pull enem
 
 ### When strongest
 
-Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.3**10–12 min
-2.  **50.5**12–14 min
-3.  **49.7**14–16 min
+1.  **52.1**10–12 min
+2.  **50.4**12–14 min
+3.  **49.5**14–16 min
 4.  **48.5**16–18 min
-5.  **48.8**18–20 min
-6.  **48.6**20+ min
+5.  **48.5**18–20 min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -396,11 +396,11 @@ Over the last 30 days the toughest opponents are Baxia, Barats, Terizla, Phoveus
 
 How do you play X.Borg?
 
-Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
+Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
 
 What is X.Borg’s win rate right now?
 
-48.86% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 11 December 2026.
+48.86% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does X.Borg play?
 

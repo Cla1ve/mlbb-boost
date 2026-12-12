@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -216,13 +216,13 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 47,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 48,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **47,9**10–12 мин
-2.  **43,7**12–14 мин
-3.  **41,0**14–16 мин
-4.  **40,5**16–18 мин
-5.  **40,7**18–20 мин
+1.  **48,2**10–12 мин
+2.  **43,9**12–14 мин
+3.  **41,1**14–16 мин
+4.  **40,7**16–18 мин
+5.  **40,8**18–20 мин
 6.  **43,7**20+ мин
 
 ### Приоритет прокачки
@@ -294,11 +294,11 @@ D
 
 ### Кто контрит Грейнджера
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
@@ -379,15 +379,15 @@ D
 
 Кто контрит Грейнджера в MLBB?
 
-За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Иксия и Ив.
+За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Иксия и Люнокс.
 
 Как играть за Грейнджера?
 
-В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 47,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
+В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 48,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
 
 Какой процент побед у Грейнджера сейчас?
 
-44,14% в Мифической славе за последние 7 дней и 42,84% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+44,14% в Мифической славе за последние 7 дней и 42,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 

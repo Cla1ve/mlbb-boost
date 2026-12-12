@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -85,7 +85,7 @@ D
 
 ## Сборка на Фарамиса
 
-Сборка 1живучестьСборка 2Поощрение, взрывной уронСборка 3взрывной урон
+Сборка 1живучестьСборка 2взрывной уронСборка 3Поощрение, взрывной урон
 
 ### Мид · живучесть
 
@@ -115,6 +115,42 @@ D
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · взрывной урон
+
+12 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -159,42 +195,6 @@ D
 
 Вспышка
 
-### Мид · взрывной урон
-
-12 090 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
 ### Сборки профи на Фарамиса
 
 Что собирали игроки MPL в недавних матчах.
@@ -238,14 +238,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 50,5% до 52,6%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,9% до 52,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,5**10–12 мин
+1.  **50,9**10–12 мин
 2.  **51,6**12–14 мин
 3.  **51,5**14–16 мин
-4.  **51,4**16–18 мин
-5.  **51,8**18–20 мин
-6.  **52,6**20+ мин
+4.  **51,5**16–18 мин
+5.  **52,0**18–20 мин
+6.  **52,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -338,7 +338,7 @@ D
 
 ### Кто контрит Фарамиса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Кого контрит Фарамис
 
@@ -413,15 +413,15 @@ D
 
 Кто контрит Фарамиса в MLBB?
 
-За последние 30 дней Фарамиса чаще всего обыгрывают Глу, Ванван, Сан, Линг и Пополь и Купа.
+За последние 30 дней Фарамиса чаще всего обыгрывают Глу, Ванван, Сан, Линг и Атлас.
 
 Как играть за Фарамиса?
 
-В первую очередь качайте «Призрачный детонатор», ульт берите, как только доступен. Сила ровная всю игру, от 50,5% до 52,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом защитите союзников, подойдите и первым навыком наложите метки. Нажмите его ещё раз, чтобы стянуть, и добавьте второй.
+В первую очередь качайте «Призрачный детонатор», ульт берите, как только доступен. Сила ровная всю игру, от 50,9% до 52,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом защитите союзников, подойдите и первым навыком наложите метки. Нажмите его ещё раз, чтобы стянуть, и добавьте второй.
 
 Какой процент побед у Фарамиса сейчас?
 
-50,71% в Мифической славе за последние 7 дней и 50,44% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,71% в Мифической славе за последние 7 дней и 50,37% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 

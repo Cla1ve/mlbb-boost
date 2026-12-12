@@ -63,8 +63,8 @@ D
 1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **54,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лолиту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Лолиту
 
-Сборка 1Благосклонность, помощь командеСборка 2против базовых атакСборка 3Маскировка, ловля
+Сборка 1Благосклонность, помощь командеСборка 2Маскировка, ловляСборка 3против базовых атак
 
 ### Роум · Благосклонность, помощь команде
 
@@ -110,42 +110,6 @@ D
 -   ![](/images/mlbb/talents/821.webp)
 
     Второе дыхание
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
-### Роум · против базовых атак
-
-10 450 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -194,6 +158,42 @@ D
 
 Вспышка
 
+### Роум · против базовых атак
+
+10 450 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
 ## Как играть за Лолиту
 
 ### Комбо Лолиты
@@ -217,14 +217,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 52,2% до 54,4%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 14–16 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,0**10–12 мин
-2.  **54,0**12–14 мин
-3.  **54,4**14–16 мин
-4.  **54,0**16–18 мин
+1.  **54,4**10–12 мин
+2.  **54,3**12–14 мин
+3.  **54,7**14–16 мин
+4.  **54,2**16–18 мин
 5.  **53,7**18–20 мин
-6.  **52,2**20+ мин
+6.  **52,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -306,7 +306,7 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
 ### С кем Лолита выигрывает чаще
 
@@ -413,11 +413,11 @@ D
 
 Как играть за Лолиту?
 
-В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сила ровная всю игру, от 52,2% до 54,4%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
+В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
 
 Какой процент побед у Лолиты сейчас?
 
-53,10% в Мифической славе за последние 7 дней и 53,65% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+53,10% в Мифической славе за последние 7 дней и 53,71% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 

@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -221,10 +221,10 @@ In the laning phase, Irithel should maintain distance from the enemy and use her
 
 Stronger early: 54.7% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.3**10–12 min
+1.  **54.1**10–12 min
 2.  **54.7**12–14 min
-3.  **54.5**14–16 min
-4.  **53.7**16–18 min
+3.  **54.6**14–16 min
+4.  **53.8**16–18 min
 5.  **52.5**18–20 min
 6.  **50.9**20+ min
 
@@ -303,7 +303,7 @@ Decreased Irithel's mid-to-late game damage potential.
 
 ### Who counters Irithel
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Irithel counters
 
@@ -394,7 +394,7 @@ Leo leaned against her, the feeling warm and familiar. Beneath her fingers, her 
 
 Who counters Irithel in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Yin, Beatrix, X.Borg and Benedetta.
+Over the last 30 days the toughest opponents are Wanwan, Yin, Beatrix, Benedetta and X.Borg.
 
 How do you play Irithel?
 
@@ -402,7 +402,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.37% at Mythical Glory over the last 7 days and 53.14% across all ranks over 30 days, as of 11 December 2026.
+53.37% at Mythical Glory over the last 7 days and 53.18% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Irithel play?
 

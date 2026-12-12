@@ -43,10 +43,10 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20140.webp)Flameshot
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Novaria[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,43 +84,7 @@ Mythical Glory, 7 days
 
 ## Novaria build
 
-Build 1durability, controlBuild 2standardBuild 3standardBuild 4standard
-
-### Mid · durability, control
-
-11,990 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20140.webp)
-
-Flameshot
+Build 1standardBuild 2durability, controlBuild 3standardBuild 4standard
 
 ### Mid · standard
 
@@ -157,6 +121,42 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Mid · durability, control
+
+11,990 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20140.webp)
+
+Flameshot
 
 ### Roam · standard
 
@@ -346,14 +346,14 @@ In the laning phase, initiate by using Novaria's 2nd Skill to gain extra Movemen
 
 ### When strongest
 
-Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.1**10–12 min
+1.  **46.8**10–12 min
 2.  **47.7**12–14 min
 3.  **48.0**14–16 min
-4.  **49.5**16–18 min
-5.  **50.7**18–20 min
-6.  **51.5**20+ min
+4.  **49.4**16–18 min
+5.  **50.6**18–20 min
+6.  **51.4**20+ min
 
 ### Level-up priority
 
@@ -528,11 +528,11 @@ Over the last 30 days the toughest opponents are Diggie, Valir, Luo Yi, Bane and
 
 How do you play Novaria?
 
-Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
+Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
 
 What is Novaria’s win rate right now?
 
-48.06% at Mythical Glory over the last 7 days and 48.89% across all ranks over 30 days, as of 11 December 2026.
+48.06% at Mythical Glory over the last 7 days and 48.82% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Novaria play?
 
@@ -544,7 +544,7 @@ Tier C, #58 of 133 heroes and #16 among mages. In professional games over the la
 
 What is the best build for Novaria?
 
-A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Genius Wand and Divine Glaive, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.59% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Wishing Lantern and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.59% of matches.
 
 When was Novaria last changed?
 

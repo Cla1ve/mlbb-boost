@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **47.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Esmeralda[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Esmeralda build
 
-Build 1durability, sustainBuild 2standardBuild 3durability, damage
+Build 1durability, sustainBuild 2durability, damageBuild 3standard
 
 ### EXP · durability, sustain
 
@@ -122,42 +122,6 @@ Support
 
 Flicker
 
-### Jungle · standard
-
-11,470 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
 ### EXP · durability, damage
 
 11,870 gold · patch 2.2.23
@@ -193,6 +157,42 @@ Mage
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
+
+### Jungle · standard
+
+11,470 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ### Pro Esmeralda builds
 
@@ -284,14 +284,14 @@ In the laning phase, use Esmeralda's 1st Skill to approach the enemy and hit the
 
 ### When strongest
 
-Stronger early: 49.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.9**10–12 min
+1.  **49.8**10–12 min
 2.  **48.5**12–14 min
-3.  **47.9**14–16 min
+3.  **47.8**14–16 min
 4.  **46.9**16–18 min
 5.  **46.5**18–20 min
-6.  **46.9**20+ min
+6.  **46.8**20+ min
 
 ### Level-up priority
 
@@ -383,7 +383,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who counters Esmeralda
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Who Esmeralda counters
 
@@ -422,15 +422,15 @@ After becoming the successor of the astrologers, Esmeralda guards the Starmoon C
 
 Who counters Esmeralda in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Mathilda, Marcel, Jawhead and Aldous.
+Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Marcel and Aldous.
 
 How do you play Esmeralda?
 
-Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 49.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
+Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
 
 What is Esmeralda’s win rate right now?
 
-46.60% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 11 December 2026.
+46.60% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Esmeralda play?
 

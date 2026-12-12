@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
+1.  **51.6%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
@@ -288,14 +288,14 @@ In the laning phase, Yi Sun-shin should use his enhanced Basic Attacks from a di
 
 ### When strongest
 
-Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.9**10–12 min
-2.  **48.8**12–14 min
-3.  **47.7**14–16 min
-4.  **47.6**16–18 min
+1.  **51.7**10–12 min
+2.  **48.6**12–14 min
+3.  **47.6**14–16 min
+4.  **47.5**16–18 min
 5.  **47.7**18–20 min
-6.  **48.6**20+ min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -448,11 +448,11 @@ Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Meli
 
 How do you play Yi Sun-shin?
 
-Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
+Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 51.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
 
 What is Yi Sun-shin’s win rate right now?
 
-48.36% at Mythical Glory over the last 7 days and 48.73% across all ranks over 30 days, as of 11 December 2026.
+48.36% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Yi Sun-shin play?
 

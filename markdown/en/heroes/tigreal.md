@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Tigreal[All counters](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Tigreal build
 
-Build 1Encourage, durabilityBuild 2anti physical, utilityBuild 3Conceal, pick-off
+Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physical, utility
 
 ### Roam · Encourage, durability
 
@@ -121,15 +121,15 @@ Tank
 
 Flicker
 
-### Roam · anti physical, utility
+### Roam · Conceal, pick-off
 
-11,080 gold · patch 2.2.23
+11,220 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -157,15 +157,15 @@ Tank
 
 Flicker
 
-### Roam · Conceal, pick-off
+### Roam · anti physical, utility
 
-11,220 gold · patch 2.2.23
+11,080 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.23% at Mythical Glory over the last 7 days and 45.59% across all ranks over 30 days, as of 11 December 2026.
+45.23% at Mythical Glory over the last 7 days and 45.61% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Tigreal play?
 

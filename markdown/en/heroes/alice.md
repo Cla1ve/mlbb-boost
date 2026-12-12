@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -123,42 +123,6 @@ Tank
 
 Flicker
 
-### Jungle · durability, sustain
-
-10,800 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
 ### EXP · durability, sustain
 
 10,750 gold · patch 2.2.23
@@ -194,6 +158,42 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
+
+### Jungle · durability, sustain
+
+10,800 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ### Pro Alice builds
 
@@ -297,14 +297,14 @@ Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them
 
 ### When strongest
 
-Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.8**10–12 min
+1.  **47.6**10–12 min
 2.  **48.5**12–14 min
-3.  **49.6**14–16 min
-4.  **49.3**16–18 min
-5.  **49.7**18–20 min
-6.  **49.8**20+ min
+3.  **49.4**14–16 min
+4.  **49.2**16–18 min
+5.  **49.6**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -383,7 +383,7 @@ New: Damage Dealt -6%
 
 ### Who counters Alice
 
-[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Who Alice counters
 
@@ -454,15 +454,15 @@ Love and hatred are long dead; only power and desire can forge eternity.
 
 Who counters Alice in MLBB?
 
-Over the last 30 days the toughest opponents are Chip, Gloo, Tigreal, Barats and Atlas.
+Over the last 30 days the toughest opponents are Chip, Gloo, Tigreal, Phoveus and Atlas.
 
 How do you play Alice?
 
-Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
+Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
 
 What is Alice’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 11 December 2026.
+50.12% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Alice play?
 

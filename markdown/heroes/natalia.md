@@ -63,8 +63,8 @@ D
 
 1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Наталью[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,7 +85,7 @@ D
 
 ## Сборка на Наталью
 
-Сборка 1ловляСборка 2против лечения, вампиризмСборка 3Острый удар
+Сборка 1ловляСборка 2Острый ударСборка 3против лечения, вампиризм
 
 ### Лес · ловля
 
@@ -111,42 +111,6 @@ D
 -   ![](/images/mlbb/talents/521.webp)
 
     Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Лес · против лечения, вампиризм
-
-12 180 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -189,6 +153,42 @@ D
     Смертельное воспламенение
 
 
+### Лес · против лечения, вампиризм
+
+12 180 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Наталью
 
 ### Комбо Натальи
@@ -220,8 +220,8 @@ D
 
 1.  **47,7**10–12 мин
 2.  **52,1**12–14 мин
-3.  **54,6**14–16 мин
-4.  **56,4**16–18 мин
+3.  **54,7**14–16 мин
+4.  **56,3**16–18 мин
 5.  **56,8**18–20 мин
 6.  **56,4**20+ мин
 
@@ -401,7 +401,7 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Какой процент побед у Натальи сейчас?
 
-50,20% в Мифической славе за последние 7 дней и 51,28% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,20% в Мифической славе за последние 7 дней и 51,27% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 

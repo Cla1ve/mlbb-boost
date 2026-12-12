@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
+2.  **52.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
@@ -314,13 +314,13 @@ In the laning phase, use Bruno's 1st Skill to get a Powerball, and start attacki
 
 ### When strongest
 
-Even through the game, from 53.4% to 55.3%. Pick fights by your items rather than the clock.
+Even through the game, from 53.4% to 55.5%. Pick fights by your items rather than the clock.
 
-1.  **53.5**10–12 min
-2.  **54.0**12–14 min
-3.  **55.1**14–16 min
+1.  **54.5**10–12 min
+2.  **54.6**12–14 min
+3.  **55.5**14–16 min
 4.  **55.3**16–18 min
-5.  **54.9**18–20 min
+5.  **55.0**18–20 min
 6.  **53.4**20+ min
 
 ### Level-up priority
@@ -399,7 +399,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Bruno counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ### Best teammates for Bruno
 
@@ -498,11 +498,11 @@ Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Joy and Ob
 
 How do you play Bruno?
 
-Level "Volley Shot" first and take the ultimate whenever it is available. Even through the game, from 53.4% to 55.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
+Level "Volley Shot" first and take the ultimate whenever it is available. Even through the game, from 53.4% to 55.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
 
 What is Bruno’s win rate right now?
 
-55.20% at Mythical Glory over the last 7 days and 54.24% across all ranks over 30 days, as of 11 December 2026.
+55.20% at Mythical Glory over the last 7 days and 54.26% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Bruno play?
 

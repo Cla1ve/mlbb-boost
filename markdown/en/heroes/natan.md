@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Natan[All counters](https://boostmlbb.ru/#draft)
@@ -218,12 +218,12 @@ In the laning phase, use Natan's 1st Skill and Basic Attacks to chip away at the
 
 ### When strongest
 
-Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.2**10–12 min
+1.  **59.9**10–12 min
 2.  **52.6**12–14 min
 3.  **48.5**14–16 min
-4.  **47.2**16–18 min
+4.  **47.1**16–18 min
 5.  **46.9**18–20 min
 6.  **48.6**20+ min
 
@@ -421,11 +421,11 @@ Over the last 30 days the toughest opponents are Sun, Gloo, Zhask, Esmeralda and
 
 How do you play Natan?
 
-Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 60.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
+Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 59.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
 
 What is Natan’s win rate right now?
 
-51.23% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 11 December 2026.
+51.23% at Mythical Glory over the last 7 days and 51.24% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Natan play?
 

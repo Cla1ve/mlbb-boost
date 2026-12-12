@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Natalia[All counters](https://boostmlbb.ru/#draft)
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Natalia build
 
-Build 1pick-offBuild 2anti healing, sustainBuild 3Dire Hit
+Build 1pick-offBuild 2Dire HitBuild 3anti healing, sustain
 
 ### Jungle · pick-off
 
@@ -111,42 +111,6 @@ Assassin
 -   ![](/images/mlbb/talents/521.webp)
 
     Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · anti healing, sustain
-
-12,180 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -189,6 +153,42 @@ Assassin
     Lethal Ignition
 
 
+### Jungle · anti healing, sustain
+
+12,180 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Natalia
 
 ### Natalia combos
@@ -220,8 +220,8 @@ Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight
 
 1.  **47.7**10–12 min
 2.  **52.1**12–14 min
-3.  **54.6**14–16 min
-4.  **56.4**16–18 min
+3.  **54.7**14–16 min
+4.  **56.3**16–18 min
 5.  **56.8**18–20 min
 6.  **56.4**20+ min
 
@@ -401,7 +401,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 51.28% across all ranks over 30 days, as of 11 December 2026.
+50.20% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Natalia play?
 

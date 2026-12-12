@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Helcurt[All counters](https://boostmlbb.ru/#draft)
@@ -221,14 +221,14 @@ In the laning phase, blink to the target using Helcurt's 1st Skill, then stack u
 
 ### When strongest
 
-Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.8**10–12 min
+1.  **46.0**10–12 min
 2.  **48.0**12–14 min
-3.  **49.0**14–16 min
-4.  **50.8**16–18 min
+3.  **48.9**14–16 min
+4.  **50.5**16–18 min
 5.  **50.8**18–20 min
-6.  **50.7**20+ min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -383,11 +383,11 @@ Over the last 30 days the toughest opponents are X.Borg, Valir, Xavier, Gord and
 
 How do you play Helcurt?
 
-Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
+Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
 
 What is Helcurt’s win rate right now?
 
-46.67% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 11 December 2026.
+46.67% at Mythical Glory over the last 7 days and 47.88% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Helcurt play?
 

@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 win rate, all ranks, pp against 30 days
 
-1.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-2.  [![](/images/heroes/franco.webp)Franco+1.3](https://boostmlbb.ru/en/heroes/franco.html)
-3.  [![](/images/heroes/freya.webp)Freya+1.0](https://boostmlbb.ru/en/heroes/freya.html)
-4.  [![](/images/heroes/kalea.webp)Kalea+0.7](https://boostmlbb.ru/en/heroes/kalea.html)
+1.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.7](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+2.  [![](/images/heroes/franco.webp)Franco+1.1](https://boostmlbb.ru/en/heroes/franco.html)
+3.  [![](/images/heroes/freya.webp)Freya+0.8](https://boostmlbb.ru/en/heroes/freya.html)
+4.  [![](/images/heroes/kalea.webp)Kalea+0.6](https://boostmlbb.ru/en/heroes/kalea.html)
 5.  [![](/images/heroes/bruno.webp)Bruno+0.4](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Falling this week
@@ -89,9 +89,9 @@ win rate, all ranks, pp against 30 days
 
 1.  [![](/images/heroes/claude.webp)Claude−0.5](https://boostmlbb.ru/en/heroes/claude.html)
 2.  [![](/images/heroes/xavier.webp)Xavier−0.4](https://boostmlbb.ru/en/heroes/xavier.html)
-3.  [![](/images/heroes/aamon.webp)Aamon−0.4](https://boostmlbb.ru/en/heroes/aamon.html)
-4.  [![](/images/heroes/novaria.webp)Novaria−0.4](https://boostmlbb.ru/en/heroes/novaria.html)
-5.  [![](/images/heroes/melissa.webp)Melissa−0.4](https://boostmlbb.ru/en/heroes/melissa.html)
+3.  [![](/images/heroes/aldous.webp)Aldous−0.3](https://boostmlbb.ru/en/heroes/aldous.html)
+4.  [![](/images/heroes/melissa.webp)Melissa−0.3](https://boostmlbb.ru/en/heroes/melissa.html)
+5.  [![](/images/heroes/sun.webp)Sun−0.3](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Best heroes by role
 

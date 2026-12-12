@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Aamon build
 
-Build 1burstBuild 2early gameBuild 3damageBuild 4standard
+Build 1burstBuild 2damageBuild 3early gameBuild 4standard
 
 ### Jungle · burst
 
@@ -122,15 +122,15 @@ Mage
 
 Retribution
 
-### Jungle · early game
+### Jungle · damage
 
-11,220 gold · patch 2.2.23
+11,840 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -158,15 +158,15 @@ Mage
 
 Retribution
 
-### Jungle · damage
+### Jungle · early game
 
-11,840 gold · patch 2.2.23
+11,220 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -255,14 +255,14 @@ Use his skills and Enhanced Basic Attacks for very high jungling efficiency.
 
 ### When strongest
 
-Even through the game, from 48.8% to 50.6%. Pick fights by your items rather than the clock.
+Even through the game, from 48.6% to 50.4%. Pick fights by your items rather than the clock.
 
-1.  **49.7**10–12 min
-2.  **49.0**12–14 min
-3.  **48.8**14–16 min
-4.  **49.3**16–18 min
-5.  **49.8**18–20 min
-6.  **50.6**20+ min
+1.  **49.3**10–12 min
+2.  **48.7**12–14 min
+3.  **48.6**14–16 min
+4.  **49.1**16–18 min
+5.  **49.7**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -395,11 +395,11 @@ Over the last 30 days the toughest opponents are Cici, Marcel, Claude, Bruno and
 
 How do you play Aamon?
 
-Level "Soul Shards" first and take the ultimate whenever it is available. Even through the game, from 48.8% to 50.6%. Pick fights by your items rather than the clock. Teamfight combo: Use 2nd Skill to Camouflage and flank the enemy. Deal damage with his 1st Skill and Basic Attacks, and Ultimate to take out backline heroes.
+Level "Soul Shards" first and take the ultimate whenever it is available. Even through the game, from 48.6% to 50.4%. Pick fights by your items rather than the clock. Teamfight combo: Use 2nd Skill to Camouflage and flank the enemy. Deal damage with his 1st Skill and Basic Attacks, and Ultimate to take out backline heroes.
 
 What is Aamon’s win rate right now?
 
-49.13% at Mythical Glory over the last 7 days and 49.50% across all ranks over 30 days, as of 11 December 2026.
+49.13% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Aamon play?
 

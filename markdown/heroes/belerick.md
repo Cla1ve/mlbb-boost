@@ -41,12 +41,12 @@ S
 
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+3.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 4.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 5.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Белерика[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,43 +84,7 @@ S
 
 ## Сборка на Белерика
 
-Сборка 1против базовых атакСборка 2стандартСборка 3Маскировка
-
-### Роум · против базовых атак
-
-11 360 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
+Сборка 1стандартСборка 2против базовых атакСборка 3Маскировка
 
 ### Роум · стандарт
 
@@ -157,6 +121,42 @@ S
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Роум · против базовых атак
+
+11 360 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ### Роум · Маскировка
 
@@ -250,13 +250,13 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,7**10–12 мин
+1.  **53,4**10–12 мин
 2.  **52,7**12–14 мин
-3.  **52,4**14–16 мин
+3.  **52,5**14–16 мин
 4.  **51,9**16–18 мин
-5.  **51,7**18–20 мин
+5.  **51,8**18–20 мин
 6.  **51,0**20+ мин
 
 ### Приоритет прокачки
@@ -332,7 +332,7 @@ S
 
 ### Кого контрит Белерик
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Белерик выигрывает чаще
 
@@ -389,11 +389,11 @@ S
 
 Как играть за Белерика?
 
-В первую очередь качайте «Древнее семя», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке влетите вторым навыком в строй врагов, спровоцируйте ультом как можно больше целей и продлите провокацию первым.
+В первую очередь качайте «Древнее семя», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке влетите вторым навыком в строй врагов, спровоцируйте ультом как можно больше целей и продлите провокацию первым.
 
 Какой процент побед у Белерика сейчас?
 
-50,69% в Мифической славе за последние 7 дней и 51,97% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,69% в Мифической славе за последние 7 дней и 52,01% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Белерика?
 
@@ -405,7 +405,7 @@ S
 
 Какая сборка на Белерика лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Шипованная броня», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Защитный шлем» выигрывают 60,54% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Защитный шлем» выигрывают 60,54% матчей.
 
 Когда последний раз меняли Белерика?
 

@@ -62,9 +62,9 @@ B
 
 1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ B
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ B
 
 ## Сборка на Сана
 
-Сборка 1стандартСборка 2живучестьСборка 3стандартСборка 4живучесть
+Сборка 1стандартСборка 2стандартСборка 3живучестьСборка 4живучесть
 
 ### Опыт · стандарт
 
@@ -122,42 +122,6 @@ B
 
 Вспышка
 
-### Опыт · живучесть
-
-11 130 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
-
 ### Лес · стандарт
 
 11 030 золота · патч 2.2.23
@@ -193,6 +157,42 @@ B
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Опыт · живучесть
+
+11 130 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ### Роум · живучесть
 
@@ -254,14 +254,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 56,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,1**10–12 мин
-2.  **50,7**12–14 мин
-3.  **52,0**14–16 мин
+1.  **47,9**10–12 мин
+2.  **50,6**12–14 мин
+3.  **51,9**14–16 мин
 4.  **55,6**16–18 мин
-5.  **56,9**18–20 мин
-6.  **56,0**20+ мин
+5.  **56,8**18–20 мин
+6.  **55,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -402,11 +402,11 @@ B
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Сан выигрывает чаще
 
@@ -505,15 +505,15 @@ B
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Дигги, Харли, Сабер и Лейла.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Дигги, Харли, Сабер и Кэрри.
 
 Как играть за Сана?
 
-В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
+В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
 
 Какой процент побед у Сана сейчас?
 
-52,42% в Мифической славе за последние 7 дней и 54,02% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+52,42% в Мифической славе за последние 7 дней и 53,99% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Сана?
 

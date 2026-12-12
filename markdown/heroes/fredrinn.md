@@ -41,13 +41,13 @@ D
 ### Сборка на Фредрина[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+2.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20020.webp)Возмездие
 
 ### Характеристики
 
@@ -61,18 +61,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фредрина[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -85,7 +85,43 @@ D
 
 ## Сборка на Фредрина
 
-Сборка 1живучесть, вампиризмСборка 2живучестьСборка 3живучесть
+Сборка 1живучестьСборка 2живучесть, вампиризмСборка 3живучесть
+
+### Лес · живучесть
+
+11 500 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ### Лес · живучесть, вампиризм
 
@@ -159,42 +195,6 @@ D
 
 Месть
 
-### Лес · живучесть
-
-11 500 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
 ### Сборки профи на Фредрина
 
 Что собирали игроки MPL в недавних матчах.
@@ -257,14 +257,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 53,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,8**10–12 мин
-2.  **52,3**12–14 мин
-3.  **54,8**14–16 мин
+1.  **47,9**10–12 мин
+2.  **52,5**12–14 мин
+3.  **54,9**14–16 мин
 4.  **53,0**16–18 мин
-5.  **53,1**18–20 мин
-6.  **51,6**20+ мин
+5.  **53,0**18–20 мин
+6.  **51,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -346,11 +346,11 @@ D
 
 ### Кто контрит Фредрина
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фредрин выигрывает чаще
 
@@ -473,11 +473,11 @@ D
 
 Кто контрит Фредрина в MLBB?
 
-За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Хаябуса и Эсмеральда.
+За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Джой и Эсмеральда.
 
 Как играть за Фредрина?
 
-В первую очередь качайте «Пронзающий удар», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком подойдите и подбросьте, первым и первой фазой ульта дайте контроль и сбросьте перезарядку. Чередуйте усиленные атаки, первый и второй навыки, а после подброса добейте второй фазой ульта.
+В первую очередь качайте «Пронзающий удар», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 53,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком подойдите и подбросьте, первым и первой фазой ульта дайте контроль и сбросьте перезарядку. Чередуйте усиленные атаки, первый и второй навыки, а после подброса добейте второй фазой ульта.
 
 Какой процент побед у Фредрина сейчас?
 
@@ -493,7 +493,7 @@ D
 
 Какая сборка на Фредрина лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Крылья королевы», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Опытный охотник» и «Отвага»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 60,70% матчей.
+Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 60,70% матчей.
 
 Когда последний раз меняли Фредрина?
 

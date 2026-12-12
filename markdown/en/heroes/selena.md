@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Selena[All counters](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -270,12 +270,12 @@ Elven Form Selena can use her 2nd Skill to stun the enemy, then use her 1st Skil
 
 Stronger late: 49.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.3**10–12 min
-2.  **49.0**12–14 min
-3.  **49.4**14–16 min
+1.  **46.2**10–12 min
+2.  **48.9**12–14 min
+3.  **49.3**14–16 min
 4.  **49.3**16–18 min
 5.  **48.6**18–20 min
-6.  **49.3**20+ min
+6.  **49.2**20+ min
 
 ### Level-up priority
 
@@ -351,7 +351,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Selena counters
 
@@ -388,7 +388,7 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, Ixia, Helcurt, X.Borg and Vale.
+Over the last 30 days the toughest opponents are Benedetta, Ixia, Helcurt, X.Borg and Yve.
 
 How do you play Selena?
 
@@ -396,7 +396,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.30% at Mythical Glory over the last 7 days and 48.70% across all ranks over 30 days, as of 11 December 2026.
+48.30% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Selena play?
 

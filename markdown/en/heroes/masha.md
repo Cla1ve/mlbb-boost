@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.8%**![](/images/ranks/Legend.webp)Legend
-3.  **57.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **59.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **52.6%**![](/images/ranks/Epic.webp)Epic
+2.  **55.6%**![](/images/ranks/Legend.webp)Legend
+3.  **57.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **58.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
@@ -315,14 +315,14 @@ In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enh
 
 ### When strongest
 
-Even through the game, from 55.8% to 58.5%. Pick fights by your items rather than the clock.
+Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock.
 
-1.  **55.8**10–12 min
-2.  **57.4**12–14 min
-3.  **58.0**14–16 min
-4.  **58.5**16–18 min
-5.  **58.4**18–20 min
-6.  **56.3**20+ min
+1.  **55.9**10–12 min
+2.  **57.6**12–14 min
+3.  **58.2**14–16 min
+4.  **58.7**16–18 min
+5.  **58.5**18–20 min
+6.  **56.4**20+ min
 
 ### Level-up priority
 
@@ -491,11 +491,11 @@ Over the last 30 days the toughest opponents are Lesley, Eudora, Aamon, Cici and
 
 How do you play Masha?
 
-Level "Claw Strike" first and take the ultimate whenever it is available. Even through the game, from 55.8% to 58.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
+Level "Claw Strike" first and take the ultimate whenever it is available. Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
 
 What is Masha’s win rate right now?
 
-59.26% at Mythical Glory over the last 7 days and 58.71% across all ranks over 30 days, as of 11 December 2026.
+59.26% at Mythical Glory over the last 7 days and 58.62% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Masha play?
 

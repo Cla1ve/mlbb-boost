@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -219,14 +219,14 @@ Kagura can use her 1st Skill to poke the enemy with her Umbrella, then her 2nd S
 
 ### When strongest
 
-Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.7**10–12 min
-2.  **51.0**12–14 min
-3.  **49.9**14–16 min
+1.  **53.0**10–12 min
+2.  **51.1**12–14 min
+3.  **50.1**14–16 min
 4.  **49.8**16–18 min
-5.  **49.9**18–20 min
-6.  **50.3**20+ min
+5.  **49.8**18–20 min
+6.  **50.2**20+ min
 
 ### Level-up priority
 
@@ -321,10 +321,6 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
-### Who Kagura counters
-
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
-
 ### Best teammates for Kagura
 
 Win rate gain with this hero on the team, 30 days.
@@ -394,11 +390,11 @@ Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Valir
 
 How do you play Kagura?
 
-Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 52.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
+Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
 
 What is Kagura’s win rate right now?
 
-50.63% at Mythical Glory over the last 7 days and 50.62% across all ranks over 30 days, as of 11 December 2026.
+50.63% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Kagura play?
 

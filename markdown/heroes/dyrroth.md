@@ -61,7 +61,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ C
 
 ## Сборка на Дариуса
 
-Сборка 1стандартСборка 2живучесть, вампиризмСборка 3ловля
+Сборка 1стандартСборка 2ловляСборка 3живучесть, вампиризм
 
 ### Лес · стандарт
 
@@ -122,42 +122,6 @@ C
 
 Возмездие
 
-### Опыт · живучесть, вампиризм
-
-11 320 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
-
 ### Опыт · ловля
 
 11 020 золота · патч 2.2.23
@@ -186,6 +150,42 @@ C
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Опыт · живучесть, вампиризм
+
+11 320 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
 
 
 #### Заклинание
@@ -254,13 +254,13 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,1**10–12 мин
-2.  **51,5**12–14 мин
-3.  **50,6**14–16 мин
-4.  **49,3**16–18 мин
-5.  **48,4**18–20 мин
+1.  **54,2**10–12 мин
+2.  **51,7**12–14 мин
+3.  **50,7**14–16 мин
+4.  **49,4**16–18 мин
+5.  **48,6**18–20 мин
 6.  **48,5**20+ мин
 
 ### Приоритет прокачки
@@ -376,11 +376,11 @@ C
 
 ### Кто контрит Дариуса
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Дариус
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### С кем Дариус выигрывает чаще
 
@@ -445,15 +445,15 @@ C
 
 Кто контрит Дариуса в MLBB?
 
-За последние 30 дней Дариуса чаще всего обыгрывают Эсмеральда, Уранус, Алиса, Валентина и Бруно.
+За последние 30 дней Дариуса чаще всего обыгрывают Эсмеральда, Уранус, Алиса, Бруно и Валентина.
 
 Как играть за Дариуса?
 
-В первую очередь качайте «Взрывной удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сократите дистанцию вторым навыком, бейте атаками и первым, а ультом добивайте.
+В первую очередь качайте «Взрывной удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сократите дистанцию вторым навыком, бейте атаками и первым, а ультом добивайте.
 
 Какой процент побед у Дариуса сейчас?
 
-51,22% в Мифической славе за последние 7 дней и 49,41% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,22% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Дариуса?
 

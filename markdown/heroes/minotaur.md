@@ -63,15 +63,15 @@ B
 2.  **54,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,7 +83,7 @@ B
 
 ## Сборка на Минотавра
 
-Сборка 1Благосклонность, вампиризмСборка 2Поощрение, против физического уронаСборка 3Маскировка, ловля
+Сборка 1Благосклонность, вампиризмСборка 2Маскировка, ловляСборка 3Поощрение, против физического урона
 
 ### Роум · Благосклонность, вампиризм
 
@@ -109,42 +109,6 @@ B
 -   ![](/images/mlbb/talents/821.webp)
 
     Второе дыхание
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
-### Роум · Поощрение, против физического урона
-
-10 770 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -192,6 +156,42 @@ B
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Роум · Поощрение, против физического урона
+
+10 770 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
 
 ### Сборки профи на Минотавра
 
@@ -267,10 +267,10 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 55,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,9**10–12 мин
-2.  **54,6**12–14 мин
+1.  **56,2**10–12 мин
+2.  **54,7**12–14 мин
 3.  **54,7**14–16 мин
 4.  **53,6**16–18 мин
 5.  **52,9**18–20 мин
@@ -362,7 +362,7 @@ B
 
 ### Кто контрит Минотавра
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Минотавр
 
@@ -433,15 +433,15 @@ B
 
 Кто контрит Минотавра в MLBB?
 
-За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Циклоп, Джонсон и Хуфра.
+За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Циклоп, Хуфра и Джонсон.
 
 Как играть за Минотавра?
 
-В первую очередь качайте «Топот отчаяния», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке впрыгните первым навыком и подбросьте врагов, ультом удержите их в контроле и войдите в ярость. Снова подбросьте первым и бейте обычными атаками. Второй навык берегите на лечение себя и команды.
+В первую очередь качайте «Топот отчаяния», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке впрыгните первым навыком и подбросьте врагов, ультом удержите их в контроле и войдите в ярость. Снова подбросьте первым и бейте обычными атаками. Второй навык берегите на лечение себя и команды.
 
 Какой процент побед у Минотавра сейчас?
 
-53,92% в Мифической славе за последние 7 дней и 54,00% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+53,92% в Мифической славе за последние 7 дней и 54,04% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 

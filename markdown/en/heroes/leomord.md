@@ -41,10 +41,10 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-4.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-6.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+3.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 ![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,43 @@ Mythical Glory, 7 days
 
 ## Leomord build
 
-Build 1anti healing, durabilityBuild 2durabilityBuild 3standard
+Build 1standardBuild 2anti healing, durabilityBuild 3durability
+
+### Jungle · standard
+
+11,530 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ### Jungle · anti healing, durability
 
@@ -158,42 +194,6 @@ Fighter
 
 Sprint
 
-### Jungle · standard
-
-11,530 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
 ### Pro Leomord builds
 
 What MPL players bought in recent games.
@@ -254,13 +254,13 @@ Poke and zone out enemies with his 1st Skill while clearing minions. When the en
 
 ### When strongest
 
-Stronger early: 50.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.0% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **50.4**10–12 min
-2.  **50.7**12–14 min
-3.  **50.9**14–16 min
-4.  **49.8**16–18 min
-5.  **49.5**18–20 min
+2.  **50.8**12–14 min
+3.  **51.0**14–16 min
+4.  **50.0**16–18 min
+5.  **49.7**18–20 min
 6.  **49.0**20+ min
 
 ### Level-up priority
@@ -364,7 +364,7 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who Leomord counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Best teammates for Leomord
 
@@ -469,11 +469,11 @@ Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Eudora
 
 How do you play Leomord?
 
-Level "Momentum" first and take the ultimate whenever it is available. Stronger early: 50.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
+Level "Momentum" first and take the ultimate whenever it is available. Stronger early: 51.0% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
 
 What is Leomord’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 11 December 2026.
+50.20% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Leomord play?
 
@@ -485,7 +485,7 @@ Tier C, #62 of 133 heroes and #19 among fighters. In professional games over the
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Sea Halberd, Brute Force Breastplate, Endless Battle and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Quantum Charge and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.30% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Endless Battle, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.30% of matches.
 
 When was Leomord last changed?
 

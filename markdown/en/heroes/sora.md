@@ -40,13 +40,13 @@ Mythical Glory, 7 days
 ### Sora build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+2.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+3.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
-![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
+1.  **48.6%**![](/images/ranks/Epic.webp)Epic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,43 +84,7 @@ Mythical Glory, 7 days
 
 ## Sora build
 
-Build 1durabilityBuild 2standardBuild 3durability
-
-### Jungle · durability
-
-11,170 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
+Build 1standardBuild 2durabilityBuild 3durability
 
 ### EXP · standard
 
@@ -194,6 +158,42 @@ Tank
 
 Flicker
 
+### Jungle · durability
+
+11,170 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ### Pro Sora builds
 
 What MPL players bought in recent games.
@@ -258,13 +258,13 @@ When the opponent is focused on clearing Minions, poke them with Sora's 1st Skil
 
 ### When strongest
 
-Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.3**10–12 min
+1.  **54.4**10–12 min
 2.  **51.5**12–14 min
 3.  **49.7**14–16 min
-4.  **47.5**16–18 min
-5.  **46.5**18–20 min
+4.  **47.4**16–18 min
+5.  **46.4**18–20 min
 6.  **46.5**20+ min
 
 ### Level-up priority
@@ -474,11 +474,11 @@ Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Rafaela,
 
 How do you play Sora?
 
-Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
+Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
 
 What is Sora’s win rate right now?
 
-49.56% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 11 December 2026.
+49.56% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Sora play?
 
@@ -490,7 +490,7 @@ Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Cursed Helmet, War Axe, Brute Force Breastplate, Queen's Wings and Immortality, the Fighter emblem with Vitality, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.25% of matches.
+A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.25% of matches.
 
 When was Sora last changed?
 

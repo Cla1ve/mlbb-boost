@@ -665,18 +665,18 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Bane51.6%](https://boostmlbb.ru/en/heroes/bane.html)
+6.  [![](/images/heroes/lunox.webp)Lunox51.7%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mages
 
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita15 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
-3.  [![](/images/heroes/odette.webp)Odette6 of 32](https://boostmlbb.ru/en/heroes/odette.html)
-4.  [![](/images/heroes/alice.webp)Alice5 of 32](https://boostmlbb.ru/en/heroes/alice.html)
-5.  [![](/images/heroes/barats.webp)Barats5 of 32](https://boostmlbb.ru/en/heroes/barats.html)
-6.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
+2.  [![](/images/heroes/odette.webp)Odette7 of 32](https://boostmlbb.ru/en/heroes/odette.html)
+3.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
+4.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
+6.  [![](/images/heroes/alice.webp)Alice4 of 32](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Frequently asked questions
 

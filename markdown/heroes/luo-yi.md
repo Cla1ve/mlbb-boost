@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Ло Йи
 
-Сборка 1взрывной урон, проникновениеСборка 2против взрывного уронаСборка 3контроль, перезарядка
+Сборка 1взрывной урон, проникновениеСборка 2контроль, перезарядкаСборка 3против взрывного урона
 
 ### Мид · взрывной урон, проникновение
 
@@ -122,16 +122,16 @@ D
 
 Огненный выстрел
 
-### Мид · против взрывного урона
+### Мид · контроль, перезарядка
 
-10 840 золота · патч 2.2.23
+12 060 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -158,16 +158,16 @@ D
 
 Вспышка
 
-### Мид · контроль, перезарядка
+### Мид · против взрывного урона
 
-12 060 золота · патч 2.2.23
+10 840 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сила ровная всю игру, от 46,4% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
 1.  **46,5**10–12 мин
-2.  **46,5**12–14 мин
-3.  **46,9**14–16 мин
+2.  **46,4**12–14 мин
+3.  **46,8**14–16 мин
 4.  **46,9**16–18 мин
-5.  **47,5**18–20 мин
-6.  **48,1**20+ мин
+5.  **47,3**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Ло Йи
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Ло Йи
 
@@ -378,15 +378,15 @@ D
 
 Кто контрит Ло Йи в MLBB?
 
-За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Баксий, Чип, Фредрин и Уранус.
+За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Чип, Баксий, Фредрин и Пополь и Купа.
 
 Как играть за Ло Йи?
 
-В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
+В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сила ровная всю игру, от 46,4% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
 
 Какой процент побед у Ло Йи сейчас?
 
-46,08% в Мифической славе за последние 7 дней и 46,78% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+46,08% в Мифической славе за последние 7 дней и 46,81% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ло Йи?
 

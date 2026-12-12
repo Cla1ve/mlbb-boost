@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **47.3%**![](/images/ranks/Legend.webp)Legend
-3.  **45.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **45.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Baxia build
 
-Build 1anti healing, sustainBuild 2damageBuild 3durability
+Build 1anti healing, sustainBuild 2durabilityBuild 3damage
 
 ### Roam · anti healing, sustain
 
@@ -123,42 +123,6 @@ Tank
 
 Flicker
 
-### Roam · damage
-
-10,740 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
-
 ### Jungle · durability
 
 10,690 gold · patch 2.2.23
@@ -195,6 +159,42 @@ Tank
 
 Retribution
 
+### Roam · damage
+
+10,740 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
 ## How to play Baxia
 
 ### Baxia combos
@@ -218,14 +218,14 @@ In the laning phase, roll into the enemy with Baxia's 1st Skill and follow up wi
 
 ### When strongest
 
-Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock.
+Even through the game, from 46.1% to 47.8%. Pick fights by your items rather than the clock.
 
-1.  **47.4**10–12 min
-2.  **46.7**12–14 min
-3.  **48.2**14–16 min
+1.  **47.1**10–12 min
+2.  **46.1**12–14 min
+3.  **47.8**14–16 min
 4.  **47.6**16–18 min
 5.  **47.3**18–20 min
-6.  **47.1**20+ min
+6.  **47.2**20+ min
 
 ### Level-up priority
 
@@ -292,7 +292,7 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who counters Baxia
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Baxia counters
 
@@ -333,15 +333,15 @@ Now Black Dragon has assigned his best assassins to kill the Great Dragon. Baxia
 
 Who counters Baxia in MLBB?
 
-Over the last 30 days the toughest opponents are Obsidia, Saber, Alice, Chip and Minsitthar.
+Over the last 30 days the toughest opponents are Obsidia, Saber, Alice, Argus and Chip.
 
 How do you play Baxia?
 
-Level "Shield of Spirit" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first activate Baxia's 1st Skill, then use his Ultimate to speed up. After running into an enemy, use his 2nd Skill followed by Basic Attacks to deal damage.
+Level "Shield of Spirit" first and take the ultimate whenever it is available. Even through the game, from 46.1% to 47.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first activate Baxia's 1st Skill, then use his Ultimate to speed up. After running into an enemy, use his 2nd Skill followed by Basic Attacks to deal damage.
 
 What is Baxia’s win rate right now?
 
-45.57% at Mythical Glory over the last 7 days and 45.88% across all ranks over 30 days, as of 11 December 2026.
+45.57% at Mythical Glory over the last 7 days and 45.94% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Baxia play?
 

@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
+2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Чипа
 
-Сборка 1Маскировка, ловляСборка 2контрольСборка 3Поощрение, живучесть
+Сборка 1Маскировка, ловляСборка 2Поощрение, живучестьСборка 3контроль
 
 ### Роум · Маскировка, ловля
 
@@ -110,6 +110,42 @@ D
 -   ![](/images/mlbb/talents/121.webp)
 
     Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Поощрение, живучесть
+
+11 220 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -157,42 +193,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Роум · Поощрение, живучесть
-
-11 220 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ### Сборки профи на Чипа
 
@@ -269,14 +269,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сила ровная всю игру, от 47,0% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **46,3**10–12 мин
-2.  **47,7**12–14 мин
+1.  **47,0**10–12 мин
+2.  **48,2**12–14 мин
 3.  **48,0**14–16 мин
-4.  **48,0**16–18 мин
+4.  **47,9**16–18 мин
 5.  **48,0**18–20 мин
-6.  **49,4**20+ мин
+6.  **49,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -349,11 +349,11 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Чип выигрывает чаще
 
@@ -424,15 +424,15 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Зилонг, Лолита и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Лолита, Зилонг и Рафаэль.
 
 Как играть за Чипа?
 
-В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
+В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сила ровная всю игру, от 47,0% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
 
 Какой процент побед у Чипа сейчас?
 
-48,40% в Мифической славе за последние 7 дней и 47,85% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,40% в Мифической славе за последние 7 дней и 47,89% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 

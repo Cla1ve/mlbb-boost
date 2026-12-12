@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Terizla build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
-![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,43 @@ Mythical Glory, 7 days
 
 ## Terizla build
 
-Build 1durabilityBuild 2anti healing, sustainBuild 3standard
+Build 1standardBuild 2durabilityBuild 3anti healing, sustain
+
+### EXP · standard
+
+11,440 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ### EXP · durability
 
@@ -158,42 +194,6 @@ Fighter
 
 Flicker
 
-### EXP · standard
-
-11,440 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
 ## How to play Terizla
 
 ### Terizla combos
@@ -218,11 +218,11 @@ In the laning phase, Terizla can use his 1st Skill to slow the enemy, then his 2
 Stronger early: 55.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **55.7**10–12 min
-2.  **53.7**12–14 min
+2.  **53.6**12–14 min
 3.  **51.7**14–16 min
 4.  **48.9**16–18 min
 5.  **47.8**18–20 min
-6.  **47.2**20+ min
+6.  **47.1**20+ min
 
 ### Level-up priority
 
@@ -299,7 +299,7 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 ### Who counters Terizla
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Who Terizla counters
 
@@ -382,7 +382,7 @@ Anyone unfortunate enough to find themselves in Terizla's unholy forge would fin
 
 Who counters Terizla in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Phoveus, Lolita, Ruby and Tigreal.
+Over the last 30 days the toughest opponents are Argus, Phoveus, Lolita, Tigreal and Melissa.
 
 How do you play Terizla?
 
@@ -390,7 +390,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 50.63% across all ranks over 30 days, as of 11 December 2026.
+49.97% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Terizla play?
 
@@ -402,7 +402,7 @@ Tier D, #108 of 133 heroes and #19 among tanks. In professional games over the l
 
 What is the best build for Terizla?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Radiant Armor, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.44% of matches.
+A full build: Rapid Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.44% of matches.
 
 When was Terizla last changed?
 

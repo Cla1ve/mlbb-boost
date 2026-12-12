@@ -61,7 +61,7 @@ D
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -236,13 +236,13 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,6**10–12 мин
-2.  **52,1**12–14 мин
+1.  **57,5**10–12 мин
+2.  **52,0**12–14 мин
 3.  **49,6**14–16 мин
-4.  **47,8**16–18 мин
-5.  **47,3**18–20 мин
+4.  **47,7**16–18 мин
+5.  **47,2**18–20 мин
 6.  **47,1**20+ мин
 
 ### Приоритет прокачки
@@ -335,7 +335,7 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Кого контрит Иксия
 
@@ -422,11 +422,11 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Ив и Циклоп.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Флорин и Циклоп.
 
 Как играть за Иксию?
 
-В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
+В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
 
 Какой процент побед у Иксии сейчас?
 

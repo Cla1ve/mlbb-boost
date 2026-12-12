@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
 2.  **45.3%**![](/images/ranks/Legend.webp)Legend
-3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chou[All counters](https://boostmlbb.ru/#draft)
 
@@ -297,14 +297,14 @@ In the laning phase, use Chou's 2nd Skill to get close to the enemy and follow u
 
 ### When strongest
 
-Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.0**10–12 min
-2.  **44.6**12–14 min
+1.  **42.7**10–12 min
+2.  **44.4**12–14 min
 3.  **45.2**14–16 min
 4.  **46.8**16–18 min
 5.  **47.8**18–20 min
-6.  **49.8**20+ min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -433,11 +433,11 @@ Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia an
 
 How do you play Chou?
 
-Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
+Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
 
 What is Chou’s win rate right now?
 
-44.58% at Mythical Glory over the last 7 days and 44.92% across all ranks over 30 days, as of 11 December 2026.
+44.58% at Mythical Glory over the last 7 days and 44.88% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Chou play?
 

@@ -63,7 +63,7 @@ B
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -83,7 +83,7 @@ B
 
 ## Сборка на Фовиуса
 
-Сборка 1вампиризмСборка 2ловля, помощь командеСборка 3против лечения, живучесть
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3ловля, помощь команде
 
 ### Опыт · вампиризм
 
@@ -105,6 +105,42 @@ B
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · против лечения, живучесть
+
+10 850 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -156,42 +192,6 @@ B
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
-
-### Опыт · против лечения, живучесть
-
-10 850 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
 
 ### Сборки профи на Фовиуса
 
@@ -267,11 +267,11 @@ B
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 45,7% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 45,8% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **45,7**10–12 мин
-2.  **49,2**12–14 мин
-3.  **50,7**14–16 мин
+1.  **45,8**10–12 мин
+2.  **49,3**12–14 мин
+3.  **50,8**14–16 мин
 4.  **49,7**16–18 мин
 5.  **48,9**18–20 мин
 6.  **48,1**20+ мин
@@ -373,7 +373,7 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Фовиус выигрывает чаще
 
@@ -460,11 +460,11 @@ B
 
 Как играть за Фовиуса?
 
-В первую очередь качайте «Демонический натиск», ульт берите, как только доступен. Сила ровная всю игру, от 45,7% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке усиленной атакой влетите, отбросьте и пометьте, сразу ультуйте. Затем первый, второй и снова ульт. Усиленным первым пометьте ещё раз и ультуйте.
+В первую очередь качайте «Демонический натиск», ульт берите, как только доступен. Сила ровная всю игру, от 45,8% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке усиленной атакой влетите, отбросьте и пометьте, сразу ультуйте. Затем первый, второй и снова ульт. Усиленным первым пометьте ещё раз и ультуйте.
 
 Какой процент побед у Фовиуса сейчас?
 
-48,58% в Мифической славе за последние 7 дней и 48,42% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,58% в Мифической славе за последние 7 дней и 48,44% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 

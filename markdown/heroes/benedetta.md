@@ -40,13 +40,13 @@ D
 ### Сборка на Бенедетту[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
-![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20070.webp)Оцепенение
 
 ### Характеристики
 
@@ -60,16 +60,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бенедетту[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
@@ -84,43 +84,7 @@ D
 
 ## Сборка на Бенедетту
 
-Сборка 1стандартСборка 2стандартСборка 3против физического уронаСборка 4стандарт
-
-### Лес · стандарт
-
-11 090 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
+Сборка 1стандартСборка 2против физического уронаСборка 3стандартСборка 4стандарт
 
 ### Опыт · стандарт
 
@@ -194,6 +158,42 @@ D
 
 Оцепенение
 
+### Лес · стандарт
+
+11 090 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ### Опыт · стандарт
 
 11 060 золота · патч 2.2.23
@@ -254,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,2**10–12 мин
-2.  **53,8**12–14 мин
-3.  **51,3**14–16 мин
-4.  **50,7**16–18 мин
-5.  **50,8**18–20 мин
-6.  **51,3**20+ мин
+1.  **57,0**10–12 мин
+2.  **53,6**12–14 мин
+3.  **51,1**14–16 мин
+4.  **50,5**16–18 мин
+5.  **50,6**18–20 мин
+6.  **51,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -341,7 +341,7 @@ D
 
 ### Кто контрит Бенедетту
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Кого контрит Бенедетта
 
@@ -408,11 +408,11 @@ D
 
 Кто контрит Бенедетту в MLBB?
 
-За последние 30 дней Бенедетту чаще всего обыгрывают Икс.Борг, Альфа, Сильвана, Иксия и Атлас.
+За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Иксия и Атлас.
 
 Как играть за Бенедетту?
 
-В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
+В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
 
 Какой процент побед у Бенедетты сейчас?
 
@@ -428,7 +428,7 @@ D
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Клинок семи морей», «Злобный рык» и «Крылья королевы»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,15% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,15% матчей.
 
 Когда последний раз меняли Бенедетту?
 

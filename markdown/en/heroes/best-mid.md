@@ -644,11 +644,11 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita13 of 30](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Alice6 of 30](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 30](https://boostmlbb.ru/en/heroes/fredrinn.html)
-4.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
-5.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
-6.  [![](/images/heroes/odette.webp)Odette5 of 30](https://boostmlbb.ru/en/heroes/odette.html)
+2.  [![](/images/heroes/odette.webp)Odette6 of 30](https://boostmlbb.ru/en/heroes/odette.html)
+3.  [![](/images/heroes/alice.webp)Alice5 of 30](https://boostmlbb.ru/en/heroes/alice.html)
+4.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 30](https://boostmlbb.ru/en/heroes/fredrinn.html)
+5.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
+6.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Frequently asked questions
 

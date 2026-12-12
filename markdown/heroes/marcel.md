@@ -41,8 +41,8 @@ S
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Исцеление
@@ -59,10 +59,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **57,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,43 +83,7 @@ S
 
 ## Сборка на Марселя
 
-Сборка 1против базовых атак, живучестьСборка 2ПоощрениеСборка 3Маскировка, ловля
-
-### Роум · против базовых атак, живучесть
-
-10 680 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
+Сборка 1ПоощрениеСборка 2Маскировка, ловляСборка 3против базовых атак, живучесть
 
 ### Роум · Поощрение
 
@@ -192,6 +156,42 @@ S
 ![](/images/mlbb/spells/20070.webp)
 
 Оцепенение
+
+### Роум · против базовых атак, живучесть
+
+10 680 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
 
 ### Сборки профи на Марселя
 
@@ -269,14 +269,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 61,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 61,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **61,3**10–12 мин
-2.  **59,1**12–14 мин
+1.  **61,2**10–12 мин
+2.  **58,9**12–14 мин
 3.  **57,2**14–16 мин
-4.  **55,7**16–18 мин
-5.  **54,2**18–20 мин
-6.  **52,3**20+ мин
+4.  **55,6**16–18 мин
+5.  **54,0**18–20 мин
+6.  **52,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -423,7 +423,7 @@ S
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### С кем Марсель выигрывает чаще
 
@@ -532,11 +532,11 @@ S
 
 Как играть за Марселя?
 
-В первую очередь качайте «Запечатлеть момент», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 61,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке нажмите второй навык, потом первый. Забегите в строй врагов, снова нажмите второй, чтобы отскочить и оставить на них первый навык. Когда враги обездвижены, используйте ульт.
+В первую очередь качайте «Запечатлеть момент», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 61,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке нажмите второй навык, потом первый. Забегите в строй врагов, снова нажмите второй, чтобы отскочить и оставить на них первый навык. Когда враги обездвижены, используйте ульт.
 
 Какой процент побед у Марселя сейчас?
 
-56,97% в Мифической славе за последние 7 дней и 57,10% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+56,97% в Мифической славе за последние 7 дней и 57,04% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -548,7 +548,7 @@ S
 
 Какая сборка на Марселя лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Наплечник наказания», «Шипованная броня» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,51% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Фляга Оазиса», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,51% матчей.
 
 Когда последний раз меняли Марселя?
 

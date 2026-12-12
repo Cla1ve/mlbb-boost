@@ -41,12 +41,12 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lukas[All counters](https://boostmlbb.ru/#draft)
@@ -84,43 +84,43 @@ Mythical Glory, 7 days
 
 ## Lukas build
 
-Build 1standardBuild 2anti healing, durabilityBuild 3sustain
+Build 1sustainBuild 2anti healing, durabilityBuild 3standard
 
-### Jungle · standard
+### EXP · sustain
 
-11,170 gold · patch 2.2.23
+11,150 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Assassin
+Fighter
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Temporal Reign
+    Brave Smite
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Retribution
+Vengeance
 
 ### EXP · anti healing, durability
 
@@ -158,41 +158,41 @@ Fighter
 
 Vengeance
 
-### EXP · sustain
+### Jungle · standard
 
-11,150 gold · patch 2.2.23
+11,170 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Fighter
+Assassin
 
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Festival of Blood
+    Seasoned Hunter
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Brave Smite
+    Temporal Reign
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Vengeance
+Retribution
 
 ### Pro Lukas builds
 
@@ -300,14 +300,14 @@ In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack
 
 ### When strongest
 
-Stronger late: 51.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **44.5**10–12 min
 2.  **48.6**12–14 min
-3.  **50.6**14–16 min
+3.  **50.7**14–16 min
 4.  **51.7**16–18 min
-5.  **51.8**18–20 min
-6.  **51.0**20+ min
+5.  **51.9**18–20 min
+6.  **50.8**20+ min
 
 ### Level-up priority
 
@@ -530,11 +530,11 @@ Over the last 30 days the toughest opponents are Ling, Natalia, Arlott, Masha an
 
 How do you play Lukas?
 
-Level "Flash Combo" first and take the ultimate whenever it is available. Stronger late: 51.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack, then another Basic Attack to get 2 stacks of Vigor. Use his 1st Skill to inflict high damage and CC, and finish off with Shockwave Blast to devastate the enemy with a massive AOE attack.
+Level "Flash Combo" first and take the ultimate whenever it is available. Stronger late: 51.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In Sacred Beast form, use Lukas's 2nd Skill followed by an enhanced Basic Attack, then another Basic Attack to get 2 stacks of Vigor. Use his 1st Skill to inflict high damage and CC, and finish off with Shockwave Blast to devastate the enemy with a massive AOE attack.
 
 What is Lukas’s win rate right now?
 
-51.11% at Mythical Glory over the last 7 days and 50.87% across all ranks over 30 days, as of 11 December 2026.
+51.11% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Lukas play?
 
@@ -546,7 +546,7 @@ Tier B, #46 of 133 heroes and #15 among fighters. In professional games over the
 
 What is the best build for Lukas?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Rose Gold Meteor and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.60% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Immortality, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.60% of matches.
 
 When was Lukas last changed?
 

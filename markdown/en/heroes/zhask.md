@@ -222,10 +222,10 @@ In the laning phase, Zhask should start with his 1st Skill to summon a Nightmari
 Stronger early: 54.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **54.8**10–12 min
-2.  **52.8**12–14 min
+2.  **52.7**12–14 min
 3.  **52.5**14–16 min
 4.  **52.4**16–18 min
-5.  **52.7**18–20 min
+5.  **52.6**18–20 min
 6.  **51.7**20+ min
 
 ### Level-up priority
@@ -394,7 +394,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.74% at Mythical Glory over the last 7 days and 52.61% across all ranks over 30 days, as of 11 December 2026.
+51.74% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Zhask play?
 

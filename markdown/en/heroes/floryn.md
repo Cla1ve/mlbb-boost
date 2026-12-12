@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.7%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
+1.  **55.8%**![](/images/ranks/Epic.webp)Epic
+2.  **54.6%**![](/images/ranks/Legend.webp)Legend
 3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **54.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Floryn[All counters](https://boostmlbb.ru/#draft)
 
@@ -214,14 +214,14 @@ In the laning phase, use Floryn's 2nd Skill to stun enemies, then follow up with
 
 ### When strongest
 
-Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.2**10–12 min
+1.  **58.3**10–12 min
 2.  **56.1**12–14 min
-3.  **54.1**14–16 min
+3.  **54.0**14–16 min
 4.  **51.7**16–18 min
-5.  **49.9**18–20 min
-6.  **47.1**20+ min
+5.  **49.8**18–20 min
+6.  **47.0**20+ min
 
 ### Level-up priority
 
@@ -300,7 +300,7 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 ### Who Floryn counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Best teammates for Floryn
 
@@ -381,11 +381,11 @@ Over the last 30 days the toughest opponents are Marcel, Alice, X.Borg, Ling and
 
 How do you play Floryn?
 
-Level "Sow" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Floryn's 2nd Skill to CC enemies, and her 1st Skill for damage and healing. When a teammate is in bad shape, use Floryn's Ultimate to save them.
+Level "Sow" first and take the ultimate whenever it is available. Stronger early: 58.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Floryn's 2nd Skill to CC enemies, and her 1st Skill for damage and healing. When a teammate is in bad shape, use Floryn's Ultimate to save them.
 
 What is Floryn’s win rate right now?
 
-54.16% at Mythical Glory over the last 7 days and 54.02% across all ranks over 30 days, as of 11 December 2026.
+54.16% at Mythical Glory over the last 7 days and 54.06% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Floryn play?
 

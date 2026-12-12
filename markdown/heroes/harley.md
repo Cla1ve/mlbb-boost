@@ -61,10 +61,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,7 +85,7 @@ B
 
 ## Сборка на Харли
 
-Сборка 1ловляСборка 2ранний темпСборка 3ловля
+Сборка 1ловляСборка 2ловляСборка 3ранний темп
 
 ### Мид · ловля
 
@@ -123,15 +123,15 @@ B
 
 Огненный выстрел
 
-### Лес · ранний темп
+### Лес · ловля
 
-11 740 золота · патч 2.2.23
+11 030 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
 3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
@@ -159,15 +159,15 @@ B
 
 Возмездие
 
-### Лес · ловля
+### Лес · ранний темп
 
-11 030 золота · патч 2.2.23
+11 740 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
 3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
@@ -316,10 +316,10 @@ B
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **31,9**10–12 мин
+1.  **31,8**10–12 мин
 2.  **39,0**12–14 мин
-3.  **43,4**14–16 мин
-4.  **46,2**16–18 мин
+3.  **43,2**14–16 мин
+4.  **46,3**16–18 мин
 5.  **47,4**18–20 мин
 6.  **49,0**20+ мин
 
@@ -520,7 +520,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,48% в Мифической славе за последние 7 дней и 48,40% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,48% в Мифической славе за последние 7 дней и 48,38% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Харли?
 

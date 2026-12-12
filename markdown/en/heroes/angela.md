@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
 2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Angela build
 
-Build 1FavorBuild 2standardBuild 3anti healing, durability
+Build 1FavorBuild 2anti healing, durabilityBuild 3standard
 
 ### Roam · Favor
 
@@ -95,6 +95,42 @@ Build 1FavorBuild 2standardBuild 3anti healing, durability
 4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 5.  [_5_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · anti healing, durability
+
+10,650 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -156,42 +192,6 @@ Support
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Roam · anti healing, durability
-
-10,650 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Focusing Mark
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ### Pro Angela builds
 
@@ -280,13 +280,13 @@ In the laning phase, use Angela's 1st Skill to constantly poke the enemy. When t
 
 ### When strongest
 
-Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.5**10–12 min
+1.  **44.6**10–12 min
 2.  **50.7**12–14 min
-3.  **51.8**14–16 min
-4.  **50.9**16–18 min
-5.  **50.3**18–20 min
+3.  **51.7**14–16 min
+4.  **50.8**16–18 min
+5.  **50.2**18–20 min
 6.  **49.5**20+ min
 
 ### Level-up priority
@@ -430,11 +430,11 @@ Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Faramis
 
 How do you play Angela?
 
-Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
+Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
 
 What is Angela’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 11 December 2026.
+49.36% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Angela play?
 

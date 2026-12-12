@@ -41,9 +41,9 @@ S
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 ![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
 
@@ -60,10 +60,10 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ S
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,43 +83,7 @@ S
 
 ## Сборка на Фрейю
 
-Сборка 1против взрывного урона, взрывной уронСборка 2стандартСборка 3стандарт
-
-### Опыт · против взрывного урона, взрывной урон
-
-11 050 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
+Сборка 1стандартСборка 2стандартСборка 3против взрывного урона, взрывной уронСборка 4стандарт
 
 ### Опыт · стандарт
 
@@ -192,6 +156,78 @@ S
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Опыт · против взрывного урона, взрывной урон
+
+11 050 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
+### Опыт · стандарт
+
+11 450 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ### Сборки профи на Фрейю
 
@@ -285,14 +321,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,9**10–12 мин
-2.  **52,4**12–14 мин
-3.  **49,6**14–16 мин
-4.  **49,0**16–18 мин
-5.  **48,3**18–20 мин
-6.  **49,2**20+ мин
+1.  **58,8**10–12 мин
+2.  **52,9**12–14 мин
+3.  **50,0**14–16 мин
+4.  **49,4**16–18 мин
+5.  **48,6**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -436,7 +472,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 ### Кто контрит Фрейю
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Фрейя
 
@@ -493,15 +529,15 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Кто контрит Фрейю в MLBB?
 
-За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Лолита, Линг и Кагура.
+За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Лолита, Линг и Харит.
 
 Как играть за Фрейю?
 
-В первую очередь качайте «Натиск валькирии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом ворвитесь в тыл и бейте по площади. Первым дайте контроль и щит, чередуйте второй и атаки по площади.
+В первую очередь качайте «Натиск валькирии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом ворвитесь в тыл и бейте по площади. Первым дайте контроль и щит, чередуйте второй и атаки по площади.
 
 Какой процент побед у Фрейи сейчас?
 
-53,02% в Мифической славе за последние 7 дней и 50,73% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+53,02% в Мифической славе за последние 7 дней и 50,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
@@ -513,7 +549,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Какая сборка на Фрейю лучшая?
 
-Полная сборка: «Прочные сапоги», «Золотой посох», «Топор войны», «Крылья королевы», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Месть». В рейтинге с ключевыми предметами «Золотой посох», «Топор войны» и «Бесконечная битва» выигрывают 60,17% матчей.
+Полная сборка: «Прочные сапоги», «Золотой посох», «Топор войны», «Бесконечная битва», «Золотой метеор» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Месть». В рейтинге с ключевыми предметами «Золотой посох», «Топор войны» и «Бесконечная битва» выигрывают 60,17% матчей.
 
 Когда последний раз меняли Фрейю?
 

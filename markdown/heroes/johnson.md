@@ -39,12 +39,12 @@ D
 
 ### Сборка на Джонсона[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-5.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-6.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20070.webp)Оцепенение
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,43 +84,7 @@ D
 
 ## Сборка на Джонсона
 
-Сборка 1Острый удар, ловляСборка 2стандартСборка 3стандарт
-
-### Роум · Острый удар, ловля
-
-11 030 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
+Сборка 1стандартСборка 2Острый удар, ловляСборка 3стандарт
 
 ### Роум · стандарт
 
@@ -146,6 +110,42 @@ D
 -   ![](/images/mlbb/talents/321.webp)
 
     Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Роум · Острый удар, ловля
+
+11 030 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -216,12 +216,12 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 52,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,2**10–12 мин
-2.  **49,3**12–14 мин
-3.  **51,6**14–16 мин
-4.  **52,0**16–18 мин
+1.  **46,0**10–12 мин
+2.  **49,1**12–14 мин
+3.  **51,5**14–16 мин
+4.  **51,9**16–18 мин
 5.  **51,5**18–20 мин
 6.  **50,5**20+ мин
 
@@ -297,11 +297,11 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Джонсон выигрывает чаще
 
@@ -382,15 +382,15 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Валентина и Инь.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Инь и Валентина.
 
 Как играть за Джонсона?
 
-В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 52,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
+В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
 
 Какой процент побед у Джонсона сейчас?
 
-48,05% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,05% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -402,7 +402,7 @@ D
 
 Какая сборка на Джонсона лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Шипованная броня», «Бессмертие» и «Наплечник наказания»; эмблема танка с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,86% матчей.
+Полная сборка: «Магические ботинки», «Мимолетное время», «Господство льда», «Шипованная броня», «Щит валькирии» и «Бессмертие»; эмблема танка с талантами «Прочность», «Стойкость» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,86% матчей.
 
 Когда последний раз меняли Джонсона?
 

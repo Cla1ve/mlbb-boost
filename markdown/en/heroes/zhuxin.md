@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
--   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Zhuxin build
 
-Build 1controlBuild 2anti burst, utilityBuild 3durability, damage
+Build 1controlBuild 2durability, damageBuild 3anti burst, utility
 
 ### Mid · control
 
@@ -110,42 +110,6 @@ Common
 -   ![](/images/mlbb/talents/121.webp)
 
     Wilderness Blessing
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
-
-### Mid · anti burst, utility
-
-10,750 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -193,6 +157,42 @@ Common
 ![](/images/mlbb/spells/20040.webp)
 
 Sprint
+
+### Mid · anti burst, utility
+
+10,750 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ### Pro Zhuxin builds
 
@@ -281,14 +281,14 @@ In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow 
 
 ### When strongest
 
-Even through the game, from 47.6% to 49.9%. Pick fights by your items rather than the clock.
+Even through the game, from 47.6% to 50.0%. Pick fights by your items rather than the clock.
 
 1.  **47.6**10–12 min
-2.  **49.7**12–14 min
-3.  **49.9**14–16 min
-4.  **49.6**16–18 min
-5.  **48.1**18–20 min
-6.  **47.8**20+ min
+2.  **49.9**12–14 min
+3.  **50.0**14–16 min
+4.  **49.5**16–18 min
+5.  **48.2**18–20 min
+6.  **47.7**20+ min
 
 ### Level-up priority
 
@@ -401,7 +401,7 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who counters Zhuxin
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Who Zhuxin counters
 
@@ -490,15 +490,15 @@ Her existence was undoubtedly worthy of such a wish.
 
 Who counters Zhuxin in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Leomord.
+Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Hylos.
 
 How do you play Zhuxin?
 
-Level "Lantern Flare" first and take the ultimate whenever it is available. Even through the game, from 47.6% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
+Level "Lantern Flare" first and take the ultimate whenever it is available. Even through the game, from 47.6% to 50.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
 
 What is Zhuxin’s win rate right now?
 
-49.79% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 11 December 2026.
+49.79% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Zhuxin play?
 

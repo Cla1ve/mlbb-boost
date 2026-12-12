@@ -39,12 +39,12 @@ Mythical Glory, 7 days
 
 ### Johnson build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-5.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-6.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20070.webp)Petrify
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+1.  **53.6%**![](/images/ranks/Epic.webp)Epic
 2.  **52.0%**![](/images/ranks/Legend.webp)Legend
-3.  **51.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,43 +84,7 @@ Mythical Glory, 7 days
 
 ## Johnson build
 
-Build 1Dire Hit, pick-offBuild 2standardBuild 3standard
-
-### Roam · Dire Hit, pick-off
-
-11,030 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
+Build 1standardBuild 2Dire Hit, pick-offBuild 3standard
 
 ### Roam · standard
 
@@ -146,6 +110,42 @@ Tank
 -   ![](/images/mlbb/talents/321.webp)
 
     Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### Roam · Dire Hit, pick-off
+
+11,030 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -216,12 +216,12 @@ In the laning phase, use Johnson's 1st Skill to stun enemies, then move in and h
 
 ### When strongest
 
-Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.2**10–12 min
-2.  **49.3**12–14 min
-3.  **51.6**14–16 min
-4.  **52.0**16–18 min
+1.  **46.0**10–12 min
+2.  **49.1**12–14 min
+3.  **51.5**14–16 min
+4.  **51.9**16–18 min
 5.  **51.5**18–20 min
 6.  **50.5**20+ min
 
@@ -297,11 +297,11 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Johnson
 
@@ -382,15 +382,15 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Yin and Valentina.
 
 How do you play Johnson?
 
-Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 52.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
+Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
 
 What is Johnson’s win rate right now?
 
-48.05% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 11 December 2026.
+48.05% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Johnson play?
 
@@ -402,7 +402,7 @@ Tier D, #101 of 133 heroes and #18 among tanks. In professional games over the l
 
 What is the best build for Johnson?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Blade Armor, Immortality and Chastise Pauldron, the Tank emblem with Inspire, Pull Yourself Together and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.86% of matches.
+A full build: Magic Boots, Fleeting Time, Dominance Ice, Blade Armor, Athena's Shield and Immortality, the Tank emblem with Firmness, Tenacity and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.86% of matches.
 
 When was Johnson last changed?
 

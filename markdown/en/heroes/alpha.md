@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.2%**![](/images/ranks/Legend.webp)Legend
-3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.1%**![](/images/ranks/Legend.webp)Legend
+3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -347,14 +347,14 @@ In the laning phase, slow the enemy with Alpha's 1st Skill, then hit them with h
 
 ### When strongest
 
-Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.6**10–12 min
-2.  **46.1**12–14 min
-3.  **48.0**14–16 min
-4.  **48.7**16–18 min
+1.  **43.2**10–12 min
+2.  **46.0**12–14 min
+3.  **47.9**14–16 min
+4.  **48.5**16–18 min
 5.  **49.3**18–20 min
-6.  **49.7**20+ min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -431,11 +431,11 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 ### Who counters Alpha
 
-[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Who Alpha counters
 
-[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Best teammates for Alpha
 
@@ -516,15 +516,15 @@ When the raging storm finally cleared, Alpha was staggering with Beta in his arm
 
 Who counters Alpha in MLBB?
 
-Over the last 30 days the toughest opponents are Phoveus, Saber, Odette, Barats and Fredrinn.
+Over the last 30 days the toughest opponents are Phoveus, Saber, Odette, Fredrinn and Barats.
 
 How do you play Alpha?
 
-Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
+Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
 
 What is Alpha’s win rate right now?
 
-47.92% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 11 December 2026.
+47.92% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Alpha play?
 

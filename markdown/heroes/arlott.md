@@ -60,7 +60,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -84,7 +84,7 @@ C
 
 ## Сборка на Арлотта
 
-Сборка 1стандартСборка 2живучестьСборка 3взрывной урон, ловляСборка 4стандарт
+Сборка 1стандартСборка 2взрывной урон, ловляСборка 3живучестьСборка 4стандарт
 
 ### Опыт · стандарт
 
@@ -102,42 +102,6 @@ C
 ![](/images/mlbb/emblems/20007.webp)
 
 Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
-
-### Опыт · живучесть
-
-11 270 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
 
 -   ![](/images/mlbb/talents/111.webp)
 
@@ -186,6 +150,42 @@ C
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Опыт · живучесть
+
+11 270 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
 
 
 #### Заклинание
@@ -334,10 +334,10 @@ C
 
 Сильнее в начале: на 12–14 минутах выигрывает 49,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,9**10–12 мин
+1.  **48,7**10–12 мин
 2.  **49,3**12–14 мин
-3.  **48,8**14–16 мин
-4.  **48,0**16–18 мин
+3.  **48,7**14–16 мин
+4.  **47,9**16–18 мин
 5.  **47,1**18–20 мин
 6.  **46,8**20+ мин
 
@@ -420,7 +420,7 @@ C
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
@@ -529,7 +529,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-47,77% в Мифической славе за последние 7 дней и 47,53% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+47,77% в Мифической славе за последние 7 дней и 47,51% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 

@@ -39,12 +39,12 @@ D
 
 ### Сборка на Карину[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
 3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 4.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 ![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Карину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,18 +84,18 @@ D
 
 ## Сборка на Карину
 
-Сборка 1живучестьСборка 2вампиризм, ранний темпСборка 3взрывной урон
+Сборка 1взрывной уронСборка 2вампиризм, ранний темпСборка 3живучесть
 
-### Лес · живучесть
+### Лес · взрывной урон
 
-12 020 золота · патч 2.2.23
+12 080 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
 3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 
 #### Эмблема и таланты
 
@@ -158,16 +158,16 @@ D
 
 Возмездие
 
-### Лес · взрывной урон
+### Лес · живучесть
 
-12 080 золота · патч 2.2.23
+12 020 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
 3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -219,14 +219,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 54,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 1.  **40,2**10–12 мин
-2.  **47,2**12–14 мин
-3.  **50,9**14–16 мин
-4.  **53,3**16–18 мин
-5.  **54,2**18–20 мин
-6.  **53,4**20+ мин
+2.  **47,4**12–14 мин
+3.  **51,1**14–16 мин
+4.  **53,4**16–18 мин
+5.  **54,3**18–20 мин
+6.  **53,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,11 +297,11 @@ D
 
 ### Кто контрит Карину
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Карина
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### С кем Карина выигрывает чаще
 
@@ -370,15 +370,15 @@ D
 
 Кто контрит Карину в MLBB?
 
-За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Хелкарт, Линг и Марсель.
+За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Хелкарт, Линг и Лолита.
 
 Как играть за Карину?
 
-В первую очередь качайте «Танец смерти», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подойдите первым навыком и врежьтесь ультом. Вторым быстро ударьте по площади, ультом вернитесь в теневую форму, затем снова первый и усиленные атаки для погони.
+В первую очередь качайте «Танец смерти», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подойдите первым навыком и врежьтесь ультом. Вторым быстро ударьте по площади, ультом вернитесь в теневую форму, затем снова первый и усиленные атаки для погони.
 
 Какой процент побед у Карины сейчас?
 
-49,43% в Мифической славе за последние 7 дней и 49,35% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,43% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -390,7 +390,7 @@ D
 
 Какая сборка на Карину лучшая?
 
-Полная сборка: «Прочные сапоги», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Крылья королевы» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,15% матчей.
+Полная сборка: «Сапоги заклинателя», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Божественный меч» и «Крылья королевы»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,15% матчей.
 
 Когда последний раз меняли Карину?
 

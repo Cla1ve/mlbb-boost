@@ -63,15 +63,15 @@ S
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эсмеральду[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,7 +84,7 @@ S
 
 ## Сборка на Эсмеральду
 
-Сборка 1живучесть, вампиризмСборка 2стандартСборка 3живучесть, урон
+Сборка 1живучесть, вампиризмСборка 2живучесть, уронСборка 3стандарт
 
 ### Опыт · живучесть, вампиризм
 
@@ -122,42 +122,6 @@ S
 
 Вспышка
 
-### Лес · стандарт
-
-11 470 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
 ### Опыт · живучесть, урон
 
 11 870 золота · патч 2.2.23
@@ -193,6 +157,42 @@ S
 ![](/images/mlbb/spells/20070.webp)
 
 Оцепенение
+
+### Лес · стандарт
+
+11 470 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ### Сборки профи на Эсмеральду
 
@@ -284,14 +284,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 49,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 49,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **49,9**10–12 мин
+1.  **49,8**10–12 мин
 2.  **48,5**12–14 мин
-3.  **47,9**14–16 мин
+3.  **47,8**14–16 мин
 4.  **46,9**16–18 мин
 5.  **46,5**18–20 мин
-6.  **46,9**20+ мин
+6.  **46,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -383,7 +383,7 @@ S
 
 ### Кто контрит Эсмеральду
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### Кого контрит Эсмеральда
 
@@ -422,15 +422,15 @@ S
 
 Кто контрит Эсмеральду в MLBB?
 
-За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Марсель, Кусака и Алдос.
+За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Кусака, Марсель и Алдос.
 
 Как играть за Эсмеральду?
 
-В первую очередь качайте «Танец звездной пыли», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 49,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке врывайтесь ультом, первым наберите скорость и украдите щиты, добейте вторым и атаками.
+В первую очередь качайте «Танец звездной пыли», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 49,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке врывайтесь ультом, первым наберите скорость и украдите щиты, добейте вторым и атаками.
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,60% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+46,60% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 

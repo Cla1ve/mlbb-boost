@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
@@ -217,14 +217,14 @@ In the laning phase, use Kadita's 1st Skill to constantly harass enemies, and lo
 
 ### When strongest
 
-Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.9**10–12 min
+1.  **52.8**10–12 min
 2.  **51.9**12–14 min
-3.  **51.3**14–16 min
+3.  **51.4**14–16 min
 4.  **50.7**16–18 min
-5.  **50.0**18–20 min
-6.  **50.3**20+ min
+5.  **49.9**18–20 min
+6.  **50.2**20+ min
 
 ### Level-up priority
 
@@ -409,11 +409,11 @@ Over the last 30 days the toughest opponents are Lolita, Ixia, Johnson, Silvanna
 
 How do you play Kadita?
 
-Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
+Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
 
 What is Kadita’s win rate right now?
 
-51.09% at Mythical Glory over the last 7 days and 50.84% across all ranks over 30 days, as of 11 December 2026.
+51.09% at Mythical Glory over the last 7 days and 50.79% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Kadita play?
 

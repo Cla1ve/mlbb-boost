@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Вэйла[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Вэйла
 
-Сборка 1взрывной урон, ловляСборка 2против взрывного уронаСборка 3контроль
+Сборка 1взрывной урон, ловляСборка 2контрольСборка 3против взрывного урона
 
 ### Мид · взрывной урон, ловля
 
@@ -106,6 +106,42 @@ D
 -   ![](/images/mlbb/talents/511.webp)
 
     Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · контроль
+
+11 990 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -158,42 +194,6 @@ D
 
 Очищение
 
-### Мид · контроль
-
-11 990 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ## Как играть за Вэйла
 
 ### Комбо Вэйла
@@ -217,12 +217,12 @@ D
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 52,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,2**10–12 мин
-2.  **49,4**12–14 мин
-3.  **50,9**14–16 мин
+1.  **46,3**10–12 мин
+2.  **49,5**12–14 мин
+3.  **51,0**14–16 мин
 4.  **52,0**16–18 мин
 5.  **52,4**18–20 мин
-6.  **52,1**20+ мин
+6.  **52,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,7 +299,7 @@ D
 
 ### Кого контрит Вэйл
 
-[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Вэйл выигрывает чаще
 
@@ -342,7 +342,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-49,22% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,22% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 

@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -250,14 +250,14 @@ Use 1st Skill to poke enemiesand 2nd to heal and create distance.
 
 ### When strongest
 
-Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.6**10–12 min
+1.  **55.5**10–12 min
 2.  **55.0**12–14 min
-3.  **54.0**14–16 min
+3.  **54.1**14–16 min
 4.  **53.1**16–18 min
-5.  **53.0**18–20 min
-6.  **51.8**20+ min
+5.  **52.9**18–20 min
+6.  **51.9**20+ min
 
 ### Level-up priority
 
@@ -364,7 +364,7 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 ### Who Rafaela counters
 
-[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Rafaela
 
@@ -443,11 +443,11 @@ Over the last 30 days the toughest opponents are Natalia, Valir, Marcel, Hylos a
 
 How do you play Rafaela?
 
-Level "Light of Retribution" first and take the ultimate whenever it is available. Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use 1st Skill to slow enemies,then her Ultimate for Control Effect,then use the 2nd Skill to restore allies' HP.
+Level "Light of Retribution" first and take the ultimate whenever it is available. Stronger early: 55.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use 1st Skill to slow enemies,then her Ultimate for Control Effect,then use the 2nd Skill to restore allies' HP.
 
 What is Rafaela’s win rate right now?
 
-53.36% at Mythical Glory over the last 7 days and 53.90% across all ranks over 30 days, as of 11 December 2026.
+53.36% at Mythical Glory over the last 7 days and 53.87% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Rafaela play?
 

@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.6%**![](/images/ranks/Epic.webp)Epic
-2.  **45.8%**![](/images/ranks/Legend.webp)Legend
+2.  **45.9%**![](/images/ranks/Legend.webp)Legend
 3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -312,13 +312,13 @@ In the laning phase, approach the enemy with Harith's 2nd Skill, hit them with a
 
 ### When strongest
 
-Stronger early: 49.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 49.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.6**10–12 min
-2.  **48.0**12–14 min
-3.  **46.5**14–16 min
-4.  **46.4**16–18 min
-5.  **46.5**18–20 min
+1.  **49.7**10–12 min
+2.  **48.3**12–14 min
+3.  **46.8**14–16 min
+4.  **46.5**16–18 min
+5.  **46.6**18–20 min
 6.  **47.3**20+ min
 
 ### Level-up priority
@@ -416,11 +416,11 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 ### Who counters Harith
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Harith counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Harith
 
@@ -455,15 +455,15 @@ Full of excitement and fervor, Harith also knew that once he is appointed the ti
 
 Who counters Harith in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Yve, Johnson, Lapu-Lapu and Suyou.
+Over the last 30 days the toughest opponents are Lolita, Yve, Johnson, Karina and Lapu-Lapu.
 
 How do you play Harith?
 
-Level "Synchro Fission" first and take the ultimate whenever it is available. Stronger early: 49.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first use Harith's 2nd Skill to get close to the enemy, then follow up with the Ultimate, and start spamming his 1st and 2nd Skill. Dashing through the Ultimate not only reduces his skill cooldowns, but also allows Harith to get multiple enhanced Basic Attacks from his 2nd Skill.
+Level "Synchro Fission" first and take the ultimate whenever it is available. Stronger early: 49.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first use Harith's 2nd Skill to get close to the enemy, then follow up with the Ultimate, and start spamming his 1st and 2nd Skill. Dashing through the Ultimate not only reduces his skill cooldowns, but also allows Harith to get multiple enhanced Basic Attacks from his 2nd Skill.
 
 What is Harith’s win rate right now?
 
-48.39% at Mythical Glory over the last 7 days and 47.75% across all ranks over 30 days, as of 11 December 2026.
+48.39% at Mythical Glory over the last 7 days and 47.79% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Harith play?
 

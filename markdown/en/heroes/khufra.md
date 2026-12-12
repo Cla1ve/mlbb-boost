@@ -39,12 +39,12 @@ Mythical Glory, 7 days
 
 ### Khufra build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
 5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
@@ -64,14 +64,14 @@ Mythical Glory, 7 days
 2.  **54.7%**![](/images/ranks/Legend.webp)Legend
 3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **55.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,7 +84,43 @@ Mythical Glory, 7 days
 
 ## Khufra build
 
-Build 1Encourage, durabilityBuild 2anti physicalBuild 3Conceal
+Build 1ConcealBuild 2Encourage, durabilityBuild 3anti physical
+
+### Roam · Conceal
+
+10,680 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ### Roam · Encourage, durability
 
@@ -158,42 +194,6 @@ Tank
 
 Vengeance
 
-### Roam · Conceal
-
-10,680 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
 ### Pro Khufra builds
 
 What MPL players bought in recent games.
@@ -251,12 +251,12 @@ In the laning phase, Khufra uses his 1st Skill to aim while charging before laun
 
 ### When strongest
 
-Even through the game, from 54.2% to 55.7%. Pick fights by your items rather than the clock.
+Even through the game, from 54.2% to 55.9%. Pick fights by your items rather than the clock.
 
-1.  **54.6**10–12 min
-2.  **55.0**12–14 min
-3.  **55.6**14–16 min
-4.  **55.7**16–18 min
+1.  **55.0**10–12 min
+2.  **55.4**12–14 min
+3.  **55.9**14–16 min
+4.  **55.8**16–18 min
 5.  **55.3**18–20 min
 6.  **54.2**20+ min
 
@@ -328,7 +328,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who counters Khufra
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ### Who Khufra counters
 
@@ -373,15 +373,15 @@ However, hundreds of years later, a cataclysmic event occurred in the Western De
 
 Who counters Khufra in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Natalia and Paquito.
+Over the last 30 days the toughest opponents are Silvanna, Alucard, Natalia, Wanwan and Paquito.
 
 How do you play Khufra?
 
-Level "Bouncing Ball" first and take the ultimate whenever it is available. Even through the game, from 54.2% to 55.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Khufra should open with his 1st Skill, then his Ultimate for area control, follow up with his 2nd Skill to prevent the enemy from escaping with their dash or blink skills.
+Level "Bouncing Ball" first and take the ultimate whenever it is available. Even through the game, from 54.2% to 55.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Khufra should open with his 1st Skill, then his Ultimate for area control, follow up with his 2nd Skill to prevent the enemy from escaping with their dash or blink skills.
 
 What is Khufra’s win rate right now?
 
-55.35% at Mythical Glory over the last 7 days and 55.04% across all ranks over 30 days, as of 11 December 2026.
+55.35% at Mythical Glory over the last 7 days and 55.07% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Khufra play?
 
@@ -393,7 +393,7 @@ Tier C, #66 of 133 heroes and #12 among tanks. In professional games over the la
 
 What is the best build for Khufra?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.84% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.84% of matches.
 
 When was Khufra last changed?
 

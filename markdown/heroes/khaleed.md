@@ -39,14 +39,14 @@ D
 
 ### Сборка на Халида[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -62,9 +62,9 @@ D
 
 1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,43 +84,43 @@ D
 
 ## Сборка на Халида
 
-Сборка 1живучесть, вампиризмСборка 2ПоощрениеСборка 3контроль
+Сборка 1контрольСборка 2ПоощрениеСборка 3живучесть, вампиризм
 
-### Опыт · живучесть, вампиризм
+### Роум · контроль
 
-10 870 золота · патч 2.2.23
+10 720 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема бойца
+Эмблема танка
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Прочность
+    Трепет
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Кровавое пиршество
+    Благословение природы
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Отвага
+    Ударная волна
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Месть
+Вспышка
 
 ### Роум · Поощрение
 
@@ -158,41 +158,41 @@ D
 
 Исцеление
 
-### Роум · контроль
+### Опыт · живучесть, вампиризм
 
-10 720 золота · патч 2.2.23
+10 870 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема танка
+Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Трепет
+    Прочность
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Благословение природы
+    Кровавое пиршество
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Ударная волна
+    Отвага
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Вспышка
+Месть
 
 ### Сборки профи на Халида
 
@@ -296,14 +296,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,0% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,0% до 50,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,2**10–12 мин
+1.  **48,0**10–12 мин
 2.  **49,2**12–14 мин
-3.  **49,9**14–16 мин
-4.  **49,6**16–18 мин
-5.  **48,5**18–20 мин
-6.  **48,0**20+ мин
+3.  **50,1**14–16 мин
+4.  **49,2**16–18 мин
+5.  **48,6**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -376,10 +376,6 @@ D
 
 [![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
-### Кого контрит Халид
-
-[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
-
 ### С кем Халид выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -445,11 +441,11 @@ D
 
 Как играть за Халида?
 
-В первую очередь качайте «Пустынный торнадо», ульт берите, как только доступен. Сила ровная всю игру, от 48,0% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом, ударьте усиленной атакой и первым навыком. Когда сила пустыни накопится, бейте снова, а вторым навыком лечитесь и снижайте получаемый урон.
+В первую очередь качайте «Пустынный торнадо», ульт берите, как только доступен. Сила ровная всю игру, от 48,0% до 50,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом, ударьте усиленной атакой и первым навыком. Когда сила пустыни накопится, бейте снова, а вторым навыком лечитесь и снижайте получаемый урон.
 
 Какой процент побед у Халида сейчас?
 
-49,47% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,47% в Мифической славе за последние 7 дней и 50,35% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Халида?
 
@@ -461,7 +457,7 @@ D
 
 Какая сборка на Халида лучшая?
 
-Полная сборка: «Сапоги воина», «Топор войны», «Штормовой пояс», «Оракул», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 56,55% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 56,55% матчей.
 
 Когда последний раз меняли Халида?
 

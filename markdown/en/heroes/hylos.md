@@ -63,14 +63,14 @@ Mythical Glory, 7 days
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -239,12 +239,12 @@ In the laning phase, Hylos should use his 1st Skill to get close and stun the en
 
 Stronger late: 51.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **43.0**10–12 min
-2.  **46.8**12–14 min
+1.  **43.2**10–12 min
+2.  **46.9**12–14 min
 3.  **49.4**14–16 min
-4.  **50.8**16–18 min
+4.  **50.7**16–18 min
 5.  **51.3**18–20 min
-6.  **50.8**20+ min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -322,11 +322,11 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Hylos counters
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Best teammates for Hylos
 
@@ -359,7 +359,7 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Vale, Nana, Yin and Johnson.
+Over the last 30 days the toughest opponents are Layla, Nana, Vale, Yin and Johnson.
 
 How do you play Hylos?
 
@@ -367,7 +367,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-47.51% at Mythical Glory over the last 7 days and 48.59% across all ranks over 30 days, as of 11 December 2026.
+47.51% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Hylos play?
 

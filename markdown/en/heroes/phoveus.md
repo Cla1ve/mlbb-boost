@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Phoveus[All counters](https://boostmlbb.ru/#draft)
 
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Phoveus build
 
-Build 1sustainBuild 2pick-off, utilityBuild 3anti healing, durability
+Build 1sustainBuild 2anti healing, durabilityBuild 3pick-off, utility
 
 ### EXP · sustain
 
@@ -105,6 +105,42 @@ Fighter
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
+### EXP · anti healing, durability
+
+10,850 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -156,42 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### EXP · anti healing, durability
-
-10,850 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
 
 ### Pro Phoveus builds
 
@@ -267,11 +267,11 @@ In the laning phase, Phoveus should first use his enhanced Basic Attack to hit t
 
 ### When strongest
 
-Even through the game, from 45.7% to 50.7%. Pick fights by your items rather than the clock.
+Even through the game, from 45.8% to 50.8%. Pick fights by your items rather than the clock.
 
-1.  **45.7**10–12 min
-2.  **49.2**12–14 min
-3.  **50.7**14–16 min
+1.  **45.8**10–12 min
+2.  **49.3**12–14 min
+3.  **50.8**14–16 min
 4.  **49.7**16–18 min
 5.  **48.9**18–20 min
 6.  **48.1**20+ min
@@ -373,7 +373,7 @@ Phoveus is strong in the early and mid game but struggles in the late game. We h
 
 ### Who Phoveus counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ### Best teammates for Phoveus
 
@@ -460,11 +460,11 @@ Over the last 30 days the toughest opponents are Wanwan, Harith, Freya, Valentin
 
 How do you play Phoveus?
 
-Level "Demonic Impact" first and take the ultimate whenever it is available. Even through the game, from 45.7% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Phoveus should use his enhanced Basic Attack to charge at the enemy while knocking them back and marking them. Then immediately follow up with his Ultimate. Next, hit the target with his 1st Skill, then use his 2nd skill and his Ultimate again. Finally, use the enhanced 1st Skill to mark the enemy once more, and use his Ultimate.
+Level "Demonic Impact" first and take the ultimate whenever it is available. Even through the game, from 45.8% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Phoveus should use his enhanced Basic Attack to charge at the enemy while knocking them back and marking them. Then immediately follow up with his Ultimate. Next, hit the target with his 1st Skill, then use his 2nd skill and his Ultimate again. Finally, use the enhanced 1st Skill to mark the enemy once more, and use his Ultimate.
 
 What is Phoveus’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 48.42% across all ranks over 30 days, as of 11 December 2026.
+48.58% at Mythical Glory over the last 7 days and 48.44% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Phoveus play?
 

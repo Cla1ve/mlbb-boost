@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -217,10 +217,10 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,4% до 51,2%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 49,6% до 51,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,4**10–12 мин
-2.  **50,1**12–14 мин
+1.  **49,6**10–12 мин
+2.  **50,3**12–14 мин
 3.  **51,2**14–16 мин
 4.  **50,4**16–18 мин
 5.  **50,2**18–20 мин
@@ -317,7 +317,7 @@ D
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### С кем Одетта выигрывает чаще
 
@@ -386,11 +386,11 @@ D
 
 Как играть за Одетту?
 
-В первую очередь качайте «Лебединое крыло», ульт берите, как только доступен. Сила ровная всю игру, от 49,4% до 51,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке обездвижьте вторым навыком и ультом бейте удерживаемые цели. Когда враги убегают, рывком из ульта смените позицию, после него добейте первым.
+В первую очередь качайте «Лебединое крыло», ульт берите, как только доступен. Сила ровная всю игру, от 49,6% до 51,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке обездвижьте вторым навыком и ультом бейте удерживаемые цели. Когда враги убегают, рывком из ульта смените позицию, после него добейте первым.
 
 Какой процент побед у Одетты сейчас?
 
-50,97% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,97% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 

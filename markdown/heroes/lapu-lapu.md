@@ -42,10 +42,10 @@ D
 2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -61,16 +61,16 @@ D
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лапу-Лапу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,18 +83,18 @@ D
 
 ## Сборка на Лапу-Лапу
 
-Сборка 1живучестьСборка 2живучестьСборка 3вампиризмСборка 4стандарт
+Сборка 1вампиризмСборка 2живучестьСборка 3живучестьСборка 4стандарт
 
-### Лес · живучесть
+### Опыт · вампиризм
 
-11 260 золота · патч 2.2.23
+10 950 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -102,13 +102,13 @@ D
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Прочность
+    Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Опытный охотник
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -117,9 +117,9 @@ D
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Возмездие
+Вспышка
 
 ### Опыт · живучесть
 
@@ -157,16 +157,16 @@ D
 
 Месть
 
-### Опыт · вампиризм
+### Лес · живучесть
 
-10 950 золота · патч 2.2.23
+11 260 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -174,13 +174,13 @@ D
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Трепет
+    Прочность
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -189,9 +189,9 @@ D
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Вспышка
+Возмездие
 
 ### Опыт · стандарт
 
@@ -304,13 +304,13 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,1**10–12 мин
-2.  **49,4**12–14 мин
-3.  **47,5**14–16 мин
+1.  **51,9**10–12 мин
+2.  **49,3**12–14 мин
+3.  **47,4**14–16 мин
 4.  **46,0**16–18 мин
-5.  **45,3**18–20 мин
+5.  **45,1**18–20 мин
 6.  **45,8**20+ мин
 
 ### Приоритет прокачки
@@ -390,7 +390,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -457,15 +457,15 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Пополь и Купа и Аргус.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Пополь и Купа, Вэйл и Аргус.
 
 Как играть за Лапу-Лапу?
 
-В первую очередь качайте «Клинки правосудия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке первым подточите, вторым подойдите и ультом начните. В стойке с большим мечом снова ульт для взрывного урона, вторым снизьте получаемый урон и первым дайте контроль.
+В первую очередь качайте «Клинки правосудия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке первым подточите, вторым подойдите и ультом начните. В стойке с большим мечом снова ульт для взрывного урона, вторым снизьте получаемый урон и первым дайте контроль.
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,12% в Мифической славе за последние 7 дней и 47,77% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+47,12% в Мифической славе за последние 7 дней и 47,72% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -477,7 +477,7 @@ D
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Опытный охотник» и «Отвага»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,24% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,24% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

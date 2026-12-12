@@ -64,7 +64,7 @@ D
 2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Циклопа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Циклопа
 
-Сборка 1перезарядкаСборка 2против взрывного урона, контрольСборка 3стандарт
+Сборка 1перезарядкаСборка 2стандартСборка 3против взрывного урона, контроль
 
 ### Мид · перезарядка
 
@@ -122,42 +122,6 @@ D
 
 Вспышка
 
-### Мид · против взрывного урона, контроль
-
-11 060 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
 ### Лес · стандарт
 
 12 030 золота · патч 2.2.23
@@ -194,6 +158,42 @@ D
 
 Возмездие
 
+### Мид · против взрывного урона, контроль
+
+11 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
 ## Как играть за Циклопа
 
 ### Комбо Циклопа
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 54,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 54,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 1.  **46,3**10–12 мин
 2.  **49,4**12–14 мин
-3.  **52,2**14–16 мин
+3.  **52,1**14–16 мин
 4.  **53,8**16–18 мин
-5.  **54,7**18–20 мин
-6.  **53,4**20+ мин
+5.  **54,6**18–20 мин
+6.  **53,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Циклопа
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Кого контрит Циклоп
 
@@ -333,15 +333,15 @@ D
 
 Кто контрит Циклопа в MLBB?
 
-За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Матильда и Джой.
+За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Матильда и Акай.
 
 Как играть за Циклопа?
 
-В первую очередь качайте «Атака планет», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке возьмите цель под контроль ультом, сблизьтесь вторым навыком и добейте первым.
+В первую очередь качайте «Атака планет», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке возьмите цель под контроль ультом, сблизьтесь вторым навыком и добейте первым.
 
 Какой процент побед у Циклопа сейчас?
 
-51,19% в Мифической славе за последние 7 дней и 51,79% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,19% в Мифической славе за последние 7 дней и 51,80% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 

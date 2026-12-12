@@ -534,12 +534,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
-2.  [![](/images/heroes/hanabi.webp)Ханаби54,1%](https://boostmlbb.ru/heroes/hanabi.html)
+1.  [![](/images/heroes/edith.webp)Эдит54,4%](https://boostmlbb.ru/heroes/edith.html)
+2.  [![](/images/heroes/hanabi.webp)Ханаби54,2%](https://boostmlbb.ru/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
-4.  [![](/images/heroes/bruno.webp)Бруно52,3%](https://boostmlbb.ru/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-6.  [![](/images/heroes/natan.webp)Натан50,8%](https://boostmlbb.ru/heroes/natan.html)
+4.  [![](/images/heroes/bruno.webp)Бруно52,2%](https://boostmlbb.ru/heroes/bruno.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+6.  [![](/images/heroes/natan.webp)Натан50,7%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
 

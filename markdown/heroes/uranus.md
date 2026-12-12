@@ -59,10 +59,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -70,7 +70,7 @@ A
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -252,11 +252,11 @@ A
 Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
 1.  **53,4**10–12 мин
-2.  **51,9**12–14 мин
-3.  **50,3**14–16 мин
+2.  **52,0**12–14 мин
+3.  **50,4**14–16 мин
 4.  **48,4**16–18 мин
-5.  **47,2**18–20 мин
-6.  **46,6**20+ мин
+5.  **47,3**18–20 мин
+6.  **46,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -331,11 +331,11 @@ A
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Уранус выигрывает чаще
 
@@ -366,7 +366,7 @@ A
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Заск и Грейнджер.
+За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Заск и Фовиус.
 
 Как играть за Урануса?
 
@@ -374,7 +374,7 @@ A
 
 Какой процент побед у Урануса сейчас?
 
-48,92% в Мифической славе за последние 7 дней и 49,55% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,92% в Мифической славе за последние 7 дней и 49,57% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 

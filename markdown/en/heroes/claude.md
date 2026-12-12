@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
 
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Claude build
 
-Build 1standardBuild 2controlBuild 3durability
+Build 1standardBuild 2durabilityBuild 3control
 
 ### Gold · standard
 
@@ -95,42 +95,6 @@ Build 1standardBuild 2controlBuild 3durability
 4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
-
-### Gold · control
-
-11,100 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -192,6 +156,42 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Gold · control
+
+11,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ### Pro Claude builds
 
@@ -295,14 +295,14 @@ In the laning phase, Claude can use his 1st Skill to poke the enemy, and use his
 
 ### When strongest
 
-Stronger late: 50.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.3**10–12 min
-2.  **49.2**12–14 min
-3.  **49.9**14–16 min
-4.  **50.3**16–18 min
-5.  **49.2**18–20 min
-6.  **49.3**20+ min
+1.  **44.8**10–12 min
+2.  **48.7**12–14 min
+3.  **49.5**14–16 min
+4.  **50.1**16–18 min
+5.  **49.1**18–20 min
+6.  **49.2**20+ min
 
 ### Level-up priority
 
@@ -467,11 +467,11 @@ Over the last 30 days the toughest opponents are Lolita, Chang'e, Ixia, Balmond 
 
 How do you play Claude?
 
-Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.3% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
+Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
 
 What is Claude’s win rate right now?
 
-47.88% at Mythical Glory over the last 7 days and 48.59% across all ranks over 30 days, as of 11 December 2026.
+47.88% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Claude play?
 

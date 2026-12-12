@@ -63,8 +63,8 @@ A
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -297,13 +297,13 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,7**10–12 мин
-2.  **48,9**12–14 мин
-3.  **44,9**14–16 мин
-4.  **42,7**16–18 мин
-5.  **42,5**18–20 мин
+1.  **56,4**10–12 мин
+2.  **48,8**12–14 мин
+3.  **44,7**14–16 мин
+4.  **42,5**16–18 мин
+5.  **42,6**18–20 мин
 6.  **44,9**20+ мин
 
 ### Приоритет прокачки
@@ -375,7 +375,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Кимми
 
@@ -438,15 +438,15 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Уранус и Инь.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Ханзо и Инь.
 
 Как играть за Кимми?
 
-В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
+В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
 
 Какой процент побед у Кимми сейчас?
 
-47,88% в Мифической славе за последние 7 дней и 48,02% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 47,95% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 

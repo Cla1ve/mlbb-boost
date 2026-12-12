@@ -39,14 +39,14 @@ D
 
 ### Сборка на Аврору[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
-![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20080.webp)Очищение
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -84,43 +84,7 @@ D
 
 ## Сборка на Аврору
 
-Сборка 1против взрывного уронаСборка 2взрывной уронСборка 3контрольСборка 4стандарт
-
-### Мид · против взрывного урона
-
-11 750 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
+Сборка 1взрывной уронСборка 2против взрывного уронаСборка 3контрольСборка 4стандарт
 
 ### Мид · взрывной урон
 
@@ -157,6 +121,42 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Мид · против взрывного урона
+
+11 750 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ### Мид · контроль
 
@@ -276,9 +276,9 @@ D
 1.  **49,7**10–12 мин
 2.  **49,1**12–14 мин
 3.  **48,8**14–16 мин
-4.  **48,4**16–18 мин
+4.  **48,5**16–18 мин
 5.  **48,2**18–20 мин
-6.  **48,8**20+ мин
+6.  **48,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -537,7 +537,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-48,68% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,68% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -549,7 +549,7 @@ D
 
 Какая сборка на Аврору лучшая?
 
-Полная сборка: «Прочные сапоги», «Пылающий жезл», «Зимняя корона», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Фонарь желаний» выигрывают 53,72% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Фонарь желаний» выигрывают 53,72% матчей.
 
 Когда последний раз меняли Аврору?
 

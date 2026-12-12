@@ -40,11 +40,11 @@ Mythical Glory, 7 days
 ### Joy build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 ![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20020.webp)Retribution
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
-2.  **47.5%**![](/images/ranks/Legend.webp)Legend
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+2.  **47.7%**![](/images/ranks/Legend.webp)Legend
 3.  **46.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Joy[All counters](https://boostmlbb.ru/#draft)
@@ -84,18 +84,18 @@ Mythical Glory, 7 days
 
 ## Joy build
 
-Build 1anti healing, sustainBuild 2pick-offBuild 3sustain
+Build 1pick-offBuild 2anti healing, sustainBuild 3sustain
 
-### Jungle · anti healing, sustain
+### Jungle · pick-off
 
-11,670 gold · patch 2.2.23
+11,960 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 #### Emblem and talents
 
@@ -122,16 +122,16 @@ Mage
 
 Retribution
 
-### Jungle · pick-off
+### Jungle · anti healing, sustain
 
-11,960 gold · patch 2.2.23
+11,670 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -215,14 +215,14 @@ In the laning phase, Joy should place her 1st Skill on top of the enemy, then us
 
 ### When strongest
 
-Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **46.0**10–12 min
-2.  **47.8**12–14 min
-3.  **48.8**14–16 min
-4.  **49.1**16–18 min
-5.  **49.8**18–20 min
-6.  **50.3**20+ min
+1.  **48.1**10–12 min
+2.  **49.2**12–14 min
+3.  **50.0**14–16 min
+4.  **49.7**16–18 min
+5.  **50.1**18–20 min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -288,7 +288,7 @@ This skill unlocks when Joy acquires Beat Energy. Casting this skill with 3 Beat
 
 ### Who Joy counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Best teammates for Joy
 
@@ -393,11 +393,11 @@ Over the last 30 days the toughest opponents are Sun, Lolita, X.Borg, Yve and Ly
 
 How do you play Joy?
 
-Level "Meow, Rhythm of Joy!" first and take the ultimate whenever it is available. Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Joy should summon a Leonin Crystal with her 1st Skill and use it as a springboard for her 2nd Skill to enter the battle. Continue to chain her 2nd Skill on the beat to unlock her Ultimate. Finally, use her Ultimate to finish off the enemy.
+Level "Meow, Rhythm of Joy!" first and take the ultimate whenever it is available. Stronger late: 50.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Joy should summon a Leonin Crystal with her 1st Skill and use it as a springboard for her 2nd Skill to enter the battle. Continue to chain her 2nd Skill on the beat to unlock her Ultimate. Finally, use her Ultimate to finish off the enemy.
 
 What is Joy’s win rate right now?
 
-50.52% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 11 December 2026.
+50.52% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Joy play?
 
@@ -409,7 +409,7 @@ Tier D, #97 of 133 heroes and #22 among assassins. In professional games over th
 
 What is the best build for Joy?
 
-A full build: Arcane Boots, Concentrated Energy, Holy Crystal, Divine Glaive, Glowing Wand and Winter Crown, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Genius Wand, Concentrated Energy and Holy Crystal first win 56.28% of matches.
+A full build: Arcane Boots, Genius Wand, Concentrated Energy, Holy Crystal, Divine Glaive and Wishing Lantern, the Mage emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Genius Wand, Concentrated Energy and Holy Crystal first win 56.28% of matches.
 
 When was Joy last changed?
 

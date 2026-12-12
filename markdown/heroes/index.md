@@ -77,10 +77,10 @@ language: ru
 
 победы, все ранги, п. п. к 30 дням
 
-1.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,9](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-2.  [![](/images/heroes/franco.webp)Франко+1,3](https://boostmlbb.ru/heroes/franco.html)
-3.  [![](/images/heroes/freya.webp)Фрейя+1,0](https://boostmlbb.ru/heroes/freya.html)
-4.  [![](/images/heroes/kalea.webp)Калеа+0,7](https://boostmlbb.ru/heroes/kalea.html)
+1.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,7](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+2.  [![](/images/heroes/franco.webp)Франко+1,1](https://boostmlbb.ru/heroes/franco.html)
+3.  [![](/images/heroes/freya.webp)Фрейя+0,8](https://boostmlbb.ru/heroes/freya.html)
+4.  [![](/images/heroes/kalea.webp)Калеа+0,6](https://boostmlbb.ru/heroes/kalea.html)
 5.  [![](/images/heroes/bruno.webp)Бруно+0,4](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Падают за неделю
@@ -89,9 +89,9 @@ language: ru
 
 1.  [![](/images/heroes/claude.webp)Клауд−0,5](https://boostmlbb.ru/heroes/claude.html)
 2.  [![](/images/heroes/xavier.webp)Ксавьер−0,4](https://boostmlbb.ru/heroes/xavier.html)
-3.  [![](/images/heroes/aamon.webp)Эймон−0,4](https://boostmlbb.ru/heroes/aamon.html)
-4.  [![](/images/heroes/novaria.webp)Новария−0,4](https://boostmlbb.ru/heroes/novaria.html)
-5.  [![](/images/heroes/melissa.webp)Мелисса−0,4](https://boostmlbb.ru/heroes/melissa.html)
+3.  [![](/images/heroes/aldous.webp)Алдос−0,3](https://boostmlbb.ru/heroes/aldous.html)
+4.  [![](/images/heroes/melissa.webp)Мелисса−0,3](https://boostmlbb.ru/heroes/melissa.html)
+5.  [![](/images/heroes/sun.webp)Сан−0,3](https://boostmlbb.ru/heroes/sun.html)
 
 ## Лучшие герои по ролям
 

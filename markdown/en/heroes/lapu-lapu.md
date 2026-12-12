@@ -42,10 +42,10 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 4.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+5.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
-![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20020.webp)Retribution
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -61,16 +61,16 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -83,18 +83,18 @@ Mythical Glory, 7 days
 
 ## Lapu-Lapu build
 
-Build 1durabilityBuild 2durabilityBuild 3sustainBuild 4standard
+Build 1sustainBuild 2durabilityBuild 3durabilityBuild 4standard
 
-### Jungle · durability
+### EXP · sustain
 
-11,260 gold · patch 2.2.23
+10,950 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -102,13 +102,13 @@ Build 1durabilityBuild 2durabilityBuild 3sustainBuild 4standard
 
 Fighter
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Firmness
+    Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -117,9 +117,9 @@ Fighter
 
 #### Battle spell
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Retribution
+Flicker
 
 ### EXP · durability
 
@@ -157,16 +157,16 @@ Fighter
 
 Vengeance
 
-### EXP · sustain
+### Jungle · durability
 
-10,950 gold · patch 2.2.23
+11,260 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -174,13 +174,13 @@ Vengeance
 
 Fighter
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Thrill
+    Firmness
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Festival of Blood
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -189,9 +189,9 @@ Fighter
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Flicker
+Retribution
 
 ### EXP · standard
 
@@ -304,13 +304,13 @@ In the laning phase, use Lapu-Lapu's 1st Skill to poke enemies. When Bravery Ble
 
 ### When strongest
 
-Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.1**10–12 min
-2.  **49.4**12–14 min
-3.  **47.5**14–16 min
+1.  **51.9**10–12 min
+2.  **49.3**12–14 min
+3.  **47.4**14–16 min
 4.  **46.0**16–18 min
-5.  **45.3**18–20 min
+5.  **45.1**18–20 min
 6.  **45.8**20+ min
 
 ### Level-up priority
@@ -390,7 +390,7 @@ New: Damage Dealt -6%
 
 ### Who counters Lapu-Lapu
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Lapu-Lapu counters
 
@@ -457,15 +457,15 @@ After this battle, the Moniyan invaders, who had lost their leader, were unable 
 
 Who counters Lapu-Lapu in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Hanabi, Vale, Popol and Kupa and Argus.
+Over the last 30 days the toughest opponents are Silvanna, Hanabi, Popol and Kupa, Vale and Argus.
 
 How do you play Lapu-Lapu?
 
-Level "Justice Blades" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lapu-Lapu's 1st Skill to wear down the enemies' HP, then follow up with his 2nd Skill to get close and use his Ultimate to initiate. While in Great Sword stance, use his Ultimate again for high burst damage, then use his 2nd Skill to gain Damage Reduction, and finally CC the enemy with his 1st Skill.
+Level "Justice Blades" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lapu-Lapu's 1st Skill to wear down the enemies' HP, then follow up with his 2nd Skill to get close and use his Ultimate to initiate. While in Great Sword stance, use his Ultimate again for high burst damage, then use his 2nd Skill to gain Damage Reduction, and finally CC the enemy with his 1st Skill.
 
 What is Lapu-Lapu’s win rate right now?
 
-47.12% at Mythical Glory over the last 7 days and 47.77% across all ranks over 30 days, as of 11 December 2026.
+47.12% at Mythical Glory over the last 7 days and 47.72% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -477,7 +477,7 @@ Tier D, #87 of 133 heroes and #28 among fighters. In professional games over the
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Malefic Roar and Immortality, the Fighter emblem with Firmness, Seasoned Hunter and Brave Smite and Retribution. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.24% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Dominance Ice and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.24% of matches.
 
 When was Lapu-Lapu last changed?
 

@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Lylia build
 
-Build 1standardBuild 2anti burstBuild 3durability, control
+Build 1standardBuild 2durability, controlBuild 3anti burst
 
 ### Mid · standard
 
@@ -95,6 +95,42 @@ Build 1standardBuild 2anti burstBuild 3durability, control
 3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · durability, control
+
+11,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -146,42 +182,6 @@ Mage
 -   ![](/images/mlbb/talents/821.webp)
 
     Pull Yourself Together
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
-
-### Mid · durability, control
-
-11,100 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -282,14 +282,14 @@ Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, t
 
 ### When strongest
 
-Stronger early: 52.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.2**10–12 min
+1.  **51.9**10–12 min
 2.  **48.8**12–14 min
 3.  **47.5**14–16 min
 4.  **48.0**16–18 min
-5.  **48.4**18–20 min
-6.  **48.3**20+ min
+5.  **48.2**18–20 min
+6.  **48.4**20+ min
 
 ### Level-up priority
 
@@ -383,7 +383,7 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 ### Who counters Lylia
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Lylia counters
 
@@ -434,15 +434,15 @@ Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fu
 
 Who counters Lylia in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Baxia and Alice.
+Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Baxia and Odette.
 
 How do you play Lylia?
 
-Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 52.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
+Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
 
 What is Lylia’s win rate right now?
 
-47.69% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 11 December 2026.
+47.69% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Lylia play?
 

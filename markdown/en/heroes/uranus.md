@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Uranus[All counters](https://boostmlbb.ru/#draft)
 
@@ -70,7 +70,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -252,11 +252,11 @@ Uranus can use his 1st Skill to poke the enemy, then use the 2nd Skill - 1st Ski
 Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **53.4**10–12 min
-2.  **51.9**12–14 min
-3.  **50.3**14–16 min
+2.  **52.0**12–14 min
+3.  **50.4**14–16 min
 4.  **48.4**16–18 min
-5.  **47.2**18–20 min
-6.  **46.6**20+ min
+5.  **47.3**18–20 min
+6.  **46.7**20+ min
 
 ### Level-up priority
 
@@ -331,11 +331,11 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Best teammates for Uranus
 
@@ -366,7 +366,7 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Gatotkaca, Yin, Zhask and Granger.
+Over the last 30 days the toughest opponents are Argus, Gatotkaca, Yin, Zhask and Phoveus.
 
 How do you play Uranus?
 
@@ -374,7 +374,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.92% at Mythical Glory over the last 7 days and 49.55% across all ranks over 30 days, as of 11 December 2026.
+48.92% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Uranus play?
 

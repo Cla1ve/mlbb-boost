@@ -40,11 +40,11 @@ D
 ### Сборка на Джой[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 
 ![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джой[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,18 +84,18 @@ D
 
 ## Сборка на Джой
 
-Сборка 1против лечения, вампиризмСборка 2ловляСборка 3вампиризм
+Сборка 1ловляСборка 2против лечения, вампиризмСборка 3вампиризм
 
-### Лес · против лечения, вампиризм
+### Лес · ловля
 
-11 670 золота · патч 2.2.23
+11 960 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 
 #### Эмблема и таланты
 
@@ -122,16 +122,16 @@ D
 
 Возмездие
 
-### Лес · ловля
+### Лес · против лечения, вампиризм
 
-11 960 золота · патч 2.2.23
+11 670 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,0**10–12 мин
-2.  **47,8**12–14 мин
-3.  **48,8**14–16 мин
-4.  **49,1**16–18 мин
-5.  **49,8**18–20 мин
-6.  **50,3**20+ мин
+1.  **48,1**10–12 мин
+2.  **49,2**12–14 мин
+3.  **50,0**14–16 мин
+4.  **49,7**16–18 мин
+5.  **50,1**18–20 мин
+6.  **50,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -288,7 +288,7 @@ D
 
 ### Кого контрит Джой
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Джой выигрывает чаще
 
@@ -393,11 +393,11 @@ D
 
 Как играть за Джой?
 
-В первую очередь качайте «Мяу, ритм Джой!», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым оставьте кристалл льва и вторым оттолкнитесь от него в бой. Жмите второй в ритм, чтобы открыть ульт, и добейте им.
+В первую очередь качайте «Мяу, ритм Джой!», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым оставьте кристалл льва и вторым оттолкнитесь от него в бой. Жмите второй в ритм, чтобы открыть ульт, и добейте им.
 
 Какой процент побед у Джой сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Джой?
 
@@ -409,7 +409,7 @@ D
 
 Какая сборка на Джой лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Концентрированная энергия», «Священный кристалл», «Божественный меч», «Пылающий жезл» и «Зимняя корона»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 56,28% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Концентрированная энергия», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 56,28% матчей.
 
 Когда последний раз меняли Джой?
 

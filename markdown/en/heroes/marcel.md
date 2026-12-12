@@ -41,8 +41,8 @@ Mythical Glory, 7 days
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.4%**![](/images/ranks/Epic.webp)Epic
-2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+1.  **55.3%**![](/images/ranks/Epic.webp)Epic
+2.  **56.4%**![](/images/ranks/Legend.webp)Legend
 3.  **57.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **57.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
@@ -83,43 +83,7 @@ Mythical Glory, 7 days
 
 ## Marcel build
 
-Build 1anti basic attacks, durabilityBuild 2EncourageBuild 3Conceal, pick-off
-
-### Roam · anti basic attacks, durability
-
-10,680 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
+Build 1EncourageBuild 2Conceal, pick-offBuild 3anti basic attacks, durability
 
 ### Roam · Encourage
 
@@ -192,6 +156,42 @@ Support
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
+
+### Roam · anti basic attacks, durability
+
+10,680 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ### Pro Marcel builds
 
@@ -269,14 +269,14 @@ During the laning phase, use Marcel's 2nd Skill to run up to the enemy and cast 
 
 ### When strongest
 
-Stronger early: 61.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 61.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **61.3**10–12 min
-2.  **59.1**12–14 min
+1.  **61.2**10–12 min
+2.  **58.9**12–14 min
 3.  **57.2**14–16 min
-4.  **55.7**16–18 min
-5.  **54.2**18–20 min
-6.  **52.3**20+ min
+4.  **55.6**16–18 min
+5.  **54.0**18–20 min
+6.  **52.2**20+ min
 
 ### Level-up priority
 
@@ -423,7 +423,7 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who Marcel counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### Best teammates for Marcel
 
@@ -532,11 +532,11 @@ Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Popol and Kup
 
 How do you play Marcel?
 
-Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 61.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
+Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 61.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
 
 What is Marcel’s win rate right now?
 
-56.97% at Mythical Glory over the last 7 days and 57.10% across all ranks over 30 days, as of 11 December 2026.
+56.97% at Mythical Glory over the last 7 days and 57.04% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Marcel play?
 
@@ -548,7 +548,7 @@ Tier S, #2 of 133 heroes and #1 among supports. In professional games over the l
 
 What is the best build for Marcel?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Chastise Pauldron, Blade Armor and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.51% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Flask of the Oasis, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.51% of matches.
 
 When was Marcel last changed?
 

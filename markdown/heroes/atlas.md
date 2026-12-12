@@ -64,15 +64,15 @@ S
 2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ S
 
 ## Сборка на Атласа
 
-Сборка 1Поощрение, живучестьСборка 2против физического уронаСборка 3Маскировка, ловля
+Сборка 1Поощрение, живучестьСборка 2Маскировка, ловляСборка 3против физического урона
 
 ### Роум · Поощрение, живучесть
 
@@ -102,6 +102,42 @@ S
 ![](/images/mlbb/emblems/20003.webp)
 
 Эмблема танка
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Роум · Маскировка, ловля
+
+11 570 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
 
 -   ![](/images/mlbb/talents/811.webp)
 
@@ -157,42 +193,6 @@ S
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
-
-### Роум · Маскировка, ловля
-
-11 570 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ### Сборки профи на Атласа
 
@@ -265,13 +265,13 @@ S
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 10–12 минутах выигрывает 50,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
 1.  **50,7**10–12 мин
-2.  **50,4**12–14 мин
+2.  **50,5**12–14 мин
 3.  **50,3**14–16 мин
 4.  **49,6**16–18 мин
-5.  **49,2**18–20 мин
+5.  **49,3**18–20 мин
 6.  **49,5**20+ мин
 
 ### Приоритет прокачки
@@ -409,11 +409,11 @@ S
 
 ### Кто контрит Атласа
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### С кем Атлас выигрывает чаще
 
@@ -460,15 +460,15 @@ S
 
 Кто контрит Атласа в MLBB?
 
-За последние 30 дней Атласа чаще всего обыгрывают Лейла, Пополь и Купа, Лолита, Эстес и Эйдора.
+За последние 30 дней Атласа чаще всего обыгрывают Лейла, Пополь и Купа, Лолита, Эйдора и Эстес.
 
 Как играть за Атласа?
 
-В первую очередь качайте «Истребление», ульт берите, как только доступен. Сила ровная всю игру, от 49,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке подойдите вторым навыком и включите ульт, когда в радиусе несколько врагов. Во время зарядки прицельтесь и отпустите, чтобы швырнуть их к своей команде, затем добивайте первым.
+В первую очередь качайте «Истребление», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 50,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и включите ульт, когда в радиусе несколько врагов. Во время зарядки прицельтесь и отпустите, чтобы швырнуть их к своей команде, затем добивайте первым.
 
 Какой процент побед у Атласа сейчас?
 
-49,17% в Мифической славе за последние 7 дней и 50,14% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,17% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 

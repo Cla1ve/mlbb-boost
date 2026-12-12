@@ -564,10 +564,10 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
-3.  [![](/images/heroes/edith.webp)Edith54.3%](https://boostmlbb.ru/en/heroes/edith.html)
+3.  [![](/images/heroes/edith.webp)Edith54.4%](https://boostmlbb.ru/en/heroes/edith.html)
 4.  [![](/images/heroes/hilda.webp)Hilda53.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 5.  [![](/images/heroes/atlas.webp)Atlas52.9%](https://boostmlbb.ru/en/heroes/atlas.html)
-6.  [![](/images/heroes/johnson.webp)Johnson51.6%](https://boostmlbb.ru/en/heroes/johnson.html)
+6.  [![](/images/heroes/johnson.webp)Johnson51.7%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Who beats tanks
 
@@ -576,9 +576,9 @@ How many heroes of this list it beats, by official counters.
 1.  [![](/images/heroes/johnson.webp)Johnson7 of 25](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/silvanna.webp)Silvanna6 of 25](https://boostmlbb.ru/en/heroes/silvanna.html)
 3.  [![](/images/heroes/alucard.webp)Alucard5 of 25](https://boostmlbb.ru/en/heroes/alucard.html)
-4.  [![](/images/heroes/lolita.webp)Lolita5 of 25](https://boostmlbb.ru/en/heroes/lolita.html)
-5.  [![](/images/heroes/saber.webp)Saber5 of 25](https://boostmlbb.ru/en/heroes/saber.html)
-6.  [![](/images/heroes/yin.webp)Yin5 of 25](https://boostmlbb.ru/en/heroes/yin.html)
+4.  [![](/images/heroes/argus.webp)Argus5 of 25](https://boostmlbb.ru/en/heroes/argus.html)
+5.  [![](/images/heroes/lolita.webp)Lolita5 of 25](https://boostmlbb.ru/en/heroes/lolita.html)
+6.  [![](/images/heroes/saber.webp)Saber5 of 25](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Frequently asked questions
 

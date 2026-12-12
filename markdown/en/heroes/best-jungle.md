@@ -718,16 +718,16 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/ling.webp)Ling53.5%](https://boostmlbb.ru/en/heroes/ling.html)
 2.  [![](/images/heroes/natalia.webp)Natalia52.3%](https://boostmlbb.ru/en/heroes/natalia.html)
-3.  [![](/images/heroes/aulus.webp)Aulus51.9%](https://boostmlbb.ru/en/heroes/aulus.html)
-4.  [![](/images/heroes/bane.webp)Bane51.6%](https://boostmlbb.ru/en/heroes/bane.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+3.  [![](/images/heroes/aulus.webp)Aulus51.8%](https://boostmlbb.ru/en/heroes/aulus.html)
+4.  [![](/images/heroes/bane.webp)Bane51.7%](https://boostmlbb.ru/en/heroes/bane.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/hanzo.webp)Hanzo50.6%](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## Who beats junglers
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/x-borg.webp)X.Borg11 of 36](https://boostmlbb.ru/en/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)X.Borg10 of 36](https://boostmlbb.ru/en/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Natalia8 of 36](https://boostmlbb.ru/en/heroes/natalia.html)
 3.  [![](/images/heroes/saber.webp)Saber8 of 36](https://boostmlbb.ru/en/heroes/saber.html)
 4.  [![](/images/heroes/alice.webp)Alice5 of 36](https://boostmlbb.ru/en/heroes/alice.html)

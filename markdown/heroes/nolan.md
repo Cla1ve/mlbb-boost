@@ -40,10 +40,10 @@ S
 ### Сборка на Нолана[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 6.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
@@ -60,10 +60,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,17 +84,17 @@ S
 
 ## Сборка на Нолана
 
-Сборка 1ранний темпСборка 2взрывной уронСборка 3против лечения, вампиризм
+Сборка 1взрывной уронСборка 2ранний темпСборка 3против лечения, вампиризм
 
-### Лес · ранний темп
+### Лес · взрывной урон
 
-11 630 золота · патч 2.2.23
+12 080 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Эмблема и таланты
@@ -122,15 +122,15 @@ S
 
 Возмездие
 
-### Лес · взрывной урон
+### Лес · ранний темп
 
-12 080 золота · патч 2.2.23
+11 630 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Эмблема и таланты
@@ -318,10 +318,10 @@ S
 
 1.  **55,4**10–12 мин
 2.  **51,4**12–14 мин
-3.  **48,8**14–16 мин
-4.  **47,9**16–18 мин
-5.  **47,4**18–20 мин
-6.  **48,7**20+ мин
+3.  **49,0**14–16 мин
+4.  **48,2**16–18 мин
+5.  **47,6**18–20 мин
+6.  **48,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -518,7 +518,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,59% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,59% в Мифической славе за последние 7 дней и 50,03% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -530,7 +530,7 @@ S
 
 Какая сборка на Нолана лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Клинок отчаяния», «Злобный рык» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,38% матчей.
+Полная сборка: «Магические ботинки», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,38% матчей.
 
 Когда последний раз меняли Нолана?
 

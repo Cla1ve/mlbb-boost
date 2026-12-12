@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -253,14 +253,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,7**10–12 мин
-2.  **50,5**12–14 мин
-3.  **49,0**14–16 мин
-4.  **48,8**16–18 мин
-5.  **48,7**18–20 мин
-6.  **49,3**20+ мин
+1.  **54,7**10–12 мин
+2.  **51,0**12–14 мин
+3.  **49,4**14–16 мин
+4.  **49,1**16–18 мин
+5.  **49,1**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -382,7 +382,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Калеа
 
@@ -463,15 +463,15 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Валентина, Хуфра и Халид.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Валентина, Хуфра и Матильда.
 
 Как играть за Калеа?
 
-В первую очередь качайте «Удар прилива», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке охотьтесь на магов и стрелков. Первой частью второго навыка рваните в препятствие рядом с целью, нырните вниз с контролем и ультом швырните её к своим. Первым включите пассивку и бейте усиленными атаками.
+В первую очередь качайте «Удар прилива», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке охотьтесь на магов и стрелков. Первой частью второго навыка рваните в препятствие рядом с целью, нырните вниз с контролем и ультом швырните её к своим. Первым включите пассивку и бейте усиленными атаками.
 
 Какой процент побед у Калеа сейчас?
 
-52,61% в Мифической славе за последние 7 дней и 51,11% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+52,61% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 

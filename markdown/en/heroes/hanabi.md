@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.5%**![](/images/ranks/Epic.webp)Epic
-2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
+3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -313,14 +313,14 @@ In the laning phase, use Hanabi's 2nd Skill to poke the enemy and mark them, and
 
 ### When strongest
 
-Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.5**10–12 min
-2.  **55.4**12–14 min
-3.  **54.2**14–16 min
-4.  **52.4**16–18 min
-5.  **50.8**18–20 min
-6.  **48.1**20+ min
+1.  **58.2**10–12 min
+2.  **55.3**12–14 min
+3.  **54.3**14–16 min
+4.  **52.6**16–18 min
+5.  **50.9**18–20 min
+6.  **48.2**20+ min
 
 ### Level-up priority
 
@@ -398,7 +398,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Hanabi
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Who Hanabi counters
 
@@ -485,15 +485,15 @@ She raised her head and looked up at the night sky. The moon was beautiful tonig
 
 Who counters Hanabi in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Kalea, Moskov, Akai and Chip.
+Over the last 30 days the toughest opponents are Saber, Kalea, Moskov, Akai and Popol and Kupa.
 
 How do you play Hanabi?
 
-Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
+Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
 
 What is Hanabi’s win rate right now?
 
-51.56% at Mythical Glory over the last 7 days and 52.94% across all ranks over 30 days, as of 11 December 2026.
+51.56% at Mythical Glory over the last 7 days and 52.97% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Hanabi play?
 

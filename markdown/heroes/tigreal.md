@@ -59,10 +59,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тигрила[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ D
 
 ## Сборка на Тигрила
 
-Сборка 1Поощрение, живучестьСборка 2против физического урона, помощь командеСборка 3Маскировка, ловля
+Сборка 1Поощрение, живучестьСборка 2Маскировка, ловляСборка 3против физического урона, помощь команде
 
 ### Роум · Поощрение, живучесть
 
@@ -121,15 +121,15 @@ D
 
 Вспышка
 
-### Роум · против физического урона, помощь команде
+### Роум · Маскировка, ловля
 
-11 080 золота · патч 2.2.23
+11 220 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
@@ -157,15 +157,15 @@ D
 
 Вспышка
 
-### Роум · Маскировка, ловля
+### Роум · против физического урона, помощь команде
 
-11 220 золота · патч 2.2.23
+11 080 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
@@ -369,7 +369,7 @@ D
 
 Какой процент побед у Тигрила сейчас?
 
-45,23% в Мифической славе за последние 7 дней и 45,59% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+45,23% в Мифической славе за последние 7 дней и 45,61% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Тигрила?
 

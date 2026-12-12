@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Khaleed build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **52.9%**![](/images/ranks/Legend.webp)Legend
-3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khaleed[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,43 +84,43 @@ Mythical Glory, 7 days
 
 ## Khaleed build
 
-Build 1durability, sustainBuild 2EncourageBuild 3control
+Build 1controlBuild 2EncourageBuild 3durability, sustain
 
-### EXP · durability, sustain
+### Roam · control
 
-10,870 gold · patch 2.2.23
+10,720 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Fighter
+Tank
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Firmness
+    Thrill
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Festival of Blood
+    Wilderness Blessing
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Brave Smite
+    Concussive Blast
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Vengeance
+Flicker
 
 ### Roam · Encourage
 
@@ -158,41 +158,41 @@ Tank
 
 Revitalize
 
-### Roam · control
+### EXP · durability, sustain
 
-10,720 gold · patch 2.2.23
+10,870 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Tank
+Fighter
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/711.webp)
 
-    Thrill
+    Firmness
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Wilderness Blessing
+    Festival of Blood
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Concussive Blast
+    Brave Smite
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Flicker
+Vengeance
 
 ### Pro Khaleed builds
 
@@ -296,14 +296,14 @@ In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his en
 
 ### When strongest
 
-Even through the game, from 48.0% to 49.9%. Pick fights by your items rather than the clock.
+Even through the game, from 48.0% to 50.1%. Pick fights by your items rather than the clock.
 
-1.  **48.2**10–12 min
+1.  **48.0**10–12 min
 2.  **49.2**12–14 min
-3.  **49.9**14–16 min
-4.  **49.6**16–18 min
-5.  **48.5**18–20 min
-6.  **48.0**20+ min
+3.  **50.1**14–16 min
+4.  **49.2**16–18 min
+5.  **48.6**18–20 min
+6.  **48.1**20+ min
 
 ### Level-up priority
 
@@ -376,10 +376,6 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 [![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
-### Who Khaleed counters
-
-[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
-
 ### Best teammates for Khaleed
 
 Win rate gain with this hero on the team, 30 days.
@@ -445,11 +441,11 @@ Over the last 30 days the toughest opponents are Yin, Helcurt, Hanabi, Vale and 
 
 How do you play Khaleed?
 
-Level "Desert Tornado" first and take the ultimate whenever it is available. Even through the game, from 48.0% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his enhanced Basic Attack and continue the attack with his 1st Skill. Once Desert Power is full again, use another Basic Attack. Then use Khaleed's 2nd Skill to recover HP and reduce incoming damage.
+Level "Desert Tornado" first and take the ultimate whenever it is available. Even through the game, from 48.0% to 50.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Khaleed's Ultimate to initiate, then hit a target with his enhanced Basic Attack and continue the attack with his 1st Skill. Once Desert Power is full again, use another Basic Attack. Then use Khaleed's 2nd Skill to recover HP and reduce incoming damage.
 
 What is Khaleed’s win rate right now?
 
-49.47% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 11 December 2026.
+49.47% at Mythical Glory over the last 7 days and 50.35% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Khaleed play?
 
@@ -461,7 +457,7 @@ Tier D, #104 of 133 heroes and #34 among fighters. In professional games over th
 
 What is the best build for Khaleed?
 
-A full build: Warrior Boots, War Axe, Thunder Belt, Oracle, Queen's Wings and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 56.55% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Antique Cuirass, Radiant Armor and Immortality, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Chastise Pauldron first win 56.55% of matches.
 
 When was Khaleed last changed?
 

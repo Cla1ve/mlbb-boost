@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -347,14 +347,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,6**10–12 мин
-2.  **46,1**12–14 мин
-3.  **48,0**14–16 мин
-4.  **48,7**16–18 мин
+1.  **43,2**10–12 мин
+2.  **46,0**12–14 мин
+3.  **47,9**14–16 мин
+4.  **48,5**16–18 мин
 5.  **49,3**18–20 мин
-6.  **49,7**20+ мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -431,11 +431,11 @@ D
 
 ### Кто контрит Альфу
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Кого контрит Альфа
 
-[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### С кем Альфа выигрывает чаще
 
@@ -516,15 +516,15 @@ D
 
 Кто контрит Альфу в MLBB?
 
-За последние 30 дней Альфу чаще всего обыгрывают Фовиус, Сабер, Одетта, Бартс и Фредрин.
+За последние 30 дней Альфу чаще всего обыгрывают Фовиус, Сабер, Одетта, Фредрин и Бартс.
 
 Как играть за Альфу?
 
-В первую очередь качайте «Поворотный импульс», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на ключевую цель, вторым ударьте, первым замедлите и добивайте атаками.
+В первую очередь качайте «Поворотный импульс», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на ключевую цель, вторым ударьте, первым замедлите и добивайте атаками.
 
 Какой процент побед у Альфы сейчас?
 
-47,92% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+47,92% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 

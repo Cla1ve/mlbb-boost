@@ -94,6 +94,60 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Машины, спасибо всем причастным в этом провозе
+
+HeroНана
+
+Time2ч 9м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2380)
+
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Слишком легко для него
+
+Time1ч 38м после оплаты
+
+11 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2370)
+
 K
 
 Booster
@@ -119,58 +173,6 @@ Time2ч 19м после оплаты
 10 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2361)
-
-Р
-
-Booster
-
-Ракунчик
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Legend.webp)Легенда II, 3⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Отличный бустер быстро бустанул аккаунт
-
-Time1ч 54м после оплаты
-
-23 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2282)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-как всегда на высшем уровне
-
-Time23ч 50м после оплаты
-
-6 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2355)
 
 ## Price your placement
 

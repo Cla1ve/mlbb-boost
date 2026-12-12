@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Alucard build
 
-Build 1burstBuild 2sustainBuild 3durability
+Build 1burstBuild 2sustainBuild 3durabilityBuild 4standard
 
 ### Jungle · burst
 
@@ -195,6 +195,42 @@ Fighter
 
 Vengeance
 
+### Jungle · standard
+
+12,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Alucard
 
 ### Alucard combos
@@ -222,14 +258,14 @@ In the laning phase, Alucard can use his 1st Skill to deal damage and slow enemi
 
 ### When strongest
 
-Stronger late: 51.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **46.3**10–12 min
-2.  **49.2**12–14 min
-3.  **50.2**14–16 min
-4.  **50.8**16–18 min
-5.  **51.4**18–20 min
-6.  **51.4**20+ min
+2.  **49.3**12–14 min
+3.  **50.3**14–16 min
+4.  **50.9**16–18 min
+5.  **51.5**18–20 min
+6.  **51.6**20+ min
 
 ### Level-up priority
 
@@ -356,11 +392,11 @@ Over the last 30 days the toughest opponents are Mathilda, Natalia, Sun, Saber a
 
 How do you play Alucard?
 
-Level "Whirling Smash" first and take the ultimate whenever it is available. Stronger late: 51.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Alucard can cast his ULTIMATE to increase Lifesteal and mark enemies and then switch between 1st Skill and 2nd Skill to follow Basic Attacks. Finally, use his ULTIMATE again for reaping kills.
+Level "Whirling Smash" first and take the ultimate whenever it is available. Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Alucard can cast his ULTIMATE to increase Lifesteal and mark enemies and then switch between 1st Skill and 2nd Skill to follow Basic Attacks. Finally, use his ULTIMATE again for reaping kills.
 
 What is Alucard’s win rate right now?
 
-49.49% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 11 December 2026.
+49.49% at Mythical Glory over the last 7 days and 49.31% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Alucard play?
 

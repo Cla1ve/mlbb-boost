@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -231,14 +231,14 @@ In the laning phase, use Gatotkaca's 2nd Skill to CC the enemy by charging up to
 
 ### When strongest
 
-Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 48.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.7**10–12 min
-2.  **45.1**12–14 min
-3.  **47.3**14–16 min
-4.  **47.8**16–18 min
+1.  **41.6**10–12 min
+2.  **45.2**12–14 min
+3.  **47.5**14–16 min
+4.  **47.9**16–18 min
 5.  **48.1**18–20 min
-6.  **48.2**20+ min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -357,11 +357,11 @@ Over the last 30 days the toughest opponents are Odette, Saber, Miya, Zilong and
 
 How do you play Gatotkaca?
 
-Level "Blast Iron Fist" first and take the ultimate whenever it is available. Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Gatotkaca's Ultimate to dive into the enemy team, then use his 2nd Skill to taunt them, and slow them with his 1st Skill before finishing with Basic Attacks.
+Level "Blast Iron Fist" first and take the ultimate whenever it is available. Stronger late: 48.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Gatotkaca's Ultimate to dive into the enemy team, then use his 2nd Skill to taunt them, and slow them with his 1st Skill before finishing with Basic Attacks.
 
 What is Gatotkaca’s win rate right now?
 
-44.16% at Mythical Glory over the last 7 days and 45.56% across all ranks over 30 days, as of 11 December 2026.
+44.16% at Mythical Glory over the last 7 days and 45.58% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Gatotkaca play?
 

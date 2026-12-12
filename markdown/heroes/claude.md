@@ -60,10 +60,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клауда[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -83,7 +83,7 @@ B
 
 ## Сборка на Клауда
 
-Сборка 1стандартСборка 2контрольСборка 3живучесть
+Сборка 1стандартСборка 2живучестьСборка 3контроль
 
 ### Золото · стандарт
 
@@ -95,42 +95,6 @@ B
 4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
-### Золото · контроль
-
-11 100 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -192,6 +156,42 @@ B
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Золото · контроль
+
+11 100 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ### Сборки профи на Клауда
 
@@ -295,14 +295,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,3**10–12 мин
-2.  **49,2**12–14 мин
-3.  **49,9**14–16 мин
-4.  **50,3**16–18 мин
-5.  **49,2**18–20 мин
-6.  **49,3**20+ мин
+1.  **44,8**10–12 мин
+2.  **48,7**12–14 мин
+3.  **49,5**14–16 мин
+4.  **50,1**16–18 мин
+5.  **49,1**18–20 мин
+6.  **49,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -467,11 +467,11 @@ B
 
 Как играть за Клауда?
 
-В первую очередь качайте «Искусство воровства», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым накопите усиление, ловите момент подойти вторым и добивайте ультом.
+В первую очередь качайте «Искусство воровства», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым накопите усиление, ловите момент подойти вторым и добивайте ультом.
 
 Какой процент побед у Клауда сейчас?
 
-47,88% в Мифической славе за последние 7 дней и 48,59% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 

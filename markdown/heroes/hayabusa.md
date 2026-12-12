@@ -43,8 +43,8 @@ C
 2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 3.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 4.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -62,9 +62,9 @@ C
 
 1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,18 +84,18 @@ C
 
 ## Сборка на Хаябусу
 
-Сборка 1стандартСборка 2ранний темпСборка 3ловля
+Сборка 1ловляСборка 2ранний темпСборка 3стандарт
 
-### Лес · стандарт
+### Лес · ловля
 
-11 270 золота · патч 2.2.23
+11 950 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -158,16 +158,16 @@ C
 
 Возмездие
 
-### Лес · ловля
+### Лес · стандарт
 
-11 950 золота · патч 2.2.23
+11 270 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 
 #### Эмблема и таланты
 
@@ -287,12 +287,12 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,7% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,4% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,9**10–12 мин
-2.  **48,3**12–14 мин
-3.  **47,7**14–16 мин
-4.  **48,0**16–18 мин
+1.  **48,4**10–12 мин
+2.  **48,0**12–14 мин
+3.  **47,4**14–16 мин
+4.  **47,8**16–18 мин
 5.  **48,3**18–20 мин
 6.  **49,1**20+ мин
 
@@ -403,7 +403,7 @@ C
 
 ### Кого контрит Хаябуса
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ### С кем Хаябуса выигрывает чаще
 
@@ -478,11 +478,11 @@ C
 
 Как играть за Хаябусу?
 
-В первую очередь качайте «Ниндзюцу: призрачные сюрикены», ульт берите, как только доступен. Сила ровная всю игру, от 47,7% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке вторым пошлите фантом, первым и вторым наложите на цель теневую метку и ультуйте. Первым добейте и вторым уйдите.
+В первую очередь качайте «Ниндзюцу: призрачные сюрикены», ульт берите, как только доступен. Сила ровная всю игру, от 47,4% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке вторым пошлите фантом, первым и вторым наложите на цель теневую метку и ультуйте. Первым добейте и вторым уйдите.
 
 Какой процент побед у Хаябусы сейчас?
 
-48,01% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,01% в Мифической славе за последние 7 дней и 48,11% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -494,7 +494,7 @@ C
 
 Какая сборка на Хаябусу лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Трезубец» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,41% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,41% матчей.
 
 Когда последний раз меняли Хаябусу?
 

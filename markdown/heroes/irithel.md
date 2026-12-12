@@ -63,15 +63,15 @@ D
 2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Иритель[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -221,10 +221,10 @@ D
 
 Сильнее в начале: на 12–14 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,3**10–12 мин
+1.  **54,1**10–12 мин
 2.  **54,7**12–14 мин
-3.  **54,5**14–16 мин
-4.  **53,7**16–18 мин
+3.  **54,6**14–16 мин
+4.  **53,8**16–18 мин
 5.  **52,5**18–20 мин
 6.  **50,9**20+ мин
 
@@ -303,7 +303,7 @@ D
 
 ### Кто контрит Иритель
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Иритель
 
@@ -394,7 +394,7 @@ D
 
 Кто контрит Иритель в MLBB?
 
-За последние 30 дней Иритель чаще всего обыгрывают Ванван, Инь, Беатрис, Икс.Борг и Бенедетта.
+За последние 30 дней Иритель чаще всего обыгрывают Ванван, Инь, Беатрис, Бенедетта и Икс.Борг.
 
 Как играть за Иритель?
 
@@ -402,7 +402,7 @@ D
 
 Какой процент побед у Иритель сейчас?
 
-53,37% в Мифической славе за последние 7 дней и 53,14% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+53,37% в Мифической славе за последние 7 дней и 53,18% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Иритель?
 

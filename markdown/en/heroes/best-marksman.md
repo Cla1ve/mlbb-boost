@@ -534,12 +534,12 @@ The three core items of every hero’s most common build. Spell: Flicker on 12 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/edith.webp)Edith54.3%](https://boostmlbb.ru/en/heroes/edith.html)
-2.  [![](/images/heroes/hanabi.webp)Hanabi54.1%](https://boostmlbb.ru/en/heroes/hanabi.html)
+1.  [![](/images/heroes/edith.webp)Edith54.4%](https://boostmlbb.ru/en/heroes/edith.html)
+2.  [![](/images/heroes/hanabi.webp)Hanabi54.2%](https://boostmlbb.ru/en/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Irithel52.6%](https://boostmlbb.ru/en/heroes/irithel.html)
-4.  [![](/images/heroes/bruno.webp)Bruno52.3%](https://boostmlbb.ru/en/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-6.  [![](/images/heroes/natan.webp)Natan50.8%](https://boostmlbb.ru/en/heroes/natan.html)
+4.  [![](/images/heroes/bruno.webp)Bruno52.2%](https://boostmlbb.ru/en/heroes/bruno.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+6.  [![](/images/heroes/natan.webp)Natan50.7%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Who beats marksmen
 

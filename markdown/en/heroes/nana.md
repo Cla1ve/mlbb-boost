@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -215,14 +215,14 @@ In the laning phase, Nana can use her 2nd Skill to harass enemy heroes and her 1
 
 ### When strongest
 
-Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock.
+Even through the game, from 46.7% to 48.3%. Pick fights by your items rather than the clock.
 
 1.  **46.7**10–12 min
-2.  **47.4**12–14 min
-3.  **47.1**14–16 min
+2.  **47.3**12–14 min
+3.  **47.2**14–16 min
 4.  **47.2**16–18 min
 5.  **47.4**18–20 min
-6.  **48.2**20+ min
+6.  **48.3**20+ min
 
 ### Level-up priority
 
@@ -393,11 +393,11 @@ Over the last 30 days the toughest opponents are Odette, Lolita, Saber, Dyrroth 
 
 How do you play Nana?
 
-Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 48.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
+Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 48.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
 
 What is Nana’s win rate right now?
 
-45.49% at Mythical Glory over the last 7 days and 47.11% across all ranks over 30 days, as of 11 December 2026.
+45.49% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Nana play?
 

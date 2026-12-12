@@ -250,14 +250,14 @@ In the laning phase, Wanwan can poke enemies with her 1st Skill and then use Bas
 
 ### When strongest
 
-Stronger late: 52.2% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.3**10–12 min
+1.  **41.4**10–12 min
 2.  **45.2**12–14 min
-3.  **47.7**14–16 min
-4.  **50.1**16–18 min
-5.  **51.0**18–20 min
-6.  **52.2**20+ min
+3.  **47.6**14–16 min
+4.  **49.6**16–18 min
+5.  **50.7**18–20 min
+6.  **51.7**20+ min
 
 ### Level-up priority
 
@@ -386,11 +386,11 @@ Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Gloo and Hana
 
 How do you play Wanwan?
 
-Level "Swallow’s Path" first and take the ultimate whenever it is available. Stronger late: 52.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Basic Attacks to dash with her Passive and adjust position for damage, and then land as many hits as possible with her 1st Skill. After hitting all Weaknesses, reap kills with her Ultimate.
+Level "Swallow’s Path" first and take the ultimate whenever it is available. Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Basic Attacks to dash with her Passive and adjust position for damage, and then land as many hits as possible with her 1st Skill. After hitting all Weaknesses, reap kills with her Ultimate.
 
 What is Wanwan’s win rate right now?
 
-46.91% at Mythical Glory over the last 7 days and 47.28% across all ranks over 30 days, as of 11 December 2026.
+46.91% at Mythical Glory over the last 7 days and 47.25% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Wanwan play?
 

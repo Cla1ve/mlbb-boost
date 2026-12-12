@@ -43,7 +43,7 @@ S
 3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 ![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -63,14 +63,14 @@ S
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,18 +83,18 @@ S
 
 ## Сборка на Обсидию
 
-Сборка 1живучестьСборка 2стандартСборка 3живучесть, вампиризм
+Сборка 1стандартСборка 2живучестьСборка 3живучесть, вампиризм
 
-### Золото · живучесть
+### Золото · стандарт
 
-11 120 золота · патч 2.2.23
+10 570 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -121,16 +121,16 @@ S
 
 Вспышка
 
-### Золото · стандарт
+### Золото · живучесть
 
-10 570 золота · патч 2.2.23
+11 120 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -314,12 +314,12 @@ S
 
 Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,2**10–12 мин
+1.  **53,0**10–12 мин
 2.  **54,1**12–14 мин
-3.  **53,9**14–16 мин
-4.  **52,6**16–18 мин
-5.  **51,4**18–20 мин
-6.  **51,4**20+ мин
+3.  **54,0**14–16 мин
+4.  **52,8**16–18 мин
+5.  **51,5**18–20 мин
+6.  **51,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -466,11 +466,11 @@ S
 
 ### Кто контрит Обсидию
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Обсидия
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Обсидия выигрывает чаще
 
@@ -549,7 +549,7 @@ S
 
 Кто контрит Обсидию в MLBB?
 
-За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Инь, Алдос и Наталья.
+За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Алдос, Инь и Наталья.
 
 Как играть за Обсидию?
 
@@ -557,7 +557,7 @@ S
 
 Какой процент побед у Обсидии сейчас?
 
-52,51% в Мифической славе за последние 7 дней и 52,89% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+52,51% в Мифической славе за последние 7 дней и 52,86% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -569,7 +569,7 @@ S
 
 Какая сборка на Обсидию лучшая?
 
-Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Трезубец»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 56,52% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Пронзающий небеса»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 56,52% матчей.
 
 Когда последний раз меняли Обсидию?
 

@@ -61,9 +61,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ксавьера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ C
 
 ## Сборка на Ксавьера
 
-Сборка 1урон издалека, перезарядкаСборка 2против взрывного уронаСборка 3взрывной урон
+Сборка 1урон издалека, перезарядкаСборка 2взрывной уронСборка 3против взрывного урона
 
 ### Мид · урон издалека, перезарядка
 
@@ -94,6 +94,42 @@ C
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · взрывной урон
+
+12 060 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
@@ -158,42 +194,6 @@ C
 
 Очищение
 
-### Мид · взрывной урон
-
-12 060 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ## Как играть за Ксавьера
 
 ### Комбо Ксавьера
@@ -218,14 +218,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,8**10–12 мин
-2.  **53,6**12–14 мин
-3.  **51,6**14–16 мин
-4.  **50,7**16–18 мин
-5.  **51,4**18–20 мин
-6.  **50,5**20+ мин
+1.  **57,0**10–12 мин
+2.  **53,1**12–14 мин
+3.  **51,2**14–16 мин
+4.  **50,5**16–18 мин
+5.  **51,3**18–20 мин
+6.  **50,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -344,7 +344,7 @@ C
 
 ### Кто контрит Ксавьера
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Ксавьер
 
@@ -423,15 +423,15 @@ C
 
 Кто контрит Ксавьера в MLBB?
 
-За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Атлас, Уранус, Глу и Бартс.
+За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Атлас, Уранус, Бартс и Глу.
 
 Как играть за Ксавьера?
 
-В первую очередь качайте «Бесконечное расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом войдите в Трансценденцию или продлите её, попадайте вторым навыком по как можно большему числу врагов и первым создавайте запретную зону с обездвиживанием. Продолжайте бить первым, чтобы продлить состояние, и добивайте.
+В первую очередь качайте «Бесконечное расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом войдите в Трансценденцию или продлите её, попадайте вторым навыком по как можно большему числу врагов и первым создавайте запретную зону с обездвиживанием. Продолжайте бить первым, чтобы продлить состояние, и добивайте.
 
 Какой процент побед у Ксавьера сейчас?
 
-52,68% в Мифической славе за последние 7 дней и 52,55% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+52,68% в Мифической славе за последние 7 дней и 52,50% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ксавьера?
 

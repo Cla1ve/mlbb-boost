@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Aurora build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+3.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
-![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20080.webp)Purify
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -84,43 +84,7 @@ Mythical Glory, 7 days
 
 ## Aurora build
 
-Build 1anti burstBuild 2burstBuild 3controlBuild 4standard
-
-### Mid · anti burst
-
-11,750 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
+Build 1burstBuild 2anti burstBuild 3controlBuild 4standard
 
 ### Mid · burst
 
@@ -157,6 +121,42 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Mid · anti burst
+
+11,750 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
 
 ### Mid · control
 
@@ -276,9 +276,9 @@ Even through the game, from 48.2% to 49.7%. Pick fights by your items rather tha
 1.  **49.7**10–12 min
 2.  **49.1**12–14 min
 3.  **48.8**14–16 min
-4.  **48.4**16–18 min
+4.  **48.5**16–18 min
 5.  **48.2**18–20 min
-6.  **48.8**20+ min
+6.  **48.7**20+ min
 
 ### Level-up priority
 
@@ -537,7 +537,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.68% at Mythical Glory over the last 7 days and 48.63% across all ranks over 30 days, as of 11 December 2026.
+48.68% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Aurora play?
 
@@ -549,7 +549,7 @@ Tier D, #99 of 133 heroes and #23 among mages. In professional games over the la
 
 What is the best build for Aurora?
 
-A full build: Tough Boots, Glowing Wand, Winter Crown, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.72% of matches.
+A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.72% of matches.
 
 When was Aurora last changed?
 

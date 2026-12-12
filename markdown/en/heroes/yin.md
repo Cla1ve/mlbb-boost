@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yin[All counters](https://boostmlbb.ru/#draft)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Yin build
 
-Build 1pick-offBuild 2durabilityBuild 3burst, late game
+Build 1pick-offBuild 2burst, late gameBuild 3durability
 
 ### Jungle · pick-off
 
@@ -111,42 +111,6 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · durability
-
-11,170 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -195,6 +159,42 @@ Fighter
 
 Petrify
 
+### Jungle · durability
+
+11,170 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Yin
 
 ### Yin combos
@@ -220,14 +220,14 @@ In the laning phase, Yin should use his 1st Skill to gain Movement Speed, then u
 
 ### When strongest
 
-Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **49.8**10–12 min
+1.  **49.5**10–12 min
 2.  **49.4**12–14 min
-3.  **49.2**14–16 min
-4.  **50.1**16–18 min
-5.  **50.5**18–20 min
-6.  **51.4**20+ min
+3.  **49.1**14–16 min
+4.  **49.9**16–18 min
+5.  **50.4**18–20 min
+6.  **51.3**20+ min
 
 ### Level-up priority
 
@@ -414,11 +414,11 @@ Over the last 30 days the toughest opponents are Minsitthar, Diggie, Floryn, Ixi
 
 How do you play Yin?
 
-Level "Charged Punch" first and take the ultimate whenever it is available. Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Yin should use his 1st Skill to gain Movement Speed and then his 2nd Skill to get close to a key enemy and hit them with his enhanced Basic Attack before trapping them in his Ultimate. In Lieh form, use his 2nd Skill to stun the enemy and finish them off with his 1st Skill.
+Level "Charged Punch" first and take the ultimate whenever it is available. Stronger late: 51.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Yin should use his 1st Skill to gain Movement Speed and then his 2nd Skill to get close to a key enemy and hit them with his enhanced Basic Attack before trapping them in his Ultimate. In Lieh form, use his 2nd Skill to stun the enemy and finish them off with his 1st Skill.
 
 What is Yin’s win rate right now?
 
-49.64% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 11 December 2026.
+49.64% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Yin play?
 

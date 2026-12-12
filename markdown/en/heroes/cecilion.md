@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cecilion[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Cecilion build
 
-Build 1standardBuild 2durabilityBuild 3standard
+Build 1standardBuild 2durabilityBuild 3standardBuild 4damage
 
 ### Mid · standard
 
@@ -194,6 +194,42 @@ Mage
 
 Flicker
 
+### Mid · damage
+
+11,120 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
+
 ### Pro Cecilion builds
 
 What MPL players bought in recent games.
@@ -250,13 +286,13 @@ In the laning phase, use Cecilion's 2nd Skill to pull enemies together, then rep
 
 ### When strongest
 
-Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock.
+Even through the game, from 50.0% to 51.6%. Pick fights by your items rather than the clock.
 
-1.  **51.5**10–12 min
+1.  **51.6**10–12 min
 2.  **50.1**12–14 min
 3.  **50.0**14–16 min
 4.  **50.6**16–18 min
-5.  **51.4**18–20 min
+5.  **51.3**18–20 min
 6.  **50.9**20+ min
 
 ### Level-up priority
@@ -358,7 +394,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Best teammates for Cecilion
 
@@ -413,15 +449,15 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Cyclops and Phoveus.
+Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Grock and Cyclops.
 
 How do you play Cecilion?
 
-Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
+Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
 
 What is Cecilion’s win rate right now?
 
-50.67% at Mythical Glory over the last 7 days and 50.55% across all ranks over 30 days, as of 11 December 2026.
+50.67% at Mythical Glory over the last 7 days and 50.52% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Cecilion play?
 

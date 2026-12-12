@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Faramis build
 
-Build 1durabilityBuild 2Encourage, burstBuild 3burst
+Build 1durabilityBuild 2burstBuild 3Encourage, burst
 
 ### Mid · durability
 
@@ -115,6 +115,42 @@ Mage
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · burst
+
+12,090 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -159,42 +195,6 @@ Assassin
 
 Flicker
 
-### Mid · burst
-
-12,090 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
-
 ### Pro Faramis builds
 
 What MPL players bought in recent games.
@@ -238,14 +238,14 @@ In the laning phase, use Faramis' 1st Skill to get close to the enemy and hit th
 
 ### When strongest
 
-Even through the game, from 50.5% to 52.6%. Pick fights by your items rather than the clock.
+Even through the game, from 50.9% to 52.7%. Pick fights by your items rather than the clock.
 
-1.  **50.5**10–12 min
+1.  **50.9**10–12 min
 2.  **51.6**12–14 min
 3.  **51.5**14–16 min
-4.  **51.4**16–18 min
-5.  **51.8**18–20 min
-6.  **52.6**20+ min
+4.  **51.5**16–18 min
+5.  **52.0**18–20 min
+6.  **52.7**20+ min
 
 ### Level-up priority
 
@@ -338,7 +338,7 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who counters Faramis
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Who Faramis counters
 
@@ -413,15 +413,15 @@ This time, it was his turn to pull Vexana out of the misery she was in.
 
 Who counters Faramis in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Popol and Kupa.
+Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Atlas.
 
 How do you play Faramis?
 
-Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 50.5% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
+Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 50.9% to 52.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
 
 What is Faramis’s win rate right now?
 
-50.71% at Mythical Glory over the last 7 days and 50.44% across all ranks over 30 days, as of 11 December 2026.
+50.71% at Mythical Glory over the last 7 days and 50.37% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Faramis play?
 

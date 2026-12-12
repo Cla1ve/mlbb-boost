@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+1.  **51.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Beatrix build
 
-Build 1standardBuild 2control, late gameBuild 3damage
+Build 1standardBuild 2damageBuild 3control, late game
 
 ### Gold · standard
 
@@ -113,6 +113,42 @@ Marksman
 -   ![](/images/mlbb/talents/1231.webp)
 
     Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · damage
+
+11,990 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+3.  [_3_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
 
 
 #### Battle spell
@@ -156,42 +192,6 @@ Marksman
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Gold · damage
-
-11,990 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-3.  [_3_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ### Pro Beatrix builds
 
@@ -255,13 +255,13 @@ In the laning phase, we recommend using Renner as Beatrix's primary weapon and W
 
 ### When strongest
 
-Even through the game, from 49.2% to 52.8%. Pick fights by your items rather than the clock.
+Even through the game, from 49.0% to 52.5%. Pick fights by your items rather than the clock.
 
-1.  **52.8**10–12 min
-2.  **50.0**12–14 min
-3.  **49.2**14–16 min
-4.  **49.6**16–18 min
-5.  **50.2**18–20 min
+1.  **52.5**10–12 min
+2.  **49.8**12–14 min
+3.  **49.0**14–16 min
+4.  **49.5**16–18 min
+5.  **50.1**18–20 min
 6.  **50.6**20+ min
 
 ### Level-up priority
@@ -420,11 +420,11 @@ Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick 
 
 How do you play Beatrix?
 
-Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 52.8%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
+Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.0% to 52.5%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
 
 What is Beatrix’s win rate right now?
 
-50.24% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 11 December 2026.
+50.24% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Beatrix play?
 

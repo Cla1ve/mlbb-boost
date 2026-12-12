@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
-3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -297,13 +297,13 @@ In the laning phase, Build up Starlium before engaging. Use her 1st Skill to qui
 
 ### When strongest
 
-Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.7**10–12 min
-2.  **48.9**12–14 min
-3.  **44.9**14–16 min
-4.  **42.7**16–18 min
-5.  **42.5**18–20 min
+1.  **56.4**10–12 min
+2.  **48.8**12–14 min
+3.  **44.7**14–16 min
+4.  **42.5**16–18 min
+5.  **42.6**18–20 min
 6.  **44.9**20+ min
 
 ### Level-up priority
@@ -375,7 +375,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Kimmy counters
 
@@ -438,15 +438,15 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Uranus and Yin.
+Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Hanzo and Yin.
 
 How do you play Kimmy?
 
-Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
+Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
 
 What is Kimmy’s win rate right now?
 
-47.88% at Mythical Glory over the last 7 days and 48.02% across all ranks over 30 days, as of 11 December 2026.
+47.88% at Mythical Glory over the last 7 days and 47.95% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Kimmy play?
 

@@ -267,11 +267,11 @@ In the laning phase, once Lesley reaches full energy, and her enhanced Basic Att
 
 Stronger late: 54.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.1**10–12 min
-2.  **45.8**12–14 min
-3.  **47.9**14–16 min
-4.  **50.3**16–18 min
-5.  **52.9**18–20 min
+1.  **41.0**10–12 min
+2.  **45.6**12–14 min
+3.  **47.8**14–16 min
+4.  **50.4**16–18 min
+5.  **53.0**18–20 min
 6.  **54.5**20+ min
 
 ### Level-up priority
@@ -390,7 +390,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.57% at Mythical Glory over the last 7 days and 48.39% across all ranks over 30 days, as of 11 December 2026.
+48.57% at Mythical Glory over the last 7 days and 48.40% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Lesley play?
 

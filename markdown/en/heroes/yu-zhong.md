@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -268,12 +268,12 @@ In the laning phase, use Yu Zhong's 2nd Skill to slow the enemy and leap on them
 
 ### When strongest
 
-Even through the game, from 48.0% to 50.0%. Pick fights by your items rather than the clock.
+Even through the game, from 48.1% to 50.1%. Pick fights by your items rather than the clock.
 
-1.  **48.0**10–12 min
-2.  **49.4**12–14 min
-3.  **50.0**14–16 min
-4.  **49.5**16–18 min
+1.  **48.1**10–12 min
+2.  **49.5**12–14 min
+3.  **50.1**14–16 min
+4.  **49.6**16–18 min
 5.  **48.9**18–20 min
 6.  **48.7**20+ min
 
@@ -427,11 +427,11 @@ Over the last 30 days the toughest opponents are Gloo, Minsitthar, Silvanna, Pop
 
 How do you play Yu Zhong?
 
-Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 48.0% to 50.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
+Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 48.1% to 50.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
 
 What is Yu Zhong’s win rate right now?
 
-48.84% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 11 December 2026.
+48.84% at Mythical Glory over the last 7 days and 48.79% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Yu Zhong play?
 

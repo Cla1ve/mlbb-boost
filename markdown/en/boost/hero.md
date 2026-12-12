@@ -209,6 +209,34 @@ Client rating
 
 On a hero
 
+Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Машины, спасибо всем причастным в этом провозе
+
+HeroНана
+
+Time2ч 9м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2380)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
 Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
 
 Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
@@ -250,34 +278,6 @@ Time2ч 18м после оплаты
 2 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2337)
-
-D
-
-Booster
-
-Dere
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72⭐
-
-спасибо 🫶🫶🫶
-
-HeroКагура
-
-Time4ч 51м после оплаты
-
-30 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2317)
 
 ## What your hero costs
 

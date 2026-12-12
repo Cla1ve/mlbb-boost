@@ -41,10 +41,10 @@ C
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-5.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+3.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -61,10 +61,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Леоморда[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,43 @@ C
 
 ## Сборка на Леоморда
 
-Сборка 1против лечения, живучестьСборка 2живучестьСборка 3стандарт
+Сборка 1стандартСборка 2против лечения, живучестьСборка 3живучесть
+
+### Лес · стандарт
+
+11 530 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ### Лес · против лечения, живучесть
 
@@ -158,42 +194,6 @@ C
 
 Спринт
 
-### Лес · стандарт
-
-11 530 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
 ### Сборки профи на Леоморда
 
 Что собирали игроки MPL в недавних матчах.
@@ -254,13 +254,13 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 14–16 минутах выигрывает 50,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 14–16 минутах выигрывает 51,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
 1.  **50,4**10–12 мин
-2.  **50,7**12–14 мин
-3.  **50,9**14–16 мин
-4.  **49,8**16–18 мин
-5.  **49,5**18–20 мин
+2.  **50,8**12–14 мин
+3.  **51,0**14–16 мин
+4.  **50,0**16–18 мин
+5.  **49,7**18–20 мин
 6.  **49,0**20+ мин
 
 ### Приоритет прокачки
@@ -364,7 +364,7 @@ C
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Леоморд выигрывает чаще
 
@@ -469,11 +469,11 @@ C
 
 Как играть за Леоморда?
 
-В первую очередь качайте «Инерция», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 50,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите ульт, потом первый и второй навыки, пока Барбиэль скачет к вам. Верхом продолжайте бить навыками коня и атаками.
+В первую очередь качайте «Инерция», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 51,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите ульт, потом первый и второй навыки, пока Барбиэль скачет к вам. Верхом продолжайте бить навыками коня и атаками.
 
 Какой процент побед у Леоморда сейчас?
 
-50,20% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,20% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -485,7 +485,7 @@ C
 
 Какая сборка на Леоморда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Трезубец», «Кираса грубой силы», «Бесконечная битва» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,30% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Бесконечная битва», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,30% матчей.
 
 Когда последний раз меняли Леоморда?
 

@@ -63,8 +63,8 @@ D
 
 1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **44,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **45,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **44,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,8 +72,8 @@ D
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -85,7 +85,7 @@ D
 
 ## Сборка на Баксия
 
-Сборка 1против лечения, вампиризмСборка 2уронСборка 3живучесть
+Сборка 1против лечения, вампиризмСборка 2живучестьСборка 3урон
 
 ### Роум · против лечения, вампиризм
 
@@ -123,42 +123,6 @@ D
 
 Вспышка
 
-### Роум · урон
-
-10 740 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
 ### Лес · живучесть
 
 10 690 золота · патч 2.2.23
@@ -195,6 +159,42 @@ D
 
 Возмездие
 
+### Роум · урон
+
+10 740 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
 ## Как играть за Баксия
 
 ### Комбо Баксия
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,7% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,1% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,4**10–12 мин
-2.  **46,7**12–14 мин
-3.  **48,2**14–16 мин
+1.  **47,1**10–12 мин
+2.  **46,1**12–14 мин
+3.  **47,8**14–16 мин
 4.  **47,6**16–18 мин
 5.  **47,3**18–20 мин
-6.  **47,1**20+ мин
+6.  **47,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -292,7 +292,7 @@ D
 
 ### Кто контрит Баксия
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Кого контрит Баксий
 
@@ -333,15 +333,15 @@ D
 
 Кто контрит Баксия в MLBB?
 
-За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Сабер, Алиса, Чип и Минситтар.
+За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Сабер, Алиса, Аргус и Чип.
 
 Как играть за Баксия?
 
-В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,7% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
+В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,1% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
 
 Какой процент побед у Баксия сейчас?
 
-45,57% в Мифической славе за последние 7 дней и 45,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+45,57% в Мифической славе за последние 7 дней и 45,94% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 

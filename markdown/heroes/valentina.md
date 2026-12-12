@@ -60,19 +60,19 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **42,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **42,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **42,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ B
 
 ## Сборка на Валентину
 
-Сборка 1стандартСборка 2контроль, поздняя играСборка 3стандартСборка 4стандарт
+Сборка 1стандартСборка 2стандартСборка 3контроль, поздняя играСборка 4стандарт
 
 ### Мид · стандарт
 
@@ -96,6 +96,42 @@ B
 4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · стандарт
+
+11 900 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -157,42 +193,6 @@ B
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Мид · стандарт
-
-11 900 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ### Опыт · стандарт
 
@@ -256,14 +256,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 45,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 45,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,4**10–12 мин
-2.  **43,3**12–14 мин
+1.  **42,0**10–12 мин
+2.  **43,2**12–14 мин
 3.  **44,0**14–16 мин
 4.  **44,2**16–18 мин
-5.  **43,5**18–20 мин
-6.  **45,1**20+ мин
+5.  **43,4**18–20 мин
+6.  **45,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -343,7 +343,7 @@ B
 
 ### Кто контрит Валентину
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Валентина
 
@@ -424,15 +424,15 @@ B
 
 Кто контрит Валентину в MLBB?
 
-За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Лолита, Икс.Борг и Лукас.
+За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Лукас, Икс.Борг и Лолита.
 
 Как играть за Валентину?
 
-В первую очередь качайте «Теневой удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 45,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Скопируйте ульт или вторым займите позицию. Первый, обновление вторым, страх и добивание скопированным ультом.
+В первую очередь качайте «Теневой удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 45,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Скопируйте ульт или вторым займите позицию. Первый, обновление вторым, страх и добивание скопированным ультом.
 
 Какой процент побед у Валентины сейчас?
 
-44,19% в Мифической славе за последние 7 дней и 44,22% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+44,19% в Мифической славе за последние 7 дней и 44,12% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 

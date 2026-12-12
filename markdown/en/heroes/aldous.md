@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
 2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
@@ -255,14 +255,14 @@ In the laning phase, Use Aldous' 1st Skill to enhance his next Basic Attack, the
 
 ### When strongest
 
-Stronger late: 59.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 59.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.9**10–12 min
-2.  **50.9**12–14 min
-3.  **54.5**14–16 min
-4.  **58.4**16–18 min
-5.  **59.8**18–20 min
-6.  **59.5**20+ min
+1.  **44.4**10–12 min
+2.  **50.5**12–14 min
+3.  **54.0**14–16 min
+4.  **58.1**16–18 min
+5.  **59.6**18–20 min
+6.  **59.3**20+ min
 
 ### Level-up priority
 
@@ -410,11 +410,11 @@ Over the last 30 days the toughest opponents are Uranus, Helcurt, Hanzo, Gatotka
 
 How do you play Aldous?
 
-Level "Contract: Soul Steal" first and take the ultimate whenever it is available. Stronger late: 59.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Use Aldous' Ultimate to gain vision on the enemy team, then use his Ultimate again to dash to the most vulnerable target. After the dash, use Aldous' 1st and 2nd skill combo to hit the enemy with his enhanced Basic Attacks.
+Level "Contract: Soul Steal" first and take the ultimate whenever it is available. Stronger late: 59.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Use Aldous' Ultimate to gain vision on the enemy team, then use his Ultimate again to dash to the most vulnerable target. After the dash, use Aldous' 1st and 2nd skill combo to hit the enemy with his enhanced Basic Attacks.
 
 What is Aldous’s win rate right now?
 
-52.77% at Mythical Glory over the last 7 days and 53.42% across all ranks over 30 days, as of 11 December 2026.
+52.77% at Mythical Glory over the last 7 days and 53.44% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Aldous play?
 

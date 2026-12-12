@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Paquito[All counters](https://boostmlbb.ru/#draft)
@@ -284,13 +284,13 @@ In the laning phase, Paquito can use his 1st Skill to gain a stack for the Champ
 
 ### When strongest
 
-Stronger early: 51.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Even through the game, from 49.2% to 50.7%. Pick fights by your items rather than the clock.
 
-1.  **51.1**10–12 min
-2.  **50.1**12–14 min
-3.  **49.4**14–16 min
+1.  **50.7**10–12 min
+2.  **50.0**12–14 min
+3.  **49.3**14–16 min
 4.  **49.4**16–18 min
-5.  **49.1**18–20 min
+5.  **49.2**18–20 min
 6.  **49.4**20+ min
 
 ### Level-up priority
@@ -482,11 +482,11 @@ Over the last 30 days the toughest opponents are Natalia, X.Borg, Karina, Benede
 
 How do you play Paquito?
 
-Level "Jab" first and take the ultimate whenever it is available. Stronger early: 51.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
+Level "Jab" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
 
 What is Paquito’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 11 December 2026.
+50.14% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Paquito play?
 

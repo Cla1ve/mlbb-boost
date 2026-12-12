@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Harley build
 
-Build 1pick-offBuild 2early gameBuild 3pick-off
+Build 1pick-offBuild 2pick-offBuild 3early game
 
 ### Mid · pick-off
 
@@ -123,15 +123,15 @@ Mage
 
 Flameshot
 
-### Jungle · early game
+### Jungle · pick-off
 
-11,740 gold · patch 2.2.23
+11,030 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
 3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -159,15 +159,15 @@ Mage
 
 Retribution
 
-### Jungle · pick-off
+### Jungle · early game
 
-11,030 gold · patch 2.2.23
+11,740 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
 3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -316,10 +316,10 @@ In the laning phase, first use Harley's 2nd Skill to get a good angle to cast hi
 
 Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **31.9**10–12 min
+1.  **31.8**10–12 min
 2.  **39.0**12–14 min
-3.  **43.4**14–16 min
-4.  **46.2**16–18 min
+3.  **43.2**14–16 min
+4.  **46.3**16–18 min
 5.  **47.4**18–20 min
 6.  **49.0**20+ min
 
@@ -520,7 +520,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.48% at Mythical Glory over the last 7 days and 48.40% across all ranks over 30 days, as of 11 December 2026.
+48.48% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Harley play?
 

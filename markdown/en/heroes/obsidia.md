@@ -43,7 +43,7 @@ Mythical Glory, 7 days
 3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 
 ![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
 
@@ -63,14 +63,14 @@ Mythical Glory, 7 days
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
 3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Obsidia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -83,18 +83,18 @@ Mythical Glory, 7 days
 
 ## Obsidia build
 
-Build 1durabilityBuild 2standardBuild 3durability, sustain
+Build 1standardBuild 2durabilityBuild 3durability, sustain
 
-### Gold · durability
+### Gold · standard
 
-11,120 gold · patch 2.2.23
+10,570 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 
 #### Emblem and talents
 
@@ -121,16 +121,16 @@ Fighter
 
 Flicker
 
-### Gold · standard
+### Gold · durability
 
-10,570 gold · patch 2.2.23
+11,120 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -314,12 +314,12 @@ During the laning phase, use Obsidia's 1st Skill often on enemy Minions and hero
 
 Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.2**10–12 min
+1.  **53.0**10–12 min
 2.  **54.1**12–14 min
-3.  **53.9**14–16 min
-4.  **52.6**16–18 min
-5.  **51.4**18–20 min
-6.  **51.4**20+ min
+3.  **54.0**14–16 min
+4.  **52.8**16–18 min
+5.  **51.5**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -466,11 +466,11 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 ### Who counters Obsidia
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Obsidia counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Obsidia
 
@@ -549,7 +549,7 @@ With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths.
 
 Who counters Obsidia in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Benedetta, Yin, Aldous and Natalia.
+Over the last 30 days the toughest opponents are Helcurt, Benedetta, Aldous, Yin and Natalia.
 
 How do you play Obsidia?
 
@@ -557,7 +557,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.51% at Mythical Glory over the last 7 days and 52.89% across all ranks over 30 days, as of 11 December 2026.
+52.51% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -569,7 +569,7 @@ Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the 
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sea Halberd, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.52% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.52% of matches.
 
 When was Obsidia last changed?
 

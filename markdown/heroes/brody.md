@@ -40,10 +40,10 @@ B
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-5.  [![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+3.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 ![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -59,7 +59,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -83,18 +83,18 @@ B
 
 ## Сборка на Броуди
 
-Сборка 1против взрывного уронаСборка 2стандартСборка 3взрывной урон
+Сборка 1стандартСборка 2против взрывного уронаСборка 3взрывной урон
 
-### Золото · против взрывного урона
+### Золото · стандарт
 
-10 850 золота · патч 2.2.23
+10 370 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -121,16 +121,16 @@ B
 
 Вспышка
 
-### Золото · стандарт
+### Золото · против взрывного урона
 
-10 370 золота · патч 2.2.23
+10 850 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -313,14 +313,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,2**10–12 мин
-2.  **53,8**12–14 мин
-3.  **49,6**14–16 мин
+1.  **58,7**10–12 мин
+2.  **54,1**12–14 мин
+3.  **49,7**14–16 мин
 4.  **46,2**16–18 мин
-5.  **44,1**18–20 мин
-6.  **44,4**20+ мин
+5.  **44,0**18–20 мин
+6.  **44,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -503,11 +503,11 @@ B
 
 Как играть за Броуди?
 
-В первую очередь качайте «Влияние Бездны», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком и атакой накладывайте метки бездны на героев вне замеса. Ультом с атакой нанесите большой урон, вторым с атакой догоняйте беглецов.
+В первую очередь качайте «Влияние Бездны», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком и атакой накладывайте метки бездны на героев вне замеса. Ультом с атакой нанесите большой урон, вторым с атакой догоняйте беглецов.
 
 Какой процент побед у Броуди сейчас?
 
-50,26% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+50,26% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -519,7 +519,7 @@ B
 
 Какая сборка на Броуди лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Губительный пулемет», «Золотой метеор», «Ветер природы» и «Бессмертие»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,95% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Губительный пулемет», «Золотой метеор» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,95% матчей.
 
 Когда последний раз меняли Броуди?
 

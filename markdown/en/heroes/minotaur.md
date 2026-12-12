@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minotaur[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ## Minotaur build
 
-Build 1Favor, sustainBuild 2Encourage, anti physicalBuild 3Conceal, pick-off
+Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physical
 
 ### Roam · Favor, sustain
 
@@ -109,42 +109,6 @@ Support
 -   ![](/images/mlbb/talents/821.webp)
 
     Pull Yourself Together
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
-
-### Roam · Encourage, anti physical
-
-10,770 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -192,6 +156,42 @@ Support
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Roam · Encourage, anti physical
+
+10,770 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ### Pro Minotaur builds
 
@@ -267,10 +267,10 @@ In the laning phase, use Minotaur's 1st Skill to knock the enemy airborne and re
 
 ### When strongest
 
-Stronger early: 55.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.9**10–12 min
-2.  **54.6**12–14 min
+1.  **56.2**10–12 min
+2.  **54.7**12–14 min
 3.  **54.7**14–16 min
 4.  **53.6**16–18 min
 5.  **52.9**18–20 min
@@ -362,7 +362,7 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 ### Who counters Minotaur
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Minotaur counters
 
@@ -433,15 +433,15 @@ In the boundless sands, a set of hoof-prints extended into the horizon...
 
 Who counters Minotaur in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Silvanna, Cyclops, Johnson and Khufra.
+Over the last 30 days the toughest opponents are Lolita, Silvanna, Cyclops, Khufra and Johnson.
 
 How do you play Minotaur?
 
-Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 55.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
+Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 56.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
 
 What is Minotaur’s win rate right now?
 
-53.92% at Mythical Glory over the last 7 days and 54.00% across all ranks over 30 days, as of 11 December 2026.
+53.92% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Minotaur play?
 

@@ -38,12 +38,12 @@ D
 
 ### Сборка на Дигги[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+1.  [![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-5.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+4.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Исцеление
 
@@ -59,11 +59,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **55,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,43 +83,7 @@ D
 
 ## Сборка на Дигги
 
-Сборка 1стандартСборка 2вампиризмСборка 3против взрывного урона
-
-### Роум · стандарт
-
-11 040 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
+Сборка 1вампиризмСборка 2стандартСборка 3против взрывного урона
 
 ### Роум · вампиризм
 
@@ -149,6 +113,42 @@ D
 -   ![](/images/mlbb/talents/831.webp)
 
     Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
+### Роум · стандарт
+
+11 040 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -214,14 +214,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 59,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 59,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,5**10–12 мин
+1.  **59,7**10–12 мин
 2.  **56,5**12–14 мин
 3.  **54,4**14–16 мин
-4.  **52,7**16–18 мин
+4.  **52,6**16–18 мин
 5.  **52,3**18–20 мин
-6.  **50,5**20+ мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Дигги
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Дигги
 
@@ -333,15 +333,15 @@ D
 
 Кто контрит Дигги в MLBB?
 
-За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Обсидия, Гвиневра и Валир.
+За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Обсидия, Гвиневра и Фредрин.
 
 Как играть за Дигги?
 
-В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
+В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
 
 Какой процент побед у Дигги сейчас?
 
-56,04% в Мифической славе за последние 7 дней и 54,88% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+56,04% в Мифической славе за последние 7 дней и 54,94% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -353,7 +353,7 @@ D
 
 Какая сборка на Дигги лучшая?
 
-Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Зачарованный талисман», «Жезл молний» и «Кровавые крылья»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Нечестивая ярость»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Мимолетное время» и «Защитный шлем» выигрывают 63,55% матчей.
+Полная сборка: «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Защитный шлем», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Мимолетное время» и «Защитный шлем» выигрывают 63,55% матчей.
 
 Когда последний раз меняли Дигги?
 

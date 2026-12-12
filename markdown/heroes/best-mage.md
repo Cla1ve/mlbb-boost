@@ -665,18 +665,18 @@ D
 3.  [![](/images/heroes/gord.webp)Горд52,6%](https://boostmlbb.ru/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Циклоп52,5%](https://boostmlbb.ru/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Цзэтянь51,9%](https://boostmlbb.ru/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Бэйн51,6%](https://boostmlbb.ru/heroes/bane.html)
+6.  [![](/images/heroes/lunox.webp)Люнокс51,7%](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Кто обыгрывает магов
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
 1.  [![](/images/heroes/lolita.webp)Лолита15 из 32](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
-3.  [![](/images/heroes/odette.webp)Одетта6 из 32](https://boostmlbb.ru/heroes/odette.html)
-4.  [![](/images/heroes/alice.webp)Алиса5 из 32](https://boostmlbb.ru/heroes/alice.html)
-5.  [![](/images/heroes/barats.webp)Бартс5 из 32](https://boostmlbb.ru/heroes/barats.html)
-6.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
+2.  [![](/images/heroes/odette.webp)Одетта7 из 32](https://boostmlbb.ru/heroes/odette.html)
+3.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
+4.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
+5.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
+6.  [![](/images/heroes/alice.webp)Алиса4 из 32](https://boostmlbb.ru/heroes/alice.html)
 
 ## Частые вопросы
 

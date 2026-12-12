@@ -62,7 +62,7 @@ S
 
 1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ S
 
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,7 +84,7 @@ S
 
 ## Сборка на Кармиллу
 
-Сборка 1Поощрение, живучестьСборка 2против взрывного урона, взрывной уронСборка 3Поощрение, живучесть
+Сборка 1Поощрение, живучестьСборка 2Поощрение, живучестьСборка 3против взрывного урона, взрывной урон
 
 ### Роум · Поощрение, живучесть
 
@@ -110,6 +110,42 @@ S
 -   ![](/images/mlbb/talents/121.webp)
 
     Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Роум · Поощрение, живучесть
+
+11 380 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -157,42 +193,6 @@ S
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
-
-### Роум · Поощрение, живучесть
-
-11 380 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
 
 ### Сборки профи на Кармиллу
 
@@ -270,8 +270,8 @@ S
 1.  **55,1**10–12 мин
 2.  **54,0**12–14 мин
 3.  **52,9**14–16 мин
-4.  **51,5**16–18 мин
-5.  **50,3**18–20 мин
+4.  **51,6**16–18 мин
+5.  **50,4**18–20 мин
 6.  **49,6**20+ мин
 
 ### Приоритет прокачки
@@ -340,7 +340,7 @@ S
 
 ### Кто контрит Кармиллу
 
-[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кармилла
 
@@ -395,7 +395,7 @@ S
 
 Кто контрит Кармиллу в MLBB?
 
-За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Хильда, Джонсон и Глу.
+За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Джонсон, Хильда и Глу.
 
 Как играть за Кармиллу?
 
@@ -403,7 +403,7 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,26% в Мифической славе за последние 7 дней и 52,87% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+52,26% в Мифической славе за последние 7 дней и 52,82% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 

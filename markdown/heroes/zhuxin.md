@@ -62,9 +62,9 @@ A
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,7 @@ A
 
 ## Сборка на Чжусинь
 
-Сборка 1контрольСборка 2против взрывного урона, помощь командеСборка 3живучесть, урон
+Сборка 1контрольСборка 2живучесть, уронСборка 3против взрывного урона, помощь команде
 
 ### Мид · контроль
 
@@ -110,42 +110,6 @@ A
 -   ![](/images/mlbb/talents/121.webp)
 
     Благословение природы
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
-### Мид · против взрывного урона, помощь команде
-
-10 750 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -193,6 +157,42 @@ A
 ![](/images/mlbb/spells/20040.webp)
 
 Спринт
+
+### Мид · против взрывного урона, помощь команде
+
+10 750 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
 
 ### Сборки профи на Чжусинь
 
@@ -281,14 +281,14 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,6% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,6% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
 1.  **47,6**10–12 мин
-2.  **49,7**12–14 мин
-3.  **49,9**14–16 мин
-4.  **49,6**16–18 мин
-5.  **48,1**18–20 мин
-6.  **47,8**20+ мин
+2.  **49,9**12–14 мин
+3.  **50,0**14–16 мин
+4.  **49,5**16–18 мин
+5.  **48,2**18–20 мин
+6.  **47,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -401,7 +401,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Кого контрит Чжусинь
 
@@ -490,15 +490,15 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Леоморд.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Хилос.
 
 Как играть за Чжусинь?
 
-В первую очередь качайте «Сияние фонаря», ульт берите, как только доступен. Сила ровная всю игру, от 47,6% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом прыгните на позицию, первым замедлите команду врага и вторым копите заряды с дистанции. Захватите как можно больше и швырните их из позиции, собрав в кучу.
+В первую очередь качайте «Сияние фонаря», ульт берите, как только доступен. Сила ровная всю игру, от 47,6% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом прыгните на позицию, первым замедлите команду врага и вторым копите заряды с дистанции. Захватите как можно больше и швырните их из позиции, собрав в кучу.
 
 Какой процент побед у Чжусинь сейчас?
 
-49,79% в Мифической славе за последние 7 дней и 49,09% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,79% в Мифической славе за последние 7 дней и 49,19% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 

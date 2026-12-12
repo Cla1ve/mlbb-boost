@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Miya[All counters](https://boostmlbb.ru/#draft)
 
@@ -345,14 +345,14 @@ When laning, immobilize the opponent with Miya's 2nd Skill and use her 1st Skill
 
 ### When strongest
 
-Stronger late: 53.3% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 53.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.8**10–12 min
-2.  **47.9**12–14 min
-3.  **50.4**14–16 min
+1.  **46.0**10–12 min
+2.  **48.1**12–14 min
+3.  **50.5**14–16 min
 4.  **52.1**16–18 min
-5.  **53.2**18–20 min
-6.  **53.3**20+ min
+5.  **53.1**18–20 min
+6.  **53.2**20+ min
 
 ### Level-up priority
 
@@ -559,11 +559,11 @@ Over the last 30 days the toughest opponents are Saber, Irithel, Moskov, Harith 
 
 How do you play Miya?
 
-Level "Moon Arrow" first and take the ultimate whenever it is available. Stronger late: 53.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Miya's Ultimate first to conceal herself, then find an ideal position to attack the enemy and quickly stack her Passive. Utilize her 2nd Skill to immobilize the enemy and activate her 1st Skill to enhance her Basic Attacks to hit multiple targets at once.
+Level "Moon Arrow" first and take the ultimate whenever it is available. Stronger late: 53.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Miya's Ultimate first to conceal herself, then find an ideal position to attack the enemy and quickly stack her Passive. Utilize her 2nd Skill to immobilize the enemy and activate her 1st Skill to enhance her Basic Attacks to hit multiple targets at once.
 
 What is Miya’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 49.59% across all ranks over 30 days, as of 11 December 2026.
+50.11% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Miya play?
 

@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
@@ -279,10 +279,10 @@ In the laning phase, use Thamuz's 1st Skill, then leap to enemy using his 2nd Sk
 
 Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.5**10–12 min
-2.  **48.3**12–14 min
+1.  **47.4**10–12 min
+2.  **48.2**12–14 min
 3.  **48.9**14–16 min
-4.  **49.6**16–18 min
+4.  **49.4**16–18 min
 5.  **49.9**18–20 min
 6.  **50.1**20+ min
 
@@ -436,7 +436,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.39% at Mythical Glory over the last 7 days and 48.80% across all ranks over 30 days, as of 11 December 2026.
+48.39% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Thamuz play?
 

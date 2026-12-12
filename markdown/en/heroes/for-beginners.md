@@ -27,11 +27,11 @@ S
 
 Win, Epic
 
-55.4%
+55.3%
 
 Win, Legend
 
-56.5%
+56.4%
 
 Difficulty
 
@@ -81,7 +81,7 @@ S
 
 Win, Epic
 
-55.7%
+55.8%
 
 Win, Legend
 
@@ -135,11 +135,11 @@ C
 
 Win, Epic
 
-55.7%
+55.8%
 
 Win, Legend
 
-54.5%
+54.6%
 
 Difficulty
 
@@ -187,15 +187,15 @@ Win rate in Epic and Legend over 30 days.
 
 1.  [![](/images/heroes/belerick.webp)Belerick55.4%](https://boostmlbb.ru/en/heroes/belerick.html)
 2.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
-3.  [![](/images/heroes/masha.webp)Masha54.3%](https://boostmlbb.ru/en/heroes/masha.html)
-4.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+3.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+4.  [![](/images/heroes/masha.webp)Masha54.1%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha54.3%](https://boostmlbb.ru/en/heroes/masha.html)
-2.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
-3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.7%](https://boostmlbb.ru/en/heroes/minsitthar.html)
-4.  [![](/images/heroes/silvanna.webp)Silvanna52.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
+1.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+2.  [![](/images/heroes/masha.webp)Masha54.1%](https://boostmlbb.ru/en/heroes/masha.html)
+3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.8%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+4.  [![](/images/heroes/silvanna.webp)Silvanna52.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
 
@@ -204,9 +204,9 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
 1.  [![](/images/heroes/valir.webp)Valir54.0%](https://boostmlbb.ru/en/heroes/valir.html)
-2.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
+2.  [![](/images/heroes/gord.webp)Gord52.4%](https://boostmlbb.ru/en/heroes/gord.html)
 3.  [![](/images/heroes/vale.webp)Vale51.3%](https://boostmlbb.ru/en/heroes/vale.html)
-4.  [![](/images/heroes/zetian.webp)Zetian51.3%](https://boostmlbb.ru/en/heroes/zetian.html)
+4.  [![](/images/heroes/zetian.webp)Zetian51.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Easy marksmen
 
@@ -218,7 +218,7 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
 1.  [![](/images/heroes/marcel.webp)Marcel55.9%](https://boostmlbb.ru/en/heroes/marcel.html)
-2.  [![](/images/heroes/floryn.webp)Floryn55.1%](https://boostmlbb.ru/en/heroes/floryn.html)
+2.  [![](/images/heroes/floryn.webp)Floryn55.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Carmilla54.1%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
@@ -244,9 +244,9 @@ support
 
 30
 
-55.4%
+55.3%
 
-56.5%
+56.4%
 
 0.3%
 
@@ -256,7 +256,7 @@ tank
 
 10
 
-55.7%
+55.8%
 
 55.0%
 
@@ -268,9 +268,9 @@ support
 
 30
 
-55.7%
+55.8%
 
-54.5%
+54.6%
 
 1.0%
 
@@ -282,7 +282,7 @@ marksman
 
 54.5%
 
-54.3%
+54.4%
 
 2.4%
 
@@ -298,18 +298,6 @@ tank, support
 
 1.0%
 
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-tank, fighter
-
-30
-
-52.8%
-
-55.8%
-
-0.5%
-
 [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 tank, fighter
@@ -321,6 +309,18 @@ tank, fighter
 53.8%
 
 0.6%
+
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+
+tank, fighter
+
+30
+
+52.6%
+
+55.6%
+
+0.5%
 
 [![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
 
@@ -366,7 +366,7 @@ support
 
 53.9%
 
-53.4%
+53.5%
 
 0.6%
 
@@ -378,7 +378,7 @@ mage
 
 52.5%
 
-52.5%
+52.4%
 
 0.6%
 
@@ -414,7 +414,7 @@ tank
 
 51.8%
 
-51.2%
+51.3%
 
 0.3%
 
@@ -424,7 +424,7 @@ support
 
 30
 
-51.2%
+51.1%
 
 51.5%
 
@@ -438,7 +438,7 @@ mage
 
 51.5%
 
-51.0%
+51.1%
 
 0.5%
 
@@ -454,18 +454,6 @@ tank
 
 0.3%
 
-[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
-
-mage
-
-10
-
-50.7%
-
-51.9%
-
-1.6%
-
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 tank, fighter
@@ -478,6 +466,18 @@ tank, fighter
 
 0.3%
 
+[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+
+mage
+
+10
+
+50.6%
+
+51.8%
+
+1.6%
+
 [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
 fighter
@@ -486,21 +486,9 @@ fighter
 
 51.8%
 
-50.4%
+50.5%
 
 0.3%
-
-[![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
-
-fighter
-
-20
-
-50.7%
-
-51.4%
-
-0.5%
 
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
@@ -511,6 +499,18 @@ marksman
 50.2%
 
 51.9%
+
+0.5%
+
+[![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
+
+fighter
+
+20
+
+50.6%
+
+51.3%
 
 0.5%
 
@@ -544,9 +544,9 @@ fighter
 
 30
 
-50.0%
+49.9%
 
-50.3%
+50.2%
 
 0.7%
 
@@ -558,7 +558,7 @@ fighter
 
 49.9%
 
-50.2%
+50.1%
 
 1.4%
 
@@ -592,9 +592,9 @@ fighter
 
 20
 
-49.7%
+49.6%
 
-50.0%
+49.9%
 
 0.7%
 
@@ -618,7 +618,7 @@ fighter
 
 50.1%
 
-49.2%
+49.1%
 
 1.3%
 
@@ -630,9 +630,9 @@ mage
 
 49.8%
 
-48.5%
+48.6%
 
-1.6%
+1.5%
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -644,7 +644,7 @@ fighter, assassin
 
 49.1%
 
-0.5%
+0.4%
 
 ## Which roles are easier
 

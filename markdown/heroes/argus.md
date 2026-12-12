@@ -60,10 +60,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **57,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **57,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -259,10 +259,10 @@ C
 
 1.  **52,0**10–12 мин
 2.  **55,7**12–14 мин
-3.  **57,9**14–16 мин
-4.  **60,6**16–18 мин
+3.  **57,8**14–16 мин
+4.  **60,5**16–18 мин
 5.  **61,9**18–20 мин
-6.  **60,3**20+ мин
+6.  **60,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -454,11 +454,11 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 ### Кто контрит Аргуса
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Кого контрит Аргус
 
-[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Аргус выигрывает чаще
 
@@ -537,7 +537,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Кто контрит Аргуса в MLBB?
 
-За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Гвиневра и Сабер.
+За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Гвиневра и Арлотт.
 
 Как играть за Аргуса?
 
@@ -545,7 +545,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,36% в Мифической славе за последние 7 дней и 57,15% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+57,36% в Мифической славе за последние 7 дней и 57,17% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 

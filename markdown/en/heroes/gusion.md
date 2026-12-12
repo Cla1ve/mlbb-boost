@@ -88,7 +88,7 @@ Mythical Glory, 7 days
 
 ## Gusion build
 
-Build 1burstBuild 2burstBuild 3early gameBuild 4early game
+Build 1burstBuild 2burstBuild 3early gameBuild 4damage
 
 ### Jungle · burst
 
@@ -198,41 +198,41 @@ Assassin
 
 Retribution
 
-### Jungle · early game
+### Roam · damage
 
-10,170 gold · patch 2.2.23
+10,840 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-5.  [_5_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-6.  [_6_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Mage
+Support
 
--   ![](/images/mlbb/talents/611.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Inspire
+    Fatal
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Master Assassin
+    Festival of Blood
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/831.webp)
 
-    Lethal Ignition
+    Focusing Mark
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20030.webp)
 
-Flicker
+Inspire
 
 ## How to play Gusion
 
@@ -262,14 +262,14 @@ In the laning phase, Gusion can use his 1st Skill to mark the enemies, then use 
 
 ### When strongest
 
-Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.3**10–12 min
+1.  **41.4**10–12 min
 2.  **45.7**12–14 min
 3.  **48.2**14–16 min
-4.  **50.1**16–18 min
+4.  **50.0**16–18 min
 5.  **50.5**18–20 min
-6.  **50.7**20+ min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -410,11 +410,11 @@ Over the last 30 days the toughest opponents are Aamon, Yve, Valir, X.Borg and N
 
 How do you play Gusion?
 
-Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
+Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
 
 What is Gusion’s win rate right now?
 
-48.73% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 11 December 2026.
+48.73% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Gusion play?
 

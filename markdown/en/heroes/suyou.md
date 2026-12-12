@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Suyou build
 
-Build 1durability, sustainBuild 2early gameBuild 3durability
+Build 1durability, sustainBuild 2durabilityBuild 3early game
 
 ### EXP · durability, sustain
 
@@ -123,42 +123,6 @@ Fighter
 
 Vengeance
 
-### Jungle · early game
-
-11,170 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
 ### Jungle · durability
 
 12,150 gold · patch 2.2.23
@@ -187,6 +151,42 @@ Assassin
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · early game
+
+11,170 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
 
 
 #### Battle spell
@@ -316,13 +316,13 @@ Hold-casting Skill 1 in the Bush allows Suyou to attack unexpectedly and control
 
 ### When strongest
 
-Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.8**10–12 min
-2.  **50.4**12–14 min
-3.  **49.3**14–16 min
-4.  **48.8**16–18 min
-5.  **48.6**18–20 min
+1.  **52.4**10–12 min
+2.  **50.2**12–14 min
+3.  **49.1**14–16 min
+4.  **48.5**16–18 min
+5.  **48.4**18–20 min
 6.  **49.0**20+ min
 
 ### Level-up priority
@@ -409,10 +409,6 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 [![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
-### Who Suyou counters
-
-[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
-
 ### Best teammates for Suyou
 
 Win rate gain with this hero on the team, 30 days.
@@ -476,11 +472,11 @@ Over the last 30 days the toughest opponents are Natalia, Sun, X.Borg, Lapu-Lapu
 
 How do you play Suyou?
 
-Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
+Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 52.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
 
 What is Suyou’s win rate right now?
 
-48.91% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 11 December 2026.
+48.91% at Mythical Glory over the last 7 days and 49.36% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Suyou play?
 

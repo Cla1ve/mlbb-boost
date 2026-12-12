@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **53.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Carmilla build
 
-Build 1Encourage, durabilityBuild 2anti burst, burstBuild 3Encourage, durability
+Build 1Encourage, durabilityBuild 2Encourage, durabilityBuild 3anti burst, burst
 
 ### Roam · Encourage, durability
 
@@ -110,6 +110,42 @@ Tank
 -   ![](/images/mlbb/talents/121.webp)
 
     Wilderness Blessing
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### Roam · Encourage, durability
+
+11,380 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -157,42 +193,6 @@ Tank
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
-
-### Roam · Encourage, durability
-
-11,380 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
 
 ### Pro Carmilla builds
 
@@ -270,8 +270,8 @@ Stronger early: 55.1% at 10–12 minutes. Push your lane, take objectives and cl
 1.  **55.1**10–12 min
 2.  **54.0**12–14 min
 3.  **52.9**14–16 min
-4.  **51.5**16–18 min
-5.  **50.3**18–20 min
+4.  **51.6**16–18 min
+5.  **50.4**18–20 min
 6.  **49.6**20+ min
 
 ### Level-up priority
@@ -340,7 +340,7 @@ Greatly increased Carmilla's threat when closing in on enemies in the early game
 
 ### Who counters Carmilla
 
-[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### Who Carmilla counters
 
@@ -395,7 +395,7 @@ After that day, the people of Castle Aberleen never saw Cecilion or Carmilla aga
 
 Who counters Carmilla in MLBB?
 
-Over the last 30 days the toughest opponents are Chip, Popol and Kupa, Hilda, Johnson and Gloo.
+Over the last 30 days the toughest opponents are Chip, Popol and Kupa, Johnson, Hilda and Gloo.
 
 How do you play Carmilla?
 
@@ -403,7 +403,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.26% at Mythical Glory over the last 7 days and 52.87% across all ranks over 30 days, as of 11 December 2026.
+52.26% at Mythical Glory over the last 7 days and 52.82% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Carmilla play?
 

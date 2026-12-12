@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **54,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -313,14 +313,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,5**10–12 мин
-2.  **55,4**12–14 мин
-3.  **54,2**14–16 мин
-4.  **52,4**16–18 мин
-5.  **50,8**18–20 мин
-6.  **48,1**20+ мин
+1.  **58,2**10–12 мин
+2.  **55,3**12–14 мин
+3.  **54,3**14–16 мин
+4.  **52,6**16–18 мин
+5.  **50,9**18–20 мин
+6.  **48,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -398,7 +398,7 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Ханаби
 
@@ -485,15 +485,15 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Акай и Чип.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Акай и Пополь и Купа.
 
 Как играть за Ханаби?
 
-В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
+В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
 
 Какой процент побед у Ханаби сейчас?
 
-51,56% в Мифической славе за последние 7 дней и 52,94% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,56% в Мифической славе за последние 7 дней и 52,97% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 

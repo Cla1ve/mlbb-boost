@@ -217,14 +217,14 @@ In the laning phase, get the buff from Chang'e's 2nd Skill first, then mark the 
 
 ### When strongest
 
-Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.8**10–12 min
-2.  **46.6**12–14 min
-3.  **47.1**14–16 min
+1.  **45.7**10–12 min
+2.  **46.4**12–14 min
+3.  **47.0**14–16 min
 4.  **49.9**16–18 min
 5.  **51.4**18–20 min
-6.  **51.6**20+ min
+6.  **51.7**20+ min
 
 ### Level-up priority
 
@@ -322,7 +322,7 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 ### Who Chang'e counters
 
-[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Best teammates for Chang'e
 
@@ -367,7 +367,7 @@ Over the last 30 days the toughest opponents are Diggie, Gatotkaca, Balmond, Mar
 
 How do you play Chang'e?
 
-Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
+Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
 
 What is Chang'e’s win rate right now?
 

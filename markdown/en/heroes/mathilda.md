@@ -43,10 +43,10 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 4.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-5.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-6.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20080.webp)Purify
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.4%**![](/images/ranks/Epic.webp)Epic
-2.  **46.0%**![](/images/ranks/Legend.webp)Legend
-3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **46.1%**![](/images/ranks/Legend.webp)Legend
+3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,7 +84,43 @@ Mythical Glory, 7 days
 
 ## Mathilda build
 
-Build 1anti healing, durabilityBuild 2Dire Hit, burstBuild 3FavorBuild 4standard
+Build 1FavorBuild 2anti healing, durabilityBuild 3Dire Hit, burstBuild 4standard
+
+### Roam · Favor
+
+10,720 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ### Roam · anti healing, durability
 
@@ -151,42 +187,6 @@ Mage
 
     Impure Rage
 
-
-### Roam · Favor
-
-10,720 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Quantum Charge
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
 
 ### Roam · standard
 
@@ -267,14 +267,14 @@ In the laning phase, use Mathilda's 1st Skill in advance and keep moving to gath
 
 ### When strongest
 
-Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **38.8**10–12 min
-2.  **42.4**12–14 min
-3.  **44.5**14–16 min
+1.  **40.0**10–12 min
+2.  **43.0**12–14 min
+3.  **44.9**14–16 min
 4.  **47.1**16–18 min
 5.  **48.4**18–20 min
-6.  **49.7**20+ min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -358,11 +358,11 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ### Best teammates for Mathilda
 
@@ -425,15 +425,15 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Helcurt.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Helcurt and Benedetta.
 
 How do you play Mathilda?
 
-Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
+Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
 
 What is Mathilda’s win rate right now?
 
-44.71% at Mythical Glory over the last 7 days and 44.62% across all ranks over 30 days, as of 11 December 2026.
+44.71% at Mythical Glory over the last 7 days and 44.69% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -445,7 +445,7 @@ Tier D, #102 of 133 heroes and #24 among assassins. In professional games over t
 
 What is the best build for Mathilda?
 
-A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Dominance Ice and Oracle, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.71% of matches.
+A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Revitalize. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 52.71% of matches.
 
 When was Mathilda last changed?
 

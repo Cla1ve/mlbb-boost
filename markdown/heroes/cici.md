@@ -59,11 +59,11 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чичи[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ A
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,13 +309,13 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,3% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,3**10–12 мин
-2.  **49,0**12–14 мин
-3.  **49,5**14–16 мин
-4.  **49,5**16–18 мин
-5.  **49,7**18–20 мин
+1.  **48,0**10–12 мин
+2.  **48,8**12–14 мин
+3.  **49,3**14–16 мин
+4.  **49,3**16–18 мин
+5.  **49,6**18–20 мин
 6.  **49,9**20+ мин
 
 ### Приоритет прокачки
@@ -429,7 +429,7 @@ A
 
 ### Кто контрит Чичи
 
-[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Чичи
 
@@ -562,15 +562,15 @@ A
 
 Кто контрит Чичи в MLBB?
 
-За последние 30 дней Чичи чаще всего обыгрывают Тамуз, Бальмонд, Алиса, Хилос и Белерик.
+За последние 30 дней Чичи чаще всего обыгрывают Тамуз, Бальмонд, Алиса, Хилос и Глу.
 
 Как играть за Чичи?
 
-В первую очередь качайте «Нападение Йо-йо», ульт берите, как только доступен. Сила ровная всю игру, от 48,3% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке найдите двух врагов рядом, бросьте ульт в одного, вторым навыком запрыгните и в прыжке включите первый.
+В первую очередь качайте «Нападение Йо-йо», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке найдите двух врагов рядом, бросьте ульт в одного, вторым навыком запрыгните и в прыжке включите первый.
 
 Какой процент побед у Чичи сейчас?
 
-48,18% в Мифической славе за последние 7 дней и 48,98% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+48,18% в Мифической славе за последние 7 дней и 48,93% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 

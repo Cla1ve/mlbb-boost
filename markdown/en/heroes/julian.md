@@ -88,7 +88,7 @@ Mythical Glory, 7 days
 
 ## Julian build
 
-Build 1burstBuild 2pick-offBuild 3standard
+Build 1burstBuild 2standardBuild 3pick-offBuild 4sustain, damage
 
 ### EXP · burst
 
@@ -119,6 +119,42 @@ Mage
 
     Lethal Ignition
 
+
+### Jungle · standard
+
+11,620 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ### Mid · pick-off
 
@@ -156,15 +192,15 @@ Mage
 
 Flicker
 
-### Jungle · standard
+### Jungle · sustain, damage
 
-11,620 gold · patch 2.2.23
+10,650 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+4.  [_4_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
 #### Emblem and talents
@@ -215,13 +251,13 @@ In the laning phase, Julian can use his 2nd Skill to close in on the enemy, and 
 
 ### When strongest
 
-Even through the game, from 47.3% to 51.0%. Pick fights by your items rather than the clock.
+Even through the game, from 47.2% to 50.7%. Pick fights by your items rather than the clock.
 
-1.  **51.0**10–12 min
-2.  **48.6**12–14 min
-3.  **47.3**14–16 min
-4.  **48.5**16–18 min
-5.  **49.2**18–20 min
+1.  **50.7**10–12 min
+2.  **48.5**12–14 min
+3.  **47.2**14–16 min
+4.  **48.4**16–18 min
+5.  **49.1**18–20 min
 6.  **49.8**20+ min
 
 ### Level-up priority
@@ -409,11 +445,11 @@ Over the last 30 days the toughest opponents are Faramis, Esmeralda, Alice, Phov
 
 How do you play Julian?
 
-Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 47.3% to 51.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
+Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 47.2% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
 
 What is Julian’s win rate right now?
 
-49.25% at Mythical Glory over the last 7 days and 49.80% across all ranks over 30 days, as of 11 December 2026.
+49.25% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Julian play?
 

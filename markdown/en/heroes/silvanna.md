@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
 
@@ -218,14 +218,14 @@ Silvanna can poke enemies with her \[2nd Skill\] and use her 1st Skill to close 
 
 ### When strongest
 
-Stronger early: 54.2% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.3% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.6**10–12 min
-2.  **54.2**12–14 min
-3.  **53.6**14–16 min
-4.  **51.8**16–18 min
-5.  **51.1**18–20 min
-6.  **50.9**20+ min
+1.  **53.8**10–12 min
+2.  **54.3**12–14 min
+3.  **53.7**14–16 min
+4.  **51.9**16–18 min
+5.  **51.2**18–20 min
+6.  **51.1**20+ min
 
 ### Level-up priority
 
@@ -350,11 +350,11 @@ Over the last 30 days the toughest opponents are Aamon, Floryn, Valentina, Angel
 
 How do you play Silvanna?
 
-Level "Spiral Strangling" first and take the ultimate whenever it is available. Stronger early: 54.2% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Silvanna can control back-row enemies with her \[ULTIMATE\] and then stun them with her \[1st Skill\]. Finally, she can deal damage with her \[2nd Skill\] and Basic Attacks.
+Level "Spiral Strangling" first and take the ultimate whenever it is available. Stronger early: 54.3% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Silvanna can control back-row enemies with her \[ULTIMATE\] and then stun them with her \[1st Skill\]. Finally, she can deal damage with her \[2nd Skill\] and Basic Attacks.
 
 What is Silvanna’s win rate right now?
 
-50.79% at Mythical Glory over the last 7 days and 51.59% across all ranks over 30 days, as of 11 December 2026.
+50.79% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Silvanna play?
 

@@ -62,9 +62,9 @@ D
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Эймона
 
-Сборка 1взрывной уронСборка 2ранний темпСборка 3уронСборка 4стандарт
+Сборка 1взрывной уронСборка 2уронСборка 3ранний темпСборка 4стандарт
 
 ### Лес · взрывной урон
 
@@ -122,15 +122,15 @@ D
 
 Возмездие
 
-### Лес · ранний темп
+### Лес · урон
 
-11 220 золота · патч 2.2.23
+11 840 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
@@ -158,15 +158,15 @@ D
 
 Возмездие
 
-### Лес · урон
+### Лес · ранний темп
 
-11 840 золота · патч 2.2.23
+11 220 золота · патч 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
@@ -255,14 +255,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,8% до 50,6%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,6% до 50,4%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,7**10–12 мин
-2.  **49,0**12–14 мин
-3.  **48,8**14–16 мин
-4.  **49,3**16–18 мин
-5.  **49,8**18–20 мин
-6.  **50,6**20+ мин
+1.  **49,3**10–12 мин
+2.  **48,7**12–14 мин
+3.  **48,6**14–16 мин
+4.  **49,1**16–18 мин
+5.  **49,7**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -393,11 +393,11 @@ D
 
 Как играть за Эймона?
 
-В первую очередь качайте «Осколки души», ульт берите, как только доступен. Сила ровная всю игру, от 48,8% до 50,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Вторым навыком уйдите в маскировку и зайдите с фланга. Бейте первым и атаками, ультом убирайте дальние цели.
+В первую очередь качайте «Осколки души», ульт берите, как только доступен. Сила ровная всю игру, от 48,6% до 50,4%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Вторым навыком уйдите в маскировку и зайдите с фланга. Бейте первым и атаками, ультом убирайте дальние цели.
 
 Какой процент побед у Эймона сейчас?
 
-49,13% в Мифической славе за последние 7 дней и 49,50% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,13% в Мифической славе за последние 7 дней и 49,42% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 

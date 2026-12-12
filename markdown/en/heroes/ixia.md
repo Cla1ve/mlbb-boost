@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -236,13 +236,13 @@ Ixia can pull enemies to the center line with her 2nd Skill and follow up with h
 
 ### When strongest
 
-Stronger early: 57.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.6**10–12 min
-2.  **52.1**12–14 min
+1.  **57.5**10–12 min
+2.  **52.0**12–14 min
 3.  **49.6**14–16 min
-4.  **47.8**16–18 min
-5.  **47.3**18–20 min
+4.  **47.7**16–18 min
+5.  **47.2**18–20 min
 6.  **47.1**20+ min
 
 ### Level-up priority
@@ -335,7 +335,7 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who counters Ixia
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Who Ixia counters
 
@@ -422,11 +422,11 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 Who counters Ixia in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Yve and Cyclops.
+Over the last 30 days the toughest opponents are Estes, Lolita, Yve, Floryn and Cyclops.
 
 How do you play Ixia?
 
-Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 57.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
+Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
 
 What is Ixia’s win rate right now?
 

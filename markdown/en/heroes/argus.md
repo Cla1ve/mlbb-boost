@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.3%**![](/images/ranks/Epic.webp)Epic
-2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **57.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **57.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+3.  **57.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **57.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -259,10 +259,10 @@ Stronger late: 61.9% at 18–20 minutes. Do not take risks early, farm and fight
 
 1.  **52.0**10–12 min
 2.  **55.7**12–14 min
-3.  **57.9**14–16 min
-4.  **60.6**16–18 min
+3.  **57.8**14–16 min
+4.  **60.5**16–18 min
 5.  **61.9**18–20 min
-6.  **60.3**20+ min
+6.  **60.5**20+ min
 
 ### Level-up priority
 
@@ -454,11 +454,11 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who counters Argus
 
-[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Who Argus counters
 
-[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Argus
 
@@ -537,7 +537,7 @@ Now, he’s Argus: the only Dark Angel in this world.
 
 Who counters Argus in MLBB?
 
-Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Saber.
+Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Arlott.
 
 How do you play Argus?
 
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.36% at Mythical Glory over the last 7 days and 57.15% across all ranks over 30 days, as of 11 December 2026.
+57.36% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Argus play?
 

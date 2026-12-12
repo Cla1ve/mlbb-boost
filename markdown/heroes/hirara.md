@@ -60,10 +60,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хирару[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -312,12 +312,12 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **51,9**10–12 мин
-2.  **50,8**12–14 мин
+1.  **52,1**10–12 мин
+2.  **51,0**12–14 мин
 3.  **49,9**14–16 мин
-4.  **49,1**16–18 мин
+4.  **49,2**16–18 мин
 5.  **49,0**18–20 мин
 6.  **49,1**20+ мин
 
@@ -378,7 +378,7 @@ S
 
 ### Кто контрит Хирару
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### С кем Хирара выигрывает чаще
 
@@ -445,15 +445,15 @@ S
 
 Кто контрит Хирару в MLBB?
 
-За последние 30 дней Хирару чаще всего обыгрывают Карина, Ханзо, Икс.Борг, Инь и Сан.
+За последние 30 дней Хирару чаще всего обыгрывают Карина, Ханзо, Икс.Борг, Инь и Альфа.
 
 Как играть за Хирару?
 
-В первую очередь качайте «Мэйсэн‑э», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке дождитесь, пока дальние цели останутся без прикрытия, и влетайте первым навыком. Связка 1 + 2 даёт урон и контроль, связка 2 + 1 добивает и выводит из строя врага. В конце добавьте второй.
+В первую очередь качайте «Мэйсэн‑э», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке дождитесь, пока дальние цели останутся без прикрытия, и влетайте первым навыком. Связка 1 + 2 даёт урон и контроль, связка 2 + 1 добивает и выводит из строя врага. В конце добавьте второй.
 
 Какой процент побед у Хирары сейчас?
 
-49,89% в Мифической славе за последние 7 дней и 50,03% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+49,89% в Мифической славе за последние 7 дней и 50,02% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Хирары?
 

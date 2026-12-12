@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Martis build
 
-Build 1standardBuild 2early gameBuild 3durabilityBuild 4standard
+Build 1standardBuild 2durabilityBuild 3early gameBuild 4standard
 
 ### Jungle · standard
 
@@ -122,36 +122,6 @@ Fighter
 
 Retribution
 
-### EXP · early game
-
-11,500 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
 ### EXP · durability
 
 10,650 gold · patch 2.2.23
@@ -187,6 +157,36 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### EXP · early game
+
+11,500 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
 
 ### EXP · standard
 
@@ -245,14 +245,14 @@ In the laning phase, initiate with Martis' 1st Skill to gather enemies and slow 
 
 ### When strongest
 
-Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock.
+Even through the game, from 47.6% to 49.1%. Pick fights by your items rather than the clock.
 
-1.  **49.0**10–12 min
-2.  **48.3**12–14 min
-3.  **48.0**14–16 min
+1.  **49.1**10–12 min
+2.  **48.4**12–14 min
+3.  **48.3**14–16 min
 4.  **47.7**16–18 min
-5.  **47.4**18–20 min
-6.  **47.5**20+ min
+5.  **47.6**18–20 min
+6.  **47.6**20+ min
 
 ### Level-up priority
 
@@ -362,11 +362,11 @@ Over the last 30 days the toughest opponents are Saber, Moskov, Chip, Khufra and
 
 How do you play Martis?
 
-Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
+Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.6% to 49.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
 
 What is Martis’s win rate right now?
 
-47.64% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 11 December 2026.
+47.64% at Mythical Glory over the last 7 days and 47.23% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Martis play?
 

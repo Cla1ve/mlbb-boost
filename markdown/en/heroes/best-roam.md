@@ -702,9 +702,9 @@ How many heroes of this list it beats, by official counters.
 1.  [![](/images/heroes/johnson.webp)Johnson9 of 34](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/alice.webp)Alice6 of 34](https://boostmlbb.ru/en/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Saber6 of 34](https://boostmlbb.ru/en/heroes/saber.html)
-4.  [![](/images/heroes/helcurt.webp)Helcurt5 of 34](https://boostmlbb.ru/en/heroes/helcurt.html)
-5.  [![](/images/heroes/valir.webp)Valir5 of 34](https://boostmlbb.ru/en/heroes/valir.html)
-6.  [![](/images/heroes/yin.webp)Yin5 of 34](https://boostmlbb.ru/en/heroes/yin.html)
+4.  [![](/images/heroes/yin.webp)Yin5 of 34](https://boostmlbb.ru/en/heroes/yin.html)
+5.  [![](/images/heroes/zilong.webp)Zilong5 of 34](https://boostmlbb.ru/en/heroes/zilong.html)
+6.  [![](/images/heroes/fanny.webp)Fanny4 of 34](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## Frequently asked questions
 

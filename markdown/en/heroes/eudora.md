@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
 
@@ -312,13 +312,13 @@ During the laning phase, start with Eudora's 2nd Skill to stun the enemy hero an
 
 ### When strongest
 
-Stronger early: 50.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.9**10–12 min
-2.  **50.8**12–14 min
-3.  **50.7**14–16 min
-4.  **49.9**16–18 min
-5.  **49.2**18–20 min
+1.  **51.3**10–12 min
+2.  **51.2**12–14 min
+3.  **51.0**14–16 min
+4.  **50.1**16–18 min
+5.  **49.3**18–20 min
 6.  **49.4**20+ min
 
 ### Level-up priority
@@ -516,11 +516,11 @@ Over the last 30 days the toughest opponents are Floryn, Helcurt, Natalia, Irith
 
 How do you play Eudora?
 
-Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 50.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
+Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
 
 What is Eudora’s win rate right now?
 
-50.53% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 11 December 2026.
+50.53% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Eudora play?
 

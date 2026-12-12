@@ -43,8 +43,8 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-6.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 ![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **47.7%**![](/images/ranks/Legend.webp)Legend
-3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hayabusa[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,18 +84,18 @@ Mythical Glory, 7 days
 
 ## Hayabusa build
 
-Build 1standardBuild 2early gameBuild 3pick-off
+Build 1pick-offBuild 2early gameBuild 3standard
 
-### Jungle · standard
+### Jungle · pick-off
 
-11,270 gold · patch 2.2.23
+11,950 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -158,16 +158,16 @@ Assassin
 
 Retribution
 
-### Jungle · pick-off
+### Jungle · standard
 
-11,950 gold · patch 2.2.23
+11,270 gold · patch 2.2.23
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
 
 #### Emblem and talents
 
@@ -287,12 +287,12 @@ In the laning phase, use Hayabusa's 2nd Skill to hit the enemy with a phantom, t
 
 ### When strongest
 
-Even through the game, from 47.7% to 49.1%. Pick fights by your items rather than the clock.
+Even through the game, from 47.4% to 49.1%. Pick fights by your items rather than the clock.
 
-1.  **48.9**10–12 min
-2.  **48.3**12–14 min
-3.  **47.7**14–16 min
-4.  **48.0**16–18 min
+1.  **48.4**10–12 min
+2.  **48.0**12–14 min
+3.  **47.4**14–16 min
+4.  **47.8**16–18 min
 5.  **48.3**18–20 min
 6.  **49.1**20+ min
 
@@ -403,7 +403,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who Hayabusa counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ### Best teammates for Hayabusa
 
@@ -478,11 +478,11 @@ Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, X.Borg and 
 
 How do you play Hayabusa?
 
-Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.7% to 49.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
+Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.4% to 49.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
 
 What is Hayabusa’s win rate right now?
 
-48.01% at Mythical Glory over the last 7 days and 48.14% across all ranks over 30 days, as of 11 December 2026.
+48.01% at Mythical Glory over the last 7 days and 48.11% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -494,7 +494,7 @@ Tier C, #68 of 133 heroes and #14 among assassins. In professional games over th
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Sea Halberd and Endless Battle, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.41% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.41% of matches.
 
 When was Hayabusa last changed?
 

@@ -63,9 +63,9 @@ Mythical Glory, 7 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.8%**![](/images/ranks/Legend.webp)Legend
-3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -85,7 +85,7 @@ Mythical Glory, 7 days
 
 ## Hilda build
 
-Build 1Dire HitBuild 2durabilityBuild 3Conceal, pick-off
+Build 1Dire HitBuild 2Conceal, pick-offBuild 3durability
 
 ### Roam · Dire Hit
 
@@ -123,36 +123,6 @@ Tank
 
 Revitalize
 
-### EXP · durability
-
-10,870 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Firmness
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
 ### Roam · Conceal, pick-off
 
 10,460 gold · patch 2.2.23
@@ -188,6 +158,36 @@ Support
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### EXP · durability
+
+10,870 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
 
 ### Pro Hilda builds
 
@@ -248,14 +248,14 @@ In the laning phase, Hilda can use her 1st Skill to close in on a target enemy, 
 
 ### When strongest
 
-Stronger late: 51.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **45.2**10–12 min
 2.  **49.2**12–14 min
-3.  **51.4**14–16 min
-4.  **51.6**16–18 min
+3.  **51.5**14–16 min
+4.  **51.7**16–18 min
 5.  **51.5**18–20 min
-6.  **51.0**20+ min
+6.  **51.1**20+ min
 
 ### Level-up priority
 
@@ -424,11 +424,11 @@ Over the last 30 days the toughest opponents are Granger, Yin, Helcurt, Harley a
 
 How do you play Hilda?
 
-Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
+Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
 
 What is Hilda’s win rate right now?
 
-49.03% at Mythical Glory over the last 7 days and 51.20% across all ranks over 30 days, as of 11 December 2026.
+49.03% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 11 December 2026.
 
 What role and lane does Hilda play?
 

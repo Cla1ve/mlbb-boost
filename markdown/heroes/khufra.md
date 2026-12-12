@@ -39,12 +39,12 @@ C
 
 ### Сборка на Хуфру[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
 5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -64,14 +64,14 @@ C
 2.  **54,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **55,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **55,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
--   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,7 +84,43 @@ C
 
 ## Сборка на Хуфру
 
-Сборка 1Поощрение, живучестьСборка 2против физического уронаСборка 3Маскировка
+Сборка 1МаскировкаСборка 2Поощрение, живучестьСборка 3против физического урона
+
+### Роум · Маскировка
+
+10 680 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ### Роум · Поощрение, живучесть
 
@@ -158,42 +194,6 @@ C
 
 Месть
 
-### Роум · Маскировка
-
-10 680 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ### Сборки профи на Хуфру
 
 Что собирали игроки MPL в недавних матчах.
@@ -251,12 +251,12 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 54,2% до 55,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 54,2% до 55,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **54,6**10–12 мин
-2.  **55,0**12–14 мин
-3.  **55,6**14–16 мин
-4.  **55,7**16–18 мин
+1.  **55,0**10–12 мин
+2.  **55,4**12–14 мин
+3.  **55,9**14–16 мин
+4.  **55,8**16–18 мин
 5.  **55,3**18–20 мин
 6.  **54,2**20+ мин
 
@@ -328,7 +328,7 @@ C
 
 ### Кто контрит Хуфру
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
 ### Кого контрит Хуфра
 
@@ -373,15 +373,15 @@ C
 
 Кто контрит Хуфру в MLBB?
 
-За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Ванван, Наталья и Пакито.
+За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Наталья, Ванван и Пакито.
 
 Как играть за Хуфру?
 
-В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сила ровная всю игру, от 54,2% до 55,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
+В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сила ровная всю игру, от 54,2% до 55,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
 
 Какой процент побед у Хуфры сейчас?
 
-55,35% в Мифической славе за последние 7 дней и 55,04% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+55,35% в Мифической славе за последние 7 дней и 55,07% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -393,7 +393,7 @@ C
 
 Какая сборка на Хуфру лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,84% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,84% матчей.
 
 Когда последний раз меняли Хуфру?
 

@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бэйна[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,7 +85,7 @@ D
 
 ## Сборка на Бэйна
 
-Сборка 1стандартСборка 2вампиризмСборка 3стандарт
+Сборка 1стандартСборка 2стандартСборка 3вампиризмСборка 4живучесть, вампиризм
 
 ### Лес · стандарт
 
@@ -123,42 +123,6 @@ D
 
 Возмездие
 
-### Опыт · вампиризм
-
-11 720 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ### Опыт · стандарт
 
 11 340 золота · патч 2.2.23
@@ -195,6 +159,78 @@ D
 
 Вспышка
 
+### Опыт · вампиризм
+
+11 720 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Лес · живучесть, вампиризм
+
+11 080 золота · патч 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Прочность
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Бэйна
 
 ### Комбо Бэйна
@@ -224,13 +260,13 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,3% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,5% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
 1.  **50,9**10–12 мин
-2.  **48,7**12–14 мин
-3.  **47,3**14–16 мин
-4.  **48,1**16–18 мин
-5.  **49,5**18–20 мин
+2.  **48,8**12–14 мин
+3.  **47,5**14–16 мин
+4.  **48,3**16–18 мин
+5.  **49,6**18–20 мин
 6.  **50,0**20+ мин
 
 ### Приоритет прокачки
@@ -366,11 +402,11 @@ D
 
 Как играть за Бэйна?
 
-В первую очередь качайте «Крабовая пушка», ульт берите, как только доступен. Сила ровная всю игру, от 47,3% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке подойдите вторым навыком и захватите нескольких ультом. Пока враги в воздухе, ударьте усиленной атакой, снова второй навык и ещё атака. Первым и усиленной атакой догоните и добейте.
+В первую очередь качайте «Крабовая пушка», ульт берите, как только доступен. Сила ровная всю игру, от 47,5% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке подойдите вторым навыком и захватите нескольких ультом. Пока враги в воздухе, ударьте усиленной атакой, снова второй навык и ещё атака. Первым и усиленной атакой догоните и добейте.
 
 Какой процент побед у Бэйна сейчас?
 
-51,87% в Мифической славе за последние 7 дней и 51,64% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+51,87% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
