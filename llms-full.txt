@@ -3010,7 +3010,7 @@ For account, role and hero boosts the booster logs in to your game account. Emai
 
 What happens to my stars at season end?
 
-At the reset Immortal and Glory drop to Legend V, Honor to Epic I and Mythic to Epic II. Rewards follow the highest rank you reached that season.
+At the reset Mythic, Honor and Glory (up to 99 stars) drop to Epic II, Immortal with 100–499 stars to Epic I and with 500 or more to Legend V. Rewards follow the highest rank you reached that season.
 
 Related
 

@@ -1126,7 +1126,7 @@
         "Калибровка"
       ],
       "datePublished": "2026-11-22T13:44:00+03:00",
-      "dateModified": "2026-11-23T18:36:21+03:00",
+      "dateModified": "2026-12-12T15:00:00+03:00",
       "hero": {
         "src": "/images/news/mlbb-ranks-in-order.jpg",
         "width": 1600,
@@ -1361,7 +1361,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Сезон длится около трёх месяцев. В его конце ранг опускается: Мифический бессмертный и Мифическая слава начинают новый сезон с Легенды V, Мифическая честь — с Эпика I, Мифик — с Эпика II. Награды выдают по самому высокому рангу за сезон. Ожидаемую дату конца 42 сезона и полную таблицу сброса мы разобрали в отдельном материале."
+          "text": "Сезон длится около трёх месяцев. В его конце ранг опускается: Мифический ранг до 99 звёзд начинает новый сезон с Эпика II, от 100 до 499 звёзд — с Эпика I, от 500 — с Легенды V. Награды выдают по самому высокому рангу за сезон. Ожидаемую дату конца 42 сезона и полную таблицу сброса мы разобрали в отдельном материале."
         },
         {
           "type": "faq",
@@ -1644,7 +1644,7 @@
             },
             {
               "type": "paragraph",
-              "text": "A season lasts about three months. At the end your rank drops: Mythical Immortal and Mythical Glory start the new season in Legend V, Mythical Honor in Epic I and Mythic in Epic II. Rewards follow the highest rank you reached that season. We covered the expected end of Season 42 and the full reset chart in a separate guide."
+              "text": "A season lasts about three months. At the end your rank drops: Mythic ranks with up to 99 stars start the new season in Epic II, from 100 to 499 stars in Epic I and from 500 in Legend V. Rewards follow the highest rank you reached that season. We covered the expected end of Season 42 and the full reset chart in a separate guide."
             },
             {
               "type": "faq",
@@ -1679,8 +1679,8 @@
       "status": "published",
       "title": "Когда закончится 42 сезон MLBB и куда упадёт ранг после сброса",
       "seoTitle": "Конец 42 сезона MLBB: дата и сброс ранга",
-      "description": "42 сезон Mobile Legends ожидаемо закончится 16 декабря 2026 года. Таблица сброса: Бессмертный и Слава падают в Легенду V, Честь — в Эпик I, Мифик — в Эпик II.",
-      "excerpt": "42 сезон предположительно закончится 16 декабря. После сброса Мифическая слава и Бессмертный начнут с Легенды V.",
+      "description": "42 сезон Mobile Legends ожидаемо закончится 16 декабря 2026 года. Сброс: Мифик до 99 звёзд — в Эпик II, 100–499 — в Эпик I, от 500 — в Легенду V.",
+      "excerpt": "42 сезон предположительно закончится 16 декабря. После сброса Мифический ранг до 99 звёзд начнёт с Эпика II.",
       "category": "Гайды",
       "categoryKey": "guides",
       "tags": [
@@ -1691,7 +1691,7 @@
         "Мифик"
       ],
       "datePublished": "2026-11-22T13:44:00+03:00",
-      "dateModified": "2026-11-23T18:36:21+03:00",
+      "dateModified": "2026-12-12T15:00:00+03:00",
       "hero": {
         "src": "/images/news/mlbb-season-end-rank-reset.jpg",
         "width": 1600,
@@ -1699,7 +1699,7 @@
         "webpSrcset": "/images/news/mlbb-season-end-rank-reset-768.webp 768w, /images/news/mlbb-season-end-rank-reset-1200.webp 1200w, /images/news/mlbb-season-end-rank-reset-1600.webp 1600w",
         "focalPoint": "50% 50%",
         "cardFit": "contain",
-        "alt": "Карточка сброса: Мифический бессмертный 100+ звёзд переходит в Легенду V 16.12, сезон 42 сменяется 43",
+        "alt": "Карточка сброса: Мифический бессмертный 500+ звёзд переходит в Легенду V 16.12, сезон 42 сменяется 43",
         "caption": "Иллюстрация Boost MLBB. Иконки рангов и героев — MOONTON.",
         "provenance": {
           "type": "original",
@@ -1715,7 +1715,7 @@
           "title": "Коротко",
           "items": [
             "Ожидаемый конец 42 сезона — 16 декабря 2026 года. Moonton заранее дату не объявлял, её считают по длине прошлых сезонов.",
-            "При сбросе Мифический бессмертный и Мифическая слава опускаются в Легенду V, Мифическая честь — в Эпик I, Мифик — в Эпик II.",
+            "При сбросе Мифический ранг до 99 звёзд опускается в Эпик II, от 100 до 499 звёзд — в Эпик I, от 500 — в Легенду V.",
             "Сезонные награды выдают по самому высокому рангу за сезон, а не по рангу в последний день.",
             "Чтобы получить сезонный облик, нужно сыграть 20 рейтинговых матчей."
           ]
@@ -1781,22 +1781,17 @@
           ],
           "rows": [
             [
-              "Мифический бессмертный (100+ звёзд)",
+              "Мифический бессмертный (500+ звёзд)",
               "Легенда V",
               "25 и калибровка"
             ],
             [
-              "Мифическая слава (50–99 звёзд)",
-              "Легенда V",
-              "25 и калибровка"
-            ],
-            [
-              "Мифическая честь (25–49 звёзд)",
+              "Мифический бессмертный (100–499 звёзд)",
               "Эпик I",
               "около 30 и калибровка"
             ],
             [
-              "Мифик (0–24 звезды)",
+              "Мифик, Честь и Слава (0–99 звёзд)",
               "Эпик II",
               "около 35 и калибровка"
             ],
@@ -1811,12 +1806,12 @@
               "около 45"
             ]
           ],
-          "note": "Таблица MLBB Hub, сверенная на сбросе между 40 и 41 сезонами. Часть игроков сообщает о других значениях, поэтому точную позицию смотрите в уведомлении игры в начале сезона.",
+          "note": "Это ожидаемые значения: так ранг после сброса считает бот BOOST MLBB. В каждой строке новый сезон начинается с одной звездой. Точную позицию покажет игра в начале сезона.",
           "visuals": true
         },
         {
           "type": "paragraph",
-          "text": "Самая большая потеря у Бессмертного и Славы: сотни звёзд превращаются в Легенду V. Путь обратно короче, чем кажется: 25 звёзд Легенды и калибровка Мифика, где в первых 10 матчах победа даёт две звезды. Ниже Легенды сброс мягче — Эпик опускается на один-два дивизиона, а Воин и Элита не опускаются."
+          "text": "Больше всего теряют те, у кого в Мифике много звёзд: и 30, и 99 звёзд превращаются в Эпик II. Обратный путь — около 35 звёзд до Мифика и калибровка, где в первых 10 матчах победа даёт две звезды. Ниже Легенды сброс мягче: Эпик и Грандмастер опускаются на два-три дивизиона, а Воин и Элита остаются на месте, но без звёзд."
         },
         {
           "type": "heading",
@@ -1876,7 +1871,7 @@
             },
             {
               "q": "Куда упадёт ранг после сброса сезона?",
-              "a": "Мифический бессмертный и Мифическая слава опускаются в Легенду V, Мифическая честь — в Эпик I, Мифик — в Эпик II."
+              "a": "Мифический ранг до 99 звёзд (Мифик, Честь, Слава) опускается в Эпик II, от 100 до 499 звёзд — в Эпик I, от 500 — в Легенду V. Легенда V падает в Эпик IV, Легенда IV–I — в Эпик III. Везде с одной звездой."
             },
             {
               "q": "По какому рангу выдают сезонные награды?",
@@ -1916,8 +1911,8 @@
         "en": {
           "title": "When MLBB Season 42 ends and where your rank drops after the reset",
           "seoTitle": "MLBB Season 42 end date and rank reset chart",
-          "description": "Mobile Legends Season 42 is expected to end on 16 December 2026. Reset chart: Immortal and Glory drop to Legend V, Honor to Epic I and Mythic to Epic II.",
-          "excerpt": "Season 42 is expected to end on 16 December. Mythical Glory and Immortal drop to Legend V after the reset.",
+          "description": "Mobile Legends Season 42 is expected to end on 16 December 2026. Reset: Mythic up to 99 stars drops to Epic II, 100–499 to Epic I, 500+ to Legend V.",
+          "excerpt": "Season 42 is expected to end on 16 December. After the reset, Mythic ranks with up to 99 stars restart from Epic II.",
           "category": "Guides",
           "tags": [
             "Mobile Legends",
@@ -1927,7 +1922,7 @@
             "Mythic"
           ],
           "hero": {
-            "alt": "Reset card: Mythical Immortal 100+ stars becomes Legend V on 16.12 as Season 42 turns into 43",
+            "alt": "Reset card: Mythical Immortal 500+ stars becomes Legend V on 16.12 as Season 42 turns into 43",
             "caption": "Boost MLBB illustration. Rank and hero icons: MOONTON."
           },
           "blocks": [
@@ -1937,7 +1932,7 @@
               "title": "In short",
               "items": [
                 "Season 42 is expected to end on 16 December 2026. Moonton has not announced the date in advance; it is estimated from past season lengths.",
-                "At the reset Mythical Immortal and Mythical Glory drop to Legend V, Mythical Honor to Epic I and Mythic to Epic II.",
+                "At the reset Mythic ranks with up to 99 stars drop to Epic II, from 100 to 499 stars to Epic I and from 500 to Legend V.",
                 "Season rewards follow the highest rank you reached during the season, not your rank on the last day.",
                 "To get the season skin you need to play 20 ranked matches."
               ]
@@ -2003,22 +1998,17 @@
               ],
               "rows": [
                 [
-                  "Mythical Immortal (100+ stars)",
+                  "Mythical Immortal (500+ stars)",
                   "Legend V",
                   "25 plus placement"
                 ],
                 [
-                  "Mythical Glory (50–99 stars)",
-                  "Legend V",
-                  "25 plus placement"
-                ],
-                [
-                  "Mythical Honor (25–49 stars)",
+                  "Mythical Immortal (100–499 stars)",
                   "Epic I",
                   "about 30 plus placement"
                 ],
                 [
-                  "Mythic (0–24 stars)",
+                  "Mythic, Honor and Glory (0–99 stars)",
                   "Epic II",
                   "about 35 plus placement"
                 ],
@@ -2033,12 +2023,12 @@
                   "about 45"
                 ]
               ],
-              "note": "MLBB Hub chart, checked at the reset between Seasons 40 and 41. Some players report different results, so check the in-game notice at the start of the season for your exact position.",
+              "note": "These are expected values, the same ones the BOOST MLBB bot uses. Every row starts the new season with one star. The game shows your exact position when the season begins.",
               "visuals": true
             },
             {
               "type": "paragraph",
-              "text": "Immortal and Glory players lose the most: hundreds of stars turn into Legend V. The way back is shorter than it looks: 25 Legend stars and Mythic placement, where a win in the first 10 matches gives two stars. Below Legend the reset is softer — Epic drops one or two divisions, and Warrior and Elite do not drop."
+              "text": "Players with a large Mythic star count lose the most: both 30 and 99 stars turn into Epic II. The way back is about 35 stars to Mythic plus placement, where a win in the first 10 matches gives two stars. Below Legend the reset is softer: Epic and Grandmaster drop two or three divisions, while Warrior and Elite keep their division but lose their stars."
             },
             {
               "type": "heading",
@@ -2098,7 +2088,7 @@
                 },
                 {
                   "q": "Where does your rank drop after the season reset?",
-                  "a": "Mythical Immortal and Mythical Glory drop to Legend V, Mythical Honor to Epic I and Mythic to Epic II."
+                  "a": "Mythic ranks with up to 99 stars (Mythic, Honor, Glory) drop to Epic II, from 100 to 499 stars to Epic I and from 500 to Legend V. Legend V drops to Epic IV and Legend IV–I to Epic III, all with one star."
                 },
                 {
                   "q": "Which rank decides the season rewards?",
