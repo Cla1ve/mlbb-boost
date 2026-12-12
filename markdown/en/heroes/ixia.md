@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_◆_Adjustedtest serverThe experimental changes to Ixia were reverted.](https://boostmlbb.ru/en/patches/test/2-2-38.html#ixia)[**Patch 2.1.67**April 22, 2026_◆_AdjustedTo balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability.](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)
+[**Patch 2.1.67**April 22, 2026_◆_AdjustedTo balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability.](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)
 
 ### More marksmen on this lane
 
@@ -293,12 +293,6 @@ Ixia reassembles her weapon into 6 smaller weapons and enters the Full Barrage s
 
 ## Ixia patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#ixia)December 4, 2026_◆_Adjusted
-
-The experimental changes to Ixia were reverted.
-
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)April 22, 2026_◆_Adjusted
 
 To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage.
@@ -452,4 +446,4 @@ A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Ma
 
 When was Ixia last changed?
 
-In patch 2.1.67 (April 22, 2026) Ixia was adjusted. The test server (2.2.38) already has another adjusted coming.
+In patch 2.1.67 (April 22, 2026) Ixia was adjusted.

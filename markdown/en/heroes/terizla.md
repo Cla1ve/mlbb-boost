@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.67**April 22, 2026_▲_BuffWe've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)[**Patch 2.1.67**April 22, 2026_▲_BuffWe've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)
 
 ### More tanks on this lane
 
@@ -272,6 +272,19 @@ Terizla jumps to the designated area, dealing 300 (+1 Total Physical Attack) Phy
 
 ## Terizla patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/terizla-2.webp)Skill 2_▲_
+
+-   Third Strike Base Damage225/270/315/360/405/450→225/270/320/375/435/500
+
+#### ![](/images/mlbb/skills/terizla-3.webp)Ultimate_▲_
+
+-   Ground Slam Base Damage300/450/600→300/450/700
+-   Pull Base Damage150/200/250→150/200/300
+
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)April 22, 2026_▲_Buff
 
 We've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.
@@ -393,4 +406,4 @@ A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and
 
 When was Terizla last changed?
 
-In patch 2.1.67 (April 22, 2026) Terizla was buffed.
+In patch 2.1.67 (April 22, 2026) Terizla was buffed. The test server (2.2.34) includes a buff under review.

@@ -374,7 +374,7 @@ Masha charges toward an enemy hero, dealing 300 (+0.5 Extra Max HP) Physical Dam
 
 ## Masha patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#masha)December 4, 2026_▲_Buff
 
@@ -391,6 +391,32 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 #### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▲_
 
 -   Damage60–110→100–175
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)November 26, 2026_▼_Nerf
+
+Masha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.
+
+#### ![](/images/mlbb/skills/masha-0.webp)Passive_▲_
+
+-   Masha loses the Resilience bonus while Feral.
+-   Feral Movement Speed bonus15% + (1% × hero level)→15% at all levels
+-   Feral Attack Speed bonus15% + (1% × hero level)→30% at all levels
+
+#### ![](/images/mlbb/skills/masha-1.webp)Skill 1_◆_
+
+-   Damage250/290/330/370/410/450 (+55% Total Physical Attack)→200/230/270/320/380/450 (+80% Total Physical Attack)
+-   This skill loses its extra damage to minions.
+
+#### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▼_
+
+-   Losing an HP bar no longer resets skill cooldowns.
+-   Slow50% for 1s→30% for 1.5s
+-   Damage60/96/132/168/204/240 (+40% Extra Physical Attack)→60/70/80/90/100/110 (+25% Extra Physical Attack)
+
+#### ![](/images/mlbb/skills/masha-3.webp)Ultimate_▼_
+
+-   Damage300/450/600 (+50% Extra HP)→200/350/600 (+120% Total Physical Attack)
+-   Stun duration1s→0.5s
 
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#masha)November 11, 2026_▼_Nerf
 
@@ -485,4 +511,4 @@ A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demo
 
 When was Masha last changed?
 
-In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.38) already has another buff coming.
+In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.38) includes a buff under review.

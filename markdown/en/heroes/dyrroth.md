@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.88**June 17, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-1-88.html#dyrroth)
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#dyrroth)[**Patch 2.1.88**June 17, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-1-88.html#dyrroth)
 
 ### More fighters on this lane
 
@@ -321,6 +321,30 @@ Damage dealt to non-hero enemies is capped at 1500.
 
 ## Dyrroth patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#dyrroth)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/dyrroth-0.webp)Passive_▲_
+
+-   HP restored when hitting heroes5.8%–10% of Dyrroth’s Max HP→5%–12% of Dyrroth’s Max HP
+-   The heal scales with hero level.
+
+#### ![](/images/mlbb/skills/dyrroth-1.webp)Skill 1_▼_
+
+-   Base damage and scaling220/270/325/385/450/520 (+60% Total Physical Attack)→200/270/315/365/420/480 (+70% Total Physical Attack)
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#dyrroth)November 19, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/dyrroth-0.webp)Passive_◆_
+
+-   Enhanced Basic Attack Circle Strike Damage152%-180% Total Physical Attack→100 (+ 25 \* Hero Level) (+ 75% Total Physical Attack)
+-   HP Recovery on Hitting Heroes7.2%-10% of Dyrroth's Max HP→5.8%-10% of Dyrroth's Max HP (scales with hero level)
+
+#### ![](/images/mlbb/skills/dyrroth-1.webp)Skill 1_▼_
+
+-   Base Damage240/296/352/408/464/520→220/270/325/385/450/520
+
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#dyrroth)June 17, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/dyrroth-2.webp)Skill 2_▲_
@@ -445,4 +469,4 @@ A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, M
 
 When was Dyrroth last changed?
 
-In patch 2.1.88 (June 17, 2026) Dyrroth was buffed.
+In patch 2.1.88 (June 17, 2026) Dyrroth was buffed. The test server (2.2.36) includes a adjusted under review.

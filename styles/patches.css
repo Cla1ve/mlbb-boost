@@ -54,6 +54,10 @@
 .pt-head--art .pt-head__lead { max-width: 34ch; }
 
 /* ---------- "Who got what": one panel, a band per kind of change; chips fill the width, no half-empty columns ---------- */
+.pt-cycle { color: var(--soft); margin: 0 0 18px; font-size: 1rem; line-height: 1.5; }
+.pt-cycle p { margin: 8px 0 0; max-width: 90ch; }
+.pt-cycle .pt-link { font-weight: 600; color: #68e0c0; }
+.pt-cycle .pt-cycle__note { font-size: .94rem; color: var(--muted); }
 .pt-verdict { display: grid; margin: 0 0 32px; border: 1px solid var(--pt-line); border-radius: var(--pt-radius, 14px); background: var(--pt-card); }
 .pt-verdict__col { display: grid; grid-template-columns: 168px minmax(0, 1fr); align-items: start; gap: 12px 20px; padding: 16px 20px; border-top: 1px solid var(--pt-rule); }
 .pt-verdict__col:first-child { border-top: 0; }

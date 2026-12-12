@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.16**September 16, 2026_▼_NerfWe've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.](https://boostmlbb.ru/en/patches/2-2-16.html#zilong-classic)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#zilong)[**Patch 2.2.16**September 16, 2026_▼_NerfWe've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.](https://boostmlbb.ru/en/patches/2-2-16.html#zilong-classic)
 
 ### More fighters on this lane
 
@@ -276,6 +276,28 @@ During this time, Dragon Flurry triggers every 2 attacks (instead of the previou
 
 ## Zilong patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#zilong)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/zilong-0.webp)Passive_▲_
+
+-   Basic Attack Damage100 (+ 80% Total Physical Attack)→100 (+ 7 \* Hero Level) (+ 60% Total Physical Attack)
+-   Enhanced Basic Attack Damage per Hit80 (+ 30% Total Physical Attack)→70 (+ 5 \* Hero Level) (+ 20% Total Physical Attack)
+-   Enhanced Basic Attack HP Regen per Hit50 (+ 20% Total Physical Attack)→50 (+ 3 \* Hero Level) (+ 15% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/zilong-1.webp)Skill 1_▼_
+
+-   Physical Bonus80% Total Physical Attack→60% Total Physical Attack
+
+#### ![](/images/mlbb/skills/zilong-2.webp)Skill 2_▲_
+
+-   Damage250/290/330/370/410/450 (+ 60% Total Physical Attack)→250/290/340/400/470/550 (+ 80% Total Physical Attack)
+
+#### ![](/images/mlbb/skills/zilong-3.webp)Ultimate_▲_
+
+-   Attack Speed Bonus35%/45%/55%→35%/50%/75%
+
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#zilong-classic)September 16, 2026_▼_Nerfclassic version
 
 We've noticed that Classic Zilong was a bit too strong, even proving hard to handle in Classic mode. As a result, we've reduced his damage and how often he gains Control Immunity.
@@ -394,4 +416,4 @@ A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great
 
 When was Zilong last changed?
 
-In patch 2.2.16 (September 16, 2026) Zilong was nerfed.
+In patch 2.2.16 (September 16, 2026) Zilong was nerfed. The test server (2.2.34) includes a buff under review.

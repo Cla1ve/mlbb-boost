@@ -297,7 +297,7 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
     const listRu = (types, word) => { const list = byType(patch, types).slice(0, 4).map(c => c.hero.ru); return list.length ? ` ${word}: ${list.join(', ')}.` : ''; };
     const descRu = live
       ? `Обновление ${patch.version} Mobile Legends вышло ${date(patch.released, 'ru')}.${listRu(['rework', 'new'], 'Ревамп')}${listRu(['buff'], 'Усилены')}${listRu(['nerf'], 'Ослаблены')} Все изменения героев и предметов с цифрами «было → стало».`
-      : `Патч ${patch.version} тестового сервера MLBB от ${date(patch.released, 'ru')}: что изменится в следующем обновлении.${listRu(['rework', 'new'], 'Новое')}${listRu(['buff'], 'Усилят')}${listRu(['nerf'], 'Ослабят')}`;
+      : `Патч ${patch.version} тестового сервера MLBB от ${date(patch.released, 'ru')}: изменения героев и баланса.${listRu(['rework', 'new'], 'Новое')}${listRu(['buff'], 'Усиления')}${listRu(['nerf'], 'Ослабления')}`;
     const descEn = `MLBB ${live ? 'patch' : 'test server patch'} ${patch.version} (${date(patch.released, 'en')}): every hero, item and battlefield change with old and new values.`;
     return {
       file: live ? `patches/${patch.slug}.html` : `patches/test/${patch.slug}.html`, kind: 'patch', published: patch.released, updated: patch.updated || patch.released, ruOnly: true, noLlms: true,
@@ -331,18 +331,22 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
   // What the test server holds after the live patch: the latest change of every hero in the cycle.
   const upcoming = () => {
     const map = new Map();
-    for (const patch of [...model.cycle].reverse()) for (const change of patch.heroChanges) map.set(change.hero.slug, { ...change, patch, times: (map.get(change.hero.slug)?.times || 0) + 1 });
+    for (const patch of [...model.cycle].reverse()) for (const change of model.reviewChanges(patch)) map.set(change.hero.slug, { ...change, patch, times: (map.get(change.hero.slug)?.times || 0) + 1 });
     return [...map.values()];
   };
   const upcomingColumns = (lang, linkTo) => {
     const list = upcoming();
     if (!list.length) return '';
     const cols = [
-      ['buff', t(lang, 'Усилят', 'Buffs'), list.filter(c => c.type === 'buff')],
-      ['nerf', t(lang, 'Ослабят', 'Nerfs'), list.filter(c => c.type === 'nerf')],
-      ['adjust', t(lang, 'Изменят', 'Changes'), list.filter(c => !['buff', 'nerf'].includes(c.type))]
+      ['new', t(lang, 'Новые герои', 'New heroes'), list.filter(c => c.type === 'new')],
+      ['buff', t(lang, 'Усиления', 'Buffs'), list.filter(c => c.type === 'buff')],
+      ['nerf', t(lang, 'Ослабления', 'Nerfs'), list.filter(c => c.type === 'nerf')],
+      ['adjust', t(lang, 'Другие правки', 'Other changes'), list.filter(c => !['buff', 'nerf', 'new'].includes(c.type))]
     ].filter(([, , items]) => items.length);
-    return `<div class="pt-verdict">${cols.map(([type, title, items]) => `<section class="pt-verdict__col pt-verdict__col--${type}"><h3><i aria-hidden="true">${TYPES[type].mark}</i>${title}<b>${items.length}</b></h3><ul>${items.map(change => `<li><a href="${linkTo(change)}" data-type="${change.type}"><img src="${heroIcon(change.hero)}" width="36" height="36" alt="" loading="lazy" decoding="async"><span>${esc(heroName(change.hero, lang))}</span><small>${change.patch.version}</small></a></li>`).join('')}</ul></section>`).join('')}</div>`;
+    const versions = model.cycle.map(p=>`<a class="pt-link" href="${p.url}">${p.version}</a>`).join(' · ');
+    const liveNote = model.baseLive.version === '2.2.23' && model.cycle.some(p=>p.version === '2.2.38') && model.live.some(p=>p.source.slug === '2026-12-02-original')
+      ? `<p class="pt-cycle__note">${t(lang,'2 декабря часть правок уже вышла на основном сервере, в том числе усиления Джой и Франко. Изменения Иксии отменили в тесте 2.2.38.','Some changes went live on December 2, including buffs to Joy and Franco. The Ixia experiment was reverted in test patch 2.2.38.')}</p>` : '';
+    return `<div class="pt-cycle"><div>${versions}</div><p>${t(lang,'У каждого героя указана последняя правка на тестовом сервере. Нажмите на героя, чтобы увидеть историю. До выхода в игру изменения могут поменять или отменить.','Each hero shows the latest test change. Select a hero to see the history. Changes may be revised or dropped before release.')}</p>${liveNote}</div><div class="pt-verdict">${cols.map(([type, title, items]) => `<section class="pt-verdict__col pt-verdict__col--${type}"><h3><i aria-hidden="true">${TYPES[type].mark}</i>${title}<b>${items.length}</b></h3><ul>${items.map(change => `<li><a href="${linkTo(change)}" data-type="${change.type}"><img src="${heroIcon(change.hero)}" width="36" height="36" alt="" loading="lazy" decoding="async"><span>${esc(heroName(change.hero, lang))}</span><small>${change.patch.version}</small></a></li>`).join('')}</ul></section>`).join('')}</div>`;
   };
 
   // "Been away?" tool: every live patch and which heroes changed in it, read by js/patches.js.
@@ -369,14 +373,13 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
   const hubFaq = lang => {
     const cur = model.current, nextTest = model.cycle[0];
     const nerfs = byType(cur, ['nerf']).map(c => heroName(c.hero, lang)), buffs = byType(cur, ['buff']).map(c => heroName(c.hero, lang));
-    const recent = model.live.slice(0, 4).map(p => date(p.released, lang, false)).reverse();
     return [
       [t(lang, 'Какой сейчас патч в MLBB?', 'What is the current MLBB patch?'),
         t(lang, `${cur.version}, вышел на основном сервере ${date(cur.released, 'ru')} года.${nextTest ? ` На тестовом сервере уже ${nextTest.version} от ${date(nextTest.released, 'ru')}.` : ''}`, `${cur.version}, released on the live server on ${date(cur.released, 'en')}.${nextTest ? ` The test server is already on ${nextTest.version} (${date(nextTest.released, 'en')}).` : ''}`)],
       [t(lang, 'Когда выйдет следующий патч?', 'When is the next patch?'),
-        t(lang, `MOONTON заранее дату не объявляет. Крупные патчи выходят примерно раз в месяц: ${joinList(recent, 'ru')}. Что в них придёт, видно по тестовому серверу.`, `MOONTON does not announce dates in advance. Big patches come about once a month: ${joinList(recent, 'en')}. The test server shows what they will bring.`)],
+        t(lang, 'Сроки и состав обновления зависят от результатов тестов. Подтверждённые правки смотрите в патчах основного сервера.', 'The timing and contents depend on testing. See the live server notes for confirmed changes.')],
       [t(lang, 'Что такое тестовый сервер MLBB?', 'What is the MLBB test server?'),
-        t(lang, 'Advance Server — отдельный клиент игры, где MOONTON заранее проверяет новых героев и изменения баланса. Патчи там выходят почти каждую неделю, а до основного сервера изменения доходят в следующем крупном обновлении, иногда с другими цифрами.', 'The Advance Server is a separate game client where MOONTON tries new heroes and balance changes first. It gets a patch almost every week; the changes reach the live server with the next big update, sometimes with different numbers.')],
+        t(lang, 'Advance Server — отдельный клиент игры, где MOONTON заранее проверяет новых героев и изменения баланса. Патчи там выходят почти каждую неделю, часть правок затем меняют или отменяют.', 'The Advance Server is a separate game client where MOONTON tries new heroes and balance changes first. It gets a patch almost every week; some changes are revised or dropped.')],
       ...(nerfs.length ? [[t(lang, `Кого ослабили в патче ${cur.version}?`, `Who was nerfed in ${cur.version}?`), `${joinList(nerfs, lang)}.`]] : []),
       ...(buffs.length ? [[t(lang, `Кого усилили в патче ${cur.version}?`, `Who was buffed in ${cur.version}?`), `${joinList(buffs, lang)}.`]] : [])
     ];
@@ -387,7 +390,7 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
     const head = lang => ({ h1: t(lang, 'Патчи и обновления MLBB', 'MLBB patches and updates'), html: `<header class="arena-mast pt-mast"><div><h1>${t(lang, 'Патчи и обновления MLBB', 'MLBB patches and updates')}</h1><p>${t(lang, `Основной сервер ${cur.version}${nextTest ? ` · тестовый ${nextTest.version}` : ''}`, `Live server ${cur.version}${nextTest ? ` · test server ${nextTest.version}` : ''}`)}</p></div></header>` });
     const upcomingList = upcoming();
     const bodyHtml = lang => `<div class="pt-servers">${serverCard(cur, lang)}${serverCard(nextTest, lang)}</div>
-      ${upcomingList.length ? `<section class="pt-block" id="next"><div class="pt-block__head"><h2>${t(lang, 'Что придёт в следующем патче', 'Coming in the next patch')}</h2><a class="pt-link" href="/patches/test/">${t(lang, `Все изменения тестового сервера`, 'All test server changes')}</a></div>${upcomingColumns(lang, change => `/patches/test/#${change.hero.slug}`)}</section>` : ''}
+      ${upcomingList.length ? `<section class="pt-block" id="next"><div class="pt-block__head"><h2>${t(lang, 'Что тестируют перед следующим патчем', 'Changes being tested for the next patch')}</h2><a class="pt-link" href="/patches/test/">${t(lang, `Все изменения тестового сервера`, 'All test server changes')}</a></div>${upcomingColumns(lang, change => `/patches/test/#${change.hero.slug}`)}</section>` : ''}
       <section class="pt-block" id="archive"><h2>${t(lang, 'Все патчи основного сервера', 'All live server patches')}</h2>${archive(model.live, lang)}</section>
       ${catchUp(lang)}
       ${cta(lang)}
@@ -397,18 +400,18 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
       file: 'patches/index.html', kind: 'patch', published: '2026-11-30', updated: [cur.released, nextTest?.released || ''].sort().at(-1), ruOnly: true, crumb: ['/patches/', 'Патчи', 'Patches'],
       ogImage: splash(hero) || undefined,
       itemList: lang => [...model.live, ...model.test].map(patch => ({ name: `${t(lang, 'Патч', 'Patch')} ${patch.version}${patch.server === 'test' ? t(lang, ' (тестовый сервер)', ' (test server)') : ''}`, url: patch.url })),
-      ru: [`Патч MLBB ${cur.version}: обновление, баффы и нерфы, тестовый сервер | MLBB Boost`, `Текущий патч Mobile Legends — ${cur.version} от ${date(cur.released, 'ru')}: кого усилили и ослабили. Тестовый сервер${nextTest ? ` ${nextTest.version}` : ''}: что придёт в следующем обновлении. Все патчи с цифрами «было → стало».`, bodyHtml('ru'), hubFaq('ru'), head('ru')],
-      en: [`MLBB patch ${cur.version}: update notes, buffs, nerfs and test server | MLBB Boost`, `The current Mobile Legends patch is ${cur.version} (${date(cur.released, 'en')}): who was buffed and nerfed, plus what the test server brings next.`, bodyHtml('en'), hubFaq('en'), head('en')]
+      ru: [`Патч MLBB ${cur.version}: обновление, баффы и нерфы, тестовый сервер | MLBB Boost`, `Текущий патч Mobile Legends — ${cur.version} от ${date(cur.released, 'ru')}: кого усилили и ослабили. Тестовый сервер${nextTest ? ` ${nextTest.version}` : ''}: какие изменения проверяют сейчас. Все патчи с цифрами «было → стало».`, bodyHtml('ru'), hubFaq('ru'), head('ru')],
+      en: [`MLBB patch ${cur.version}: update notes, buffs, nerfs and test server | MLBB Boost`, `The current Mobile Legends patch is ${cur.version} (${date(cur.released, 'en')}): who was buffed and nerfed, plus changes being tested.`, bodyHtml('en'), hubFaq('en'), head('en')]
     };
   })();
 
   const testHub = (() => {
     const list = model.test;
     const latest = list[0];
-    const head = lang => ({ h1: t(lang, 'Тестовый сервер MLBB', 'MLBB test server'), html: `<header class="arena-mast pt-mast"><div><h1>${t(lang, 'Тестовый сервер MLBB', 'MLBB test server')}</h1><p>${t(lang, `${model.cycle.length} ${plural(model.cycle.length, ['патч', 'патча', 'патчей'])} после основного ${model.current.version}`, `${model.cycle.length} ${model.cycle.length === 1 ? 'patch' : 'patches'} since live ${model.current.version}`)}</p></div></header>` });
+    const head = lang => ({ h1: t(lang, 'Тестовый сервер MLBB', 'MLBB test server'), html: `<header class="arena-mast pt-mast"><div><h1>${t(lang, 'Тестовый сервер MLBB', 'MLBB test server')}</h1><p>${t(lang, `${model.cycle.length} ${plural(model.cycle.length, ['патч', 'патча', 'патчей'])} с выхода ${model.baseLive.version} на основном сервере`, `${model.cycle.length} ${model.cycle.length === 1 ? 'patch' : 'patches'} since live ${model.baseLive.version}`)}</p></div></header>` });
     // Every hero with changes in this cycle: the full rows, newest patch first.
     const byHero = new Map();
-    for (const patch of model.cycle) for (const change of patch.heroChanges) (byHero.get(change.hero.slug) || byHero.set(change.hero.slug, []).get(change.hero.slug)).push({ patch, change });
+    for (const patch of model.cycle) for (const change of model.reviewChanges(patch)) (byHero.get(change.hero.slug) || byHero.set(change.hero.slug, []).get(change.hero.slug)).push({ patch, change });
     const heroBlocks = lang => [...byHero.values()].map(items => {
       const hero = items[0].change.hero;
       const url = heroUrl(hero);
@@ -420,7 +423,7 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
       </article>`;
     }).join('');
     const bodyHtml = lang => `<div class="pt-servers pt-servers--one">${serverCard(latest, lang)}</div>
-      ${byHero.size ? `<section class="pt-block" id="heroes"><h2>${t(lang, `Что изменится после ${model.current.version}`, `What changes after ${model.current.version}`)}</h2>${upcomingColumns(lang, change => `#${change.hero.slug}`)}${toolbarFor(lang)}<div class="pt-list" data-pt-groups>${heroBlocks(lang)}</div></section>` : ''}
+      ${byHero.size ? `<section class="pt-block" id="heroes"><h2>${t(lang, `Что тестируют с выхода ${model.baseLive.version}`, `Changes tested since ${model.baseLive.version}`)}</h2>${upcomingColumns(lang, change => `#${change.hero.slug}`)}${toolbarFor(lang)}<div class="pt-list" data-pt-groups>${heroBlocks(lang)}</div></section>` : ''}
       <section class="pt-block" id="archive"><h2>${t(lang, 'Патчи тестового сервера', 'Test server patches')}</h2>${archive(list, lang)}</section>
       ${cta(lang)}
       <script src="/js/patches.js?v=1" defer></script>`;
@@ -430,17 +433,16 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
       file: 'patches/test/index.html', kind: 'patch', published: '2026-11-30', updated: latest?.released || '2026-11-30', ruOnly: true, crumbs: [['/patches/', 'Патчи', 'Patches']],
       back: ['/patches/', 'Все патчи', 'All patches'], ogImage: splash(hero) || undefined,
       itemList: lang => list.map(patch => ({ name: `${t(lang, 'Патч', 'Patch')} ${patch.version}`, url: patch.url })),
-      ru: [`Тестовый сервер MLBB: патч ${latest?.version}, что изменится в следующем обновлении | MLBB Boost`, `Изменения тестового сервера Mobile Legends после патча ${model.current.version}: каких героев усилят и ослабят в следующем обновлении. Последний патч — ${latest?.version} от ${date(latest?.released, 'ru')}.`, bodyHtml('ru'), testFaq('ru'), head('ru')],
-      en: [`MLBB test server: patch ${latest?.version} and what the next update changes | MLBB Boost`, `Mobile Legends test server changes after patch ${model.current.version}: which heroes the next update buffs and nerfs.`, bodyHtml('en'), testFaq('en'), head('en')]
+      ru: [`Тестовый сервер MLBB: патч ${latest?.version}, изменения героев и баланса | MLBB Boost`, `Изменения тестового сервера Mobile Legends с выхода ${model.baseLive.version}. Какие усиления и ослабления проверяют сейчас. Последний патч — ${latest?.version} от ${date(latest?.released, 'ru')}.`, bodyHtml('ru'), testFaq('ru'), head('ru')],
+      en: [`MLBB test server: patch ${latest?.version} and hero changes | MLBB Boost`, `Mobile Legends test server changes since ${model.baseLive.version}: buffs and nerfs under test.`, bodyHtml('en'), testFaq('en'), head('en')]
     };
     function testFaq(lang) {
       const all = upcoming();
       const buffs = all.filter(c => c.type === 'buff').map(c => heroName(c.hero, lang)), nerfs = all.filter(c => c.type === 'nerf').map(c => heroName(c.hero, lang));
-      const recent = model.live.slice(0, 4).map(p => date(p.released, lang, false)).reverse();
       return [
-        [t(lang, 'Когда изменения с тестового сервера придут в игру?', 'When do test server changes reach the game?'), t(lang, `С ближайшим крупным патчем. Они выходят примерно раз в месяц: ${joinList(recent, 'ru')}. Цифры к выходу могут поменяться.`, `With the next big patch. Those come about once a month: ${joinList(recent, 'en')}. Numbers can still change before release.`)],
-        ...(buffs.length ? [[t(lang, 'Кого усилят в следующем патче?', 'Who gets buffed in the next patch?'), t(lang, `По тестовому серверу: ${joinList(buffs, 'ru')}.`, `On the test server: ${joinList(buffs, 'en')}.`)]] : []),
-        ...(nerfs.length ? [[t(lang, 'Кого ослабят в следующем патче?', 'Who gets nerfed in the next patch?'), t(lang, `По тестовому серверу: ${joinList(nerfs, 'ru')}.`, `On the test server: ${joinList(nerfs, 'en')}.`)]] : [])
+        [t(lang, 'Когда изменения с тестового сервера придут в игру?', 'When do test server changes reach the game?'), t(lang, 'Единой даты нет. Часть изменений выходит отдельными обновлениями, остальные могут доработать или отменить.', 'There is no single release date. Some changes ship in smaller updates, others are revised or cancelled.')],
+        ...(buffs.length ? [[t(lang, 'Кого усилили на тестовом сервере?', 'Who gets buffed on the test server?'), t(lang, `По тестовому серверу: ${joinList(buffs, 'ru')}.`, `On the test server: ${joinList(buffs, 'en')}.`)]] : []),
+        ...(nerfs.length ? [[t(lang, 'Кого ослабили на тестовом сервере?', 'Who gets nerfed on the test server?'), t(lang, `По тестовому серверу: ${joinList(nerfs, 'ru')}.`, `On the test server: ${joinList(nerfs, 'en')}.`)]] : [])
       ];
     }
   })();
@@ -450,12 +452,12 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
   // ---------- Hero profile tab ----------
   const heroTab = (hero, lang) => {
     const items = model.history[hero.slug] || [];
-    const coming = items.filter(item => item.patch.server === 'test' && model.cycle.includes(item.patch));
+    const coming = items.filter(item => model.inReview(item.patch, item));
     const past = items.filter(item => item.patch.server === 'live');
     const step = item => `<section class="pt-step" data-type="${item.type}"><h4 class="pt-step__head"><a href="${item.patch.url}#${item.hero.anchor || hero.slug}">${t(lang, 'Патч', 'Patch')} ${item.patch.version}</a><time datetime="${item.patch.released}">${date(item.patch.released, lang)}</time>${tag(item.type, lang)}${item.hero.variant ? `<span class="pt-variant">${t(lang, 'классическая версия', 'classic version')}</span>` : ''}</h4><div class="pt-card__body">${body(item.entry, lang)}</div></section>`;
     const sinceText = date(model.live.at(-1)?.released || '2025-11-01', lang);
     const inner = `<div class="pt-hero">
-      ${coming.length ? `<div class="pt-hero__next"><p class="pt-hero__label">${serverChip(coming[0].patch, lang)}<span>${t(lang, 'ещё не в игре', 'not in the game yet')}</span></p>${[...coming].map(step).join('')}</div>` : ''}
+      ${coming.length ? `<div class="pt-hero__next"><p class="pt-hero__label">${serverChip(coming[0].patch, lang)}<span>${t(lang, 'цифры могут измениться', 'values may change')}</span></p>${[...coming].map(step).join('')}</div>` : ''}
       ${past.length ? `<div class="pt-hero__past">${past.map(step).join('')}</div>` : `<p class="pt-hero__none">${t(lang, `С ${sinceText} года ${hero.ru} не менялся в патчах основного сервера.`, `${hero.en} has not changed on the live server since ${sinceText}.`).replace(/не менялся/, /[ая]$/.test(hero.ru) ? 'не менялась' : 'не менялся')}</p>`}
       <p class="list-more"><a href="/patches/">${t(lang, 'Все патчи MLBB', 'All MLBB patches')}</a></p>
     </div>`;
@@ -464,7 +466,7 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
   const heroFaq = (hero, lang) => {
     const items = model.history[hero.slug] || [];
     const last = items.find(item => item.patch.server === 'live');
-    const coming = items.find(item => item.patch.server === 'test' && model.cycle.includes(item.patch));
+    const coming = items.find(item => model.inReview(item.patch, item));
     if (!last && !coming) return [];
     const ctx = model.ctxFor(hero);
     const slots = entry => [...new Set(entry.parsed.groups.map(g => g.label ? model.ruLabel(g.label, ctx).text?.split(' · ')[0] : '').filter(Boolean))];
@@ -476,7 +478,7 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
       parts.push(t(lang, `В патче ${last.patch.version} от ${date(last.patch.released, 'ru')} года ${acc(hero)} ${word[last.type] || 'изменили'}.${s.length ? ` Изменения затронули ${joinList(s, 'ru')}.` : ''}`, `In patch ${last.patch.version} (${date(last.patch.released, 'en')}) ${hero.en} was ${word[last.type] || 'adjusted'}.`));
     }
     const next = { buff: 'усиление', nerf: 'ослабление', adjust: 'правки', rework: 'ревамп', new: 'выход' };
-    if (coming) parts.push(t(lang, `На тестовом сервере (${coming.patch.version}) уже готовят ${coming.type === 'adjust' ? 'новые' : 'новое'} ${next[coming.type] || 'правки'}.`, `The test server (${coming.patch.version}) already has another ${TYPES[coming.type]?.en.toLowerCase() || 'change'} coming.`));
+    if (coming) parts.push(t(lang, `На тестовом сервере (${coming.patch.version}) проверяют ${coming.type === 'adjust' ? 'новые' : 'новое'} ${next[coming.type] || 'правки'}.`, `The test server (${coming.patch.version}) includes a ${TYPES[coming.type]?.en.toLowerCase() || 'change'} under review.`));
     return [[t(lang, `Когда последний раз меняли ${acc(hero)}?`, `When was ${hero.en} last changed?`), parts.join(' ')]];
   };
 
@@ -514,7 +516,7 @@ ${items}
   const heroSummary = (hero, lang) => {
     const items = model.history[hero.slug] || [];
     const last = items.find(item => item.patch.server === 'live');
-    const coming = items.find(item => item.patch.server === 'test' && model.cycle.includes(item.patch));
+    const coming = items.find(item => model.inReview(item.patch, item));
     if (!last && !coming) return '';
     const ctx = model.ctxFor(hero);
     const noteOf = item => {

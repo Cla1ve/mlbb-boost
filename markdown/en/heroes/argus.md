@@ -316,7 +316,7 @@ Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+
 
 ## Argus patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#argus)December 4, 2026_◆_Adjusted
 
@@ -330,6 +330,39 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 #### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
 
 -   Base damage300/450/600→300/450/700
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#argus)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   Crit Chance20%–50% with hero level→30% at all levels
+-   Demonic Slash damage6% of the target’s Max HP→5% of the target’s Max HP
+-   Demonic Slash now slows enemies by 30% for 0.5s.
+
+#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▼_
+
+-   The slow moves from this skill to Demonic Slash.
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#argus)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
+
+-   Demonic Slash Damage90 (+ 25% Total Physical Attack)→6% of the target's Max HP
+-   Removed the effect that ignored 30% of the target's Physical Defense.
+-   Crit Chance30% at all levels→20% + 2% \* Hero Level
+
+#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▲_
+
+-   Slow Effect40% for 2s→30% for 3s
+
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_◆_
+
+-   Damage120/132/144/156/168/180 (+ 100% Total Physical Attack)→130/155/185/220/260/305 (+ 80% Total Physical Attack)
+-   Attack Speed Bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+
+#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
+
+-   Base Damage300/450/600→300/450/700
 
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#argus)September 16, 2026_▲_Buff
 
@@ -528,4 +561,4 @@ A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker
 
 When was Argus last changed?
 
-In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.38) already has another adjusted coming.
+In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.38) includes a adjusted under review.

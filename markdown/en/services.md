@@ -75,10 +75,10 @@ Order
 
 ### Rising boost
 
-Rising mode completion with a guaranteed result. Fixed price per stage.
+Choose account login or party play and the number of wins.
 
--   7 stages
--   Guaranteed result
+-   Stages 1–6, from 1 to 3 wins
+-   Separate terms for the final
 
 Price in calculator
 

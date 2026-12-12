@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_BuffThe developers want Freya to be stronger in the EXP Lane and jungle.](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#freya)
+[**Patch 2.2.34**November 19, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#freya)[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_BuffThe developers want Freya to be stronger in the EXP Lane and jungle.](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#freya)
 
 ### More fighters on this lane
 
@@ -342,6 +342,19 @@ Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Spee
 
 ## Freya patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#freya)November 19, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/freya-2.webp)Skill 2_▼_
+
+-   Base Damage150/180/210/240/270/300→130/155/185/220/260/305
+
+#### ![](/images/mlbb/skills/freya-3.webp)Ultimate_▲_
+
+-   Base Damage300/425/550→300/425/600
+-   Enhanced Basic Attack Damage100/150/200 (+ 70% Total Physical Attack)→100/150/240 (+ 60% Total Physical Attack)
+
 #### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#freya)December 2, 2026_▲_Buff
 
 The developers want Freya to be stronger in the EXP Lane and jungle.
@@ -504,4 +517,4 @@ A full build: Tough Boots, Golden Staff, War Axe, Queen's Wings, Oracle and Immo
 
 When was Freya last changed?
 
-In patch 2.2.23 (Dec 2) (December 2, 2026) Freya was buffed.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Freya was buffed. The test server (2.2.34) includes a adjusted under review.

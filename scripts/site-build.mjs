@@ -1,3 +1,4 @@
+import { mountRising } from './rising-widget.mjs';
 import { renderNickTool } from './nickname-page.mjs';
 import { glossaryGuide } from './glossary-page.mjs';
 import { gameMenu } from './game-menu.mjs';
@@ -272,11 +273,11 @@ function formatDate(iso, lang) {
 }
 // Route examples priced from the same public snapshot as /prices.html (stars × base rate).
 const routeExamples = [
-  ['legend', 25, 'Легенда V 1⭐ → Мифик 0⭐', 'Legend V 1⭐ → Mythic 0⭐', ['Легенда V', 'Legend V', 'Legend'], ['Мифик', 'Mythic', 'Mythic'], ['около 5 ч', 'about 5 h']],
-  ['mythic', 15, 'Мифик 10⭐ → Мифическая честь 25⭐', 'Mythic 10⭐ → Mythical Honor 25⭐', ['Мифик 10⭐', 'Mythic 10⭐', 'Mythic'], ['Честь 25⭐', 'Honor 25⭐', 'Mythical_Honor'], ['около 6 ч', 'about 6 h']],
-  ['honor', 25, 'Мифическая честь 25⭐ → Мифическая слава 50⭐', 'Mythical Honor 25⭐ → Mythical Glory 50⭐', ['Честь 25⭐', 'Honor 25⭐', 'Mythical_Honor'], ['Слава 50⭐', 'Glory 50⭐', 'Mythical_Glory'], ['около 8 ч', 'about 8 h']],
-  ['glory', 50, 'Мифическая слава 50⭐ → Мифический бессмертный 100⭐', 'Mythical Glory 50⭐ → Mythical Immortal 100⭐', ['Слава 50⭐', 'Glory 50⭐', 'Mythical_Glory'], ['Бессмертный 100⭐', 'Immortal 100⭐', 'Mythical_Immortal'], ['около 6,5 ч', 'about 6.5 h']],
-  ['immortal', 50, 'Мифический бессмертный 100⭐ → 150⭐', 'Mythical Immortal 100⭐ → 150⭐', ['Бессмертный 100⭐', 'Immortal 100⭐', 'Mythical_Immortal'], ['Бессмертный 150⭐', 'Immortal 150⭐', 'Mythical_Immortal'], null]
+  ['legend', 25, 'Легенда V 1⭐ → Мифик 0⭐', 'Legend V 1⭐ → Mythic 0⭐', ['Легенда V', 'Legend V', 'Legend'], ['Мифик', 'Mythic', 'Mythic']],
+  ['mythic', 15, 'Мифик 10⭐ → Мифическая честь 25⭐', 'Mythic 10⭐ → Mythical Honor 25⭐', ['Мифик 10⭐', 'Mythic 10⭐', 'Mythic'], ['Честь 25⭐', 'Honor 25⭐', 'Mythical_Honor']],
+  ['honor', 25, 'Мифическая честь 25⭐ → Мифическая слава 50⭐', 'Mythical Honor 25⭐ → Mythical Glory 50⭐', ['Честь 25⭐', 'Honor 25⭐', 'Mythical_Honor'], ['Слава 50⭐', 'Glory 50⭐', 'Mythical_Glory']],
+  ['glory', 50, 'Мифическая слава 50⭐ → Мифический бессмертный 100⭐', 'Mythical Glory 50⭐ → Mythical Immortal 100⭐', ['Слава 50⭐', 'Glory 50⭐', 'Mythical_Glory'], ['Бессмертный 100⭐', 'Immortal 100⭐', 'Mythical_Immortal']],
+  ['immortal', 50, 'Мифический бессмертный 100⭐ → 150⭐', 'Mythical Immortal 100⭐ → 150⭐', ['Бессмертный 100⭐', 'Immortal 100⭐', 'Mythical_Immortal'], ['Бессмертный 150⭐', 'Immortal 150⭐', 'Mythical_Immortal']]
 ];
 const rankImages = { warrior_elite: ['Warrior', 'Elite'], master_gm: ['Master', 'Grandmaster'], epic: ['Epic'], legend: ['Legend'], mythic_calibration: ['Mythic'], mythic: ['Mythic'], honor: ['Mythical_Honor'], glory: ['Mythical_Glory'], immortal: ['Mythical_Immortal'] };
 const unitLabel = (category, lang) => category === 'mythic_calibration' ? (lang === 'en' ? '/win' : '/победа') : '/⭐';
@@ -295,7 +296,7 @@ function rankCards(list, highlight, lang) {
 const routeQuery = { legend: 'from=legend-5&fs=1&to=mythic&ts=0', mythic: 'from=mythic&fs=10&to=honor&ts=25', honor: 'from=honor&fs=25&to=glory&ts=50', glory: 'from=glory&fs=50&to=immortal&ts=100', immortal: 'from=immortal&fs=100&to=immortal&ts=150' };
 function routeTiles(type, lang) {
   const en = lang === 'en';
-  return `<div class="lp-routes">${routeExamples.map(([category, stars, , , from, to, time]) => `<a class="lp-route" href="${localized('/order.html', lang)}?type=${type}${routeQuery[category] ? `&amp;${routeQuery[category]}` : ''}"><span class="lp-route__icons" aria-hidden="true"><img src="/images/ranks/${from[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><i class="fas fa-arrow-right"></i><img src="/images/ranks/${to[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span><span class="lp-route__name">${en ? from[1] : from[0]} → ${en ? to[1] : to[0]}</span><span class="lp-route__meta">${stars} ${en ? 'stars' : 'звёзд'}${time ? ` · ${en ? time[1] : time[0]}` : ''}</span><strong class="lp-route__price">${en ? 'from' : 'от'} ${money(priceOf(category, type) * stars, lang)}</strong></a>`).join('')}</div>`;
+  return `<div class="lp-routes">${routeExamples.map(([category, stars, , , from, to]) => `<a class="lp-route" href="${localized('/order.html', lang)}?type=${type}${routeQuery[category] ? `&amp;${routeQuery[category]}` : ''}"><span class="lp-route__icons" aria-hidden="true"><img src="/images/ranks/${from[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><i class="fas fa-arrow-right"></i><img src="/images/ranks/${to[2]}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></span><span class="lp-route__name">${en ? from[1] : from[0]} → ${en ? to[1] : to[0]}</span><span class="lp-route__meta">${stars} ${en ? 'stars' : 'звёзд'} · <u>${en ? 'Check duration' : 'Узнать срок'}</u></span><strong class="lp-route__price">${en ? 'from' : 'от'} ${money(priceOf(category, type) * stars, lang)}</strong></a>`).join('')}</div>`;
 }
 function fillTokens(html, lang) {
   const en = lang === 'en';
@@ -581,6 +582,15 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
         const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = post.excerpt; text.setAttribute('data-i18n-skip', ''); }
       }
     }
+    if (file === 'prices.html' || file === 'order.html') mountRising(document, file, lang, data.rising);
+    if (file === 'services.html') {
+      const info=document.querySelector('[data-boost-type="rising"] .service-features');
+      info.setAttribute('data-i18n-skip','');
+      info.previousElementSibling.setAttribute('data-i18n-skip','');
+      info.previousElementSibling.textContent=lang==='en'?'Choose account login or party play and the number of wins.':'Выберите игру со входом или в пати и нужное число побед.';
+      const labels=lang==='en'?['Stages 1–6, from 1 to 3 wins','Separate terms for the final']:['Этапы 1–6, от 1 до 3 побед','Финал по отдельным условиям'];
+      info.innerHTML=labels.map(label=>`<li><i aria-hidden="true" class="fas fa-check"></i> ${label}</li>`).join('');
+    }
     if (lang === 'en') translateDOM(document.body, file);
     document.documentElement.lang = lang;
     document.documentElement.setAttribute('data-static-locale', lang);
@@ -692,7 +702,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }
-      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = '/styles/patches.css?v=4'; document.head.append(patchStyle); }
+      if (guideOf(file).kind === 'patch' || (['hero', 'item'].includes(guideOf(file).kind) && patches)) { const patchStyle = document.createElement('link'); patchStyle.rel = 'stylesheet'; patchStyle.href = guideOf(file).kind === 'patch' ? '/styles/patches.css?v=5' : '/styles/patches.css?v=4'; document.head.append(patchStyle); }
       if (guideOf(file).kind === 'item') { const itemStyle = document.createElement('link'); itemStyle.rel = 'stylesheet'; itemStyle.href = '/styles/items.css?v=4'; document.head.append(itemStyle); }
       // Skin cards also sit on hero profiles (the Skins tab).
       if (guideOf(file).kind === 'skin' || (guideOf(file).kind === 'hero' && skins)) { const skinStyle = document.createElement('link'); skinStyle.rel = 'stylesheet'; skinStyle.href = '/styles/skins.css?v=3'; document.head.append(skinStyle); }
@@ -720,7 +730,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '38' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '33' : asset.pathname === '/js/consent.js' ? '37' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '39' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '33' : asset.pathname === '/js/consent.js' ? '37' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }

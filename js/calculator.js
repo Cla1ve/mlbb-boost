@@ -155,10 +155,6 @@ function initCalculator() {
     calculateBtn.addEventListener('click', calculatePrice);
   }
 
-  document.querySelectorAll('.rising-stage').forEach(stage => {
-    stage.addEventListener('click', () => selectRisingStage(stage));
-  });
-
   const rankFromSelect = document.getElementById('rank-from');
   const rankToSelect = document.getElementById('rank-to');
   
@@ -887,22 +883,6 @@ function selectBoostType(type) {
   updateCalibrationFields();
 }
 
-function selectRisingStage(stageElement) {
-  document.querySelectorAll('.rising-stage').forEach(s => {
-    s.classList.remove('selected');
-    s.setAttribute('aria-pressed', 'false');
-  });
-  stageElement.classList.add('selected');
-  stageElement.setAttribute('aria-pressed', 'true');
-  const button = document.querySelector('.rising-order-btn');
-  if (!button) return;
-  const stage = stageElement.dataset.stage;
-  const price = stageElement.querySelector('.stage-price')?.textContent.replace(/\s+/g, ' ').trim();
-  button.href = ownerMessageUrl(isEnglishPage()
-    ? `Hello! I'd like to order Rising, stage ${stage}${price ? ` (${price})` : ''}.`
-    : `Здравствуйте! Хочу заказать Rising, этап ${stage}${price ? ` (${price})` : ''}.`);
-}
-
 /**
  * Формирование строки ранга для API
  */
@@ -1155,7 +1135,17 @@ function displayResult(originalPrice, rankFrom, rankTo, estimatedTime, winrate, 
     }
   }
 
-  if (resultTime) resultTime.textContent = estimatedTime;
+  const start = document.getElementById('result-start');
+  const party = currentBoostType === 'party';
+  if (start) start.textContent = party
+    ? (useUsd ? 'Start within an hour' : 'Старт в течение часа')
+    : (useUsd ? 'Agree on a start time with the booster' : 'Начало согласуете с бустером');
+  if (resultTime) {
+    const duration = useUsd ? String(estimatedTime)
+      .replace(/день|дня|дней/g, 'd').replace(/часов|часа|час/g, 'h')
+      .replace(/минуты|минут|минута|мин/g, 'min').replace('уточняется','To be confirmed') : estimatedTime;
+    resultTime.textContent = party ? (useUsd ? 'Depends on your schedule' : 'Зависит от вашего графика') : duration;
+  }
   if (resultWinrate) resultWinrate.textContent = winrate;
 
   // Обновляем прогресс-шаги

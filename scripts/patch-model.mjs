@@ -2,7 +2,7 @@
 // content/patches/ru.json, and gives the pages one clean structure:
 //   live  — every patch of the live (original) server, newest first, all of them get a page;
 //   test  — test (advance) server patches from TEST_SINCE on get a page (older ones were already folded into a live patch);
-//   cycle — test patches newer than the current live patch: what is coming next;
+//   cycle — tests since the base release, including tests before a mid-cycle hotfix;
 //   heroHistory(slug) — the hero's balance changes: upcoming test changes, then live ones.
 // The source mixes balance notes with events, shop offers and mode-only tweaks. Only balance and gameplay sections are
 // shown; mode-only hero tweaks (Brawl and other arcade modes) never count as a hero's change.
@@ -104,11 +104,12 @@ export function patchModel(root, { heroes, academy, items, names }) {
           if (/hero/i.test(entry.title) || entry.type === 'info') continue;
           target = 'battlefield';
         }
-        if (hero && BALANCE.has(entry.type)) {
+        const roleChange = entry.type === 'info' && /^Role:.*>>/i.test(entry.body || '');
+        if (hero && (BALANCE.has(entry.type) || roleChange)) {
           if (group === 'revamp' || entry.type === 'rework' || (entry.type === 'new' && group !== 'heroes')) target = 'revamp';
           else if (group !== 'heroes' && group !== 'revamp') target = 'heroes';
           // In a new/revamp section the entry title says which one it is ("New Hero: Shifting Cloud - Sora", "Revamped Hero: ...").
-          const type = target !== 'revamp' ? entry.type : /new hero/i.test(entry.title) ? 'new' : /revamp/i.test(entry.title) || entry.type === 'rework' ? 'rework' : entry.type === 'new' ? (/revamp/i.test(section.title) ? 'rework' : 'new') : entry.type;
+          const type = roleChange ? 'adjust' : target !== 'revamp' ? entry.type : /new hero/i.test(entry.title) ? 'new' : /revamp/i.test(entry.title) || entry.type === 'rework' ? 'rework' : entry.type === 'new' ? (/revamp/i.test(section.title) ? 'rework' : 'new') : entry.type;
           record.type = type;
           heroChanges.push({ hero, type, entry: record });
         }
@@ -131,7 +132,26 @@ export function patchModel(root, { heroes, academy, items, names }) {
   const live = all.filter(patch => patch.server === 'live' && patch.released >= LIVE_SINCE).sort(byDate);
   const test = all.filter(patch => patch.server === 'test' && patch.released >= TEST_SINCE).sort(byDate);
   const current = live[0];
-  const cycle = test.filter(patch => patch.released > (current?.released || ''));
+  // The Dec 2 adjustment is a hotfix of 2.2.23. Keep the Nov 11 base as the boundary.
+  const baseVersion = current?.version.match(/^\d+\.\d+\.\d+/)?.[0];
+  const baseLive = live.find(patch => patch.version === baseVersion) || current;
+  const cycle = test.filter(patch => patch.released > (baseLive?.released || ''));
+  // Review at the level of a particular test note. Freya's Nov 19 changes are distinct
+  // from her Nov 26 damage-to-creeps buff. Never remove a hero from future tests by name.
+  const resolved = new Map();
+  if (live.some(p => p.source.slug === '2026-12-02-original')) {
+    for (const slug of ['freya','mathilda','joy','franco','popol-and-kupa'])
+      resolved.set('2.2.36/'+slug,'live');
+  }
+  if (test.some(p => p.version === '2.2.38')) {
+    resolved.set('2.2.38/popol-and-kupa','live');
+    for (const v of ['2.2.32','2.2.34','2.2.36','2.2.38']) resolved.set(v+'/ixia','reverted');
+    // Earlier test values for Popol were superseded when his skill was replaced.
+    resolved.set('2.2.32/popol-and-kupa','superseded');
+  }
+  const inReview = (patch,change) => cycle.includes(patch) &&
+    !resolved.has(patch.version+'/'+change.hero.slug);
+  const reviewChanges = patch => patch.heroChanges.filter(change=>inReview(patch,change));
   const published = [...live, ...test];
   // Full patch (system and fixes too) only where it still matters: the live patch in force and test patches.
   for (const patch of published) patch.full = patch === current || patch.server === 'test';
@@ -164,5 +184,5 @@ export function patchModel(root, { heroes, academy, items, names }) {
     return [...new Set(out.filter(Boolean))];
   };
 
-  return { all, live, test, cycle, current, published, history, memory, titleRu, shown, missing, ctxFor, TYPES, ruLabel, ruText, ruValue };
+  return { all, live, test, cycle, baseLive, inReview, reviewChanges, current, published, history, memory, titleRu, shown, missing, ctxFor, TYPES, ruLabel, ruText, ruValue };
 }

@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.90**July 2, 2026_▲_BuffSlightly increased Nolan's sustainability.](https://boostmlbb.ru/en/patches/2-1-90.html#nolan)
+[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#nolan)[**Patch 2.1.90**July 2, 2026_▲_BuffSlightly increased Nolan's sustainability.](https://boostmlbb.ru/en/patches/2-1-90.html#nolan)
 
 ### More assassins on this lane
 
@@ -367,6 +367,18 @@ Nolan slashes at the target location 3 times, dealing 120 (+0.5 Extra Physical A
 
 ## Nolan patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#nolan)November 26, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/nolan-0.webp)Passive_▼_
+
+-   Rift Explosion base damage240→210
+
+#### ![](/images/mlbb/skills/nolan-1.webp)Skill 1_▼_
+
+-   Base damage230–480→230–430
+
 #### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#nolan)July 2, 2026_▲_Buff
 
 Slightly increased Nolan's sustainability.
@@ -522,4 +534,4 @@ A full build: Magic Boots, Hunter Strike, Sky Piercer, Blade of Despair, Malefic
 
 When was Nolan last changed?
 
-In patch 2.1.90 (July 2, 2026) Nolan was buffed.
+In patch 2.1.90 (July 2, 2026) Nolan was buffed. The test server (2.2.36) includes a nerf under review.

@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.88**June 17, 2026_▼_NerfNew: Damage Dealt -6%](https://boostmlbb.ru/en/patches/2-1-88.html#alice)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#alice)[**Patch 2.1.88**June 17, 2026_▼_NerfNew: Damage Dealt -6%](https://boostmlbb.ru/en/patches/2-1-88.html#alice)
 
 ### More tanks on this lane
 
@@ -360,6 +360,19 @@ While charging her Ultimate, Alice cannot use any hero skills other than Scarlet
 
 ## Alice patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#alice)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/alice-2.webp)Skill 2_▲_
+
+-   Base Damage350/390/430/470/510/550→300/360/430/510/600/700
+
+#### ![](/images/mlbb/skills/alice-3.webp)Ultimate_◆_
+
+-   Base Damage500/600/700→475/650/950
+-   Damage Based on Extra HP20%→15%
+
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#alice)June 17, 2026_▼_Nerf
 
 New: Damage Dealt -6%
@@ -465,4 +478,4 @@ A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ic
 
 When was Alice last changed?
 
-In patch 2.1.88 (June 17, 2026) Alice was nerfed.
+In patch 2.1.88 (June 17, 2026) Alice was nerfed. The test server (2.2.34) includes a buff under review.

@@ -73,12 +73,9 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
-### Best teammates for Guinevere
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/thamuz.webp)Thamuz+1.9%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/aulus.webp)Aulus+1.7%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/lukas.webp)Lukas+1.7%](https://boostmlbb.ru/en/heroes/lukas.html)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#guinevere)
 
 ### More fighters on this lane
 
@@ -300,6 +297,18 @@ Airborne enemies hit will be knocked airborne again, up to 8 additional times.
 
 ## Guinevere patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#guinevere)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/guinevere-1.webp)Skill 1_▲_
+
+-   Base Damage300/345/390/435/480/525→280/325/380/445/520/605
+
+#### ![](/images/mlbb/skills/guinevere-3.webp)Ultimate_▲_
+
+-   Total Base Damage880/1,100/1,320→880/1,210/1,760
+
 Guinevere has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
@@ -368,3 +377,7 @@ Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the
 What is the best build for Guinevere?
 
 A full build: Magic Boots, Concentrated Energy, Queen's Wings, Winter Crown, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.39% of matches.
+
+When was Guinevere last changed?
+
+The test server (2.2.34) includes a buff under review.

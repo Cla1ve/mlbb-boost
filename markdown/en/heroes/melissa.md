@@ -362,7 +362,7 @@ The field will move with Melissa once, when she's about to move out of the bound
 
 ## Melissa patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#melissa)December 4, 2026_▲_Buff
 
@@ -558,4 +558,4 @@ A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Mal
 
 When was Melissa last changed?
 
-In patch 2.2.23 (November 11, 2026) Melissa was buffed. The test server (2.2.38) already has another buff coming.
+In patch 2.2.23 (November 11, 2026) Melissa was buffed. The test server (2.2.38) includes a buff under review.

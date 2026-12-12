@@ -1,6 +1,6 @@
 ---
 title: "MLBB patch 2.2.23 (Dec 2): update notes, buffs, nerfs and test server"
-description: "The current Mobile Legends patch is 2.2.23 (Dec 2) (December 2, 2026): who was buffed and nerfed, plus what the test server brings next."
+description: "The current Mobile Legends patch is 2.2.23 (Dec 2) (December 2, 2026): who was buffed and nerfed, plus changes being tested."
 canonical: https://boostmlbb.ru/en/patches/
 language: en
 ---
@@ -17,33 +17,71 @@ Live server 2.2.23 (Dec 2) · test server 2.2.38
 -   _▼_**3**nerfs
 -   _◆_**3**adjusted](https://boostmlbb.ru/en/patches/test/2-2-38.html)
 
-## Coming in the next patch
+## Changes being tested for the next patch
 
 [All test server changes](https://boostmlbb.ru/en/patches/test/)
 
-### _▲_Buffs**9**
+[2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html) · [2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html) · [2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html) · [2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html)
 
+Each hero shows the latest test change. Select a hero to see the history. Changes may be revised or dropped before release.
+
+Some changes went live on December 2, including buffs to Joy and Franco. The Ixia experiment was reverted in test patch 2.2.38.
+
+### _✦_New heroes**1**
+
+-   [![](/images/patches/heroes/noctis.webp)Noctis2.2.36](https://boostmlbb.ru/en/patches/test/#noctis)
+
+### _▲_Buffs**22**
+
+-   [![](/images/heroes/x-borg.webp)X.Borg2.2.38](https://boostmlbb.ru/en/patches/test/#x-borg)
+-   [![](/images/heroes/silvanna.webp)Silvanna2.2.34](https://boostmlbb.ru/en/patches/test/#silvanna)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong2.2.34](https://boostmlbb.ru/en/patches/test/#yu-zhong)
+-   [![](/images/heroes/phoveus.webp)Phoveus2.2.34](https://boostmlbb.ru/en/patches/test/#phoveus)
+-   [![](/images/heroes/arlott.webp)Arlott2.2.34](https://boostmlbb.ru/en/patches/test/#arlott)
+-   [![](/images/heroes/cici.webp)Cici2.2.38](https://boostmlbb.ru/en/patches/test/#cici)
+-   [![](/images/heroes/alice.webp)Alice2.2.34](https://boostmlbb.ru/en/patches/test/#alice)
+-   [![](/images/heroes/zilong.webp)Zilong2.2.34](https://boostmlbb.ru/en/patches/test/#zilong)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu2.2.34](https://boostmlbb.ru/en/patches/test/#lapu-lapu)
+-   [![](/images/heroes/uranus.webp)Uranus2.2.34](https://boostmlbb.ru/en/patches/test/#uranus)
+-   [![](/images/heroes/aldous.webp)Aldous2.2.34](https://boostmlbb.ru/en/patches/test/#aldous)
+-   [![](/images/heroes/thamuz.webp)Thamuz2.2.34](https://boostmlbb.ru/en/patches/test/#thamuz)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar2.2.34](https://boostmlbb.ru/en/patches/test/#minsitthar)
+-   [![](/images/heroes/guinevere.webp)Guinevere2.2.34](https://boostmlbb.ru/en/patches/test/#guinevere)
+-   [![](/images/heroes/terizla.webp)Terizla2.2.34](https://boostmlbb.ru/en/patches/test/#terizla)
+-   [![](/images/heroes/lancelot.webp)Lancelot2.2.38](https://boostmlbb.ru/en/patches/test/#lancelot)
+-   [![](/images/heroes/benedetta.webp)Benedetta2.2.36](https://boostmlbb.ru/en/patches/test/#benedetta)
 -   [![](/images/heroes/masha.webp)Masha2.2.38](https://boostmlbb.ru/en/patches/test/#masha)
 -   [![](/images/heroes/lukas.webp)Lukas2.2.38](https://boostmlbb.ru/en/patches/test/#lukas)
--   [![](/images/heroes/x-borg.webp)X.Borg2.2.38](https://boostmlbb.ru/en/patches/test/#x-borg)
--   [![](/images/heroes/cici.webp)Cici2.2.38](https://boostmlbb.ru/en/patches/test/#cici)
--   [![](/images/heroes/lancelot.webp)Lancelot2.2.38](https://boostmlbb.ru/en/patches/test/#lancelot)
 -   [![](/images/heroes/melissa.webp)Melissa2.2.38](https://boostmlbb.ru/en/patches/test/#melissa)
 -   [![](/images/heroes/wanwan.webp)Wanwan2.2.38](https://boostmlbb.ru/en/patches/test/#wanwan)
 -   [![](/images/heroes/natan.webp)Natan2.2.38](https://boostmlbb.ru/en/patches/test/#natan)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa2.2.38](https://boostmlbb.ru/en/patches/test/#popol-and-kupa)
 
-### _▼_Nerfs**3**
+### _▼_Nerfs**10**
 
+-   [![](/images/heroes/atlas.webp)Atlas2.2.32](https://boostmlbb.ru/en/patches/test/#atlas)
 -   [![](/images/heroes/barats.webp)Barats2.2.38](https://boostmlbb.ru/en/patches/test/#barats)
+-   [![](/images/heroes/paquito.webp)Paquito2.2.34](https://boostmlbb.ru/en/patches/test/#paquito)
+-   [![](/images/heroes/edith.webp)Edith2.2.36](https://boostmlbb.ru/en/patches/test/#edith)
+-   [![](/images/heroes/ruby.webp)Ruby2.2.36](https://boostmlbb.ru/en/patches/test/#ruby)
+-   [![](/images/heroes/jawhead.webp)Jawhead2.2.36](https://boostmlbb.ru/en/patches/test/#jawhead)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda2.2.36](https://boostmlbb.ru/en/patches/test/#esmeralda)
+-   [![](/images/heroes/nolan.webp)Nolan2.2.36](https://boostmlbb.ru/en/patches/test/#nolan)
 -   [![](/images/heroes/obsidia.webp)Obsidia2.2.38](https://boostmlbb.ru/en/patches/test/#obsidia)
 -   [![](/images/heroes/kalea.webp)Kalea2.2.38](https://boostmlbb.ru/en/patches/test/#kalea)
 
-### _◆_Changes**3**
+### _◆_Other changes**11**
 
 -   [![](/images/heroes/natalia.webp)Natalia2.2.38](https://boostmlbb.ru/en/patches/test/#natalia)
+-   [![](/images/patches/heroes/dori.webp)Dori2.2.32](https://boostmlbb.ru/en/patches/test/#dori)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca2.2.32](https://boostmlbb.ru/en/patches/test/#gatotkaca)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth2.2.36](https://boostmlbb.ru/en/patches/test/#dyrroth)
+-   [![](/images/heroes/sora.webp)Sora2.2.34](https://boostmlbb.ru/en/patches/test/#sora)
+-   [![](/images/heroes/freya.webp)Freya2.2.34](https://boostmlbb.ru/en/patches/test/#freya)
+-   [![](/images/heroes/sun.webp)Sun2.2.36](https://boostmlbb.ru/en/patches/test/#sun)
+-   [![](/images/heroes/chou.webp)Chou2.2.36](https://boostmlbb.ru/en/patches/test/#chou)
 -   [![](/images/heroes/argus.webp)Argus2.2.38](https://boostmlbb.ru/en/patches/test/#argus)
--   [![](/images/heroes/ixia.webp)Ixia2.2.38](https://boostmlbb.ru/en/patches/test/#ixia)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn2.2.36](https://boostmlbb.ru/en/patches/test/#fredrinn)
+-   [![](/images/heroes/angela.webp)Angela2.2.36](https://boostmlbb.ru/en/patches/test/#angela)
 
 ## All live server patches
 
@@ -161,11 +199,11 @@ What is the current MLBB patch?
 
 When is the next patch?
 
-MOONTON does not announce dates in advance. Big patches come about once a month: September 16, October 14, November 11 and December 2. The test server shows what they will bring.
+The timing and contents depend on testing. See the live server notes for confirmed changes.
 
 What is the MLBB test server?
 
-The Advance Server is a separate game client where MOONTON tries new heroes and balance changes first. It gets a patch almost every week; the changes reach the live server with the next big update, sometimes with different numbers.
+The Advance Server is a separate game client where MOONTON tries new heroes and balance changes first. It gets a patch almost every week; some changes are revised or dropped.
 
 Who was buffed in 2.2.23 (Dec 2)?
 

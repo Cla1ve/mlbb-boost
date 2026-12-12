@@ -143,43 +143,31 @@ In party 320 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100)
 
-![Rising](/images/ranks/rising.webp)
+![](/images/ranks/rising.webp)
 
 ## Rising boost
 
-Prices for each stage
+Mode
 
-1
+Account loginParty
 
-Stage 1 000 ₽
+Wins needed
 
-2
+123
 
-Stage 1 200 ₽
+Stage 1**800 ₽**Stage 2**900 ₽**Stage 3**1 000 ₽**Stage 4**1 500 ₽**Stage 5**1 400 ₽**Stage 6**1 600 ₽**
 
-3
+[Order on Telegram ↗](https://t.me/Cla1ve)
 
-Stage 1 400 ₽
+**Final · Division Championship**
 
-4
+The 6,600 ₽ deposit covers the first 6 stages over two match days. Each following match day is billed separately.
 
-Stage 1 600 ₽
+Final pricing
 
-5
+Before the top 4, each stage costs 1,100 ₽. Top 4 and semifinal stages cost 2,200 ₽ each. The final costs 2,200 ₽ plus 4,000 ₽ for a win. First place is not guaranteed.
 
-Stage 1 800 ₽
-
-6
-
-Stage 2 200 ₽
-
-7
-
-Stage 3 000 ₽
-
-To confirm the price and order a Rising boost, contact us directly:
-
-[Message @Cla1ve](https://t.me/Cla1ve)
+[Ask about the final ↗](<https://t.me/Cla1ve?text=Hello! I would like to discuss the Rising final and deposit.>)
 
 The final price depends on your route and boost type. Use the [calculator](https://boostmlbb.ru/en/order.html) for an exact quote.
 

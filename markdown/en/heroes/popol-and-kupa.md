@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverThe patch notes say this change is already live on all servers.](https://boostmlbb.ru/en/patches/test/2-2-38.html#popol-and-kupa)[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#popol-and-kupa)
+[**Patch 2.2.23 (Dec 2)**December 2, 2026_▲_Buff](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#popol-and-kupa)
 
 ### More marksmen on this lane
 
@@ -295,16 +295,6 @@ During this time, Kupa turns into Alpha Wolf Form.
 
 ## Popol and Kupa patch history
 
-Test servernot in the game yet
-
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#popol-and-kupa)December 4, 2026_▲_Buff
-
-The patch notes say this change is already live on all servers.
-
-#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▲_
-
--   Spear base damage120–180→150–210
-
 #### [Patch 2.2.23 (Dec 2)](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html#popol-and-kupa)December 2, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/popol-and-kupa-1.webp)Skill 1_▲_
@@ -466,4 +456,4 @@ A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of D
 
 When was Popol and Kupa last changed?
 
-In patch 2.2.23 (Dec 2) (December 2, 2026) Popol and Kupa was buffed. The test server (2.2.38) already has another buff coming.
+In patch 2.2.23 (Dec 2) (December 2, 2026) Popol and Kupa was buffed.

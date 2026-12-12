@@ -277,13 +277,31 @@ After 3s, his mecha suit detonates, dealing 300 (+ 15% target's Max HP) True Dam
 
 ## X.Borg patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#x-borg)December 4, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/x-borg-3.webp)Ultimate_▲_
 
 -   Base damage24/33/48→40/55/80
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#x-borg)November 26, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)Skill 1_▲_
+
+-   Base damage50/65/85/110/140/175→60/75/95/120/150/185
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#x-borg)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/x-borg-1.webp)Skill 1_▲_
+
+-   Base Damage25/40/55/70/85/100→50/65/85/110/140/175
+-   Physical Bonus60% Physical Attack→40% Physical Attack
+
+#### ![](/images/mlbb/skills/x-borg-3.webp)Ultimate_◆_
+
+-   Damage per Fire Slash90/100/110 (+ 60% Extra Physical Attack) (+ 45% Magic Power)→24/33/48 (+ 40% Total Physical Attack) (+ 40% Magic Power)
+-   Explosion Base True Damage300/500/700→300/500/800
 
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#x-borg)June 17, 2026_▲_Buff
 
@@ -398,4 +416,4 @@ A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Ora
 
 When was X.Borg last changed?
 
-In patch 2.1.88 (June 17, 2026) X.Borg was buffed. The test server (2.2.38) already has another buff coming.
+In patch 2.1.88 (June 17, 2026) X.Borg was buffed. The test server (2.2.38) includes a buff under review.

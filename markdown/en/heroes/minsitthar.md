@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.90**July 2, 2026_▲_BuffReduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)[**Patch 2.1.90**July 2, 2026_▲_BuffReduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)
 
 ### More fighters on this lane
 
@@ -326,6 +326,18 @@ Enemies in the field are slowed by 30% and cannot use movement skills.
 
 ## Minsitthar patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/minsitthar-0.webp)Passive_▲_
+
+-   Detonation Damage400 (+ 6% of own Max HP)→300 (+ 20 \* Hero Level) (+ 6% of own Max HP)
+
+#### ![](/images/mlbb/skills/minsitthar-2.webp)Skill 2_▲_
+
+-   Skill and Enhanced Basic Attack Base Damage100/120/140/160/180/200→100/120/145/175/210/250
+
 #### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)July 2, 2026_▲_Buff
 
 Reduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.
@@ -462,4 +474,4 @@ A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, S
 
 When was Minsitthar last changed?
 
-In patch 2.1.90 (July 2, 2026) Minsitthar was buffed.
+In patch 2.1.90 (July 2, 2026) Minsitthar was buffed. The test server (2.2.34) includes a buff under review.

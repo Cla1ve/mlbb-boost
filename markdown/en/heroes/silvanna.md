@@ -73,12 +73,9 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
-### Best teammates for Silvanna
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
--   [![](/images/heroes/hilda.webp)Hilda+2.6%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.1%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+2.0%](https://boostmlbb.ru/en/heroes/khaleed.html)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)
 
 ### More fighters on this lane
 
@@ -282,6 +279,18 @@ Silvanna gains 100% Attack Speed and 40% Lifesteal when in the Circle.
 
 ## Silvanna patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/silvanna-2.webp)Skill 2_▲_
+
+-   Base Damage165/183/201/219/237/255→150/170/195/225/260/300
+
+#### ![](/images/mlbb/skills/silvanna-3.webp)Ultimate_▲_
+
+-   Base Damage350/500/650→350/500/700
+
 Silvanna has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
@@ -358,3 +367,7 @@ Tier D, #93 of 133 heroes and #31 among fighters. In professional games over the
 What is the best build for Silvanna?
 
 A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.83% of matches.
+
+When was Silvanna last changed?
+
+The test server (2.2.34) includes a buff under review.

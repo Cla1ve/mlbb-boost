@@ -40,5 +40,14 @@ for (const patch of model.published) {
   // Mode-only tweaks (Brawl) never count as a hero's balance change.
   for (const [group, records] of Object.entries(patch.groups)) for (const record of records) assert(!/brawl/i.test(record.title) || group !== 'heroes', `${patch.id}: Brawl entry in heroes`);
 }
-assert(model.cycle.every(patch => patch.server === 'test' && patch.released > model.current.released), 'the upcoming cycle is newer than the live patch');
+assert(model.cycle.every(patch => patch.server === 'test' && patch.released > model.baseLive.released));
+if (model.current.version === '2.2.23 (Dec 2)' && model.test.some(p=>p.version==='2.2.38')) {
+  assert.equal(model.baseLive.version,'2.2.23');
+  const slugs = v => model.reviewChanges(model.cycle.find(p=>p.version===v)).map(c=>c.hero.slug);
+  assert(slugs('2.2.32').includes('atlas'));
+  assert(slugs('2.2.34').includes('freya'));
+  assert(slugs('2.2.36').includes('noctis') && !slugs('2.2.36').includes('freya'));
+  assert(!slugs('2.2.38').includes('popol-and-kupa'));
+  assert(!model.cycle.flatMap(model.reviewChanges).some(c=>c.hero.slug==='ixia'));
+}
 console.log(`Patch notes: parsing, Russian values and skills, ${model.published.length} published patches checked.`);

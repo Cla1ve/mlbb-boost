@@ -269,13 +269,34 @@ After a short delay, Lancelot performs an executioner's strike in the target dir
 
 ## Lancelot patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#lancelot)December 4, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▲_
 
 -   Damage bonus applies toSkills only→Skills and Basic Attacks
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lancelot)November 26, 2026_▲_Buff
+
+Lancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.
+
+#### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▼_
+
+-   Damage bonus applies toAll damage→Skill damage only
+
+#### ![](/images/mlbb/skills/lancelot-1.webp)Skill 1_▲_
+
+-   Cooldown14–10s→10–8s
+
+#### ![](/images/mlbb/skills/lancelot-2.webp)Skill 2_▲_
+
+-   Base damage220–370→220–420
+
+#### ![](/images/mlbb/skills/lancelot-3.webp)Ultimate_▲_
+
+-   Cooldown36–28s→27–21s
+-   Base damage350–500→300–500
 
 Lancelot has not changed on the live server since November 4, 2025.
 
@@ -390,4 +411,4 @@ A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Que
 
 When was Lancelot last changed?
 
-The test server (2.2.38) already has another buff coming.
+The test server (2.2.38) includes a buff under review.

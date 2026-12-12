@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.90**July 2, 2026_▼_NerfSlightly reduced Fredrinn's jungle clear speed and early-game durability.](https://boostmlbb.ru/en/patches/2-1-90.html#fredrinn)
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#fredrinn)[**Patch 2.1.90**July 2, 2026_▼_NerfSlightly reduced Fredrinn's jungle clear speed and early-game durability.](https://boostmlbb.ru/en/patches/2-1-90.html#fredrinn)
 
 ### More tanks on this lane
 
@@ -322,6 +322,12 @@ This skill costs 3 Combo Points.
 
 ## Fredrinn patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#fredrinn)November 26, 2026_◆_Adjusted
+
+-   RoleFighter / Tank→Tank / Fighter
+
 #### [Patch 2.1.90](https://boostmlbb.ru/en/patches/2-1-90.html#fredrinn)July 2, 2026_▼_Nerf
 
 Slightly reduced Fredrinn's jungle clear speed and early-game durability.
@@ -491,4 +497,4 @@ A full build: Tough Boots, War Axe, Brute Force Breastplate, Queen's Wings, Chas
 
 When was Fredrinn last changed?
 
-In patch 2.1.90 (July 2, 2026) Fredrinn was nerfed.
+In patch 2.1.90 (July 2, 2026) Fredrinn was nerfed. The test server (2.2.36) includes a adjusted under review.

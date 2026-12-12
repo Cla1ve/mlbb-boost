@@ -366,13 +366,24 @@ During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the 
 
 ## Cici patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#cici)December 4, 2026_▲_Buff
 
 #### ![](/images/mlbb/skills/cici-1.webp)Skill 1_▲_
 
 -   Base damage50/56/64/74/86/100→65/70/76/83/91/100
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#cici)November 19, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/cici-1.webp)Skill 1_◆_
+
+-   Base Damage65/70/75/80/85/90→50/56/64/74/86/100
+-   Damage Based on Target's Max HP3.5%/3.8%/4.1%/4.4%/4.7%/5%→3%/3.3%/3.7%/4.2%/4.8%/5.5%
+
+#### ![](/images/mlbb/skills/cici-3.webp)Ultimate_▼_
+
+-   Second Hit Damage Ratio (Single Target)25%/35%/45%→25%/32.5%/45%
 
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#cici)September 16, 2026_▲_Buff
 
@@ -575,4 +586,4 @@ A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Orac
 
 When was Cici last changed?
 
-In patch 2.2.16 (September 16, 2026) Cici was buffed. The test server (2.2.38) already has another buff coming.
+In patch 2.2.16 (September 16, 2026) Cici was buffed. The test server (2.2.38) includes a buff under review.

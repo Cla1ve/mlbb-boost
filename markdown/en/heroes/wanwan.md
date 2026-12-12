@@ -303,7 +303,7 @@ Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit 
 
 ## Wanwan patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#wanwan)December 4, 2026_▲_Buff
 
@@ -406,4 +406,4 @@ A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold
 
 When was Wanwan last changed?
 
-In patch 2.1.67 (April 22, 2026) Wanwan was buffed. The test server (2.2.38) already has another buff coming.
+In patch 2.1.67 (April 22, 2026) Wanwan was buffed. The test server (2.2.38) includes a buff under review.

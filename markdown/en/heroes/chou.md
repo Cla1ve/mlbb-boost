@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.67a**May 14, 2026_▲_BuffWe've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can…](https://boostmlbb.ru/en/patches/2-1-67a.html#chou)
+[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#chou)[**Patch 2.1.67a**May 14, 2026_▲_BuffWe've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can…](https://boostmlbb.ru/en/patches/2-1-67a.html#chou)
 
 ### More fighters on this lane
 
@@ -352,6 +352,25 @@ Cast the skill again to chase up the target, dealing a total of 480 (+2.4 Extra 
 
 ## Chou patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#chou)November 26, 2026_◆_Adjusted
+
+#### ![](/images/mlbb/skills/chou-0.webp)Passive_◆_
+
+-   Enhanced Basic Attack damage180% Total Physical Attack→120 + (16 × hero level) (+100% Total Physical Attack)
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#chou)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/chou-1.webp)Skill 1_▲_
+
+-   Base Damage Per Hit180/200/220/240/260/280→165/190/220/255/295/340
+
+#### ![](/images/mlbb/skills/chou-3.webp)Ultimate_◆_
+
+-   Roundhouse Kick Damage400/500/600 (+ 200% Extra Physical Attack)→175/240/350 (+ 160% Total Physical Attack)
+-   Chase Damage480/580/680 (+ 240% Extra Physical Attack)→215/280/390 (+ 200% Total Physical Attack)
+
 #### [Patch 2.1.67a](https://boostmlbb.ru/en/patches/2-1-67a.html#chou)May 14, 2026_▲_Buff
 
 We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack.
@@ -434,4 +453,4 @@ A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Bat
 
 When was Chou last changed?
 
-In patch 2.1.67a (May 14, 2026) Chou was buffed.
+In patch 2.1.67a (May 14, 2026) Chou was buffed. The test server (2.2.36) includes a adjusted under review.

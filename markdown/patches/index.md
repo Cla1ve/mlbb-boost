@@ -1,6 +1,6 @@
 ---
 title: "Патч MLBB 2.2.23 (Dec 2): обновление, баффы и нерфы, тестовый сервер"
-description: "Текущий патч Mobile Legends — 2.2.23 (Dec 2) от 2 декабря 2026: кого усилили и ослабили. Тестовый сервер 2.2.38: что придёт в следующем обновлении. Все патчи с цифрами «было → стало»."
+description: "Текущий патч Mobile Legends — 2.2.23 (Dec 2) от 2 декабря 2026: кого усилили и ослабили. Тестовый сервер 2.2.38: какие изменения проверяют сейчас. Все патчи с цифрами «было → стало»."
 canonical: https://boostmlbb.ru/patches/
 language: ru
 ---
@@ -17,33 +17,71 @@ language: ru
 -   _▼_**3**нерфа
 -   _◆_**3**изменения](https://boostmlbb.ru/patches/test/2-2-38.html)
 
-## Что придёт в следующем патче
+## Что тестируют перед следующим патчем
 
 [Все изменения тестового сервера](https://boostmlbb.ru/patches/test/)
 
-### _▲_Усилят**9**
+[2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html) · [2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html) · [2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html) · [2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html)
 
+У каждого героя указана последняя правка на тестовом сервере. Нажмите на героя, чтобы увидеть историю. До выхода в игру изменения могут поменять или отменить.
+
+2 декабря часть правок уже вышла на основном сервере, в том числе усиления Джой и Франко. Изменения Иксии отменили в тесте 2.2.38.
+
+### _✦_Новые герои**1**
+
+-   [![](/images/patches/heroes/noctis.webp)Ноктис2.2.36](https://boostmlbb.ru/patches/test/#noctis)
+
+### _▲_Усиления**22**
+
+-   [![](/images/heroes/x-borg.webp)Икс.Борг2.2.38](https://boostmlbb.ru/patches/test/#x-borg)
+-   [![](/images/heroes/silvanna.webp)Сильвана2.2.34](https://boostmlbb.ru/patches/test/#silvanna)
+-   [![](/images/heroes/yu-zhong.webp)Чонг2.2.34](https://boostmlbb.ru/patches/test/#yu-zhong)
+-   [![](/images/heroes/phoveus.webp)Фовиус2.2.34](https://boostmlbb.ru/patches/test/#phoveus)
+-   [![](/images/heroes/arlott.webp)Арлотт2.2.34](https://boostmlbb.ru/patches/test/#arlott)
+-   [![](/images/heroes/cici.webp)Чичи2.2.38](https://boostmlbb.ru/patches/test/#cici)
+-   [![](/images/heroes/alice.webp)Алиса2.2.34](https://boostmlbb.ru/patches/test/#alice)
+-   [![](/images/heroes/zilong.webp)Зилонг2.2.34](https://boostmlbb.ru/patches/test/#zilong)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу2.2.34](https://boostmlbb.ru/patches/test/#lapu-lapu)
+-   [![](/images/heroes/uranus.webp)Уранус2.2.34](https://boostmlbb.ru/patches/test/#uranus)
+-   [![](/images/heroes/aldous.webp)Алдос2.2.34](https://boostmlbb.ru/patches/test/#aldous)
+-   [![](/images/heroes/thamuz.webp)Тамуз2.2.34](https://boostmlbb.ru/patches/test/#thamuz)
+-   [![](/images/heroes/minsitthar.webp)Минситтар2.2.34](https://boostmlbb.ru/patches/test/#minsitthar)
+-   [![](/images/heroes/guinevere.webp)Гвиневра2.2.34](https://boostmlbb.ru/patches/test/#guinevere)
+-   [![](/images/heroes/terizla.webp)Тэризла2.2.34](https://boostmlbb.ru/patches/test/#terizla)
+-   [![](/images/heroes/lancelot.webp)Ланселот2.2.38](https://boostmlbb.ru/patches/test/#lancelot)
+-   [![](/images/heroes/benedetta.webp)Бенедетта2.2.36](https://boostmlbb.ru/patches/test/#benedetta)
 -   [![](/images/heroes/masha.webp)Маша2.2.38](https://boostmlbb.ru/patches/test/#masha)
 -   [![](/images/heroes/lukas.webp)Лукас2.2.38](https://boostmlbb.ru/patches/test/#lukas)
--   [![](/images/heroes/x-borg.webp)Икс.Борг2.2.38](https://boostmlbb.ru/patches/test/#x-borg)
--   [![](/images/heroes/cici.webp)Чичи2.2.38](https://boostmlbb.ru/patches/test/#cici)
--   [![](/images/heroes/lancelot.webp)Ланселот2.2.38](https://boostmlbb.ru/patches/test/#lancelot)
 -   [![](/images/heroes/melissa.webp)Мелисса2.2.38](https://boostmlbb.ru/patches/test/#melissa)
 -   [![](/images/heroes/wanwan.webp)Ванван2.2.38](https://boostmlbb.ru/patches/test/#wanwan)
 -   [![](/images/heroes/natan.webp)Натан2.2.38](https://boostmlbb.ru/patches/test/#natan)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа2.2.38](https://boostmlbb.ru/patches/test/#popol-and-kupa)
 
-### _▼_Ослабят**3**
+### _▼_Ослабления**10**
 
+-   [![](/images/heroes/atlas.webp)Атлас2.2.32](https://boostmlbb.ru/patches/test/#atlas)
 -   [![](/images/heroes/barats.webp)Бартс2.2.38](https://boostmlbb.ru/patches/test/#barats)
+-   [![](/images/heroes/paquito.webp)Пакито2.2.34](https://boostmlbb.ru/patches/test/#paquito)
+-   [![](/images/heroes/edith.webp)Эдит2.2.36](https://boostmlbb.ru/patches/test/#edith)
+-   [![](/images/heroes/ruby.webp)Руби2.2.36](https://boostmlbb.ru/patches/test/#ruby)
+-   [![](/images/heroes/jawhead.webp)Кусака2.2.36](https://boostmlbb.ru/patches/test/#jawhead)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда2.2.36](https://boostmlbb.ru/patches/test/#esmeralda)
+-   [![](/images/heroes/nolan.webp)Нолан2.2.36](https://boostmlbb.ru/patches/test/#nolan)
 -   [![](/images/heroes/obsidia.webp)Обсидия2.2.38](https://boostmlbb.ru/patches/test/#obsidia)
 -   [![](/images/heroes/kalea.webp)Калеа2.2.38](https://boostmlbb.ru/patches/test/#kalea)
 
-### _◆_Изменят**3**
+### _◆_Другие правки**11**
 
 -   [![](/images/heroes/natalia.webp)Наталья2.2.38](https://boostmlbb.ru/patches/test/#natalia)
+-   [![](/images/patches/heroes/dori.webp)Дори2.2.32](https://boostmlbb.ru/patches/test/#dori)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача2.2.32](https://boostmlbb.ru/patches/test/#gatotkaca)
+-   [![](/images/heroes/dyrroth.webp)Дариус2.2.36](https://boostmlbb.ru/patches/test/#dyrroth)
+-   [![](/images/heroes/sora.webp)Сора2.2.34](https://boostmlbb.ru/patches/test/#sora)
+-   [![](/images/heroes/freya.webp)Фрейя2.2.34](https://boostmlbb.ru/patches/test/#freya)
+-   [![](/images/heroes/sun.webp)Сан2.2.36](https://boostmlbb.ru/patches/test/#sun)
+-   [![](/images/heroes/chou.webp)Чу2.2.36](https://boostmlbb.ru/patches/test/#chou)
 -   [![](/images/heroes/argus.webp)Аргус2.2.38](https://boostmlbb.ru/patches/test/#argus)
--   [![](/images/heroes/ixia.webp)Иксия2.2.38](https://boostmlbb.ru/patches/test/#ixia)
+-   [![](/images/heroes/fredrinn.webp)Фредрин2.2.36](https://boostmlbb.ru/patches/test/#fredrinn)
+-   [![](/images/heroes/angela.webp)Ангела2.2.36](https://boostmlbb.ru/patches/test/#angela)
 
 ## Все патчи основного сервера
 
@@ -161,11 +199,11 @@ language: ru
 
 Когда выйдет следующий патч?
 
-MOONTON заранее дату не объявляет. Крупные патчи выходят примерно раз в месяц: 16 сентября, 14 октября, 11 ноября и 2 декабря. Что в них придёт, видно по тестовому серверу.
+Сроки и состав обновления зависят от результатов тестов. Подтверждённые правки смотрите в патчах основного сервера.
 
 Что такое тестовый сервер MLBB?
 
-Advance Server — отдельный клиент игры, где MOONTON заранее проверяет новых героев и изменения баланса. Патчи там выходят почти каждую неделю, а до основного сервера изменения доходят в следующем крупном обновлении, иногда с другими цифрами.
+Advance Server — отдельный клиент игры, где MOONTON заранее проверяет новых героев и изменения баланса. Патчи там выходят почти каждую неделю, часть правок затем меняют или отменяют.
 
 Кого усилили в патче 2.2.23 (Dec 2)?
 

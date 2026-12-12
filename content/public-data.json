@@ -282,6 +282,38 @@
       "unit": "star"
     }
   ],
+  "rising": [
+    {
+      "stage": 1,
+      "login": 800,
+      "party": 1100
+    },
+    {
+      "stage": 2,
+      "login": 900,
+      "party": 1400
+    },
+    {
+      "stage": 3,
+      "login": 1000,
+      "party": 1600
+    },
+    {
+      "stage": 4,
+      "login": 1500,
+      "party": 1800
+    },
+    {
+      "stage": 5,
+      "login": 1400,
+      "party": 2100
+    },
+    {
+      "stage": 6,
+      "login": 1600,
+      "party": 2400
+    }
+  ],
   "reviewStats": {
     "count": 1364,
     "rating": 5,

@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.16**September 16, 2026_▼_NerfTo prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.](https://boostmlbb.ru/en/patches/2-2-16.html#paquito)
+[**Patch 2.2.34**November 19, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#paquito)[**Patch 2.2.16**September 16, 2026_▼_NerfTo prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.](https://boostmlbb.ru/en/patches/2-2-16.html#paquito)
 
 ### More fighters on this lane
 
@@ -349,6 +349,21 @@ He then throws a haymaker, dealing 300 (+0.9 Total Physical Attack) Physical Dam
 
 ## Paquito patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#paquito)November 19, 2026_▼_Nerf
+
+#### ![](/images/mlbb/skills/paquito-2.webp)Skill 2_◆_
+
+-   Jab Base Damage200/250/300/350/400/450→300/330/360/390/420/450
+-   Physical Bonus165%→80%/95%/113%/134%/158%/185%
+-   Enhanced Jab Base Damage300/400/500/600/700/800→450/520/590/660/730/800
+-   Physical Bonus210%→100%/120%/144%/172%/204%/240%
+
+#### ![](/images/mlbb/skills/paquito-3.webp)Ultimate_▼_
+
+-   Cooldown15-12s→18-12s
+
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#paquito)September 16, 2026_▼_Nerf
 
 To prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage.
@@ -487,4 +502,4 @@ A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Win
 
 When was Paquito last changed?
 
-In patch 2.2.16 (September 16, 2026) Paquito was nerfed.
+In patch 2.2.16 (September 16, 2026) Paquito was nerfed. The test server (2.2.34) includes a nerf under review.

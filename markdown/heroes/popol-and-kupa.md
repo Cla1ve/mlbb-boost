@@ -76,7 +76,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.38**4 декабря 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#popol-and-kupa)[**Патч 2.2.23 (Dec 2)**2 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/2-2-23-dec-2.html#popol-and-kupa)
+[**Патч 2.2.23 (Dec 2)**2 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/2-2-23-dec-2.html#popol-and-kupa)
 
 ### Другие стрелки этой линии
 
@@ -295,16 +295,6 @@ D
 
 ## Изменения Пополя и Купы в патчах
 
-Тестовый серверещё не в игре
-
-#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#popol-and-kupa)4 декабря 2026_▲_Бафф
-
-The patch notes say this change is already live on all servers.
-
-#### ![](/images/mlbb/skills/popol-and-kupa-1.webp)1-й навык · Кусай их, Купа!_▲_
-
--   Базовый урон копья120–180→150–210
-
 #### [Патч 2.2.23 (Dec 2)](https://boostmlbb.ru/patches/2-2-23-dec-2.html#popol-and-kupa)2 декабря 2026_▲_Бафф
 
 #### ![](/images/mlbb/skills/popol-and-kupa-1.webp)1-й навык · Кусай их, Купа!_▲_
@@ -466,4 +456,4 @@ The patch notes say this change is already live on all servers.
 
 Когда последний раз меняли Пополя и Купу?
 
-В патче 2.2.23 (Dec 2) от 2 декабря 2026 года Пополя и Купу усилили. Изменения затронули 1-й навык и 2-й навык. На тестовом сервере (2.2.38) уже готовят новое усиление.
+В патче 2.2.23 (Dec 2) от 2 декабря 2026 года Пополя и Купу усилили. Изменения затронули 1-й навык и 2-й навык.

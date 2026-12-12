@@ -371,13 +371,23 @@ While tethered, Obsidia can move through obstacles and use Basic Attacks while m
 
 ## Obsidia patch history
 
-Test servernot in the game yet
+Test servervalues may change
 
 #### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#obsidia)December 4, 2026_▼_Nerf
 
 #### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
 
 -   Damage275–450 (+80% Total Physical Attack)→275–450 (+70% Total Physical Attack)
+
+#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)November 26, 2026_▼_Nerf
+
+#### Attributes_▼_
+
+-   Base Attack120→112
+
+#### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
+
+-   Base damage325–500→275–450
 
 #### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)August 25, 2026_▲_Buff
 
@@ -563,4 +573,4 @@ A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff,
 
 When was Obsidia last changed?
 
-In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.38) already has another nerf coming.
+In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.38) includes a nerf under review.

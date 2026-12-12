@@ -1,3 +1,4 @@
+import { validStages } from './rising-widget.mjs';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -38,6 +39,8 @@ async function sync() {
     const row = prices.find(p => p.category === category);
     if (!row || types.some(type => !row.prices?.some(p => p.type === type && Number.isFinite(p.price) && p.price > 0))) throw new Error(`Incomplete prices: ${category}`);
   }
+  const rising = (await get('/prices/rising')).data;
+  if (!validStages(rising)) throw new Error('Incomplete Rising prices');
   const raw = [];
   let total = Infinity;
   for (let offset = 0; offset < total; offset += 100) {
@@ -62,7 +65,7 @@ async function sync() {
       published: String(r.published_at || '').slice(0, 10) || null
     }));
   const payload = {
-    source: api, prices,
+    source: api, prices, rising,
     reviewStats: {
       count: complete.length,
       rating: Number((complete.reduce((sum, r) => sum + Number(r.rating), 0) / complete.length).toFixed(1)),

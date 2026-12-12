@@ -74,7 +74,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.23**November 11, 2026_◆_AdjustedChanged Basic Attack's Splash Damage to Magic Damage.](https://boostmlbb.ru/en/patches/2-2-23.html#uranus)
+[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#uranus)[**Patch 2.2.23**November 11, 2026_◆_AdjustedChanged Basic Attack's Splash Damage to Magic Damage.](https://boostmlbb.ru/en/patches/2-2-23.html#uranus)
 
 ### More tanks on this lane
 
@@ -308,6 +308,19 @@ Uranus directly gains 5 stacks of Radiance, increasing shields received and HP R
 
 ## Uranus patch history
 
+Test servervalues may change
+
+#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#uranus)November 19, 2026_▲_Buff
+
+#### ![](/images/mlbb/skills/uranus-1.webp)Skill 1_▲_
+
+-   Base Damage155/175/195/215/235/255→140/165/195/230/270/315
+-   Magic Bonus30%→60%
+
+#### ![](/images/mlbb/skills/uranus-3.webp)Ultimate_▲_
+
+-   Basic Regen200/300/400→200/350/600
+
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#uranus)November 11, 2026_◆_Adjusted
 
 Changed Basic Attack's Splash Damage to Magic Damage.
@@ -377,4 +390,4 @@ A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cui
 
 When was Uranus last changed?
 
-In patch 2.2.23 (November 11, 2026) Uranus was adjusted.
+In patch 2.2.23 (November 11, 2026) Uranus was adjusted. The test server (2.2.34) includes a buff under review.
