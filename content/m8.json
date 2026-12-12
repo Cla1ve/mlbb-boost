@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T14:48:53Z",
+ "updated": "2026-12-12T21:58:32Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -290,7 +290,9 @@
    "natus vincere",
    "bigetron by vitality",
    "aurora gaming",
-   "dreammax e-sports"
+   "dreammax e-sports",
+   "falcon esports",
+   "vigor apex"
   ],
   "rounds": [
    {
@@ -897,14 +899,14 @@
     "place": 2
    },
    {
-    "name": "",
+    "name": "Falcon Esports",
     "route": "MCT/2026/Southeast_Asia",
-    "place": 1
+    "place": 0
    },
    {
-    "name": "",
+    "name": "Vigor Apex",
     "route": "MCT/2026/Southeast_Asia",
-    "place": 2
+    "place": 0
    },
    {
     "name": "The MongolZ",
@@ -934,14 +936,14 @@
   ],
   "wildcard": [
    {
-    "name": "",
-    "route": "MCT/2026/Southeast_Asia",
-    "place": 3
-   },
-   {
-    "name": "",
+    "name": "Saigon Phantom",
     "route": "MCT/2026/Southeast_Asia",
     "place": 4
+   },
+   {
+    "name": "Tenacity",
+    "route": "MCT/2026/Southeast_Asia",
+    "place": 5
    },
    {
     "name": "Leon Esports TH",
@@ -1040,6 +1042,26 @@
    "name": "DreamMax e-Sports",
    "short": "DMX",
    "logo": "/images/esports/teams/dreammax-e-sports.webp"
+  },
+  "falcon esports": {
+   "name": "Falcon Esports",
+   "short": "FCON",
+   "logo": "/images/esports/teams/falcon-esports.webp"
+  },
+  "vigor apex": {
+   "name": "Vigor Apex",
+   "short": "VGR",
+   "logo": "/images/esports/teams/vigor-apex.webp"
+  },
+  "saigon phantom": {
+   "name": "Saigon Phantom",
+   "short": "SGP",
+   "logo": "/images/esports/teams/saigon-phantom.webp"
+  },
+  "tenacity": {
+   "name": "Tenacity",
+   "short": "TEN",
+   "logo": "/images/esports/teams/tenacity.webp"
   },
   "leon esports th": {
    "name": "Leon Esports TH",

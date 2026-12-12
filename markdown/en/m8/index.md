@@ -175,8 +175,8 @@ Match details
 -   ![](/images/esports/teams/team-falcons-ph.webp)**[Team Falcons PH](https://boostmlbb.ru/en/m8/team-falcons-ph.html)**MPL Philippines S18, place 2
 -   ![](/images/esports/teams/selangor-red-giants.webp)**[Selangor Red Giants](https://boostmlbb.ru/en/m8/selangor-red-giants.html)**MPL Malaysia S18, champion
 -   ![](/images/esports/teams/team-rey.webp)**[Team Rey](https://boostmlbb.ru/en/m8/team-rey.html)**MPL Malaysia S18, place 2
--   **To be decided**MCT SEA, champion
--   **To be decided**MCT SEA, place 2
+-   ![](/images/esports/teams/falcon-esports.webp)**Falcon Esports**MCT SEA
+-   ![](/images/esports/teams/vigor-apex.webp)**Vigor Apex**MCT SEA
 -   ![](/images/esports/teams/the-mongolz.webp)**[The MongolZ](https://boostmlbb.ru/en/m8/the-mongolz.html)**MCT East Asia, champion
 -   ![](/images/esports/teams/dreammax-e-sports.webp)**[DreamMax e-Sports](https://boostmlbb.ru/en/m8/dreammax-e-sports.html)**MCT Americas, champion
 -   ![](/images/esports/teams/team-spirit.webp)**[Team Spirit](https://boostmlbb.ru/en/m8/team-spirit.html)**MCC S8, champion_CIS_
@@ -185,8 +185,8 @@ Match details
 
 ### Starting in the Wild Card10
 
--   **To be decided**MCT SEA, place 3
--   **To be decided**MCT SEA, place 4
+-   ![](/images/esports/teams/saigon-phantom.webp)**Saigon Phantom**MCT SEA, place 4
+-   ![](/images/esports/teams/tenacity.webp)**Tenacity**MCT SEA, place 5
 -   ![](/images/esports/teams/leon-esports-th.webp)**[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)**MSL Thailand S2, champion
 -   ![](/images/esports/teams/dianfengyaoguai.webp)**[DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)**MCT East Asia, place 2
 -   ![](/images/esports/teams/guangzhou-gaming.webp)**[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)**MCT East Asia, place 3
