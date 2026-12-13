@@ -13,3 +13,13 @@ const cases = [
 for (const [input, expected] of cases) assert.equal(clean(input), expected);
 for (const [input] of cases) assert.equal(clean(clean(input)), clean(input), 'Cleaning cached content must be idempotent');
 console.log('Telegram custom emoji, escaped markup, safe plain text and cached text cleanup passed.');
+
+import('./sync-public-data.mjs').then(({ completeReview }) => {
+  const lesson = { id: 1, order_short: 'test', rating: 5, booster: { name: 'Coach' }, training: { hours: 1 } };
+  for (const boost_type of ['training', 'training_role', 'training_hero']) {
+    assert.ok(completeReview({ ...lesson, boost_type }));
+    assert.ok(!completeReview({ ...lesson, boost_type, training: { hours: 0 } }));
+  }
+  assert.ok(!completeReview({ ...lesson, boost_type: 'standard' }));
+  console.log('Coaching requires hours instead of a rank route.');
+}).catch(error => { console.error(error); process.exitCode = 1; });

@@ -40,7 +40,7 @@
   var REQUEST_TIMEOUT = 12000;
   var PAGE_DELAY = 140;
   var SEARCH_DEBOUNCE = 220;
-  var CACHE_KEY = 'mlbb_reviews_cache_v2';
+  var CACHE_KEY = 'mlbb_reviews_cache_v3';
   var CACHE_TTL = 5 * 60 * 1000;
   var TG_CHANNEL = 'https://t.me/Cla1ve_boost';
 
@@ -102,7 +102,12 @@
   };
 
   // Типы буста: иконка + двуязычный ярлык
+  function isTraining(r) {
+    return r && (r.order_mode === 'training' || ['training', 'training_role', 'training_hero'].includes(r.boost_type));
+  }
+
   var BOOST_META = {
+    training: { icon: 'fa-graduation-cap', cls: 'boost-role', ru: 'Тренировки', en: 'Coaching' },
     standard:     { icon: 'fa-bolt',           cls: 'boost-standard', ru: 'Стандартный', en: 'Standard' },
     role:         { icon: 'fa-shield-halved',  cls: 'boost-role',     ru: 'На роли',     en: 'Role' },
     hero:         { icon: 'fa-khanda',         cls: 'boost-hero',     ru: 'На герое',    en: 'On a hero' },
@@ -111,7 +116,7 @@
     rising_party: { icon: 'fa-arrow-trend-up', cls: 'boost-rising',   ru: 'Rising: пати',en: 'Rising: party' }
   };
   // Канонический порядок типов в фильтре
-  var BOOST_ORDER = ['standard', 'role', 'hero', 'party', 'rising_login', 'rising_party'];
+  var BOOST_ORDER = ['standard', 'role', 'hero', 'party', 'rising_login', 'rising_party', 'training'];
 
   function boostMeta(type) { return (type && BOOST_META[type]) ? BOOST_META[type] : null; }
   function boostLabel(type, name) {
@@ -280,6 +285,7 @@
   }
 
   function hasBoostParams(r) {
+    if (isTraining(r)) return !!r.training && Number.isInteger(r.training.hours) && r.training.hours > 0;
     if (!hasKnownBoostType(r)) return false;
 
     if (r.boost_type === 'rising_login' || r.boost_type === 'rising_party') {
@@ -324,6 +330,7 @@
 
   function normalizeReview(r) {
     if (!r || typeof r !== 'object') return r;
+    if (isTraining(r)) r.boost_type = 'training';
     r.text = cleanReviewText(r.text);
     return r;
   }
@@ -417,6 +424,15 @@
     var box = el('div', 'rc-params');
     var any = false;
 
+    if (isTraining(r)) {
+      var lesson = r.training;
+      var role = lesson.role || r.preferred_role;
+      var hero = lesson.hero || r.hero;
+      if (role && role !== 'Любая') box.appendChild(paramRow('fa-compass', L('roleLabel'), localizeRole(role)));
+      if (hero) box.appendChild(paramRow('fa-user-ninja', L('heroLabel'), hero));
+      box.appendChild(paramRow('fa-clock', state.lang === 'en' ? 'Duration' : 'Занятие', lesson.hours + (state.lang === 'en' ? ' h' : ' ч')));
+      return box;
+    }
     // Rising
     if (r.rising) {
       var stage = r.rising.stage_name || r.rising.stage;
@@ -483,7 +499,7 @@
 
   // Заметный блок «Старт -> Цель»
   function buildRoute(r) {
-    if (r.is_legacy || (!r.rank_from && !r.rank_to)) return null;
+    if (isTraining(r) || r.is_legacy || (!r.rank_from && !r.rank_to)) return null;
     var route = el('div', 'rc-route');
 
     var from = el('div', 'rc-route-col');
@@ -531,12 +547,12 @@
     var bmeta = el('div', 'rc-booster-meta');
     var roleTag = el('span', 'rc-role-tag');
     roleTag.appendChild(icon('fas fa-headset'));
-    roleTag.appendChild(el('span', null, L('boosterLabel')));
+    roleTag.appendChild(el('span', null, isTraining(r) ? (state.lang === 'en' ? 'Coach' : 'Тренер') : L('boosterLabel')));
     bmeta.appendChild(roleTag);
     bmeta.appendChild(el('h4', 'reviewer-name', (r.booster && r.booster.name) || 'Booster'));
     var sub = el('div', 'rc-booster-sub');
     sub.appendChild(icon('fas fa-circle-check'));
-    sub.appendChild(el('span', null, L('verified')));
+    sub.appendChild(el('span', null, isTraining(r) ? (state.lang === 'en' ? 'Verified coach' : 'Проверенный тренер') : L('verified')));
     bmeta.appendChild(sub);
     booster.appendChild(bmeta);
     head.appendChild(booster);

@@ -33,7 +33,7 @@ Total**6,250 ₽**
 
 **about 6 h**median Mythic order
 
-**1,368**reviews on Telegram
+**1,376**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -140,11 +140,11 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-Т
+M
 
 Booster
 
-Терпение
+Mitsu
 
 Verified booster
 
@@ -152,27 +152,25 @@ Verified booster
 
 Client rating
 
-On a hero
+Role
 
-Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 620⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 640⭐
 
-Машины, спасибо всем причастным в этом провозе
+Все шикарно, отличные оценки на героях, все быстро и качественно
 
-HeroНана
+Time8ч 35м после оплаты
 
-Time2ч 9м после оплаты
+13 December 2026
 
-12 December 2026
+[Open review](https://t.me/Cla1ve_boost/2386)
 
-[Open review](https://t.me/Cla1ve_boost/2380)
-
-Я
+H
 
 Booster
 
-Ясик
+hatestreakk.
 
 Verified booster
 
@@ -180,25 +178,25 @@ Verified booster
 
 Client rating
 
-Standard
+Role
 
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 107⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 47⭐
 
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 112⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
 
-Пробовал тестовый. Быстро +5 звезд. Спасибо!
+Большое спасибо за быстрый буст
 
-Time2ч 22м после оплаты
+Time4ч 57м после оплаты
 
-12 December 2026
+13 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2373)
+[Open review](https://t.me/Cla1ve_boost/2384)
 
 V
 
 Booster
 
-VlapTzy
+VenomSkie.
 
 Verified booster
 
@@ -206,19 +204,19 @@ Verified booster
 
 Client rating
 
-Standard
+In a party
 
-Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 93⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 105⭐
 
-Слишком легко для него
+Быстро и качественно, спасибо за звезды
 
-Time1ч 38м после оплаты
+Time3ч 25м после оплаты
 
-11 December 2026
+12 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2370)
+[Open review](https://t.me/Cla1ve_boost/2381)
 
 ## Price your route
 

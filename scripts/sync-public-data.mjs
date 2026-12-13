@@ -12,9 +12,11 @@ const types = ['standard', 'role', 'hero', 'party'];
 const hasText = value => value != null && String(value).trim().length > 0;
 
 // Match the public UI's inclusion rules; never expose payment/contact/account fields.
+const isTraining = r => r.order_mode === 'training' || ['training', 'training_role', 'training_hero'].includes(r.boost_type);
 export function completeReview(r) {
   if (!r || r.id == null || !(Number(r.rating) >= 1 && Number(r.rating) <= 5)
       || !hasText(r.order_short) || !hasText(r.booster?.name)) return false;
+  if (isTraining(r)) return Number.isInteger(r.training?.hours) && r.training.hours > 0;
   if (['rising_login', 'rising_party'].includes(r.boost_type)) {
     return !!r.rising && (hasText(r.rising.stage_name) || hasText(r.rising.stage) || r.rising.wins_required != null);
   }
@@ -54,6 +56,7 @@ async function sync() {
   if (!complete.length) throw new Error('No complete public reviews');
   const plain = value => String(value || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
   const safe = complete
+    .filter(r => !isTraining(r)) // Static boost landing cards only. Coaching is listed on /reviews.html.
     .filter(r => hasText(r.text) && /^https:\/\/t\.me\//.test(r.message_link || ''))
     .map(r => ({ r, text: reviewText.clean(r.text) }))
     .filter(({ text }) => text.length >= 12)

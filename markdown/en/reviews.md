@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1368 Reviews
+1376 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1368 published reviews with screenshots
+1376 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,85 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1368 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1376 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+M
+
+Booster
+
+Mitsu
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 620⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 640⭐
+
+Все шикарно, отличные оценки на героях, все быстро и качественно
+
+Time8ч 35м после оплаты
+
+13 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2386)
+
+H
+
+Booster
+
+hatestreakk.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 47⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
+
+Большое спасибо за быстрый буст
+
+Time4ч 57м после оплаты
+
+13 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2384)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 93⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 105⭐
+
+Быстро и качественно, спасибо за звезды
+
+Time3ч 25м после оплаты
+
+12 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2381)
 
 Т
 
@@ -1558,81 +1636,3 @@ Time1д 57м после оплаты
 15 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2248)
-
-B
-
-Booster
-
-britanskiy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 32⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 37⭐
-
-отличный чел, все сделал четко и быстро
-
-Time2ч 22м после оплаты
-
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2247)
-
-L
-
-Booster
-
-lavkkyu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
-
-Красавчик! Быстро, оперативно, хорошо
-
-Time1д 8ч 2м после оплаты
-
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2243)
-
-V
-
-Booster
-
-valetace
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 123⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 140⭐
-
-огромное спасибо. беру уже второй раз у него и только радуюсь. все просто отлично 💕
-
-Time15ч 17м после оплаты
-
-14 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2236)
