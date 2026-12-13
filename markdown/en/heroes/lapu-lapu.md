@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.12% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.10% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -465,7 +465,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.12% at Mythical Glory over the last 7 days and 47.72% across all ranks over 30 days, as of 11 December 2026.
+47.10% at Mythical Glory over the last 7 days and 47.72% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -473,7 +473,7 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #87 of 133 heroes and #28 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.1%.
 
 What is the best build for Lapu-Lapu?
 

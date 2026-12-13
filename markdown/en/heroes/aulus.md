@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.58% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.61% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.6%
+7.3%
 
 Mythical Glory, 7 days
 
@@ -537,7 +537,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.58% at Mythical Glory over the last 7 days and 52.97% across all ranks over 30 days, as of 11 December 2026.
+53.61% at Mythical Glory over the last 7 days and 52.97% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Aulus play?
 
@@ -545,7 +545,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 7.6%) and wins 53.6%.
+Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.3% of matches (banned in 7.3%) and wins 53.6%.
 
 What is the best build for Aulus?
 

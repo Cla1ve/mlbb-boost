@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.40% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -430,7 +430,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.40% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 11 December 2026.
+50.43% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Ixia play?
 

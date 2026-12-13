@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.25% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 11 December 2026.
+49.25% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,7 +457,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #100 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.3%.
+Tier D, #101 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.3%.
 
 What is the best build for Julian?
 

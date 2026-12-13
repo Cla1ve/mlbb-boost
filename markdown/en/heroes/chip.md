@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.40% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.38% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#116**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#117**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#30**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -432,7 +432,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Even thro
 
 What is Chip’s win rate right now?
 
-48.40% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 11 December 2026.
+48.38% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Chip play?
 
@@ -440,7 +440,7 @@ Tank and support, played on roam.
 
 Is Chip strong in the current meta?
 
-Tier D, #116 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.4%.
+Tier D, #117 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.4%.
 
 What is the best build for Chip?
 

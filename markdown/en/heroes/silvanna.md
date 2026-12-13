@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.79% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#92**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -354,7 +354,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.79% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 11 December 2026.
+50.80% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -362,7 +362,7 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #93 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 0.9%) and wins 50.8%.
+Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.9%) and wins 50.8%.
 
 What is the best build for Silvanna?
 

@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.68% win rate, tier C."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.66% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.6%
+2.8%
 
 Mythical Glory, 7 days
 
@@ -431,7 +431,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.68% at Mythical Glory over the last 7 days and 52.50% across all ranks over 30 days, as of 11 December 2026.
+52.66% at Mythical Glory over the last 7 days and 52.50% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,7 +439,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #47 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 25.2% of matches (banned in 2.6%) and wins 52.7%.
+Tier C, #47 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 25.9% of matches (banned in 2.8%) and wins 52.7%.
 
 What is the best build for Xavier?
 

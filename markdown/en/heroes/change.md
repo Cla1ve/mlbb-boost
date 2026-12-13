@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.16% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -371,7 +371,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.16% at Mythical Glory over the last 7 days and 48.17% across all ranks over 30 days, as of 11 December 2026.
+46.17% at Mythical Glory over the last 7 days and 48.17% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Chang'e play?
 

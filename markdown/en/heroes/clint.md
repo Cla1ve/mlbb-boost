@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.15% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.12% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -505,7 +505,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.15% at Mythical Glory over the last 7 days and 49.91% across all ranks over 30 days, as of 11 December 2026.
+50.12% at Mythical Glory over the last 7 days and 49.91% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Clint play?
 

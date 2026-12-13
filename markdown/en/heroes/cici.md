@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.18% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.20% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -570,7 +570,7 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Strong
 
 What is Cici’s win rate right now?
 
-48.18% at Mythical Glory over the last 7 days and 48.93% across all ranks over 30 days, as of 11 December 2026.
+48.20% at Mythical Glory over the last 7 days and 48.93% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Cici play?
 
@@ -578,7 +578,7 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier A, #27 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #27 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.5% of matches (banned in 0.7%) and wins 48.2%.
 
 What is the best build for Cici?
 

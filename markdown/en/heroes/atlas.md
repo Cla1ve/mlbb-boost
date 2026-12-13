@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.17% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.15% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.2%
+49.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.3%
+6.2%
 
 Mythical Glory, 7 days
 
@@ -468,7 +468,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Stronge
 
 What is Atlas’s win rate right now?
 
-49.17% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 11 December 2026.
+49.15% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Atlas play?
 
@@ -476,7 +476,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 6.3%) and wins 49.2%.
+Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.8% of matches (banned in 6.2%) and wins 49.1%.
 
 What is the best build for Atlas?
 

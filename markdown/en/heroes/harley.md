@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.48% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.45% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -520,7 +520,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.48% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 11 December 2026.
+48.45% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Harley play?
 

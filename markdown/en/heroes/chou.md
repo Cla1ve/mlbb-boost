@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.58% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.54% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-44.6%
+44.5%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#41**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#12**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#11**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -437,7 +437,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.58% at Mythical Glory over the last 7 days and 44.88% across all ranks over 30 days, as of 11 December 2026.
+44.54% at Mythical Glory over the last 7 days and 44.88% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Chou play?
 
@@ -445,7 +445,7 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #42 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 2.1%) and wins 44.6%.
+Tier B, #41 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 2.1%) and wins 44.5%.
 
 What is the best build for Chou?
 

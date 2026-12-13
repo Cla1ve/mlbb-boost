@@ -1,6 +1,6 @@
 ---
 title: "Grock MLBB guide: build, combos and counters | MLBB Boost"
-description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.94% win rate, tier D."
+description: "Grock in Mobile Legends: ranked build, skill combos, how to play and who counters Grock. Tank and fighter, 45.98% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/grock.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.9%
+46.0%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#82**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#81**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#21**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -355,7 +355,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-45.94% at Mythical Glory over the last 7 days and 46.83% across all ranks over 30 days, as of 11 December 2026.
+45.98% at Mythical Glory over the last 7 days and 46.83% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Grock play?
 
@@ -363,7 +363,7 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier D, #82 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.6%) and wins 45.9%.
+Tier D, #81 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.6%) and wins 46.0%.
 
 What is the best build for Grock?
 

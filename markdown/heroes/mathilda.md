@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,71% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,66% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,8%
+1,0%
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -433,7 +433,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какой процент побед у Матильды сейчас?
 
-44,71% в Мифической славе за последние 7 дней и 44,69% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+44,66% в Мифической славе за последние 7 дней и 44,69% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -441,7 +441,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 102-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,8%) и выигрывает 44,7%.
+Тир D, 98-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 1,0%) и выигрывает 44,7%.
 
 Какая сборка на Матильду лучшая?
 

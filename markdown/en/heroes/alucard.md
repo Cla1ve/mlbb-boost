@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.49% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#118**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#33**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -396,7 +396,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.49% at Mythical Glory over the last 7 days and 49.31% across all ranks over 30 days, as of 11 December 2026.
+49.52% at Mythical Glory over the last 7 days and 49.31% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Alucard play?
 
@@ -404,7 +404,7 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #118 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 49.5%.
+Tier D, #119 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 49.5%.
 
 What is the best build for Alucard?
 

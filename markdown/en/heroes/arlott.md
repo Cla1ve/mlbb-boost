@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.77% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -529,7 +529,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-47.77% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 11 December 2026.
+47.76% at Mythical Glory over the last 7 days and 47.51% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Arlott play?
 

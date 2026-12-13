@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.74% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.78% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.7%
+51.8%
 
 Pick rate
 
@@ -394,7 +394,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.74% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 11 December 2026.
+51.78% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Zhask play?
 
@@ -402,7 +402,7 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #123 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 51.7%.
+Tier D, #123 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 51.8%.
 
 What is the best build for Zhask?
 

@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.43% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.2%
+8.5%
 
 Mythical Glory, 7 days
 
@@ -378,7 +378,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-49.43% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 11 December 2026.
+49.44% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Karina play?
 
@@ -386,7 +386,7 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #67 of 133 heroes and #13 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.4% of matches (banned in 8.2%) and wins 49.4%.
+Tier D, #67 of 133 heroes and #13 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 8.5%) and wins 49.4%.
 
 What is the best build for Karina?
 

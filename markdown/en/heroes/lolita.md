@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.10% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.1%
+53.3%
 
 Pick rate
 
@@ -417,7 +417,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.10% at Mythical Glory over the last 7 days and 53.71% across all ranks over 30 days, as of 11 December 2026.
+53.28% at Mythical Glory over the last 7 days and 53.71% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Lolita play?
 
@@ -425,7 +425,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 53.1%.
+Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 53.3%.
 
 What is the best build for Lolita?
 

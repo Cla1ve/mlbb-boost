@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.25% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.3%
+52.2%
 
 Pick rate
 
@@ -481,7 +481,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.25% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 11 December 2026.
+52.18% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -489,7 +489,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #89 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 1.4%) and wins 52.3%.
+Tier D, #89 of 133 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 1.4%) and wins 52.2%.
 
 What is the best build for Fredrinn?
 

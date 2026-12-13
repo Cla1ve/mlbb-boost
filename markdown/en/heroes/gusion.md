@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.73% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.68% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -414,7 +414,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.73% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 11 December 2026.
+48.68% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Gusion play?
 
@@ -422,7 +422,7 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 2.0%) and wins 48.7%.
+Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 2.0%) and wins 48.7%.
 
 What is the best build for Gusion?
 

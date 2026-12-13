@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.4%
+8.3%
 
 Mythical Glory, 7 days
 
@@ -486,7 +486,7 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 11 December 2026.
+50.14% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Paquito play?
 
@@ -494,7 +494,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.1% of matches (banned in 8.4%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 20.9% of matches (banned in 8.3%) and wins 50.1%.
 
 What is the best build for Paquito?
 

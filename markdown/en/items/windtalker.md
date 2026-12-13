@@ -52,10 +52,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/argus.webp)Argus63.7%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/layla.webp)Layla54.5%](https://boostmlbb.ru/en/heroes/layla.html#build)
 -   [![](/images/heroes/julian.webp)Julian52.3%](https://boostmlbb.ru/en/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.7%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan61.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/natan.webp)Natan54.2%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan61.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.1%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.3%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 

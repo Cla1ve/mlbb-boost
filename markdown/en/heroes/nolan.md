@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.59% win rate, tier S."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.56% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-46.9%
+47.1%
 
 Mythical Glory, 7 days
 
@@ -518,7 +518,7 @@ Level "Expansion" first and take the ultimate whenever it is available. Stronger
 
 What is Nolan’s win rate right now?
 
-50.59% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 11 December 2026.
+50.56% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Nolan play?
 
@@ -526,7 +526,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 67.1% of matches (banned in 46.9%) and wins 50.6%.
+Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 67.2% of matches (banned in 47.1%) and wins 50.6%.
 
 What is the best build for Nolan?
 

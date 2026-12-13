@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.88% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.90% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -542,7 +542,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-51.88% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 11 December 2026.
+51.90% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Melissa play?
 

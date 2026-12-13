@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.06% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.1%
+49.0%
 
 Pick rate
 
@@ -436,7 +436,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.06% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 11 December 2026.
+49.02% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Ruby play?
 
@@ -444,7 +444,7 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.1%.
+Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.0%.
 
 What is the best build for Ruby?
 

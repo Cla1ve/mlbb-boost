@@ -457,7 +457,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.67% at Mythical Glory over the last 7 days and 50.52% across all ranks over 30 days, as of 11 December 2026.
+50.67% at Mythical Glory over the last 7 days and 50.52% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Cecilion play?
 

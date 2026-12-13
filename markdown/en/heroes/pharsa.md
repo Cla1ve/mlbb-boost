@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.89% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -389,7 +389,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.89% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 11 December 2026.
+46.93% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Pharsa play?
 

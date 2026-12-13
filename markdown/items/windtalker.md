@@ -54,10 +54,10 @@ Windtalker
 -   [![](/images/heroes/argus.webp)Аргус63,7%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/layla.webp)Лейла54,5%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан52,3%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван61,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван61,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,1%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,3%](https://boostmlbb.ru/heroes/zilong.html#build)
 

@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.20% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.19% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -502,7 +502,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-55.20% at Mythical Glory over the last 7 days and 54.26% across all ranks over 30 days, as of 11 December 2026.
+55.19% at Mythical Glory over the last 7 days and 54.26% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Bruno play?
 
@@ -510,7 +510,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.8% of matches (banned in 1.0%) and wins 55.2%.
+Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 1.0%) and wins 55.2%.
 
 What is the best build for Bruno?
 

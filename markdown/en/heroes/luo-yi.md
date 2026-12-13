@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.08% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.14% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -386,7 +386,7 @@ Level "Dispersion" first and take the ultimate whenever it is available. Even th
 
 What is Luo Yi’s win rate right now?
 
-46.08% at Mythical Glory over the last 7 days and 46.81% across all ranks over 30 days, as of 11 December 2026.
+46.14% at Mythical Glory over the last 7 days and 46.81% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Luo Yi play?
 

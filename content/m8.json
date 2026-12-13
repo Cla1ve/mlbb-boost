@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:58:32Z",
+ "updated": "2026-12-13T16:15:26Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -901,12 +901,12 @@
    {
     "name": "Falcon Esports",
     "route": "MCT/2026/Southeast_Asia",
-    "place": 0
+    "place": 1
    },
    {
     "name": "Vigor Apex",
     "route": "MCT/2026/Southeast_Asia",
-    "place": 0
+    "place": 2
    },
    {
     "name": "The MongolZ",

@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.14% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -387,7 +387,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.14% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 11 December 2026.
+44.15% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Granger play?
 
@@ -395,7 +395,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #63 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.0% of matches (banned in 1.3%) and wins 44.1%.
+Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.0% of matches (banned in 1.3%) and wins 44.1%.
 
 What is the best build for Granger?
 

@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.92% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.91% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#21**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -357,7 +357,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.92% at Mythical Glory over the last 7 days and 52.26% across all ranks over 30 days, as of 11 December 2026.
+51.91% at Mythical Glory over the last 7 days and 52.26% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Gord play?
 
@@ -365,7 +365,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #98 of 133 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
+Tier D, #99 of 133 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Gord?
 

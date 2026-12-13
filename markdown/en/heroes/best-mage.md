@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 11 December
+32 heroes · Updated 12 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-7.8%
+7.7%
 
 [
 
@@ -235,7 +235,7 @@ A
 
 0.8%
 
-7.8%
+7.7%
 
 57.1%
 
@@ -263,7 +263,7 @@ A
 
 1.6%
 
-31.1%
+31.0%
 
 35.6%
 
@@ -315,11 +315,11 @@ A
 
 B
 
-53.4%
+53.3%
 
 1.4%
 
-5.9%
+6.0%
 
 27.6%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-44.2%
+44.1%
 
 0.2%
 
@@ -361,7 +361,7 @@ C
 
 0.9%
 
-1.9%
+2.0%
 
 13.8%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-51.2%
+51.1%
 
 0.1%
 
@@ -389,7 +389,7 @@ C
 
 2.3%
 
-2.6%
+2.8%
 
 4.8%
 
@@ -399,7 +399,7 @@ C
 
 C
 
-48.4%
+48.3%
 
 0.3%
 
@@ -413,7 +413,7 @@ C
 
 C
 
-48.1%
+48.0%
 
 1.2%
 
@@ -441,7 +441,7 @@ C
 
 D
 
-51.1%
+51.0%
 
 0.9%
 
@@ -450,20 +450,6 @@ D
 0.8%
 
 19
-
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
-
-D
-
-48.6%
-
-1.0%
-
-0.4%
-
-0.4%
-
-20
 
 [![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
@@ -477,15 +463,29 @@ D
 
 0.2%
 
+20
+
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+
+D
+
+48.5%
+
+1.0%
+
+0.4%
+
+0.4%
+
 21
 
 [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 D
 
-51.2%
+51.3%
 
-0.8%
+0.7%
 
 0.5%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-48.7%
+48.8%
 
 0.6%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50.7%
+50.6%
 
 0.1%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-51.7%
+51.8%
 
 0.3%
 
@@ -641,7 +641,7 @@ D
 
 0.9%
 
-1.0%
+1.1%
 
 0.0%
 
@@ -682,7 +682,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.6% win rate, banned in 1.5% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 11 December 2026.
+Esmeralda: tier S, 46.6% win rate, banned in 1.5% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 12 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -690,11 +690,11 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (31.1%), Alice (7.8%) and Valir (5.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (31.0%), Alice (7.7%) and Valir (6.0%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 11 December 2026. The list has every hero with the Mage role.
+32 of 133 heroes as of 12 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.63% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.61% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -413,7 +413,7 @@ Level "Defiant Sword" first and take the ultimate whenever it is available. Stro
 
 What is Ling’s win rate right now?
 
-51.63% at Mythical Glory over the last 7 days and 52.22% across all ranks over 30 days, as of 11 December 2026.
+51.61% at Mythical Glory over the last 7 days and 52.22% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Ling play?
 

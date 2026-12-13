@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB assassins
 
-29 heroes · Updated 11 December
+29 heroes · Updated 12 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.9% of Mythical Glory games over 7 days and is banned in 83.1% of them. The list has 29 heroes, 6 of them in tier S or A.
+Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 49.9% of Mythical Glory games over 7 days and is banned in 83.0% of them. The list has 29 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-83.1%
+83.0%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-46.9%
+47.1%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-8.4%
+8.3%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0.8%
 
-83.1%
+83.0%
 
 71.2%
 
@@ -221,7 +221,7 @@ S
 
 2.0%
 
-46.9%
+47.1%
 
 76.3%
 
@@ -235,7 +235,7 @@ S
 
 1.3%
 
-8.4%
+8.3%
 
 67.6%
 
@@ -273,11 +273,11 @@ A
 
 A
 
-48.9%
+49.0%
 
-2.4%
+2.3%
 
-4.3%
+4.4%
 
 28.4%
 
@@ -319,7 +319,7 @@ C
 
 0.9%
 
-18.4%
+18.8%
 
 3.4%
 
@@ -329,11 +329,11 @@ C
 
 C
 
-48.6%
+48.5%
 
 2.2%
 
-7.3%
+7.4%
 
 2.1%
 
@@ -357,7 +357,7 @@ C
 
 C
 
-48.4%
+48.3%
 
 1.1%
 
@@ -375,7 +375,7 @@ D
 
 0.9%
 
-8.2%
+8.5%
 
 0.1%
 
@@ -413,7 +413,7 @@ D
 
 D
 
-51.1%
+51.0%
 
 0.9%
 
@@ -451,6 +451,20 @@ D
 
 19
 
+[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+
+D
+
+50.3%
+
+0.4%
+
+0.7%
+
+0.8%
+
+20
+
 [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 D
@@ -463,7 +477,7 @@ D
 
 0.6%
 
-20
+21
 
 [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
@@ -477,13 +491,13 @@ D
 
 0.1%
 
-21
+22
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 D
 
-46.7%
+46.6%
 
 0.5%
 
@@ -491,21 +505,21 @@ D
 
 —
 
-22
+23
 
-[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 D
 
-50.5%
+44.7%
 
-0.4%
+0.3%
 
-0.6%
+1.0%
 
-0.8%
+3.9%
 
-23
+24
 
 [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
@@ -519,31 +533,17 @@ D
 
 0.0%
 
-24
-
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.7%
-
-0.3%
-
-0.8%
-
-3.9%
-
 25
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 D
 
-50.2%
+50.1%
 
 0.3%
 
-1.3%
+1.4%
 
 —
 
@@ -640,7 +640,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 49.9% win rate, banned in 83.1% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 11 December 2026.
+Hirara: tier S, 49.9% win rate, banned in 83.0% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 12 December 2026.
 
 Which of the assassins should a beginner pick?
 
@@ -648,11 +648,11 @@ Zilong, Saber and Alucard are the easiest to play: their difficulty on the in-ga
 
 Which assassins get banned most?
 
-Hirara (83.1%), Nolan (46.9%) and Saber (18.4%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (83.0%), Nolan (47.1%) and Saber (18.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many assassins are there in Mobile Legends?
 
-29 of 133 heroes as of 11 December 2026. The list has every hero with the Assassin role.
+29 of 133 heroes as of 12 December 2026. The list has every hero with the Assassin role.
 
 Which items do assassins build most often?
 

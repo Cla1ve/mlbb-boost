@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.26% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.36% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-59.3%
+59.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-60.8%
+60.3%
 
 Mythical Glory, 7 days
 
@@ -495,7 +495,7 @@ Level "Claw Strike" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.26% at Mythical Glory over the last 7 days and 58.62% across all ranks over 30 days, as of 11 December 2026.
+59.36% at Mythical Glory over the last 7 days and 58.62% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Masha play?
 
@@ -503,7 +503,7 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 66.9% of matches (banned in 60.8%) and wins 59.3%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 66.4% of matches (banned in 60.3%) and wins 59.4%.
 
 What is the best build for Masha?
 

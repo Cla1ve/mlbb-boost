@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.53% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.55% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-31.1%
+31.0%
 
 Mythical Glory, 7 days
 
@@ -520,7 +520,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.53% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 11 December 2026.
+50.55% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Eudora play?
 
@@ -528,7 +528,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 47.3% of matches (banned in 31.1%) and wins 50.5%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 47.0% of matches (banned in 31.0%) and wins 50.5%.
 
 What is the best build for Eudora?
 

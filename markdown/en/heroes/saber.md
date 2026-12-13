@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.41% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.44% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-18.4%
+18.8%
 
 Mythical Glory, 7 days
 
@@ -473,7 +473,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.41% at Mythical Glory over the last 7 days and 51.57% across all ranks over 30 days, as of 11 December 2026.
+53.44% at Mythical Glory over the last 7 days and 51.57% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Saber play?
 
@@ -481,7 +481,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #49 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.6% of matches (banned in 18.4%) and wins 53.4%.
+Tier C, #49 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 28.1% of matches (banned in 18.8%) and wins 53.4%.
 
 What is the best build for Saber?
 

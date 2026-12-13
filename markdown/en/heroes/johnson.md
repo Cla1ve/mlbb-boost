@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.05% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 48.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#24**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#25**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -390,7 +390,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-48.05% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 11 December 2026.
+48.03% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Johnson play?
 
@@ -398,7 +398,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #101 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.5% of matches (banned in 0.9%) and wins 48.0%.
+Tier D, #102 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.9%) and wins 48.0%.
 
 What is the best build for Johnson?
 

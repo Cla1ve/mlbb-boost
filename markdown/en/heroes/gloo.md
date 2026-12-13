@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.62% win rate, tier A."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.65% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Gloo
 
-A
+B
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/roam.webp)Roam
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-32.5%
+32.2%
 
 Mythical Glory, 7 days
 
@@ -494,7 +494,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.62% at Mythical Glory over the last 7 days and 51.61% across all ranks over 30 days, as of 11 December 2026.
+50.65% at Mythical Glory over the last 7 days and 51.61% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Gloo play?
 
@@ -502,7 +502,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier A, #29 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 39.8% of matches (banned in 32.5%) and wins 50.6%.
+Tier B, #29 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 39.4% of matches (banned in 32.2%) and wins 50.6%.
 
 What is the best build for Gloo?
 

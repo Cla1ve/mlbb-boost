@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.42% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.39% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-61.9%
+61.8%
 
 Mythical Glory, 7 days
 
@@ -513,7 +513,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.42% at Mythical Glory over the last 7 days and 53.99% across all ranks over 30 days, as of 11 December 2026.
+52.39% at Mythical Glory over the last 7 days and 53.99% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Sun play?
 
@@ -521,7 +521,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.9% of matches (banned in 61.9%) and wins 52.4%.
+Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.8% of matches (banned in 61.8%) and wins 52.4%.
 
 What is the best build for Sun?
 

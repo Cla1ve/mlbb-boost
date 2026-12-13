@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.92% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.95% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.9%
+54.0%
 
 Pick rate
 
@@ -441,7 +441,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.92% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 11 December 2026.
+53.95% at Mythical Glory over the last 7 days and 54.04% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -449,7 +449,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Minotaur strong in the current meta?
 
-Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 22.8% of matches (banned in 10.5%) and wins 53.9%.
+Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 10.5%) and wins 54.0%.
 
 What is the best build for Minotaur?
 

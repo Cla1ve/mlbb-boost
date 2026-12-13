@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-30 героев · Обновлено 11 декабря
+30 героев · Обновлено 12 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-31,1%
+31,0%
 
 [
 
@@ -235,7 +235,7 @@ A
 
 1,6%
 
-31,1%
+31,0%
 
 35,6%
 
@@ -287,11 +287,11 @@ A
 
 B
 
-53,4%
+53,3%
 
 1,4%
 
-5,9%
+6,0%
 
 27,6%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-44,2%
+44,1%
 
 0,2%
 
@@ -319,7 +319,7 @@ B
 
 0,6%
 
-35,7%
+35,9%
 
 9,3%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-53,4%
+53,3%
 
 0,7%
 
@@ -347,7 +347,7 @@ C
 
 0,9%
 
-1,9%
+2,0%
 
 13,8%
 
@@ -357,7 +357,7 @@ C
 
 B
 
-51,2%
+51,1%
 
 0,1%
 
@@ -375,7 +375,7 @@ C
 
 2,3%
 
-2,6%
+2,8%
 
 4,8%
 
@@ -385,7 +385,7 @@ C
 
 C
 
-48,1%
+48,0%
 
 1,2%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-51,1%
+51,0%
 
 0,9%
 
@@ -436,20 +436,6 @@ D
 0,8%
 
 18
-
-[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
-
-D
-
-48,6%
-
-1,0%
-
-0,4%
-
-0,4%
-
-19
 
 [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
@@ -463,15 +449,29 @@ D
 
 0,2%
 
+19
+
+[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
+
+D
+
+48,5%
+
+1,0%
+
+0,4%
+
+0,4%
+
 20
 
 [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 D
 
-51,2%
+51,3%
 
-0,8%
+0,7%
 
 0,5%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48,7%
+48,8%
 
 0,6%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50,7%
+50,6%
 
 0,1%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-51,7%
+51,8%
 
 0,3%
 
@@ -613,7 +613,7 @@ D
 
 0,9%
 
-1,0%
+1,1%
 
 0,0%
 
@@ -654,7 +654,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 11 декабря 2026 года.
+Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 12 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -662,11 +662,11 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (35,7%), Эйдора (31,1%) и Рафаэль (7,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (35,9%), Эйдора (31,0%) и Рафаэль (7,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-30 из 133 героев на 11 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+30 из 133 героев на 12 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 

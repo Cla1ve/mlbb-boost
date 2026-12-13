@@ -57,8 +57,8 @@ Rose Gold Meteor
 -   [![](/images/heroes/fanny.webp)Фанни48,9%](https://boostmlbb.ru/heroes/fanny.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус54,2%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос61,8%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван59,0%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван59,0%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,1%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,9%](https://boostmlbb.ru/heroes/zilong.html#build)
 
@@ -104,4 +104,4 @@ Rose Gold Meteor
 
 Каким героям собирать предмет «Золотой метеор»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Аулус, Фанни, Дариус, Алдос и Ванван.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Фрейя, Аулус, Фанни, Дариус, Алдос и Пополь и Купа.

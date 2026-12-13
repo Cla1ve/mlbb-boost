@@ -1,6 +1,6 @@
 ---
 title: "Joy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 50.52% win rate, tier D."
+description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 50.34% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/joy.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.5%
+50.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
--   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#94**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -397,7 +397,7 @@ Level "Meow, Rhythm of Joy!" first and take the ultimate whenever it is availabl
 
 What is Joy’s win rate right now?
 
-50.52% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 11 December 2026.
+50.34% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Joy play?
 
@@ -405,7 +405,7 @@ Assassin, played in the jungle.
 
 Is Joy strong in the current meta?
 
-Tier D, #97 of 133 heroes and #22 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.6%) and wins 50.5%.
+Tier D, #94 of 133 heroes and #19 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.7%) and wins 50.3%.
 
 What is the best build for Joy?
 

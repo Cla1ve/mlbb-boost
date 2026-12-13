@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.02% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.4%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#33**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -440,7 +440,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Ev
 
 What is Popol and Kupa’s win rate right now?
 
-51.02% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 11 December 2026.
+51.03% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -448,7 +448,7 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #119 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.4%) and wins 51.0%.
+Tier D, #114 of 133 heroes and #20 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.5%) and wins 51.0%.
 
 What is the best build for Popol and Kupa?
 

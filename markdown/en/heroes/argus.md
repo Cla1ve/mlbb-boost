@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.36% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#63**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.36% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 11 December 2026.
+57.39% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Argus play?
 
@@ -553,7 +553,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #64 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.8%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.8%) and wins 57.4%.
 
 What is the best build for Argus?
 

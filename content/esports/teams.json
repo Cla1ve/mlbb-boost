@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:26:06Z",
+ "updated": "2026-12-13T16:15:23Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -3540,6 +3540,528 @@
     ]
    }
   },
+  "falcon esports": {
+   "name": "Falcon Esports",
+   "short": "FCON",
+   "logo": "/images/esports/teams/falcon-esports.webp",
+   "slug": "falcon-esports",
+   "start": "swiss",
+   "route": "MCT/2026/Southeast_Asia",
+   "place": 0,
+   "page": "Falcon Esports",
+   "location": "Myanmar",
+   "region": "SEA",
+   "created": "2021-01-30",
+   "website": "https://falconesportsmm.com",
+   "twitter": "FalconEsports9",
+   "instagram": "falcon_esports2021",
+   "facebook": "falconesports2021",
+   "tiktok": "falconesports21",
+   "roster": [
+    {
+     "nick": "New Cold",
+     "page": "New Cold",
+     "country": "MM",
+     "name": "Khit Thit Min Myat",
+     "position": "EXP Lane",
+     "joined": "2025-09-09"
+    },
+    {
+     "nick": "Lucky",
+     "page": "Lucky (Burmese player)",
+     "country": "MM",
+     "name": "Thant Zin Soe",
+     "position": "Jungler",
+     "joined": "2026-08-13"
+    },
+    {
+     "nick": "Ps",
+     "page": "Ps",
+     "country": "MM",
+     "name": "Wai Phyo Aung",
+     "position": "Middle",
+     "joined": "2026-03-11"
+    },
+    {
+     "nick": "OP Tempest",
+     "page": "OP Tempest",
+     "country": "MM",
+     "name": "Shine Min Aung",
+     "position": "Gold Lane",
+     "joined": "2026-08-11"
+    },
+    {
+     "nick": "KidX",
+     "page": "KidX",
+     "country": "MM",
+     "name": "Ye Htet Si Thu",
+     "position": "Roamer",
+     "joined": "2024-01-23"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-12-13",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MCT SEA 2026",
+     "result": "4:0",
+     "prize": "$12,000"
+    },
+    {
+     "date": "2026-10-25",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MSL Myanmar Season 4",
+     "result": "4:1",
+     "prize": ""
+    },
+    {
+     "date": "2024-12-11",
+     "place": "5th - 6th",
+     "tier": "S",
+     "tournament": "M6 World Championship",
+     "result": "1:3",
+     "prize": "$50,000"
+    },
+    {
+     "date": "2024-10-13",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "M6 World Championship: Myanmar Qualifier",
+     "result": "4:3",
+     "prize": ""
+    },
+    {
+     "date": "2024-07-10",
+     "place": "5th - 8th",
+     "tier": "S",
+     "tournament": "MLBB Mid Season Cup 2024",
+     "result": "1:3",
+     "prize": "$100,000"
+    },
+    {
+     "date": "2024-05-19",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "MLBB Mid Season Cup 2024 - Myanmar Qualifier",
+     "result": "4:0",
+     "prize": ""
+    },
+    {
+     "date": "2023-01-13",
+     "place": "5th - 6th",
+     "tier": "S",
+     "tournament": "M4 World Championship",
+     "result": "2:3",
+     "prize": "$40,000"
+    },
+    {
+     "date": "2022-12-18",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Smart Kingdom Of Legends SEA Rivals",
+     "result": "3:0",
+     "prize": "$10,000"
+    },
+    {
+     "date": "2022-07-31",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Top Clans 2022 Summer Invitational",
+     "result": "4:3",
+     "prize": "$5,000"
+    },
+    {
+     "date": "2022-06-19",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MLBB Southeast Asia Cup 2022",
+     "result": "0:3",
+     "prize": "$15,000"
+    }
+   ],
+   "qualifier": {
+    "games": 13,
+    "wins": 12,
+    "picks": [
+     [
+      "uranus",
+      "lunox",
+      "selena",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valir",
+      "clint",
+      "mathilda"
+     ],
+     [
+      "alice",
+      "nolan",
+      "valentina",
+      "bruno",
+      "selena"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "novaria",
+      "clint",
+      "selena"
+     ],
+     [
+      "carmilla",
+      "lunox",
+      "valir",
+      "aulus",
+      "kalea"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "eudora",
+      "freya",
+      "valir"
+     ],
+     [
+      "esmeralda",
+      "nolan",
+      "kimmy",
+      "freya",
+      "mathilda"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "selena",
+      "bruno",
+      "masha"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "valir",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "lunox",
+      "brody",
+      "kalea"
+     ],
+     [
+      "alice",
+      "aulus",
+      "lunox",
+      "bruno",
+      "valir"
+     ],
+     [
+      "alice",
+      "aulus",
+      "lunox",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "cici",
+      "aulus",
+      "eudora",
+      "clint",
+      "marcel"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "vigor apex": {
+   "name": "Vigor Apex",
+   "short": "VGR",
+   "logo": "/images/esports/teams/vigor-apex.webp",
+   "slug": "vigor-apex",
+   "start": "swiss",
+   "route": "MCT/2026/Southeast_Asia",
+   "place": 0,
+   "page": "Vigor Apex",
+   "location": "Cambodia",
+   "region": "SEA",
+   "created": "2025-11-14",
+   "instagram": "vigor_apex",
+   "facebook": "profile.php?id=61580023176574",
+   "tiktok": "vigor.apex",
+   "roster": [
+    {
+     "nick": "Shadoww",
+     "page": "Shadoww",
+     "country": "KH",
+     "name": "Hy Mengkong",
+     "position": "EXP Lane",
+     "joined": "2026-03-19"
+    },
+    {
+     "nick": "Chhe",
+     "page": "Chhe",
+     "country": "KH",
+     "name": "",
+     "position": "Jungler",
+     "joined": "2026-04-01"
+    },
+    {
+     "nick": "Erlan",
+     "page": "Erlan (Cambodian player)",
+     "country": "KH",
+     "name": "Hok Vongpanha",
+     "position": "Jungler",
+     "joined": "2026-05-07"
+    },
+    {
+     "nick": "Detective",
+     "page": "Detective",
+     "country": "KH",
+     "name": "Nhem Chandavan",
+     "position": "Jungler",
+     "joined": "2026-09-16"
+    },
+    {
+     "nick": "Raa",
+     "page": "Raa",
+     "country": "KH",
+     "name": "Sovann Chanmakara",
+     "position": "Middle",
+     "joined": "2025-12-19"
+    },
+    {
+     "nick": "Vincen",
+     "page": "Vincen",
+     "country": "KH",
+     "name": "Keo Phavin",
+     "position": "Gold Lane",
+     "joined": "2025-12-19"
+    },
+    {
+     "nick": "D7",
+     "page": "D7",
+     "country": "KH",
+     "name": "Ty Oudom",
+     "position": "Roamer",
+     "joined": "2026-02-16"
+    },
+    {
+     "nick": "BOXI",
+     "page": "BOXI",
+     "country": "KH",
+     "name": "Sok Viera",
+     "position": "Roamer",
+     "joined": "2026-09-16"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-12-13",
+     "place": "2nd",
+     "tier": "A",
+     "tournament": "MCT SEA 2026",
+     "result": "0:4",
+     "prize": "$8,000"
+    },
+    {
+     "date": "2026-11-15",
+     "place": "1st",
+     "tier": "A",
+     "tournament": "MPL Cambodia Season 11",
+     "result": "4:2",
+     "prize": "$16,000"
+    },
+    {
+     "date": "2026-05-15",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MPL Cambodia Season 10",
+     "result": "0:3",
+     "prize": "$3,500"
+    },
+    {
+     "date": "2026-03-20",
+     "place": "1st - 2nd",
+     "tier": "Qualifier",
+     "tournament": "MPL Cambodia Season 10 - Qualifier",
+     "result": "3:0",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 18,
+    "wins": 9,
+    "picks": [
+     [
+      "belerick",
+      "nolan",
+      "selena",
+      "bruno",
+      "marcel"
+     ],
+     [
+      "alice",
+      "suyou",
+      "xavier",
+      "claude",
+      "masha"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "zhuxin",
+      "claude",
+      "marcel"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "valentina",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "barats",
+      "hirara",
+      "zetian",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "freya",
+      "hirara",
+      "zetian",
+      "cici",
+      "atlas"
+     ],
+     [
+      "kalea",
+      "hirara",
+      "mathilda",
+      "kimmy",
+      "chou"
+     ],
+     [
+      "atlas",
+      "hirara",
+      "zhuxin",
+      "obsidia",
+      "marcel"
+     ],
+     [
+      "alice",
+      "hirara",
+      "selena",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "xavier",
+      "bruno",
+      "atlas"
+     ],
+     [
+      "uranus",
+      "paquito",
+      "zetian",
+      "bruno",
+      "belerick"
+     ],
+     [
+      "alice",
+      "nolan",
+      "valentina",
+      "bruno",
+      "kalea"
+     ],
+     [
+      "kalea",
+      "aulus",
+      "zetian",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "paquito",
+      "alice",
+      "selena",
+      "bruno",
+      "carmilla"
+     ],
+     [
+      "esmeralda",
+      "aulus",
+      "valir",
+      "claude",
+      "masha"
+     ],
+     [
+      "uranus",
+      "nolan",
+      "zhuxin",
+      "claude",
+      "masha"
+     ],
+     [
+      "uranus",
+      "suyou",
+      "selena",
+      "claude",
+      "masha"
+     ],
+     [
+      "alice",
+      "hirara",
+      "selena",
+      "bruno",
+      "gloo"
+     ]
+    ],
+    "won": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
   "the mongolz": {
    "name": "The MongolZ",
    "short": "MGLZ",
@@ -5702,6 +6224,389 @@
      0,
      0,
      1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "saigon phantom": {
+   "name": "Saigon Phantom",
+   "short": "SGP",
+   "logo": "/images/esports/teams/saigon-phantom.webp",
+   "slug": "saigon-phantom",
+   "start": "wildcard",
+   "route": "MCT/2026/Southeast_Asia",
+   "place": 4,
+   "page": "Saigon Phantom",
+   "location": "Vietnam",
+   "region": "Vietnam",
+   "created": "",
+   "facebook": "saigonphantommlbb",
+   "roster": [
+    {
+     "nick": "Meow",
+     "page": "Meow (Vietnamese player)",
+     "country": "VN",
+     "name": "Nguyễn Đức Nam",
+     "position": "EXP Lane",
+     "joined": "2025-09-11"
+    },
+    {
+     "nick": "HHN",
+     "page": "HHN",
+     "country": "VN",
+     "name": "Võ Tấn Lâm",
+     "position": "EXP Lane",
+     "joined": "2026-09-10"
+    },
+    {
+     "nick": "Jowga",
+     "page": "Jowga",
+     "country": "VN",
+     "name": "Nguyễn Văn Tô Đô",
+     "position": "Jungler",
+     "joined": "2025-09-11"
+    },
+    {
+     "nick": "Hehehehehehe",
+     "page": "Hehehehehehe",
+     "country": "VN",
+     "name": "Lâm Văn Đạt",
+     "position": "Middle",
+     "joined": "2026-09-10"
+    },
+    {
+     "nick": "HoàngTĐ",
+     "page": "HoàngTĐ",
+     "country": "VN",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-01-15"
+    },
+    {
+     "nick": "Daylight",
+     "page": "Daylight",
+     "country": "VN",
+     "name": "Nguyễn Việt Anh",
+     "position": "Gold Lane",
+     "joined": "2026-04-02"
+    },
+    {
+     "nick": "Rai",
+     "page": "Rai",
+     "country": "VN",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-04-02"
+    },
+    {
+     "nick": "GNART",
+     "page": "GNART",
+     "country": "VN",
+     "name": "Phạm Ngọc Trạng",
+     "position": "Roamer",
+     "joined": "2026-04-02"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-12-12",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MCT SEA 2026",
+     "result": "0:2",
+     "prize": "$3,000"
+    },
+    {
+     "date": "2026-10-17",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Vietnam MLBB Championship Fall 2026",
+     "result": "4:1",
+     "prize": ""
+    },
+    {
+     "date": "2026-06-07",
+     "place": "5th - 6th",
+     "tier": "B",
+     "tournament": "M Challenge Cup Mekong Season 7",
+     "result": "",
+     "prize": ""
+    },
+    {
+     "date": "2026-05-08",
+     "place": "1st",
+     "tier": "B",
+     "tournament": "Vietnam MLBB Championship Spring 2026",
+     "result": "4:2",
+     "prize": ""
+    },
+    {
+     "date": "2026-03-29",
+     "place": "1st",
+     "tier": "Qualifier",
+     "tournament": "Vietnam National Team Selection for Asian Games 2026 - Men",
+     "result": "4:2",
+     "prize": ""
+    },
+    {
+     "date": "2025-11-09",
+     "place": "2nd",
+     "tier": "B",
+     "tournament": "M Challenge Cup Mekong Season 6",
+     "result": "2:4",
+     "prize": "$1,000"
+    },
+    {
+     "date": "2025-10-19",
+     "place": "2nd",
+     "tier": "B",
+     "tournament": "Vietnam MLBB Championship Winter 2025",
+     "result": "3:4",
+     "prize": ""
+    },
+    {
+     "date": "2025-07-06",
+     "place": "15th - 16th",
+     "tier": "B",
+     "tournament": "Vikingz Mekong Warrior Invitational",
+     "result": "",
+     "prize": ""
+    },
+    {
+     "date": "2025-05-17",
+     "place": "4th",
+     "tier": "B",
+     "tournament": "Vietnam MLBB Championship Spring 2025",
+     "result": "1:3",
+     "prize": ""
+    }
+   ],
+   "qualifier": {
+    "games": 8,
+    "wins": 4,
+    "picks": [
+     [
+      "barats",
+      "nolan",
+      "yve",
+      "clint",
+      "gatot"
+     ],
+     [
+      "barats",
+      "harley",
+      "valir",
+      "melissa",
+      "masha"
+     ],
+     [
+      "carmilla",
+      "harley",
+      "valir",
+      "melissa",
+      "masha"
+     ],
+     [
+      "carmilla",
+      "hirara",
+      "lylia",
+      "clint",
+      "masha"
+     ],
+     [
+      "freya",
+      "suyou",
+      "lylia",
+      "clint",
+      "carmilla"
+     ],
+     [
+      "esmeralda",
+      "hirara",
+      "xavier",
+      "claude",
+      "masha"
+     ],
+     [
+      "uranus",
+      "aulus",
+      "zetian",
+      "melissa",
+      "marcel"
+     ],
+     [
+      "alice",
+      "nolan",
+      "selena",
+      "clint",
+      "belerick"
+     ]
+    ],
+    "won": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "tenacity": {
+   "name": "Tenacity",
+   "short": "TEN",
+   "logo": "/images/esports/teams/tenacity.webp",
+   "slug": "tenacity",
+   "start": "wildcard",
+   "route": "MCT/2026/Southeast_Asia",
+   "place": 5,
+   "page": "Tenacity",
+   "location": "Thailand",
+   "region": "Southeast Asia",
+   "created": "2026-03-30",
+   "youtube": "@tenacity_th",
+   "instagram": "tenacity_th",
+   "facebook": "tenacity.th",
+   "tiktok": "tenacity_th",
+   "roster": [
+    {
+     "nick": "Songjinwoo",
+     "page": "Songjinwoo",
+     "country": "TH",
+     "name": "",
+     "position": "EXP Lane",
+     "joined": "2026-03-30"
+    },
+    {
+     "nick": "Water",
+     "page": "Water",
+     "country": "LA",
+     "name": "Sitthidet Inthanouvong",
+     "position": "Jungler",
+     "joined": "2026-03-30"
+    },
+    {
+     "nick": "Lordguyz",
+     "page": "Lordguyz",
+     "country": "TH",
+     "name": "",
+     "position": "Middle",
+     "joined": "2026-05-07"
+    },
+    {
+     "nick": "Genolrez",
+     "page": "Genolrez",
+     "country": "TH",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": "2026-03-30"
+    },
+    {
+     "nick": "Gunnz",
+     "page": "Gunnz",
+     "country": "TH",
+     "name": "Gunanek Jantain",
+     "position": "Gold Lane",
+     "joined": "2026-08-12"
+    },
+    {
+     "nick": "J4ZBIN",
+     "page": "J4ZBIN",
+     "country": "LA",
+     "name": "Sengathit Phounsavat",
+     "position": "Roamer",
+     "joined": "2026-08-12"
+    }
+   ],
+   "achievements": [
+    {
+     "date": "2026-12-12",
+     "place": "5th",
+     "tier": "A",
+     "tournament": "MCT SEA 2026",
+     "result": "2:0",
+     "prize": "$2,750"
+    },
+    {
+     "date": "2026-10-18",
+     "place": "3rd",
+     "tier": "A",
+     "tournament": "MSL Thailand Season 2",
+     "result": "0:3",
+     "prize": "$7,000"
+    },
+    {
+     "date": "2026-05-23",
+     "place": "4th",
+     "tier": "A",
+     "tournament": "MSL Thailand Season 1",
+     "result": "1:3",
+     "prize": "$6,000"
+    }
+   ],
+   "qualifier": {
+    "games": 7,
+    "wins": 4,
+    "picks": [
+     [
+      "esme",
+      "nolan",
+      "lylia",
+      "obsi",
+      "masha"
+     ],
+     [
+      "alice",
+      "nolan",
+      "valir",
+      "bruno",
+      "masha"
+     ],
+     [
+      "uranus",
+      "hirara",
+      "valir",
+      "clint",
+      "atlas"
+     ],
+     [
+      "barats",
+      "fanny",
+      "zhuxin",
+      "melissa",
+      "belerick"
+     ],
+     [
+      "sora",
+      "nolan",
+      "xavier",
+      "bruno",
+      "masha"
+     ],
+     [
+      "barats",
+      "nolan",
+      "valentina",
+      "bruno",
+      "kalea"
+     ],
+     [
+      "esmeralda",
+      "suyou",
+      "eudora",
+      "bruno",
+      "mathilda"
+     ]
+    ],
+    "won": [
+     0,
+     1,
+     0,
+     0,
      1,
      1,
      1

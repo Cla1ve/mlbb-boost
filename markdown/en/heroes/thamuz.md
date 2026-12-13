@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.39% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.37% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -436,7 +436,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.39% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 11 December 2026.
+48.37% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Thamuz play?
 

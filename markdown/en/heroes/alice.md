@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.12% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.8%
+7.7%
 
 Mythical Glory, 7 days
 
@@ -462,7 +462,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 11 December 2026.
+50.15% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Alice play?
 
@@ -470,7 +470,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 7.8%) and wins 50.1%.
+Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.7% of matches (banned in 7.7%) and wins 50.1%.
 
 What is the best build for Alice?
 

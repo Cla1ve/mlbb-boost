@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.66% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.67% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -355,7 +355,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.66% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 11 December 2026.
+46.67% at Mythical Glory over the last 7 days and 48.22% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Roger play?
 

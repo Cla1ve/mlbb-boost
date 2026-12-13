@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие лесники MLBB
 
-36 героев · Обновлено 11 декабря
+36 героев · Обновлено 12 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди лесников сейчас лидируют Хирара, Нолан и Аулус. Хирара: 49,9% побед и бан в 83,1% матчей Мифической славы за 7 дней. В списке 36 героев, из них 7 в тире S или A.
+Среди лесников сейчас лидируют Хирара, Нолан и Аулус. Хирара: 49,9% побед и бан в 83,0% матчей Мифической славы за 7 дней. В списке 36 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-83,1%
+83,0%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-46,9%
+47,1%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-7,6%
+7,3%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,8%
 
-83,1%
+83,0%
 
 71,2%
 
@@ -221,7 +221,7 @@ S
 
 2,0%
 
-46,9%
+47,1%
 
 76,3%
 
@@ -235,7 +235,7 @@ S
 
 0,5%
 
-7,6%
+7,3%
 
 72,4%
 
@@ -249,7 +249,7 @@ S
 
 1,3%
 
-8,4%
+8,3%
 
 67,6%
 
@@ -263,7 +263,7 @@ A
 
 0,8%
 
-7,8%
+7,7%
 
 57,1%
 
@@ -287,11 +287,11 @@ A
 
 A
 
-48,9%
+49,0%
 
-2,4%
+2,3%
 
-4,3%
+4,4%
 
 28,4%
 
@@ -305,7 +305,7 @@ B
 
 1,5%
 
-61,9%
+61,8%
 
 0,1%
 
@@ -329,11 +329,11 @@ B
 
 C
 
-51,1%
+51,2%
 
 0,7%
 
-16,6%
+15,9%
 
 7,9%
 
@@ -347,7 +347,7 @@ C
 
 0,9%
 
-18,4%
+18,8%
 
 3,4%
 
@@ -371,7 +371,7 @@ C
 
 C
 
-48,4%
+48,3%
 
 1,1%
 
@@ -389,7 +389,7 @@ D
 
 0,9%
 
-8,2%
+8,5%
 
 0,1%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-47,9%
+48,0%
 
 0,7%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-52,3%
+52,2%
 
 0,6%
 
@@ -507,6 +507,20 @@ D
 
 23
 
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+50,3%
+
+0,4%
+
+0,7%
+
+0,8%
+
+24
+
 [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 D
@@ -519,33 +533,19 @@ D
 
 0,1%
 
-24
+25
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-46,7%
+46,6%
 
 0,5%
 
 2,9%
 
 —
-
-25
-
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-50,5%
-
-0,4%
-
-0,6%
-
-0,8%
 
 26
 
@@ -595,15 +595,29 @@ D
 
 D
 
-50,2%
+50,1%
 
 0,3%
 
-1,3%
+1,4%
 
 —
 
 30
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+
+D
+
+51,0%
+
+0,3%
+
+0,5%
+
+—
+
+31
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
@@ -617,7 +631,7 @@ D
 
 —
 
-31
+32
 
 [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
@@ -631,7 +645,7 @@ D
 
 1,0%
 
-32
+33
 
 [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
@@ -644,20 +658,6 @@ D
 0,1%
 
 0,0%
-
-33
-
-[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-
-D
-
-51,0%
-
-0,3%
-
-0,4%
-
-—
 
 34
 
@@ -679,7 +679,7 @@ D
 
 D
 
-45,3%
+45,4%
 
 0,3%
 
@@ -738,7 +738,7 @@ D
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 49,9% побед, бан в 83,1% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 11 декабря 2026 года.
+Хирара: тир S, 49,9% побед, бан в 83,0% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 12 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -746,11 +746,11 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (83,1%), Сан (61,9%) и Нолан (46,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (83,0%), Сан (61,8%) и Нолан (47,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 
-36 из 133 героев на 11 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
+36 из 133 героев на 12 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 

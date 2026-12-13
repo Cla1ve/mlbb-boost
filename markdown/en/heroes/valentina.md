@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.19% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 44.10% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-44.2%
+44.1%
 
 Pick rate
 
@@ -432,7 +432,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-44.19% at Mythical Glory over the last 7 days and 44.12% across all ranks over 30 days, as of 11 December 2026.
+44.10% at Mythical Glory over the last 7 days and 44.12% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Valentina play?
 
@@ -440,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 44.2%.
+Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 44.1%.
 
 What is the best build for Valentina?
 

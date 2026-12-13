@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.97% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.96% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-67.7%
+67.4%
 
 Mythical Glory, 7 days
 
@@ -536,7 +536,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-56.97% at Mythical Glory over the last 7 days and 57.04% across all ranks over 30 days, as of 11 December 2026.
+56.96% at Mythical Glory over the last 7 days and 57.04% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Marcel play?
 
@@ -544,7 +544,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 71.1% of matches (banned in 67.7%) and wins 57.0%.
+Tier S, #2 of 133 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 70.7% of matches (banned in 67.4%) and wins 57.0%.
 
 What is the best build for Marcel?
 

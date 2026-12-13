@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.20% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.19% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -473,7 +473,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 11 December 2026.
+50.19% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Leomord play?
 

@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB junglers
 
-36 heroes · Updated 11 December
+36 heroes · Updated 12 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Aulus lead the junglers right now. Hirara wins 49.9% of Mythical Glory games over 7 days and is banned in 83.1% of them. The list has 36 heroes, 7 of them in tier S or A.
+Hirara, Nolan and Aulus lead the junglers right now. Hirara wins 49.9% of Mythical Glory games over 7 days and is banned in 83.0% of them. The list has 36 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-83.1%
+83.0%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-46.9%
+47.1%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-7.6%
+7.3%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0.8%
 
-83.1%
+83.0%
 
 71.2%
 
@@ -221,7 +221,7 @@ S
 
 2.0%
 
-46.9%
+47.1%
 
 76.3%
 
@@ -235,7 +235,7 @@ S
 
 0.5%
 
-7.6%
+7.3%
 
 72.4%
 
@@ -249,7 +249,7 @@ S
 
 1.3%
 
-8.4%
+8.3%
 
 67.6%
 
@@ -263,7 +263,7 @@ A
 
 0.8%
 
-7.8%
+7.7%
 
 57.1%
 
@@ -287,11 +287,11 @@ A
 
 A
 
-48.9%
+49.0%
 
-2.4%
+2.3%
 
-4.3%
+4.4%
 
 28.4%
 
@@ -305,7 +305,7 @@ B
 
 1.5%
 
-61.9%
+61.8%
 
 0.1%
 
@@ -329,11 +329,11 @@ B
 
 C
 
-51.1%
+51.2%
 
 0.7%
 
-16.6%
+15.9%
 
 7.9%
 
@@ -347,7 +347,7 @@ C
 
 0.9%
 
-18.4%
+18.8%
 
 3.4%
 
@@ -371,7 +371,7 @@ C
 
 C
 
-48.4%
+48.3%
 
 1.1%
 
@@ -389,7 +389,7 @@ D
 
 0.9%
 
-8.2%
+8.5%
 
 0.1%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-47.9%
+48.0%
 
 0.7%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-52.3%
+52.2%
 
 0.6%
 
@@ -507,6 +507,20 @@ D
 
 23
 
+[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+
+D
+
+50.3%
+
+0.4%
+
+0.7%
+
+0.8%
+
+24
+
 [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 D
@@ -519,33 +533,19 @@ D
 
 0.1%
 
-24
+25
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 D
 
-46.7%
+46.6%
 
 0.5%
 
 2.9%
 
 —
-
-25
-
-[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
-
-D
-
-50.5%
-
-0.4%
-
-0.6%
-
-0.8%
 
 26
 
@@ -595,15 +595,29 @@ D
 
 D
 
-50.2%
+50.1%
 
 0.3%
 
-1.3%
+1.4%
 
 —
 
 30
+
+[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+
+D
+
+51.0%
+
+0.3%
+
+0.5%
+
+—
+
+31
 
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
@@ -617,7 +631,7 @@ D
 
 —
 
-31
+32
 
 [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
@@ -631,7 +645,7 @@ D
 
 1.0%
 
-32
+33
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -644,20 +658,6 @@ D
 0.1%
 
 0.0%
-
-33
-
-[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-
-D
-
-51.0%
-
-0.3%
-
-0.4%
-
-—
 
 34
 
@@ -679,7 +679,7 @@ D
 
 D
 
-45.3%
+45.4%
 
 0.3%
 
@@ -738,7 +738,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best jungler in MLBB right now?
 
-Hirara: tier S, 49.9% win rate, banned in 83.1% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 11 December 2026.
+Hirara: tier S, 49.9% win rate, banned in 83.0% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 12 December 2026.
 
 Which of the junglers should a beginner pick?
 
@@ -746,11 +746,11 @@ Alpha, Aulus and Balmond are the easiest to play: their difficulty on the in-gam
 
 Which junglers get banned most?
 
-Hirara (83.1%), Sun (61.9%) and Nolan (46.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (83.0%), Sun (61.8%) and Nolan (47.1%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many junglers are there in Mobile Legends?
 
-36 of 133 heroes as of 11 December 2026. The list has every hero that plays the jungle, according to the game.
+36 of 133 heroes as of 12 December 2026. The list has every hero that plays the jungle, according to the game.
 
 Which items do junglers build most often?
 

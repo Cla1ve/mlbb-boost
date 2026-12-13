@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.02% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.08% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.0%
+53.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-17.3%
+18.0%
 
 Mythical Glory, 7 days
 
@@ -537,7 +537,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-53.02% at Mythical Glory over the last 7 days and 50.88% across all ranks over 30 days, as of 11 December 2026.
+53.08% at Mythical Glory over the last 7 days and 50.88% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Freya play?
 
@@ -545,7 +545,7 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 31.5% of matches (banned in 17.3%) and wins 53.0%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 32.3% of matches (banned in 18.0%) and wins 53.1%.
 
 What is the best build for Freya?
 

@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.22% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -342,7 +342,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-49.22% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 11 December 2026.
+49.16% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Vale play?
 

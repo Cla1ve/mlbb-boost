@@ -1,6 +1,6 @@
 ---
 title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 50.20% win rate, tier D."
+description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 50.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.3%
+1.4%
 
 Mythical Glory, 7 days
 
@@ -401,7 +401,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 11 December 2026.
+50.12% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Natalia play?
 
@@ -409,7 +409,7 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #112 of 133 heroes and #25 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 1.3%) and wins 50.2%.
+Tier D, #112 of 133 heroes and #25 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 1.4%) and wins 50.1%.
 
 What is the best build for Natalia?
 

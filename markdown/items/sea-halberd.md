@@ -63,8 +63,8 @@ Sea Halberd
 -   [![](/images/heroes/bane.webp)Бэйн53,7%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/martis.webp)Мартис49,4%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья56,2%](https://boostmlbb.ru/heroes/natalia.html#build)
--   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака51,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История

@@ -390,7 +390,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-50.97% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 11 December 2026.
+50.97% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Odette play?
 

@@ -396,7 +396,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.30% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 11 December 2026.
+48.30% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Selena play?
 

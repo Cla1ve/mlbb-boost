@@ -174,8 +174,8 @@ vs
 -   ![](/images/esports/teams/team-falcons-ph.webp)**[Team Falcons PH](https://boostmlbb.ru/m8/team-falcons-ph.html)**MPL Philippines S18, 2-е место
 -   ![](/images/esports/teams/selangor-red-giants.webp)**[Selangor Red Giants](https://boostmlbb.ru/m8/selangor-red-giants.html)**MPL Malaysia S18, чемпион
 -   ![](/images/esports/teams/team-rey.webp)**[Team Rey](https://boostmlbb.ru/m8/team-rey.html)**MPL Malaysia S18, 2-е место
--   ![](/images/esports/teams/falcon-esports.webp)**Falcon Esports**MCT SEA
--   ![](/images/esports/teams/vigor-apex.webp)**Vigor Apex**MCT SEA
+-   ![](/images/esports/teams/falcon-esports.webp)**[Falcon Esports](https://boostmlbb.ru/m8/falcon-esports.html)**MCT SEA, чемпион
+-   ![](/images/esports/teams/vigor-apex.webp)**[Vigor Apex](https://boostmlbb.ru/m8/vigor-apex.html)**MCT SEA, 2-е место
 -   ![](/images/esports/teams/the-mongolz.webp)**[The MongolZ](https://boostmlbb.ru/m8/the-mongolz.html)**MCT East Asia, чемпион
 -   ![](/images/esports/teams/dreammax-e-sports.webp)**[DreamMax e-Sports](https://boostmlbb.ru/m8/dreammax-e-sports.html)**MCT Americas, чемпион
 -   ![](/images/esports/teams/team-spirit.webp)**[Team Spirit](https://boostmlbb.ru/m8/team-spirit.html)**MCC S8, чемпион_СНГ_
@@ -184,8 +184,8 @@ vs
 
 ### Начинают с Wild Card10
 
--   ![](/images/esports/teams/saigon-phantom.webp)**Saigon Phantom**MCT SEA, 4-е место
--   ![](/images/esports/teams/tenacity.webp)**Tenacity**MCT SEA, 5-е место
+-   ![](/images/esports/teams/saigon-phantom.webp)**[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)**MCT SEA, 4-е место
+-   ![](/images/esports/teams/tenacity.webp)**[Tenacity](https://boostmlbb.ru/m8/tenacity.html)**MCT SEA, 5-е место
 -   ![](/images/esports/teams/leon-esports-th.webp)**[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)**MSL Thailand S2, чемпион
 -   ![](/images/esports/teams/dianfengyaoguai.webp)**[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)**MCT East Asia, 2-е место
 -   ![](/images/esports/teams/guangzhou-gaming.webp)**[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)**MCT East Asia, 3-е место

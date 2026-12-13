@@ -50,8 +50,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/beatrix.webp)Beatrix55.4%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta58.3%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/bane.webp)Bane55.1%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Alucard59.9%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard59.9%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 
 ## Story
 
@@ -77,4 +77,4 @@ What does Blade of Despair give?
 
 Which heroes build Blade of Despair?
 
-It is in the popular ranked builds of 7 heroes, among them Chou, Lesley, Beatrix, Benedetta, Bane and Alucard.
+It is in the popular ranked builds of 7 heroes, among them Chou, Lesley, Beatrix, Benedetta, Bane and Popol and Kupa.

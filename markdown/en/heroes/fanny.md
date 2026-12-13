@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.81% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.77% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -436,7 +436,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.81% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 11 December 2026.
+42.77% at Mythical Glory over the last 7 days and 42.88% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Fanny play?
 

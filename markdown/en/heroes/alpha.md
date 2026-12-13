@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.92% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -524,7 +524,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-47.92% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 11 December 2026.
+47.96% at Mythical Glory over the last 7 days and 48.85% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Alpha play?
 
@@ -532,7 +532,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #77 of 133 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.2%) and wins 47.9%.
+Tier D, #77 of 133 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Alpha?
 

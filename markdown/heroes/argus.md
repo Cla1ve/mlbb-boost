@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,36% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№64**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№63**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -545,7 +545,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,36% в Мифической славе за последние 7 дней и 57,17% на всех рангах за 30 дней, данные на 11 декабря 2026 года.
+57,39% в Мифической славе за последние 7 дней и 57,17% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -553,7 +553,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 64-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,8%) и выигрывает 57,4%.
+Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,8%) и выигрывает 57,4%.
 
 Какая сборка на Аргуса лучшая?
 

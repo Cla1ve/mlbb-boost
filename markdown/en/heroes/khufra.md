@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.35% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.8%
+4.9%
 
 Mythical Glory, 7 days
 
@@ -381,7 +381,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.35% at Mythical Glory over the last 7 days and 55.07% across all ranks over 30 days, as of 11 December 2026.
+55.39% at Mythical Glory over the last 7 days and 55.07% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Khufra play?
 
@@ -389,7 +389,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #66 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.8%) and wins 55.4%.
+Tier C, #66 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 4.9%) and wins 55.4%.
 
 What is the best build for Khufra?
 

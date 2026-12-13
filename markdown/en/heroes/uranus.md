@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.92% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.91% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -374,7 +374,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.92% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 11 December 2026.
+48.91% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Uranus play?
 

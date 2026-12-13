@@ -434,7 +434,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 11 December 2026.
+49.36% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Angela play?
 

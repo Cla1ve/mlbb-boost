@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.79% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.76% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -498,7 +498,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.79% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 11 December 2026.
+49.76% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Zhuxin play?
 

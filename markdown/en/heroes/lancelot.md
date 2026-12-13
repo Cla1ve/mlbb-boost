@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.05% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -395,7 +395,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.05% at Mythical Glory over the last 7 days and 42.80% across all ranks over 30 days, as of 11 December 2026.
+42.02% at Mythical Glory over the last 7 days and 42.80% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Lancelot play?
 

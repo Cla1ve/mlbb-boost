@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.26% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.28% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -507,7 +507,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.26% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 11 December 2026.
+50.28% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Brody play?
 
@@ -515,7 +515,7 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 1.0%) and wins 50.3%.
+Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 1.0%) and wins 50.3%.
 
 What is the best build for Brody?
 

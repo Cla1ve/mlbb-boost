@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.57% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.54% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.6%
+48.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.3%
+7.4%
 
 Mythical Glory, 7 days
 
@@ -390,7 +390,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.57% at Mythical Glory over the last 7 days and 48.40% across all ranks over 30 days, as of 11 December 2026.
+48.54% at Mythical Glory over the last 7 days and 48.40% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Lesley play?
 
@@ -398,7 +398,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #53 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 28.9% of matches (banned in 7.3%) and wins 48.6%.
+Tier C, #53 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 29.1% of matches (banned in 7.4%) and wins 48.5%.
 
 What is the best build for Lesley?
 

@@ -496,7 +496,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.21% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 11 December 2026.
+52.21% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Edith play?
 

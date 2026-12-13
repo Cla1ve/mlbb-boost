@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.11% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.17% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Lukas
 
-B
+C
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/jungle.webp)Jungle
 
 Win rate
 
-51.1%
+51.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-16.6%
+15.9%
 
 Mythical Glory, 7 days
 
@@ -534,7 +534,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.11% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 11 December 2026.
+51.17% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Lukas play?
 
@@ -542,7 +542,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #46 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 24.0% of matches (banned in 16.6%) and wins 51.1%.
+Tier C, #46 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 23.2% of matches (banned in 15.9%) and wins 51.2%.
 
 What is the best build for Lukas?
 

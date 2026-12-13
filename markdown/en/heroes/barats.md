@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.02% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.99% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -410,7 +410,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.02% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 11 December 2026.
+51.99% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Barats play?
 

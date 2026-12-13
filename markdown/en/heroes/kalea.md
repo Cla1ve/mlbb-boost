@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.61% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.66% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.6%
+52.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.4%
+14.3%
 
 Mythical Glory, 7 days
 
@@ -471,7 +471,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.61% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 11 December 2026.
+52.66% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Kalea play?
 
@@ -479,7 +479,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 14.4%) and wins 52.6%.
+Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.5% of matches (banned in 14.3%) and wins 52.7%.
 
 What is the best build for Kalea?
 

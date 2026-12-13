@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.45% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.46% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-35.7%
+35.9%
 
 Mythical Glory, 7 days
 
@@ -385,7 +385,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.45% at Mythical Glory over the last 7 days and 52.79% across all ranks over 30 days, as of 11 December 2026.
+52.46% at Mythical Glory over the last 7 days and 52.79% across all ranks over 30 days, as of 12 December 2026.
 
 What role and lane does Estes play?
 
@@ -393,7 +393,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #33 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 41.6% of matches (banned in 35.7%) and wins 52.5%.
+Tier B, #33 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 41.8% of matches (banned in 35.9%) and wins 52.5%.
 
 What is the best build for Estes?
 
