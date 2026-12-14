@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.78% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -330,9 +330,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/selena.webp)Selena+1.7%](https://boostmlbb.ru/en/heroes/selena.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/selena.webp)Selena+1.8%](https://boostmlbb.ru/en/heroes/selena.html)
 
 ## Zhask skins
 
@@ -394,7 +394,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.78% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 12 December 2026.
+51.80% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Zhask play?
 
@@ -406,7 +406,7 @@ Tier D, #123 of 133 heroes and #29 among mages. In professional games over the l
 
 What is the best build for Zhask?
 
-A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.20% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.24% of matches.
 
 When was Zhask last changed?
 

@@ -27,7 +27,7 @@ MCT SEA, 5-е место
 
     Songjinwoo
 
-    Таиланд
+    Watchakon Soisangwan · Таиланд
 
     В команде с март 2026
 
@@ -47,7 +47,7 @@ MCT SEA, 5-е место
 
     Lordguyz
 
-    Таиланд
+    Theetat Hongsopa · Таиланд
 
     В команде с май 2026
 

@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.10% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 50.06% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.8%**![](/images/ranks/Legend.webp)Legend
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -462,7 +462,7 @@ Increased her early to mid game mobility and mid to late game damage.
 
 ### Who counters Miya
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Who Miya counters
 
@@ -473,7 +473,7 @@ Increased her early to mid game mobility and mid to late game damage.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/gloo.webp)Gloo+2.1%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/roger.webp)Roger+1.5%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+1.7%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/belerick.webp)Belerick+1.3%](https://boostmlbb.ru/en/heroes/belerick.html)
 
@@ -555,7 +555,7 @@ The Moon Elves rushed out from the trees and caught the Abyss legion completely 
 
 Who counters Miya in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Irithel, Moskov, Harith and Obsidia.
+Over the last 30 days the toughest opponents are Saber, Irithel, Moskov, Harith and Kalea.
 
 How do you play Miya?
 
@@ -563,7 +563,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-50.10% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 12 December 2026.
+50.06% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Miya play?
 
@@ -571,11 +571,11 @@ Marksman, played in the Gold Lane.
 
 Is Miya strong in the current meta?
 
-Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 1.7%) and wins 50.1%.
+Tier C, #59 of 133 heroes and #11 among marksmen. In professional games over the last month Miya is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.7% of matches (banned in 1.7%) and wins 50.1%.
 
 What is the best build for Miya?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 55.97% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Inspire. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 56.03% of matches.
 
 When was Miya last changed?
 

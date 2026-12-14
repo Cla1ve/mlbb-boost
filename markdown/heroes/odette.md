@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 50,97% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 50,99% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -317,16 +317,16 @@ D
 
 ### Кого контрит Одетта
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Одетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+8,6%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Чип+5,3%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Матильда+3,4%](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+8,7%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Чип+5,4%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+2,7%](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,0%](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Скины Одетты
 
@@ -390,7 +390,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-50,97% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,99% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -402,7 +402,7 @@ D
 
 Какая сборка на Одетту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,22% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,23% матчей.
 
 Когда последний раз меняли Одетту?
 

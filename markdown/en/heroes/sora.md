@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.56% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.57% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -393,10 +393,10 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+2.7%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Sora skins
 
@@ -478,7 +478,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.56% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 12 December 2026.
+49.57% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Sora play?
 
@@ -490,7 +490,7 @@ Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.25% of matches.
+A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.32% of matches.
 
 When was Sora last changed?
 

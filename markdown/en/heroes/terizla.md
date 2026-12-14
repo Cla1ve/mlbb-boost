@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.98% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 49.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -309,10 +309,10 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Terizla skins
 
@@ -390,7 +390,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-49.98% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 12 December 2026.
+49.96% at Mythical Glory over the last 7 days and 50.65% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Terizla play?
 

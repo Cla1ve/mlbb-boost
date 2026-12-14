@@ -7,7 +7,7 @@ language: en
 
 # MLBB tier list and meta
 
-Meta for December 2026 · 133 heroes · Updated 12 December
+Meta for December 2026 · 133 heroes · Updated 13 December
 
 Find a hero
 
@@ -35,7 +35,7 @@ All![](/images/mlbb/filters/exp.webp)EXP![](/images/mlbb/filters/gold.webp)Gold!
 
 ## D
 
-[![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)[![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)[![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 Win, pick and ban rates
 
@@ -68,14 +68,14 @@ The tier shows the meta: how often a hero is picked or banned. Two draft shares 
 Mythical Glory, 7 days
 
 1.  [![](/images/heroes/hirara.webp)Hirara83.0%](https://boostmlbb.ru/en/heroes/hirara.html)
-2.  [![](/images/heroes/marcel.webp)Marcel67.4%](https://boostmlbb.ru/en/heroes/marcel.html)
+2.  [![](/images/heroes/marcel.webp)Marcel67.2%](https://boostmlbb.ru/en/heroes/marcel.html)
 3.  [![](/images/heroes/obsidia.webp)Obsidia66.8%](https://boostmlbb.ru/en/heroes/obsidia.html)
 4.  [![](/images/heroes/sun.webp)Sun61.8%](https://boostmlbb.ru/en/heroes/sun.html)
-5.  [![](/images/heroes/masha.webp)Masha60.3%](https://boostmlbb.ru/en/heroes/masha.html)
+5.  [![](/images/heroes/masha.webp)Masha59.8%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Moved down
 
-since December 6
+since December 8
 
 1.  [![](/images/heroes/lukas.webp)LukasB → C](https://boostmlbb.ru/en/heroes/lukas.html)
 2.  [![](/images/heroes/gloo.webp)GlooA → B](https://boostmlbb.ru/en/heroes/gloo.html)
@@ -86,45 +86,45 @@ since December 6
 
 1.  [![](/images/heroes/masha.webp)Masha59.4%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/carmilla.webp)Carmilla52.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
-3.  [![](/images/heroes/atlas.webp)Atlas49.1%](https://boostmlbb.ru/en/heroes/atlas.html)
+3.  [![](/images/heroes/atlas.webp)Atlas49.2%](https://boostmlbb.ru/en/heroes/atlas.html)
 4.  [![](/images/heroes/esmeralda.webp)Esmeralda46.6%](https://boostmlbb.ru/en/heroes/esmeralda.html)
-5.  [![](/images/heroes/belerick.webp)Belerick50.7%](https://boostmlbb.ru/en/heroes/belerick.html)
+5.  [![](/images/heroes/belerick.webp)Belerick50.8%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Best fighters
 
 1.  [![](/images/heroes/masha.webp)Masha59.4%](https://boostmlbb.ru/en/heroes/masha.html)
-2.  [![](/images/heroes/freya.webp)Freya53.1%](https://boostmlbb.ru/en/heroes/freya.html)
+2.  [![](/images/heroes/freya.webp)Freya53.2%](https://boostmlbb.ru/en/heroes/freya.html)
 3.  [![](/images/heroes/kalea.webp)Kalea52.7%](https://boostmlbb.ru/en/heroes/kalea.html)
-4.  [![](/images/heroes/aulus.webp)Aulus53.6%](https://boostmlbb.ru/en/heroes/aulus.html)
+4.  [![](/images/heroes/aulus.webp)Aulus53.7%](https://boostmlbb.ru/en/heroes/aulus.html)
 5.  [![](/images/heroes/paquito.webp)Paquito50.1%](https://boostmlbb.ru/en/heroes/paquito.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Best assassins
 
-1.  [![](/images/heroes/hirara.webp)Hirara49.9%](https://boostmlbb.ru/en/heroes/hirara.html)
-2.  [![](/images/heroes/nolan.webp)Nolan50.6%](https://boostmlbb.ru/en/heroes/nolan.html)
+1.  [![](/images/heroes/hirara.webp)Hirara50.0%](https://boostmlbb.ru/en/heroes/hirara.html)
+2.  [![](/images/heroes/nolan.webp)Nolan50.5%](https://boostmlbb.ru/en/heroes/nolan.html)
 3.  [![](/images/heroes/paquito.webp)Paquito50.1%](https://boostmlbb.ru/en/heroes/paquito.html)
-4.  [![](/images/heroes/fanny.webp)Fanny42.8%](https://boostmlbb.ru/en/heroes/fanny.html)
+4.  [![](/images/heroes/fanny.webp)Fanny42.7%](https://boostmlbb.ru/en/heroes/fanny.html)
 5.  [![](/images/heroes/selena.webp)Selena48.3%](https://boostmlbb.ru/en/heroes/selena.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Best mages
 
 1.  [![](/images/heroes/esmeralda.webp)Esmeralda46.6%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 2.  [![](/images/heroes/zhuxin.webp)Zhuxin49.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
-3.  [![](/images/heroes/alice.webp)Alice50.1%](https://boostmlbb.ru/en/heroes/alice.html)
-4.  [![](/images/heroes/kimmy.webp)Kimmy47.9%](https://boostmlbb.ru/en/heroes/kimmy.html)
-5.  [![](/images/heroes/eudora.webp)Eudora50.5%](https://boostmlbb.ru/en/heroes/eudora.html)
+3.  [![](/images/heroes/alice.webp)Alice50.2%](https://boostmlbb.ru/en/heroes/alice.html)
+4.  [![](/images/heroes/kimmy.webp)Kimmy47.8%](https://boostmlbb.ru/en/heroes/kimmy.html)
+5.  [![](/images/heroes/eudora.webp)Eudora50.6%](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Best marksmen
 
-1.  [![](/images/heroes/obsidia.webp)Obsidia52.5%](https://boostmlbb.ru/en/heroes/obsidia.html)
-2.  [![](/images/heroes/kimmy.webp)Kimmy47.9%](https://boostmlbb.ru/en/heroes/kimmy.html)
+1.  [![](/images/heroes/obsidia.webp)Obsidia52.6%](https://boostmlbb.ru/en/heroes/obsidia.html)
+2.  [![](/images/heroes/kimmy.webp)Kimmy47.8%](https://boostmlbb.ru/en/heroes/kimmy.html)
 3.  [![](/images/heroes/bruno.webp)Bruno55.2%](https://boostmlbb.ru/en/heroes/bruno.html)
-4.  [![](/images/heroes/claude.webp)Claude47.9%](https://boostmlbb.ru/en/heroes/claude.html)
+4.  [![](/images/heroes/claude.webp)Claude48.0%](https://boostmlbb.ru/en/heroes/claude.html)
 5.  [![](/images/heroes/brody.webp)Brody50.3%](https://boostmlbb.ru/en/heroes/brody.html)
 
 ### ![](/images/mlbb/filters/support.webp)Best supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel57.0%](https://boostmlbb.ru/en/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Marcel56.9%](https://boostmlbb.ru/en/heroes/marcel.html)
 2.  [![](/images/heroes/kalea.webp)Kalea52.7%](https://boostmlbb.ru/en/heroes/kalea.html)
 3.  [![](/images/heroes/carmilla.webp)Carmilla52.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
 4.  [![](/images/heroes/minotaur.webp)Minotaur54.0%](https://boostmlbb.ru/en/heroes/minotaur.html)

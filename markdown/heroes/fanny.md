@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,77% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,67% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-42,8%
+42,7%
 
 Выбор
 
@@ -63,7 +63,7 @@ A
 1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **43,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **41,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **42,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,19 +71,19 @@ A
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+-   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### С кем Фанни выигрывает чаще
 
 -   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/joy.webp)Джой+1,5%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,5%](https://boostmlbb.ru/heroes/freya.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Фанни
 
@@ -377,7 +377,7 @@ A
 
 ### Кто контрит Фанни
 
-[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Фанни
 
@@ -390,7 +390,7 @@ A
 -   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/joy.webp)Джой+1,5%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,5%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Фанни
 
@@ -428,7 +428,7 @@ A
 
 Кто контрит Фанни в MLBB?
 
-За последние 30 дней Фанни чаще всего обыгрывают Ив, Глу, Грейнджер, Кимми и Клинт.
+За последние 30 дней Фанни чаще всего обыгрывают Ив, Глу, Грейнджер, Клинт и Кимми.
 
 Как играть за Фанни?
 
@@ -436,7 +436,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-42,77% в Мифической славе за последние 7 дней и 42,88% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+42,67% в Мифической славе за последние 7 дней и 42,86% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -444,8 +444,8 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 21-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,2% матчей (бан 1,7%) и выигрывает 42,8%.
+Тир A, 21-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 1,7%) и выигрывает 42,7%.
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Злобный рык», «Золотой метеор», «Трезубец» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Топор войны» и «Злобный рык» выигрывают 45,36% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Злобный рык», «Золотой метеор», «Трезубец» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Топор войны» и «Злобный рык» выигрывают 45,49% матчей.

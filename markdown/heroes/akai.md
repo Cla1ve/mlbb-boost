@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,80% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -321,16 +321,16 @@ D
 
 ### Кого контрит Акай
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Акай выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,5%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Наталья+3,2%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+3,0%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,5%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,8%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,7%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Скины Акая
 
@@ -446,7 +446,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,80% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+49,82% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -458,7 +458,7 @@ D
 
 Какая сборка на Акая лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Древняя кираса», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,48% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Древняя кираса», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,64% матчей.
 
 Когда последний раз меняли Акая?
 

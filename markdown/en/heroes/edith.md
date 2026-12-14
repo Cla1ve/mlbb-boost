@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.21% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.23% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.6%**![](/images/ranks/Legend.webp)Legend
+2.  **54.5%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -394,9 +394,9 @@ Slightly increased the hero's mid-to-late game mobility.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/estes.webp)Estes+1.9%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/saber.webp)Saber+1.4%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Edith skins
 
@@ -496,7 +496,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.21% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 12 December 2026.
+52.23% at Mythical Glory over the last 7 days and 53.11% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Edith play?
 
@@ -508,7 +508,7 @@ Tier D, #122 of 133 heroes and #23 among tanks. In professional games over the l
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 60.16% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Radiant Armor and Feather of Heaven first win 59.30% of matches.
 
 When was Edith last changed?
 

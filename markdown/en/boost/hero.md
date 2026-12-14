@@ -209,19 +209,47 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
 
-Машины, спасибо всем причастным в этом провозе
+Машины, спасибо всем причастным
 
-HeroНана
+Heroнана
 
-Time2ч 9м после оплаты
+Time4ч 24м после оплаты
 
-12 December 2026
+14 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2380)
+[Open review](https://t.me/Cla1ve_boost/2398)
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 99⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+
+Сработано все на высшем уровне, я удовлетворен результатом, еще раз благодарю
+
+HeroСан
+
+Time1д 10ч 14м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2396)
 
 Т
 
@@ -237,47 +265,19 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythic.webp)Мифик, 20⭐
+Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
-Все брат удачи
+Машины, спасибо всем причастным в этом провозе
 
-HeroСесилион
+HeroНана
 
-Time2ч 59м после оплаты
+Time2ч 9м после оплаты
 
-2 December 2026
+12 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2340)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 249⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 255⭐
-
-Отличная работа, очень приятный бустер, почти все мвп
-
-HeroЛсс
-
-Time2ч 18м после оплаты
-
-2 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2337)
+[Open review](https://t.me/Cla1ve_boost/2380)
 
 ## What your hero costs
 

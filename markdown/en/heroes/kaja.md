@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.86% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.91% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-26.2%
+25.8%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -376,10 +376,10 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.3%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/faramis.webp)Faramis+2.6%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/saber.webp)Saber+2.6%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.5%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/faramis.webp)Faramis+2.7%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Kaja skins
 
@@ -459,7 +459,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.86% at Mythical Glory over the last 7 days and 49.67% across all ranks over 30 days, as of 12 December 2026.
+49.91% at Mythical Glory over the last 7 days and 49.67% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Kaja play?
 
@@ -467,11 +467,11 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #52 of 133 heroes and #8 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 34.4% of matches (banned in 26.2%) and wins 49.9%.
+Tier C, #52 of 133 heroes and #8 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 33.9% of matches (banned in 25.8%) and wins 49.9%.
 
 What is the best build for Kaja?
 
-A full build: Rapid Boots, Fleeting Time, Dominance Ice, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.79% of matches.
+A full build: Rapid Boots, Fleeting Time, Dominance Ice, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.93% of matches.
 
 When was Kaja last changed?
 

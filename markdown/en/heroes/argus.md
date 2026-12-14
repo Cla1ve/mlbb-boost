@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.8%
+0.9%
 
 Mythical Glory, 7 days
 
@@ -465,9 +465,9 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.8%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
 
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.39% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 12 December 2026.
+57.39% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Argus play?
 
@@ -553,11 +553,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.8%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 0.9%) and wins 57.4%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 63.66% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 64.20% of matches.
 
 When was Argus last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,66% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,61% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,7%
+44,6%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-1,0%
+1,1%
 
 Мифическая слава, 7 дней
 
--   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№99**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№24**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **45,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -368,9 +368,9 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,0%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/chip.webp)Чип+4,5%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/odette.webp)Одетта+3,4%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,4%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Чип+4,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/odette.webp)Одетта+2,7%](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/carmilla.webp)Кармилла+2,6%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Скины Матильды
@@ -433,7 +433,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какой процент побед у Матильды сейчас?
 
-44,66% в Мифической славе за последние 7 дней и 44,69% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+44,61% в Мифической славе за последние 7 дней и 44,73% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -441,11 +441,11 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 98-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 1,0%) и выигрывает 44,7%.
+Тир D, 99-е место из 133 героев и 23-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,1%) и выигрывает 44,6%.
 
 Какая сборка на Матильду лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,71% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,93% матчей.
 
 Когда последний раз меняли Матильду?
 

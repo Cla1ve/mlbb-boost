@@ -41,21 +41,24 @@ Parts cost 820, assembly adds 1,150 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kimmy.webp)Kimmy48.1%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
+-   [![](/images/heroes/kimmy.webp)Kimmy48.2%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
 -   [![](/images/heroes/selena.webp)Selena57.5%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Zetian57.6%](https://boostmlbb.ru/en/heroes/zetian.html#build)
--   [![](/images/heroes/valentina.webp)Valentina48.3%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/lunox.webp)Lunox55.4%](https://boostmlbb.ru/en/heroes/lunox.html#build)
--   [![](/images/heroes/novaria.webp)Novaria54.6%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/kadita.webp)Kadita53.2%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.6%](https://boostmlbb.ru/en/heroes/kagura.html#build)
--   [![](/images/heroes/vexana.webp)Vexana54.9%](https://boostmlbb.ru/en/heroes/vexana.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina48.5%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/lunox.webp)Lunox55.7%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/novaria.webp)Novaria54.8%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/kadita.webp)Kadita53.3%](https://boostmlbb.ru/en/heroes/kadita.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.8%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/vexana.webp)Vexana55.0%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon54.0%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa51.7%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora55.5%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa51.8%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/odette.webp)Odette52.2%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/vale.webp)Vale55.4%](https://boostmlbb.ru/en/heroes/vale.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask58.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
--   [![](/images/heroes/change.webp)Chang'e54.3%](https://boostmlbb.ru/en/heroes/change.html#build)
+-   [![](/images/heroes/change.webp)Chang'e52.1%](https://boostmlbb.ru/en/heroes/change.html#build)
+-   [![](/images/heroes/luo-yi.webp)Luo Yi48.5%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
@@ -82,4 +85,4 @@ What does Divine Glaive give?
 
 Which heroes build Divine Glaive?
 
-It is in the popular ranked builds of 16 heroes, among them Kimmy, Selena, Zetian, Valentina, Lunox and Novaria.
+It is in the popular ranked builds of 19 heroes, among them Kimmy, Selena, Zetian, Valentina, Lunox and Yve.

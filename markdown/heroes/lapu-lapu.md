@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -390,7 +390,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -400,10 +400,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+2,5%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Сан+2,2%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,6%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Сан+2,3%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/masha.webp)Маша+1,6%](https://boostmlbb.ru/heroes/masha.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,5%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Скины Лапу-Лапу
 
@@ -457,7 +457,7 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Пополь и Купа, Вэйл и Аргус.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Пополь и Купа и Аргус.
 
 Как играть за Лапу-Лапу?
 
@@ -465,7 +465,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,10% в Мифической славе за последние 7 дней и 47,72% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+47,10% в Мифической славе за последние 7 дней и 47,71% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -477,7 +477,7 @@ D
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,24% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,20% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

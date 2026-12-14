@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,14% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,15% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Эймона
 
@@ -343,9 +343,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/lolita.webp)Лолита+1,3%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/gloo.webp)Глу+1,2%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/grock.webp)Грок+1,1%](https://boostmlbb.ru/heroes/grock.html)
--   [![](/images/heroes/akai.webp)Акай+1,0%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,1%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/akai.webp)Акай+1,1%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/grock.webp)Грок+1,0%](https://boostmlbb.ru/heroes/grock.html)
 
 ## Скины Эймона
 
@@ -397,7 +397,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-49,14% в Мифической славе за последние 7 дней и 49,42% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+49,15% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -409,7 +409,7 @@ D
 
 Какая сборка на Эймона лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,67% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,83% матчей.
 
 Когда последний раз меняли Эймона?
 

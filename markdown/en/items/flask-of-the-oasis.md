@@ -46,15 +46,15 @@ Parts cost 1,570, assembly adds 280 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/marcel.webp)Marcel57.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Kalea55.4%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea55.5%](https://boostmlbb.ru/en/heroes/kalea.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.5%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
 -   [![](/images/heroes/estes.webp)Estes58.6%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela59.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela61.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Floryn53.8%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.5%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda52.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/lolita.webp)Lolita58.5%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.3%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda52.9%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita59.6%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story
 

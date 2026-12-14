@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,76% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,81% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -61,10 +61,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -401,7 +401,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### Кого контрит Чжусинь
 
@@ -411,10 +411,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kagura.webp)Кагура+12,3%](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/yve.webp)Ив+12,2%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/kagura.webp)Кагура+12,1%](https://boostmlbb.ru/heroes/kagura.html)
 -   [![](/images/heroes/valentina.webp)Валентина+11,9%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/yve.webp)Ив+10,8%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/odette.webp)Одетта+8,6%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/odette.webp)Одетта+8,7%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Чжусинь
 
@@ -490,7 +490,7 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Хилос.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Леоморд.
 
 Как играть за Чжусинь?
 
@@ -498,7 +498,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,76% в Мифической славе за последние 7 дней и 49,19% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+49,81% в Мифической славе за последние 7 дней и 49,24% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -506,11 +506,11 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,4%) и выигрывает 49,8%.
+Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,4%) и выигрывает 49,8%.
 
 Какая сборка на Чжусинь лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,16% матчей.
+Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,01% матчей.
 
 Когда последний раз меняли Чжусинь?
 

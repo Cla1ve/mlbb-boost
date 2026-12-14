@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,17% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,20% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№125**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№124**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№30**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№28**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -322,16 +322,16 @@ D
 
 ### Кого контрит Чан'Э
 
-[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Чан'Э выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harley.webp)Харли+2,0%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/jawhead.webp)Кусака+1,7%](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/harley.webp)Харли+2,1%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+1,8%](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,6%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+1,5%](https://boostmlbb.ru/heroes/silvanna.html)
 
 ## Скины Чан'Э
 
@@ -371,7 +371,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-46,17% в Мифической славе за последние 7 дней и 48,17% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+46,20% в Мифической славе за последние 7 дней и 48,16% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -379,11 +379,11 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 125-е место из 133 героев и 30-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,1%) и выигрывает 46,2%.
+Тир D, 124-е место из 133 героев и 30-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,1%) и выигрывает 46,2%.
 
 Какая сборка на Чан'Э лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Жезл молний», «Пылающий жезл» и «Божественный меч» выигрывают 54,33% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Священный кристалл» выигрывают 55,95% матчей.
 
 Когда последний раз меняли Чан'Э?
 

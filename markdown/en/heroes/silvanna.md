@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.80% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 50.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -309,9 +309,9 @@ Silvanna has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+2.6%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.5%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/belerick.webp)Belerick+2.1%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.1%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.1%](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/khaleed.webp)Khaleed+2.0%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Silvanna skins
@@ -354,7 +354,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-50.80% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 12 December 2026.
+50.84% at Mythical Glory over the last 7 days and 51.63% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -362,11 +362,11 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.9%) and wins 50.8%.
+Tier D, #92 of 133 heroes and #31 among fighters. In professional games over the last month Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.9%) and wins 50.8%.
 
 What is the best build for Silvanna?
 
-A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.83% of matches.
+A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.95% of matches.
 
 When was Silvanna last changed?
 

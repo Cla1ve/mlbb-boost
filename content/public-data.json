@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T15:43:34.959Z",
+  "checkedAt": "2026-12-14T17:39:42.642Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -315,11 +315,63 @@
     }
   ],
   "reviewStats": {
-    "count": 1376,
+    "count": 1381,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2447,
+      "rating": 5,
+      "text": "спасибо вам, большое, и за подарок тоже отдельное спасибо)",
+      "messageLink": "https://t.me/Cla1ve_boost/2401",
+      "boostType": "party",
+      "rankFrom": "Мифическая честь, 31⭐",
+      "rankTo": "Мифическая честь, 47⭐",
+      "hero": null,
+      "duration": "16ч 36м после оплаты",
+      "booster": "VlapTzy",
+      "published": "2026-12-14"
+    },
+    {
+      "id": 2445,
+      "rating": 5,
+      "text": "Машины, спасибо всем причастным",
+      "messageLink": "https://t.me/Cla1ve_boost/2398",
+      "boostType": "hero",
+      "rankFrom": "Мифик, 8⭐",
+      "rankTo": "Мифик, 15⭐",
+      "hero": "нана",
+      "duration": "4ч 24м после оплаты",
+      "booster": "Терпение",
+      "published": "2026-12-14"
+    },
+    {
+      "id": 2444,
+      "rating": 5,
+      "text": "Сработано все на высшем уровне, я удовлетворен результатом, еще раз благодарю",
+      "messageLink": "https://t.me/Cla1ve_boost/2396",
+      "boostType": "hero",
+      "rankFrom": "Мифическая слава, 99⭐",
+      "rankTo": "Мифический бессмертный, 150⭐",
+      "hero": "Сан",
+      "duration": "1д 10ч 14м после оплаты",
+      "booster": "boonis",
+      "published": "2026-12-14"
+    },
+    {
+      "id": 2443,
+      "rating": 5,
+      "text": "легенда просто",
+      "messageLink": "https://t.me/Cla1ve_boost/2394",
+      "boostType": "role",
+      "rankFrom": "Мифическая слава, 50⭐",
+      "rankTo": "Мифическая слава, 55⭐",
+      "hero": null,
+      "duration": "1ч 48м после оплаты",
+      "booster": "Ракунчик",
+      "published": "2026-12-14"
+    },
     {
       "id": 2438,
       "rating": 5,
@@ -1047,58 +1099,6 @@
       "duration": "18д 6ч 13м после оплаты",
       "booster": "VenomSkie.",
       "published": "2026-11-17"
-    },
-    {
-      "id": 2329,
-      "rating": 5,
-      "text": "Все отлично.Быстро апнул звезды.Рекомендую",
-      "messageLink": "https://t.me/Cla1ve_boost/2255",
-      "boostType": "standard",
-      "rankFrom": "Мифическая слава, 60⭐",
-      "rankTo": "Мифический бессмертный, 110⭐",
-      "hero": null,
-      "duration": "1д 7ч 43м после оплаты",
-      "booster": "Amoral",
-      "published": "2026-11-16"
-    },
-    {
-      "id": 2326,
-      "rating": 5,
-      "text": "все сделал быстро и четко",
-      "messageLink": "https://t.me/Cla1ve_boost/2252",
-      "boostType": "standard",
-      "rankFrom": "Мифическая честь, 37⭐",
-      "rankTo": "Мифическая слава, 55⭐",
-      "hero": null,
-      "duration": "7ч 54м после оплаты",
-      "booster": "britanskiy",
-      "published": "2026-11-16"
-    },
-    {
-      "id": 2325,
-      "rating": 5,
-      "text": "Всё выполнено в срок, качественно. Бустер вежливый",
-      "messageLink": "https://t.me/Cla1ve_boost/2249",
-      "boostType": "hero",
-      "rankFrom": "Мифическая слава, 61⭐",
-      "rankTo": "Мифическая слава, 70⭐",
-      "hero": "Ксавьер",
-      "duration": "3ч 53м после оплаты",
-      "booster": "Chenger",
-      "published": "2026-11-15"
-    },
-    {
-      "id": 2324,
-      "rating": 5,
-      "text": "очень быстро получилось, бустер приятный человек в общении и по скилу…\nя бы дал",
-      "messageLink": "https://t.me/Cla1ve_boost/2248",
-      "boostType": "hero",
-      "rankFrom": "Мифик, 9⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": "кагура",
-      "duration": "1д 57м после оплаты",
-      "booster": "Дайтона",
-      "published": "2026-11-15"
     }
   ]
 }

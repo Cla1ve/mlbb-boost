@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:15:23Z",
+ "updated": "2026-12-14T17:44:34Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -3547,7 +3547,7 @@
    "slug": "falcon-esports",
    "start": "swiss",
    "route": "MCT/2026/Southeast_Asia",
-   "place": 0,
+   "place": 1,
    "page": "Falcon Esports",
    "location": "Myanmar",
    "region": "SEA",
@@ -3801,7 +3801,7 @@
    "slug": "vigor-apex",
    "start": "swiss",
    "route": "MCT/2026/Southeast_Asia",
-   "place": 0,
+   "place": 2,
    "page": "Vigor Apex",
    "location": "Cambodia",
    "region": "SEA",
@@ -6477,7 +6477,7 @@
      "nick": "Songjinwoo",
      "page": "Songjinwoo",
      "country": "TH",
-     "name": "",
+     "name": "Watchakon Soisangwan",
      "position": "EXP Lane",
      "joined": "2026-03-30"
     },
@@ -6493,7 +6493,7 @@
      "nick": "Lordguyz",
      "page": "Lordguyz",
      "country": "TH",
-     "name": "",
+     "name": "Theetat Hongsopa",
      "position": "Middle",
      "joined": "2026-05-07"
     },
@@ -6665,7 +6665,7 @@
      "nick": "Lrizz",
      "page": "Lrizz",
      "country": "LA",
-     "name": "",
+     "name": "Anousith Apayasan",
      "position": "Gold Lane",
      "joined": "2026-07-16"
     },

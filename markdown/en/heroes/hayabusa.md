@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.00% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.03% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Hayabusa build
 
@@ -403,16 +403,16 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who Hayabusa counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Best teammates for Hayabusa
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.5%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda+1.0%](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.1%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda+0.8%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## Hayabusa skins
 
@@ -482,7 +482,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-48.00% at Mythical Glory over the last 7 days and 48.11% across all ranks over 30 days, as of 12 December 2026.
+48.03% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -494,7 +494,7 @@ Tier C, #68 of 133 heroes and #14 among assassins. In professional games over th
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.41% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.25% of matches.
 
 When was Hayabusa last changed?
 

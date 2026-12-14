@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,10% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,06% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -462,7 +462,7 @@ C
 
 ### Кто контрит Мию
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### Кого контрит Мия
 
@@ -473,7 +473,7 @@ C
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/gloo.webp)Глу+2,1%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/roger.webp)Роджер+1,5%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,7%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/belerick.webp)Белерик+1,3%](https://boostmlbb.ru/heroes/belerick.html)
 
@@ -555,7 +555,7 @@ C
 
 Кто контрит Мию в MLBB?
 
-За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Харит и Обсидия.
+За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Харит и Калеа.
 
 Как играть за Мию?
 
@@ -563,7 +563,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-50,10% в Мифической славе за последние 7 дней и 49,58% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,06% в Мифической славе за последние 7 дней и 49,57% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -571,11 +571,11 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 59-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,6% матчей (бан 1,7%) и выигрывает 50,1%.
+Тир C, 59-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 1,7%) и выигрывает 50,1%.
 
 Какая сборка на Мию лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 55,97% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 56,03% матчей.
 
 Когда последний раз меняли Мию?
 

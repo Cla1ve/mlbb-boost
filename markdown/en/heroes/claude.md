@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.89% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.95% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -406,10 +406,10 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/saber.webp)Saber+1.0%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/harith.webp)Harith+1.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/roger.webp)Roger+1.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/karina.webp)Karina+1.0%](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## Claude skins
 
@@ -471,7 +471,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-47.89% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 12 December 2026.
+47.95% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Claude play?
 
@@ -479,11 +479,11 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.1%) and wins 47.9%.
+Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.1%) and wins 48.0%.
 
 What is the best build for Claude?
 
-A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.14% of matches.
+A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.08% of matches.
 
 When was Claude last changed?
 

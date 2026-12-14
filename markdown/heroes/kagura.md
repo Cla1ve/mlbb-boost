@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,64% побед, тир D."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,67% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-50,6%
+50,7%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
@@ -62,7 +62,7 @@ D
 
 1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -319,16 +319,16 @@ D
 
 ### Кто контрит Кагуру
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### С кем Кагура выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+12,3%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,4%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Харли+1,8%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+12,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+1,8%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/harley.webp)Харли+1,8%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Кагуры
 
@@ -386,7 +386,7 @@ D
 
 Кто контрит Кагуру в MLBB?
 
-За последние 30 дней Кагуру чаще всего обыгрывают Лолита, Сильвана, Ханаби, Валир и Ханзо.
+За последние 30 дней Кагуру чаще всего обыгрывают Лолита, Сильвана, Ханаби, Ханзо и Валир.
 
 Как играть за Кагуру?
 
@@ -394,7 +394,7 @@ D
 
 Какой процент побед у Кагуры сейчас?
 
-50,64% в Мифической славе за последние 7 дней и 50,64% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,67% в Мифической славе за последние 7 дней и 50,67% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -402,11 +402,11 @@ D
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир D, 78-е место из 133 героев и 19-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 1,4%) и выигрывает 50,6%.
+Тир D, 78-е место из 133 героев и 19-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 1,4%) и выигрывает 50,7%.
 
 Какая сборка на Кагуру лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,65% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,76% матчей.
 
 Когда последний раз меняли Кагуру?
 

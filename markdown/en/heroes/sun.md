@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.39% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.36% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -412,10 +412,10 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/terizla.webp)Terizla+2.3%](https://boostmlbb.ru/en/heroes/terizla.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
 -   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.2%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## Sun skins
 
@@ -513,7 +513,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.39% at Mythical Glory over the last 7 days and 53.99% across all ranks over 30 days, as of 12 December 2026.
+52.36% at Mythical Glory over the last 7 days and 53.97% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Sun play?
 
@@ -525,7 +525,7 @@ Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the 
 
 What is the best build for Sun?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 59.87% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 59.95% of matches.
 
 When was Sun last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.94% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 49.95% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.9%
+50.0%
 
 Pick rate
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
+1.  **51.6%**![](/images/ranks/Epic.webp)Epic
 2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hirara[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Hirara build
 
@@ -384,10 +384,10 @@ Hirara could use her invincibility skill too frequently, making her difficult to
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+2.9%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/joy.webp)Joy+1.0%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/granger.webp)Granger+1.0%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Hirara skins
 
@@ -453,7 +453,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 12 December 2026.
+49.95% at Mythical Glory over the last 7 days and 50.04% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Hirara play?
 
@@ -461,11 +461,11 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 90.6% of matches (banned in 83.0%) and wins 49.9%.
+Tier S, #3 of 133 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.2% of them; at Mythical Glory over 7 days the hero is in the draft of 90.6% of matches (banned in 83.0%) and wins 50.0%.
 
 What is the best build for Hirara?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.00% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, War Axe, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.14% of matches.
 
 When was Hirara last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.92% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.93% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -294,8 +294,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+1.6%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.4%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/argus.webp)Argus+1.3%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.2%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/argus.webp)Argus+1.2%](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Badang skins
 
@@ -359,7 +359,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.92% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 12 December 2026.
+49.93% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Badang play?
 
@@ -371,7 +371,7 @@ Tier C, #55 of 133 heroes and #16 among fighters. In professional games over the
 
 What is the best build for Badang?
 
-A full build: Warrior Boots, Sea Halberd, Demon Hunter Sword, Corrosion Scythe, Malefic Roar and Immortality, the Fighter emblem with Firmness, Weapons Master and War Cry and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 57.14% of matches.
+A full build: Warrior Boots, Sea Halberd, Demon Hunter Sword, Corrosion Scythe, Malefic Roar and Immortality, the Fighter emblem with Firmness, Weapons Master and War Cry and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 57.34% of matches.
 
 When was Badang last changed?
 

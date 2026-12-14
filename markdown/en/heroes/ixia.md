@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.43% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.4%
+50.5%
 
 Pick rate
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -69,9 +69,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -335,7 +335,7 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who counters Ixia
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Ixia counters
 
@@ -345,10 +345,10 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.5%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.6%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Baxia+3.8%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/baxia.webp)Baxia+3.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/estes.webp)Estes+2.9%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ixia skins
 
@@ -422,7 +422,7 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 Who counters Ixia in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Lolita, Yve, Floryn and Cyclops.
+Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops and Yve.
 
 How do you play Ixia?
 
@@ -430,7 +430,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.43% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 12 December 2026.
+50.45% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Ixia play?
 
@@ -438,11 +438,11 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.6%) and wins 50.4%.
+Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.6%) and wins 50.5%.
 
 What is the best build for Ixia?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Corrosion Scythe, Sky Piercer and Malefic Gun first win 55.87% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Sky Piercer and Corrosion Scythe first win 53.74% of matches.
 
 When was Ixia last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 45,09% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 45,08% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -341,16 +341,16 @@ D
 
 ### Кого контрит Зилонг
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Зилонг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gloo.webp)Глу+2,9%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,8%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/hilda.webp)Хильда+2,3%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/baxia.webp)Баксий+2,2%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/gloo.webp)Глу+3,0%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,7%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Баксий+2,3%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/hilda.webp)Хильда+2,2%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Зилонга
 
@@ -400,7 +400,7 @@ D
 
 Какой процент побед у Зилонга сейчас?
 
-45,09% в Мифической славе за последние 7 дней и 46,28% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+45,08% в Мифической славе за последние 7 дней и 46,27% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -408,11 +408,11 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 133-е место из 133 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,3%) и выигрывает 45,1%.
+Тир D, 133-е место из 133 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,3%) и выигрывает 45,1%.
 
 Какая сборка на Зилонга лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,33% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,32% матчей.
 
 Когда последний раз меняли Зилонга?
 

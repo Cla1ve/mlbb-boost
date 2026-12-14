@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
 
@@ -314,10 +314,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+2.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+1.9%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+2.0%](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Kadita skins
 
@@ -413,7 +413,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-51.05% at Mythical Glory over the last 7 days and 50.79% across all ranks over 30 days, as of 12 December 2026.
+51.05% at Mythical Glory over the last 7 days and 50.79% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Kadita play?
 
@@ -425,7 +425,7 @@ Tier D, #74 of 133 heroes and #16 among assassins. In professional games over th
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 56.93% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 57.20% of matches.
 
 When was Kadita last changed?
 

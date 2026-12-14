@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,43% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,4%
+50,5%
 
 Выбор
 
@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -69,9 +69,9 @@ D
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -335,7 +335,7 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Иксия
 
@@ -345,10 +345,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,6%](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Баксий+3,8%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/estes.webp)Эстес+2,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/baxia.webp)Баксий+3,7%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,9%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Иксии
 
@@ -422,7 +422,7 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Ив, Флорин и Циклоп.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Ив.
 
 Как играть за Иксию?
 
@@ -430,7 +430,7 @@ D
 
 Какой процент побед у Иксии сейчас?
 
-50,43% в Мифической славе за последние 7 дней и 50,20% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,45% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -438,11 +438,11 @@ D
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 85-е место из 133 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,6%) и выигрывает 50,4%.
+Тир D, 85-е место из 133 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,6%) и выигрывает 50,5%.
 
 Какая сборка на Иксию лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Коса коррозии», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,87% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Коса коррозии» выигрывают 53,74% матчей.
 
 Когда последний раз меняли Иксию?
 

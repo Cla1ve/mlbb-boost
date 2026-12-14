@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.25% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.26% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Julian
 
--   [![](/images/heroes/sora.webp)Sora+1.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.6%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.5%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### More fighters on this lane
 
@@ -326,10 +326,10 @@ Julian has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sora.webp)Sora+1.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.6%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.5%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Julian skins
 
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.25% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 12 December 2026.
+49.26% at Mythical Glory over the last 7 days and 49.76% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,8 +457,8 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #101 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.3%.
+Tier D, #102 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.3%.
 
 What is the best build for Julian?
 
-A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.26% of matches.
+A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.10% of matches.

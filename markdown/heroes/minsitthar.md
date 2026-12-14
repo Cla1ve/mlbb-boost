@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,23% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,25% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,2%
+52,3%
 
 Выбор
 
@@ -67,8 +67,8 @@ D
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
@@ -353,7 +353,7 @@ D
 
 ### Кто контрит Минситтара
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Минситтар
 
@@ -363,10 +363,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+1,5%](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/masha.webp)Маша+1,3%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,6%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/hylos.webp)Хилос+1,3%](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Скины Минситтара
 
@@ -450,7 +450,7 @@ D
 
 Кто контрит Минситтара в MLBB?
 
-За последние 30 дней Минситтара чаще всего обыгрывают Фрейя, Фовиус, Мартис, Харит и Кэрри.
+За последние 30 дней Минситтара чаще всего обыгрывают Фовиус, Фрейя, Мартис, Харит и Кэрри.
 
 Как играть за Минситтара?
 
@@ -458,7 +458,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,23% в Мифической славе за последние 7 дней и 52,65% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+52,25% в Мифической славе за последние 7 дней и 52,64% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -466,11 +466,11 @@ D
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 87-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 2,9%) и выигрывает 52,2%.
+Тир D, 87-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 2,9%) и выигрывает 52,3%.
 
 Какая сборка на Минситтара лучшая?
 
-Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,73% матчей.
+Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,81% матчей.
 
 Когда последний раз меняли Минситтара?
 

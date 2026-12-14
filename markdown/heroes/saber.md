@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,44% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,45% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,4%
+53,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-18,8%
+19,3%
 
 Мифическая слава, 7 дней
 
@@ -80,7 +80,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Сабера
 
@@ -408,10 +408,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+8,3%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Марсель+4,3%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/diggie.webp)Дигги+8,8%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Марсель+4,2%](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/estes.webp)Эстес+3,9%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Флорин+3,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,6%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Сабера
 
@@ -473,7 +473,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-53,44% в Мифической славе за последние 7 дней и 51,57% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+53,45% в Мифической славе за последние 7 дней и 51,59% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -481,11 +481,11 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 49-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 28,1% матчей (бан 18,8%) и выигрывает 53,4%.
+Тир C, 49-е место из 133 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 28,7% матчей (бан 19,3%) и выигрывает 53,5%.
 
 Какая сборка на Сабера лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Бесконечная битва», «Золотой метеор» и «Кираса грубой силы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,75% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Бесконечная битва», «Золотой метеор» и «Кираса грубой силы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,93% матчей.
 
 Когда последний раз меняли Сабера?
 

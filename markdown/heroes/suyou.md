@@ -1,6 +1,6 @@
 ---
 title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 48,95% побед, тир A."
+description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 48,98% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-4,4%
+4,5%
 
 Мифическая слава, 7 дней
 
@@ -413,16 +413,16 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/freya.webp)Фрейя+1,3%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,3%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,2%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/harith.webp)Харит+1,2%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/odette.webp)Одетта+1,1%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Су Ё
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
 
-[Все 2 скина Су Ё: цены и как получить](https://boostmlbb.ru/skins/suyou.html)
+[Все 3 скина Су Ё: цены и как получить](https://boostmlbb.ru/skins/suyou.html)
 
 ## История Су Ё
 
@@ -476,7 +476,7 @@ A
 
 Какой процент побед у Су Ё сейчас?
 
-48,95% в Мифической славе за последние 7 дней и 49,36% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+48,98% в Мифической славе за последние 7 дней и 49,35% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Су Ё?
 
@@ -484,11 +484,11 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 23-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,7% матчей (бан 4,4%) и выигрывает 49,0%.
+Тир A, 23-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,6% матчей (бан 4,5%) и выигрывает 49,0%.
 
 Какая сборка на Су Ё лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,18% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,16% матчей.
 
 Когда последний раз меняли Су Ё?
 

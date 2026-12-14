@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,10% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,01% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-44,1%
+44,0%
 
 Выбор
 
@@ -62,7 +62,7 @@ B
 
 1.  **42,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **41,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ B
 
 -   [![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -343,7 +343,7 @@ B
 
 ### Кто контрит Валентину
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Валентина
 
@@ -354,7 +354,7 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zhuxin.webp)Чжусинь+11,9%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Ив+7,1%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/yve.webp)Ив+7,9%](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер+3,5%](https://boostmlbb.ru/heroes/xavier.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+2,9%](https://boostmlbb.ru/heroes/granger.html)
 
@@ -424,7 +424,7 @@ B
 
 Кто контрит Валентину в MLBB?
 
-За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Лукас, Икс.Борг и Лолита.
+За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Икс.Борг, Лукас и Лолита.
 
 Как играть за Валентину?
 
@@ -432,7 +432,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,10% в Мифической славе за последние 7 дней и 44,12% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+44,01% в Мифической славе за последние 7 дней и 44,08% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 
@@ -440,11 +440,11 @@ B
 
 Стоит ли брать Валентину в текущей мете?
 
-Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 44,1%.
+Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 44,0%.
 
 Какая сборка на Валентину лучшая?
 
-Полная сборка: «Магические ботинки», «Жезл молний», «Пылающий жезл», «Божественный меч», «Кровавые крылья» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 48,31% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Пылающий жезл», «Божественный меч», «Кровавые крылья» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 48,48% матчей.
 
 Когда последний раз меняли Валентину?
 

@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.34% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.32% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.5%
+7.4%
 
 Mythical Glory, 7 days
 
@@ -364,16 +364,16 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 ### Who Rafaela counters
 
-[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Rafaela
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.1%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/atlas.webp)Atlas+3.9%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.2%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.7%](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Rafaela skins
 
@@ -447,7 +447,7 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.34% at Mythical Glory over the last 7 days and 53.87% across all ranks over 30 days, as of 12 December 2026.
+53.32% at Mythical Glory over the last 7 days and 53.86% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Rafaela play?
 
@@ -455,11 +455,11 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Rafaela strong in the current meta?
 
-Tier B, #42 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 14.7% of matches (banned in 7.5%) and wins 53.3%.
+Tier B, #42 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 14.6% of matches (banned in 7.4%) and wins 53.3%.
 
 What is the best build for Rafaela?
 
-A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Ice Queen Wand first win 59.37% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 61.41% of matches.
 
 When was Rafaela last changed?
 

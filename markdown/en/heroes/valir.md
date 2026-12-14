@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.33% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.28% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.4%
+1.3%
 
 Ban rate
 
@@ -376,16 +376,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Valir counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Best teammates for Valir
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.3%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.5%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Valir skins
 
@@ -431,7 +431,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.33% at Mythical Glory over the last 7 days and 53.70% across all ranks over 30 days, as of 12 December 2026.
+53.28% at Mythical Glory over the last 7 days and 53.70% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Valir play?
 
@@ -439,11 +439,11 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #28 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.0%) and wins 53.3%.
+Tier B, #28 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.4% of matches (banned in 6.0%) and wins 53.3%.
 
 What is the best build for Valir?
 
-A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.24% of matches.
+A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.19% of matches.
 
 When was Valir last changed?
 

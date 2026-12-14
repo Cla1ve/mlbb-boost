@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.15% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.18% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.1%
+50.2%
 
 Pick rate
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
@@ -393,10 +393,10 @@ New: Damage Dealt -6%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/benedetta.webp)Benedetta+2.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/cici.webp)Cici+2.6%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+2.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/argus.webp)Argus+2.4%](https://boostmlbb.ru/en/heroes/argus.html)
--   [![](/images/heroes/aldous.webp)Aldous+2.4%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Alice skins
 
@@ -462,7 +462,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.15% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 12 December 2026.
+50.18% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Alice play?
 
@@ -470,11 +470,11 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.7% of matches (banned in 7.7%) and wins 50.1%.
+Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 7.7%) and wins 50.2%.
 
 What is the best build for Alice?
 
-A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 57.04% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.93% of matches.
 
 When was Alice last changed?
 

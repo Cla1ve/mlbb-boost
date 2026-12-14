@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-14",
  "sources": {
   "list": "MLBBDex API (mlbbdex.com/api/v1), data from the Mobile Legends Wiki, CC BY-SA",
   "details": "Mobile Legends Wiki (mobile-legends.fandom.com), Module:Skin/data, CC BY-SA",
   "art": "MOONTON artwork via MLBBDex"
  },
- "total": 959,
+ "total": 960,
  "heroes": {
   "aamon": [
    {
@@ -21358,6 +21358,21 @@
     "painted": [],
     "card": true,
     "art": false
+   },
+   {
+    "id": "1265",
+    "slug": "frostblade-duelist",
+    "en": "Frostblade Duelist",
+    "base": false,
+    "release": "2026-12",
+    "availability": "",
+    "tier": "",
+    "series": "StarLight",
+    "price": {},
+    "features": [],
+    "painted": [],
+    "card": true,
+    "art": true
    }
   ],
   "terizla": [

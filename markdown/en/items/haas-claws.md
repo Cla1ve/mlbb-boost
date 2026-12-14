@@ -48,15 +48,14 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/masha.webp)Masha59.0%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/obsidia.webp)Obsidia57.7%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
--   [![](/images/heroes/bruno.webp)Bruno61.7%](https://boostmlbb.ru/en/heroes/bruno.html#build)
+-   [![](/images/heroes/bruno.webp)Bruno61.6%](https://boostmlbb.ru/en/heroes/bruno.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa61.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/argus.webp)Argus68.9%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/ling.webp)Ling57.5%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/layla.webp)Layla54.5%](https://boostmlbb.ru/en/heroes/layla.html#build)
--   [![](/images/heroes/irithel.webp)Irithel58.7%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan61.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Roger55.9%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/irithel.webp)Irithel58.8%](https://boostmlbb.ru/en/heroes/irithel.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan61.9%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger56.0%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.3%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
@@ -83,4 +82,4 @@ What does Haas's Claws give?
 
 Which heroes build Haas's Claws?
 
-It is in the popular ranked builds of 12 heroes, among them Masha, Obsidia, Bruno, Melissa, Miya and Argus.
+It is in the popular ranked builds of 11 heroes, among them Masha, Obsidia, Bruno, Melissa, Miya and Ling.

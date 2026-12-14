@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.59% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.60% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.5%
+1.6%
 
 Mythical Glory, 7 days
 
@@ -387,7 +387,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who Esmeralda counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 ### Best teammates for Esmeralda
 
@@ -396,7 +396,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/nolan.webp)Nolan+1.4%](https://boostmlbb.ru/en/heroes/nolan.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/julian.webp)Julian+1.3%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Esmeralda skins
 
@@ -430,7 +430,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.59% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 12 December 2026.
+46.60% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -438,11 +438,11 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 1.5%) and wins 46.6%.
+Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.6%) and wins 46.6%.
 
 What is the best build for Esmeralda?
 
-A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.21% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wings and Brute Force Breastplate, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.17% of matches.
 
 When was Esmeralda last changed?
 

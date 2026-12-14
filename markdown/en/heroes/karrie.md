@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.64% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.66% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karrie[All counters](https://boostmlbb.ru/#draft)
 
@@ -419,9 +419,9 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.1%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.2%](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Karrie skins
@@ -454,7 +454,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.64% at Mythical Glory over the last 7 days and 49.32% across all ranks over 30 days, as of 12 December 2026.
+49.66% at Mythical Glory over the last 7 days and 49.34% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Karrie play?
 
@@ -462,11 +462,11 @@ Marksman, played in the Gold Lane.
 
 Is Karrie strong in the current meta?
 
-Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.7%) and wins 49.6%.
+Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.7%) and wins 49.7%.
 
 What is the best build for Karrie?
 
-A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.50% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.43% of matches.
 
 When was Karrie last changed?
 

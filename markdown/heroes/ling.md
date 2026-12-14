@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,61% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,59% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **55,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Линга
 
@@ -356,19 +356,19 @@ D
 
 ### Кто контрит Линга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Линг
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Линг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/joy.webp)Джой+1,8%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/odette.webp)Одетта+1,3%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/joy.webp)Джой+1,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/odette.webp)Одетта+1,2%](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/lesley.webp)Лесли+0,9%](https://boostmlbb.ru/heroes/lesley.html)
 
 ## Скины Линга
@@ -405,7 +405,7 @@ D
 
 Кто контрит Линга в MLBB?
 
-За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Атлас, Ханзо и Сильвана.
+За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Ханзо, Атлас и Сильвана.
 
 Как играть за Линга?
 
@@ -413,7 +413,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,61% в Мифической славе за последние 7 дней и 52,22% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+51,59% в Мифической славе за последние 7 дней и 52,20% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -425,7 +425,7 @@ D
 
 Какая сборка на Линга лучшая?
 
-Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,54% матчей.
+Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,50% матчей.
 
 Когда последний раз меняли Линга?
 

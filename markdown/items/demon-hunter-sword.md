@@ -52,16 +52,20 @@ Demon Hunter Sword
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/obsidia.webp)Обсидия56,5%](https://boostmlbb.ru/heroes/obsidia.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия56,4%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,1%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Сан58,0%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса54,2%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби59,5%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Москов56,2%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри56,5%](https://boostmlbb.ru/heroes/karrie.html#build)
--   [![](/images/heroes/minsitthar.webp)Минситтар59,7%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт53,9%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/sun.webp)Сан57,8%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса54,3%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби59,4%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/badang.webp)Баданг58,3%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/moskov.webp)Москов56,3%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/argus.webp)Аргус63,4%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри56,4%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/minsitthar.webp)Минситтар59,8%](https://boostmlbb.ru/heroes/minsitthar.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо55,6%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт54,1%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван50,1%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 
 ## Изменения в патчах
 
@@ -107,4 +111,4 @@ Demon Hunter Sword
 
 Каким героям собирать предмет «Меч охотника на демонов»?
 
-Предмет есть в популярных сборках 10 героев в рейтинге, среди них Обсидия, Клауд, Сан, Мелисса, Ханаби и Москов.
+Предмет есть в популярных сборках 14 героев в рейтинге, среди них Обсидия, Клауд, Сан, Мелисса, Ханаби и Баданг.

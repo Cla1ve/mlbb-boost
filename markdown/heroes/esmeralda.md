@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,59% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,60% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-1,5%
+1,6%
 
 Мифическая слава, 7 дней
 
@@ -387,7 +387,7 @@ S
 
 ### Кого контрит Эсмеральда
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### С кем Эсмеральда выигрывает чаще
 
@@ -396,7 +396,7 @@ S
 -   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/nolan.webp)Нолан+1,4%](https://boostmlbb.ru/heroes/nolan.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+1,3%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,3%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,3%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Эсмеральды
 
@@ -430,7 +430,7 @@ S
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,59% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+46,60% в Мифической славе за последние 7 дней и 47,20% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -438,11 +438,11 @@ S
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир S, 9-е место из 133 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 1,5%) и выигрывает 46,6%.
+Тир S, 9-е место из 133 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 1,6%) и выигрывает 46,6%.
 
 Какая сборка на Эсмеральду лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Кровавые крылья» и «Кираса грубой силы»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,21% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Кровавые крылья» и «Кираса грубой силы»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,17% матчей.
 
 Когда последний раз меняли Эсмеральду?
 

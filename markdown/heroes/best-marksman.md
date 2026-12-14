@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 12 декабря
+23 героя · Обновлено 13 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,5% побед и бан в 66,8% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
+Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,6% побед и бан в 66,8% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,11 +27,11 @@ S
 
 Победы
 
-52,5%
+52,6%
 
 Выбор
 
-2,2%
+2,1%
 
 Баны
 
@@ -81,11 +81,11 @@ A
 
 Победы
 
-47,9%
+47,8%
 
 Выбор
 
-0,8%
+0,7%
 
 Баны
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-1,0%
+1,1%
 
 [
 
@@ -175,9 +175,9 @@ A
 
 Эмблема бойца
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20080.webp)
 
-Вспышка
+Очищение
 
 ## Все стрелки по рейтингу
 
@@ -203,9 +203,9 @@ A
 
 S
 
-52,5%
+52,6%
 
-2,2%
+2,1%
 
 66,8%
 
@@ -217,9 +217,9 @@ S
 
 A
 
-47,9%
+47,8%
 
-0,8%
+0,7%
 
 0,5%
 
@@ -235,7 +235,7 @@ A
 
 1,1%
 
-1,0%
+1,1%
 
 39,1%
 
@@ -245,7 +245,7 @@ A
 
 B
 
-47,9%
+48,0%
 
 0,9%
 
@@ -319,7 +319,7 @@ C
 
 2,2%
 
-7,4%
+7,6%
 
 2,1%
 
@@ -357,7 +357,7 @@ C
 
 D
 
-44,1%
+44,2%
 
 1,5%
 
@@ -385,7 +385,7 @@ C
 
 D
 
-49,6%
+49,7%
 
 0,7%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-50,4%
+50,5%
 
 0,8%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-51,3%
+51,2%
 
 0,4%
 
@@ -464,20 +464,6 @@ D
 0,5%
 
 20
-
-[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-
-D
-
-51,0%
-
-0,3%
-
-0,5%
-
-—
-
-21
 
 [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
@@ -490,6 +476,20 @@ D
 0,1%
 
 0,6%
+
+21
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+
+D
+
+51,1%
+
+0,3%
+
+0,4%
+
+—
 
 22
 
@@ -522,23 +522,23 @@ D
 ## Что собирают чаще всего
 
 -   [![](/images/mlbb/items/2008.webp)Коса коррозииу 9 из 23](https://boostmlbb.ru/items/corrosion-scythe.html)
--   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 8 из 23](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/2006.webp)Меч охотника на демонову 7 из 23](https://boostmlbb.ru/items/demon-hunter-sword.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 9 из 23](https://boostmlbb.ru/items/sky-piercer.html)
+-   [![](/images/mlbb/items/2006.webp)Меч охотника на демонову 8 из 23](https://boostmlbb.ru/items/demon-hunter-sword.html)
 -   [![](/images/mlbb/items/2009.webp)Золотой посоху 6 из 23](https://boostmlbb.ru/items/golden-staff.html)
--   [![](/images/mlbb/items/3003.webp)Ярость берсеркау 6 из 23](https://boostmlbb.ru/items/berserkers-fury.html)
 -   [![](/images/mlbb/items/3005.webp)Говорящий с ветрому 6 из 23](https://boostmlbb.ru/items/windtalker.html)
+-   [![](/images/mlbb/items/3003.webp)Ярость берсеркау 5 из 23](https://boostmlbb.ru/items/berserkers-fury.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 12 и «Вдохновение» у 4. Эмблема стрелка у 8, эмблема бойца у 7.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 11 и «Вдохновение» у 4. Эмблема стрелка у 8, эмблема бойца у 7.
 
 ## Кого брать в соло
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/edith.webp)Эдит54,4%](https://boostmlbb.ru/heroes/edith.html)
+1.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
 2.  [![](/images/heroes/hanabi.webp)Ханаби54,2%](https://boostmlbb.ru/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
 4.  [![](/images/heroes/bruno.webp)Бруно52,2%](https://boostmlbb.ru/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/natan.webp)Натан50,7%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
@@ -556,7 +556,7 @@ D
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир S, 52,5% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 12 декабря 2026 года.
+Обсидия: тир S, 52,6% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 13 декабря 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -564,12 +564,12 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (66,8%), Лесли (7,4%) и Ханаби (1,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (66,8%), Лесли (7,6%) и Ханаби (1,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 133 героев на 12 декабря 2026 года. В списке все герои роли «Стрелок».
+23 из 133 героев на 13 декабря 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 
-В самой частой сборке героя чаще всего встречаются «Коса коррозии» (у 9 из 23), «Пронзающий небеса» (у 8 из 23) и «Меч охотника на демонов» (у 7 из 23). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Коса коррозии» (у 9 из 23), «Пронзающий небеса» (у 9 из 23) и «Меч охотника на демонов» (у 8 из 23). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

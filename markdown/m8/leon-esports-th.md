@@ -67,7 +67,7 @@ MSL Thailand S2, чемпион
 
     Lrizz
 
-    Лаос
+    Anousith Apayasan · Лаос
 
     В команде с июль 2026
 

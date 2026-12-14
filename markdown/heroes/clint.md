@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,12% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -59,10 +59,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **47,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клинта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ B
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -432,7 +432,7 @@ B
 
 ### Кто контрит Клинта
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Клинт
 
@@ -442,9 +442,9 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+5,3%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Харит+4,7%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,4%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Клинта
@@ -497,7 +497,7 @@ B
 
 Кто контрит Клинта в MLBB?
 
-За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Люнокс, Белерик и Баксий.
+За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Люнокс, Баксий и Белерик.
 
 Как играть за Клинта?
 
@@ -505,7 +505,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 49,91% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,08% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -517,7 +517,7 @@ B
 
 Какая сборка на Клинта лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Бесконечная битва», «Пронзающий небеса» и «Губительный пулемет» выигрывают 54,84% матчей.
+Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Бесконечная битва», «Пронзающий небеса» и «Губительный пулемет» выигрывают 54,87% матчей.
 
 Когда последний раз меняли Клинта?
 

@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.19% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.16% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.0%
+1.1%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
 2.  **52.1%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
@@ -405,9 +405,9 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Bruno skins
@@ -502,7 +502,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-55.19% at Mythical Glory over the last 7 days and 54.26% across all ranks over 30 days, as of 12 December 2026.
+55.16% at Mythical Glory over the last 7 days and 54.27% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Bruno play?
 
@@ -510,11 +510,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 1.0%) and wins 55.2%.
+Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.3% of matches (banned in 1.1%) and wins 55.2%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.69% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.62% of matches.
 
 When was Bruno last changed?
 

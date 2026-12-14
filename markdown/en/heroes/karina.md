@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.44% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 49.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-8.5%
+8.8%
 
 Mythical Glory, 7 days
 
--   [**#67**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#14**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.6%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -307,10 +307,10 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+2.4%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.3%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar+1.1%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/joy.webp)Joy+2.2%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.4%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar+1.2%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ## Karina skins
 
@@ -378,7 +378,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-49.44% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 12 December 2026.
+49.43% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Karina play?
 
@@ -386,11 +386,11 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #67 of 133 heroes and #13 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 8.5%) and wins 49.4%.
+Tier D, #65 of 133 heroes and #12 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 18.1% of matches (banned in 8.8%) and wins 49.4%.
 
 What is the best build for Karina?
 
-A full build: Arcane Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Divine Glaive and Queen's Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.15% of matches.
+A full build: Arcane Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Divine Glaive and Queen's Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 56.41% of matches.
 
 When was Karina last changed?
 

@@ -51,12 +51,12 @@ Guardian Helmet
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша63,9%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/kalea.webp)Калеа55,4%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/masha.webp)Маша64,2%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа55,5%](https://boostmlbb.ru/heroes/kalea.html#build)
 -   [![](/images/heroes/belerick.webp)Белерик60,5%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/akai.webp)Акай55,5%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Лолита58,5%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,3%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/akai.webp)Акай55,6%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита59,6%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## Изменения в патчах
 

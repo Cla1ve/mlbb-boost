@@ -67,7 +67,7 @@ Titles
 
     Lrizz
 
-    Laos
+    Anousith Apayasan · Laos
 
     Joined July 2026
 

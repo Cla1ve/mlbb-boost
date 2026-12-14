@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 48.95% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 48.98% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.4%
+4.5%
 
 Mythical Glory, 7 days
 
@@ -413,16 +413,16 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Suyou skins
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/en/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
 
-[All 2 Suyou skins: prices and how to get them](https://boostmlbb.ru/en/skins/suyou.html)
+[All 3 Suyou skins: prices and how to get them](https://boostmlbb.ru/en/skins/suyou.html)
 
 ## Suyou story
 
@@ -476,7 +476,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-48.95% at Mythical Glory over the last 7 days and 49.36% across all ranks over 30 days, as of 12 December 2026.
+48.98% at Mythical Glory over the last 7 days and 49.35% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Suyou play?
 
@@ -484,11 +484,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.7% of matches (banned in 4.4%) and wins 49.0%.
+Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.6% of matches (banned in 4.5%) and wins 49.0%.
 
 What is the best build for Suyou?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.18% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.16% of matches.
 
 When was Suyou last changed?
 

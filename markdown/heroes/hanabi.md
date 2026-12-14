@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,57% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,56% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -63,15 +63,15 @@ C
 2.  **54,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -398,7 +398,7 @@ C
 
 ### Кто контрит Ханаби
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### Кого контрит Ханаби
 
@@ -409,9 +409,9 @@ C
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/franco.webp)Франко+2,1%](https://boostmlbb.ru/heroes/franco.html)
--   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+1,7%](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,6%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,5%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Ханаби
 
@@ -485,7 +485,7 @@ C
 
 Кто контрит Ханаби в MLBB?
 
-За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Акай и Пополь и Купа.
+За последние 30 дней Ханаби чаще всего обыгрывают Сабер, Калеа, Москов, Пополь и Купа и Акай.
 
 Как играть за Ханаби?
 
@@ -493,7 +493,7 @@ C
 
 Какой процент побед у Ханаби сейчас?
 
-51,57% в Мифической славе за последние 7 дней и 52,97% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+51,56% в Мифической славе за последние 7 дней и 52,98% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -501,11 +501,11 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,1% матчей (бан 1,9%) и выигрывает 51,6%.
+Тир C, 51-е место из 133 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,2% матчей (бан 1,9%) и выигрывает 51,6%.
 
 Какая сборка на Ханаби лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,49% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,43% матчей.
 
 Когда последний раз меняли Ханаби?
 

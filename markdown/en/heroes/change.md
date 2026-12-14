@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.17% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#28**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -322,16 +322,16 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 ### Who Chang'e counters
 
-[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Best teammates for Chang'e
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harley.webp)Harley+2.0%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+1.7%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/harley.webp)Harley+2.1%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.5%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Chang'e skins
 
@@ -371,7 +371,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.17% at Mythical Glory over the last 7 days and 48.17% across all ranks over 30 days, as of 12 December 2026.
+46.20% at Mythical Glory over the last 7 days and 48.16% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Chang'e play?
 
@@ -379,11 +379,11 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier D, #125 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 46.2%.
+Tier D, #124 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.1%) and wins 46.2%.
 
 What is the best build for Chang'e?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Lightning Truncheon, Glowing Wand and Divine Glaive first win 54.33% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 55.95% of matches.
 
 When was Chang'e last changed?
 

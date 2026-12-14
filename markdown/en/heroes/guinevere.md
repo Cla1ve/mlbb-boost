@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.36% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.6%
+1.7%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **52.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Guinevere[All counters](https://boostmlbb.ru/#draft)
@@ -329,8 +329,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz+1.9%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/aulus.webp)Aulus+1.7%](https://boostmlbb.ru/en/heroes/aulus.html)
 -   [![](/images/heroes/lukas.webp)Lukas+1.7%](https://boostmlbb.ru/en/heroes/lukas.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.7%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Guinevere skins
 
@@ -364,7 +364,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.36% at Mythical Glory over the last 7 days and 51.17% across all ranks over 30 days, as of 12 December 2026.
+51.39% at Mythical Glory over the last 7 days and 51.18% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -372,11 +372,11 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 1.6%) and wins 51.4%.
+Tier C, #69 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 14.6% of matches (banned in 1.7%) and wins 51.4%.
 
 What is the best build for Guinevere?
 
-A full build: Magic Boots, Concentrated Energy, Winter Crown, Queen's Wings, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Pull Yourself Together and Impure Rage and Flicker. Ranked players who build Concentrated Energy, Queen's Wings and Brute Force Breastplate first win 55.39% of matches.
+A full build: Magic Boots, Concentrated Energy, Winter Crown, Queen's Wings, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Pull Yourself Together and Impure Rage and Flicker. Ranked players who build Concentrated Energy, Brute Force Breastplate and Queen's Wings first win 56.24% of matches.
 
 When was Guinevere last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,18% побед, тир C."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,13% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,2%
+51,1%
 
 Выбор
 
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -376,20 +376,20 @@ C
 
 ### Кто контрит Дариуса
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Кого контрит Дариус
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Дариус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lolita.webp)Лолита+2,1%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Лолита+2,2%](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Линг+1,9%](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/minotaur.webp)Минотавр+1,7%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,7%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Дариуса
 
@@ -445,7 +445,7 @@ C
 
 Кто контрит Дариуса в MLBB?
 
-За последние 30 дней Дариуса чаще всего обыгрывают Эсмеральда, Уранус, Алиса, Бруно и Валентина.
+За последние 30 дней Дариуса чаще всего обыгрывают Эсмеральда, Уранус, Алиса, Валентина и Бруно.
 
 Как играть за Дариуса?
 
@@ -453,7 +453,7 @@ C
 
 Какой процент побед у Дариуса сейчас?
 
-51,18% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+51,13% в Мифической славе за последние 7 дней и 49,44% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Дариуса?
 
@@ -461,11 +461,11 @@ C
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир C, 57-е место из 133 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,4% матчей (бан 1,1%) и выигрывает 51,2%.
+Тир C, 57-е место из 133 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,5% матчей (бан 1,1%) и выигрывает 51,1%.
 
 Какая сборка на Дариуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Пронзающий небеса», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Золотой метеор» выигрывают 54,17% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Пронзающий небеса», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Золотой метеор» выигрывают 54,26% матчей.
 
 Когда последний раз меняли Дариуса?
 

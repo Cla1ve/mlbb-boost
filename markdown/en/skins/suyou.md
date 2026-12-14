@@ -1,6 +1,6 @@
 ---
-title: "Suyou skins MLBB: all 2 skins, prices and how to get | MLBB Boost"
-description: "Every Suyou skin in Mobile Legends: Sasuke Uchiha, Venerated Vigilance. Class, diamond price, release date and how to get each skin."
+title: "Suyou skins MLBB: all 3 skins, prices and how to get | MLBB Boost"
+description: "Every Suyou skin in Mobile Legends: Frostblade Duelist, Sasuke Uchiha, Venerated Vigilance. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/suyou.html
 language: en
 ---
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-2
+3
 
 In the shop
 
@@ -23,19 +23,19 @@ In the shop
 
 Latest
 
-[Sasuke Uchiha](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)2025
+[Frostblade Duelist](https://boostmlbb.ru/en/skins/suyou/frostblade-duelist.html)2026
 
 [![](/images/heroes/suyou.webp)Hero profile→](https://boostmlbb.ru/en/heroes/suyou.html)
 
 ## All skins
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/en/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
 
 ## Frequently asked questions
 
 How many skins does Suyou have?
 
-2 skins, the default look not counted. The newest is Sasuke Uchiha (2 May 2025).
+3 skins, the default look not counted. The newest is Frostblade Duelist (December 2026).
 
 Which Suyou skins can you buy now?
 

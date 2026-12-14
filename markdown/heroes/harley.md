@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,45% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,43% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -17,11 +17,11 @@ B
 
 Победы
 
-48,5%
+48,4%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -65,7 +65,7 @@ B
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Харли
 
@@ -419,9 +419,9 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/valentina.webp)Валентина+2,5%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/zhask.webp)Заск+2,5%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Лилия+2,3%](https://boostmlbb.ru/heroes/lylia.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/lylia.webp)Лилия+2,4%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+2,2%](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Скины Харли
@@ -520,7 +520,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,45% в Мифической славе за последние 7 дней и 48,38% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+48,43% в Мифической славе за последние 7 дней и 48,36% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -528,11 +528,11 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,3% матчей (бан 0,9%) и выигрывает 48,5%.
+Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,4% матчей (бан 0,9%) и выигрывает 48,4%.
 
 Какая сборка на Харли лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Пронзающий небеса» и «Кираса грубой силы» выигрывают 44,92% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Пронзающий небеса» и «Кираса грубой силы» выигрывают 45,02% матчей.
 
 Когда последний раз меняли Харли?
 

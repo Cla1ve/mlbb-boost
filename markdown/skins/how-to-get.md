@@ -81,7 +81,7 @@ language: ru
 
 ## Серии скинов
 
-[![](/images/skins/cards/bruno/the-purifier.webp)**Коллекционные**63 скина](https://boostmlbb.ru/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Легендарные**16 скинов](https://boostmlbb.ru/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**Аспиранты**10 скинов](https://boostmlbb.ru/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Зодиак**13 скинов](https://boostmlbb.ru/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**Звёздный участник**117 скинов](https://boostmlbb.ru/news/mlbb-starlight/)
+[![](/images/skins/cards/bruno/the-purifier.webp)**Коллекционные**63 скина](https://boostmlbb.ru/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Легендарные**16 скинов](https://boostmlbb.ru/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**Аспиранты**10 скинов](https://boostmlbb.ru/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Зодиак**13 скинов](https://boostmlbb.ru/skins/zodiac.html)[![](/images/skins/cards/suyou/frostblade-duelist.webp)**Звёздный участник**118 скинов](https://boostmlbb.ru/news/mlbb-starlight/)
 
 ## Частые вопросы
 

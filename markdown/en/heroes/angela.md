@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.36% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-11.4%
+11.5%
 
 Mythical Glory, 7 days
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -387,7 +387,7 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who counters Angela
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Angela counters
 
@@ -397,10 +397,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/uranus.webp)Uranus+3.8%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.5%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.6%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.6%](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Angela skins
 
@@ -426,7 +426,7 @@ Angela followed Dr. Baker's tutelage, studying hard to understand the world, and
 
 Who counters Angela in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Faramis and Lancelot.
+Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Faramis and X.Borg.
 
 How do you play Angela?
 
@@ -434,7 +434,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 12 December 2026.
+49.37% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Angela play?
 
@@ -442,11 +442,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #48 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 11.4%) and wins 49.4%.
+Tier C, #48 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 11.5%) and wins 49.4%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.67% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.71% of matches.
 
 When was Angela last changed?
 

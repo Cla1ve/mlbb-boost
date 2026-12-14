@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.14% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.1%
+46.2%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
 3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -319,8 +319,8 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.3%](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/estes.webp)Estes+1.2%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz+1.1%](https://boostmlbb.ru/en/heroes/thamuz.html)
 
@@ -386,7 +386,7 @@ Level "Dispersion" first and take the ultimate whenever it is available. Even th
 
 What is Luo Yi’s win rate right now?
 
-46.14% at Mythical Glory over the last 7 days and 46.81% across all ranks over 30 days, as of 12 December 2026.
+46.16% at Mythical Glory over the last 7 days and 46.82% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Luo Yi play?
 
@@ -394,11 +394,11 @@ Mage, played in the Mid Lane.
 
 Is Luo Yi strong in the current meta?
 
-Tier D, #126 of 133 heroes and #31 among mages. In professional games over the last month Luo Yi is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.0%) and wins 46.1%.
+Tier D, #126 of 133 heroes and #31 among mages. In professional games over the last month Luo Yi is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.0%) and wins 46.2%.
 
 What is the best build for Luo Yi?
 
-A full build: Arcane Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition and Flameshot. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 48.82% of matches.
+A full build: Arcane Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition and Flameshot. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 48.92% of matches.
 
 When was Luo Yi last changed?
 

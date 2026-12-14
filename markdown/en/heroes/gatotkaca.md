@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.13% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.10% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
@@ -320,7 +320,7 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 ### Who Gatotkaca counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Gatotkaca
 
@@ -361,7 +361,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.13% at Mythical Glory over the last 7 days and 45.58% across all ranks over 30 days, as of 12 December 2026.
+44.10% at Mythical Glory over the last 7 days and 45.57% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -373,7 +373,7 @@ Tier B, #34 of 133 heroes and #11 among tanks. In professional games over the la
 
 What is the best build for Gatotkaca?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.84% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.75% of matches.
 
 When was Gatotkaca last changed?
 

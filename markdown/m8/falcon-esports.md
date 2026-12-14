@@ -19,7 +19,7 @@ Swiss-стадия с 3 января
 
 Путь на M8
 
-MCT SEA
+MCT SEA, чемпион
 
 Титулов
 
@@ -252,7 +252,7 @@ New Cold (линия опыта), Lucky (лес), Ps (мид), OP Tempest (ли�
 
 Как Falcon Esports попала на M8?
 
-Через MCT SEA.
+Через MCT SEA (чемпион).
 
 Что выигрывала Falcon Esports?
 

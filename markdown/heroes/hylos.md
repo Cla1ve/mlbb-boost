@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,57% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,56% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -326,15 +326,15 @@ D
 
 ### Кого контрит Хилос
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Хилос выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+3,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,4%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Наталья+3,4%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,8%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+3,0%](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
 
 ## Скины Хилоса
@@ -367,7 +367,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-47,57% в Мифической славе за последние 7 дней и 48,62% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+47,56% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -379,7 +379,7 @@ D
 
 Какая сборка на Хилоса лучшая?
 
-Полная сборка: «Прочные сапоги», «Проклятый шлем», «Часы судьбы», «Штормовой пояс», «Господство льда» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Часы судьбы» и «Господство льда» выигрывают 55,00% матчей.
+Полная сборка: «Прочные сапоги», «Проклятый шлем», «Часы судьбы», «Штормовой пояс», «Господство льда» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Опытный охотник» и «Ударная волна»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Штормовой пояс», «Часы судьбы» и «Господство льда» выигрывают 55,17% матчей.
 
 Когда последний раз меняли Хилоса?
 

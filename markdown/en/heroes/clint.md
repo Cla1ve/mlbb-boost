@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.12% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.08% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Clint[All counters](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -432,7 +432,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Clint
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Clint counters
 
@@ -442,9 +442,9 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+5.3%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+4.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.4%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Clint skins
@@ -497,7 +497,7 @@ He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
 Who counters Clint in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Lunox, Belerick and Baxia.
+Over the last 30 days the toughest opponents are Lolita, Karina, Lunox, Baxia and Belerick.
 
 How do you play Clint?
 
@@ -505,7 +505,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 49.91% across all ranks over 30 days, as of 12 December 2026.
+50.08% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Clint play?
 
@@ -517,7 +517,7 @@ Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the 
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Endless Battle, Sky Piercer and Malefic Gun first win 54.84% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Endless Battle, Sky Piercer and Malefic Gun first win 54.87% of matches.
 
 When was Clint last changed?
 

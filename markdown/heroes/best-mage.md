@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие маги MLBB
 
-32 героя · Обновлено 12 декабря
+32 героя · Обновлено 13 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,6% побед и бан в 1,5% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
+Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,6% побед и бан в 1,6% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-1,5%
+1,6%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-50,1%
+50,2%
 
 Выбор
 
@@ -207,7 +207,7 @@ S
 
 0,9%
 
-1,5%
+1,6%
 
 75,0%
 
@@ -231,7 +231,7 @@ A
 
 A
 
-50,1%
+50,2%
 
 0,8%
 
@@ -245,9 +245,9 @@ A
 
 A
 
-47,9%
+47,8%
 
-0,8%
+0,7%
 
 0,5%
 
@@ -259,11 +259,11 @@ A
 
 A
 
-50,5%
+50,6%
 
 1,6%
 
-31,0%
+30,8%
 
 35,6%
 
@@ -277,7 +277,7 @@ A
 
 1,3%
 
-2,7%
+2,6%
 
 36,2%
 
@@ -317,7 +317,7 @@ B
 
 53,3%
 
-1,4%
+1,3%
 
 6,0%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-44,1%
+44,0%
 
 0,2%
 
@@ -343,9 +343,9 @@ B
 
 B
 
-48,5%
+48,4%
 
-0,6%
+0,7%
 
 0,9%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-51,1%
+51,0%
 
 0,1%
 
@@ -387,9 +387,9 @@ C
 
 52,7%
 
-2,3%
+2,4%
 
-2,8%
+2,9%
 
 4,8%
 
@@ -427,7 +427,7 @@ C
 
 C
 
-50,7%
+50,6%
 
 0,7%
 
@@ -455,9 +455,9 @@ D
 
 D
 
-50,6%
+50,7%
 
-1,0%
+0,9%
 
 1,4%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-48,8%
+48,9%
 
 0,6%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50,6%
+50,5%
 
 0,1%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49,2%
+49,1%
 
 0,3%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-46,1%
+46,2%
 
 0,1%
 
@@ -647,14 +647,14 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 22 из 32](https://boostmlbb.ru/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 21 из 32](https://boostmlbb.ru/items/glowing-wand.html)
 -   [![](/images/mlbb/items/3101.webp)Божественный мечу 12 из 32](https://boostmlbb.ru/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Жезл молнийу 12 из 32](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 32](https://boostmlbb.ru/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3110.webp)Жезл молнийу 11 из 32](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 8 из 32](https://boostmlbb.ru/items/sky-piercer.html)
+-   [![](/images/mlbb/items/2112.webp)Фонарь желанийу 7 из 32](https://boostmlbb.ru/items/wishing-lantern.html)
 -   [![](/images/mlbb/items/3111.webp)Палочка генияу 7 из 32](https://boostmlbb.ru/items/genius-wand.html)
--   [![](/images/mlbb/items/2112.webp)Фонарь желанийу 6 из 32](https://boostmlbb.ru/items/wishing-lantern.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 22 и «Огненный выстрел» у 4. Эмблема мага у 19, эмблема убийцы у 8.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 22 и «Огненный выстрел» у 4. Эмблема мага у 17, эмблема убийцы у 9.
 
 ## Кого брать в соло
 
@@ -672,17 +672,17 @@ D
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
 1.  [![](/images/heroes/lolita.webp)Лолита15 из 32](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/odette.webp)Одетта7 из 32](https://boostmlbb.ru/heroes/odette.html)
-3.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
+2.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
+3.  [![](/images/heroes/odette.webp)Одетта6 из 32](https://boostmlbb.ru/heroes/odette.html)
 4.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
 5.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
-6.  [![](/images/heroes/alice.webp)Алиса4 из 32](https://boostmlbb.ru/heroes/alice.html)
+6.  [![](/images/heroes/barats.webp)Бартс4 из 32](https://boostmlbb.ru/heroes/barats.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Эсмеральда: тир S, 46,6% побед, бан в 1,5% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 12 декабря 2026 года.
+Эсмеральда: тир S, 46,6% побед, бан в 1,6% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 13 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -690,12 +690,12 @@ D
 
 Каких магов чаще всего банят?
 
-Эйдора (31,0%), Алиса (7,7%) и Валир (6,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эйдора (30,8%), Алиса (7,7%) и Валир (6,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
-32 из 133 героев на 12 декабря 2026 года. В списке все герои роли «Маг».
+32 из 133 героев на 13 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 
-В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 22 из 32), «Божественный меч» (у 12 из 32) и «Жезл молний» (у 12 из 32). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 21 из 32), «Божественный меч» (у 12 из 32) и «Жезл молний» (у 11 из 32). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

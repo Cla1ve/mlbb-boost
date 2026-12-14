@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.80% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -321,16 +321,16 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who Akai counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Akai
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.2%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+3.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.8%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+2.7%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Akai skins
 
@@ -446,7 +446,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.80% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 12 December 2026.
+49.82% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Akai play?
 
@@ -458,7 +458,7 @@ Tier D, #113 of 133 heroes and #20 among tanks. In professional games over the l
 
 What is the best build for Akai?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.48% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.64% of matches.
 
 When was Akai last changed?
 

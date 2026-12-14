@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1376 Reviews
+1381 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1376 published reviews with screenshots
+1381 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,115 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1376 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1381 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 31⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 47⭐
+
+спасибо вам, большое, и за подарок тоже отдельное спасибо)
+
+Time16ч 36м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2401)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Машины, спасибо всем причастным
+
+Heroнана
+
+Time4ч 24м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2398)
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 99⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+
+Сработано все на высшем уровне, я удовлетворен результатом, еще раз благодарю
+
+HeroСан
+
+Time1д 10ч 14м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2396)
+
+Р
+
+Booster
+
+Ракунчик
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 55⭐
+
+легенда просто
+
+Time1ч 48м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2394)
 
 M
 
@@ -1528,111 +1636,3 @@ Time18д 6ч 13м после оплаты
 17 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2259)
-
-A
-
-Booster
-
-Amoral
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
-
-Все отлично.Быстро апнул звезды.Рекомендую
-
-Time1д 7ч 43м после оплаты
-
-16 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2255)
-
-B
-
-Booster
-
-britanskiy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 37⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 55⭐
-
-все сделал быстро и четко
-
-Time7ч 54м после оплаты
-
-16 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2252)
-
-C
-
-Booster
-
-Chenger
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 61⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 70⭐
-
-Всё выполнено в срок, качественно. Бустер вежливый
-
-HeroКсавьер
-
-Time3ч 53м после оплаты
-
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2249)
-
-Д
-
-Booster
-
-Дайтона
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythic.webp)Мифик, 9⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-очень быстро получилось, бустер приятный человек в общении и по скилу… я бы дал
-
-Heroкагура
-
-Time1д 57м после оплаты
-
-15 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2248)

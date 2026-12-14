@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.68% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.63% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.7%
+48.6%
 
 Pick rate
 
@@ -77,14 +77,14 @@ Mythical Glory, 7 days
 
 ### Best teammates for Gusion
 
--   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.3%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.2%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.2%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Gusion build
 
@@ -337,10 +337,10 @@ Gusion has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.3%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.2%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Lylia+1.2%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ## Gusion skins
 
@@ -414,7 +414,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.68% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 12 December 2026.
+48.63% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Gusion play?
 
@@ -422,8 +422,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 2.0%) and wins 48.7%.
+Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.2% of matches (banned in 2.0%) and wins 48.6%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.44% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.68% of matches.

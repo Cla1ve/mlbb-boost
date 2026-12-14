@@ -45,19 +45,19 @@ Fleeting Time
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/kalea.webp)Калеа52,1%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/atlas.webp)Атлас52,5%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,7%](https://boostmlbb.ru/heroes/zetian.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа52,5%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас52,4%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,8%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/estes.webp)Эстес58,6%](https://boostmlbb.ru/heroes/estes.html#build)
 -   [![](/images/heroes/angela.webp)Ангела55,5%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/kaja.webp)Кайя55,8%](https://boostmlbb.ru/heroes/kaja.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя55,9%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин53,8%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,5%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,3%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/tigreal.webp)Тигрил48,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон52,6%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/akai.webp)Акай55,5%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/chip.webp)Чип52,9%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Франко45,0%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/akai.webp)Акай55,6%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/chip.webp)Чип53,6%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Франко48,1%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 

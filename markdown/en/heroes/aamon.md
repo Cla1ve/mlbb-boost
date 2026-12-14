@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 49.14% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 49.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## Aamon build
 
@@ -343,9 +343,9 @@ Fixed some issues and reduced his damage against high-HP targets.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/lolita.webp)Lolita+1.3%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.2%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/grock.webp)Grock+1.1%](https://boostmlbb.ru/en/heroes/grock.html)
--   [![](/images/heroes/akai.webp)Akai+1.0%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.1%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/akai.webp)Akai+1.1%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/grock.webp)Grock+1.0%](https://boostmlbb.ru/en/heroes/grock.html)
 
 ## Aamon skins
 
@@ -399,7 +399,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Even t
 
 What is Aamon’s win rate right now?
 
-49.14% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 12 December 2026.
+49.15% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Aamon play?
 
@@ -411,7 +411,7 @@ Tier D, #93 of 133 heroes and #18 among assassins. In professional games over th
 
 What is the best build for Aamon?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.67% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.83% of matches.
 
 When was Aamon last changed?
 

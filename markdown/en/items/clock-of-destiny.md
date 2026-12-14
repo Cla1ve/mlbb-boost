@@ -51,11 +51,12 @@ Parts cost 1,150, assembly adds 880 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.2%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/alice.webp)Alice57.0%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/karina.webp)Karina62.7%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.0%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.0%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/alice.webp)Alice56.9%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion54.7%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.4%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos55.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops60.3%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 
 ## Story
 
@@ -81,4 +82,4 @@ What does Clock of Destiny give?
 
 Which heroes build Clock of Destiny?
 
-It is in the popular ranked builds of 5 heroes, among them Zhuxin, Alice, Cecilion, Karina and Hylos.
+It is in the popular ranked builds of 6 heroes, among them Zhuxin, Alice, Cecilion, Karina, Hylos and Cyclops.

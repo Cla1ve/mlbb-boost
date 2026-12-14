@@ -1,6 +1,6 @@
 ---
 title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,93% побед, тир D."
+description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,89% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
 ---
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -346,16 +346,16 @@ D
 
 ### Кто контрит Фашу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### С кем Фаша выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,6%](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,6%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/roger.webp)Роджер+1,3%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/harley.webp)Харли+1,1%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Фаши
 
@@ -381,7 +381,7 @@ D
 
 Кто контрит Фашу в MLBB?
 
-За последние 30 дней Фашу чаще всего обыгрывают Лолита, Мелисса, Ханаби, Дигги и Ив.
+За последние 30 дней Фашу чаще всего обыгрывают Лолита, Мелисса, Ханаби, Ив и Дариус.
 
 Как играть за Фашу?
 
@@ -389,7 +389,7 @@ D
 
 Какой процент побед у Фаши сейчас?
 
-46,93% в Мифической славе за последние 7 дней и 47,04% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+46,89% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Фаши?
 
@@ -401,7 +401,7 @@ D
 
 Какая сборка на Фашу лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Божественный меч», «Жезл молний» и «Пылающий жезл» выигрывают 51,69% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Божественный меч», «Жезл молний» и «Пылающий жезл» выигрывают 51,75% матчей.
 
 Когда последний раз меняли Фашу?
 

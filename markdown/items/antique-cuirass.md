@@ -47,17 +47,16 @@ Antique Cuirass
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/carmilla.webp)Кармилла57,1%](https://boostmlbb.ru/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Кармилла57,0%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Атлас55,8%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус56,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/badang.webp)Баданг57,1%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра59,6%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус55,9%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Баданг57,3%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги58,5%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/grock.webp)Грок53,3%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,5%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон56,9%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/baxia.webp)Баксий52,0%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Чип52,9%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Франко48,9%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий52,3%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Чип53,6%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Франко49,0%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## Изменения в патчах
 
@@ -93,4 +92,4 @@ Antique Cuirass
 
 Каким героям собирать предмет «Древняя кираса»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Кармилла, Атлас, Фовиус, Баданг, Хуфра и Дигги.
+Предмет есть в популярных сборках 10 героев в рейтинге, среди них Кармилла, Атлас, Фовиус, Баданг, Дигги и Грок.

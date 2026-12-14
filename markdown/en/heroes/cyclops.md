@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.25% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.31% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Cyclops
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Who Cyclops counters
 
@@ -306,10 +306,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/novaria.webp)Novaria+2.8%](https://boostmlbb.ru/en/heroes/novaria.html)
+-   [![](/images/heroes/novaria.webp)Novaria+2.7%](https://boostmlbb.ru/en/heroes/novaria.html)
 -   [![](/images/heroes/vale.webp)Vale+2.6%](https://boostmlbb.ru/en/heroes/vale.html)
--   [![](/images/heroes/nana.webp)Nana+2.4%](https://boostmlbb.ru/en/heroes/nana.html)
--   [![](/images/heroes/kagura.webp)Kagura+2.4%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/nana.webp)Nana+2.3%](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/zetian.webp)Zetian+2.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Cyclops skins
 
@@ -333,7 +333,7 @@ One day, during one of Cyclops's space travels, he arrived at the Land of Dawn a
 
 Who counters Cyclops in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Wanwan, Marcel, Mathilda and Akai.
+Over the last 30 days the toughest opponents are Natalia, Wanwan, Marcel, Mathilda and Joy.
 
 How do you play Cyclops?
 
@@ -341,7 +341,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.25% at Mythical Glory over the last 7 days and 51.80% across all ranks over 30 days, as of 12 December 2026.
+51.31% at Mythical Glory over the last 7 days and 51.81% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -353,7 +353,7 @@ Tier D, #91 of 133 heroes and #21 among mages. In professional games over the la
 
 What is the best build for Cyclops?
 
-A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.58% of matches.
+A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.55% of matches.
 
 When was Cyclops last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.36% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.42% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-60.3%
+59.8%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **55.6%**![](/images/ranks/Legend.webp)Legend
+2.  **55.5%**![](/images/ranks/Legend.webp)Legend
 3.  **57.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **58.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -456,9 +456,9 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/xavier.webp)Xavier+2.0%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+2.0%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/xavier.webp)Xavier+2.1%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/saber.webp)Saber+1.8%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Masha skins
@@ -495,7 +495,7 @@ Level "Claw Strike" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.36% at Mythical Glory over the last 7 days and 58.62% across all ranks over 30 days, as of 12 December 2026.
+59.42% at Mythical Glory over the last 7 days and 58.64% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Masha play?
 
@@ -503,11 +503,11 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 66.4% of matches (banned in 60.3%) and wins 59.4%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 65.8% of matches (banned in 59.8%) and wins 59.4%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 63.92% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 64.19% of matches.
 
 When was Masha last changed?
 

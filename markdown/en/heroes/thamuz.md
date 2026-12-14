@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.37% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.38% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -379,10 +379,10 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.6%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere+1.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Thamuz skins
 
@@ -436,7 +436,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.37% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 12 December 2026.
+48.38% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -448,7 +448,7 @@ Tier D, #83 of 133 heroes and #26 among fighters. In professional games over the
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.32% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.41% of matches.
 
 When was Thamuz last changed?
 

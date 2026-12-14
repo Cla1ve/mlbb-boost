@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,33% побед, тир B."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,28% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -21,7 +21,7 @@ B
 
 Выбор
 
-1,4%
+1,3%
 
 Баны
 
@@ -376,16 +376,16 @@ B
 
 ### Кого контрит Валир
 
-[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Валир выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/hanzo.webp)Ханзо+1,4%](https://boostmlbb.ru/heroes/hanzo.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,3%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,3%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо+1,5%](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Валира
 
@@ -431,7 +431,7 @@ B
 
 Какой процент побед у Валира сейчас?
 
-53,33% в Мифической славе за последние 7 дней и 53,70% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+53,28% в Мифической славе за последние 7 дней и 53,70% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -439,11 +439,11 @@ B
 
 Стоит ли брать Валира в текущей мете?
 
-Тир B, 28-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,0%) и выигрывает 53,3%.
+Тир B, 28-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,4% матчей (бан 6,0%) и выигрывает 53,3%.
 
 Какая сборка на Валира лучшая?
 
-Полная сборка: «Магические ботинки», «Пылающий жезл», «Жезл снежной королевы», «Фонарь желаний», «Божественный меч» и «Жезл молний»; обычная эмблема с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл снежной королевы» и «Фонарь желаний» выигрывают 59,24% матчей.
+Полная сборка: «Магические ботинки», «Пылающий жезл», «Жезл снежной королевы», «Фонарь желаний», «Божественный меч» и «Жезл молний»; обычная эмблема с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл снежной королевы» и «Фонарь желаний» выигрывают 59,19% матчей.
 
 Когда последний раз меняли Валира?
 

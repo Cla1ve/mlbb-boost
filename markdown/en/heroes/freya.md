@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.08% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.16% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.1%
+53.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-18.0%
+18.4%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
@@ -483,9 +483,9 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/yve.webp)Yve+3.8%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+2.5%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.4%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/chip.webp)Chip+2.3%](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Freya skins
 
@@ -537,7 +537,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-53.08% at Mythical Glory over the last 7 days and 50.88% across all ranks over 30 days, as of 12 December 2026.
+53.16% at Mythical Glory over the last 7 days and 50.95% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Freya play?
 
@@ -545,11 +545,11 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 32.3% of matches (banned in 18.0%) and wins 53.1%.
+Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 32.6% of matches (banned in 18.4%) and wins 53.2%.
 
 What is the best build for Freya?
 
-A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.17% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.13% of matches.
 
 When was Freya last changed?
 

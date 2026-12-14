@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -383,7 +383,7 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Кого контрит Лилия
 
@@ -393,10 +393,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+5,5%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,8%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/harley.webp)Харли+2,3%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+5,1%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Харли+2,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,4%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/yin.webp)Инь+1,2%](https://boostmlbb.ru/heroes/yin.html)
 
 ## Скины Лилии
 
@@ -434,7 +434,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Одетта.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Гатоткача.
 
 Как играть за Лилию?
 
@@ -442,7 +442,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,68% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+47,68% в Мифической славе за последние 7 дней и 48,71% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -450,11 +450,11 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 26-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,9% матчей (бан 0,2%) и выигрывает 47,7%.
+Тир A, 26-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 47,7%.
 
 Какая сборка на Лилию лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,74% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 53,11% матчей.
 
 Когда последний раз меняли Лилию?
 

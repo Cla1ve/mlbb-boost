@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.55% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.56% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -17,11 +17,11 @@ S
 
 Win rate
 
-52.5%
+52.6%
 
 Pick rate
 
-2.2%
+2.1%
 
 Ban rate
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -466,20 +466,20 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 ### Who counters Obsidia
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Obsidia counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Obsidia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+3.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+0.8%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/fanny.webp)Fanny+0.8%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/vexana.webp)Vexana+0.7%](https://boostmlbb.ru/en/heroes/vexana.html)
 
 ## Obsidia skins
 
@@ -549,7 +549,7 @@ With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths.
 
 Who counters Obsidia in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Benedetta, Aldous, Yin and Natalia.
+Over the last 30 days the toughest opponents are Helcurt, Benedetta, Yin, Aldous and Natalia.
 
 How do you play Obsidia?
 
@@ -557,7 +557,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.55% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 12 December 2026.
+52.56% at Mythical Glory over the last 7 days and 52.85% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -565,11 +565,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 88.4% of matches (banned in 66.8%) and wins 52.5%.
+Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.0% of them; at Mythical Glory over 7 days the hero is in the draft of 88.3% of matches (banned in 66.8%) and wins 52.6%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.52% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.43% of matches.
 
 When was Obsidia last changed?
 

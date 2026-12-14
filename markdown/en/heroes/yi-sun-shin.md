@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.33% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.34% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **51.6%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
--   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -389,7 +389,7 @@ Yi Sun-shin can trigger his Control Immunity too often and for too long, making 
 
 ### Who counters Yi Sun-shin
 
-[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Best teammates for Yi Sun-shin
 
@@ -397,8 +397,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/joy.webp)Joy+1.2%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/odette.webp)Odette+1.0%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Yi Sun-shin skins
 
@@ -444,7 +444,7 @@ The pirates of the two sea areas were devastated in this battle and were incapab
 
 Who counters Yi Sun-shin in MLBB?
 
-Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Melissa and Nana.
+Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Melissa and Ruby.
 
 How do you play Yi Sun-shin?
 
@@ -452,7 +452,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 12 December 2026.
+48.34% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -460,11 +460,11 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #65 of 133 heroes and #12 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 1.4%) and wins 48.3%.
+Tier C, #66 of 133 heroes and #13 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 13.0% of matches (banned in 1.4%) and wins 48.3%.
 
 What is the best build for Yi Sun-shin?
 
-A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.79% of matches.
+A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.92% of matches.
 
 When was Yi Sun-shin last changed?
 

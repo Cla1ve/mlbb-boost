@@ -19,7 +19,7 @@ Swiss stage from January 3
 
 Qualified
 
-MCT SEA
+MCT SEA, champion
 
 Titles
 
@@ -252,7 +252,7 @@ From the Swiss stage in Istanbul, starting January 3, 2027.
 
 How did Falcon Esports qualify for M8?
 
-MCT SEA.
+MCT SEA, champion.
 
 What has Falcon Esports won?
 

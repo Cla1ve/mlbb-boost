@@ -35,9 +35,9 @@ Released
 
 -   Attribute bonus
 
-## All Suyou skins [2](https://boostmlbb.ru/en/skins/suyou.html)
+## All Suyou skins [3](https://boostmlbb.ru/en/skins/suyou.html)
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/en/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Sasuke UchihaGrand · 2025](https://boostmlbb.ru/en/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Venerated VigilanceCommon · 2024](https://boostmlbb.ru/en/skins/suyou/venerated-vigilance.html)
 
 ## Frequently asked questions
 

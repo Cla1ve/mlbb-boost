@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,73% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,66% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -61,15 +61,15 @@ D
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
@@ -367,7 +367,7 @@ D
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ### Кого контрит Алдос
 
@@ -378,8 +378,8 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг+2,8%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/gloo.webp)Глу+2,5%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/alice.webp)Алиса+2,4%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,3%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,3%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+2,0%](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Скины Алдоса
@@ -408,7 +408,7 @@ D
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Хелкарт, Ханзо, Гатоткача и Ксавьер.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Хелкарт, Гатоткача и Ксавьер.
 
 Как играть за Алдоса?
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-52,73% в Мифической славе за последние 7 дней и 53,44% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+52,66% в Мифической славе за последние 7 дней и 53,42% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -428,7 +428,7 @@ D
 
 Какая сборка на Алдоса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Бесконечная битва», «Золотой метеор» и «Злобный рык»; эмблема бойца с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Бесконечная битва» и «Злобный рык» выигрывают 58,85% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Бесконечная битва», «Золотой метеор» и «Злобный рык»; эмблема бойца с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Бесконечная битва» и «Злобный рык» выигрывают 58,58% матчей.
 
 Когда последний раз меняли Алдоса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.50% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.53% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nana[All counters](https://boostmlbb.ru/#draft)
@@ -318,16 +318,16 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 ### Who Nana counters
 
-[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Nana
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.4%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Nana skins
 
@@ -397,7 +397,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.50% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 12 December 2026.
+45.53% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,7 +405,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.1%) and wins 45.5%.
+Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 1.1%) and wins 45.5%.
 
 What is the best build for Nana?
 

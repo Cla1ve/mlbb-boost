@@ -37,9 +37,9 @@ Venerated Vigilance
 
 -   Бонус к характеристикам
 
-## Все скины Су Ё [2](https://boostmlbb.ru/skins/suyou.html)
+## Все скины Су Ё [3](https://boostmlbb.ru/skins/suyou.html)
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
 
 ## Частые вопросы
 

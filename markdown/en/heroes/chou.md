@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.54% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.50% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.5%**![](/images/ranks/Epic.webp)Epic
-2.  **45.3%**![](/images/ranks/Legend.webp)Legend
+2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -402,10 +402,10 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/minotaur.webp)Minotaur+1.7%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.8%](https://boostmlbb.ru/en/heroes/minotaur.html)
 -   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/grock.webp)Grock+1.4%](https://boostmlbb.ru/en/heroes/grock.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Chou skins
 
@@ -437,7 +437,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.54% at Mythical Glory over the last 7 days and 44.88% across all ranks over 30 days, as of 12 December 2026.
+44.50% at Mythical Glory over the last 7 days and 44.86% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Chou play?
 
@@ -449,7 +449,7 @@ Tier B, #41 of 133 heroes and #14 among fighters. In professional games over the
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 48.40% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 48.49% of matches.
 
 When was Chou last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 54.22% win rate, tier C."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 54.26% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-54.2%
+54.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-16.5%
+16.6%
 
 Mythical Glory, 7 days
 
@@ -308,8 +308,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/chip.webp)Chip+9.8%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/atlas.webp)Atlas+7.7%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/baxia.webp)Baxia+7.3%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+7.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+7.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+7.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Floryn skins
 
@@ -385,7 +385,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-54.22% at Mythical Glory over the last 7 days and 54.06% across all ranks over 30 days, as of 12 December 2026.
+54.26% at Mythical Glory over the last 7 days and 54.07% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Floryn play?
 
@@ -393,11 +393,11 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier C, #54 of 133 heroes and #9 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.2% of matches (banned in 16.5%) and wins 54.2%.
+Tier C, #54 of 133 heroes and #9 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.3% of matches (banned in 16.6%) and wins 54.3%.
 
 What is the best build for Floryn?
 
-A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.77% of matches.
+A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.82% of matches.
 
 When was Floryn last changed?
 

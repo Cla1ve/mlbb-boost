@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,96% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,91% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-57,0%
+56,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-67,4%
+67,2%
 
 Мифическая слава, 7 дней
 
@@ -59,11 +59,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **57,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **57,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **56,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -423,16 +423,16 @@ S
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### С кем Марсель выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,9%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Сабер+4,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+3,2%](https://boostmlbb.ru/heroes/carmilla.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,8%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+4,2%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,1%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Марселя
 
@@ -536,7 +536,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,96% в Мифической славе за последние 7 дней и 57,04% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+56,91% в Мифической славе за последние 7 дней и 57,02% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -544,11 +544,11 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 70,7% матчей (бан 67,4%) и выигрывает 57,0%.
+Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 70,5% матчей (бан 67,2%) и выигрывает 56,9%.
 
 Какая сборка на Марселя лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Фляга Оазиса», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,51% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Фляга Оазиса», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 57,46% матчей.
 
 Когда последний раз меняли Марселя?
 

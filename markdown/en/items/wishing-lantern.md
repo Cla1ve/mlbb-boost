@@ -45,13 +45,14 @@ Parts cost 1,490, assembly adds 760 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/selena.webp)Selena53.0%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Lylia52.7%](https://boostmlbb.ru/en/heroes/lylia.html#build)
+-   [![](/images/heroes/lylia.webp)Lylia53.1%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Valir59.2%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/yve.webp)Yve52.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion55.2%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/kagura.webp)Kagura52.1%](https://boostmlbb.ru/en/heroes/kagura.html#build)
--   [![](/images/heroes/gord.webp)Gord55.6%](https://boostmlbb.ru/en/heroes/gord.html#build)
+-   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion54.7%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura52.2%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/gord.webp)Gord55.5%](https://boostmlbb.ru/en/heroes/gord.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora53.7%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/odette.webp)Odette54.1%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
@@ -78,4 +79,4 @@ What does Wishing Lantern give?
 
 Which heroes build Wishing Lantern?
 
-It is in the popular ranked builds of 9 heroes, among them Selena, Lylia, Valir, Yve, Cecilion and Kagura.
+It is in the popular ranked builds of 10 heroes, among them Selena, Lylia, Valir, Yve, Cecilion and Kagura.

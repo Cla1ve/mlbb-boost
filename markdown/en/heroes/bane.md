@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.86% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.90% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -347,9 +347,9 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/arlott.webp)Arlott+2.6%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/sora.webp)Sora+2.6%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/uranus.webp)Uranus+2.2%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/sora.webp)Sora+2.7%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/arlott.webp)Arlott+2.7%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/uranus.webp)Uranus+2.1%](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Bane skins
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.86% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 12 December 2026.
+51.90% at Mythical Glory over the last 7 days and 51.69% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Bane play?
 
@@ -418,7 +418,7 @@ Tier D, #110 of 133 heroes and #37 among fighters. In professional games over th
 
 What is the best build for Bane?
 
-A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Sea Halberd, War Axe and Endless Battle first win 53.68% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 55.18% of matches.
 
 When was Bane last changed?
 

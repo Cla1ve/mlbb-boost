@@ -1,6 +1,6 @@
 ---
-title: "Скины Су Ё MLBB: все 2 скина, цены и как получить | MLBB Boost"
-description: "Все скины Су Ё (Suyou) в Mobile Legends: Саске Учиха (Sasuke Uchiha), Почтенная бдительность (Venerated Vigilance). Класс, цена в алмазах, дата выхода и как получить каждый облик."
+title: "Скины Су Ё MLBB: все 3 скина, цены и как получить | MLBB Boost"
+description: "Все скины Су Ё (Suyou) в Mobile Legends: Frostblade Duelist (Frostblade Duelist), Саске Учиха (Sasuke Uchiha), Почтенная бдительность (Venerated Vigilance). Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/suyou.html
 language: ru
 ---
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-2
+3
 
 Можно купить
 
@@ -23,19 +23,19 @@ language: ru
 
 Последний
 
-[Саске Учиха](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)2025
+[Frostblade Duelist](https://boostmlbb.ru/skins/suyou/frostblade-duelist.html)2026
 
 [![](/images/heroes/suyou.webp)Профиль героя→](https://boostmlbb.ru/heroes/suyou.html)
 
 ## Все скины
 
-[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
+[![](/images/skins/cards/suyou/frostblade-duelist.webp)Frostblade Duelist2026](https://boostmlbb.ru/skins/suyou/frostblade-duelist.html)[![](/images/skins/cards/suyou/sasuke-uchiha.webp)Саске УчихаГрандиозный · 2025](https://boostmlbb.ru/skins/suyou/sasuke-uchiha.html)[![](/images/skins/cards/suyou/venerated-vigilance.webp)Почтенная бди­тельностьОбычный · 2024](https://boostmlbb.ru/skins/suyou/venerated-vigilance.html)
 
 ## Частые вопросы
 
 Сколько скинов у Су Ё?
 
-2 скина без стандартного облика. Последний — «Саске Учиха» (Sasuke Uchiha), 2 мая 2025.
+3 скина без стандартного облика. Последний — «Frostblade Duelist» (Frostblade Duelist), декабрь 2026.
 
 Какие скины Су Ё можно купить сейчас?
 

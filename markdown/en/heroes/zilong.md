@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.09% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 45.08% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.0%**![](/images/ranks/Epic.webp)Epic
+1.  **47.1%**![](/images/ranks/Epic.webp)Epic
 2.  **46.8%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -341,16 +341,16 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who Zilong counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Zilong
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/hilda.webp)Hilda+2.3%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.2%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/gloo.webp)Gloo+3.0%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.3%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.2%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Zilong skins
 
@@ -400,7 +400,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-45.09% at Mythical Glory over the last 7 days and 46.28% across all ranks over 30 days, as of 12 December 2026.
+45.08% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Zilong play?
 
@@ -408,11 +408,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.3%) and wins 45.1%.
+Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.3%) and wins 45.1%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.33% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.32% of matches.
 
 When was Zilong last changed?
 

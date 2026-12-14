@@ -81,7 +81,7 @@ In the returning-friends event you can let a friend use your skins: link account
 
 ## Skin series
 
-[![](/images/skins/cards/bruno/the-purifier.webp)**Collector**63 skins](https://boostmlbb.ru/en/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Legend**16 skins](https://boostmlbb.ru/en/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**The Aspirants**10 skins](https://boostmlbb.ru/en/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Zodiac**13 skins](https://boostmlbb.ru/en/skins/zodiac.html)[![](/images/skins/cards/kalea/tideborn-sailor.webp)**StarLight**117 skins](https://boostmlbb.ru/en/news/mlbb-starlight/)
+[![](/images/skins/cards/bruno/the-purifier.webp)**Collector**63 skins](https://boostmlbb.ru/en/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Legend**16 skins](https://boostmlbb.ru/en/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**The Aspirants**10 skins](https://boostmlbb.ru/en/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Zodiac**13 skins](https://boostmlbb.ru/en/skins/zodiac.html)[![](/images/skins/cards/suyou/frostblade-duelist.webp)**StarLight**118 skins](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
 ## Frequently asked questions
 

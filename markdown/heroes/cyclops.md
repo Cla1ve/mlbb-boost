@@ -1,6 +1,6 @@
 ---
 title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,25% побед, тир D."
+description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,31% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
 ---
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Циклопа
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Кого контрит Циклоп
 
@@ -306,10 +306,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/novaria.webp)Новария+2,8%](https://boostmlbb.ru/heroes/novaria.html)
+-   [![](/images/heroes/novaria.webp)Новария+2,7%](https://boostmlbb.ru/heroes/novaria.html)
 -   [![](/images/heroes/vale.webp)Вэйл+2,6%](https://boostmlbb.ru/heroes/vale.html)
--   [![](/images/heroes/nana.webp)Нана+2,4%](https://boostmlbb.ru/heroes/nana.html)
--   [![](/images/heroes/kagura.webp)Кагура+2,4%](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/nana.webp)Нана+2,3%](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+2,2%](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Скины Циклопа
 
@@ -333,7 +333,7 @@ D
 
 Кто контрит Циклопа в MLBB?
 
-За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Матильда и Акай.
+За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Матильда и Джой.
 
 Как играть за Циклопа?
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-51,25% в Мифической славе за последние 7 дней и 51,80% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+51,31% в Мифической славе за последние 7 дней и 51,81% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 
@@ -353,7 +353,7 @@ D
 
 Какая сборка на Циклопа лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Фонарь желаний», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Опытный охотник» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,58% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Фонарь желаний», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Опытный охотник» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,55% матчей.
 
 Когда последний раз меняли Циклопа?
 

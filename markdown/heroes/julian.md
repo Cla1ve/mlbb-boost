@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,25% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,26% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№26**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -63,8 +63,8 @@ D
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джулиана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -77,10 +77,10 @@ D
 
 ### С кем Джулиан выигрывает чаще
 
--   [![](/images/heroes/sora.webp)Сора+1,6%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Чонг+1,6%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,5%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/sora.webp)Сора+1,7%](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,5%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### Другие бойцы этой линии
 
@@ -326,10 +326,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sora.webp)Сора+1,6%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Чонг+1,6%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,5%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/sora.webp)Сора+1,7%](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,5%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Джулиана
 
@@ -449,7 +449,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,25% в Мифической славе за последние 7 дней и 49,78% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+49,26% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,8 +457,8 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 101-е место из 133 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,3%) и выигрывает 49,3%.
+Тир D, 102-е место из 133 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,3%) и выигрывает 49,3%.
 
 Какая сборка на Джулиана лучшая?
 
-Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 52,26% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 52,10% матчей.

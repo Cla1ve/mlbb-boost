@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 48,00% побед, тир C."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 48,03% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -80,7 +80,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Хаябусу
 
@@ -403,16 +403,16 @@ C
 
 ### Кого контрит Хаябуса
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### С кем Хаябуса выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+2,5%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,3%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/joy.webp)Джой+1,9%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/edith.webp)Эдит+1,2%](https://boostmlbb.ru/heroes/edith.html)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда+1,0%](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,1%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда+0,8%](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ## Скины Хаябусы
 
@@ -482,7 +482,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-48,00% в Мифической славе за последние 7 дней и 48,11% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+48,03% в Мифической славе за последние 7 дней и 48,10% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -494,7 +494,7 @@ C
 
 Какая сборка на Хаябусу лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,41% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,25% матчей.
 
 Когда последний раз меняли Хаябусу?
 

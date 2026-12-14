@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,67% побед, тир C."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,65% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,7%
+50,6%
 
 Выбор
 
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -394,16 +394,16 @@ C
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### С кем Сесилион выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,9%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Харли+1,6%](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/harith.webp)Харит+1,4%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,3%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
 
 ## Скины Сесилиона
 
@@ -449,7 +449,7 @@ C
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фредрин, Грок и Циклоп.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фредрин, Фовиус и Циклоп.
 
 Как играть за Сесилиона?
 
@@ -457,7 +457,7 @@ C
 
 Какой процент побед у Сесилиона сейчас?
 
-50,67% в Мифической славе за последние 7 дней и 50,52% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+50,65% в Мифической славе за последние 7 дней и 50,52% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 
@@ -465,11 +465,11 @@ C
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир C, 61-е место из 133 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 0,1%) и выигрывает 50,7%.
+Тир C, 61-е место из 133 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 0,1%) и выигрывает 50,6%.
 
 Какая сборка на Сесилиона лучшая?
 
-Полная сборка: «Ботинки демона», «Часы судьбы», «Зачарованный талисман», «Фонарь желаний», «Божественный меч» и «Концентрированная энергия»; обычная эмблема с талантами «Вдохновение», «Охотник за скидками» и «Временное правление»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний» выигрывают 55,20% матчей.
+Полная сборка: «Ботинки демона», «Часы судьбы», «Зачарованный талисман», «Фонарь желаний», «Божественный меч» и «Концентрированная энергия»; обычная эмблема с талантами «Вдохновение», «Охотник за скидками» и «Временное правление»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний» выигрывают 54,67% матчей.
 
 Когда последний раз меняли Сесилиона?
 

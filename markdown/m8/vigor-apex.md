@@ -19,7 +19,7 @@ Swiss-стадия с 3 января
 
 Путь на M8
 
-MCT SEA
+MCT SEA, 2-е место
 
 Титулов
 
@@ -216,7 +216,7 @@ Shadoww (линия опыта), Chhe (лес), Erlan (лес), Detective (ле�
 
 Как Vigor Apex попала на M8?
 
-Через MCT SEA.
+Через MCT SEA (2-е место).
 
 Что выигрывала Vigor Apex?
 

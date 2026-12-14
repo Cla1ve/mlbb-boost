@@ -44,11 +44,13 @@ Parts cost 1,320, assembly adds 830 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla58.2%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla58.1%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.5%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra58.4%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos55.3%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/tigreal.webp)Tigreal48.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson52.6%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/franco.webp)Franco48.9%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/franco.webp)Franco49.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 
@@ -74,4 +76,4 @@ What does Athena's Shield give?
 
 Which heroes build Athena's Shield?
 
-It is in the popular ranked builds of 5 heroes, among them Carmilla, Minotaur, Tigreal, Johnson and Franco.
+It is in the popular ranked builds of 7 heroes, among them Carmilla, Minotaur, Khufra, Hylos, Tigreal and Johnson.

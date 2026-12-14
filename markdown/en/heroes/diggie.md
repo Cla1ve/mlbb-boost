@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.06% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
 2.  **51.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who counters Diggie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Who Diggie counters
 
@@ -307,9 +307,9 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/baxia.webp)Baxia+11.2%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+9.1%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+8.3%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Ixia+7.5%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+9.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+8.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.6%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Diggie skins
 
@@ -333,7 +333,7 @@ Through, the use of his "Time Nest," Diggie can control the flow of time. He is 
 
 Who counters Diggie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Zhuxin, Obsidia, Guinevere and Fredrinn.
+Over the last 30 days the toughest opponents are Alice, Zhuxin, Obsidia, Guinevere and Valir.
 
 How do you play Diggie?
 
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-56.06% at Mythical Glory over the last 7 days and 54.94% across all ranks over 30 days, as of 12 December 2026.
+56.07% at Mythical Glory over the last 7 days and 54.97% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Diggie play?
 
@@ -353,7 +353,7 @@ Tier D, #71 of 133 heroes and #10 among supports. In professional games over the
 
 What is the best build for Diggie?
 
-A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.55% of matches.
+A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.31% of matches.
 
 When was Diggie last changed?
 

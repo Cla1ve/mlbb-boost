@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.02% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.00% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -389,14 +389,18 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 [![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
+### Who Ruby counters
+
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
 ### Best teammates for Ruby
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/faramis.webp)Faramis+1.8%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/faramis.webp)Faramis+1.5%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/sun.webp)Sun+1.3%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Ruby skins
 
@@ -436,7 +440,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.02% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 12 December 2026.
+49.00% at Mythical Glory over the last 7 days and 49.20% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Ruby play?
 
@@ -448,7 +452,7 @@ Tier D, #88 of 133 heroes and #29 among fighters. In professional games over the
 
 What is the best build for Ruby?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.69% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.66% of matches.
 
 When was Ruby last changed?
 

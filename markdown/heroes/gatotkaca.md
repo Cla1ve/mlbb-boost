@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,13% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,10% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -61,10 +61,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **44,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -320,7 +320,7 @@ B
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Гатоткача выигрывает чаще
 
@@ -361,7 +361,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,13% в Мифической славе за последние 7 дней и 45,58% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+44,10% в Мифической славе за последние 7 дней и 45,57% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -373,7 +373,7 @@ B
 
 Какая сборка на Гатоткачу лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Древняя кираса», «Сияющая броня», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса» выигрывают 54,84% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Древняя кираса», «Сияющая броня», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса» выигрывают 54,75% матчей.
 
 Когда последний раз меняли Гатоткачу?
 

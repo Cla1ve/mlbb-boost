@@ -317,9 +317,9 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/roger.webp)Roger+2.4%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+2.5%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/franco.webp)Franco+1.4%](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## Layla skins
@@ -386,7 +386,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.24% at Mythical Glory over the last 7 days and 49.44% across all ranks over 30 days, as of 12 December 2026.
+48.24% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Layla play?
 
@@ -398,7 +398,7 @@ Tier D, #84 of 133 heroes and #16 among marksmen. In professional games over the
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.49% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.46% of matches.
 
 When was Layla last changed?
 

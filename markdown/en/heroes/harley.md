@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.45% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.43% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -17,11 +17,11 @@ B
 
 Win rate
 
-48.5%
+48.4%
 
 Pick rate
 
-0.6%
+0.7%
 
 Ban rate
 
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## Harley build
 
@@ -419,9 +419,9 @@ Enhanced his mobility and the controls of his Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/zhask.webp)Zhask+2.5%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Lylia+2.3%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/lylia.webp)Lylia+2.4%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Zetian+2.2%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Harley skins
@@ -520,7 +520,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.45% at Mythical Glory over the last 7 days and 48.38% across all ranks over 30 days, as of 12 December 2026.
+48.43% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Harley play?
 
@@ -528,11 +528,11 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.9%) and wins 48.5%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.9%) and wins 48.4%.
 
 What is the best build for Harley?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 44.92% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 45.02% of matches.
 
 When was Harley last changed?
 

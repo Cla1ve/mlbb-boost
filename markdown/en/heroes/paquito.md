@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.14% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.15% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.3%
+8.2%
 
 Mythical Glory, 7 days
 
@@ -425,10 +425,10 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/masha.webp)Masha+0.9%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/yve.webp)Yve+0.9%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+0.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/masha.webp)Masha+1.0%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.0%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/bane.webp)Bane+0.9%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Paquito skins
 
@@ -486,7 +486,7 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 12 December 2026.
+50.15% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Paquito play?
 
@@ -494,11 +494,11 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 20.9% of matches (banned in 8.3%) and wins 50.1%.
+Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.6% of them; at Mythical Glory over 7 days the hero is in the draft of 20.8% of matches (banned in 8.2%) and wins 50.1%.
 
 What is the best build for Paquito?
 
-A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.24% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.52% of matches.
 
 When was Paquito last changed?
 

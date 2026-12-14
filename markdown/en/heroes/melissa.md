@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.90% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.92% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
@@ -455,10 +455,10 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.3%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Chip+1.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/fanny.webp)Fanny+1.3%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/joy.webp)Joy+1.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/fanny.webp)Fanny+1.2%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/joy.webp)Joy+1.2%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Melissa skins
 
@@ -542,7 +542,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-51.90% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 12 December 2026.
+51.92% at Mythical Glory over the last 7 days and 51.15% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Melissa play?
 
@@ -550,11 +550,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.5%) and wins 51.9%.
+Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.5%) and wins 51.9%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 54.21% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 54.29% of matches.
 
 When was Melissa last changed?
 

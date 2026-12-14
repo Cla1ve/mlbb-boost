@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.21% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -361,9 +361,9 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+6.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Diggie+5.3%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/harith.webp)Harith+5.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/diggie.webp)Diggie+5.4%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.6%](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/saber.webp)Saber+2.3%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Beatrix skins
@@ -424,7 +424,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-50.21% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 12 December 2026.
+50.20% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -436,7 +436,7 @@ Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the
 
 What is the best build for Beatrix?
 
-A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 55.43% of matches.
+A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 55.40% of matches.
 
 When was Beatrix last changed?
 

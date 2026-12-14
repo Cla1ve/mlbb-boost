@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,36% побед, тир C."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,37% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-11,4%
+11,5%
 
 Мифическая слава, 7 дней
 
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -387,7 +387,7 @@ C
 
 ### Кто контрит Ангелу
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Ангела
 
@@ -397,10 +397,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/uranus.webp)Уранус+3,8%](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача+3,5%](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+3,5%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/carmilla.webp)Кармилла+3,6%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/uranus.webp)Уранус+3,6%](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/akai.webp)Акай+3,5%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+3,5%](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ## Скины Ангелы
 
@@ -426,7 +426,7 @@ C
 
 Кто контрит Ангелу в MLBB?
 
-За последние 30 дней Ангелу чаще всего обыгрывают Алиса, Марсель, Бальмонд, Фарамис и Ланселот.
+За последние 30 дней Ангелу чаще всего обыгрывают Алиса, Марсель, Бальмонд, Фарамис и Икс.Борг.
 
 Как играть за Ангелу?
 
@@ -434,7 +434,7 @@ C
 
 Какой процент побед у Ангелы сейчас?
 
-49,36% в Мифической славе за последние 7 дней и 49,84% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+49,37% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -442,11 +442,11 @@ C
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 48-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 30,7% матчей (бан 11,4%) и выигрывает 49,4%.
+Тир C, 48-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 30,7% матчей (бан 11,5%) и выигрывает 49,4%.
 
 Какая сборка на Ангелу лучшая?
 
-Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Пылающий жезл», «Жезл снежной королевы» и «Священный кристалл»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман» выигрывают 56,67% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Пылающий жезл», «Жезл снежной королевы» и «Священный кристалл»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман» выигрывают 56,71% матчей.
 
 Когда последний раз меняли Ангелу?
 

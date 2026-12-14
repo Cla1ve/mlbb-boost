@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 51.99% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.03% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -345,8 +345,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/angela.webp)Angela+1.5%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Barats skins
 
@@ -410,7 +410,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-51.99% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 12 December 2026.
+52.03% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Barats play?
 
@@ -422,7 +422,7 @@ Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the las
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 59.81% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 59.76% of matches.
 
 When was Barats last changed?
 

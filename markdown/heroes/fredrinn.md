@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,18% побед, тир D."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,13% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,2%
+52,1%
 
 Выбор
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -346,20 +346,20 @@ D
 
 ### Кто контрит Фредрина
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фредрин выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+3,2%](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/angela.webp)Ангела+3,1%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/granger.webp)Грейнджер+3,1%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/joy.webp)Джой+2,9%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+3,0%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/diggie.webp)Дигги+2,9%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/joy.webp)Джой+2,4%](https://boostmlbb.ru/heroes/joy.html)
 
 ## Скины Фредрина
 
@@ -473,7 +473,7 @@ D
 
 Кто контрит Фредрина в MLBB?
 
-За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Джой и Эсмеральда.
+За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Джой и Хаябуса.
 
 Как играть за Фредрина?
 
@@ -481,7 +481,7 @@ D
 
 Какой процент побед у Фредрина сейчас?
 
-52,18% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+52,13% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 
@@ -489,11 +489,11 @@ D
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир D, 89-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 1,4%) и выигрывает 52,2%.
+Тир D, 89-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 1,4%) и выигрывает 52,1%.
 
 Какая сборка на Фредрина лучшая?
 
-Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 60,70% матчей.
+Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 61,11% матчей.
 
 Когда последний раз меняли Фредрина?
 

@@ -45,17 +45,16 @@ Parts cost 1,430, assembly adds 740 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla57.1%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla57.0%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus56.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/badang.webp)Badang57.1%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/khufra.webp)Khufra59.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus55.9%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Badang57.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie58.5%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/grock.webp)Grock53.3%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.5%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson56.9%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/baxia.webp)Baxia52.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Chip52.9%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Franco48.9%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia52.3%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Chip53.6%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Franco49.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Patch changes
 
@@ -91,4 +90,4 @@ What does Antique Cuirass give?
 
 Which heroes build Antique Cuirass?
 
-It is in the popular ranked builds of 11 heroes, among them Carmilla, Atlas, Phoveus, Badang, Khufra and Diggie.
+It is in the popular ranked builds of 10 heroes, among them Carmilla, Atlas, Phoveus, Badang, Diggie and Grock.

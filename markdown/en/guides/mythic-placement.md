@@ -108,6 +108,34 @@ Client rating
 
 On a hero
 
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Машины, спасибо всем причастным
+
+Heroнана
+
+Time4ч 24м после оплаты
+
+14 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2398)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
 Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
 
 Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
@@ -147,32 +175,6 @@ Time1ч 38м после оплаты
 11 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2370)
-
-K
-
-Booster
-
-Kris
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 23⭐
-
-очень милый и дружелюбный бустер!!✨🤍 по общению, один из лучших которых я встречала!! все оч понравилось :3
-
-Time2ч 19м после оплаты
-
-10 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2361)
 
 ## Price your placement
 

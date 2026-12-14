@@ -27,7 +27,7 @@ MCT SEA, place 5
 
     Songjinwoo
 
-    Thailand
+    Watchakon Soisangwan · Thailand
 
     Joined March 2026
 
@@ -47,7 +47,7 @@ MCT SEA, place 5
 
     Lordguyz
 
-    Thailand
+    Theetat Hongsopa · Thailand
 
     Joined May 2026
 

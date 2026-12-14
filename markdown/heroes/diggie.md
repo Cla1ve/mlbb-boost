@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,06% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Дигги
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Кого контрит Дигги
 
@@ -307,9 +307,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/baxia.webp)Баксий+11,2%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Калеа+9,1%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Сабер+8,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Иксия+7,5%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+9,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Сабер+8,8%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Иксия+7,6%](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Скины Дигги
 
@@ -333,7 +333,7 @@ D
 
 Кто контрит Дигги в MLBB?
 
-За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Обсидия, Гвиневра и Фредрин.
+За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Обсидия, Гвиневра и Валир.
 
 Как играть за Дигги?
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Дигги сейчас?
 
-56,06% в Мифической славе за последние 7 дней и 54,94% на всех рангах за 30 дней, данные на 12 декабря 2026 года.
+56,07% в Мифической славе за последние 7 дней и 54,97% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -353,7 +353,7 @@ D
 
 Какая сборка на Дигги лучшая?
 
-Полная сборка: «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Защитный шлем», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Мимолетное время» и «Защитный шлем» выигрывают 63,55% матчей.
+Полная сборка: «Ботинки демона», «Фляга Оазиса», «Мимолетное время», «Защитный шлем», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Фокус-метка»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Мимолетное время» и «Защитный шлем» выигрывают 63,31% матчей.
 
 Когда последний раз меняли Дигги?
 

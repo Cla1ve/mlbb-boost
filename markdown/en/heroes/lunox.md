@@ -387,10 +387,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.6%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+4.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+4.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/kalea.webp)Kalea+2.1%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/granger.webp)Granger+2.0%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Lunox skins
 
@@ -424,7 +424,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.98% at Mythical Glory over the last 7 days and 52.00% across all ranks over 30 days, as of 12 December 2026.
+51.98% at Mythical Glory over the last 7 days and 52.00% across all ranks over 30 days, as of 13 December 2026.
 
 What role and lane does Lunox play?
 
@@ -432,11 +432,11 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 2.0%) and wins 52.0%.
+Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 2.0%) and wins 52.0%.
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.44% of matches.
+A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.71% of matches.
 
 When was Lunox last changed?
 

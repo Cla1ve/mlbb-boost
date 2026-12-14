@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие роумеры MLBB
 
-34 героя · Обновлено 12 декабря
+34 героя · Обновлено 13 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди роумеров сейчас лидируют Маша, Марсель и Калеа. Маша: 59,4% побед и бан в 60,3% матчей Мифической славы за 7 дней. В списке 34 героя, из них 6 в тире S или A.
+Среди роумеров сейчас лидируют Маша, Марсель и Калеа. Маша: 59,4% побед и бан в 59,8% матчей Мифической славы за 7 дней. В списке 34 героя, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-60,3%
+59,8%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Победы
 
-57,0%
+56,9%
 
 Выбор
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-67,4%
+67,2%
 
 [
 
@@ -147,29 +147,29 @@ S
 
 [
 
-![](/images/mlbb/items/3109.webp)
-
-Мимолетное время
-
-
-
-](https://boostmlbb.ru/items/fleeting-time.html)[
-
-![](/images/mlbb/items/3206.webp)
-
-Господство льда
-
-
-
-](https://boostmlbb.ru/items/dominance-ice.html)[
-
 ![](/images/mlbb/items/3204.webp)
 
 Оракул
 
 
 
-](https://boostmlbb.ru/items/oracle.html)
+](https://boostmlbb.ru/items/oracle.html)[
+
+![](/images/mlbb/items/3112.webp)
+
+Фляга Оазиса
+
+
+
+](https://boostmlbb.ru/items/flask-of-the-oasis.html)[
+
+![](/images/mlbb/items/3202.webp)
+
+Защитный шлем
+
+
+
+](https://boostmlbb.ru/items/guardian-helmet.html)
 
 ![](/images/mlbb/emblems/20003.webp)
 
@@ -207,7 +207,7 @@ S
 
 0,6%
 
-60,3%
+59,8%
 
 98,6%
 
@@ -217,11 +217,11 @@ S
 
 S
 
-57,0%
+56,9%
 
 0,3%
 
-67,4%
+67,2%
 
 86,1%
 
@@ -249,7 +249,7 @@ S
 
 1,6%
 
-35,5%
+35,3%
 
 66,3%
 
@@ -259,11 +259,11 @@ S
 
 S
 
-49,1%
+49,2%
 
-0,9%
+0,8%
 
-6,2%
+6,1%
 
 77,8%
 
@@ -273,7 +273,7 @@ S
 
 S
 
-50,7%
+50,8%
 
 1,6%
 
@@ -291,7 +291,7 @@ B
 
 1,2%
 
-10,5%
+10,4%
 
 26,7%
 
@@ -301,11 +301,11 @@ B
 
 B
 
-50,6%
+50,7%
 
 0,7%
 
-32,2%
+31,9%
 
 25,9%
 
@@ -319,7 +319,7 @@ B
 
 0,6%
 
-35,9%
+36,1%
 
 9,3%
 
@@ -361,7 +361,7 @@ B
 
 0,7%
 
-7,5%
+7,4%
 
 14,7%
 
@@ -375,7 +375,7 @@ C
 
 1,9%
 
-11,4%
+11,5%
 
 3,1%
 
@@ -389,7 +389,7 @@ C
 
 0,8%
 
-26,2%
+25,8%
 
 0,7%
 
@@ -399,11 +399,11 @@ C
 
 C
 
-54,2%
+54,3%
 
 1,3%
 
-16,5%
+16,6%
 
 —
 
@@ -445,7 +445,7 @@ C
 
 0,5%
 
-5,9%
+6,0%
 
 1,5%
 
@@ -501,39 +501,11 @@ D
 
 1,8%
 
-6,0%
+6,1%
 
 0,2%
 
 23
-
-[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
-
-D
-
-46,6%
-
-0,5%
-
-2,9%
-
-—
-
-24
-
-[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
-
-D
-
-44,7%
-
-0,3%
-
-1,0%
-
-3,9%
-
-25
 
 [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -547,13 +519,41 @@ D
 
 —
 
+24
+
+[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+
+D
+
+46,6%
+
+0,5%
+
+3,0%
+
+—
+
+25
+
+[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+
+D
+
+44,6%
+
+0,3%
+
+1,1%
+
+3,9%
+
 26
 
 [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 D
 
-49,4%
+49,5%
 
 0,1%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45,6%
+45,5%
 
 0,1%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-50,6%
+50,5%
 
 0,1%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-47,6%
+47,5%
 
 0,3%
 
@@ -651,7 +651,7 @@ D
 
 D
 
-53,3%
+53,5%
 
 0,1%
 
@@ -675,14 +675,14 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3206.webp)Господство льдау 17 из 34](https://boostmlbb.ru/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Господство льдау 14 из 34](https://boostmlbb.ru/items/dominance-ice.html)
 -   [![](/images/mlbb/items/2212.webp)Штормовой поясу 10 из 34](https://boostmlbb.ru/items/thunder-belt.html)
--   [![](/images/mlbb/items/3112.webp)Фляга Оазисау 9 из 34](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [![](/images/mlbb/items/3109.webp)Мимолетное времяу 8 из 34](https://boostmlbb.ru/items/fleeting-time.html)
--   [![](/images/mlbb/items/3203.webp)Древняя кирасау 7 из 34](https://boostmlbb.ru/items/antique-cuirass.html)
--   [![](/images/mlbb/items/3202.webp)Защитный шлему 5 из 34](https://boostmlbb.ru/items/guardian-helmet.html)
+-   [![](/images/mlbb/items/3112.webp)Фляга Оазисау 10 из 34](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+-   [![](/images/mlbb/items/3109.webp)Мимолетное времяу 7 из 34](https://boostmlbb.ru/items/fleeting-time.html)
+-   [![](/images/mlbb/items/3212.webp)Наплечник наказанияу 7 из 34](https://boostmlbb.ru/items/chastise-pauldron.html)
+-   [![](/images/mlbb/items/3203.webp)Древняя кирасау 6 из 34](https://boostmlbb.ru/items/antique-cuirass.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 15 и «Исцеление» у 9. Эмблема танка у 15, эмблема поддержки у 12.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 16 и «Исцеление» у 9. Эмблема танка у 14, эмблема поддержки у 13.
 
 ## Кого брать в соло
 
@@ -692,8 +692,8 @@ D
 2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
 3.  [![](/images/heroes/rafaela.webp)Рафаэль54,4%](https://boostmlbb.ru/heroes/rafaela.html)
 4.  [![](/images/heroes/floryn.webp)Флорин54,2%](https://boostmlbb.ru/heroes/floryn.html)
-5.  [![](/images/heroes/hilda.webp)Хильда53,5%](https://boostmlbb.ru/heroes/hilda.html)
-6.  [![](/images/heroes/atlas.webp)Атлас52,9%](https://boostmlbb.ru/heroes/atlas.html)
+5.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
+6.  [![](/images/heroes/atlas.webp)Атлас53,0%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Кто обыгрывает роумеров
 
@@ -702,15 +702,15 @@ D
 1.  [![](/images/heroes/johnson.webp)Джонсон9 из 34](https://boostmlbb.ru/heroes/johnson.html)
 2.  [![](/images/heroes/alice.webp)Алиса6 из 34](https://boostmlbb.ru/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Сабер6 из 34](https://boostmlbb.ru/heroes/saber.html)
-4.  [![](/images/heroes/yin.webp)Инь5 из 34](https://boostmlbb.ru/heroes/yin.html)
-5.  [![](/images/heroes/zilong.webp)Зилонг5 из 34](https://boostmlbb.ru/heroes/zilong.html)
-6.  [![](/images/heroes/fanny.webp)Фанни4 из 34](https://boostmlbb.ru/heroes/fanny.html)
+4.  [![](/images/heroes/helcurt.webp)Хелкарт5 из 34](https://boostmlbb.ru/heroes/helcurt.html)
+5.  [![](/images/heroes/valir.webp)Валир5 из 34](https://boostmlbb.ru/heroes/valir.html)
+6.  [![](/images/heroes/x-borg.webp)Икс.Борг5 из 34](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Частые вопросы
 
 Кто лучший роумер в MLBB сейчас?
 
-Маша: тир S, 59,4% побед, бан в 60,3% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 12 декабря 2026 года.
+Маша: тир S, 59,4% побед, бан в 59,8% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 13 декабря 2026 года.
 
 Что выбрать новичку среди роумеров?
 
@@ -718,12 +718,12 @@ D
 
 Каких роумеров чаще всего банят?
 
-Марсель (67,4%), Маша (60,3%) и Белерик (57,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Марсель (67,2%), Маша (59,8%) и Белерик (57,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько роумеров в Mobile Legends?
 
-34 из 133 героев на 12 декабря 2026 года. В списке все, кто играет роум по данным игры.
+34 из 133 героев на 13 декабря 2026 года. В списке все, кто играет роум по данным игры.
 
 Какие предметы чаще всего собирают на роумерах?
 
-В самой частой сборке героя чаще всего встречаются «Господство льда» (у 17 из 34), «Штормовой пояс» (у 10 из 34) и «Фляга Оазиса» (у 9 из 34). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Господство льда» (у 14 из 34), «Штормовой пояс» (у 10 из 34) и «Фляга Оазиса» (у 10 из 34). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
