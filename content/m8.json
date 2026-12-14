@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:15:26Z",
+ "updated": "2026-12-14T16:18:57Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -10,11 +10,11 @@
    {
     "name": "A",
     "teams": [
-     "",
-     "",
-     "",
-     "",
-     ""
+     "saigon phantom",
+     "guangzhou gaming",
+     "lyon",
+     "titan esports club ar",
+     "team yandex"
     ],
     "matches": [
      {
@@ -122,11 +122,11 @@
    {
     "name": "B",
     "teams": [
-     "",
-     "",
-     "",
-     "",
-     ""
+     "aurevia team",
+     "tenacity",
+     "fut esports",
+     "dianfengyaoguai",
+     "leon esports th"
     ],
     "matches": [
      {
@@ -988,6 +988,56 @@
   ]
  },
  "teams": {
+  "saigon phantom": {
+   "name": "Saigon Phantom",
+   "short": "SGP",
+   "logo": "/images/esports/teams/saigon-phantom.webp"
+  },
+  "guangzhou gaming": {
+   "name": "Guangzhou Gaming",
+   "short": "GZG",
+   "logo": "/images/esports/teams/guangzhou-gaming.webp"
+  },
+  "lyon": {
+   "name": "LYON",
+   "short": "LYON",
+   "logo": "/images/esports/teams/lyon.webp"
+  },
+  "titan esports club ar": {
+   "name": "Titan Esports Club AR",
+   "short": "TEC",
+   "logo": "/images/esports/teams/titan-esports-club-ar.webp"
+  },
+  "team yandex": {
+   "name": "Team Yandex",
+   "short": "YNDX",
+   "logo": "/images/esports/teams/team-yandex.webp"
+  },
+  "aurevia team": {
+   "name": "Aurevia Team",
+   "short": "ARV",
+   "logo": "/images/esports/teams/aurevia-team.webp"
+  },
+  "tenacity": {
+   "name": "Tenacity",
+   "short": "TEN",
+   "logo": "/images/esports/teams/tenacity.webp"
+  },
+  "fut esports": {
+   "name": "FUT Esports",
+   "short": "FUT",
+   "logo": "/images/esports/teams/fut-esports.webp"
+  },
+  "dianfengyaoguai": {
+   "name": "DianFengYaoGuai",
+   "short": "DFYG",
+   "logo": "/images/esports/teams/dianfengyaoguai.webp"
+  },
+  "leon esports th": {
+   "name": "Leon Esports TH",
+   "short": "LEON",
+   "logo": "/images/esports/teams/leon-esports-th.webp"
+  },
   "team falcons": {
    "name": "Team Falcons",
    "short": "FLCM",
@@ -1052,56 +1102,6 @@
    "name": "Vigor Apex",
    "short": "VGR",
    "logo": "/images/esports/teams/vigor-apex.webp"
-  },
-  "saigon phantom": {
-   "name": "Saigon Phantom",
-   "short": "SGP",
-   "logo": "/images/esports/teams/saigon-phantom.webp"
-  },
-  "tenacity": {
-   "name": "Tenacity",
-   "short": "TEN",
-   "logo": "/images/esports/teams/tenacity.webp"
-  },
-  "leon esports th": {
-   "name": "Leon Esports TH",
-   "short": "LEON",
-   "logo": "/images/esports/teams/leon-esports-th.webp"
-  },
-  "dianfengyaoguai": {
-   "name": "DianFengYaoGuai",
-   "short": "DFYG",
-   "logo": "/images/esports/teams/dianfengyaoguai.webp"
-  },
-  "guangzhou gaming": {
-   "name": "Guangzhou Gaming",
-   "short": "GZG",
-   "logo": "/images/esports/teams/guangzhou-gaming.webp"
-  },
-  "lyon": {
-   "name": "LYON",
-   "short": "LYON",
-   "logo": "/images/esports/teams/lyon.webp"
-  },
-  "aurevia team": {
-   "name": "Aurevia Team",
-   "short": "ARV",
-   "logo": "/images/esports/teams/aurevia-team.webp"
-  },
-  "team yandex": {
-   "name": "Team Yandex",
-   "short": "YNDX",
-   "logo": "/images/esports/teams/team-yandex.webp"
-  },
-  "fut esports": {
-   "name": "FUT Esports",
-   "short": "FUT",
-   "logo": "/images/esports/teams/fut-esports.webp"
-  },
-  "titan esports club ar": {
-   "name": "Titan Esports Club AR",
-   "short": "TEC",
-   "logo": "/images/esports/teams/titan-esports-club-ar.webp"
   }
  },
  "streams": {

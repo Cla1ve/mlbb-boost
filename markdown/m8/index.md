@@ -31,7 +31,81 @@ language: ru
 -   2–3-е: плей-офф Wild Card
 -   4–5-е: вылет
 
-Соперников определит жеребьёвка групп 14 декабря.
+Группа A
+
+#
+
+Команда
+
+В–П
+
+1
+
+![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom
+
+0–0
+
+2
+
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+
+0–0
+
+3
+
+![](/images/esports/teams/lyon.webp)LYON
+
+0–0
+
+4
+
+![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
+
+0–0
+
+5
+
+![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_
+
+0–0
+
+Группа B
+
+#
+
+Команда
+
+В–П
+
+1
+
+![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_
+
+0–0
+
+2
+
+![](/images/esports/teams/tenacity.webp)Tenacity
+
+0–0
+
+3
+
+![](/images/esports/teams/fut-esports.webp)FUT Esports
+
+0–0
+
+4
+
+![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
+
+0–0
+
+5
+
+![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
+
+0–0
 
 ### Матчи групп
 

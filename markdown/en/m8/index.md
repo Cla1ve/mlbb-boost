@@ -32,7 +32,81 @@ Bangkok and Istanbul, $1,000,000 prize pool
 -   2nd–3rd: Wild Card playoffs
 -   4th–5th: out
 
-The group draw on December 14 decides the opponents.
+Group A
+
+#
+
+Team
+
+W–L
+
+1
+
+![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom
+
+0–0
+
+2
+
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+
+0–0
+
+3
+
+![](/images/esports/teams/lyon.webp)LYON
+
+0–0
+
+4
+
+![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
+
+0–0
+
+5
+
+![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
+
+0–0
+
+Group B
+
+#
+
+Team
+
+W–L
+
+1
+
+![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_
+
+0–0
+
+2
+
+![](/images/esports/teams/tenacity.webp)Tenacity
+
+0–0
+
+3
+
+![](/images/esports/teams/fut-esports.webp)FUT Esports
+
+0–0
+
+4
+
+![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
+
+0–0
+
+5
+
+![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
+
+0–0
 
 ### Group matches
 
