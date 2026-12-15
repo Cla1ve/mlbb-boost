@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.43% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.33% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.4%
+48.3%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.5%**![](/images/ranks/Epic.webp)Epic
-2.  **47.3%**![](/images/ranks/Legend.webp)Legend
+1.  **46.4%**![](/images/ranks/Epic.webp)Epic
+2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -194,56 +194,6 @@ Support
 
 Purify
 
-### Pro Chip builds
-
-What MPL players bought in recent games.
-
--   **Said**RRQ
-
-    MPL Indonesia Season 18August 22, 2026
-
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **0.7**KDA
-
--   **Lyoni**TLID
-
-    MPL Indonesia Season 18August 21, 2026
-
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **2.0**KDA
-
--   **AudyTzy**GEEK
-
-    MPL Indonesia Season 18August 16, 2026
-
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **6.0**KDA
-
-
 ## How to play Chip
 
 ### Chip combos
@@ -349,7 +299,7 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ### Who Chip counters
 
@@ -424,7 +374,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Selena, Lolita, Zilong and Rafaela.
+Over the last 30 days the toughest opponents are Helcurt, Selena, Lolita, Valentina and Rafaela.
 
 How do you play Chip?
 
@@ -432,7 +382,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Even thro
 
 What is Chip’s win rate right now?
 
-48.43% at Mythical Glory over the last 7 days and 47.92% across all ranks over 30 days, as of 13 December 2026.
+48.33% at Mythical Glory over the last 7 days and 47.93% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Chip play?
 
@@ -440,7 +390,7 @@ Tank and support, played on roam.
 
 Is Chip strong in the current meta?
 
-Tier D, #116 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.4%.
+Tier D, #116 of 133 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.3%.
 
 What is the best build for Chip?
 

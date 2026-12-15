@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.92% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.9%
+52.0%
 
 Pick rate
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Melissa build
 
@@ -192,86 +192,6 @@ Marksman
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Melissa builds
-
-What MPL players bought in recent games.
-
--   **Jowm**TNC Pro Team
-
-    MPL Philippines Season 18October 2, 2026
-
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **5.5**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Philippines Season 18September 13, 2026
-
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **17.0**KDA
-
--   **Kelra**ONIC
-
-    MPL Indonesia Season 18September 13, 2026
-
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **9.5**KDA
-
--   **Kelra**ONIC
-
-    MPL Indonesia Season 18September 13, 2026
-
-    -   ![Silence Robe](/images/mlbb/items/2203.webp "Silence Robe")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **5.0**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Philippines Season 18September 12, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **14.0**KDA
-
 
 ## How to play Melissa
 
@@ -542,7 +462,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-51.92% at Mythical Glory over the last 7 days and 51.15% across all ranks over 30 days, as of 13 December 2026.
+51.96% at Mythical Glory over the last 7 days and 51.11% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Melissa play?
 
@@ -550,7 +470,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.5%) and wins 51.9%.
+Tier C, #43 of 133 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.5%) and wins 52.0%.
 
 What is the best build for Melissa?
 

@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 51,92% побед, тир C."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 51,96% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,9%
+52,0%
 
 Выбор
 
@@ -60,10 +60,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Мелиссу
 
@@ -192,86 +192,6 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Мелиссу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Jowm**TNC Pro Team
-
-    MPL Филиппины, сезон 182 октября 2026
-
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **5,5**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Филиппины, сезон 1813 сентября 2026
-
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **17,0**KDA
-
--   **Kelra**ONIC
-
-    MPL Индонезия, сезон 1813 сентября 2026
-
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **9,5**KDA
-
--   **Kelra**ONIC
-
-    MPL Индонезия, сезон 1813 сентября 2026
-
-    -   ![Роба тишины](/images/mlbb/items/2203.webp "Роба тишины")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **5,0**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Филиппины, сезон 1812 сентября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **14,0**KDA
-
 
 ## Как играть за Мелиссу
 
@@ -542,7 +462,7 @@ C
 
 Какой процент побед у Мелиссы сейчас?
 
-51,92% в Мифической славе за последние 7 дней и 51,15% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+51,96% в Мифической славе за последние 7 дней и 51,11% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -550,7 +470,7 @@ C
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,5%) и выигрывает 51,9%.
+Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,5%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 

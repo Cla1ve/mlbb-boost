@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 47,95% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 48,01% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Клауда
 
@@ -192,85 +192,6 @@ B
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Клауда
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
-
-    **1,5**KDA
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **1,5**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
-
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **11,0**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Филиппины, сезон 18 · плей-офф25 октября 2026
-
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **10,0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
-
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **14,0**KDA
-
 
 ## Как играть за Клауда
 
@@ -471,7 +392,7 @@ B
 
 Какой процент побед у Клауда сейчас?
 
-47,95% в Мифической славе за последние 7 дней и 48,52% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,01% в Мифической славе за последние 7 дней и 48,50% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -479,7 +400,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 30-е место из 133 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 27,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 0,1%) и выигрывает 48,0%.
+Тир B, 30-е место из 133 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 27,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 0,1%) и выигрывает 48,0%.
 
 Какая сборка на Клауда лучшая?
 

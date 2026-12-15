@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,36% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,33% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,4%
+52,3%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-61,8%
+61,6%
 
 Мифическая слава, 7 дней
 
@@ -63,16 +63,16 @@ B
 1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -402,7 +402,7 @@ B
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Кого контрит Сан
 
@@ -505,7 +505,7 @@ B
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Дигги, Харли, Сабер и Кэрри.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Харли, Дигги, Сабер и Лейла.
 
 Как играть за Сана?
 
@@ -513,7 +513,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,36% в Мифической славе за последние 7 дней и 53,97% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,33% в Мифической славе за последние 7 дней и 53,95% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -521,7 +521,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,8% матчей (бан 61,8%) и выигрывает 52,4%.
+Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,7% матчей (бан 61,6%) и выигрывает 52,3%.
 
 Какая сборка на Сана лучшая?
 

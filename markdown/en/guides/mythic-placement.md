@@ -11,7 +11,7 @@ Placement
 
 # Mythic placement in Mobile Legends
 
-10 matches where a win gives two stars and a loss removes none. A boost costs 165 ₽ per win.
+10 matches where a win gives two stars and a loss removes none. A boost costs 185 ₽ per win.
 
 [Calculate the price](https://boostmlbb.ru/en/order.html)[Ask a question](https://t.me/Cla1ve)
 
@@ -29,7 +29,7 @@ Mythic**8⭐**
 
 **up to 10**Mythic stars
 
-**165 ₽**per win, account boost
+**185 ₽**per win, account boost
 
 ## How placement works
 
@@ -70,13 +70,13 @@ Party
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
-165 ₽
-
 185 ₽
 
 205 ₽
 
-335 ₽
+235 ₽
+
+465 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -194,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 165 ₽ for an account boost and 335 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 185 ₽ for an account boost and 465 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

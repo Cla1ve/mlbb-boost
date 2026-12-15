@@ -1,6 +1,6 @@
 ---
 title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.31% win rate, tier C."
+description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 48.16% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-48.3%
+48.2%
 
 Pick rate
 
-0.3%
+0.2%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#51**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+1.  **46.8%**![](/images/ranks/Epic.webp)Epic
 2.  **45.9%**![](/images/ranks/Legend.webp)Legend
 3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
@@ -192,101 +192,6 @@ Mage
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Harith builds
-
-What MPL players bought in recent games.
-
--   **Arfy**AE
-
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Mystic Container](/images/mlbb/items/1105.webp "Mystic Container")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **1.0**KDA
-
--   **Keven**TLID
-
-    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
-
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Mystic Container](/images/mlbb/items/1105.webp "Mystic Container")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.0**KDA
-
--   **Keven**TLID
-
-    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
-
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.0**KDA
-
--   **Teddy**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **12.0**KDA
-
--   **Teddy**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **8.0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.0**KDA
-
 
 ## How to play Harith
 
@@ -416,7 +321,7 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 ### Who counters Harith
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Harith counters
 
@@ -455,7 +360,7 @@ Full of excitement and fervor, Harith also knew that once he is appointed the ti
 
 Who counters Harith in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Yve, Johnson, Karina and Lapu-Lapu.
+Over the last 30 days the toughest opponents are Lolita, Johnson, Yve, Karina and Lapu-Lapu.
 
 How do you play Harith?
 
@@ -463,7 +368,7 @@ Level "Synchro Fission" first and take the ultimate whenever it is available. St
 
 What is Harith’s win rate right now?
 
-48.31% at Mythical Glory over the last 7 days and 47.79% across all ranks over 30 days, as of 13 December 2026.
+48.16% at Mythical Glory over the last 7 days and 47.80% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Harith play?
 
@@ -471,7 +376,7 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #50 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 48.3%.
+Tier C, #51 of 133 heroes and #15 among mages. In professional games over the last month Harith is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 48.2%.
 
 What is the best build for Harith?
 

@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 47,97% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,05% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -63,7 +63,7 @@ D
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Альфу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -230,100 +230,6 @@ D
 
 Возмездие
 
-### Сборки профи на Альфу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Alberttt**EVOS
-
-    MPL Индонезия, сезон 1818 октября 2026
-
-    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **10,0**KDA
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 1818 октября 2026
-
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,5**KDA
-
--   **Faviannn**RRQ
-
-    MPL Индонезия, сезон 1817 октября 2026
-
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,0**KDA
-
--   **Kairi**ONIC
-
-    MPL Индонезия, сезон 1817 октября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **1,0**KDA
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 1811 октября 2026
-
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **2,4**KDA
-
--   **Faviannn**RRQ
-
-    MPL Индонезия, сезон 1811 октября 2026
-
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **2,0**KDA
-
-
 ## Как играть за Альфу
 
 ### Комбо Альфы
@@ -435,7 +341,7 @@ D
 
 ### Кого контрит Альфа
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### С кем Альфа выигрывает чаще
 
@@ -524,7 +430,7 @@ D
 
 Какой процент побед у Альфы сейчас?
 
-47,97% в Мифической славе за последние 7 дней и 48,84% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,05% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 

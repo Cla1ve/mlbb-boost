@@ -60,16 +60,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эдит[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
@@ -84,7 +84,7 @@ D
 
 ## Сборка на Эдит
 
-Сборка 1стандартСборка 2против взрывного уронаСборка 3Маскировка, ловляСборка 4живучесть, урон
+Сборка 1стандартСборка 2против взрывного уронаСборка 3Маскировка, ловляСборка 4стандарт
 
 ### Опыт · стандарт
 
@@ -194,61 +194,41 @@ D
 
 Вспышка
 
-### Опыт · живучесть, урон
+### Лес · стандарт
 
-11 130 золота · патч 2.2.23
+10 720 золота · патч 2.2.23
 
-1.  [_1_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Эмблема танка
+Эмблема поддержки
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Прочность
+    Проворность
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Ударная волна
+    Боевой клич
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Вспышка
-
-### Сборки профи на Эдит
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Ryota**TNC Pro Team
-
-    MPL Филиппины, сезон 1823 августа 2026
-
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **7,0**KDA
-
+Возмездие
 
 ## Как играть за Эдит
 
@@ -383,7 +363,7 @@ D
 
 ### Кто контрит Эдит
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Кого контрит Эдит
 
@@ -488,7 +468,7 @@ D
 
 Кто контрит Эдит в MLBB?
 
-За последние 30 дней Эдит чаще всего обыгрывают Сильвана, Харит, Алиса, Фарамис и Одетта.
+За последние 30 дней Эдит чаще всего обыгрывают Харит, Сильвана, Алиса, Фарамис и Одетта.
 
 Как играть за Эдит?
 
@@ -496,7 +476,7 @@ D
 
 Какой процент побед у Эдит сейчас?
 
-52,23% в Мифической славе за последние 7 дней и 53,11% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,23% в Мифической славе за последние 7 дней и 53,08% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Эдит?
 

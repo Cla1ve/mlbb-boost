@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 44,01% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 43,78% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-44,0%
+43,8%
 
 Выбор
 
@@ -64,15 +64,15 @@ B
 2.  **42,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **41,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -343,11 +343,11 @@ B
 
 ### Кто контрит Валентину
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ### Кого контрит Валентина
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Валентина выигрывает чаще
 
@@ -424,7 +424,7 @@ B
 
 Кто контрит Валентину в MLBB?
 
-За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Икс.Борг, Лукас и Лолита.
+За последние 30 дней Валентину чаще всего обыгрывают Кармилла, Атлас, Лолита, Икс.Борг и Лукас.
 
 Как играть за Валентину?
 
@@ -432,7 +432,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-44,01% в Мифической славе за последние 7 дней и 44,08% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+43,78% в Мифической славе за последние 7 дней и 44,04% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 
@@ -440,7 +440,7 @@ B
 
 Стоит ли брать Валентину в текущей мете?
 
-Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 44,0%.
+Тир B, 31-е место из 133 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 43,8%.
 
 Какая сборка на Валентину лучшая?
 

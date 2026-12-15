@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.58% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.64% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-30.8%
+30.6%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Eudora build
 
-Build 1burst, pick-offBuild 2control, teamfightsBuild 3anti burst
+Build 1burst, pick-offBuild 2control, teamfightsBuild 3anti burstBuild 4standard
 
 ### Mid · burst, pick-off
 
@@ -194,100 +194,41 @@ Mage
 
 Purify
 
-### Pro Eudora builds
+### Mid · standard
 
-What MPL players bought in recent games.
+11,990 gold · patch 2.2.23
 
--   **Hijumee**AE
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
+#### Emblem and talents
 
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
+![](/images/mlbb/emblems/20005.webp)
 
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+Assassin
 
-    **3.8**KDA
+-   ![](/images/mlbb/talents/511.webp)
 
--   **Hijumee**AE
+    Rupture
 
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
+-   ![](/images/mlbb/talents/621.webp)
 
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
+    Bargain Hunter
 
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
+-   ![](/images/mlbb/talents/131.webp)
 
-    **4.0**KDA
+    Impure Rage
 
--   **Hadji**Team Falcons
 
-    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
+#### Battle spell
 
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
+![](/images/mlbb/spells/20100.webp)
 
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **3.7**KDA
-
--   **Yue**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **3.5**KDA
-
--   **Yue**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **3.8**KDA
-
--   **Octa**DEWA
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **3.2**KDA
-
+Flicker
 
 ## How to play Eudora
 
@@ -520,7 +461,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.58% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 13 December 2026.
+50.64% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Eudora play?
 
@@ -528,7 +469,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 46.8% of matches (banned in 30.8%) and wins 50.6%.
+Tier A, #18 of 133 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 46.6% of matches (banned in 30.6%) and wins 50.6%.
 
 What is the best build for Eudora?
 

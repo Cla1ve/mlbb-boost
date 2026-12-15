@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.03% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.07% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.0%
+52.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.2%
+2.1%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -193,26 +193,6 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Barats builds
-
-What MPL players bought in recent games.
-
--   **Nino**AE
-
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Ogre Tomahawk](/images/mlbb/items/2002.webp "Ogre Tomahawk")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **0.7**KDA
-
 
 ## How to play Barats
 
@@ -410,7 +390,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.03% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 13 December 2026.
+52.07% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Barats play?
 
@@ -418,7 +398,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 2.2%) and wins 52.0%.
+Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 2.1%) and wins 52.1%.
 
 What is the best build for Barats?
 

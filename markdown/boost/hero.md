@@ -90,79 +90,79 @@ language: ru
 
 ![](/images/ranks/Epic.webp)Эпик
 
-95 ₽
-
 100 ₽
 
-120 ₽
+105 ₽
 
-185 ₽
+125 ₽
+
+200 ₽
 
 ![](/images/ranks/Legend.webp)Легенда
 
-95 ₽
-
-100 ₽
-
-120 ₽
-
-185 ₽
-
-![](/images/ranks/Mythic.webp)Мифическая калибровка
-
-165 ₽
-
-185 ₽
-
-205 ₽
-
-335 ₽
-
-![](/images/ranks/Mythic.webp)Мифик
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-240 ₽
-
-![](/images/ranks/Mythical_Honor.webp)Честь
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-255 ₽
-
-![](/images/ranks/Mythical_Glory.webp)Слава
+115 ₽
 
 125 ₽
 
 140 ₽
 
-155 ₽
+225 ₽
 
-295 ₽
+![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-![](/images/ranks/Mythical_Immortal.webp)Бессмертный
+185 ₽
+
+205 ₽
+
+235 ₽
+
+465 ₽
+
+![](/images/ranks/Mythic.webp)Мифик
 
 135 ₽
 
 145 ₽
 
+165 ₽
+
+335 ₽
+
+![](/images/ranks/Mythical_Honor.webp)Честь
+
+145 ₽
+
+160 ₽
+
+180 ₽
+
+360 ₽
+
+![](/images/ranks/Mythical_Glory.webp)Слава
+
+160 ₽
+
 175 ₽
 
-320 ₽
+215 ₽
+
+375 ₽
+
+![](/images/ranks/Mythical_Immortal.webp)Бессмертный
+
+175 ₽
+
+185 ₽
+
+225 ₽
+
+400 ₽
 
 [Рассчитать свой заказ](https://boostmlbb.ru/order.html?type=hero)
 
 ## Примеры маршрутов на герое
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 000 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 175 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 625 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 7 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 500 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 475 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 4 500 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 10 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 11 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Чем отличается от других форматов
 
@@ -194,6 +194,34 @@ language: ru
 ## Отзывы о бусте на герое
 
 Последние отзывы из Telegram-канала, без правок.
+
+B
+
+Бустер
+
+boonis
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+
+Цель![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
+
+Отлично сработано, я доволен результатом
+
+ГеройСан
+
+Срок15ч 42м после оплаты
+
+15 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2405)
 
 Т
 
@@ -251,34 +279,6 @@ boonis
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2396)
 
-Т
-
-Бустер
-
-Терпение
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Legend.webp)Легенда II, 5⭐
-
-Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Машины, спасибо всем причастным в этом провозе
-
-ГеройНана
-
-Срок2ч 9м после оплаты
-
-12 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2380)
-
 ## Сколько стоит ваш герой
 
 Выберите формат «На герое» и цель — сумма появится сразу.
@@ -293,7 +293,7 @@ boonis
 
 Сколько стоит буст на герое?
 
-От 65 ₽ за звезду на низких рангах до 175 ₽ в Мифическом бессмертном. Сумму маршрута покажет калькулятор.
+От 65 ₽ за звезду на низких рангах до 225 ₽ в Мифическом бессмертном. Сумму маршрута покажет калькулятор.
 
 На каких героях можно заказать?
 

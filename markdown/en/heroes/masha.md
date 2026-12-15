@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.42% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.50% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-59.4%
+59.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-59.8%
+59.0%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.6%**![](/images/ranks/Epic.webp)Epic
+1.  **52.5%**![](/images/ranks/Epic.webp)Epic
 2.  **55.5%**![](/images/ranks/Legend.webp)Legend
 3.  **57.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **58.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
--   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -194,99 +194,6 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Masha builds
-
-What MPL players bought in recent games.
-
--   **Finn**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **11.0**KDA
-
--   **Finn**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Knife](/images/mlbb/items/1002.webp "Knife")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **7.5**KDA
-
--   **Lyoni**TLID
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **5.0**KDA
-
--   **Lyoni**TLID
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **8.0**KDA
-
--   **Karss**NAVI
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Great Dragon Spear](/images/mlbb/items/3014.webp "Great Dragon Spear")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Swift](/images/mlbb/talents/112.webp "Swift")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **6.0**KDA
-
--   **alekk**AE
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Molten Essence](/images/mlbb/items/2202.webp "Molten Essence")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **2.0**KDA
-
 
 ## How to play Masha
 
@@ -446,7 +353,7 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who counters Masha
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Who Masha counters
 
@@ -487,7 +394,7 @@ She used her own cloth to bind the wounds sustained by the bears and placed them
 
 Who counters Masha in MLBB?
 
-Over the last 30 days the toughest opponents are Lesley, Eudora, Aamon, Cici and Johnson.
+Over the last 30 days the toughest opponents are Lesley, Eudora, Aamon, Johnson and Cici.
 
 How do you play Masha?
 
@@ -495,7 +402,7 @@ Level "Claw Strike" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.42% at Mythical Glory over the last 7 days and 58.64% across all ranks over 30 days, as of 13 December 2026.
+59.50% at Mythical Glory over the last 7 days and 58.67% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Masha play?
 
@@ -503,7 +410,7 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 65.8% of matches (banned in 59.8%) and wins 59.4%.
+Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 65.0% of matches (banned in 59.0%) and wins 59.5%.
 
 What is the best build for Masha?
 

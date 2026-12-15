@@ -1,6 +1,6 @@
 ---
 title: "Селена MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 48,25% побед, тир A."
+description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 48,16% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/selena.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,3%
+48,2%
 
 Выбор
 
@@ -71,8 +71,8 @@ A
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -195,55 +195,6 @@ A
 
 Вспышка
 
-### Сборки профи на Селену
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Ryzaa**EVOS
-
-    MPL Индонезия, сезон 1817 октября 2026
-
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **3,0**KDA
-
--   **Sionnn**Twisted Minds PH
-
-    MPL Филиппины, сезон 1811 октября 2026
-
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **10,0**KDA
-
--   **Sionnn**Twisted Minds PH
-
-    MPL Филиппины, сезон 1811 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,0**KDA
-
-
 ## Как играть за Селену
 
 ### Комбо Селены
@@ -351,7 +302,7 @@ A
 
 ### Кто контрит Селену
 
-[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Селена
 
@@ -390,7 +341,7 @@ A
 
 Кто контрит Селену в MLBB?
 
-За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Хелкарт, Ив и Икс.Борг.
+За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Ив, Хелкарт и Икс.Борг.
 
 Как играть за Селену?
 
@@ -398,7 +349,7 @@ A
 
 Какой процент побед у Селены сейчас?
 
-48,25% в Мифической славе за последние 7 дней и 48,68% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,16% в Мифической славе за последние 7 дней и 48,67% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Селены?
 
@@ -406,7 +357,7 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 22-е место из 133 героев и 5-е среди убийц. В турнирах за последний месяц Селену берут или банят в 36,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 2,6%) и выигрывает 48,3%.
+Тир A, 22-е место из 133 героев и 5-е среди убийц. В турнирах за последний месяц Селену берут или банят в 36,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 2,6%) и выигрывает 48,2%.
 
 Какая сборка на Селену лучшая?
 

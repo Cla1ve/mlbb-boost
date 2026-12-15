@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.57% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.64% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.5%
+3.6%
 
 Mythical Glory, 7 days
 
@@ -193,40 +193,6 @@ Fighter
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Sora builds
-
-What MPL players bought in recent games.
-
--   **Karss**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **2.8**KDA
-
--   **Nino**AE
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **0.7**KDA
-
 
 ## How to play Sora
 
@@ -478,7 +444,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.57% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 13 December 2026.
+49.64% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Sora play?
 
@@ -486,7 +452,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.5%) and wins 49.6%.
+Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 3.6%) and wins 49.6%.
 
 What is the best build for Sora?
 

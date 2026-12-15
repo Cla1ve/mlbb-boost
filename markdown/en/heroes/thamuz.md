@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.38% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.41% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -229,26 +229,6 @@ Fighter
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Pro Thamuz builds
-
-What MPL players bought in recent games.
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **3.7**KDA
-
 
 ## How to play Thamuz
 
@@ -436,7 +416,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.38% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 13 December 2026.
+48.41% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Thamuz play?
 

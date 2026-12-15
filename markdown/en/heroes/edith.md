@@ -60,16 +60,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.8%**![](/images/ranks/Epic.webp)Epic
+1.  **54.6%**![](/images/ranks/Epic.webp)Epic
 2.  **54.5%**![](/images/ranks/Legend.webp)Legend
-3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Edith[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Edith build
 
-Build 1standardBuild 2anti burstBuild 3Conceal, pick-offBuild 4durability, damage
+Build 1standardBuild 2anti burstBuild 3Conceal, pick-offBuild 4standard
 
 ### EXP · standard
 
@@ -194,61 +194,41 @@ Support
 
 Flicker
 
-### EXP · durability, damage
+### Jungle · standard
 
-11,130 gold · patch 2.2.23
+10,720 gold · patch 2.2.23
 
-1.  [_1_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+6.  [_6_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Tank
+Support
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Firmness
+    Swift
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Festival of Blood
+    Seasoned Hunter
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Concussive Blast
+    War Cry
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Flicker
-
-### Pro Edith builds
-
-What MPL players bought in recent games.
-
--   **Ryota**TNC Pro Team
-
-    MPL Philippines Season 18August 23, 2026
-
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Swift](/images/mlbb/talents/112.webp "Swift")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **7.0**KDA
-
+Retribution
 
 ## How to play Edith
 
@@ -383,7 +363,7 @@ Slightly increased the hero's mid-to-late game mobility.
 
 ### Who counters Edith
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Edith counters
 
@@ -488,7 +468,7 @@ In between battles, the girl would detach from "Phylax" and gaze at the far dist
 
 Who counters Edith in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Harith, Alice, Faramis and Odette.
+Over the last 30 days the toughest opponents are Harith, Silvanna, Alice, Faramis and Odette.
 
 How do you play Edith?
 
@@ -496,7 +476,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.23% at Mythical Glory over the last 7 days and 53.11% across all ranks over 30 days, as of 13 December 2026.
+52.23% at Mythical Glory over the last 7 days and 53.08% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Edith play?
 

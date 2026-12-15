@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.55% win rate, tier S."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.52% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-47.3%
+47.8%
 
 Mythical Glory, 7 days
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -194,100 +194,6 @@ Assassin
 
 Retribution
 
-### Pro Nolan builds
-
-What MPL players bought in recent games.
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **2.7**KDA
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **1.8**KDA
-
--   **Yazukee**AE
-
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
-
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **12.0**KDA
-
--   **Joshuaa**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **2.0**KDA
-
--   **Kevinn**TLID
-
-    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **5.0**KDA
-
--   **Yazukee**AE
-
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
-
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **9.0**KDA
-
-
 ## How to play Nolan
 
 ### Nolan combos
@@ -393,7 +299,7 @@ Slightly increased Nolan's sustainability.
 
 ### Who counters Nolan
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 ### Who Nolan counters
 
@@ -510,7 +416,7 @@ Standing before the nameless grave, he reached out to the dawn and embraced it.
 
 Who counters Nolan in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Floryn, X.Borg, Baxia and Yve.
+Over the last 30 days the toughest opponents are Estes, Floryn, X.Borg, Yve and Natan.
 
 How do you play Nolan?
 
@@ -518,7 +424,7 @@ Level "Expansion" first and take the ultimate whenever it is available. Stronger
 
 What is Nolan’s win rate right now?
 
-50.55% at Mythical Glory over the last 7 days and 50.05% across all ranks over 30 days, as of 13 December 2026.
+50.52% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Nolan play?
 
@@ -526,7 +432,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 67.2% of matches (banned in 47.3%) and wins 50.5%.
+Tier S, #4 of 133 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.3% of them; at Mythical Glory over 7 days the hero is in the draft of 67.4% of matches (banned in 47.8%) and wins 50.5%.
 
 What is the best build for Nolan?
 

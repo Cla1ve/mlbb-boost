@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.08% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.02% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.1%
+50.0%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.4%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,15 +63,15 @@ Mythical Glory, 7 days
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Clint[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -229,101 +229,6 @@ Assassin
 
 Purify
 
-### Pro Clint builds
-
-What MPL players bought in recent games.
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **2.0**KDA
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **11.0**KDA
-
--   **Arfy**AE
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **0.7**KDA
-
--   **Arfy**AE
-
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **11.0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
-
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **12.0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Great Dragon Spear](/images/mlbb/items/3014.webp "Great Dragon Spear")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Weapons Master](/images/mlbb/talents/1221.webp "Weapons Master")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **5.0**KDA
-
-
 ## How to play Clint
 
 ### Clint combos
@@ -432,7 +337,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Clint
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Clint counters
 
@@ -497,7 +402,7 @@ He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
 Who counters Clint in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Lunox, Baxia and Belerick.
+Over the last 30 days the toughest opponents are Lolita, Karina, Lunox, Belerick and Baxia.
 
 How do you play Clint?
 
@@ -505,7 +410,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 13 December 2026.
+50.02% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Clint play?
 
@@ -513,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.4%) and wins 50.1%.
+Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Clint?
 

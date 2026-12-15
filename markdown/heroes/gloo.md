@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,69% побед, тир B."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,75% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,7%
+50,8%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-31,9%
+31,5%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -193,85 +193,6 @@ B
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
-
-### Сборки профи на Глу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Finn**BTR
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **8,0**KDA
-
--   **Aprho**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **2,5**KDA
-
--   **Muezza**EVOS
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
-
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **4,7**KDA
-
--   **Light**Aurora Gaming
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **3,5**KDA
-
--   **Lyoni**TLID
-
-    MPL Индонезия, сезон 1818 октября 2026
-
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Проклятый шлем](/images/mlbb/items/3201.webp "Проклятый шлем")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Кристалл здоровья](/images/mlbb/items/1201.webp "Кристалл здоровья")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **11,0**KDA
-
 
 ## Как играть за Глу
 
@@ -407,7 +328,7 @@ B
 
 ### Кого контрит Глу
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### С кем Глу выигрывает чаще
 
@@ -494,7 +415,7 @@ B
 
 Какой процент побед у Глу сейчас?
 
-50,69% в Мифической славе за последние 7 дней и 51,64% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,75% в Мифической славе за последние 7 дней и 51,66% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -502,7 +423,7 @@ B
 
 Стоит ли брать Глу в текущей мете?
 
-Тир B, 29-е место из 133 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 39,1% матчей (бан 31,9%) и выигрывает 50,7%.
+Тир B, 29-е место из 133 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 38,5% матчей (бан 31,5%) и выигрывает 50,8%.
 
 Какая сборка на Глу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.10% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.04% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-44.1%
+44.0%
 
 Pick rate
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
@@ -158,55 +158,6 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Gatotkaca builds
-
-What MPL players bought in recent games.
-
--   **Aprho**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **2.3**KDA
-
--   **Aprho**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **8.5**KDA
-
--   **Light**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **2.6**KDA
-
 
 ## How to play Gatotkaca
 
@@ -361,7 +312,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.10% at Mythical Glory over the last 7 days and 45.57% across all ranks over 30 days, as of 13 December 2026.
+44.04% at Mythical Glory over the last 7 days and 45.57% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -369,7 +320,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier B, #34 of 133 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 44.1%.
+Tier B, #34 of 133 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 44.0%.
 
 What is the best build for Gatotkaca?
 

@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,55% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,52% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-47,3%
+47,8%
 
 Мифическая слава, 7 дней
 
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -194,100 +194,6 @@ S
 
 Возмездие
 
-### Сборки профи на Нолана
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Магический клинок](/images/mlbb/items/2005.webp "Магический клинок")
-    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **2,7**KDA
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **1,8**KDA
-
--   **Yazukee**AE
-
-    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
-
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
-    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **12,0**KDA
-
--   **Joshuaa**NAVI
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **2,0**KDA
-
--   **Kevinn**TLID
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **5,0**KDA
-
--   **Yazukee**AE
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
-
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Клинок семи морей](/images/mlbb/items/3007.webp "Клинок семи морей")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **9,0**KDA
-
-
 ## Как играть за Нолана
 
 ### Комбо Нолана
@@ -393,7 +299,7 @@ S
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### Кого контрит Нолан
 
@@ -510,7 +416,7 @@ S
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Баксий и Ив.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Ив и Натан.
 
 Как играть за Нолана?
 
@@ -518,7 +424,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,55% в Мифической славе за последние 7 дней и 50,05% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -526,7 +432,7 @@ S
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 67,2% матчей (бан 47,3%) и выигрывает 50,5%.
+Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 67,4% матчей (бан 47,8%) и выигрывает 50,5%.
 
 Какая сборка на Нолана лучшая?
 

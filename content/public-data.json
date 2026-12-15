@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T17:39:42.642Z",
+  "checkedAt": "2026-12-15T21:49:37.696Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -71,25 +71,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 120,
+          "price": 125,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 185,
+          "price": 200,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 100,
+          "price": 105,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 95,
+          "price": 100,
           "unit": "star"
         }
       ],
@@ -102,25 +102,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 120,
+          "price": 140,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 185,
+          "price": 225,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 100,
+          "price": 125,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 95,
+          "price": 115,
           "unit": "star"
         }
       ],
@@ -133,25 +133,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 205,
+          "price": 235,
           "unit": "win"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 335,
+          "price": 465,
           "unit": "win"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 185,
+          "price": 205,
           "unit": "win"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 165,
+          "price": 185,
           "unit": "win"
         }
       ],
@@ -164,25 +164,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 145,
+          "price": 165,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 240,
+          "price": 335,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 135,
+          "price": 145,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 120,
+          "price": 135,
           "unit": "star"
         }
       ],
@@ -195,25 +195,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 145,
+          "price": 180,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 255,
+          "price": 360,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 135,
+          "price": 160,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 120,
+          "price": 145,
           "unit": "star"
         }
       ],
@@ -226,25 +226,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 155,
+          "price": 215,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 295,
+          "price": 375,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 140,
+          "price": 175,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 125,
+          "price": 160,
           "unit": "star"
         }
       ],
@@ -257,25 +257,25 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 175,
+          "price": 225,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 320,
+          "price": 400,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 145,
+          "price": 185,
           "unit": "star"
         },
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 135,
+          "price": 175,
           "unit": "star"
         }
       ],
@@ -315,11 +315,50 @@
     }
   ],
   "reviewStats": {
-    "count": 1381,
+    "count": 1384,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2452,
+      "rating": 5,
+      "text": "Все очень быстро и с отличными оценками",
+      "messageLink": "https://t.me/Cla1ve_boost/2407",
+      "boostType": "role",
+      "rankFrom": "Мифический бессмертный, 640⭐",
+      "rankTo": "Мифический бессмертный, 655⭐",
+      "hero": null,
+      "duration": "4ч 55м после оплаты",
+      "booster": "VlapTzy",
+      "published": "2026-12-15"
+    },
+    {
+      "id": 2451,
+      "rating": 5,
+      "text": "Отлично сработано, я доволен результатом",
+      "messageLink": "https://t.me/Cla1ve_boost/2405",
+      "boostType": "hero",
+      "rankFrom": "Мифический бессмертный, 150⭐",
+      "rankTo": "Мифический бессмертный, 170⭐",
+      "hero": "Сан",
+      "duration": "15ч 42м после оплаты",
+      "booster": "boonis",
+      "published": "2026-12-15"
+    },
+    {
+      "id": 2449,
+      "rating": 5,
+      "text": "В принципе пойдет",
+      "messageLink": "https://t.me/Cla1ve_boost/2403",
+      "boostType": "party",
+      "rankFrom": "Мифический бессмертный, 454⭐",
+      "rankTo": "Мифический бессмертный, 500⭐",
+      "hero": null,
+      "duration": "1д 4ч 31м после оплаты",
+      "booster": "britanskiy",
+      "published": "2026-12-15"
+    },
     {
       "id": 2447,
       "rating": 5,
@@ -1060,45 +1099,6 @@
       "duration": "4д 4ч 52м после оплаты",
       "booster": "metaldemon",
       "published": "2026-11-18"
-    },
-    {
-      "id": 2333,
-      "rating": 5,
-      "text": "Второй раз купил буст.\nСделали ещё лучше, чем в первый, все поставленные задачи выполнены. Крутой бустер.",
-      "messageLink": "https://t.me/Cla1ve_boost/2262",
-      "boostType": "hero",
-      "rankFrom": "Мифический бессмертный, 105⭐",
-      "rankTo": "Мифический бессмертный, 155⭐",
-      "hero": "Люнокс",
-      "duration": "1д 10ч 35м после оплаты",
-      "booster": "Дайтона",
-      "published": "2026-11-17"
-    },
-    {
-      "id": 2332,
-      "rating": 5,
-      "text": "Приятный вежливый бустер, работой доволен",
-      "messageLink": "https://t.me/Cla1ve_boost/2260",
-      "boostType": "hero",
-      "rankFrom": "Мифический бессмертный, 141⭐",
-      "rankTo": "Мифический бессмертный, 148⭐",
-      "hero": "Харли",
-      "duration": "6ч 59м после оплаты",
-      "booster": "Chenger",
-      "published": "2026-11-17"
-    },
-    {
-      "id": 2331,
-      "rating": 5,
-      "text": "лучший, спасибо)",
-      "messageLink": "https://t.me/Cla1ve_boost/2259",
-      "boostType": "role",
-      "rankFrom": "Мифический бессмертный, 555⭐",
-      "rankTo": "Мифический бессмертный, 1111⭐",
-      "hero": null,
-      "duration": "18д 6ч 13м после оплаты",
-      "booster": "VenomSkie.",
-      "published": "2026-11-17"
     }
   ]
 }

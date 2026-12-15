@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhask[All counters](https://boostmlbb.ru/#draft)
 
@@ -394,7 +394,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.80% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 13 December 2026.
+51.80% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Zhask play?
 
@@ -402,7 +402,7 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #123 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 51.8%.
+Tier D, #123 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 51.8%.
 
 What is the best build for Zhask?
 

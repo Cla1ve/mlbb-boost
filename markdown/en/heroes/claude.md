@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.95% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.01% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Claude build
 
@@ -192,85 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Claude builds
-
-What MPL players bought in recent games.
-
--   **Zeonn**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **1.5**KDA
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Round 2 Match 2November 5, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **1.5**KDA
-
--   **Arfy**AE
-
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
-
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **11.0**KDA
-
--   **SuperMarco**Team Falcons
-
-    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
-
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **10.0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **14.0**KDA
-
 
 ## How to play Claude
 
@@ -471,7 +392,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-47.95% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 13 December 2026.
+48.01% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Claude play?
 
@@ -479,7 +400,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.1%) and wins 48.0%.
+Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.1%) and wins 48.0%.
 
 What is the best build for Claude?
 

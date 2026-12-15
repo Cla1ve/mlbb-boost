@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.06% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.0%
+6.3%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -187,41 +187,6 @@ Fighter
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
-
-
-### Pro Hilda builds
-
-What MPL players bought in recent games.
-
--   **JMPINKMAN**AP BREN
-
-    MPL Philippines Season 18September 25, 2026
-
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Fury Hammer](/images/mlbb/items/2004.webp "Fury Hammer")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **5.0**KDA
-
--   **Nino**AE
-
-    MPL Indonesia Season 18September 13, 2026
-
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **4.0**KDA
 
 
 ## How to play Hilda
@@ -428,7 +393,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.06% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 13 December 2026.
+49.08% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Hilda play?
 
@@ -436,7 +401,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 6.0%) and wins 49.1%.
+Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 6.3%) and wins 49.1%.
 
 What is the best build for Hilda?
 

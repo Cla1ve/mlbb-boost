@@ -82,7 +82,45 @@ MTC Türkiye S8, 2-е место
 
 ## Матчи на M8
 
-Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+18 декабря, 09:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
+
+Bo1
+
+18 декабря, 12:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)
+
+Bo1
+
+18 декабря, 15:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
+
+Bo1
+
+18 декабря, 18:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
@@ -216,7 +254,7 @@ Ekşi (линия опыта), Kazue (лес), Saiki (мид), Rx (линия з
 
 Когда FUT Esports играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч — 18 декабря в 09:10 по Москве против Tenacity.
 
 Как FUT Esports попала на M8?
 

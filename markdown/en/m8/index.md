@@ -112,11 +112,11 @@ W–L
 
 #### Thursday, December 17
 
-09:10Bo1TBDTBD 10:10Bo1TBDTBD 11:10Bo1TBDTBD 12:10Bo1TBDTBD 13:10Bo1TBDTBD 14:10Bo1TBDTBD 15:10Bo1TBDTBD 16:10Bo1TBDTBD 17:10Bo1TBDTBD 18:10Bo1TBDTBD
+09:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR 10:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/lyon.webp)LYON 11:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 12:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 13:10Bo1![](/images/esports/teams/lyon.webp)LYON![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 14:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 15:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 16:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/lyon.webp)LYON 17:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 18:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/lyon.webp)LYON
 
 #### Friday, December 18
 
-09:10Bo1TBDTBD 10:10Bo1TBDTBD 11:10Bo1TBDTBD 12:10Bo1TBDTBD 13:10Bo1TBDTBD 14:10Bo1TBDTBD 15:10Bo1TBDTBD 16:10Bo1TBDTBD 17:10Bo1TBDTBD 18:10Bo1TBDTBD
+09:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/fut-esports.webp)FUT Esports 10:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ 11:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 12:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH 13:10Bo1![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 14:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH 15:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 16:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ 17:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 18:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_
 
 ### Wild Card playoffs
 
@@ -272,7 +272,7 @@ Match details
 
 ## CIS teams at M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
 
 ## The meta before M8
 

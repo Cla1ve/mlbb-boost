@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.45% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Ixia build
 
@@ -192,26 +192,6 @@ Marksman
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Ixia builds
-
-What MPL players bought in recent games.
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18August 16, 2026
-
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")
-
-    **2.4**KDA
-
 
 ## How to play Ixia
 
@@ -335,7 +315,7 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who counters Ixia
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Ixia counters
 
@@ -422,7 +402,7 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 Who counters Ixia in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops and Yve.
+Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops and Fredrinn.
 
 How do you play Ixia?
 
@@ -430,7 +410,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.45% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 13 December 2026.
+50.51% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Ixia play?
 

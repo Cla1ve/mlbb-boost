@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,32% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,36% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,3%
+53,4%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-7,4%
+7,3%
 
 Мифическая слава, 7 дней
 
@@ -60,7 +60,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -80,7 +80,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Рафаэль
 
@@ -193,41 +193,6 @@ B
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Рафаэль
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Owgwen**Team Falcons
-
-    MPL Филиппины, сезон 18 · плей-офф23 октября 2026
-
-    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Фокус-метка](/images/mlbb/talents/831.webp "Фокус-метка")
-
-    **6,0**KDA
-
--   **Hajirin**RRQ
-
-    MPL Индонезия, сезон 1816 октября 2026
-
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Зачарованный талисман](/images/mlbb/items/2106.webp "Зачарованный талисман")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")
-
-    **1,7**KDA
-
 
 ## Как играть за Рафаэль
 
@@ -447,7 +412,7 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,32% в Мифической славе за последние 7 дней и 53,86% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+53,36% в Мифической славе за последние 7 дней и 53,84% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
@@ -455,7 +420,7 @@ B
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 42-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,7% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 7,4%) и выигрывает 53,3%.
+Тир B, 42-е место из 133 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,7% игр; в Мифической славе за 7 дней герой попадает в драфт 14,5% матчей (бан 7,3%) и выигрывает 53,4%.
 
 Какая сборка на Рафаэль лучшая?
 

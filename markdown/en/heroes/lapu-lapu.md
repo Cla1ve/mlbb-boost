@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.10% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.14% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -228,56 +228,6 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Lapu-Lapu builds
-
-What MPL players bought in recent games.
-
--   **Sanford**Team Liquid PH
-
-    MPL Philippines Season 18October 11, 2026
-
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **5.0**KDA
-
--   **Flap**Team Falcons
-
-    MPL Philippines Season 18August 22, 2026
-
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **2.0**KDA
-
--   **Karss**NAVI
-
-    MPL Indonesia Season 18August 15, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **13.0**KDA
-
 
 ## How to play Lapu-Lapu
 
@@ -465,7 +415,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.10% at Mythical Glory over the last 7 days and 47.71% across all ranks over 30 days, as of 13 December 2026.
+47.14% at Mythical Glory over the last 7 days and 47.70% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Lapu-Lapu play?
 

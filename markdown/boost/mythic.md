@@ -11,7 +11,7 @@ language: ru
 
 # Буст Мифика в Mobile Legends
 
-Звёзды в Мифике, Чести, Славе и Бессмертном. Звезда — от 120 ₽, точную сумму покажет калькулятор.
+Звёзды в Мифике, Чести, Славе и Бессмертном. Звезда — от 135 ₽, точную сумму покажет калькулятор.
 
 [Рассчитать стоимость](https://boostmlbb.ru/order.html?type=standard)[Написать в Telegram](https://t.me/cla1ve_boost_bot?start=site)
 
@@ -27,15 +27,15 @@ language: ru
 
 34 из 50⭐ · 21W 4L
 
-Итого**6 250 ₽**
+Итого**8 000 ₽**
 
 **2 289**заказов выполнено
 
 **около 6 ч**медиана на заказ в Мифике
 
-**1 381**отзывов в Telegram
+**1 384**отзывов в Telegram
 
-**120 ₽**за звезду Мифика
+**135 ₽**за звезду Мифика
 
 ## Цены за звезду
 
@@ -55,53 +55,53 @@ language: ru
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-165 ₽
-
 185 ₽
 
 205 ₽
 
-335 ₽
+235 ₽
+
+465 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
-120 ₽
-
 135 ₽
 
 145 ₽
 
-240 ₽
+165 ₽
+
+335 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
-120 ₽
-
-135 ₽
-
 145 ₽
 
-255 ₽
+160 ₽
+
+180 ₽
+
+360 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
-125 ₽
-
-140 ₽
-
-155 ₽
-
-295 ₽
-
-![](/images/ranks/Mythical_Immortal.webp)Бессмертный
-
-135 ₽
-
-145 ₽
+160 ₽
 
 175 ₽
 
-320 ₽
+215 ₽
+
+375 ₽
+
+![](/images/ranks/Mythical_Immortal.webp)Бессмертный
+
+175 ₽
+
+185 ₽
+
+225 ₽
+
+400 ₽
 
 [Рассчитать свой заказ](https://boostmlbb.ru/order.html?type=standard)
 
@@ -109,7 +109,7 @@ language: ru
 
 Цены по обычному бусту, время — медиана выполненных заказов на таком отрезке.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 375 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 1 800 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 6 250 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 6 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 875 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 025 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 625 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 8 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Какой формат выбрать
 
@@ -139,6 +139,32 @@ language: ru
 ## Отзывы о бусте в Мифических рангах
 
 Последние отзывы из Telegram-канала, без правок.
+
+V
+
+Бустер
+
+VlapTzy
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На роли
+
+Старт![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 640⭐
+
+Цель![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 655⭐
+
+Все очень быстро и с отличными оценками
+
+Срок4ч 55м после оплаты
+
+15 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2407)
 
 V
 
@@ -194,34 +220,6 @@ VlapTzy
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2398)
 
-B
-
-Бустер
-
-boonis
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 99⭐
-
-Цель![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
-
-Сработано все на высшем уровне, я удовлетворен результатом, еще раз благодарю
-
-ГеройСан
-
-Срок1д 10ч 14м после оплаты
-
-14 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2396)
-
 ## Посчитайте свой путь
 
 Ранг сейчас, цель и формат — сумма появится сразу.
@@ -232,7 +230,7 @@ boonis
 
 Сколько стоит буст из Мифической славы в Бессмертного?
 
-Это 50 звёзд Славы: 6 250 ₽ в обычном бусте, 7 750 ₽ на герое и 14 750 ₽ в пати по базовому тарифу. Итог со скидкой покажет калькулятор.
+Это 50 звёзд Славы: 8 000 ₽ в обычном бусте, 10 750 ₽ на герое и 18 750 ₽ в пати по базовому тарифу. Итог со скидкой покажет калькулятор.
 
 Сколько длится буст Мифика?
 

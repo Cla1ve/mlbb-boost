@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.26% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.1%
+6.3%
 
 Mythical Glory, 7 days
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.26% at Mythical Glory over the last 7 days and 45.61% across all ranks over 30 days, as of 13 December 2026.
+45.28% at Mythical Glory over the last 7 days and 45.62% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,7 +377,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #90 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 23.6% of matches (banned in 6.1%) and wins 45.3%.
+Tier D, #90 of 133 heroes and #17 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 23.9% of matches (banned in 6.3%) and wins 45.3%.
 
 What is the best build for Tigreal?
 

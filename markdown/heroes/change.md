@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,20% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чан'Э[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -318,7 +318,7 @@ D
 
 ### Кто контрит Чан'Э
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### Кого контрит Чан'Э
 
@@ -363,7 +363,7 @@ D
 
 Кто контрит Чан'Э в MLBB?
 
-За последние 30 дней Чан'Э чаще всего обыгрывают Дигги, Гатоткача, Бальмонд, Мартис и Икс.Борг.
+За последние 30 дней Чан'Э чаще всего обыгрывают Дигги, Гатоткача, Бальмонд, Икс.Борг и Мартис.
 
 Как играть за Чан'Э?
 
@@ -371,7 +371,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-46,20% в Мифической славе за последние 7 дней и 48,16% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+46,21% в Мифической славе за последние 7 дней и 48,17% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 

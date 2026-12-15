@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.81% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.84% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.3%
+0.2%
 
 Ban rate
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
-3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
@@ -193,70 +193,6 @@ Common
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Zhuxin builds
-
-What MPL players bought in recent games.
-
--   **Jiizee**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **14.0**KDA
-
--   **Morenooo**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **10.0**KDA
-
--   **Morenooo**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **8.0**KDA
-
--   **Drichel**TLID
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Clock of Destiny](/images/mlbb/items/3113.webp "Clock of Destiny")
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **17.0**KDA
-
 
 ## How to play Zhuxin
 
@@ -498,7 +434,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.81% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 13 December 2026.
+49.84% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -506,7 +442,7 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.4%) and wins 49.8%.
+Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 49.8%.
 
 What is the best build for Zhuxin?
 

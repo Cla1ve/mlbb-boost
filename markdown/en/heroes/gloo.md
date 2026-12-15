@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.69% win rate, tier B."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.75% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.7%
+50.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-31.9%
+31.5%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.2%**![](/images/ranks/Epic.webp)Epic
-2.  **54.2%**![](/images/ranks/Legend.webp)Legend
+2.  **54.3%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -193,85 +193,6 @@ Common
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Pro Gloo builds
-
-What MPL players bought in recent games.
-
--   **Finn**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **8.0**KDA
-
--   **Aprho**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **2.5**KDA
-
--   **Muezza**EVOS
-
-    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
-
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **4.7**KDA
-
--   **Light**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **3.5**KDA
-
--   **Lyoni**TLID
-
-    MPL Indonesia Season 18October 18, 2026
-
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Vitality Crystal](/images/mlbb/items/1201.webp "Vitality Crystal")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **11.0**KDA
-
 
 ## How to play Gloo
 
@@ -407,7 +328,7 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who Gloo counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Best teammates for Gloo
 
@@ -494,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.69% at Mythical Glory over the last 7 days and 51.64% across all ranks over 30 days, as of 13 December 2026.
+50.75% at Mythical Glory over the last 7 days and 51.66% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Gloo play?
 
@@ -502,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #29 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 39.1% of matches (banned in 31.9%) and wins 50.7%.
+Tier B, #29 of 133 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 38.5% of matches (banned in 31.5%) and wins 50.8%.
 
 What is the best build for Gloo?
 

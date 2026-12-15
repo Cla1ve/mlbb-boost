@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.14% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.1%
+49.2%
 
 Pick rate
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Vale[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -295,7 +295,7 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 ### Who counters Vale
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Who Vale counters
 
@@ -334,7 +334,7 @@ As time went on, the day of The pact was coming soon. Vale's magical abilities t
 
 Who counters Vale in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Saber.
+Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Silvanna.
 
 How do you play Vale?
 
@@ -342,7 +342,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-49.14% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 13 December 2026.
+49.16% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Vale play?
 
@@ -350,7 +350,7 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier D, #121 of 133 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.1%.
+Tier D, #121 of 133 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.2%.
 
 What is the best build for Vale?
 

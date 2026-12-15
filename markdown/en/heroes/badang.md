@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.93% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 49.98% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.9%
+50.0%
 
 Pick rate
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Badang[All counters](https://boostmlbb.ru/#draft)
@@ -157,39 +157,6 @@ Support
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Badang builds
-
-What MPL players bought in recent games.
-
--   **Muezza**EVOS
-
-    MPL Indonesia Season 18October 18, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **3.7**KDA
-
--   **Light**Aurora Gaming
-
-    MPL Philippines Season 18October 11, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **1.8**KDA
-
 
 ## How to play Badang
 
@@ -359,7 +326,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.93% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 13 December 2026.
+49.98% at Mythical Glory over the last 7 days and 50.10% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Badang play?
 
@@ -367,7 +334,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #55 of 133 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 20.0% of matches (banned in 5.6%) and wins 49.9%.
+Tier C, #55 of 133 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.9% of matches (banned in 5.6%) and wins 50.0%.
 
 What is the best build for Badang?
 

@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.71% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.89% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.7%
+53.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.9%
+6.4%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
@@ -193,71 +193,6 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Aulus builds
-
-What MPL players bought in recent games.
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
-
-    **3.3**KDA
-
--   **Kevinn**TLID
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")
-
-    **1.8**KDA
-
--   **Joshuaa**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **3.0**KDA
-
--   **Kairi**ONIC
-
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
-
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **11.0**KDA
-
 
 ## How to play Aulus
 
@@ -537,7 +472,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.71% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 13 December 2026.
+53.89% at Mythical Glory over the last 7 days and 53.00% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Aulus play?
 
@@ -545,7 +480,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 6.9%) and wins 53.7%.
+Tier S, #10 of 133 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 72.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 6.4%) and wins 53.9%.
 
 What is the best build for Aulus?
 

@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,43% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,33% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,4%
+48,3%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-0,9%
+1,0%
 
 Мифическая слава, 7 дней
 
@@ -70,9 +70,9 @@ B
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -195,101 +195,6 @@ B
 
 Возмездие
 
-### Сборки профи на Харли
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Перчатки эксперта](/images/mlbb/items/1008.webp "Перчатки эксперта")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **14,0**KDA
-
--   **Nnael**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **13,0**KDA
-
--   **KarlTzy**Team Liquid PH
-
-    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **0,8**KDA
-
--   **KarlTzy**Team Liquid PH
-
-    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,5**KDA
-
--   **Raizen**Smart Omega
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **7,0**KDA
-
--   **Kyle**Team Falcons
-
-    MPL Филиппины, сезон 189 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,5**KDA
-
-
 ## Как играть за Харли
 
 ### Комбо Харли
@@ -409,7 +314,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Кого контрит Харли
 
@@ -512,7 +417,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Алиса, Джой, Валир, Мелисса и Горд.
+За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Мелисса, Джой и Горд.
 
 Как играть за Харли?
 
@@ -520,7 +425,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,43% в Мифической славе за последние 7 дней и 48,36% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,33% в Мифической славе за последние 7 дней и 48,35% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -528,7 +433,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,4% матчей (бан 0,9%) и выигрывает 48,4%.
+Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 1,0%) и выигрывает 48,3%.
 
 Какая сборка на Харли лучшая?
 

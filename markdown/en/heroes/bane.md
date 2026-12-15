@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.90% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.99% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.9%
+52.0%
 
 Pick rate
 
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.90% at Mythical Glory over the last 7 days and 51.69% across all ranks over 30 days, as of 13 December 2026.
+51.99% at Mythical Glory over the last 7 days and 51.71% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Bane play?
 
@@ -414,7 +414,7 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #110 of 133 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 51.9%.
+Tier D, #110 of 133 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 52.0%.
 
 What is the best build for Bane?
 

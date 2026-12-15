@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.37% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.42% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Angela build
 
@@ -192,70 +192,6 @@ Support
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Angela builds
-
-What MPL players bought in recent games.
-
--   **Morenooo**BTR
-
-    MPL Indonesia Season 18October 2, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.3**KDA
-
--   **Jaypee**Team Liquid PH
-
-    MPL Philippines Season 18September 19, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **11.0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Philippines Season 18September 13, 2026
-
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Focusing Mark](/images/mlbb/talents/831.webp "Focusing Mark")
-
-    **10.0**KDA
-
--   **Clayyy**RRQ
-
-    MPL Indonesia Season 18September 12, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Fleeting Time](/images/mlbb/items/3109.webp "Fleeting Time")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **3.7**KDA
-
 
 ## How to play Angela
 
@@ -391,7 +327,7 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who Angela counters
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ### Best teammates for Angela
 
@@ -434,7 +370,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.37% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 13 December 2026.
+49.42% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Angela play?
 
@@ -442,7 +378,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #48 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 11.5%) and wins 49.4%.
+Tier C, #49 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 11.5%) and wins 49.4%.
 
 What is the best build for Angela?
 

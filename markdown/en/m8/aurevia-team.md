@@ -1,6 +1,6 @@
 ---
 title: "Aurevia Team MLBB: roster, M8 matches and results | MLBB Boost"
-description: "Aurevia Team at M8, the Mobile Legends world championship: roster (BadKot, Magistor, Bober, Super Egorka, Fangor), match schedule and results, most picked heroes by lane."
+description: "Aurevia Team at M8, the Mobile Legends world championship: roster (BadKot, Magistor, Orb1t, Bober, Super Egorka), match schedule and results, most picked heroes by lane."
 canonical: https://boostmlbb.ru/en/m8/aurevia-team.html
 language: en
 ---
@@ -49,6 +49,14 @@ MCC S8, place 2
 
     Joined November 2026
 
+-   ![](/images/mlbb/filters/jungle.webp)Jungle
+
+    Orb1t
+
+    Russia
+
+    Joined December 2026
+
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
     Bober
@@ -82,7 +90,45 @@ MCC S8, place 2
 
 ## M8 matches
 
-The team starts in the Wild Card in Bangkok on December 17. The group draw on December 14 decides the opponents.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+December 18, 10:10
+
+Wild Card, group B
+
+![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)
+
+Bo1
+
+December 18, 13:10
+
+Wild Card, group B
+
+![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)
+
+Bo1
+
+December 18, 16:10
+
+Wild Card, group B
+
+![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/en/m8/tenacity.html)
+
+Bo1
+
+December 18, 18:10
+
+Wild Card, group B
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
@@ -106,7 +152,7 @@ BadKot
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
-Magistor, ONESHOT
+Magistor, ONESHOT, Orb1t
 
 [![](/images/heroes/harley.webp)Harley18](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/hirara.webp)Hirara13](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/paquito.webp)Paquito6](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")
 
@@ -170,11 +216,11 @@ $7,000
 
 Who plays for Aurevia Team in MLBB?
 
-BadKot (exp lane), Magistor (jungle), Bober (mid), Super Egorka (gold lane), Fangor (roam).
+BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka (gold lane), Fangor (roam).
 
 When does Aurevia Team play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next: December 18 at 10:10 Moscow time against Leon Esports TH.
 
 How did Aurevia Team qualify for M8?
 

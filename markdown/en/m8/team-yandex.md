@@ -94,7 +94,45 @@ Titles
 
 ## M8 matches
 
-The team starts in the Wild Card in Bangkok on December 17. The group draw on December 14 decides the opponents.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+December 17, 11:10
+
+Wild Card, group A
+
+![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
+
+Bo1
+
+December 17, 13:10
+
+Wild Card, group A
+
+![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
+
+Bo1
+
+December 17, 15:10
+
+Wild Card, group A
+
+![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
+
+Bo1
+
+December 17, 17:10
+
+Wild Card, group A
+
+![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
@@ -220,7 +258,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next: December 17 at 11:10 Moscow time against Saigon Phantom.
 
 How did Team Yandex qualify for M8?
 

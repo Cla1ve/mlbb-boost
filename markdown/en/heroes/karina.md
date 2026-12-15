@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.8%
+9.1%
 
 Mythical Glory, 7 days
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -297,7 +297,7 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 ### Who counters Karina
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Who Karina counters
 
@@ -370,7 +370,7 @@ All the while, she held on to that belief: that, one day, she would finally be a
 
 Who counters Karina in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Kimmy, Helcurt, Ling and Lolita.
+Over the last 30 days the toughest opponents are Natalia, Kimmy, Helcurt, Ling and Marcel.
 
 How do you play Karina?
 
@@ -378,7 +378,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-49.43% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 13 December 2026.
+49.43% at Mythical Glory over the last 7 days and 49.43% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Karina play?
 
@@ -386,7 +386,7 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #65 of 133 heroes and #12 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 18.1% of matches (banned in 8.8%) and wins 49.4%.
+Tier D, #65 of 133 heroes and #12 among assassins. In professional games over the last month Karina is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 18.4% of matches (banned in 9.1%) and wins 49.4%.
 
 What is the best build for Karina?
 

@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,91% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,93% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-67,2%
+66,8%
 
 Мифическая слава, 7 дней
 
@@ -79,7 +79,7 @@ S
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Марселя
 
@@ -192,56 +192,6 @@ S
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
-
-### Сборки профи на Марселя
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Finn**BTR
-
-    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
-
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **2,3**KDA
-
--   **Lyoni**TLID
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **6,0**KDA
-
--   **Owgwen**Team Falcons
-
-    MPL Филиппины, сезон 18 · плей-офф25 октября 2026
-
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **11,0**KDA
-
 
 ## Как играть за Марселя
 
@@ -423,7 +373,7 @@ S
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### С кем Марсель выигрывает чаще
 
@@ -536,7 +486,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,91% в Мифической славе за последние 7 дней и 57,02% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+56,93% в Мифической славе за последние 7 дней и 57,00% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -544,7 +494,7 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 70,5% матчей (бан 67,2%) и выигрывает 56,9%.
+Тир S, 2-е место из 133 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 86,1% игр; в Мифической славе за 7 дней герой попадает в драфт 70,1% матчей (бан 66,8%) и выигрывает 56,9%.
 
 Какая сборка на Марселя лучшая?
 

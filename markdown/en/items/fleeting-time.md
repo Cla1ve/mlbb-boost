@@ -48,8 +48,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/zetian.webp)Zetian56.8%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/estes.webp)Estes58.6%](https://boostmlbb.ru/en/heroes/estes.html#build)
 -   [![](/images/heroes/angela.webp)Angela55.5%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/kaja.webp)Kaja55.9%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/floryn.webp)Floryn53.8%](https://boostmlbb.ru/en/heroes/floryn.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja55.9%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie63.3%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/tigreal.webp)Tigreal48.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson52.6%](https://boostmlbb.ru/en/heroes/johnson.html#build)
@@ -81,4 +81,4 @@ What does Fleeting Time give?
 
 Which heroes build Fleeting Time?
 
-It is in the popular ranked builds of 13 heroes, among them Kalea, Atlas, Zetian, Estes, Angela and Kaja.
+It is in the popular ranked builds of 13 heroes, among them Kalea, Atlas, Zetian, Estes, Angela and Floryn.

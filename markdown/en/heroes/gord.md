@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.89% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#21**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.4%**![](/images/ranks/Legend.webp)Legend
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ## Gord build
 
-Build 1durabilityBuild 2controlBuild 3anti burst
+Build 1durabilityBuild 2controlBuild 3anti burstBuild 4control
 
 ### Mid · durability
 
@@ -193,6 +193,42 @@ Common
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Mid · control
+
+11,100 gold · patch 2.2.23
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Gord
 
@@ -357,7 +393,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.89% at Mythical Glory over the last 7 days and 52.26% across all ranks over 30 days, as of 13 December 2026.
+51.87% at Mythical Glory over the last 7 days and 52.25% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Gord play?
 
@@ -365,7 +401,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #100 of 133 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
+Tier D, #99 of 133 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Gord?
 

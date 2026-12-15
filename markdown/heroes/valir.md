@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,28% побед, тир B."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,24% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-6,0%
+6,2%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ B
 
 1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -194,71 +194,6 @@ B
 
 Вспышка
 
-### Сборки профи на Валира
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Morenooo**BTR
-
-    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **3,0**KDA
-
--   **Drichel**TLID
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Кольцо героя](/images/mlbb/items/1205.webp "Кольцо героя")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **2,0**KDA
-
--   **Morenooo**BTR
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **10,0**KDA
-
--   **Hijumee**AE
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Книга зла](/images/mlbb/items/2102.webp "Книга зла")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-
-    ![Обычная эмблема](/images/mlbb/emblems/20001.webp "Обычная эмблема")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **0,7**KDA
-
-
 ## Как играть за Валира
 
 ### Комбо Валира
@@ -376,7 +311,7 @@ B
 
 ### Кого контрит Валир
 
-[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Валир выигрывает чаще
 
@@ -431,7 +366,7 @@ B
 
 Какой процент побед у Валира сейчас?
 
-53,28% в Мифической славе за последние 7 дней и 53,70% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+53,24% в Мифической славе за последние 7 дней и 53,68% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -439,7 +374,7 @@ B
 
 Стоит ли брать Валира в текущей мете?
 
-Тир B, 28-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,4% матчей (бан 6,0%) и выигрывает 53,3%.
+Тир B, 28-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,2%) и выигрывает 53,2%.
 
 Какая сборка на Валира лучшая?
 

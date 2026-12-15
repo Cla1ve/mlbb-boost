@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,37% побед, тир C."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,42% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№48**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№49**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№13**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Сборка на Ангелу
 
@@ -192,70 +192,6 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Ангелу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Morenooo**BTR
-
-    MPL Индонезия, сезон 182 октября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,3**KDA
-
--   **Jaypee**Team Liquid PH
-
-    MPL Филиппины, сезон 1819 сентября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **11,0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Филиппины, сезон 1813 сентября 2026
-
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Фокус-метка](/images/mlbb/talents/831.webp "Фокус-метка")
-
-    **10,0**KDA
-
--   **Clayyy**RRQ
-
-    MPL Индонезия, сезон 1812 сентября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **3,7**KDA
-
 
 ## Как играть за Ангелу
 
@@ -391,7 +327,7 @@ C
 
 ### Кого контрит Ангела
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### С кем Ангела выигрывает чаще
 
@@ -434,7 +370,7 @@ C
 
 Какой процент побед у Ангелы сейчас?
 
-49,37% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+49,42% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -442,7 +378,7 @@ C
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 48-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 30,7% матчей (бан 11,5%) и выигрывает 49,4%.
+Тир C, 49-е место из 133 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 30,7% матчей (бан 11,5%) и выигрывает 49,4%.
 
 Какая сборка на Ангелу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,56% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,60% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **47,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хилоса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -194,26 +194,6 @@ D
 
 Исцеление
 
-### Сборки профи на Хилоса
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Louis**Smart Omega
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Элегантный самоцвет](/images/mlbb/items/2105.webp "Элегантный самоцвет")
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **0,8**KDA
-
-
 ## Как играть за Хилоса
 
 ### Комбо Хилоса
@@ -326,7 +306,7 @@ D
 
 ### Кого контрит Хилос
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### С кем Хилос выигрывает чаще
 
@@ -367,7 +347,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-47,56% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+47,60% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 

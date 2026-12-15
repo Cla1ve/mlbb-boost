@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.56% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.59% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#50**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,16 +61,16 @@ Mythical Glory, 7 days
 
 1.  **54.5%**![](/images/ranks/Epic.webp)Epic
 2.  **54.4%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Hanabi build
 
@@ -193,101 +193,6 @@ Fighter
 
 Aegis
 
-### Pro Hanabi builds
-
-What MPL players bought in recent games.
-
--   **Maybeee**DEWA
-
-    MPL Indonesia Season 18October 8, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **0.7**KDA
-
--   **Arfy**AE
-
-    MPL Indonesia Season 18September 19, 2026
-
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Swift](/images/mlbb/talents/112.webp "Swift")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **11.0**KDA
-
--   **Jowm**TNC Pro Team
-
-    MPL Philippines Season 18September 12, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **2.0**KDA
-
--   **Savero**ONIC PH
-
-    MPL Philippines Season 18September 4, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
-
-    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **12.0**KDA
-
--   **Cull**Smart Omega
-
-    MPL Philippines Season 18August 30, 2026
-
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **10.0**KDA
-
--   **Keven**TLID
-
-    MPL Indonesia Season 18August 29, 2026
-
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **0.8**KDA
-
-
 ## How to play Hanabi
 
 ### Hanabi combos
@@ -398,7 +303,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Hanabi
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Who Hanabi counters
 
@@ -485,7 +390,7 @@ She raised her head and looked up at the night sky. The moon was beautiful tonig
 
 Who counters Hanabi in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Kalea, Moskov, Popol and Kupa and Akai.
+Over the last 30 days the toughest opponents are Saber, Kalea, Popol and Kupa, Moskov and Akai.
 
 How do you play Hanabi?
 
@@ -493,7 +398,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.56% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 13 December 2026.
+51.59% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -501,7 +406,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #51 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.2% of matches (banned in 1.9%) and wins 51.6%.
+Tier C, #50 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.2% of matches (banned in 1.9%) and wins 51.6%.
 
 What is the best build for Hanabi?
 

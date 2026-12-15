@@ -1,6 +1,6 @@
 ---
 title: "Helcurt MLBB guide: build, combos and counters | MLBB Boost"
-description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.58% win rate, tier D."
+description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 46.49% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/helcurt.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.6%
+46.5%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-3.0%
+3.1%
 
 Mythical Glory, 7 days
 
--   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#24**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#26**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#25**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -387,7 +387,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.58% at Mythical Glory over the last 7 days and 47.86% across all ranks over 30 days, as of 13 December 2026.
+46.49% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -395,7 +395,7 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #98 of 133 heroes and #22 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 3.0%) and wins 46.6%.
+Tier D, #102 of 133 heroes and #24 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 3.1%) and wins 46.5%.
 
 What is the best build for Helcurt?
 

@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,89% побед, тир C."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,81% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -17,11 +17,11 @@ C
 
 Победы
 
-50,9%
+50,8%
 
 Выбор
 
-1,1%
+1,0%
 
 Баны
 
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Москова
 
@@ -192,86 +192,6 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Москова
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **1,0**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Молот гнева](/images/mlbb/items/2004.webp "Молот гнева")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **8,0**KDA
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 189 октября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **11,0**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 184 октября 2026
-
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **1,5**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 182 октября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **3,0**KDA
-
 
 ## Как играть за Москова
 
@@ -472,7 +392,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-50,89% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,81% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -480,7 +400,7 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 56-е место из 133 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 0,2%) и выигрывает 50,9%.
+Тир C, 56-е место из 133 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,5% матчей (бан 0,2%) и выигрывает 50,8%.
 
 Какая сборка на Москова лучшая?
 

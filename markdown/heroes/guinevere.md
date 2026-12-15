@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,39% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,46% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,4%
+51,5%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-1,7%
+1,8%
 
 Мифическая слава, 7 дней
 
--   [**№69**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№68**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -193,26 +193,6 @@ C
 
 Вспышка
 
-### Сборки профи на Гвиневру
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Rendyyy**EVOS
-
-    MPL Индонезия, сезон 1818 сентября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Палочка гения](/images/mlbb/items/3111.webp "Палочка гения")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **4,7**KDA
-
-
 ## Как играть за Гвиневру
 
 ### Комбо Гвиневры
@@ -317,7 +297,7 @@ C
 
 ### Кто контрит Гвиневру
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ### Кого контрит Гвиневра
 
@@ -358,7 +338,7 @@ C
 
 Кто контрит Гвиневру в MLBB?
 
-За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Эсмеральда, Кэрри и Ив.
+За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Эсмеральда, Кэрри и Ангела.
 
 Как играть за Гвиневру?
 
@@ -366,7 +346,7 @@ C
 
 Какой процент побед у Гвиневры сейчас?
 
-51,39% в Мифической славе за последние 7 дней и 51,18% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+51,46% в Мифической славе за последние 7 дней и 51,18% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -374,7 +354,7 @@ C
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 69-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 1,7%) и выигрывает 51,4%.
+Тир C, 68-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 15,1% матчей (бан 1,8%) и выигрывает 51,5%.
 
 Какая сборка на Гвиневру лучшая?
 

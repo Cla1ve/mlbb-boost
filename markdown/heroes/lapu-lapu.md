@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,10% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,14% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -61,7 +61,7 @@ D
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -228,56 +228,6 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
-
-### Сборки профи на Лапу-Лапу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Sanford**Team Liquid PH
-
-    MPL Филиппины, сезон 1811 октября 2026
-
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **5,0**KDA
-
--   **Flap**Team Falcons
-
-    MPL Филиппины, сезон 1822 августа 2026
-
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **2,0**KDA
-
--   **Karss**NAVI
-
-    MPL Индонезия, сезон 1815 августа 2026
-
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
-
-    **13,0**KDA
-
 
 ## Как играть за Лапу-Лапу
 
@@ -465,7 +415,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,10% в Мифической славе за последние 7 дней и 47,71% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+47,14% в Мифической славе за последние 7 дней и 47,70% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 

@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.15% win rate, tier A."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.25% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.1%
+50.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.5%
+3.6%
 
 Mythical Glory, 7 days
 
@@ -193,41 +193,6 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Zetian builds
-
-What MPL players bought in recent games.
-
--   **Drichel**TLID
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **15.0**KDA
-
--   **Sanji**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **11.0**KDA
-
 
 ## How to play Zetian
 
@@ -444,7 +409,7 @@ Level "Phoenix Strike" first and take the ultimate whenever it is available. Eve
 
 What is Zetian’s win rate right now?
 
-50.15% at Mythical Glory over the last 7 days and 50.70% across all ranks over 30 days, as of 13 December 2026.
+50.25% at Mythical Glory over the last 7 days and 50.70% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Zetian play?
 
@@ -452,7 +417,7 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier A, #24 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.2% of matches (banned in 3.5%) and wins 50.1%.
+Tier A, #24 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.2% of matches (banned in 3.6%) and wins 50.3%.
 
 What is the best build for Zetian?
 

@@ -55,8 +55,8 @@ Blade of the Heptaseas
 -   [![](/images/heroes/benedetta.webp)Бенедетта54,5%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт54,1%](https://boostmlbb.ru/heroes/helcurt.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,6%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Наталья60,6%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья60,6%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История

@@ -1,6 +1,6 @@
 ---
 title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,89% побед, тир D."
+description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,80% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,9%
+46,8%
 
 Выбор
 
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
--   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -194,41 +194,6 @@ D
 
 Очищение
 
-### Сборки профи на Фашу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Hadji**Team Falcons
-
-    MPL Филиппины, сезон 18 · плей-офф25 октября 2026
-
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **5,5**KDA
-
--   **Sanji**Team Liquid PH
-
-    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
-
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **9,0**KDA
-
-
 ## Как играть за Фашу
 
 ### Комбо Фаши
@@ -346,7 +311,7 @@ D
 
 ### Кто контрит Фашу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### С кем Фаша выигрывает чаще
 
@@ -381,7 +346,7 @@ D
 
 Кто контрит Фашу в MLBB?
 
-За последние 30 дней Фашу чаще всего обыгрывают Лолита, Мелисса, Ханаби, Ив и Дариус.
+За последние 30 дней Фашу чаще всего обыгрывают Лолита, Мелисса, Ив, Ханаби и Дариус.
 
 Как играть за Фашу?
 
@@ -389,7 +354,7 @@ D
 
 Какой процент побед у Фаши сейчас?
 
-46,89% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+46,80% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Фаши?
 
@@ -397,7 +362,7 @@ D
 
 Стоит ли брать Фашу в текущей мете?
 
-Тир D, 103-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,9%.
+Тир D, 103-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,8%.
 
 Какая сборка на Фашу лучшая?
 

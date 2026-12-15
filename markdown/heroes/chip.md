@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,43% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,33% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,4%
+48,3%
 
 Выбор
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -194,56 +194,6 @@ D
 
 Очищение
 
-### Сборки профи на Чипа
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Said**RRQ
-
-    MPL Индонезия, сезон 1822 августа 2026
-
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **0,7**KDA
-
--   **Lyoni**TLID
-
-    MPL Индонезия, сезон 1821 августа 2026
-
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **2,0**KDA
-
--   **AudyTzy**GEEK
-
-    MPL Индонезия, сезон 1816 августа 2026
-
-    -   ![Щит валькирии](/images/mlbb/items/3205.webp "Щит валькирии")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Мимолетное время](/images/mlbb/items/3109.webp "Мимолетное время")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **6,0**KDA
-
-
 ## Как играть за Чипа
 
 ### Комбо Чипа
@@ -349,7 +299,7 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Чип
 
@@ -424,7 +374,7 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Лолита, Зилонг и Рафаэль.
+За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Лолита, Валентина и Рафаэль.
 
 Как играть за Чипа?
 
@@ -432,7 +382,7 @@ D
 
 Какой процент побед у Чипа сейчас?
 
-48,43% в Мифической славе за последние 7 дней и 47,92% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,33% в Мифической славе за последние 7 дней и 47,93% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -440,7 +390,7 @@ D
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир D, 116-е место из 133 героев и 22-е среди танков. В турнирах за последний месяц Чипа берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,2%) и выигрывает 48,4%.
+Тир D, 116-е место из 133 героев и 22-е среди танков. В турнирах за последний месяц Чипа берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,2%) и выигрывает 48,3%.
 
 Какая сборка на Чипа лучшая?
 

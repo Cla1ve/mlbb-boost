@@ -81,7 +81,7 @@ MPL Philippines S18, чемпион
 
     Yecs
 
-    Филиппины
+    Justin Ericson Yecla · Филиппины
 
     В команде с август 2026
 

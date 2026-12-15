@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.26% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.27% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-1.6%
+1.5%
 
 Ban rate
 
-35.3%
+35.1%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.3%**![](/images/ranks/Legend.webp)Legend
+2.  **54.2%**![](/images/ranks/Legend.webp)Legend
 3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -193,56 +193,6 @@ Tank
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
-
-### Pro Carmilla builds
-
-What MPL players bought in recent games.
-
--   **Aprho**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Vitality Crystal](/images/mlbb/items/1201.webp "Vitality Crystal")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **4.0**KDA
-
--   **Aran**TLID
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **3.0**KDA
-
--   **Flap**Team Falcons
-
-    MPL Philippines Season 18 · PlayoffsOctober 23, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **2.8**KDA
-
 
 ## How to play Carmilla
 
@@ -403,7 +353,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.26% at Mythical Glory over the last 7 days and 52.80% across all ranks over 30 days, as of 13 December 2026.
+52.27% at Mythical Glory over the last 7 days and 52.78% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -411,7 +361,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 50.8% of matches (banned in 35.3%) and wins 52.3%.
+Tier S, #7 of 133 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 50.5% of matches (banned in 35.1%) and wins 52.3%.
 
 What is the best build for Carmilla?
 

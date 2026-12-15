@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,08% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,1%
+50,0%
 
 Выбор
 
@@ -25,12 +25,12 @@ B
 
 Баны
 
-0,4%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№38**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,15 +63,15 @@ B
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клинта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -229,101 +229,6 @@ B
 
 Очищение
 
-### Сборки профи на Клинта
-
-Что собирали игроки MPL в недавних матчах.
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **2,0**KDA
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **11,0**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **0,7**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 14 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Меч легионера](/images/mlbb/items/2001.webp "Меч легионера")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **11,0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Филиппины, сезон 18 · плей-офф25 октября 2026
-
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **12,0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
-
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **5,0**KDA
-
-
 ## Как играть за Клинта
 
 ### Комбо Клинта
@@ -432,7 +337,7 @@ B
 
 ### Кто контрит Клинта
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Клинт
 
@@ -497,7 +402,7 @@ B
 
 Кто контрит Клинта в MLBB?
 
-За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Люнокс, Баксий и Белерик.
+За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Люнокс, Белерик и Баксий.
 
 Как играть за Клинта?
 
@@ -505,7 +410,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-50,08% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,02% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -513,7 +418,7 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 38-е место из 133 героев и 6-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 0,4%) и выигрывает 50,1%.
+Тир B, 37-е место из 133 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 0,5%) и выигрывает 50,0%.
 
 Какая сборка на Клинта лучшая?
 

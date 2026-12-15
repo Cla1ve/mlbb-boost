@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,56% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,59% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -69,8 +69,8 @@ S
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ S
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Обсидию
 
@@ -192,100 +192,6 @@ S
 ![](/images/mlbb/spells/20060.webp)
 
 Эгида
-
-### Сборки профи на Обсидию
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **0,7**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Ботинки](/images/mlbb/items/1301.webp "Ботинки")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **1,5**KDA
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **1,3**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **0,5**KDA
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
-
-    **10,0**KDA
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **4,0**KDA
-
 
 ## Как играть за Обсидию
 
@@ -466,7 +372,7 @@ S
 
 ### Кто контрит Обсидию
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Обсидия
 
@@ -549,7 +455,7 @@ S
 
 Кто контрит Обсидию в MLBB?
 
-За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Инь, Алдос и Наталья.
+За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Алдос, Инь и Наталья.
 
 Как играть за Обсидию?
 
@@ -557,7 +463,7 @@ S
 
 Какой процент побед у Обсидии сейчас?
 
-52,56% в Мифической славе за последние 7 дней и 52,85% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,59% в Мифической славе за последние 7 дней и 52,85% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -565,7 +471,7 @@ S
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 11-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,0% игр; в Мифической славе за 7 дней герой попадает в драфт 88,3% матчей (бан 66,8%) и выигрывает 52,6%.
+Тир S, 11-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,0% игр; в Мифической славе за 7 дней герой попадает в драфт 88,1% матчей (бан 66,8%) и выигрывает 52,6%.
 
 Какая сборка на Обсидию лучшая?
 

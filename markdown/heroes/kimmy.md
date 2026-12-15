@@ -63,7 +63,7 @@ A
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,8 +72,8 @@ A
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -195,85 +195,6 @@ A
 
 Очищение
 
-### Сборки профи на Кимми
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
-
-    **12,0**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **5,0**KDA
-
--   **Jiizee**NAVI
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **17,0**KDA
-
--   **Drichel**TLID
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
-
-    **7,0**KDA
-
--   **Hijumee**AE
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Нож](/images/mlbb/items/1002.webp "Нож")
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **5,0**KDA
-
-
 ## Как играть за Кимми
 
 ### Комбо Кимми
@@ -375,7 +296,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Кого контрит Кимми
 
@@ -438,7 +359,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Ханзо и Инь.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Инь и Ханзо.
 
 Как играть за Кимми?
 
@@ -446,7 +367,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-47,84% в Мифической славе за последние 7 дней и 47,93% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+47,84% в Мифической славе за последние 7 дней и 47,91% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -454,7 +375,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,5%) и выигрывает 47,8%.
+Тир A, 17-е место из 133 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,5%) и выигрывает 47,8%.
 
 Какая сборка на Кимми лучшая?
 

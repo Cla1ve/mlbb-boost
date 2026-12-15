@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.98% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.05% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-10.4%
+10.3%
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#26**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#7**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.7%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -192,56 +192,6 @@ Tank
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
-
-### Pro Minotaur builds
-
-What MPL players bought in recent games.
-
--   **Jaypee**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Dreadnaught Armor](/images/mlbb/items/2205.webp "Dreadnaught Armor")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **5.0**KDA
-
--   **Nathzz**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
-
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Leather Jerkin](/images/mlbb/items/1202.webp "Leather Jerkin")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **2.0**KDA
-
--   **Lansu**Twisted Minds PH
-
-    MPL Philippines Season 18October 11, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **1.8**KDA
-
 
 ## How to play Minotaur
 
@@ -441,7 +391,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.98% at Mythical Glory over the last 7 days and 54.05% across all ranks over 30 days, as of 13 December 2026.
+54.05% at Mythical Glory over the last 7 days and 54.07% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -449,7 +399,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Minotaur strong in the current meta?
 
-Tier B, #25 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 22.4% of matches (banned in 10.4%) and wins 54.0%.
+Tier B, #26 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 22.1% of matches (banned in 10.3%) and wins 54.0%.
 
 What is the best build for Minotaur?
 

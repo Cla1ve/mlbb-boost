@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,45% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Иксию
 
@@ -192,26 +192,6 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
-
-### Сборки профи на Иксию
-
-Что собирали игроки MPL в недавних матчах.
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 1816 августа 2026
-
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Мастер-убийца](/images/mlbb/talents/521.webp "Мастер-убийца")
-
-    **2,4**KDA
-
 
 ## Как играть за Иксию
 
@@ -335,7 +315,7 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Иксия
 
@@ -422,7 +402,7 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Ив.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Фредрин.
 
 Как играть за Иксию?
 
@@ -430,7 +410,7 @@ D
 
 Какой процент побед у Иксии сейчас?
 
-50,45% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,51% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 

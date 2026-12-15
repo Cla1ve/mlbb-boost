@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.68% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.70% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.3%
+14.4%
 
 Mythical Glory, 7 days
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
@@ -193,41 +193,6 @@ Fighter
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Pro Kalea builds
-
-What MPL players bought in recent games.
-
--   **Finn**BTR
-
-    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
-
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Flask of the Oasis](/images/mlbb/items/3112.webp "Flask of the Oasis")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **5.0**KDA
-
--   **Muezza**EVOS
-
-    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
-
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **3.2**KDA
-
 
 ## How to play Kalea
 
@@ -382,7 +347,7 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who counters Kalea
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Kalea counters
 
@@ -463,7 +428,7 @@ With the turbulent waves behind her, the shore came into sight. A child hugging 
 
 Who counters Kalea in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Yve, Valentina, Khufra and Mathilda.
+Over the last 30 days the toughest opponents are Fanny, Valentina, Yve, Khufra and Mathilda.
 
 How do you play Kalea?
 
@@ -471,7 +436,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.68% at Mythical Glory over the last 7 days and 51.28% across all ranks over 30 days, as of 13 December 2026.
+52.70% at Mythical Glory over the last 7 days and 51.33% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Kalea play?
 
@@ -479,7 +444,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.4% of matches (banned in 14.3%) and wins 52.7%.
+Tier S, #6 of 133 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 14.4%) and wins 52.7%.
 
 What is the best build for Kalea?
 

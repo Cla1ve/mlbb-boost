@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 13 декабря
+29 героев · Обновлено 15 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 50,0% побед и бан в 83,0% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 50,0% побед и бан в 82,8% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-83,0%
+82,8%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-47,3%
+47,8%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-8,2%
+8,0%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,8%
 
-83,0%
+82,8%
 
 71,2%
 
@@ -221,7 +221,7 @@ S
 
 2,0%
 
-47,3%
+47,8%
 
 76,3%
 
@@ -235,7 +235,7 @@ S
 
 1,3%
 
-8,2%
+8,0%
 
 67,6%
 
@@ -245,11 +245,11 @@ S
 
 A
 
-42,7%
+42,4%
 
 0,8%
 
-1,7%
+1,8%
 
 43,1%
 
@@ -259,7 +259,7 @@ A
 
 A
 
-48,3%
+48,2%
 
 1,3%
 
@@ -277,7 +277,7 @@ A
 
 2,3%
 
-4,5%
+4,7%
 
 28,4%
 
@@ -291,7 +291,7 @@ B
 
 0,9%
 
-3,5%
+3,6%
 
 19,4%
 
@@ -301,11 +301,11 @@ B
 
 B
 
-48,4%
+48,3%
 
 0,7%
 
-0,9%
+1,0%
 
 18,4%
 
@@ -315,11 +315,11 @@ B
 
 C
 
-53,5%
+53,4%
 
-0,9%
+1,0%
 
-19,3%
+20,3%
 
 3,4%
 
@@ -333,7 +333,7 @@ C
 
 2,2%
 
-7,6%
+7,9%
 
 2,1%
 
@@ -345,7 +345,7 @@ C
 
 47,7%
 
-0,7%
+0,6%
 
 1,2%
 
@@ -361,7 +361,7 @@ D
 
 0,9%
 
-8,8%
+9,1%
 
 0,1%
 
@@ -373,9 +373,9 @@ C
 
 48,3%
 
-1,1%
+1,2%
 
-1,4%
+1,5%
 
 3,5%
 
@@ -399,7 +399,7 @@ C
 
 D
 
-48,6%
+48,5%
 
 1,2%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-51,6%
+51,5%
 
 0,9%
 
@@ -445,7 +445,7 @@ D
 
 0,7%
 
-1,4%
+1,5%
 
 —
 
@@ -455,7 +455,7 @@ D
 
 D
 
-51,3%
+51,2%
 
 0,5%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-49,5%
+49,4%
 
 0,4%
 
@@ -479,47 +479,33 @@ D
 
 21
 
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-50,4%
-
-0,4%
-
-0,7%
-
-0,8%
-
-22
-
-[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
-
-D
-
-46,6%
-
-0,5%
-
-3,0%
-
-—
-
-23
-
 [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 D
 
-44,6%
+44,7%
 
 0,3%
 
-1,1%
+1,2%
 
 3,9%
 
-24
+22
+
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+50,3%
+
+0,4%
+
+0,8%
+
+0,8%
+
+23
 
 [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
@@ -533,21 +519,21 @@ D
 
 0,0%
 
-25
+24
 
-[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-50,1%
+46,5%
 
-0,3%
+0,5%
 
-1,4%
+3,1%
 
 —
 
-26
+25
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
@@ -561,13 +547,27 @@ D
 
 —
 
+26
+
+[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+
+D
+
+49,9%
+
+0,3%
+
+1,4%
+
+—
+
 27
 
 [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 D
 
-49,6%
+49,5%
 
 0,3%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-42,0%
+41,9%
 
 0,5%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45,1%
+44,9%
 
 0,4%
 
@@ -619,7 +619,7 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
-2.  [![](/images/heroes/benedetta.webp)Бенедетта52,9%](https://boostmlbb.ru/heroes/benedetta.html)
+2.  [![](/images/heroes/benedetta.webp)Бенедетта53,0%](https://boostmlbb.ru/heroes/benedetta.html)
 3.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
 4.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Сабер50,4%](https://boostmlbb.ru/heroes/saber.html)
@@ -629,18 +629,18 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг15 из 29](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг14 из 29](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья7 из 29](https://boostmlbb.ru/heroes/natalia.html)
 3.  [![](/images/heroes/yve.webp)Ив6 из 29](https://boostmlbb.ru/heroes/yve.html)
 4.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
 5.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
-6.  [![](/images/heroes/hanzo.webp)Ханзо4 из 29](https://boostmlbb.ru/heroes/hanzo.html)
+6.  [![](/images/heroes/diggie.webp)Дигги4 из 29](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Частые вопросы
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 50,0% побед, бан в 83,0% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 13 декабря 2026 года.
+Хирара: тир S, 50,0% побед, бан в 82,8% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 15 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -648,11 +648,11 @@ D
 
 Каких убийц чаще всего банят?
 
-Хирара (83,0%), Нолан (47,3%) и Сабер (19,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (82,8%), Нолан (47,8%) и Сабер (20,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько убийц в Mobile Legends?
 
-29 из 133 героев на 13 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 

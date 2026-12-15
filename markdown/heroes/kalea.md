@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,68% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,70% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-14,3%
+14,4%
 
 Мифическая слава, 7 дней
 
@@ -69,8 +69,8 @@ S
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
@@ -193,41 +193,6 @@ S
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
-
-### Сборки профи на Калеа
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Finn**BTR
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
-
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Стальные ножные латы](/images/mlbb/items/2206.webp "Стальные ножные латы")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Фляга Оазиса](/images/mlbb/items/3112.webp "Фляга Оазиса")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **5,0**KDA
-
--   **Muezza**EVOS
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
-
-    -   ![Пояс Ареса](/images/mlbb/items/2201.webp "Пояс Ареса")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")
-
-    **3,2**KDA
-
 
 ## Как играть за Калеа
 
@@ -382,7 +347,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Калеа
 
@@ -463,7 +428,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Валентина, Хуфра и Матильда.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Валентина, Ив, Хуфра и Матильда.
 
 Как играть за Калеа?
 
@@ -471,7 +436,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-52,68% в Мифической славе за последние 7 дней и 51,28% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,70% в Мифической славе за последние 7 дней и 51,33% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -479,7 +444,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 6-е место из 133 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 79,6% игр; в Мифической славе за 7 дней герой попадает в драфт 22,4% матчей (бан 14,3%) и выигрывает 52,7%.
+Тир S, 6-е место из 133 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 79,6% игр; в Мифической славе за 7 дней герой попадает в драфт 22,6% матчей (бан 14,4%) и выигрывает 52,7%.
 
 Какая сборка на Калеа лучшая?
 

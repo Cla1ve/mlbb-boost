@@ -25,7 +25,7 @@ D
 
 Баны
 
-8,8%
+9,1%
 
 Мифическая слава, 7 дней
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -297,7 +297,7 @@ D
 
 ### Кто контрит Карину
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### Кого контрит Карина
 
@@ -370,7 +370,7 @@ D
 
 Кто контрит Карину в MLBB?
 
-За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Хелкарт, Линг и Лолита.
+За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Хелкарт, Линг и Марсель.
 
 Как играть за Карину?
 
@@ -378,7 +378,7 @@ D
 
 Какой процент побед у Карины сейчас?
 
-49,43% в Мифической славе за последние 7 дней и 49,41% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+49,43% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -386,7 +386,7 @@ D
 
 Стоит ли брать Карину в текущей мете?
 
-Тир D, 65-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,1% матчей (бан 8,8%) и выигрывает 49,4%.
+Тир D, 65-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,4% матчей (бан 9,1%) и выигрывает 49,4%.
 
 Какая сборка на Карину лучшая?
 

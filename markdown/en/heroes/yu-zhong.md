@@ -1,6 +1,6 @@
 ---
 title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.76% win rate, tier B."
+description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.71% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.8%
+48.7%
 
 Pick rate
 
@@ -192,55 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
-
-### Pro Yu Zhong builds
-
-What MPL players bought in recent games.
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **8.5**KDA
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **10.0**KDA
-
--   **Aran**TLID
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **1.0**KDA
-
 
 ## How to play Yu Zhong
 
@@ -431,7 +382,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.76% at Mythical Glory over the last 7 days and 48.78% across all ranks over 30 days, as of 13 December 2026.
+48.71% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -439,7 +390,7 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.8%.
+Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.7%.
 
 What is the best build for Yu Zhong?
 

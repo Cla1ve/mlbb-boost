@@ -88,7 +88,45 @@ MPL MENA S10, place 2
 
 ## M8 matches
 
-The team starts in the Wild Card in Bangkok on December 17. The group draw on December 14 decides the opponents.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+December 17, 09:10
+
+Wild Card, group A
+
+![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
+
+Bo1
+
+December 17, 12:10
+
+Wild Card, group A
+
+![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
+
+Bo1
+
+December 17, 15:10
+
+Wild Card, group A
+
+![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
+
+Bo1
+
+December 17, 18:10
+
+Wild Card, group A
+
+![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
@@ -172,7 +210,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next: December 17 at 09:10 Moscow time against Saigon Phantom.
 
 How did Titan Esports Club AR qualify for M8?
 

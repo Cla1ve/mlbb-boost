@@ -29,7 +29,7 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№8**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -71,8 +71,8 @@ A
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -193,71 +193,6 @@ A
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Лилию
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Jiizee**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **10,0**KDA
-
--   **Jiizee**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")
-
-    **1,0**KDA
-
--   **Drichel**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Жезл снежной королевы](/images/mlbb/items/3104.webp "Жезл снежной королевы")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **20,0**KDA
-
--   **Ryzaa**EVOS
-
-    MPL Индонезия, сезон 18 · раунд 1, матч 24 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Смертельное воспламенение](/images/mlbb/talents/631.webp "Смертельное воспламенение")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **4,7**KDA
-
 
 ## Как играть за Лилию
 
@@ -383,7 +318,7 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Лилия
 
@@ -434,7 +369,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Гатоткача.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Гатоткача и Алиса.
 
 Как играть за Лилию?
 
@@ -442,7 +377,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,68% в Мифической славе за последние 7 дней и 48,71% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+47,68% в Мифической славе за последние 7 дней и 48,70% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -450,7 +385,7 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 26-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 47,7%.
+Тир A, 25-е место из 133 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,2%) и выигрывает 47,7%.
 
 Какая сборка на Лилию лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,75% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,49% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,8%
+46,5%
 
 Выбор
 
@@ -63,7 +63,7 @@ D
 2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **46,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ванван[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Ванван
 
@@ -192,40 +192,6 @@ D
 ![](/images/mlbb/spells/20030.webp)
 
 Вдохновение
-
-### Сборки профи на Ванван
-
-Что собирали игроки MPL в недавних матчах.
-
--   **KennzySkie**GEEK
-
-    MPL Индонезия, сезон 1817 октября 2026
-
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **5,3**KDA
-
--   **KennzySkie**GEEK
-
-    MPL Индонезия, сезон 1811 октября 2026
-
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")
-
-    **15,0**KDA
-
 
 ## Как играть за Ванван
 
@@ -390,7 +356,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Какой процент побед у Ванван сейчас?
 
-46,75% в Мифической славе за последние 7 дней и 47,23% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+46,49% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -398,7 +364,7 @@ Wanwan gains more damage in the mid-to-late game.
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 117-е место из 133 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,1%) и выигрывает 46,8%.
+Тир D, 117-е место из 133 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,1%) и выигрывает 46,5%.
 
 Какая сборка на Ванван лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,25% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -67,8 +67,8 @@ D
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
@@ -229,25 +229,6 @@ D
 
 Вспышка
 
-### Сборки профи на Минситтара
-
-Что собирали игроки MPL в недавних матчах.
-
--   **KennzySkie**GEEK
-
-    MPL Индонезия, сезон 1811 сентября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Золотой посох](/images/mlbb/items/2009.webp "Золотой посох")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Точно в цель](/images/mlbb/talents/1231.webp "Точно в цель")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Мастер-убийца](/images/mlbb/talents/521.webp "Мастер-убийца")
-
-    **0,0**KDA
-
-
 ## Как играть за Минситтара
 
 ### Комбо Минситтара
@@ -353,7 +334,7 @@ D
 
 ### Кто контрит Минситтара
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Минситтар
 
@@ -450,7 +431,7 @@ D
 
 Кто контрит Минситтара в MLBB?
 
-За последние 30 дней Минситтара чаще всего обыгрывают Фовиус, Фрейя, Мартис, Харит и Кэрри.
+За последние 30 дней Минситтара чаще всего обыгрывают Фрейя, Фовиус, Мартис, Харит и Кэрри.
 
 Как играть за Минситтара?
 
@@ -458,7 +439,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,25% в Мифической славе за последние 7 дней и 52,64% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,28% в Мифической славе за последние 7 дней и 52,63% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -466,7 +447,7 @@ D
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 87-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 2,9%) и выигрывает 52,3%.
+Тир D, 87-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,9%) и выигрывает 52,3%.
 
 Какая сборка на Минситтара лучшая?
 

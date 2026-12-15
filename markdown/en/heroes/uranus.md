@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 48.93% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.10% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.9%
+49.1%
 
 Pick rate
 
@@ -192,41 +192,6 @@ Common
 
 Vengeance
 
-### Pro Uranus builds
-
-What MPL players bought in recent games.
-
--   **Karss**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **18.0**KDA
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
-
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Common](/images/mlbb/emblems/20001.webp "Common")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **2.0**KDA
-
-
 ## How to play Uranus
 
 ### Uranus combos
@@ -374,7 +339,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-48.93% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 13 December 2026.
+49.10% at Mythical Glory over the last 7 days and 49.59% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Uranus play?
 
@@ -382,7 +347,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 48.9%.
+Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.8% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 49.1%.
 
 What is the best build for Uranus?
 

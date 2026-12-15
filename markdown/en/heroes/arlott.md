@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.72% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.67% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
@@ -229,84 +229,6 @@ Fighter
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
-
-### Pro Arlott builds
-
-What MPL players bought in recent games.
-
--   **Sanford**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **2.0**KDA
-
--   **QINN**DEWA
-
-    MPL Indonesia Season 18October 11, 2026
-
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **2.7**KDA
-
--   **MarceL**GEEK
-
-    MPL Indonesia Season 18October 11, 2026
-
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **2.0**KDA
-
--   **Sanford**Team Liquid PH
-
-    MPL Philippines Season 18October 9, 2026
-
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **12.0**KDA
-
--   **Karss**NAVI
-
-    MPL Indonesia Season 18September 19, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **4.3**KDA
-
 
 ## How to play Arlott
 
@@ -529,7 +451,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-47.72% at Mythical Glory over the last 7 days and 47.50% across all ranks over 30 days, as of 13 December 2026.
+47.67% at Mythical Glory over the last 7 days and 47.50% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Arlott play?
 
@@ -537,7 +459,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 1.2%) and wins 47.7%.
+Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.2%) and wins 47.7%.
 
 What is the best build for Arlott?
 

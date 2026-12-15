@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,58% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,54% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-42,6%
+42,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-2,5%
+2,6%
 
 Мифическая слава, 7 дней
 
@@ -60,18 +60,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **44,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **45,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **43,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **42,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **41,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **41,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -304,7 +304,7 @@ D
 
 ### Кто контрит Франко
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Кого контрит Франко
 
@@ -365,7 +365,7 @@ D
 
 Кто контрит Франко в MLBB?
 
-За последние 30 дней Франко чаще всего обыгрывают Дигги, Ангела, Фанни, Флорин и Эстес.
+За последние 30 дней Франко чаще всего обыгрывают Дигги, Ангела, Флорин, Фанни и Эстес.
 
 Как играть за Франко?
 
@@ -373,7 +373,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-42,58% в Мифической славе за последние 7 дней и 42,44% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+42,54% в Мифической славе за последние 7 дней и 42,50% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -381,7 +381,7 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 11,7% матчей (бан 2,5%) и выигрывает 42,6%.
+Тир D, 131-е место из 133 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 11,9% матчей (бан 2,6%) и выигрывает 42,5%.
 
 Какая сборка на Франко лучшая?
 

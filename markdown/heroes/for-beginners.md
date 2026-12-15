@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 13 декабря
+34 героя · Обновлено 15 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -187,8 +187,8 @@ C
 
 1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
-3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/masha.webp)Маша54,0%](https://boostmlbb.ru/heroes/masha.html)
+3.  [![](/images/heroes/minotaur.webp)Минотавр54,2%](https://boostmlbb.ru/heroes/minotaur.html)
+4.  [![](/images/heroes/carmilla.webp)Кармилла54,0%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
@@ -204,7 +204,7 @@ C
 ### ![](/images/mlbb/filters/mage.webp)Простые маги
 
 1.  [![](/images/heroes/valir.webp)Валир54,0%](https://boostmlbb.ru/heroes/valir.html)
-2.  [![](/images/heroes/gord.webp)Горд52,4%](https://boostmlbb.ru/heroes/gord.html)
+2.  [![](/images/heroes/gord.webp)Горд52,5%](https://boostmlbb.ru/heroes/gord.html)
 3.  [![](/images/heroes/vale.webp)Вэйл51,3%](https://boostmlbb.ru/heroes/vale.html)
 4.  [![](/images/heroes/zetian.webp)Цзэтянь51,2%](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -219,7 +219,7 @@ C
 
 1.  [![](/images/heroes/marcel.webp)Марсель55,9%](https://boostmlbb.ru/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Флорин55,2%](https://boostmlbb.ru/heroes/floryn.html)
-3.  [![](/images/heroes/minotaur.webp)Минотавр54,3%](https://boostmlbb.ru/heroes/minotaur.html)
+3.  [![](/images/heroes/minotaur.webp)Минотавр54,2%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Кармилла54,0%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ## Простые и сильные герои
@@ -292,7 +292,7 @@ C
 
 10
 
-54,7%
+54,8%
 
 53,9%
 
@@ -306,33 +306,9 @@ C
 
 53,7%
 
-54,9%
+54,8%
 
 1,0%
-
-[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
-
-танк, боец
-
-30
-
-52,6%
-
-55,5%
-
-0,5%
-
-[![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
-
-танк, поддержка
-
-10
-
-53,8%
-
-54,3%
-
-1,3%
 
 [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
@@ -345,6 +321,30 @@ C
 54,0%
 
 1,3%
+
+[![](/images/heroes/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)
+
+танк, поддержка
+
+10
+
+53,8%
+
+54,2%
+
+1,3%
+
+[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+
+танк, боец
+
+30
+
+52,5%
+
+55,5%
+
+0,5%
 
 [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
@@ -378,7 +378,7 @@ C
 
 52,5%
 
-52,4%
+52,5%
 
 0,6%
 
@@ -484,7 +484,7 @@ C
 
 30
 
-51,8%
+51,9%
 
 50,5%
 
@@ -510,7 +510,7 @@ C
 
 50,5%
 
-51,3%
+51,2%
 
 0,5%
 
@@ -522,7 +522,7 @@ C
 
 50,7%
 
-50,2%
+50,1%
 
 1,6%
 
@@ -546,21 +546,9 @@ C
 
 49,9%
 
-50,2%
-
-0,7%
-
-[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
-
-боец
-
-30
-
-49,9%
-
 50,1%
 
-1,4%
+0,7%
 
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
@@ -571,6 +559,18 @@ C
 50,1%
 
 49,8%
+
+1,4%
+
+[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+
+боец
+
+30
+
+49,8%
+
+50,1%
 
 1,4%
 
@@ -592,7 +592,7 @@ C
 
 20
 
-49,6%
+49,5%
 
 49,9%
 

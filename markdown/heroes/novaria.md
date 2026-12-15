@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,96% побед, тир C."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,86% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,0%
+47,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-2,3%
+2,4%
 
 Мифическая слава, 7 дней
 
@@ -60,19 +60,19 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Новарию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
--   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -230,99 +230,6 @@ C
 
 Спринт
 
-### Сборки профи на Новарию
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Morenooo**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Магическая книга](/images/mlbb/items/1101.webp "Магическая книга")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **17,0**KDA
-
--   **Morenooo**BTR
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **6,0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Филиппины, сезон 1820 сентября 2026
-
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **3,0**KDA
-
--   **Drichel**TLID
-
-    MPL Индонезия, сезон 1820 сентября 2026
-
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **2,0**KDA
-
--   **Sanji**Team Liquid PH
-
-    MPL Филиппины, сезон 1818 сентября 2026
-
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Фонарь желаний](/images/mlbb/items/2112.webp "Фонарь желаний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Волшебная палочка](/images/mlbb/items/2101.webp "Волшебная палочка")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Стойкость](/images/mlbb/talents/321.webp "Стойкость")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Филиппины, сезон 1813 сентября 2026
-
-    -   ![Сапоги заклинателя](/images/mlbb/items/2304.webp "Сапоги заклинателя")
-    -   ![Пылающий жезл](/images/mlbb/items/3105.webp "Пылающий жезл")
-    -   ![Жезл молний](/images/mlbb/items/3110.webp "Жезл молний")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **7,0**KDA
-
-
 ## Как играть за Новарию
 
 ### Комбо Новарии
@@ -441,7 +348,7 @@ C
 
 ### Кто контрит Новарию
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### С кем Новария выигрывает чаще
 
@@ -524,7 +431,7 @@ C
 
 Кто контрит Новарию в MLBB?
 
-За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Ло Йи, Бэйн и Ханаби.
+За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Ло Йи, Ханаби и Бэйн.
 
 Как играть за Новарию?
 
@@ -532,7 +439,7 @@ C
 
 Какой процент побед у Новарии сейчас?
 
-47,96% в Мифической славе за последние 7 дней и 48,79% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+47,86% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -540,7 +447,7 @@ C
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир C, 58-е место из 133 героев и 16-е среди магов. В турнирах за последний месяц Новарию берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 2,3%) и выигрывает 48,0%.
+Тир C, 58-е место из 133 героев и 16-е среди магов. В турнирах за последний месяц Новарию берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,5% матчей (бан 2,4%) и выигрывает 47,9%.
 
 Какая сборка на Новарию лучшая?
 

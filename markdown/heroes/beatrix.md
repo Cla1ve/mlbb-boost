@@ -1,6 +1,6 @@
 ---
 title: "Беатрис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,20% побед, тир D."
+description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 50,17% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/beatrix.html
 language: ru
 ---
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,4%
+0,5%
 
 Мифическая слава, 7 дней
 
@@ -59,10 +59,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Беатрис[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Беатрис
 
@@ -192,41 +192,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Беатрис
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Savero**ONIC PH
-
-    MPL Филиппины, сезон 185 сентября 2026
-
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Сапоги спешки](/images/mlbb/items/2305.webp "Сапоги спешки")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **12,0**KDA
-
--   **Savero**ONIC PH
-
-    MPL Филиппины, сезон 1823 августа 2026
-
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Разрыв](/images/mlbb/talents/511.webp "Разрыв")![Мастер оружий](/images/mlbb/talents/1221.webp "Мастер оружий")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **8,0**KDA
-
 
 ## Как играть за Беатрис
 
@@ -424,7 +389,7 @@ D
 
 Какой процент побед у Беатрис сейчас?
 
-50,20% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,17% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Беатрис?
 
@@ -432,7 +397,7 @@ D
 
 Стоит ли брать Беатрис в текущей мете?
 
-Тир D, 76-е место из 133 героев и 15-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 0,4%) и выигрывает 50,2%.
+Тир D, 76-е место из 133 героев и 15-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 0,5%) и выигрывает 50,2%.
 
 Какая сборка на Беатрис лучшая?
 

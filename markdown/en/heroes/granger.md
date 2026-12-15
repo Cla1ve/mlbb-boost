@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.18% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.3%
+1.4%
 
 Mythical Glory, 7 days
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Granger build
 
@@ -156,41 +156,6 @@ Assassin
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Granger builds
-
-What MPL players bought in recent games.
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18September 12, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.5**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18August 23, 2026
-
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **3.5**KDA
-
 
 ## How to play Granger
 
@@ -387,7 +352,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.18% at Mythical Glory over the last 7 days and 42.91% across all ranks over 30 days, as of 13 December 2026.
+44.21% at Mythical Glory over the last 7 days and 42.93% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Granger play?
 
@@ -395,7 +360,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.1% of matches (banned in 1.3%) and wins 44.2%.
+Tier D, #64 of 133 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 1.4%) and wins 44.2%.
 
 What is the best build for Granger?
 

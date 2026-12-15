@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.50% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.39% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-44.5%
+44.4%
 
 Pick rate
 
@@ -194,86 +194,6 @@ Fighter
 
 Flicker
 
-### Pro Chou builds
-
-What MPL players bought in recent games.
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **6.0**KDA
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **0.4**KDA
-
--   **Zeonn**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **0.7**KDA
-
--   **Zeonn**NAVI
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **7.0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **5.0**KDA
-
-
 ## How to play Chou
 
 ### Chou combos
@@ -437,7 +357,7 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.50% at Mythical Glory over the last 7 days and 44.86% across all ranks over 30 days, as of 13 December 2026.
+44.39% at Mythical Glory over the last 7 days and 44.84% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Chou play?
 
@@ -445,7 +365,7 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #41 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 2.1%) and wins 44.5%.
+Tier B, #41 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 2.1%) and wins 44.4%.
 
 What is the best build for Chou?
 

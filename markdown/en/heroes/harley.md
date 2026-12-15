@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.43% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.33% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.4%
+48.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.9%
+1.0%
 
 Mythical Glory, 7 days
 
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -195,101 +195,6 @@ Mage
 
 Retribution
 
-### Pro Harley builds
-
-What MPL players bought in recent games.
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Expert Gloves](/images/mlbb/items/1008.webp "Expert Gloves")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **14.0**KDA
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **13.0**KDA
-
--   **KarlTzy**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **0.8**KDA
-
--   **KarlTzy**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.5**KDA
-
--   **Raizen**Smart Omega
-
-    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **7.0**KDA
-
--   **Kyle**Team Falcons
-
-    MPL Philippines Season 18October 9, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Starlium Scythe](/images/mlbb/items/3106.webp "Starlium Scythe")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.5**KDA
-
-
 ## How to play Harley
 
 ### Harley combos
@@ -409,7 +314,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Who Harley counters
 
@@ -512,7 +417,7 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Joy, Valir, Melissa and Gord.
+Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Gord.
 
 How do you play Harley?
 
@@ -520,7 +425,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.43% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 13 December 2026.
+48.33% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Harley play?
 
@@ -528,7 +433,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.9%) and wins 48.4%.
+Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.0%) and wins 48.3%.
 
 What is the best build for Harley?
 

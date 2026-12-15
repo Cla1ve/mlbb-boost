@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.53% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.31% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.5%
+50.3%
 
 Pick rate
 
@@ -195,26 +195,6 @@ Assassin
 
 Flicker
 
-### Pro Faramis builds
-
-What MPL players bought in recent games.
-
--   **Aboyy**GEEK
-
-    MPL Indonesia Season 18October 2, 2026
-
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **6.5**KDA
-
-
 ## How to play Faramis
 
 ### Faramis combos
@@ -342,7 +322,7 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who Faramis counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Faramis
 
@@ -421,7 +401,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.53% at Mythical Glory over the last 7 days and 50.35% across all ranks over 30 days, as of 13 December 2026.
+50.31% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Faramis play?
 
@@ -429,7 +409,7 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #120 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.5%.
+Tier D, #120 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.3%.
 
 What is the best build for Faramis?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.45% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.5%
+49.4%
 
 Pick rate
 
@@ -229,55 +229,6 @@ Support
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Hanzo builds
-
-What MPL players bought in recent games.
-
--   **MAYKIDSS**GEEK
-
-    MPL Indonesia Season 18September 5, 2026
-
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **1.5**KDA
-
--   **Hazle**DEWA
-
-    MPL Indonesia Season 18August 28, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **12.0**KDA
-
--   **Alberttt**EVOS
-
-    MPL Indonesia Season 18August 23, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Golden Staff](/images/mlbb/items/2009.webp "Golden Staff")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **13.0**KDA
-
 
 ## How to play Hanzo
 
@@ -505,7 +456,7 @@ Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is availab
 
 What is Hanzo’s win rate right now?
 
-49.45% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 13 December 2026.
+49.36% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -513,7 +464,7 @@ Assassin, played in the jungle.
 
 Is Hanzo strong in the current meta?
 
-Tier D, #95 of 133 heroes and #20 among assassins. In professional games over the last month Hanzo is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 3.2%) and wins 49.5%.
+Tier D, #95 of 133 heroes and #20 among assassins. In professional games over the last month Hanzo is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 3.2%) and wins 49.4%.
 
 What is the best build for Hanzo?
 

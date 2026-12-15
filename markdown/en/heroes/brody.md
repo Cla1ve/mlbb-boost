@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.32% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.35% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.3%
+50.4%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#38**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -192,100 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Brody builds
-
-What MPL players bought in recent games.
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **8.0**KDA
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Master Assassin](/images/mlbb/talents/521.webp "Master Assassin")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **3.0**KDA
-
--   **Shizou**AP BREN
-
-    MPL Philippines Season 18October 4, 2026
-
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Demon Hunter Sword](/images/mlbb/items/2006.webp "Demon Hunter Sword")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **0.3**KDA
-
--   **Savero**ONIC PH
-
-    MPL Philippines Season 18October 2, 2026
-
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **2.0**KDA
-
--   **Cull**Smart Omega
-
-    MPL Philippines Season 18September 20, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **1.3**KDA
-
--   **Cull**Smart Omega
-
-    MPL Philippines Season 18September 20, 2026
-
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Blade of the Heptaseas](/images/mlbb/items/3007.webp "Blade of the Heptaseas")
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Quantum Charge](/images/mlbb/talents/132.webp "Quantum Charge")
-
-    **1.0**KDA
-
 
 ## How to play Brody
 
@@ -507,7 +413,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.32% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 13 December 2026.
+50.35% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Brody play?
 
@@ -515,7 +421,7 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 1.0%) and wins 50.3%.
+Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.0%) and wins 50.4%.
 
 What is the best build for Brody?
 

@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.25% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.16% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.3%
+48.2%
 
 Pick rate
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -195,55 +195,6 @@ Mage
 
 Flicker
 
-### Pro Selena builds
-
-What MPL players bought in recent games.
-
--   **Ryzaa**EVOS
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Mystery Codex](/images/mlbb/items/1101.webp "Mystery Codex")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **3.0**KDA
-
--   **Sionnn**Twisted Minds PH
-
-    MPL Philippines Season 18October 11, 2026
-
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **10.0**KDA
-
--   **Sionnn**Twisted Minds PH
-
-    MPL Philippines Season 18October 11, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Genius Wand](/images/mlbb/items/3111.webp "Genius Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.0**KDA
-
-
 ## How to play Selena
 
 ### Selena combos
@@ -351,7 +302,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Selena counters
 
@@ -388,7 +339,7 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, Ixia, Helcurt, Yve and X.Borg.
+Over the last 30 days the toughest opponents are Benedetta, Ixia, Yve, Helcurt and X.Borg.
 
 How do you play Selena?
 
@@ -396,7 +347,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.25% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 13 December 2026.
+48.16% at Mythical Glory over the last 7 days and 48.67% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Selena play?
 
@@ -404,7 +355,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 2.6%) and wins 48.3%.
+Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 2.6%) and wins 48.2%.
 
 What is the best build for Selena?
 

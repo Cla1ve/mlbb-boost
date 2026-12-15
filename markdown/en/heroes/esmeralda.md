@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.60% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.63% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
-3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -193,70 +193,6 @@ Support
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Esmeralda builds
-
-What MPL players bought in recent games.
-
--   **Zeonn**NAVI
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **2.0**KDA
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Exotic Veil](/images/mlbb/items/2104.webp "Exotic Veil")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **0.7**KDA
-
--   **Nino**AE
-
-    MPL Indonesia Season 18 · Lower Bracket Semi FinalsNovember 6, 2026
-
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **1.7**KDA
-
--   **EMANN**BTR
-
-    MPL Indonesia Season 18 · Round 1 Match 2November 4, 2026
-
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Oracle](/images/mlbb/items/3204.webp "Oracle")
-    -   ![Enchanted Talisman](/images/mlbb/items/2106.webp "Enchanted Talisman")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Support](/images/mlbb/emblems/20008.webp "Support")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **15.0**KDA
-
 
 ## How to play Esmeralda
 
@@ -430,7 +366,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.60% at Mythical Glory over the last 7 days and 47.20% across all ranks over 30 days, as of 13 December 2026.
+46.63% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -438,7 +374,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 1.6%) and wins 46.6%.
+Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 1.6%) and wins 46.6%.
 
 What is the best build for Esmeralda?
 

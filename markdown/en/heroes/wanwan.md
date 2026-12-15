@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 46.75% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 46.49% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+46.5%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Wanwan[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Wanwan build
 
@@ -192,40 +192,6 @@ Marksman
 ![](/images/mlbb/spells/20030.webp)
 
 Inspire
-
-### Pro Wanwan builds
-
-What MPL players bought in recent games.
-
--   **KennzySkie**GEEK
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **5.3**KDA
-
--   **KennzySkie**GEEK
-
-    MPL Indonesia Season 18October 11, 2026
-
-    -   ![Haas's Claws](/images/mlbb/items/3002.webp "Haas's Claws")
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Malefic Gun](/images/mlbb/items/3015.webp "Malefic Gun")
-    -   ![Corrosion Scythe](/images/mlbb/items/2008.webp "Corrosion Scythe")
-    -   ![Regular Spear](/images/mlbb/items/1006.webp "Regular Spear")
-    -   ![Berserker's Fury](/images/mlbb/items/3003.webp "Berserker's Fury")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Swift](/images/mlbb/talents/112.webp "Swift")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **15.0**KDA
-
 
 ## How to play Wanwan
 
@@ -390,7 +356,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-46.75% at Mythical Glory over the last 7 days and 47.23% across all ranks over 30 days, as of 13 December 2026.
+46.49% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -398,7 +364,7 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #117 of 133 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.1%) and wins 46.8%.
+Tier D, #117 of 133 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.1%) and wins 46.5%.
 
 What is the best build for Wanwan?
 

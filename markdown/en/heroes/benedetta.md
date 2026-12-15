@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.33% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.3%
+51.2%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
+1.  **55.0%**![](/images/ranks/Epic.webp)Epic
 2.  **53.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-51.33% at Mythical Glory over the last 7 days and 51.96% across all ranks over 30 days, as of 13 December 2026.
+51.16% at Mythical Glory over the last 7 days and 51.95% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.3%) and wins 51.3%.
+Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.3%) and wins 51.2%.
 
 What is the best build for Benedetta?
 

@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 51.03% win rate, tier B."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 50.87% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.0%
+50.9%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -194,85 +194,6 @@ Mage
 
 Flicker
 
-### Pro Yve builds
-
-What MPL players bought in recent games.
-
--   **Morenooo**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.0**KDA
-
--   **Killuaa**ONIC
-
-    MPL Indonesia Season 18 · Round 1 Match 1November 4, 2026
-
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **6.5**KDA
-
--   **SuperFrince**ONIC PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 22, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **3.0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
-
-    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **10.0**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Philippines Season 18 · PlayoffsOctober 21, 2026
-
-    -   ![Demon Boots](/images/mlbb/items/2308.webp "Demon Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Ice Queen Wand](/images/mlbb/items/3104.webp "Ice Queen Wand")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Agility](/images/mlbb/talents/811.webp "Agility")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **5.0**KDA
-
-
 ## How to play Yve
 
 ### Yve combos
@@ -388,11 +309,11 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 ### Who counters Yve
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
 ### Who Yve counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Yve
 
@@ -453,7 +374,7 @@ She knows that she and her destined nemesis will fight their final battle here.
 
 Who counters Yve in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, X.Borg, Barats, Balmond and Hylos.
+Over the last 30 days the toughest opponents are Lolita, X.Borg, Barats, Balmond and Alice.
 
 How do you play Yve?
 
@@ -461,7 +382,7 @@ Level "Void Blast" first and take the ultimate whenever it is available. Stronge
 
 What is Yve’s win rate right now?
 
-51.03% at Mythical Glory over the last 7 days and 51.36% across all ranks over 30 days, as of 13 December 2026.
+50.87% at Mythical Glory over the last 7 days and 51.33% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Yve play?
 
@@ -469,7 +390,7 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier B, #45 of 133 heroes and #13 among mages. In professional games over the last month Yve is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 51.0%.
+Tier B, #45 of 133 heroes and #13 among mages. In professional games over the last month Yve is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 50.9%.
 
 What is the best build for Yve?
 

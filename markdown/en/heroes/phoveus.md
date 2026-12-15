@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.58% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.57% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Phoveus[All counters](https://boostmlbb.ru/#draft)
@@ -192,56 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Phoveus builds
-
-What MPL players bought in recent games.
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **2.3**KDA
-
--   **Shogun**BTR
-
-    MPL Indonesia Season 18 · Grand FinalsNovember 8, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **0.7**KDA
-
--   **Lutpi**ONIC
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")![Agility](/images/mlbb/talents/811.webp "Agility")![Festival of Blood](/images/mlbb/talents/721.webp "Festival of Blood")
-
-    **7.5**KDA
-
 
 ## How to play Phoveus
 
@@ -464,7 +414,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 48.45% across all ranks over 30 days, as of 13 December 2026.
+48.57% at Mythical Glory over the last 7 days and 48.45% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -472,7 +422,7 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #40 of 133 heroes and #13 among fighters. In professional games over the last month Phoveus is picked or banned in 18.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.6%) and wins 48.6%.
+Tier B, #40 of 133 heroes and #13 among fighters. In professional games over the last month Phoveus is picked or banned in 18.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.6%) and wins 48.6%.
 
 What is the best build for Phoveus?
 

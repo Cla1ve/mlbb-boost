@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 47.97% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 48.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alpha[All counters](https://boostmlbb.ru/#draft)
@@ -230,100 +230,6 @@ Fighter
 
 Retribution
 
-### Pro Alpha builds
-
-What MPL players bought in recent games.
-
--   **Alberttt**EVOS
-
-    MPL Indonesia Season 18October 18, 2026
-
-    -   ![Steel Legplates](/images/mlbb/items/2206.webp "Steel Legplates")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **10.0**KDA
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18October 18, 2026
-
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Agility](/images/mlbb/talents/811.webp "Agility")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.5**KDA
-
--   **Faviannn**RRQ
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.0**KDA
-
--   **Kairi**ONIC
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **1.0**KDA
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18October 11, 2026
-
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Magic Blade](/images/mlbb/items/2005.webp "Magic Blade")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **2.4**KDA
-
--   **Faviannn**RRQ
-
-    MPL Indonesia Season 18October 11, 2026
-
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Windtalker](/images/mlbb/items/3005.webp "Windtalker")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **2.0**KDA
-
-
 ## How to play Alpha
 
 ### Alpha combos
@@ -435,7 +341,7 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 ### Who Alpha counters
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Best teammates for Alpha
 
@@ -524,7 +430,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-47.97% at Mythical Glory over the last 7 days and 48.84% across all ranks over 30 days, as of 13 December 2026.
+48.05% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Alpha play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.89% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.9%
+46.8%
 
 Pick rate
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
--   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -194,41 +194,6 @@ Mage
 
 Purify
 
-### Pro Pharsa builds
-
-What MPL players bought in recent games.
-
--   **Hadji**Team Falcons
-
-    MPL Philippines Season 18 · PlayoffsOctober 25, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **5.5**KDA
-
--   **Sanji**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Lethal Ignition](/images/mlbb/talents/631.webp "Lethal Ignition")
-
-    **9.0**KDA
-
-
 ## How to play Pharsa
 
 ### Pharsa combos
@@ -346,7 +311,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ### Best teammates for Pharsa
 
@@ -381,7 +346,7 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Melissa, Hanabi, Yve and Dyrroth.
+Over the last 30 days the toughest opponents are Lolita, Melissa, Yve, Hanabi and Dyrroth.
 
 How do you play Pharsa?
 
@@ -389,7 +354,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.89% at Mythical Glory over the last 7 days and 47.05% across all ranks over 30 days, as of 13 December 2026.
+46.80% at Mythical Glory over the last 7 days and 47.05% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -397,7 +362,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #103 of 133 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.9%.
+Tier D, #103 of 133 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.8%.
 
 What is the best build for Pharsa?
 

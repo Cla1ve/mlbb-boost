@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,13% побед, тир D."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,09% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -195,41 +195,6 @@ D
 
 Месть
 
-### Сборки профи на Фредрина
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Faviannn**RRQ
-
-    MPL Индонезия, сезон 1818 сентября 2026
-
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-
-    ![Эмблема поддержки](/images/mlbb/emblems/20008.webp "Эмблема поддержки")![Живучесть](/images/mlbb/talents/311.webp "Живучесть")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **11,0**KDA
-
--   **Demonkite**RRQ
-
-    MPL Индонезия, сезон 1814 августа 2026
-
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,0**KDA
-
-
 ## Как играть за Фредрина
 
 ### Комбо Фредрина
@@ -350,7 +315,7 @@ D
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фредрин выигрывает чаще
 
@@ -481,7 +446,7 @@ D
 
 Какой процент побед у Фредрина сейчас?
 
-52,13% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+52,09% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 
@@ -489,7 +454,7 @@ D
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир D, 89-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 1,4%) и выигрывает 52,1%.
+Тир D, 89-е место из 133 героев и 16-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,4%) и выигрывает 52,1%.
 
 Какая сборка на Фредрина лучшая?
 

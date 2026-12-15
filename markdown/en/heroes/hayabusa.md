@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 48.03% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.99% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#68**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#69**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -193,71 +193,6 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Hayabusa builds
-
-What MPL players bought in recent games.
-
--   **K1NGKONG**ONIC PH
-
-    MPL Philippines Season 18October 3, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Ogre Tomahawk](/images/mlbb/items/2002.webp "Ogre Tomahawk")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **5.0**KDA
-
--   **Yazukee**AE
-
-    MPL Indonesia Season 18October 3, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Legion Sword](/images/mlbb/items/2001.webp "Legion Sword")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **2.3**KDA
-
--   **Nnael**BTR
-
-    MPL Indonesia Season 18September 20, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Blade of Despair](/images/mlbb/items/3008.webp "Blade of Despair")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Rose Gold Meteor](/images/mlbb/items/3012.webp "Rose Gold Meteor")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **2.8**KDA
-
--   **Raizen**Smart Omega
-
-    MPL Philippines Season 18September 20, 2026
-
-    -   ![Magic Boots](/images/mlbb/items/2303.webp "Magic Boots")
-    -   ![Hunter Strike](/images/mlbb/items/3009.webp "Hunter Strike")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![Malefic Roar](/images/mlbb/items/3001.webp "Malefic Roar")
-    -   ![Sea Halberd](/images/mlbb/items/3013.webp "Sea Halberd")
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Swift](/images/mlbb/talents/112.webp "Swift")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **2.0**KDA
-
 
 ## How to play Hayabusa
 
@@ -482,7 +417,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-48.03% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 13 December 2026.
+47.99% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -490,7 +425,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #68 of 133 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.7%) and wins 48.0%.
+Tier C, #69 of 133 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.7%) and wins 48.0%.
 
 What is the best build for Hayabusa?
 

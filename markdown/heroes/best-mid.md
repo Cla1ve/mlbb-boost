@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-30 героев · Обновлено 13 декабря
+30 героев · Обновлено 15 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ A
 
 Выбор
 
-0,3%
+0,2%
 
 Баны
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-30,8%
+30,6%
 
 [
 
@@ -205,7 +205,7 @@ A
 
 49,8%
 
-0,3%
+0,2%
 
 0,4%
 
@@ -235,7 +235,7 @@ A
 
 1,6%
 
-30,8%
+30,6%
 
 35,6%
 
@@ -245,7 +245,7 @@ A
 
 A
 
-48,3%
+48,2%
 
 1,3%
 
@@ -259,11 +259,11 @@ A
 
 A
 
-50,1%
+50,3%
 
 1,8%
 
-3,5%
+3,6%
 
 30,0%
 
@@ -287,11 +287,11 @@ A
 
 B
 
-53,3%
+53,2%
 
 1,3%
 
-6,0%
+6,2%
 
 27,6%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-44,0%
+43,8%
 
 0,2%
 
@@ -315,11 +315,11 @@ B
 
 B
 
-52,5%
+52,6%
 
 0,6%
 
-36,1%
+36,2%
 
 9,3%
 
@@ -329,11 +329,11 @@ B
 
 B
 
-53,3%
+53,4%
 
 0,7%
 
-7,4%
+7,3%
 
 14,7%
 
@@ -347,7 +347,7 @@ C
 
 0,9%
 
-2,0%
+2,1%
 
 13,8%
 
@@ -357,7 +357,7 @@ C
 
 B
 
-51,0%
+50,9%
 
 0,1%
 
@@ -371,11 +371,11 @@ B
 
 C
 
-52,7%
+52,6%
 
 2,4%
 
-2,9%
+3,2%
 
 4,8%
 
@@ -385,11 +385,11 @@ C
 
 C
 
-48,0%
+47,9%
 
 1,2%
 
-2,3%
+2,4%
 
 5,2%
 
@@ -403,7 +403,7 @@ C
 
 0,7%
 
-0,1%
+0,2%
 
 5,9%
 
@@ -413,7 +413,7 @@ C
 
 D
 
-48,6%
+48,5%
 
 1,2%
 
@@ -437,20 +437,6 @@ D
 
 18
 
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-D
-
-50,7%
-
-0,9%
-
-1,4%
-
-0,2%
-
-19
-
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
 D
@@ -463,13 +449,27 @@ D
 
 0,4%
 
+19
+
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+
+D
+
+50,7%
+
+0,9%
+
+1,4%
+
+0,2%
+
 20
 
 [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 D
 
-51,3%
+51,4%
 
 0,7%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48,9%
+49,0%
 
 0,6%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-46,9%
+46,8%
 
 0,2%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-51,0%
+50,9%
 
 0,4%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50,5%
+50,3%
 
 0,1%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49,1%
+49,2%
 
 0,3%
 
@@ -571,7 +571,7 @@ D
 
 0,3%
 
-0,1%
+0,2%
 
 —
 
@@ -595,7 +595,7 @@ D
 
 D
 
-46,2%
+46,0%
 
 0,1%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45,5%
+45,6%
 
 0,9%
 
@@ -644,17 +644,17 @@ D
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
 1.  [![](/images/heroes/lolita.webp)Лолита13 из 30](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 30](https://boostmlbb.ru/heroes/fredrinn.html)
-3.  [![](/images/heroes/gloo.webp)Глу5 из 30](https://boostmlbb.ru/heroes/gloo.html)
-4.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
-5.  [![](/images/heroes/odette.webp)Одетта5 из 30](https://boostmlbb.ru/heroes/odette.html)
-6.  [![](/images/heroes/x-borg.webp)Икс.Борг5 из 30](https://boostmlbb.ru/heroes/x-borg.html)
+2.  [![](/images/heroes/alice.webp)Алиса6 из 30](https://boostmlbb.ru/heroes/alice.html)
+3.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 30](https://boostmlbb.ru/heroes/fredrinn.html)
+4.  [![](/images/heroes/gloo.webp)Глу5 из 30](https://boostmlbb.ru/heroes/gloo.html)
+5.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/odette.webp)Одетта5 из 30](https://boostmlbb.ru/heroes/odette.html)
 
 ## Частые вопросы
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 13 декабря 2026 года.
+Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 15 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -662,11 +662,11 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (36,1%), Эйдора (30,8%) и Рафаэль (7,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (36,2%), Эйдора (30,6%) и Рафаэль (7,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-30 из 133 героев на 13 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+30 из 133 героев на 15 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 

@@ -100,7 +100,45 @@ MCT SEA, 4-е место
 
 ## Матчи на M8
 
-Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+17 декабря, 09:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
+
+Bo1
+
+17 декабря, 11:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)
+
+Bo1
+
+17 декабря, 14:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)
+
+Bo1
+
+17 декабря, 16:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/m8/lyon.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
@@ -242,7 +280,7 @@ Meow (линия опыта), HHN (линия опыта), Jowga (лес), Heheh
 
 Когда Saigon Phantom играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч — 17 декабря в 09:10 по Москве против Titan Esports Club AR.
 
 Как Saigon Phantom попала на M8?
 

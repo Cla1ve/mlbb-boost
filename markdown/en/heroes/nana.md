@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.53% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.56% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.5%
+45.6%
 
 Pick rate
 
@@ -397,7 +397,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.53% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 13 December 2026.
+45.56% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,7 +405,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 1.1%) and wins 45.5%.
+Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.1%) and wins 45.6%.
 
 What is the best build for Nana?
 

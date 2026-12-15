@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.4%
+1.5%
 
 Mythical Glory, 7 days
 
@@ -399,7 +399,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Even t
 
 What is Aamon’s win rate right now?
 
-49.15% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 13 December 2026.
+49.15% at Mythical Glory over the last 7 days and 49.35% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Aamon play?
 
@@ -407,7 +407,7 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #93 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 1.4%) and wins 49.1%.
+Tier D, #93 of 133 heroes and #18 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 1.5%) and wins 49.1%.
 
 What is the best build for Aamon?
 

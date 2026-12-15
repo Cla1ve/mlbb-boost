@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
+1.  **51.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -193,41 +193,6 @@ Fighter
 ![](/images/mlbb/spells/20040.webp)
 
 Sprint
-
-### Pro Leomord builds
-
-What MPL players bought in recent games.
-
--   **Yazukee**AE
-
-    MPL Indonesia Season 18October 16, 2026
-
-    -   ![Dagger](/images/mlbb/items/1001.webp "Dagger")
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Queen's Wings](/images/mlbb/items/2208.webp "Queen's Wings")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-
-    ![Assassin](/images/mlbb/emblems/20005.webp "Assassin")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **8.0**KDA
-
--   **Joshuaa**NAVI
-
-    MPL Indonesia Season 18October 3, 2026
-
-    -   ![Endless Battle](/images/mlbb/items/3004.webp "Endless Battle")
-    -   ![War Axe](/images/mlbb/items/2013.webp "War Axe")
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Chastise Pauldron](/images/mlbb/items/3212.webp "Chastise Pauldron")
-    -   ![Brute Force Breastplate](/images/mlbb/items/3208.webp "Brute Force Breastplate")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Marksman](/images/mlbb/emblems/20012.webp "Marksman")![Killing Spree](/images/mlbb/talents/531.webp "Killing Spree")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Seasoned Hunter](/images/mlbb/talents/122.webp "Seasoned Hunter")
-
-    **6.5**KDA
-
 
 ## How to play Leomord
 
@@ -473,7 +438,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 13 December 2026.
+50.12% at Mythical Glory over the last 7 days and 50.04% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Leomord play?
 
@@ -481,7 +446,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #62 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #62 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
 
 What is the best build for Leomord?
 

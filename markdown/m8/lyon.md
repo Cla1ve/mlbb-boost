@@ -88,7 +88,45 @@ MCT Americas, 2-е место
 
 ## Матчи на M8
 
-Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+17 декабря, 10:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)
+
+Bo1
+
+17 декабря, 13:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)
+
+Bo1
+
+17 декабря, 16:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
+
+Bo1
+
+17 декабря, 18:10
+
+Wild Card, группа A
+
+![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
@@ -182,7 +220,7 @@ RR (линия опыта), bestplayer1 (лес), Coleen (мид), Kisler (ли�
 
 Когда LYON играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч — 17 декабря в 10:10 по Москве против Guangzhou Gaming.
 
 Как LYON попала на M8?
 

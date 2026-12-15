@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **47.9%**![](/images/ranks/Legend.webp)Legend
-3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -195,85 +195,6 @@ Mage
 
 Purify
 
-### Pro Kimmy builds
-
-What MPL players bought in recent games.
-
--   **Keven**TLID
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **12.0**KDA
-
--   **Keven**TLID
-
-    MPL Indonesia Season 18 · Lower Bracket FinalsNovember 7, 2026
-
-    -   ![Holy Crystal](/images/mlbb/items/3102.webp "Holy Crystal")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **5.0**KDA
-
--   **Jiizee**NAVI
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")
-
-    **17.0**KDA
-
--   **Drichel**TLID
-
-    MPL Indonesia Season 18 · Upper Bracket FinalsNovember 6, 2026
-
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-    -   ![Wind of Nature](/images/mlbb/items/2011.webp "Wind of Nature")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Thrill](/images/mlbb/talents/111.webp "Thrill")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")
-
-    **7.0**KDA
-
--   **Hijumee**AE
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Knife](/images/mlbb/items/1002.webp "Knife")
-    -   ![Warrior Boots](/images/mlbb/items/2301.webp "Warrior Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Feather of Heaven](/images/mlbb/items/2108.webp "Feather of Heaven")
-    -   ![Concentrated Energy](/images/mlbb/items/3103.webp "Concentrated Energy")
-
-    ![Fighter](/images/mlbb/emblems/20007.webp "Fighter")![Weakness Finder](/images/mlbb/talents/1231.webp "Weakness Finder")![Agility](/images/mlbb/talents/811.webp "Agility")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")
-
-    **5.0**KDA
-
-
 ## How to play Kimmy
 
 ### Kimmy combos
@@ -375,7 +296,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Who Kimmy counters
 
@@ -438,7 +359,7 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Hanzo and Yin.
+Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Yin and Hanzo.
 
 How do you play Kimmy?
 
@@ -446,7 +367,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-47.84% at Mythical Glory over the last 7 days and 47.93% across all ranks over 30 days, as of 13 December 2026.
+47.84% at Mythical Glory over the last 7 days and 47.91% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -454,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 47.8%.
+Tier A, #17 of 133 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.5%) and wins 47.8%.
 
 What is the best build for Kimmy?
 

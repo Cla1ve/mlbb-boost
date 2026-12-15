@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,59% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,52% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,6%
+51,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№80**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№79**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№18**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -230,26 +230,6 @@ D
 
 Возмездие
 
-### Сборки профи на Линга
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Nazara**GEEK
-
-    MPL Индонезия, сезон 1816 августа 2026
-
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Бесконечная битва](/images/mlbb/items/3004.webp "Бесконечная битва")
-
-    ![Эмблема стрелка](/images/mlbb/emblems/20012.webp "Эмблема стрелка")![Убийственный пир](/images/mlbb/talents/531.webp "Убийственный пир")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Опытный охотник](/images/mlbb/talents/122.webp "Опытный охотник")
-
-    **3,0**KDA
-
-
 ## Как играть за Линга
 
 ### Комбо Линга
@@ -356,11 +336,11 @@ D
 
 ### Кто контрит Линга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Линг
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Линг выигрывает чаще
 
@@ -405,7 +385,7 @@ D
 
 Кто контрит Линга в MLBB?
 
-За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Ханзо, Атлас и Сильвана.
+За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Атлас, Ханзо и Сильвана.
 
 Как играть за Линга?
 
@@ -413,7 +393,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,59% в Мифической славе за последние 7 дней и 52,20% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+51,52% в Мифической славе за последние 7 дней и 52,18% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -421,7 +401,7 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 80-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,1% матчей (бан 0,8%) и выигрывает 51,6%.
+Тир D, 79-е место из 133 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,8%) и выигрывает 51,5%.
 
 Какая сборка на Линга лучшая?
 

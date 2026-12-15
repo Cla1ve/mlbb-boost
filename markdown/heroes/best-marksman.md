@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 13 декабря
+23 героя · Обновлено 15 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -135,15 +135,15 @@ A
 
 Победы
 
-55,2%
+55,1%
 
 Выбор
 
-1,1%
+1,2%
 
 Баны
 
-1,1%
+1,3%
 
 [
 
@@ -231,11 +231,11 @@ A
 
 A
 
-55,2%
+55,1%
 
-1,1%
+1,2%
 
-1,1%
+1,3%
 
 39,1%
 
@@ -255,11 +255,25 @@ B
 
 5
 
+[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
+
+B
+
+50,0%
+
+0,9%
+
+0,5%
+
+18,1%
+
+6
+
 [![](/images/heroes/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 
 B
 
-50,3%
+50,4%
 
 1,0%
 
@@ -267,27 +281,13 @@ B
 
 18,0%
 
-6
-
-[![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
-
-B
-
-50,1%
-
-0,9%
-
-0,4%
-
-18,1%
-
 7
 
 [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 C
 
-51,9%
+52,0%
 
 0,4%
 
@@ -319,7 +319,7 @@ C
 
 2,2%
 
-7,6%
+7,9%
 
 2,1%
 
@@ -329,9 +329,9 @@ C
 
 C
 
-50,9%
+50,8%
 
-1,1%
+1,0%
 
 0,2%
 
@@ -343,7 +343,7 @@ C
 
 C
 
-50,1%
+50,0%
 
 1,4%
 
@@ -361,7 +361,7 @@ D
 
 1,5%
 
-1,3%
+1,4%
 
 1,0%
 
@@ -373,9 +373,9 @@ C
 
 48,3%
 
-1,1%
+1,2%
 
-1,4%
+1,5%
 
 3,5%
 
@@ -389,7 +389,7 @@ D
 
 0,7%
 
-0,7%
+0,8%
 
 1,9%
 
@@ -403,7 +403,7 @@ D
 
 0,8%
 
-0,4%
+0,5%
 
 1,1%
 
@@ -413,7 +413,7 @@ D
 
 D
 
-48,2%
+48,3%
 
 0,9%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-46,8%
+46,5%
 
 0,2%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-51,1%
+51,3%
 
 0,3%
 
@@ -535,10 +535,10 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
-2.  [![](/images/heroes/hanabi.webp)Ханаби54,2%](https://boostmlbb.ru/heroes/hanabi.html)
+2.  [![](/images/heroes/hanabi.webp)Ханаби54,3%](https://boostmlbb.ru/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
 4.  [![](/images/heroes/bruno.webp)Бруно52,2%](https://boostmlbb.ru/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 6.  [![](/images/heroes/natan.webp)Натан50,7%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
@@ -556,7 +556,7 @@ D
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир S, 52,6% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 13 декабря 2026 года.
+Обсидия: тир S, 52,6% побед, бан в 66,8% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 15 декабря 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -564,11 +564,11 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (66,8%), Лесли (7,6%) и Ханаби (1,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (66,8%), Лесли (7,9%) и Ханаби (1,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 133 героев на 13 декабря 2026 года. В списке все герои роли «Стрелок».
+23 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 

@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 42.02% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.0%
+41.9%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **45.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.4%**![](/images/ranks/Legend.webp)Legend
 3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
@@ -391,7 +391,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-42.02% at Mythical Glory over the last 7 days and 42.78% across all ranks over 30 days, as of 13 December 2026.
+41.94% at Mythical Glory over the last 7 days and 42.75% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -399,7 +399,7 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier D, #130 of 133 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.2%) and wins 42.0%.
+Tier D, #130 of 133 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.2%) and wins 41.9%.
 
 What is the best build for Lancelot?
 

@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,00% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,98% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -192,70 +192,6 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
-
-### Сборки профи на Руби
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Jowm**TNC Pro Team
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Зимняя корона](/images/mlbb/items/2107.webp "Зимняя корона")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **1,3**KDA
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 1811 октября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Кираса грубой силы](/images/mlbb/items/3208.webp "Кираса грубой силы")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Крылья королевы](/images/mlbb/items/2208.webp "Крылья королевы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Отвага](/images/mlbb/talents/731.webp "Отвага")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")
-
-    **9,0**KDA
-
--   **Sanford**Team Liquid PH
-
-    MPL Филиппины, сезон 1818 сентября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Древняя кираса](/images/mlbb/items/3203.webp "Древняя кираса")
-    -   ![Шипованная броня](/images/mlbb/items/2207.webp "Шипованная броня")
-    -   ![Кристалл здоровья](/images/mlbb/items/1201.webp "Кристалл здоровья")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Отвага](/images/mlbb/talents/731.webp "Отвага")
-
-    **1,8**KDA
-
--   **Said**RRQ
-
-    MPL Индонезия, сезон 186 сентября 2026
-
-    -   ![Прочные сапоги](/images/mlbb/items/2302.webp "Прочные сапоги")
-    -   ![Наплечник наказания](/images/mlbb/items/3212.webp "Наплечник наказания")
-    -   ![Броня неустрашимости](/images/mlbb/items/2205.webp "Броня неустрашимости")
-    -   ![Сияющая броня](/images/mlbb/items/3210.webp "Сияющая броня")
-    -   ![Господство льда](/images/mlbb/items/3206.webp "Господство льда")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Прочность](/images/mlbb/talents/711.webp "Прочность")![Второе дыхание](/images/mlbb/talents/821.webp "Второе дыхание")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **1,7**KDA
-
 
 ## Как играть за Руби
 
@@ -442,7 +378,7 @@ D
 
 Какой процент побед у Руби сейчас?
 
-49,00% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,98% в Мифической славе за последние 7 дней и 49,22% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Руби?
 

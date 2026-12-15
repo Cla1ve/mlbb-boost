@@ -92,7 +92,45 @@ Titles
 
 ## M8 matches
 
-The team starts in the Wild Card in Bangkok on December 17. The group draw on December 14 decides the opponents.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+December 18, 10:10
+
+Wild Card, group B
+
+![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/en/m8/aurevia-team.html)
+
+Bo1
+
+December 18, 12:10
+
+Wild Card, group B
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
+
+Bo1
+
+December 18, 14:10
+
+Wild Card, group B
+
+![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/en/m8/tenacity.html)
+
+Bo1
+
+December 18, 17:10
+
+Wild Card, group B
+
+![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
@@ -192,7 +230,7 @@ Jvckkk (exp lane), Kairo (exp lane), Xerross (jungle), Karnnz (mid), Lrizz (gold
 
 When does Leon Esports TH play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next: December 18 at 10:10 Moscow time against Aurevia Team.
 
 How did Leon Esports TH qualify for M8?
 

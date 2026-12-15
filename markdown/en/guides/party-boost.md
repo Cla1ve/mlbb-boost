@@ -81,73 +81,73 @@ Party
 
 ![](/images/ranks/Epic.webp)Epic
 
-95 ₽
-
 100 ₽
 
-120 ₽
+105 ₽
 
-185 ₽
+125 ₽
+
+200 ₽
 
 ![](/images/ranks/Legend.webp)Legend
 
-95 ₽
-
-100 ₽
-
-120 ₽
-
-185 ₽
-
-![](/images/ranks/Mythic.webp)Mythic placement
-
-165 ₽
-
-185 ₽
-
-205 ₽
-
-335 ₽
-
-![](/images/ranks/Mythic.webp)Mythic
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-240 ₽
-
-![](/images/ranks/Mythical_Honor.webp)Honor
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-255 ₽
-
-![](/images/ranks/Mythical_Glory.webp)Glory
+115 ₽
 
 125 ₽
 
 140 ₽
 
-155 ₽
+225 ₽
 
-295 ₽
+![](/images/ranks/Mythic.webp)Mythic placement
 
-![](/images/ranks/Mythical_Immortal.webp)Immortal
+185 ₽
+
+205 ₽
+
+235 ₽
+
+465 ₽
+
+![](/images/ranks/Mythic.webp)Mythic
 
 135 ₽
 
 145 ₽
 
+165 ₽
+
+335 ₽
+
+![](/images/ranks/Mythical_Honor.webp)Honor
+
+145 ₽
+
+160 ₽
+
+180 ₽
+
+360 ₽
+
+![](/images/ranks/Mythical_Glory.webp)Glory
+
+160 ₽
+
 175 ₽
 
-320 ₽
+215 ₽
+
+375 ₽
+
+![](/images/ranks/Mythical_Immortal.webp)Immortal
+
+175 ₽
+
+185 ₽
+
+225 ₽
+
+400 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=party)
 

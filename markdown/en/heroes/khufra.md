@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.41% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.46% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-55.4%
+55.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.9%
+5.0%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+1.  **55.1%**![](/images/ranks/Epic.webp)Epic
+2.  **54.7%**![](/images/ranks/Legend.webp)Legend
 3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -193,41 +193,6 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Pro Khufra builds
-
-What MPL players bought in recent games.
-
--   **Owgwen**Team Falcons
-
-    MPL Philippines Season 18October 9, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Cursed Helmet](/images/mlbb/items/3201.webp "Cursed Helmet")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **11.0**KDA
-
--   **Owgwen**Team Falcons
-
-    MPL Philippines Season 18October 9, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Thunder Belt](/images/mlbb/items/2212.webp "Thunder Belt")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Athena's Shield](/images/mlbb/items/3205.webp "Athena's Shield")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-    -   ![Ares Belt](/images/mlbb/items/2201.webp "Ares Belt")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Concussive Blast](/images/mlbb/talents/331.webp "Concussive Blast")
-
-    **7.5**KDA
-
 
 ## How to play Khufra
 
@@ -381,7 +346,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.41% at Mythical Glory over the last 7 days and 55.10% across all ranks over 30 days, as of 13 December 2026.
+55.46% at Mythical Glory over the last 7 days and 55.12% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Khufra play?
 
@@ -389,7 +354,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #67 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 4.9%) and wins 55.4%.
+Tier C, #67 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 5.0%) and wins 55.5%.
 
 What is the best build for Khufra?
 

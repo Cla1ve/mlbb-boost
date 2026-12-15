@@ -90,79 +90,79 @@ Party
 
 ![](/images/ranks/Epic.webp)Epic
 
-95 ₽
-
 100 ₽
 
-120 ₽
+105 ₽
 
-185 ₽
+125 ₽
+
+200 ₽
 
 ![](/images/ranks/Legend.webp)Legend
 
-95 ₽
-
-100 ₽
-
-120 ₽
-
-185 ₽
-
-![](/images/ranks/Mythic.webp)Mythic placement
-
-165 ₽
-
-185 ₽
-
-205 ₽
-
-335 ₽
-
-![](/images/ranks/Mythic.webp)Mythic
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-240 ₽
-
-![](/images/ranks/Mythical_Honor.webp)Honor
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-255 ₽
-
-![](/images/ranks/Mythical_Glory.webp)Glory
+115 ₽
 
 125 ₽
 
 140 ₽
 
-155 ₽
+225 ₽
 
-295 ₽
+![](/images/ranks/Mythic.webp)Mythic placement
 
-![](/images/ranks/Mythical_Immortal.webp)Immortal
+185 ₽
+
+205 ₽
+
+235 ₽
+
+465 ₽
+
+![](/images/ranks/Mythic.webp)Mythic
 
 135 ₽
 
 145 ₽
 
+165 ₽
+
+335 ₽
+
+![](/images/ranks/Mythical_Honor.webp)Honor
+
+145 ₽
+
+160 ₽
+
+180 ₽
+
+360 ₽
+
+![](/images/ranks/Mythical_Glory.webp)Glory
+
+160 ₽
+
 175 ₽
 
-320 ₽
+215 ₽
+
+375 ₽
+
+![](/images/ranks/Mythical_Immortal.webp)Immortal
+
+175 ₽
+
+185 ₽
+
+225 ₽
+
+400 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=hero)
 
 ## Hero route examples
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 3,000 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 2,175 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 3,625 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 7,750 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 8,750 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 3,500 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 2,475 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 4,500 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 10,750 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 11,250 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
 
 ## How it differs from other formats
 
@@ -194,6 +194,34 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 ## Hero boost reviews
 
 Latest reviews from our Telegram channel, unedited and in Russian.
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
+
+Отлично сработано, я доволен результатом
+
+HeroСан
+
+Time15ч 42м после оплаты
+
+15 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2405)
 
 Т
 
@@ -251,34 +279,6 @@ Time1д 10ч 14м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2396)
 
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Legend.webp)Легенда II, 5⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Машины, спасибо всем причастным в этом провозе
-
-HeroНана
-
-Time2ч 9м после оплаты
-
-12 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2380)
-
 ## What your hero costs
 
 Pick the Hero format and a goal — the total appears at once.
@@ -293,7 +293,7 @@ The booster raises your account rank playing only the hero you choose. That hero
 
 How much does a hero boost cost?
 
-From 65 ₽ per star in low ranks to 175 ₽ in Mythical Immortal. The calculator shows your route price.
+From 65 ₽ per star in low ranks to 225 ₽ in Mythical Immortal. The calculator shows your route price.
 
 Which heroes can be boosted?
 

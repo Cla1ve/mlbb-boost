@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,67% побед, тир D."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№18**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№80**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№20**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№19**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,8 +63,8 @@ D
 1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кагуру[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -394,7 +394,7 @@ D
 
 Какой процент побед у Кагуры сейчас?
 
-50,67% в Мифической славе за последние 7 дней и 50,67% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+50,74% в Мифической славе за последние 7 дней и 50,70% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -402,7 +402,7 @@ D
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир D, 78-е место из 133 героев и 19-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 1,4%) и выигрывает 50,7%.
+Тир D, 80-е место из 133 героев и 20-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 1,4%) и выигрывает 50,7%.
 
 Какая сборка на Кагуру лучшая?
 

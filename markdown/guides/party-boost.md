@@ -81,73 +81,73 @@ language: ru
 
 ![](/images/ranks/Epic.webp)Эпик
 
-95 ₽
-
 100 ₽
 
-120 ₽
+105 ₽
 
-185 ₽
+125 ₽
+
+200 ₽
 
 ![](/images/ranks/Legend.webp)Легенда
 
-95 ₽
-
-100 ₽
-
-120 ₽
-
-185 ₽
-
-![](/images/ranks/Mythic.webp)Мифическая калибровка
-
-165 ₽
-
-185 ₽
-
-205 ₽
-
-335 ₽
-
-![](/images/ranks/Mythic.webp)Мифик
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-240 ₽
-
-![](/images/ranks/Mythical_Honor.webp)Честь
-
-120 ₽
-
-135 ₽
-
-145 ₽
-
-255 ₽
-
-![](/images/ranks/Mythical_Glory.webp)Слава
+115 ₽
 
 125 ₽
 
 140 ₽
 
-155 ₽
+225 ₽
 
-295 ₽
+![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-![](/images/ranks/Mythical_Immortal.webp)Бессмертный
+185 ₽
+
+205 ₽
+
+235 ₽
+
+465 ₽
+
+![](/images/ranks/Mythic.webp)Мифик
 
 135 ₽
 
 145 ₽
 
+165 ₽
+
+335 ₽
+
+![](/images/ranks/Mythical_Honor.webp)Честь
+
+145 ₽
+
+160 ₽
+
+180 ₽
+
+360 ₽
+
+![](/images/ranks/Mythical_Glory.webp)Слава
+
+160 ₽
+
 175 ₽
 
-320 ₽
+215 ₽
+
+375 ₽
+
+![](/images/ranks/Mythical_Immortal.webp)Бессмертный
+
+175 ₽
+
+185 ₽
+
+225 ₽
+
+400 ₽
 
 [Рассчитать свой заказ](https://boostmlbb.ru/order.html?type=party)
 

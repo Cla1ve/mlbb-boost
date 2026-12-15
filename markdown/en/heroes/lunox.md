@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.98% win rate, tier C."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.99% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -193,56 +193,6 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Pro Lunox builds
-
-What MPL players bought in recent games.
-
--   **Octa**DEWA
-
-    MPL Indonesia Season 18October 17, 2026
-
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **13.0**KDA
-
--   **Hajirin**RRQ
-
-    MPL Indonesia Season 18October 3, 2026
-
-    -   ![Sky Piercer](/images/mlbb/items/2014.webp "Sky Piercer")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")![Inspire](/images/mlbb/talents/611.webp "Inspire")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")
-
-    **2.8**KDA
-
--   **SuperFrince**ONIC PH
-
-    MPL Philippines Season 18August 28, 2026
-
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Magic Necklace](/images/mlbb/items/1103.webp "Magic Necklace")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **7.0**KDA
-
 
 ## How to play Lunox
 
@@ -424,7 +374,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.98% at Mythical Glory over the last 7 days and 52.00% across all ranks over 30 days, as of 13 December 2026.
+51.99% at Mythical Glory over the last 7 days and 52.00% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Lunox play?
 
@@ -432,7 +382,7 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 2.0%) and wins 52.0%.
+Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 2.1%) and wins 52.0%.
 
 What is the best build for Lunox?
 

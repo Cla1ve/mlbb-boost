@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.54% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#79**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#19**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#78**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#18**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -193,56 +193,6 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Pro Vexana builds
-
-What MPL players bought in recent games.
-
--   **Sionnn**Twisted Minds PH
-
-    MPL Philippines Season 18October 8, 2026
-
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Lightning Truncheon](/images/mlbb/items/3110.webp "Lightning Truncheon")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Bargain Hunter](/images/mlbb/talents/621.webp "Bargain Hunter")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **0.8**KDA
-
--   **Minguin**Smart Omega
-
-    MPL Philippines Season 18October 3, 2026
-
-    -   ![Arcane Boots](/images/mlbb/items/2304.webp "Arcane Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Magic Wand](/images/mlbb/items/2101.webp "Magic Wand")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Wilderness Blessing](/images/mlbb/talents/121.webp "Wilderness Blessing")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **6.0**KDA
-
--   **Hadji**Team Falcons
-
-    MPL Philippines Season 18October 3, 2026
-
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Glowing Wand](/images/mlbb/items/3105.webp "Glowing Wand")
-    -   ![Divine Glaive](/images/mlbb/items/3101.webp "Divine Glaive")
-    -   ![Winter Crown](/images/mlbb/items/2107.webp "Winter Crown")
-    -   ![Wishing Lantern](/images/mlbb/items/2112.webp "Wishing Lantern")
-    -   ![Blood Wings](/images/mlbb/items/3108.webp "Blood Wings")
-
-    ![Mage](/images/mlbb/emblems/20006.webp "Mage")![Rupture](/images/mlbb/talents/511.webp "Rupture")![Pull Yourself Together](/images/mlbb/talents/821.webp "Pull Yourself Together")![Impure Rage](/images/mlbb/talents/131.webp "Impure Rage")
-
-    **4.0**KDA
-
 
 ## How to play Vexana
 
@@ -458,7 +408,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.54% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 13 December 2026.
+48.52% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Vexana play?
 
@@ -466,7 +416,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #79 of 133 heroes and #20 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 0.4%) and wins 48.5%.
+Tier D, #78 of 133 heroes and #19 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 0.4%) and wins 48.5%.
 
 What is the best build for Vexana?
 

@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,42% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,50% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-59,4%
+59,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-59,8%
+59,0%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **58,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -72,8 +72,8 @@ S
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -194,99 +194,6 @@ S
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Сборки профи на Машу
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Finn**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **11,0**KDA
-
--   **Finn**BTR
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Нож](/images/mlbb/items/1002.webp "Нож")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")
-
-    **7,5**KDA
-
--   **Lyoni**TLID
-
-    MPL Индонезия, сезон 18 · финал нижней сетки7 ноября 2026
-
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **5,0**KDA
-
--   **Lyoni**TLID
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Обычное копье](/images/mlbb/items/1006.webp "Обычное копье")
-    -   ![Штормовой пояс](/images/mlbb/items/2212.webp "Штормовой пояс")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Ловкость](/images/mlbb/talents/811.webp "Ловкость")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **8,0**KDA
-
--   **Karss**NAVI
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Проворность](/images/mlbb/talents/112.webp "Проворность")![Мастер-убийца](/images/mlbb/talents/521.webp "Мастер-убийца")![Ударная волна](/images/mlbb/talents/331.webp "Ударная волна")
-
-    **6,0**KDA
-
--   **alekk**AE
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 15 ноября 2026
-
-    -   ![Расплавленная субстанция](/images/mlbb/items/2202.webp "Расплавленная субстанция")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Меч охотника на демонов](/images/mlbb/items/2006.webp "Меч охотника на демонов")
-    -   ![Защитный шлем](/images/mlbb/items/3202.webp "Защитный шлем")
-    -   ![Коса коррозии](/images/mlbb/items/2008.webp "Коса коррозии")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема танка](/images/mlbb/emblems/20003.webp "Эмблема танка")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Благословение природы](/images/mlbb/talents/121.webp "Благословение природы")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **2,0**KDA
-
 
 ## Как играть за Машу
 
@@ -446,7 +353,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 ### Кто контрит Машу
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### Кого контрит Маша
 
@@ -487,7 +394,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Кто контрит Машу в MLBB?
 
-За последние 30 дней Машу чаще всего обыгрывают Лесли, Эйдора, Эймон, Чичи и Джонсон.
+За последние 30 дней Машу чаще всего обыгрывают Лесли, Эйдора, Эймон, Джонсон и Чичи.
 
 Как играть за Машу?
 
@@ -495,7 +402,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Какой процент побед у Маши сейчас?
 
-59,42% в Мифической славе за последние 7 дней и 58,64% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+59,50% в Мифической славе за последние 7 дней и 58,67% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
@@ -503,7 +410,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 65,8% матчей (бан 59,8%) и выигрывает 59,4%.
+Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 65,0% матчей (бан 59,0%) и выигрывает 59,5%.
 
 Какая сборка на Машу лучшая?
 

@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1381 Reviews
+1384 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1381 published reviews with screenshots
+1384 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,87 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1381 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1384 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+V
+
+Booster
+
+VlapTzy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 640⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 655⭐
+
+Все очень быстро и с отличными оценками
+
+Time4ч 55м после оплаты
+
+15 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2407)
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
+
+Отлично сработано, я доволен результатом
+
+HeroСан
+
+Time15ч 42м после оплаты
+
+15 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2405)
+
+B
+
+Booster
+
+britanskiy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 454⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 500⭐
+
+В принципе пойдет
+
+Time1д 4ч 31м после оплаты
+
+15 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2403)
 
 V
 
@@ -1554,85 +1634,3 @@ Time4д 4ч 52м после оплаты
 18 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2264)
-
-Д
-
-Booster
-
-Дайтона
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 105⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 155⭐
-
-Второй раз купил буст. Сделали ещё лучше, чем в первый, все поставленные задачи выполнены. Крутой бустер.
-
-HeroЛюнокс
-
-Time1д 10ч 35м после оплаты
-
-17 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2262)
-
-C
-
-Booster
-
-Chenger
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 141⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 148⭐
-
-Приятный вежливый бустер, работой доволен
-
-HeroХарли
-
-Time6ч 59м после оплаты
-
-17 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2260)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 555⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 1111⭐
-
-лучший, спасибо)
-
-Time18д 6ч 13м после оплаты
-
-17 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2259)

@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,16% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,14% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-55,2%
+55,1%
 
 Выбор
 
-1,1%
+1,2%
 
 Баны
 
-1,1%
+1,3%
 
 Мифическая слава, 7 дней
 
@@ -60,7 +60,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Бруно
 
@@ -192,101 +192,6 @@ A
 ![](/images/mlbb/spells/20060.webp)
 
 Эгида
-
-### Сборки профи на Бруно
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · гранд-финал8 ноября 2026
-
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **7,0**KDA
-
--   **Zeonn**NAVI
-
-    MPL Индонезия, сезон 18 · финал верхней сетки6 ноября 2026
-
-    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Говорящий с ветром](/images/mlbb/items/3005.webp "Говорящий с ветром")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **7,0**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Ботинки демона](/images/mlbb/items/2308.webp "Ботинки демона")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Кистень грабителя](/images/mlbb/items/2003.webp "Кистень грабителя")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **3,5**KDA
-
--   **Savero**ONIC PH
-
-    MPL Филиппины, сезон 18 · плей-офф23 октября 2026
-
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Кинжал](/images/mlbb/items/1001.webp "Кинжал")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **1,0**KDA
-
--   **Cull**Smart Omega
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Копье Великого дракона](/images/mlbb/items/3014.webp "Копье Великого дракона")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **11,0**KDA
-
--   **Cull**Smart Omega
-
-    MPL Филиппины, сезон 18 · плей-офф21 октября 2026
-
-    -   ![Когти Хааса](/images/mlbb/items/3002.webp "Когти Хааса")
-    -   ![Сапоги воина](/images/mlbb/items/2301.webp "Сапоги воина")
-    -   ![Ярость берсерка](/images/mlbb/items/3003.webp "Ярость берсерка")
-    -   ![Губительный пулемет](/images/mlbb/items/3015.webp "Губительный пулемет")
-    -   ![Ветер природы](/images/mlbb/items/2011.webp "Ветер природы")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема бойца](/images/mlbb/emblems/20007.webp "Эмблема бойца")![Фатальность](/images/mlbb/talents/1211.webp "Фатальность")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Квантовый заряд](/images/mlbb/talents/132.webp "Квантовый заряд")
-
-    **5,0**KDA
-
 
 ## Как играть за Бруно
 
@@ -502,7 +407,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,16% в Мифической славе за последние 7 дней и 54,27% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+55,14% в Мифической славе за последние 7 дней и 54,29% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -510,7 +415,7 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,3% матчей (бан 1,1%) и выигрывает 55,2%.
+Тир A, 20-е место из 133 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,1% игр; в Мифической славе за 7 дней герой попадает в драфт 13,1% матчей (бан 1,3%) и выигрывает 55,1%.
 
 Какая сборка на Бруно лучшая?
 

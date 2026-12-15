@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,31% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,16% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -17,11 +17,11 @@ C
 
 Победы
 
-48,3%
+48,2%
 
 Выбор
 
-0,3%
+0,2%
 
 Баны
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№15**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **45,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -68,8 +68,8 @@ C
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
@@ -192,101 +192,6 @@ C
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Сборки профи на Харита
-
-Что собирали игроки MPL в недавних матчах.
-
--   **Arfy**AE
-
-    MPL Индонезия, сезон 18 · полуфинал нижней сетки6 ноября 2026
-
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")
-
-    **1,0**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Загадочный сосуд](/images/mlbb/items/1105.webp "Загадочный сосуд")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,0**KDA
-
--   **Keven**TLID
-
-    MPL Индонезия, сезон 18 · раунд 2, матч 25 ноября 2026
-
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,0**KDA
-
--   **Teddy**Team Liquid PH
-
-    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
-
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **12,0**KDA
-
--   **Teddy**Team Liquid PH
-
-    MPL Филиппины, сезон 18 · плей-офф24 октября 2026
-
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Оракул](/images/mlbb/items/3204.webp "Оракул")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Кровавые крылья](/images/mlbb/items/3108.webp "Кровавые крылья")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **8,0**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Филиппины, сезон 18 · плей-офф22 октября 2026
-
-    -   ![Священный кристалл](/images/mlbb/items/3102.webp "Священный кристалл")
-    -   ![Магические ботинки](/images/mlbb/items/2303.webp "Магические ботинки")
-    -   ![Старлиумовая коса](/images/mlbb/items/3106.webp "Старлиумовая коса")
-    -   ![Райское перо](/images/mlbb/items/2108.webp "Райское перо")
-    -   ![Божественный меч](/images/mlbb/items/3101.webp "Божественный меч")
-    -   ![Концентрированная энергия](/images/mlbb/items/3103.webp "Концентрированная энергия")
-
-    ![Эмблема мага](/images/mlbb/emblems/20006.webp "Эмблема мага")![Вдохновение](/images/mlbb/talents/611.webp "Вдохновение")![Охотник за скидками](/images/mlbb/talents/621.webp "Охотник за скидками")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **6,0**KDA
-
 
 ## Как играть за Харита
 
@@ -416,7 +321,7 @@ C
 
 ### Кто контрит Харита
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Харит
 
@@ -455,7 +360,7 @@ C
 
 Кто контрит Харита в MLBB?
 
-За последние 30 дней Харита чаще всего обыгрывают Лолита, Ив, Джонсон, Карина и Лапу-Лапу.
+За последние 30 дней Харита чаще всего обыгрывают Лолита, Джонсон, Ив, Карина и Лапу-Лапу.
 
 Как играть за Харита?
 
@@ -463,7 +368,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-48,31% в Мифической славе за последние 7 дней и 47,79% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+48,16% в Мифической славе за последние 7 дней и 47,80% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -471,7 +376,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 50-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 48,3%.
+Тир C, 51-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,2%.
 
 Какая сборка на Харита лучшая?
 

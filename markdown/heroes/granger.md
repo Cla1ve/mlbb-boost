@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,18% побед, тир D."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -25,7 +25,7 @@ D
 
 Баны
 
-1,3%
+1,4%
 
 Мифическая слава, 7 дней
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Грейнджера
 
@@ -156,41 +156,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Сборки профи на Грейнджера
-
-Что собирали игроки MPL в недавних матчах.
-
--   **EMANN**BTR
-
-    MPL Индонезия, сезон 1812 сентября 2026
-
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Бессмертие](/images/mlbb/items/3207.webp "Бессмертие")
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Топор войны](/images/mlbb/items/2013.webp "Топор войны")
-    -   ![Трезубец](/images/mlbb/items/3013.webp "Трезубец")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **4,5**KDA
-
--   **Domeng**Aurora Gaming
-
-    MPL Филиппины, сезон 1823 августа 2026
-
-    -   ![Удар охотника](/images/mlbb/items/3009.webp "Удар охотника")
-    -   ![Сапоги-скороходы](/images/mlbb/items/2306.webp "Сапоги-скороходы")
-    -   ![Пронзающий небеса](/images/mlbb/items/2014.webp "Пронзающий небеса")
-    -   ![Злобный рык](/images/mlbb/items/3001.webp "Злобный рык")
-    -   ![Клинок отчаяния](/images/mlbb/items/3008.webp "Клинок отчаяния")
-    -   ![Золотой метеор](/images/mlbb/items/3012.webp "Золотой метеор")
-
-    ![Эмблема убийцы](/images/mlbb/emblems/20005.webp "Эмблема убийцы")![Трепет](/images/mlbb/talents/111.webp "Трепет")![Кровавое пиршество](/images/mlbb/talents/721.webp "Кровавое пиршество")![Нечестивая ярость](/images/mlbb/talents/131.webp "Нечестивая ярость")
-
-    **3,5**KDA
-
 
 ## Как играть за Грейнджера
 
@@ -387,7 +352,7 @@ D
 
 Какой процент побед у Грейнджера сейчас?
 
-44,18% в Мифической славе за последние 7 дней и 42,91% на всех рангах за 30 дней, данные на 13 декабря 2026 года.
+44,21% в Мифической славе за последние 7 дней и 42,93% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -395,7 +360,7 @@ D
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир D, 64-е место из 133 героев и 12-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 16,1% матчей (бан 1,3%) и выигрывает 44,2%.
+Тир D, 64-е место из 133 героев и 12-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 1,4%) и выигрывает 44,2%.
 
 Какая сборка на Грейнджера лучшая?
 

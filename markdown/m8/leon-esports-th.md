@@ -92,7 +92,45 @@ MSL Thailand S2, чемпион
 
 ## Матчи на M8
 
-Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+18 декабря, 10:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
+
+Bo1
+
+18 декабря, 12:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
+
+Bo1
+
+18 декабря, 14:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
+
+Bo1
+
+18 декабря, 17:10
+
+Wild Card, группа B
+
+![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
@@ -192,7 +230,7 @@ Jvckkk (линия опыта), Kairo (линия опыта), Xerross (лес),
 
 Когда Leon Esports TH играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч — 18 декабря в 10:10 по Москве против Aurevia Team.
 
 Как Leon Esports TH попала на M8?
 

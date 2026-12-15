@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.75% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.80% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-57.4%
+57.3%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **55.8%**![](/images/ranks/Epic.webp)Epic
 2.  **55.1%**![](/images/ranks/Legend.webp)Legend
-3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
@@ -193,40 +193,6 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Pro Belerick builds
-
-What MPL players bought in recent games.
-
--   **Aprho**NAVI
-
-    MPL Indonesia Season 18 · Round 2 Match 1November 5, 2026
-
-    -   ![Hero's Ring](/images/mlbb/items/1205.webp "Hero's Ring")
-    -   ![Rapid Boots](/images/mlbb/items/2306.webp "Rapid Boots")
-    -   ![Antique Cuirass](/images/mlbb/items/3203.webp "Antique Cuirass")
-    -   ![Guardian Helmet](/images/mlbb/items/3202.webp "Guardian Helmet")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")![Vitality](/images/mlbb/talents/311.webp "Vitality")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")
-
-    **12.0**KDA
-
--   **Jaypee**Team Liquid PH
-
-    MPL Philippines Season 18 · PlayoffsOctober 24, 2026
-
-    -   ![Tough Boots](/images/mlbb/items/2302.webp "Tough Boots")
-    -   ![Radiant Armor](/images/mlbb/items/3210.webp "Radiant Armor")
-    -   ![Dominance Ice](/images/mlbb/items/3206.webp "Dominance Ice")
-    -   ![Blade Armor](/images/mlbb/items/2207.webp "Blade Armor")
-    -   ![Immortality](/images/mlbb/items/3207.webp "Immortality")
-
-    ![Tank](/images/mlbb/emblems/20003.webp "Tank")![Firmness](/images/mlbb/talents/711.webp "Firmness")![Tenacity](/images/mlbb/talents/321.webp "Tenacity")![Brave Smite](/images/mlbb/talents/731.webp "Brave Smite")
-
-    **11.0**KDA
-
 
 ## How to play Belerick
 
@@ -391,7 +357,7 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.75% at Mythical Glory over the last 7 days and 52.03% across all ranks over 30 days, as of 13 December 2026.
+50.80% at Mythical Glory over the last 7 days and 52.05% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Belerick play?
 
@@ -399,7 +365,7 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.3% of matches (banned in 57.4%) and wins 50.8%.
+Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.1% of matches (banned in 57.3%) and wins 50.8%.
 
 What is the best build for Belerick?
 

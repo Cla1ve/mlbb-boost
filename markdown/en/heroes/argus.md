@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.3%**![](/images/ranks/Epic.webp)Epic
+1.  **55.2%**![](/images/ranks/Epic.webp)Epic
 2.  **56.5%**![](/images/ranks/Legend.webp)Legend
 3.  **57.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.39% at Mythical Glory over the last 7 days and 57.17% across all ranks over 30 days, as of 13 December 2026.
+57.39% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 15 December 2026.
 
 What role and lane does Argus play?
 
@@ -553,7 +553,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 0.9%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.9%) and wins 57.4%.
 
 What is the best build for Argus?
 
