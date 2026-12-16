@@ -63,9 +63,9 @@ D
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -322,7 +322,7 @@ D
 
 ### Кого контрит Фарамис
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Фарамис выигрывает чаще
 
@@ -401,7 +401,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-50,31% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+50,31% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 

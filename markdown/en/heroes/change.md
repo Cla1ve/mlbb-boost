@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -318,7 +318,7 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 ### Who counters Chang'e
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
 ### Who Chang'e counters
 
@@ -363,7 +363,7 @@ Even then, the Great Dragon felt compelled to give Chang'e, his precious Crescen
 
 Who counters Chang'e in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Gatotkaca, Balmond, X.Borg and Martis.
+Over the last 30 days the toughest opponents are Diggie, Gatotkaca, X.Borg, Balmond and Martis.
 
 How do you play Chang'e?
 
@@ -371,7 +371,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.21% at Mythical Glory over the last 7 days and 48.17% across all ranks over 30 days, as of 15 December 2026.
+46.21% at Mythical Glory over the last 7 days and 48.16% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Chang'e play?
 

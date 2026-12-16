@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
@@ -411,7 +411,7 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 ### Who Freya counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Best teammates for Freya
 
@@ -472,11 +472,11 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-53.24% at Mythical Glory over the last 7 days and 51.02% across all ranks over 30 days, as of 15 December 2026.
+53.24% at Mythical Glory over the last 7 days and 51.08% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (60%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (59%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 

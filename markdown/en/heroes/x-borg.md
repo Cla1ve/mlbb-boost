@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -317,7 +317,7 @@ New: Damage Dealt +4%
 
 ### Who X.Borg counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Best teammates for X.Borg
 
@@ -400,7 +400,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-48.90% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 15 December 2026.
+48.90% at Mythical Glory over the last 7 days and 49.81% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does X.Borg play?
 

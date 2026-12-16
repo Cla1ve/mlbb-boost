@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **45.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.4%**![](/images/ranks/Legend.webp)Legend
-3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -306,7 +306,7 @@ Lancelot has not changed on the live server since November 4, 2025.
 
 ### Who counters Lancelot
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Lancelot
 
@@ -383,7 +383,7 @@ As brutal wars were waged throughout the Land of Dawn, the Blade of Roses was ab
 
 Who counters Lancelot in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Yin, Alpha, Baxia and Johnson.
+Over the last 30 days the toughest opponents are Atlas, Yin, Alpha, Baxia and X.Borg.
 
 How do you play Lancelot?
 
@@ -391,7 +391,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-41.94% at Mythical Glory over the last 7 days and 42.75% across all ranks over 30 days, as of 15 December 2026.
+41.94% at Mythical Glory over the last 7 days and 42.72% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lancelot play?
 

@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+1.  **54.9%**![](/images/ranks/Epic.webp)Epic
 2.  **55.4%**![](/images/ranks/Legend.webp)Legend
-3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **55.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
 
@@ -306,7 +306,7 @@ To balance this, we've reduced the shield effect granted to allies.
 
 ### Who Lolita counters
 
-[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ### Best teammates for Lolita
 
@@ -417,7 +417,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.70% at Mythical Glory over the last 7 days and 53.80% across all ranks over 30 days, as of 15 December 2026.
+53.70% at Mythical Glory over the last 7 days and 53.85% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lolita play?
 

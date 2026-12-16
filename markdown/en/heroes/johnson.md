@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **53.6%**![](/images/ranks/Epic.webp)Epic
 2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Johnson[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -297,11 +297,11 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Johnson
 
@@ -382,7 +382,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Yin and Valentina.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
 
 How do you play Johnson?
 
@@ -390,7 +390,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-47.89% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 15 December 2026.
+47.89% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Johnson play?
 

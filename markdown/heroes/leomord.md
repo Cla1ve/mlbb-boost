@@ -329,7 +329,7 @@ C
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Леоморд выигрывает чаще
 
@@ -438,7 +438,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 50,04% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+50,12% в Мифической славе за последние 7 дней и 50,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 

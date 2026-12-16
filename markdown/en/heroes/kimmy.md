@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Kimmy counters
 
@@ -359,7 +359,7 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Yin and Hanzo.
+Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Hilda and Yin.
 
 How do you play Kimmy?
 
@@ -367,7 +367,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-47.84% at Mythical Glory over the last 7 days and 47.91% across all ranks over 30 days, as of 15 December 2026.
+47.84% at Mythical Glory over the last 7 days and 47.89% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Kimmy play?
 

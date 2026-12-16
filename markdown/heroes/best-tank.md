@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие танки MLBB
 
-25 героев · Обновлено 15 декабря
+25 героев · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -566,7 +566,7 @@ D
 2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
 3.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
 4.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Атлас53,0%](https://boostmlbb.ru/heroes/atlas.html)
+5.  [![](/images/heroes/atlas.webp)Атлас53,1%](https://boostmlbb.ru/heroes/atlas.html)
 6.  [![](/images/heroes/johnson.webp)Джонсон51,7%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Кто обыгрывает танков
@@ -584,7 +584,7 @@ D
 
 Кто лучший танк в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 15 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 
@@ -596,7 +596,7 @@ D
 
 Сколько танков в Mobile Legends?
 
-25 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Танк».
+25 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Танк».
 
 Какие предметы чаще всего собирают на танках?
 

@@ -63,9 +63,9 @@ Mythical Glory, 7 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
 
@@ -322,7 +322,7 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who Faramis counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Faramis
 
@@ -401,7 +401,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.31% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 15 December 2026.
+50.31% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Faramis play?
 

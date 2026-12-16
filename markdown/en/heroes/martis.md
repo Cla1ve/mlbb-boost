@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
@@ -321,7 +321,7 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who counters Martis
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Martis counters
 
@@ -358,7 +358,7 @@ No one knows how many years passed before Martis reached the final secret world,
 
 Who counters Martis in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Harith.
+Over the last 30 days the toughest opponents are Saber, Moskov, Chip, Khufra and Harith.
 
 How do you play Martis?
 
@@ -366,7 +366,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.68% at Mythical Glory over the last 7 days and 47.23% across all ranks over 30 days, as of 15 December 2026.
+47.68% at Mythical Glory over the last 7 days and 47.23% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Martis play?
 

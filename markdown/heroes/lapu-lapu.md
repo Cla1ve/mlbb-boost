@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -340,7 +340,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -407,7 +407,7 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Пополь и Купа и Аргус.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Аргус и Пополь и Купа.
 
 Как играть за Лапу-Лапу?
 
@@ -415,7 +415,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,14% в Мифической славе за последние 7 дней и 47,70% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+47,14% в Мифической славе за последние 7 дней и 47,70% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 

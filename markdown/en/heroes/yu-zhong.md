@@ -382,7 +382,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.71% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 15 December 2026.
+48.71% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Yu Zhong play?
 

@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **46.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **45.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
 
@@ -296,7 +296,7 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who Baxia counters
 
-[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Best teammates for Baxia
 
@@ -341,7 +341,7 @@ Level "Shield of Spirit" first and take the ultimate whenever it is available. E
 
 What is Baxia’s win rate right now?
 
-45.44% at Mythical Glory over the last 7 days and 45.92% across all ranks over 30 days, as of 15 December 2026.
+45.44% at Mythical Glory over the last 7 days and 45.91% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Baxia play?
 

@@ -63,7 +63,7 @@ S
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -411,7 +411,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 ### Кого контрит Фрейя
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Фрейя выигрывает чаще
 
@@ -472,11 +472,11 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Какой процент побед у Фрейи сейчас?
 
-53,24% в Мифической славе за последние 7 дней и 51,02% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+53,24% в Мифической славе за последние 7 дней и 51,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
-Боец, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (60%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (59%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Фрейю в текущей мете?
 

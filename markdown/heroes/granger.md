@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **43,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **41,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **41,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **40,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **41,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -259,7 +259,7 @@ D
 
 ### Кто контрит Грейнджера
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Грейнджер
 
@@ -344,7 +344,7 @@ D
 
 Кто контрит Грейнджера в MLBB?
 
-За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Люнокс и Иксия.
+За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Люнокс и Ив.
 
 Как играть за Грейнджера?
 
@@ -352,7 +352,7 @@ D
 
 Какой процент побед у Грейнджера сейчас?
 
-44,21% в Мифической славе за последние 7 дней и 42,93% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+44,21% в Мифической славе за последние 7 дней и 42,95% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 

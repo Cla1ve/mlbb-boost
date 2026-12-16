@@ -425,7 +425,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.98% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 15 December 2026.
+49.98% at Mythical Glory over the last 7 days and 49.66% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Kaja play?
 

@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB heroes for beginners
 
-34 heroes · Updated 15 December
+34 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-56.3%
+56.2%
 
 Difficulty
 
@@ -85,7 +85,7 @@ Win, Epic
 
 Win, Legend
 
-55.1%
+55.2%
 
 Difficulty
 
@@ -139,7 +139,7 @@ Win, Epic
 
 Win, Legend
 
-54.6%
+54.5%
 
 Difficulty
 
@@ -185,7 +185,7 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
-1.  [![](/images/heroes/belerick.webp)Belerick55.4%](https://boostmlbb.ru/en/heroes/belerick.html)
+1.  [![](/images/heroes/belerick.webp)Belerick55.5%](https://boostmlbb.ru/en/heroes/belerick.html)
 2.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Carmilla54.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
@@ -217,7 +217,7 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel55.9%](https://boostmlbb.ru/en/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Marcel55.8%](https://boostmlbb.ru/en/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Floryn55.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur54.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Carmilla54.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
@@ -246,7 +246,7 @@ support
 
 55.4%
 
-56.3%
+56.2%
 
 0.3%
 
@@ -258,7 +258,7 @@ tank
 
 55.8%
 
-55.1%
+55.2%
 
 1.6%
 
@@ -270,7 +270,7 @@ support
 
 55.8%
 
-54.6%
+54.5%
 
 1.0%
 
@@ -282,7 +282,7 @@ marksman
 
 54.5%
 
-54.4%
+54.5%
 
 2.5%
 
@@ -304,7 +304,7 @@ tank, support
 
 30
 
-53.7%
+53.6%
 
 54.8%
 
@@ -318,7 +318,7 @@ mage
 
 54.1%
 
-54.0%
+53.9%
 
 1.3%
 
@@ -328,7 +328,7 @@ tank, support
 
 10
 
-53.8%
+53.7%
 
 54.2%
 
@@ -342,7 +342,7 @@ tank, fighter
 
 52.5%
 
-55.5%
+55.4%
 
 0.5%
 
@@ -402,7 +402,7 @@ marksman
 
 51.8%
 
-52.4%
+52.3%
 
 2.0%
 
@@ -424,7 +424,7 @@ support
 
 30
 
-51.2%
+51.1%
 
 51.5%
 
@@ -448,9 +448,21 @@ tank
 
 30
 
-51.3%
+51.2%
 
 51.2%
+
+0.3%
+
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+fighter
+
+30
+
+51.9%
+
+50.5%
 
 0.3%
 
@@ -462,7 +474,7 @@ tank, fighter
 
 50.9%
 
-51.6%
+51.5%
 
 0.3%
 
@@ -478,25 +490,13 @@ mage
 
 1.6%
 
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-fighter
-
-30
-
-51.9%
-
-50.5%
-
-0.3%
-
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
 marksman
 
 30
 
-50.2%
+50.1%
 
 51.9%
 
@@ -508,7 +508,7 @@ fighter
 
 20
 
-50.5%
+50.4%
 
 51.2%
 
@@ -532,7 +532,7 @@ marksman
 
 30
 
-50.2%
+50.1%
 
 50.4%
 
@@ -570,7 +570,7 @@ fighter
 
 49.8%
 
-50.1%
+50.0%
 
 1.4%
 
@@ -594,7 +594,7 @@ fighter
 
 49.5%
 
-49.9%
+49.8%
 
 0.6%
 
@@ -616,9 +616,9 @@ marksman
 
 30
 
-49.3%
+49.4%
 
-49.9%
+49.8%
 
 0.8%
 

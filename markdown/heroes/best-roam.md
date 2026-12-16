@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие роумеры MLBB
 
-34 героя · Обновлено 15 декабря
+34 героя · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -693,13 +693,13 @@ D
 3.  [![](/images/heroes/rafaela.webp)Рафаэль54,4%](https://boostmlbb.ru/heroes/rafaela.html)
 4.  [![](/images/heroes/floryn.webp)Флорин54,2%](https://boostmlbb.ru/heroes/floryn.html)
 5.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
-6.  [![](/images/heroes/atlas.webp)Атлас53,0%](https://boostmlbb.ru/heroes/atlas.html)
+6.  [![](/images/heroes/atlas.webp)Атлас53,1%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Кто обыгрывает роумеров
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/johnson.webp)Джонсон9 из 34](https://boostmlbb.ru/heroes/johnson.html)
+1.  [![](/images/heroes/johnson.webp)Джонсон8 из 34](https://boostmlbb.ru/heroes/johnson.html)
 2.  [![](/images/heroes/alice.webp)Алиса6 из 34](https://boostmlbb.ru/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Сабер6 из 34](https://boostmlbb.ru/heroes/saber.html)
 4.  [![](/images/heroes/helcurt.webp)Хелкарт5 из 34](https://boostmlbb.ru/heroes/helcurt.html)
@@ -710,7 +710,7 @@ D
 
 Кто лучший роумер в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 15 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди роумеров?
 
@@ -722,7 +722,7 @@ D
 
 Сколько роумеров в Mobile Legends?
 
-34 из 133 героев на 15 декабря 2026 года. В списке все, кто играет роум по данным игры.
+34 из 133 героев на 16 декабря 2026 года. В списке все, кто играет роум по данным игры.
 
 Какие предметы чаще всего собирают на роумерах?
 

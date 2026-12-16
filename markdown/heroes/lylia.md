@@ -60,9 +60,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ A
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -318,7 +318,7 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Кого контрит Лилия
 
@@ -369,7 +369,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Гатоткача и Алиса.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Баксий и Гатоткача.
 
 Как играть за Лилию?
 
@@ -377,7 +377,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,68% в Мифической славе за последние 7 дней и 48,70% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+47,68% в Мифической славе за последние 7 дней и 48,68% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 

@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB junglers
 
-36 heroes · Updated 15 December
+36 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -717,28 +717,28 @@ The three core items of every hero’s most common build. Spell: Retribution on 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/ling.webp)Ling53.5%](https://boostmlbb.ru/en/heroes/ling.html)
-2.  [![](/images/heroes/natalia.webp)Natalia52.3%](https://boostmlbb.ru/en/heroes/natalia.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-4.  [![](/images/heroes/aulus.webp)Aulus51.8%](https://boostmlbb.ru/en/heroes/aulus.html)
-5.  [![](/images/heroes/bane.webp)Bane51.7%](https://boostmlbb.ru/en/heroes/bane.html)
+2.  [![](/images/heroes/natalia.webp)Natalia52.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+4.  [![](/images/heroes/bane.webp)Bane51.8%](https://boostmlbb.ru/en/heroes/bane.html)
+5.  [![](/images/heroes/aulus.webp)Aulus51.7%](https://boostmlbb.ru/en/heroes/aulus.html)
 6.  [![](/images/heroes/hanzo.webp)Hanzo50.6%](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ## Who beats junglers
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/x-borg.webp)X.Borg9 of 36](https://boostmlbb.ru/en/heroes/x-borg.html)
-2.  [![](/images/heroes/natalia.webp)Natalia8 of 36](https://boostmlbb.ru/en/heroes/natalia.html)
-3.  [![](/images/heroes/saber.webp)Saber8 of 36](https://boostmlbb.ru/en/heroes/saber.html)
+1.  [![](/images/heroes/x-borg.webp)X.Borg10 of 36](https://boostmlbb.ru/en/heroes/x-borg.html)
+2.  [![](/images/heroes/saber.webp)Saber9 of 36](https://boostmlbb.ru/en/heroes/saber.html)
+3.  [![](/images/heroes/natalia.webp)Natalia8 of 36](https://boostmlbb.ru/en/heroes/natalia.html)
 4.  [![](/images/heroes/alice.webp)Alice5 of 36](https://boostmlbb.ru/en/heroes/alice.html)
 5.  [![](/images/heroes/gloo.webp)Gloo5 of 36](https://boostmlbb.ru/en/heroes/gloo.html)
-6.  [![](/images/heroes/yve.webp)Yve5 of 36](https://boostmlbb.ru/en/heroes/yve.html)
+6.  [![](/images/heroes/chip.webp)Chip4 of 36](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Frequently asked questions
 
 Who is the best jungler in MLBB right now?
 
-Hirara: tier S, 50.0% win rate, banned in 82.8% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 15 December 2026.
+Hirara: tier S, 50.0% win rate, banned in 82.8% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 16 December 2026.
 
 Which of the junglers should a beginner pick?
 
@@ -750,7 +750,7 @@ Hirara (82.8%), Sun (61.6%) and Nolan (47.8%). That is the share of Mythical Glo
 
 How many junglers are there in Mobile Legends?
 
-36 of 133 heroes as of 15 December 2026. The list has every hero that plays the jungle, according to the game.
+36 of 133 heroes as of 16 December 2026. The list has every hero that plays the jungle, according to the game.
 
 Which items do junglers build most often?
 

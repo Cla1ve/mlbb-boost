@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Odette[All counters](https://boostmlbb.ru/#draft)
 
@@ -390,7 +390,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-50.86% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 15 December 2026.
+50.86% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Odette play?
 

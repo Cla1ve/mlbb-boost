@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **52.0%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
 
@@ -407,7 +407,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-55.14% at Mythical Glory over the last 7 days and 54.29% across all ranks over 30 days, as of 15 December 2026.
+55.14% at Mythical Glory over the last 7 days and 54.32% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Bruno play?
 

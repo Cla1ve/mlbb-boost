@@ -61,9 +61,9 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эсмеральду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -323,7 +323,7 @@ S
 
 ### Кого контрит Эсмеральда
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### С кем Эсмеральда выигрывает чаще
 
@@ -366,7 +366,7 @@ S
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,63% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+46,63% в Мифической славе за последние 7 дней и 47,21% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 

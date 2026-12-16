@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грока[Все контрпики](https://boostmlbb.ru/#draft)
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Грок
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ### С кем Грок выигрывает чаще
 
@@ -355,7 +355,7 @@ D
 
 Какой процент побед у Грока сейчас?
 
-45,90% в Мифической славе за последние 7 дней и 46,84% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+45,90% в Мифической славе за последние 7 дней и 46,83% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Грока?
 

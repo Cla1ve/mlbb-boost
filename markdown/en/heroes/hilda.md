@@ -63,9 +63,9 @@ Mythical Glory, 7 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -324,7 +324,7 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 ### Who Hilda counters
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Best teammates for Hilda
 
@@ -393,7 +393,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.08% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 15 December 2026.
+49.08% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Hilda play?
 

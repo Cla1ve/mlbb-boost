@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -311,7 +311,7 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who counters Fredrinn
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Who Fredrinn counters
 
@@ -438,7 +438,7 @@ Standing in front of a wall of clues, Fredrinn stared at the magic compass in hi
 
 Who counters Fredrinn in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Alucard, Lunox, Joy and Hayabusa.
+Over the last 30 days the toughest opponents are Gloo, Alucard, Lunox, Joy and Esmeralda.
 
 How do you play Fredrinn?
 
@@ -446,7 +446,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.09% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 15 December 2026.
+52.09% at Mythical Glory over the last 7 days and 51.68% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Fredrinn play?
 

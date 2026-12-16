@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 ### Кто контрит Матильду
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Матильда
 
@@ -405,7 +405,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Кто контрит Матильду в MLBB?
 
-За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Хелкарт и Бенедетта.
+За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Бенедетта и Хелкарт.
 
 Как играть за Матильду?
 
@@ -413,7 +413,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какой процент побед у Матильды сейчас?
 
-44,70% в Мифической славе за последние 7 дней и 44,77% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+44,70% в Мифической славе за последние 7 дней и 44,81% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 

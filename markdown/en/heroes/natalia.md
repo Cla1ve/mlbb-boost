@@ -401,7 +401,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 51.25% across all ranks over 30 days, as of 15 December 2026.
+49.94% at Mythical Glory over the last 7 days and 51.25% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Natalia play?
 

@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.1%**![](/images/ranks/Epic.webp)Epic
-2.  **54.0%**![](/images/ranks/Legend.webp)Legend
+2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -366,7 +366,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.24% at Mythical Glory over the last 7 days and 53.68% across all ranks over 30 days, as of 15 December 2026.
+53.24% at Mythical Glory over the last 7 days and 53.68% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Valir play?
 

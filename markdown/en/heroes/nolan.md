@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ Slightly increased Nolan's sustainability.
 
 ### Who counters Nolan
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Nolan counters
 
@@ -416,7 +416,7 @@ Standing before the nameless grave, he reached out to the dawn and embraced it.
 
 Who counters Nolan in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Floryn, X.Borg, Yve and Natan.
+Over the last 30 days the toughest opponents are Estes, Floryn, X.Borg, Yve and Baxia.
 
 How do you play Nolan?
 
@@ -424,7 +424,7 @@ Level "Expansion" first and take the ultimate whenever it is available. Stronger
 
 What is Nolan’s win rate right now?
 
-50.52% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 15 December 2026.
+50.52% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Nolan play?
 

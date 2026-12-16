@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-30 героев · Обновлено 15 декабря
+30 героев · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -643,8 +643,8 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/lolita.webp)Лолита13 из 30](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Алиса6 из 30](https://boostmlbb.ru/heroes/alice.html)
+1.  [![](/images/heroes/lolita.webp)Лолита12 из 30](https://boostmlbb.ru/heroes/lolita.html)
+2.  [![](/images/heroes/alice.webp)Алиса5 из 30](https://boostmlbb.ru/heroes/alice.html)
 3.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 30](https://boostmlbb.ru/heroes/fredrinn.html)
 4.  [![](/images/heroes/gloo.webp)Глу5 из 30](https://boostmlbb.ru/heroes/gloo.html)
 5.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
@@ -654,7 +654,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 15 декабря 2026 года.
+Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -666,7 +666,7 @@ D
 
 Сколько мидеров в Mobile Legends?
 
-30 из 133 героев на 15 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+30 из 133 героев на 16 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 

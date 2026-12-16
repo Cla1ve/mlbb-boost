@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
@@ -347,7 +347,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-47.60% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 15 December 2026.
+47.60% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Hylos play?
 

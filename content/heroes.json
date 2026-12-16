@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:41:05",
+ "updated": "2026-12-16T01:41:07",
  "source": "https://www.mobilelegends.com/rank",
  "period": "30 days, all ranks",
  "heroes": [
@@ -9,10 +9,10 @@
    "ru": "Маша",
    "rank": 1,
    "pick": 0.45,
-   "win": 58.67,
-   "ban": 40.06,
-   "gloryWin": 59.02,
-   "gloryBan": 64.06,
+   "win": 58.7,
+   "ban": 39.96,
+   "gloryWin": 59.06,
+   "gloryBan": 63.63,
    "tier": "S",
    "lowPick": true,
    "counters": [
@@ -38,11 +38,11 @@
    ],
    "releaseOrder": 46,
    "byRank": {
-    "epic": 52.55,
-    "legend": 55.46,
-    "mythic": 57.49,
-    "honor": 58.92,
-    "glory": 59.02
+    "epic": 52.51,
+    "legend": 55.4,
+    "mythic": 57.47,
+    "honor": 58.91,
+    "glory": 59.06
    },
    "recent": {
     "win": 59.12,
@@ -92,11 +92,11 @@
    "en": "Argus",
    "ru": "Аргус",
    "rank": 2,
-   "pick": 0.57,
-   "win": 57.18,
-   "ban": 1.13,
-   "gloryWin": 57.36,
-   "gloryBan": 0.73,
+   "pick": 0.58,
+   "win": 57.19,
+   "ban": 1.14,
+   "gloryWin": 57.37,
+   "gloryBan": 0.75,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -104,7 +104,7 @@
     "karrie",
     "helcurt",
     "guinevere",
-    "arlott"
+    "saber"
    ],
    "strongAgainst": [
     "barats",
@@ -125,11 +125,11 @@
    ],
    "releaseOrder": 89,
    "byRank": {
-    "epic": 55.22,
+    "epic": 55.21,
     "legend": 56.52,
-    "mythic": 57.88,
-    "honor": 57.28,
-    "glory": 57.36
+    "mythic": 57.89,
+    "honor": 57.29,
+    "glory": 57.37
    },
    "recent": {
     "win": 57.19,
@@ -179,11 +179,11 @@
    "en": "Marcel",
    "ru": "Марсель",
    "rank": 3,
-   "pick": 0.27,
-   "win": 57,
-   "ban": 44.74,
-   "gloryWin": 56.91,
-   "gloryBan": 68.86,
+   "pick": 0.26,
+   "win": 56.98,
+   "ban": 44.86,
+   "gloryWin": 56.9,
+   "gloryBan": 68.71,
    "tier": "S",
    "lowPick": true,
    "counters": [
@@ -198,7 +198,6 @@
     "rafaela",
     "cyclops",
     "angela",
-    "karina",
     "aamon",
     "lesley",
     "esmeralda"
@@ -213,11 +212,11 @@
    ],
    "releaseOrder": 2,
    "byRank": {
-    "epic": 55.44,
-    "legend": 56.27,
-    "mythic": 57.08,
-    "honor": 57.69,
-    "glory": 56.91
+    "epic": 55.39,
+    "legend": 56.22,
+    "mythic": 57.07,
+    "honor": 57.66,
+    "glory": 56.9
    },
    "recent": {
     "win": 56.93,
@@ -268,10 +267,10 @@
    "ru": "Хуфра",
    "rank": 4,
    "pick": 0.4,
-   "win": 55.12,
-   "ban": 2.9,
-   "gloryWin": 55.14,
-   "gloryBan": 4.5,
+   "win": 55.15,
+   "ban": 2.95,
+   "gloryWin": 55.17,
+   "gloryBan": 4.55,
    "tier": "S",
    "lowPick": true,
    "counters": [
@@ -299,11 +298,11 @@
    ],
    "releaseOrder": 56,
    "byRank": {
-    "epic": 55.11,
-    "legend": 54.74,
-    "mythic": 54.65,
-    "honor": 55.37,
-    "glory": 55.14
+    "epic": 55.25,
+    "legend": 54.76,
+    "mythic": 54.66,
+    "honor": 55.41,
+    "glory": 55.17
    },
    "recent": {
     "win": 55.46,
@@ -355,9 +354,9 @@
    "rank": 5,
    "pick": 0.21,
    "win": 54.98,
-   "ban": 4.26,
-   "gloryWin": 56,
-   "gloryBan": 5.81,
+   "ban": 4.29,
+   "gloryWin": 55.99,
+   "gloryBan": 5.85,
    "tier": "S",
    "lowPick": true,
    "counters": [
@@ -391,11 +390,11 @@
    ],
    "releaseOrder": 86,
    "byRank": {
-    "epic": 51.17,
-    "legend": 51.47,
-    "mythic": 52.48,
-    "honor": 53.61,
-    "glory": 56
+    "epic": 51.15,
+    "legend": 51.5,
+    "mythic": 52.45,
+    "honor": 53.56,
+    "glory": 55.99
    },
    "recent": {
     "win": 55.13,
@@ -445,11 +444,11 @@
    "en": "Bruno",
    "ru": "Бруно",
    "rank": 6,
-   "pick": 0.75,
-   "win": 54.29,
-   "ban": 0.59,
-   "gloryWin": 54.82,
-   "gloryBan": 0.77,
+   "pick": 0.76,
+   "win": 54.32,
+   "ban": 0.62,
+   "gloryWin": 54.85,
+   "gloryBan": 0.82,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -475,11 +474,11 @@
    ],
    "releaseOrder": 122,
    "byRank": {
-    "epic": 52.69,
-    "legend": 52.04,
-    "mythic": 52.31,
-    "honor": 53.2,
-    "glory": 54.82
+    "epic": 52.72,
+    "legend": 52,
+    "mythic": 52.29,
+    "honor": 53.17,
+    "glory": 54.85
    },
    "recent": {
     "win": 54.62,
@@ -530,10 +529,10 @@
    "ru": "Флорин",
    "rank": 7,
    "pick": 0.99,
-   "win": 54.08,
-   "ban": 14.71,
-   "gloryWin": 54.02,
-   "gloryBan": 15.13,
+   "win": 54.09,
+   "ban": 14.81,
+   "gloryWin": 54.05,
+   "gloryBan": 15.28,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -561,11 +560,11 @@
    ],
    "releaseOrder": 22,
    "byRank": {
-    "epic": 55.77,
-    "legend": 54.58,
-    "mythic": 53.85,
-    "honor": 54.04,
-    "glory": 54.02
+    "epic": 55.79,
+    "legend": 54.55,
+    "mythic": 53.84,
+    "honor": 54.02,
+    "glory": 54.05
    },
    "recent": {
     "win": 54.32,
@@ -616,16 +615,16 @@
    "ru": "Минотавр",
    "rank": 8,
    "pick": 0.99,
-   "win": 54.07,
-   "ban": 9.34,
-   "gloryWin": 53.72,
-   "gloryBan": 10.41,
+   "win": 54.08,
+   "ban": 9.39,
+   "gloryWin": 53.74,
+   "gloryBan": 10.42,
    "tier": "S",
    "lowPick": false,
    "counters": [
     "lolita",
-    "silvanna",
     "cyclops",
+    "silvanna",
     "khufra",
     "johnson"
    ],
@@ -643,11 +642,11 @@
    ],
    "releaseOrder": 115,
    "byRank": {
-    "epic": 53.67,
-    "legend": 54.82,
-    "mythic": 55.09,
-    "honor": 54.83,
-    "glory": 53.72
+    "epic": 53.65,
+    "legend": 54.81,
+    "mythic": 55.1,
+    "honor": 54.84,
+    "glory": 53.74
    },
    "recent": {
     "win": 54.26,
@@ -698,10 +697,10 @@
    "ru": "Сан",
    "rank": 9,
    "pick": 1.67,
-   "win": 53.95,
-   "ban": 51.73,
-   "gloryWin": 52.79,
-   "gloryBan": 59.76,
+   "win": 53.94,
+   "ban": 52.19,
+   "gloryWin": 52.76,
+   "gloryBan": 60.17,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -718,6 +717,7 @@
     "faramis",
     "badang",
     "joy",
+    "zhuxin",
     "suyou",
     "alucard",
     "ruby",
@@ -735,10 +735,10 @@
    "releaseOrder": 107,
    "byRank": {
     "epic": 55.8,
-    "legend": 55.87,
-    "mythic": 55.32,
-    "honor": 53.95,
-    "glory": 52.79
+    "legend": 55.89,
+    "mythic": 55.35,
+    "honor": 53.99,
+    "glory": 52.76
    },
    "recent": {
     "win": 53.61,
@@ -784,15 +784,123 @@
    }
   },
   {
+   "slug": "lolita",
+   "en": "Lolita",
+   "ru": "Лолита",
+   "rank": 10,
+   "pick": 0.08,
+   "win": 53.85,
+   "ban": 0.21,
+   "gloryWin": 52.88,
+   "gloryBan": 0.16,
+   "tier": "S",
+   "lowPick": true,
+   "counters": [
+    "cyclops",
+    "edith",
+    "change",
+    "bane",
+    "harley"
+   ],
+   "strongAgainst": [
+    "minotaur",
+    "zhask",
+    "gord",
+    "yve",
+    "freya",
+    "melissa",
+    "kadita",
+    "popol-and-kupa",
+    "kagura",
+    "zetian",
+    "terizla",
+    "cecilion",
+    "ixia",
+    "atlas",
+    "leomord",
+    "clint",
+    "joy",
+    "karina",
+    "zhuxin",
+    "aurora",
+    "claude",
+    "chip",
+    "harith",
+    "esmeralda",
+    "nana",
+    "pharsa",
+    "valentina"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Tank",
+    "Support"
+   ],
+   "lanes": [
+    "Roam"
+   ],
+   "releaseOrder": 114,
+   "byRank": {
+    "epic": 54.86,
+    "legend": 55.38,
+    "mythic": 55.5,
+    "honor": 55.07,
+    "glory": 52.88
+   },
+   "recent": {
+    "win": 54.58,
+    "pick": 0.08,
+    "ban": 0.21
+   },
+   "top": {
+    "win": 55.39,
+    "pick": 0.08,
+    "ban": 0.21
+   },
+   "r7": {
+    "all": {
+     "win": 54.58,
+     "pick": 0.08,
+     "ban": 0.21
+    },
+    "epic": {
+     "win": 56.67,
+     "pick": 0.03,
+     "ban": 0.6
+    },
+    "legend": {
+     "win": 56.15,
+     "pick": 0.06,
+     "ban": 0.3
+    },
+    "mythic": {
+     "win": 56.26,
+     "pick": 0.07,
+     "ban": 0.25
+    },
+    "honor": {
+     "win": 56.21,
+     "pick": 0.08,
+     "ban": 0.22
+    },
+    "glory": {
+     "win": 53.7,
+     "pick": 0.09,
+     "ban": 0.16
+    }
+   }
+  },
+  {
    "slug": "rafaela",
    "en": "Rafaela",
    "ru": "Рафаэль",
-   "rank": 10,
-   "pick": 0.72,
-   "win": 53.84,
-   "ban": 8.84,
+   "rank": 11,
+   "pick": 0.71,
+   "win": 53.83,
+   "ban": 8.74,
    "gloryWin": 53.39,
-   "gloryBan": 8.32,
+   "gloryBan": 8.21,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -805,8 +913,8 @@
    "strongAgainst": [
     "vale",
     "odette",
-    "layla",
     "sora",
+    "layla",
     "chip"
    ],
    "patch": null,
@@ -819,9 +927,9 @@
    ],
    "releaseOrder": 120,
    "byRank": {
-    "epic": 52.83,
-    "legend": 54.11,
-    "mythic": 54.68,
+    "epic": 52.8,
+    "legend": 54.08,
+    "mythic": 54.65,
     "honor": 54.78,
     "glory": 53.39
    },
@@ -869,123 +977,15 @@
    }
   },
   {
-   "slug": "lolita",
-   "en": "Lolita",
-   "ru": "Лолита",
-   "rank": 11,
-   "pick": 0.08,
-   "win": 53.8,
-   "ban": 0.21,
-   "gloryWin": 52.82,
-   "gloryBan": 0.16,
-   "tier": "S",
-   "lowPick": true,
-   "counters": [
-    "cyclops",
-    "edith",
-    "change",
-    "bane",
-    "harley"
-   ],
-   "strongAgainst": [
-    "minotaur",
-    "zhask",
-    "gord",
-    "yve",
-    "melissa",
-    "freya",
-    "kadita",
-    "zetian",
-    "kagura",
-    "terizla",
-    "popol-and-kupa",
-    "cecilion",
-    "ixia",
-    "atlas",
-    "leomord",
-    "clint",
-    "joy",
-    "zhuxin",
-    "vexana",
-    "aurora",
-    "claude",
-    "chip",
-    "harith",
-    "esmeralda",
-    "nana",
-    "pharsa",
-    "valentina"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Tank",
-    "Support"
-   ],
-   "lanes": [
-    "Roam"
-   ],
-   "releaseOrder": 114,
-   "byRank": {
-    "epic": 54.74,
-    "legend": 55.38,
-    "mythic": 55.44,
-    "honor": 54.98,
-    "glory": 52.82
-   },
-   "recent": {
-    "win": 54.58,
-    "pick": 0.08,
-    "ban": 0.21
-   },
-   "top": {
-    "win": 55.39,
-    "pick": 0.08,
-    "ban": 0.21
-   },
-   "r7": {
-    "all": {
-     "win": 54.58,
-     "pick": 0.08,
-     "ban": 0.21
-    },
-    "epic": {
-     "win": 56.67,
-     "pick": 0.03,
-     "ban": 0.6
-    },
-    "legend": {
-     "win": 56.15,
-     "pick": 0.06,
-     "ban": 0.3
-    },
-    "mythic": {
-     "win": 56.26,
-     "pick": 0.07,
-     "ban": 0.25
-    },
-    "honor": {
-     "win": 56.21,
-     "pick": 0.08,
-     "ban": 0.22
-    },
-    "glory": {
-     "win": 53.7,
-     "pick": 0.09,
-     "ban": 0.16
-    }
-   }
-  },
-  {
    "slug": "valir",
    "en": "Valir",
    "ru": "Валир",
    "rank": 12,
-   "pick": 1.31,
+   "pick": 1.32,
    "win": 53.68,
-   "ban": 5.56,
+   "ban": 5.65,
    "gloryWin": 53.37,
-   "gloryBan": 4.93,
+   "gloryBan": 5.04,
    "tier": "S",
    "lowPick": false,
    "counters": [
@@ -1016,9 +1016,9 @@
    ],
    "releaseOrder": 77,
    "byRank": {
-    "epic": 54.07,
-    "legend": 53.96,
-    "mythic": 54.23,
+    "epic": 54.09,
+    "legend": 53.94,
+    "mythic": 54.22,
     "honor": 53.97,
     "glory": 53.37
    },
@@ -1071,7 +1071,7 @@
    "ru": "Алдос",
    "rank": 13,
    "pick": 0.56,
-   "win": 53.41,
+   "win": 53.4,
    "ban": 0.77,
    "gloryWin": 52.98,
    "gloryBan": 0.39,
@@ -1079,8 +1079,8 @@
    "lowPick": false,
    "counters": [
     "uranus",
-    "hanzo",
     "helcurt",
+    "hanzo",
     "gatotkaca",
     "xavier"
    ],
@@ -1098,10 +1098,10 @@
    ],
    "releaseOrder": 70,
    "byRank": {
-    "epic": 53.39,
+    "epic": 53.38,
     "legend": 53.58,
-    "mythic": 54.21,
-    "honor": 53.45,
+    "mythic": 54.2,
+    "honor": 53.44,
     "glory": 52.98
    },
    "recent": {
@@ -1152,10 +1152,10 @@
    "en": "Irithel",
    "ru": "Иритель",
    "rank": 14,
-   "pick": 0.45,
-   "win": 53.18,
+   "pick": 0.46,
+   "win": 53.19,
    "ban": 0.28,
-   "gloryWin": 53.35,
+   "gloryWin": 53.36,
    "gloryBan": 0.13,
    "tier": "S",
    "lowPick": true,
@@ -1181,11 +1181,11 @@
    ],
    "releaseOrder": 91,
    "byRank": {
-    "epic": 50.17,
-    "legend": 51.89,
+    "epic": 50.12,
+    "legend": 51.88,
     "mythic": 53.31,
-    "honor": 54.01,
-    "glory": 53.35
+    "honor": 54.02,
+    "glory": 53.36
    },
    "recent": {
     "win": 53.27,
@@ -1236,9 +1236,9 @@
    "ru": "Эдит",
    "rank": 15,
    "pick": 0.25,
-   "win": 53.08,
+   "win": 53.05,
    "ban": 0.11,
-   "gloryWin": 52.3,
+   "gloryWin": 52.29,
    "gloryBan": 0.08,
    "tier": "S",
    "lowPick": true,
@@ -1264,11 +1264,11 @@
    ],
    "releaseOrder": 23,
    "byRank": {
-    "epic": 54.64,
-    "legend": 54.54,
-    "mythic": 54.12,
-    "honor": 53.3,
-    "glory": 52.3
+    "epic": 54.58,
+    "legend": 54.49,
+    "mythic": 54.11,
+    "honor": 53.29,
+    "glory": 52.29
    },
    "recent": {
     "win": 52.84,
@@ -1318,13 +1318,13 @@
    "en": "Aulus",
    "ru": "Аулус",
    "rank": 16,
-   "pick": 0.5,
-   "win": 53,
-   "ban": 10.4,
-   "gloryWin": 53.32,
-   "gloryBan": 14.02,
+   "pick": 0.49,
+   "win": 53.02,
+   "ban": 9.77,
+   "gloryWin": 53.36,
+   "gloryBan": 13.11,
    "tier": "S",
-   "lowPick": false,
+   "lowPick": true,
    "counters": [
     "gloo",
     "minsitthar",
@@ -1344,11 +1344,11 @@
    ],
    "releaseOrder": 26,
    "byRank": {
-    "epic": 50.51,
-    "legend": 51.21,
-    "mythic": 52.35,
-    "honor": 53.05,
-    "glory": 53.32
+    "epic": 50.44,
+    "legend": 51.16,
+    "mythic": 52.33,
+    "honor": 53.04,
+    "glory": 53.36
    },
    "recent": {
     "win": 53.4,
@@ -1399,11 +1399,11 @@
    "ru": "Ханаби",
    "rank": 17,
    "pick": 2.45,
-   "win": 52.99,
+   "win": 53.01,
    "ban": 4.12,
-   "gloryWin": 51.48,
-   "gloryBan": 1.73,
-   "tier": "A",
+   "gloryWin": 51.5,
+   "gloryBan": 1.75,
+   "tier": "S",
    "lowPick": false,
    "counters": [
     "saber",
@@ -1416,6 +1416,7 @@
     "kagura",
     "khaleed",
     "beatrix",
+    "joy",
     "novaria",
     "lylia",
     "lapu-lapu",
@@ -1432,11 +1433,11 @@
    ],
    "releaseOrder": 74,
    "byRank": {
-    "epic": 54.53,
-    "legend": 54.43,
-    "mythic": 54.08,
-    "honor": 52.75,
-    "glory": 51.48
+    "epic": 54.54,
+    "legend": 54.46,
+    "mythic": 54.12,
+    "honor": 52.79,
+    "glory": 51.5
    },
    "recent": {
     "win": 53.06,
@@ -1487,10 +1488,10 @@
    "ru": "Обсидия",
    "rank": 18,
    "pick": 1.97,
-   "win": 52.85,
-   "ban": 55.96,
-   "gloryWin": 52.53,
-   "gloryBan": 66.02,
+   "win": 52.84,
+   "ban": 56.16,
+   "gloryWin": 52.52,
+   "gloryBan": 66.12,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -1516,11 +1517,11 @@
    ],
    "releaseOrder": 4,
    "byRank": {
-    "epic": 51.82,
-    "legend": 52.35,
-    "mythic": 53.49,
-    "honor": 53.98,
-    "glory": 52.53
+    "epic": 51.8,
+    "legend": 52.32,
+    "mythic": 53.47,
+    "honor": 53.99,
+    "glory": 52.52
    },
    "recent": {
     "win": 52.9,
@@ -1570,11 +1571,11 @@
    "en": "Estes",
    "ru": "Эстес",
    "rank": 19,
-   "pick": 0.6,
+   "pick": 0.59,
    "win": 52.79,
-   "ban": 47.97,
+   "ban": 48.01,
    "gloryWin": 52.55,
-   "gloryBan": 34.03,
+   "gloryBan": 34.24,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -1587,8 +1588,8 @@
    "strongAgainst": [
     "vale",
     "ixia",
-    "beatrix",
     "atlas",
+    "beatrix",
     "nolan",
     "yin",
     "sora",
@@ -1606,10 +1607,10 @@
    ],
    "releaseOrder": 100,
    "byRank": {
-    "epic": 53.91,
-    "legend": 53.42,
+    "epic": 53.94,
+    "legend": 53.41,
     "mythic": 53.27,
-    "honor": 52.51,
+    "honor": 52.53,
     "glory": 52.55
    },
    "recent": {
@@ -1661,18 +1662,18 @@
    "ru": "Кармилла",
    "rank": 20,
    "pick": 1.27,
-   "win": 52.78,
-   "ban": 23.94,
+   "win": 52.77,
+   "ban": 24,
    "gloryWin": 52.25,
-   "gloryBan": 36.42,
+   "gloryBan": 36.31,
    "tier": "A",
    "lowPick": false,
    "counters": [
     "chip",
     "popol-and-kupa",
     "johnson",
-    "hilda",
-    "gloo"
+    "gloo",
+    "hilda"
    ],
    "strongAgainst": [
     "valentina"
@@ -1688,9 +1689,9 @@
    ],
    "releaseOrder": 42,
    "byRank": {
-    "epic": 53.77,
-    "legend": 54.24,
-    "mythic": 54.02,
+    "epic": 53.73,
+    "legend": 54.22,
+    "mythic": 54,
     "honor": 53.64,
     "glory": 52.25
    },
@@ -1743,8 +1744,8 @@
    "ru": "Минситтар",
    "rank": 21,
    "pick": 0.6,
-   "win": 52.63,
-   "ban": 3.25,
+   "win": 52.62,
+   "ban": 3.24,
    "gloryWin": 52.16,
    "gloryBan": 2.83,
    "tier": "A",
@@ -1772,10 +1773,10 @@
    ],
    "releaseOrder": 60,
    "byRank": {
-    "epic": 54.11,
-    "legend": 53.43,
+    "epic": 54.12,
+    "legend": 53.42,
     "mythic": 53.2,
-    "honor": 52.78,
+    "honor": 52.79,
     "glory": 52.16
    },
    "recent": {
@@ -1829,7 +1830,7 @@
    "pick": 0.34,
    "win": 52.6,
    "ban": 0.44,
-   "gloryWin": 51.67,
+   "gloryWin": 51.68,
    "gloryBan": 0.14,
    "tier": "A",
    "lowPick": true,
@@ -1856,11 +1857,11 @@
    ],
    "releaseOrder": 84,
    "byRank": {
-    "epic": 53.19,
-    "legend": 53.28,
-    "mythic": 53.7,
-    "honor": 52.93,
-    "glory": 51.67
+    "epic": 53.21,
+    "legend": 53.27,
+    "mythic": 53.71,
+    "honor": 52.95,
+    "glory": 51.68
    },
    "recent": {
     "win": 52.59,
@@ -1910,11 +1911,11 @@
    "en": "Xavier",
    "ru": "Ксавьер",
    "rank": 23,
-   "pick": 1.52,
-   "win": 52.41,
-   "ban": 1.49,
-   "gloryWin": 52.98,
-   "gloryBan": 2.01,
+   "pick": 1.54,
+   "win": 52.37,
+   "ban": 1.55,
+   "gloryWin": 52.94,
+   "gloryBan": 2.1,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -1940,11 +1941,11 @@
    ],
    "releaseOrder": 19,
    "byRank": {
-    "epic": 49.26,
-    "legend": 49.74,
-    "mythic": 50.55,
-    "honor": 52,
-    "glory": 52.98
+    "epic": 49.22,
+    "legend": 49.67,
+    "mythic": 50.47,
+    "honor": 51.91,
+    "glory": 52.94
    },
    "recent": {
     "win": 52.08,
@@ -2022,10 +2023,10 @@
    ],
    "releaseOrder": 111,
    "byRank": {
-    "epic": 52.45,
-    "legend": 52.45,
-    "mythic": 52.71,
-    "honor": 52.37,
+    "epic": 52.46,
+    "legend": 52.46,
+    "mythic": 52.7,
+    "honor": 52.35,
     "glory": 51.92
    },
    "recent": {
@@ -2077,17 +2078,17 @@
    "ru": "Линг",
    "rank": 25,
    "pick": 0.71,
-   "win": 52.18,
-   "ban": 0.67,
-   "gloryWin": 51.7,
-   "gloryBan": 0.72,
+   "win": 52.16,
+   "ban": 0.68,
+   "gloryWin": 51.68,
+   "gloryBan": 0.73,
    "tier": "A",
    "lowPick": false,
    "counters": [
     "gloo",
     "x-borg",
-    "atlas",
     "hanzo",
+    "atlas",
     "silvanna"
    ],
    "strongAgainst": [
@@ -2095,8 +2096,8 @@
     "floryn",
     "saber",
     "natalia",
-    "melissa",
     "freya",
+    "melissa",
     "lukas",
     "faramis",
     "karina"
@@ -2111,11 +2112,11 @@
    ],
    "releaseOrder": 50,
    "byRank": {
-    "epic": 55.32,
-    "legend": 54.15,
-    "mythic": 52.9,
+    "epic": 55.34,
+    "legend": 54.17,
+    "mythic": 52.89,
     "honor": 53.01,
-    "glory": 51.7
+    "glory": 51.68
    },
    "recent": {
     "win": 51.93,
@@ -2166,10 +2167,10 @@
    "ru": "Белерик",
    "rank": 26,
    "pick": 1.6,
-   "win": 52.05,
-   "ban": 56.02,
-   "gloryWin": 50.53,
-   "gloryBan": 56.96,
+   "win": 52.07,
+   "ban": 56,
+   "gloryWin": 50.56,
+   "gloryBan": 56.99,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2198,11 +2199,11 @@
    ],
    "releaseOrder": 64,
    "byRank": {
-    "epic": 55.78,
-    "legend": 55.11,
-    "mythic": 53.99,
-    "honor": 52.36,
-    "glory": 50.53
+    "epic": 55.8,
+    "legend": 55.16,
+    "mythic": 54.05,
+    "honor": 52.42,
+    "glory": 50.56
    },
    "recent": {
     "win": 52.16,
@@ -2253,10 +2254,10 @@
    "ru": "Люнокс",
    "rank": 27,
    "pick": 0.64,
-   "win": 52,
-   "ban": 1.71,
+   "win": 51.99,
+   "ban": 1.73,
    "gloryWin": 51.97,
-   "gloryBan": 1.95,
+   "gloryBan": 1.97,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2285,10 +2286,10 @@
    ],
    "releaseOrder": 66,
    "byRank": {
-    "epic": 52.39,
-    "legend": 51.94,
-    "mythic": 51.51,
-    "honor": 52.38,
+    "epic": 52.28,
+    "legend": 51.95,
+    "mythic": 51.5,
+    "honor": 52.37,
     "glory": 51.97
    },
    "recent": {
@@ -2340,10 +2341,10 @@
    "ru": "Бенедетта",
    "rank": 28,
    "pick": 0.42,
-   "win": 51.95,
-   "ban": 0.42,
-   "gloryWin": 51.47,
-   "gloryBan": 0.31,
+   "win": 51.92,
+   "ban": 0.43,
+   "gloryWin": 51.44,
+   "gloryBan": 0.32,
    "tier": "A",
    "lowPick": true,
    "counters": [
@@ -2373,11 +2374,11 @@
    ],
    "releaseOrder": 37,
    "byRank": {
-    "epic": 54.96,
+    "epic": 54.95,
     "legend": 53.73,
-    "mythic": 52.2,
+    "mythic": 52.21,
     "honor": 52.51,
-    "glory": 51.47
+    "glory": 51.44
    },
    "recent": {
     "win": 51.59,
@@ -2427,11 +2428,11 @@
    "en": "Cyclops",
    "ru": "Циклоп",
    "rank": 29,
-   "pick": 0.84,
+   "pick": 0.83,
    "win": 51.82,
-   "ban": 0.98,
-   "gloryWin": 51.14,
-   "gloryBan": 0.65,
+   "ban": 0.95,
+   "gloryWin": 51.16,
+   "gloryBan": 0.63,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2445,7 +2446,6 @@
     "minotaur",
     "lolita",
     "estes",
-    "cecilion",
     "ixia"
    ],
    "patch": null,
@@ -2458,11 +2458,11 @@
    ],
    "releaseOrder": 101,
    "byRank": {
-    "epic": 52.31,
-    "legend": 52.25,
-    "mythic": 52.7,
+    "epic": 52.34,
+    "legend": 52.24,
+    "mythic": 52.69,
     "honor": 52.49,
-    "glory": 51.14
+    "glory": 51.16
    },
    "recent": {
     "win": 51.9,
@@ -2512,11 +2512,11 @@
    "en": "Barats",
    "ru": "Бартс",
    "rank": 30,
-   "pick": 0.56,
-   "win": 51.76,
-   "ban": 2.25,
-   "gloryWin": 51.83,
-   "gloryBan": 2.65,
+   "pick": 0.55,
+   "win": 51.77,
+   "ban": 2.21,
+   "gloryWin": 51.84,
+   "gloryBan": 2.6,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2546,11 +2546,11 @@
    ],
    "releaseOrder": 35,
    "byRank": {
-    "epic": 50.5,
-    "legend": 51.15,
-    "mythic": 51.93,
+    "epic": 50.49,
+    "legend": 51.14,
+    "mythic": 51.95,
     "honor": 51.89,
-    "glory": 51.83
+    "glory": 51.84
    },
    "recent": {
     "win": 51.95,
@@ -2601,9 +2601,9 @@
    "ru": "Бэйн",
    "rank": 31,
    "pick": 0.39,
-   "win": 51.71,
+   "win": 51.73,
    "ban": 0.27,
-   "gloryWin": 51.64,
+   "gloryWin": 51.66,
    "gloryBan": 0.13,
    "tier": "A",
    "lowPick": true,
@@ -2630,11 +2630,11 @@
    ],
    "releaseOrder": 123,
    "byRank": {
-    "epic": 52.8,
-    "legend": 51.83,
-    "mythic": 51.64,
-    "honor": 51.72,
-    "glory": 51.64
+    "epic": 52.81,
+    "legend": 51.85,
+    "mythic": 51.67,
+    "honor": 51.73,
+    "glory": 51.66
    },
    "recent": {
     "win": 52.11,
@@ -2686,9 +2686,9 @@
    "rank": 32,
    "pick": 0.45,
    "win": 51.68,
-   "ban": 1.68,
+   "ban": 1.69,
    "gloryWin": 52.32,
-   "gloryBan": 1.25,
+   "gloryBan": 1.26,
    "tier": "A",
    "lowPick": true,
    "counters": [
@@ -2696,7 +2696,7 @@
     "alucard",
     "lunox",
     "joy",
-    "hayabusa"
+    "esmeralda"
    ],
    "strongAgainst": [
     "valir",
@@ -2719,10 +2719,10 @@
    ],
    "releaseOrder": 17,
    "byRank": {
-    "epic": 50.98,
-    "legend": 49.98,
-    "mythic": 50,
-    "honor": 50.52,
+    "epic": 51.01,
+    "legend": 50.02,
+    "mythic": 49.98,
+    "honor": 50.51,
     "glory": 52.32
    },
    "recent": {
@@ -2773,11 +2773,11 @@
    "en": "Gloo",
    "ru": "Глу",
    "rank": 33,
-   "pick": 0.65,
-   "win": 51.66,
-   "ban": 37.03,
-   "gloryWin": 50.29,
-   "gloryBan": 34.09,
+   "pick": 0.64,
+   "win": 51.67,
+   "ban": 36.71,
+   "gloryWin": 50.33,
+   "gloryBan": 33.81,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2817,11 +2817,11 @@
    ],
    "releaseOrder": 30,
    "byRank": {
-    "epic": 54.16,
-    "legend": 54.27,
-    "mythic": 54.24,
-    "honor": 53.14,
-    "glory": 50.29
+    "epic": 54.17,
+    "legend": 54.26,
+    "mythic": 54.26,
+    "honor": 53.2,
+    "glory": 50.33
    },
    "recent": {
     "win": 51.98,
@@ -2871,11 +2871,11 @@
    "en": "Silvanna",
    "ru": "Сильвана",
    "rank": 34,
-   "pick": 1.03,
-   "win": 51.65,
-   "ban": 2.4,
-   "gloryWin": 50.56,
-   "gloryBan": 0.8,
+   "pick": 1.04,
+   "win": 51.66,
+   "ban": 2.41,
+   "gloryWin": 50.59,
+   "gloryBan": 0.82,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2911,11 +2911,11 @@
    ],
    "releaseOrder": 44,
    "byRank": {
-    "epic": 52.12,
+    "epic": 52.13,
     "legend": 52.41,
-    "mythic": 52.74,
-    "honor": 51.49,
-    "glory": 50.56
+    "mythic": 52.77,
+    "honor": 51.53,
+    "glory": 50.59
    },
    "recent": {
     "win": 51.84,
@@ -2966,10 +2966,10 @@
    "ru": "Сабер",
    "rank": 35,
    "pick": 1.09,
-   "win": 51.6,
-   "ban": 27.48,
-   "gloryWin": 53.53,
-   "gloryBan": 15.94,
+   "win": 51.61,
+   "ban": 27.66,
+   "gloryWin": 53.5,
+   "gloryBan": 16.31,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -2980,6 +2980,7 @@
     "valentina"
    ],
    "strongAgainst": [
+    "argus",
     "sun",
     "hanabi",
     "belerick",
@@ -2991,6 +2992,7 @@
     "alpha",
     "thamuz",
     "aurora",
+    "roger",
     "jawhead",
     "martis",
     "nana",
@@ -3009,11 +3011,11 @@
    ],
    "releaseOrder": 131,
    "byRank": {
-    "epic": 48.01,
-    "legend": 49.69,
-    "mythic": 51.05,
-    "honor": 50.79,
-    "glory": 53.53
+    "epic": 48.02,
+    "legend": 49.68,
+    "mythic": 51.03,
+    "honor": 50.77,
+    "glory": 53.5
    },
    "recent": {
     "win": 51.77,
@@ -3059,112 +3061,21 @@
    }
   },
   {
-   "slug": "yve",
-   "en": "Yve",
-   "ru": "Ив",
-   "rank": 36,
-   "pick": 0.05,
-   "win": 51.33,
-   "ban": 0.04,
-   "gloryWin": 51.39,
-   "gloryBan": 0.03,
-   "tier": "A",
-   "lowPick": true,
-   "counters": [
-    "lolita",
-    "x-borg",
-    "barats",
-    "balmond",
-    "alice"
-   ],
-   "strongAgainst": [
-    "kalea",
-    "freya",
-    "nolan",
-    "joy",
-    "gusion",
-    "selena",
-    "hayabusa",
-    "harith",
-    "pharsa",
-    "chou",
-    "fanny"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Mage"
-   ],
-   "lanes": [
-    "Mid Lane"
-   ],
-   "releaseOrder": 33,
-   "byRank": {
-    "epic": 50.96,
-    "legend": 51.4,
-    "mythic": 50.68,
-    "honor": 51.33,
-    "glory": 51.39
-   },
-   "recent": {
-    "win": 50.89,
-    "pick": 0.05,
-    "ban": 0.04
-   },
-   "top": {
-    "win": 50.83,
-    "pick": 0.04,
-    "ban": 0.05
-   },
-   "r7": {
-    "all": {
-     "win": 50.89,
-     "pick": 0.05,
-     "ban": 0.04
-    },
-    "epic": {
-     "win": 51.38,
-     "pick": 0.02,
-     "ban": 0.12
-    },
-    "legend": {
-     "win": 51.63,
-     "pick": 0.02,
-     "ban": 0.08
-    },
-    "mythic": {
-     "win": 50.71,
-     "pick": 0.02,
-     "ban": 0.06
-    },
-    "honor": {
-     "win": 50.92,
-     "pick": 0.03,
-     "ban": 0.05
-    },
-    "glory": {
-     "win": 50.87,
-     "pick": 0.07,
-     "ban": 0.03
-    }
-   }
-  },
-  {
    "slug": "kalea",
    "en": "Kalea",
    "ru": "Калеа",
-   "rank": 37,
+   "rank": 36,
    "pick": 0.67,
-   "win": 51.33,
-   "ban": 8.76,
-   "gloryWin": 52.14,
+   "win": 51.38,
+   "ban": 8.81,
+   "gloryWin": 52.19,
    "gloryBan": 14.54,
    "tier": "A",
    "lowPick": false,
    "counters": [
     "fanny",
-    "valentina",
     "yve",
+    "valentina",
     "khufra",
     "mathilda"
    ],
@@ -3183,11 +3094,11 @@
    ],
    "releaseOrder": 6,
    "byRank": {
-    "epic": 49.34,
-    "legend": 49,
-    "mythic": 49.5,
-    "honor": 49.84,
-    "glory": 52.14
+    "epic": 49.32,
+    "legend": 49.01,
+    "mythic": 49.52,
+    "honor": 49.85,
+    "glory": 52.19
    },
    "recent": {
     "win": 51.93,
@@ -3233,15 +3144,106 @@
    }
   },
   {
+   "slug": "yve",
+   "en": "Yve",
+   "ru": "Ив",
+   "rank": 37,
+   "pick": 0.05,
+   "win": 51.28,
+   "ban": 0.04,
+   "gloryWin": 51.32,
+   "gloryBan": 0.03,
+   "tier": "A",
+   "lowPick": true,
+   "counters": [
+    "lolita",
+    "x-borg",
+    "barats",
+    "balmond",
+    "alice"
+   ],
+   "strongAgainst": [
+    "kalea",
+    "freya",
+    "nolan",
+    "gusion",
+    "selena",
+    "hayabusa",
+    "harith",
+    "pharsa",
+    "chou",
+    "granger",
+    "fanny"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Mage"
+   ],
+   "lanes": [
+    "Mid Lane"
+   ],
+   "releaseOrder": 33,
+   "byRank": {
+    "epic": 50.84,
+    "legend": 51.43,
+    "mythic": 50.69,
+    "honor": 51.34,
+    "glory": 51.32
+   },
+   "recent": {
+    "win": 50.89,
+    "pick": 0.05,
+    "ban": 0.04
+   },
+   "top": {
+    "win": 50.83,
+    "pick": 0.04,
+    "ban": 0.05
+   },
+   "r7": {
+    "all": {
+     "win": 50.89,
+     "pick": 0.05,
+     "ban": 0.04
+    },
+    "epic": {
+     "win": 51.38,
+     "pick": 0.02,
+     "ban": 0.12
+    },
+    "legend": {
+     "win": 51.63,
+     "pick": 0.02,
+     "ban": 0.08
+    },
+    "mythic": {
+     "win": 50.71,
+     "pick": 0.02,
+     "ban": 0.06
+    },
+    "honor": {
+     "win": 50.92,
+     "pick": 0.03,
+     "ban": 0.05
+    },
+    "glory": {
+     "win": 50.87,
+     "pick": 0.07,
+     "ban": 0.03
+    }
+   }
+  },
+  {
    "slug": "natalia",
    "en": "Natalia",
    "ru": "Наталья",
    "rank": 38,
    "pick": 0.32,
    "win": 51.25,
-   "ban": 2.32,
-   "gloryWin": 50.2,
-   "gloryBan": 1.24,
+   "ban": 2.33,
+   "gloryWin": 50.19,
+   "gloryBan": 1.26,
    "tier": "A",
    "lowPick": true,
    "counters": [
@@ -3280,11 +3282,11 @@
    ],
    "releaseOrder": 110,
    "byRank": {
-    "epic": 52.42,
-    "legend": 52.4,
-    "mythic": 52.3,
-    "honor": 51.32,
-    "glory": 50.2
+    "epic": 52.41,
+    "legend": 52.42,
+    "mythic": 52.33,
+    "honor": 51.34,
+    "glory": 50.19
    },
    "recent": {
     "win": 50.96,
@@ -3336,9 +3338,9 @@
    "rank": 39,
    "pick": 0.58,
    "win": 51.22,
-   "ban": 15.53,
-   "gloryWin": 48.82,
-   "gloryBan": 4.86,
+   "ban": 15.63,
+   "gloryWin": 48.85,
+   "gloryBan": 4.98,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -3350,7 +3352,8 @@
    ],
    "strongAgainst": [
     "carmilla",
-    "aamon"
+    "aamon",
+    "kimmy"
    ],
    "patch": null,
    "orders": null,
@@ -3364,11 +3367,11 @@
    ],
    "releaseOrder": 99,
    "byRank": {
-    "epic": 54.77,
-    "legend": 53.87,
-    "mythic": 53.33,
-    "honor": 51.1,
-    "glory": 48.82
+    "epic": 54.76,
+    "legend": 53.9,
+    "mythic": 53.38,
+    "honor": 51.15,
+    "glory": 48.85
    },
    "recent": {
     "win": 51.26,
@@ -3419,10 +3422,10 @@
    "ru": "Натан",
    "rank": 40,
    "pick": 0.32,
-   "win": 51.21,
+   "win": 51.2,
    "ban": 0.13,
    "gloryWin": 51.32,
-   "gloryBan": 0.08,
+   "gloryBan": 0.09,
    "tier": "A",
    "lowPick": true,
    "counters": [
@@ -3433,7 +3436,6 @@
     "popol-and-kupa"
    ],
    "strongAgainst": [
-    "nolan",
     "arlott"
    ],
    "patch": null,
@@ -3446,10 +3448,10 @@
    ],
    "releaseOrder": 27,
    "byRank": {
-    "epic": 50.16,
-    "legend": 50.41,
-    "mythic": 50.93,
-    "honor": 51.51,
+    "epic": 50.1,
+    "legend": 50.39,
+    "mythic": 50.9,
+    "honor": 51.5,
     "glory": 51.32
    },
    "recent": {
@@ -3500,11 +3502,11 @@
    "en": "Guinevere",
    "ru": "Гвиневра",
    "rank": 41,
-   "pick": 0.91,
-   "win": 51.18,
-   "ban": 1.82,
-   "gloryWin": 51.31,
-   "gloryBan": 1.44,
+   "pick": 0.92,
+   "win": 51.19,
+   "ban": 1.83,
+   "gloryWin": 51.32,
+   "gloryBan": 1.47,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -3529,11 +3531,11 @@
    ],
    "releaseOrder": 54,
    "byRank": {
-    "epic": 52.5,
-    "legend": 51.25,
-    "mythic": 50.37,
+    "epic": 52.48,
+    "legend": 51.29,
+    "mythic": 50.38,
     "honor": 50.95,
-    "glory": 51.31
+    "glory": 51.32
    },
    "recent": {
     "win": 51.42,
@@ -3579,100 +3581,15 @@
    }
   },
   {
-   "slug": "melissa",
-   "en": "Melissa",
-   "ru": "Мелисса",
-   "rank": 42,
-   "pick": 0.43,
-   "win": 51.11,
-   "ban": 0.95,
-   "gloryWin": 52.23,
-   "gloryBan": 0.53,
-   "tier": "A",
-   "lowPick": true,
-   "counters": [
-    "lolita",
-    "joy",
-    "leomord",
-    "ling",
-    "popol-and-kupa"
-   ],
-   "strongAgainst": [
-    "terizla",
-    "vale",
-    "yi-sun-shin",
-    "harley",
-    "pharsa"
-   ],
-   "patch": "nerf",
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane"
-   ],
-   "releaseOrder": 20,
-   "byRank": {
-    "epic": 48.48,
-    "legend": 48.92,
-    "mythic": 49.19,
-    "honor": 51.76,
-    "glory": 52.23
-   },
-   "recent": {
-    "win": 50.93,
-    "pick": 0.39,
-    "ban": 0.83
-   },
-   "top": {
-    "win": 50.66,
-    "pick": 0.4,
-    "ban": 1.02
-   },
-   "r7": {
-    "all": {
-     "win": 50.93,
-     "pick": 0.39,
-     "ban": 0.83
-    },
-    "epic": {
-     "win": 48.69,
-     "pick": 0.56,
-     "ban": 1.28
-    },
-    "legend": {
-     "win": 48.74,
-     "pick": 0.44,
-     "ban": 1.61
-    },
-    "mythic": {
-     "win": 48.86,
-     "pick": 0.4,
-     "ban": 1.39
-    },
-    "honor": {
-     "win": 51.17,
-     "pick": 0.44,
-     "ban": 1.2
-    },
-    "glory": {
-     "win": 51.96,
-     "pick": 0.36,
-     "ban": 0.46
-    }
-   }
-  },
-  {
    "slug": "freya",
    "en": "Freya",
    "ru": "Фрейя",
-   "rank": 43,
+   "rank": 42,
    "pick": 1.22,
-   "win": 51.02,
-   "ban": 12.09,
-   "gloryWin": 52.43,
-   "gloryBan": 14.23,
+   "win": 51.08,
+   "ban": 12.36,
+   "gloryWin": 52.5,
+   "gloryBan": 14.55,
    "tier": "A",
    "lowPick": false,
    "counters": [
@@ -3684,6 +3601,7 @@
    ],
    "strongAgainst": [
     "minsitthar",
+    "vexana",
     "phoveus",
     "nana"
    ],
@@ -3698,11 +3616,11 @@
    ],
    "releaseOrder": 112,
    "byRank": {
-    "epic": 48.02,
-    "legend": 48.41,
+    "epic": 48.03,
+    "legend": 48.4,
     "mythic": 49.12,
     "honor": 49.69,
-    "glory": 52.43
+    "glory": 52.5
    },
    "recent": {
     "win": 51.91,
@@ -3748,15 +3666,100 @@
    }
   },
   {
+   "slug": "melissa",
+   "en": "Melissa",
+   "ru": "Мелисса",
+   "rank": 43,
+   "pick": 0.43,
+   "win": 51.07,
+   "ban": 0.93,
+   "gloryWin": 52.19,
+   "gloryBan": 0.52,
+   "tier": "A",
+   "lowPick": true,
+   "counters": [
+    "lolita",
+    "joy",
+    "leomord",
+    "ling",
+    "popol-and-kupa"
+   ],
+   "strongAgainst": [
+    "terizla",
+    "vale",
+    "yi-sun-shin",
+    "harley",
+    "pharsa"
+   ],
+   "patch": "nerf",
+   "orders": null,
+   "roles": [
+    "Marksman"
+   ],
+   "lanes": [
+    "Gold Lane"
+   ],
+   "releaseOrder": 20,
+   "byRank": {
+    "epic": 48.47,
+    "legend": 48.88,
+    "mythic": 49.13,
+    "honor": 51.69,
+    "glory": 52.19
+   },
+   "recent": {
+    "win": 50.93,
+    "pick": 0.39,
+    "ban": 0.83
+   },
+   "top": {
+    "win": 50.66,
+    "pick": 0.4,
+    "ban": 1.02
+   },
+   "r7": {
+    "all": {
+     "win": 50.93,
+     "pick": 0.39,
+     "ban": 0.83
+    },
+    "epic": {
+     "win": 48.69,
+     "pick": 0.56,
+     "ban": 1.28
+    },
+    "legend": {
+     "win": 48.74,
+     "pick": 0.44,
+     "ban": 1.61
+    },
+    "mythic": {
+     "win": 48.86,
+     "pick": 0.4,
+     "ban": 1.39
+    },
+    "honor": {
+     "win": 51.17,
+     "pick": 0.44,
+     "ban": 1.2
+    },
+    "glory": {
+     "win": 51.96,
+     "pick": 0.36,
+     "ban": 0.46
+    }
+   }
+  },
+  {
    "slug": "lukas",
    "en": "Lukas",
    "ru": "Лукас",
    "rank": 44,
-   "pick": 0.66,
-   "win": 50.8,
-   "ban": 18.28,
-   "gloryWin": 50.98,
-   "gloryBan": 23.84,
+   "pick": 0.65,
+   "win": 50.81,
+   "ban": 17.63,
+   "gloryWin": 51,
+   "gloryBan": 22.87,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -3781,11 +3784,11 @@
    ],
    "releaseOrder": 7,
    "byRank": {
-    "epic": 49.89,
+    "epic": 49.88,
     "legend": 50.14,
-    "mythic": 50.26,
-    "honor": 50.73,
-    "glory": 50.98
+    "mythic": 50.24,
+    "honor": 50.71,
+    "glory": 51
    },
    "recent": {
     "win": 51.01,
@@ -3836,10 +3839,10 @@
    "ru": "Кадита",
    "rank": 45,
    "pick": 0.77,
-   "win": 50.78,
+   "win": 50.77,
    "ban": 2.71,
-   "gloryWin": 51.13,
-   "gloryBan": 1.93,
+   "gloryWin": 51.11,
+   "gloryBan": 1.94,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -3861,11 +3864,11 @@
    ],
    "releaseOrder": 59,
    "byRank": {
-    "epic": 49.5,
-    "legend": 50.05,
-    "mythic": 49.92,
-    "honor": 50.6,
-    "glory": 51.13
+    "epic": 49.51,
+    "legend": 50.04,
+    "mythic": 49.89,
+    "honor": 50.58,
+    "glory": 51.11
    },
    "recent": {
     "win": 50.64,
@@ -3911,81 +3914,93 @@
    }
   },
   {
-   "slug": "zetian",
-   "en": "Zetian",
-   "ru": "Цзэтянь",
+   "slug": "popol-and-kupa",
+   "en": "Popol and Kupa",
+   "ru": "Пополь и Купа",
    "rank": 46,
-   "pick": 1.57,
-   "win": 50.7,
-   "ban": 4.78,
-   "gloryWin": 50.08,
-   "gloryBan": 3.34,
+   "pick": 0.36,
+   "win": 50.74,
+   "ban": 0.79,
+   "gloryWin": 49.73,
+   "gloryBan": 0.68,
    "tier": "B",
-   "lowPick": false,
+   "lowPick": true,
    "counters": [
     "lolita",
-    "natalia",
-    "tigreal",
-    "helcurt",
-    "zilong"
+    "jawhead",
+    "lesley",
+    "harley",
+    "change"
    ],
-   "strongAgainst": [],
+   "strongAgainst": [
+    "marcel",
+    "hanabi",
+    "carmilla",
+    "natan",
+    "melissa",
+    "atlas",
+    "sora",
+    "yu-zhong",
+    "lapu-lapu",
+    "luo-yi"
+   ],
    "patch": null,
    "orders": null,
    "roles": [
-    "Mage"
+    "Marksman"
    ],
    "lanes": [
-    "Mid Lane"
+    "Gold Lane",
+    "Jungle"
    ],
-   "releaseOrder": 5,
+   "releaseOrder": 40,
    "byRank": {
-    "epic": 50.64,
-    "legend": 51.8,
-    "mythic": 52.05,
-    "honor": 51.53,
-    "glory": 50.08
+    "epic": 52.77,
+    "legend": 52.16,
+    "mythic": 51.65,
+    "honor": 51.14,
+    "glory": 49.73
    },
    "recent": {
-    "win": 50.73,
-    "pick": 1.54,
-    "ban": 4.75
+    "win": 52.04,
+    "pick": 0.34,
+    "ban": 0.52
    },
    "top": {
-    "win": 51.34,
-    "pick": 1.49,
-    "ban": 5.91
+    "win": 52.17,
+    "pick": 0.37,
+    "ban": 0.6
    },
    "r7": {
     "all": {
-     "win": 50.73,
-     "pick": 1.54,
-     "ban": 4.75
+     "win": 52.04,
+     "pick": 0.34,
+     "ban": 0.52
     },
     "epic": {
-     "win": 50.54,
-     "pick": 0.74,
-     "ban": 4.1
+     "win": 53.87,
+     "pick": 0.33,
+     "ban": 0.57
     },
     "legend": {
-     "win": 51.69,
-     "pick": 0.99,
-     "ban": 5.96
+     "win": 53.46,
+     "pick": 0.42,
+     "ban": 0.69
     },
     "mythic": {
-     "win": 52.05,
-     "pick": 1.22,
-     "ban": 7.54
+     "win": 52.81,
+     "pick": 0.41,
+     "ban": 0.76
     },
     "honor": {
-     "win": 51.72,
-     "pick": 1.48,
-     "ban": 6.62
+     "win": 52.43,
+     "pick": 0.38,
+     "ban": 0.65
     },
     "glory": {
-     "win": 50.25,
-     "pick": 1.76,
-     "ban": 3.57
+     "win": 51.28,
+     "pick": 0.31,
+     "ban": 0.4
     }
    }
   },
@@ -3994,11 +4009,11 @@
    "en": "Kagura",
    "ru": "Кагура",
    "rank": 47,
-   "pick": 0.8,
-   "win": 50.7,
+   "pick": 0.79,
+   "win": 50.73,
    "ban": 1.48,
-   "gloryWin": 50.45,
-   "gloryBan": 1.44,
+   "gloryWin": 50.49,
+   "gloryBan": 1.45,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -4019,11 +4034,11 @@
    ],
    "releaseOrder": 109,
    "byRank": {
-    "epic": 51.34,
-    "legend": 51.43,
-    "mythic": 50.99,
-    "honor": 51.26,
-    "glory": 50.45
+    "epic": 51.33,
+    "legend": 51.47,
+    "mythic": 51.02,
+    "honor": 51.29,
+    "glory": 50.49
    },
    "recent": {
     "win": 50.91,
@@ -4069,10 +4084,89 @@
    }
   },
   {
+   "slug": "zetian",
+   "en": "Zetian",
+   "ru": "Цзэтянь",
+   "rank": 48,
+   "pick": 1.57,
+   "win": 50.71,
+   "ban": 4.79,
+   "gloryWin": 50.1,
+   "gloryBan": 3.36,
+   "tier": "B",
+   "lowPick": false,
+   "counters": [
+    "lolita",
+    "natalia",
+    "tigreal",
+    "helcurt",
+    "zilong"
+   ],
+   "strongAgainst": [],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Mage"
+   ],
+   "lanes": [
+    "Mid Lane"
+   ],
+   "releaseOrder": 5,
+   "byRank": {
+    "epic": 50.61,
+    "legend": 51.79,
+    "mythic": 52.05,
+    "honor": 51.55,
+    "glory": 50.1
+   },
+   "recent": {
+    "win": 50.73,
+    "pick": 1.54,
+    "ban": 4.75
+   },
+   "top": {
+    "win": 51.34,
+    "pick": 1.49,
+    "ban": 5.91
+   },
+   "r7": {
+    "all": {
+     "win": 50.73,
+     "pick": 1.54,
+     "ban": 4.75
+    },
+    "epic": {
+     "win": 50.54,
+     "pick": 0.74,
+     "ban": 4.1
+    },
+    "legend": {
+     "win": 51.69,
+     "pick": 0.99,
+     "ban": 5.96
+    },
+    "mythic": {
+     "win": 52.05,
+     "pick": 1.22,
+     "ban": 7.54
+    },
+    "honor": {
+     "win": 51.72,
+     "pick": 1.48,
+     "ban": 6.62
+    },
+    "glory": {
+     "win": 50.25,
+     "pick": 1.76,
+     "ban": 3.57
+    }
+   }
+  },
+  {
    "slug": "terizla",
    "en": "Terizla",
    "ru": "Тэризла",
-   "rank": 48,
+   "rank": 49,
    "pick": 0.34,
    "win": 50.65,
    "ban": 0.18,
@@ -4101,10 +4195,10 @@
    ],
    "releaseOrder": 52,
    "byRank": {
-    "epic": 50.88,
-    "legend": 51.57,
-    "mythic": 51.61,
-    "honor": 51.16,
+    "epic": 50.86,
+    "legend": 51.55,
+    "mythic": 51.62,
+    "honor": 51.19,
     "glory": 49.95
    },
    "recent": {
@@ -4151,105 +4245,15 @@
    }
   },
   {
-   "slug": "popol-and-kupa",
-   "en": "Popol and Kupa",
-   "ru": "Пополь и Купа",
-   "rank": 49,
-   "pick": 0.37,
-   "win": 50.57,
-   "ban": 0.88,
-   "gloryWin": 49.49,
-   "gloryBan": 0.78,
-   "tier": "B",
-   "lowPick": true,
-   "counters": [
-    "lolita",
-    "jawhead",
-    "lesley",
-    "harley",
-    "change"
-   ],
-   "strongAgainst": [
-    "marcel",
-    "hanabi",
-    "carmilla",
-    "natan",
-    "melissa",
-    "atlas",
-    "sora",
-    "yu-zhong",
-    "lapu-lapu"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane",
-    "Jungle"
-   ],
-   "releaseOrder": 40,
-   "byRank": {
-    "epic": 52.67,
-    "legend": 52.06,
-    "mythic": 51.53,
-    "honor": 51.01,
-    "glory": 49.49
-   },
-   "recent": {
-    "win": 52.04,
-    "pick": 0.34,
-    "ban": 0.52
-   },
-   "top": {
-    "win": 52.17,
-    "pick": 0.37,
-    "ban": 0.6
-   },
-   "r7": {
-    "all": {
-     "win": 52.04,
-     "pick": 0.34,
-     "ban": 0.52
-    },
-    "epic": {
-     "win": 53.87,
-     "pick": 0.33,
-     "ban": 0.57
-    },
-    "legend": {
-     "win": 53.46,
-     "pick": 0.42,
-     "ban": 0.69
-    },
-    "mythic": {
-     "win": 52.81,
-     "pick": 0.41,
-     "ban": 0.76
-    },
-    "honor": {
-     "win": 52.43,
-     "pick": 0.38,
-     "ban": 0.65
-    },
-    "glory": {
-     "win": 51.28,
-     "pick": 0.31,
-     "ban": 0.4
-    }
-   }
-  },
-  {
    "slug": "cecilion",
    "en": "Cecilion",
    "ru": "Сесилион",
    "rank": 50,
    "pick": 0.67,
-   "win": 50.51,
+   "win": 50.5,
    "ban": 0.19,
-   "gloryWin": 50.65,
-   "gloryBan": 0.12,
+   "gloryWin": 50.64,
+   "gloryBan": 0.13,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -4257,7 +4261,7 @@
     "barats",
     "fredrinn",
     "phoveus",
-    "cyclops"
+    "grock"
    ],
    "strongAgainst": [],
    "patch": null,
@@ -4270,11 +4274,11 @@
    ],
    "releaseOrder": 43,
    "byRank": {
-    "epic": 49.95,
+    "epic": 49.9,
     "legend": 49.63,
-    "mythic": 49.65,
-    "honor": 51.32,
-    "glory": 50.65
+    "mythic": 49.64,
+    "honor": 51.31,
+    "glory": 50.64
    },
    "recent": {
     "win": 50.51,
@@ -4325,9 +4329,9 @@
    "ru": "Халид",
    "rank": 51,
    "pick": 0.12,
-   "win": 50.4,
+   "win": 50.42,
    "ban": 0.09,
-   "gloryWin": 49.19,
+   "gloryWin": 49.23,
    "gloryBan": 0.07,
    "tier": "B",
    "lowPick": true,
@@ -4336,7 +4340,7 @@
     "helcurt",
     "hanabi",
     "vale",
-    "johnson"
+    "zilong"
    ],
    "strongAgainst": [],
    "patch": null,
@@ -4350,11 +4354,11 @@
    ],
    "releaseOrder": 36,
    "byRank": {
-    "epic": 52.52,
-    "legend": 52.92,
-    "mythic": 52.48,
-    "honor": 51.94,
-    "glory": 49.19
+    "epic": 52.54,
+    "legend": 52.98,
+    "mythic": 52.52,
+    "honor": 51.98,
+    "glory": 49.23
    },
    "recent": {
     "win": 50.54,
@@ -4407,7 +4411,7 @@
    "pick": 0.33,
    "win": 50.33,
    "ban": 1.05,
-   "gloryWin": 49.55,
+   "gloryWin": 49.57,
    "gloryBan": 0.73,
    "tier": "B",
    "lowPick": true,
@@ -4433,11 +4437,11 @@
    ],
    "releaseOrder": 125,
    "byRank": {
-    "epic": 51.25,
-    "legend": 51.24,
+    "epic": 51.21,
+    "legend": 51.23,
     "mythic": 51.42,
     "honor": 50.97,
-    "glory": 49.55
+    "glory": 49.57
    },
    "recent": {
     "win": 50.4,
@@ -4483,106 +4487,15 @@
    }
   },
   {
-   "slug": "faramis",
-   "en": "Faramis",
-   "ru": "Фарамис",
-   "rank": 53,
-   "pick": 0.09,
-   "win": 50.32,
-   "ban": 0.34,
-   "gloryWin": 50.68,
-   "gloryBan": 0.37,
-   "tier": "B",
-   "lowPick": true,
-   "counters": [
-    "gloo",
-    "wanwan",
-    "sun",
-    "ling",
-    "atlas"
-   ],
-   "strongAgainst": [
-    "floryn",
-    "edith",
-    "estes",
-    "odette",
-    "angela",
-    "julian",
-    "layla",
-    "thamuz",
-    "luo-yi"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Mage",
-    "Support"
-   ],
-   "lanes": [
-    "Mid Lane",
-    "Roam"
-   ],
-   "releaseOrder": 58,
-   "byRank": {
-    "epic": 48.44,
-    "legend": 48.7,
-    "mythic": 48.95,
-    "honor": 49.86,
-    "glory": 50.68
-   },
-   "recent": {
-    "win": 49.98,
-    "pick": 0.08,
-    "ban": 0.34
-   },
-   "top": {
-    "win": 49.32,
-    "pick": 0.07,
-    "ban": 0.35
-   },
-   "r7": {
-    "all": {
-     "win": 49.98,
-     "pick": 0.08,
-     "ban": 0.34
-    },
-    "epic": {
-     "win": 48.48,
-     "pick": 0.02,
-     "ban": 0.21
-    },
-    "legend": {
-     "win": 48.76,
-     "pick": 0.03,
-     "ban": 0.22
-    },
-    "mythic": {
-     "win": 48.49,
-     "pick": 0.05,
-     "ban": 0.32
-    },
-    "honor": {
-     "win": 49.17,
-     "pick": 0.06,
-     "ban": 0.38
-    },
-    "glory": {
-     "win": 50.31,
-     "pick": 0.11,
-     "ban": 0.36
-    }
-   }
-  },
-  {
    "slug": "eudora",
    "en": "Eudora",
    "ru": "Эйдора",
-   "rank": 54,
+   "rank": 53,
    "pick": 1.68,
-   "win": 50.3,
-   "ban": 39.11,
-   "gloryWin": 50.38,
-   "gloryBan": 32.38,
+   "win": 50.32,
+   "ban": 38.83,
+   "gloryWin": 50.39,
+   "gloryBan": 32.2,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -4610,11 +4523,11 @@
    ],
    "releaseOrder": 119,
    "byRank": {
-    "epic": 49.62,
-    "legend": 50.1,
-    "mythic": 50.61,
-    "honor": 50.18,
-    "glory": 50.38
+    "epic": 49.63,
+    "legend": 50.12,
+    "mythic": 50.64,
+    "honor": 50.21,
+    "glory": 50.39
    },
    "recent": {
     "win": 50.64,
@@ -4660,6 +4573,96 @@
    }
   },
   {
+   "slug": "faramis",
+   "en": "Faramis",
+   "ru": "Фарамис",
+   "rank": 54,
+   "pick": 0.09,
+   "win": 50.28,
+   "ban": 0.34,
+   "gloryWin": 50.63,
+   "gloryBan": 0.37,
+   "tier": "B",
+   "lowPick": true,
+   "counters": [
+    "gloo",
+    "wanwan",
+    "sun",
+    "ling",
+    "atlas"
+   ],
+   "strongAgainst": [
+    "floryn",
+    "edith",
+    "estes",
+    "odette",
+    "angela",
+    "julian",
+    "layla",
+    "thamuz"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Mage",
+    "Support"
+   ],
+   "lanes": [
+    "Mid Lane",
+    "Roam"
+   ],
+   "releaseOrder": 58,
+   "byRank": {
+    "epic": 48.38,
+    "legend": 48.71,
+    "mythic": 48.93,
+    "honor": 49.83,
+    "glory": 50.63
+   },
+   "recent": {
+    "win": 49.98,
+    "pick": 0.08,
+    "ban": 0.34
+   },
+   "top": {
+    "win": 49.32,
+    "pick": 0.07,
+    "ban": 0.35
+   },
+   "r7": {
+    "all": {
+     "win": 49.98,
+     "pick": 0.08,
+     "ban": 0.34
+    },
+    "epic": {
+     "win": 48.48,
+     "pick": 0.02,
+     "ban": 0.21
+    },
+    "legend": {
+     "win": 48.76,
+     "pick": 0.03,
+     "ban": 0.22
+    },
+    "mythic": {
+     "win": 48.49,
+     "pick": 0.05,
+     "ban": 0.32
+    },
+    "honor": {
+     "win": 49.17,
+     "pick": 0.06,
+     "ban": 0.38
+    },
+    "glory": {
+     "win": 50.31,
+     "pick": 0.11,
+     "ban": 0.36
+    }
+   }
+  },
+  {
    "slug": "vale",
    "en": "Vale",
    "ru": "Вэйл",
@@ -4667,7 +4670,7 @@
    "pick": 0.5,
    "win": 50.25,
    "ban": 0.21,
-   "gloryWin": 49.06,
+   "gloryWin": 49.08,
    "gloryBan": 0.06,
    "tier": "B",
    "lowPick": false,
@@ -4695,10 +4698,10 @@
    "releaseOrder": 68,
    "byRank": {
     "epic": 51.48,
-    "legend": 51.09,
-    "mythic": 51.05,
-    "honor": 50.06,
-    "glory": 49.06
+    "legend": 51.1,
+    "mythic": 51.07,
+    "honor": 50.09,
+    "glory": 49.08
    },
    "recent": {
     "win": 50.19,
@@ -4749,9 +4752,9 @@
    "ru": "Москов",
    "rank": 56,
    "pick": 0.91,
-   "win": 50.24,
-   "ban": 0.27,
-   "gloryWin": 51.11,
+   "win": 50.23,
+   "ban": 0.28,
+   "gloryWin": 51.1,
    "gloryBan": 0.16,
    "tier": "B",
    "lowPick": false,
@@ -4778,10 +4781,10 @@
    "releaseOrder": 103,
    "byRank": {
     "epic": 46.9,
-    "legend": 47.15,
-    "mythic": 48.67,
-    "honor": 50.13,
-    "glory": 51.11
+    "legend": 47.13,
+    "mythic": 48.63,
+    "honor": 50.1,
+    "glory": 51.1
    },
    "recent": {
     "win": 49.95,
@@ -4832,10 +4835,10 @@
    "ru": "Иксия",
    "rank": 57,
    "pick": 0.84,
-   "win": 50.18,
-   "ban": 0.95,
-   "gloryWin": 50.52,
-   "gloryBan": 0.52,
+   "win": 50.17,
+   "ban": 0.96,
+   "gloryWin": 50.51,
+   "gloryBan": 0.53,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -4853,8 +4856,7 @@
     "selena",
     "claude",
     "wanwan",
-    "chou",
-    "granger"
+    "chou"
    ],
    "patch": null,
    "orders": null,
@@ -4866,11 +4868,11 @@
    ],
    "releaseOrder": 13,
    "byRank": {
-    "epic": 49.33,
-    "legend": 49.85,
-    "mythic": 50.1,
-    "honor": 49.86,
-    "glory": 50.52
+    "epic": 49.35,
+    "legend": 49.83,
+    "mythic": 50.08,
+    "honor": 49.84,
+    "glory": 50.51
    },
    "recent": {
     "win": 50.14,
@@ -4916,99 +4918,15 @@
    }
   },
   {
-   "slug": "beatrix",
-   "en": "Beatrix",
-   "ru": "Беатрис",
-   "rank": 58,
-   "pick": 0.66,
-   "win": 50.15,
-   "ban": 0.45,
-   "gloryWin": 50.36,
-   "gloryBan": 0.44,
-   "tier": "B",
-   "lowPick": false,
-   "counters": [
-    "estes",
-    "hanabi",
-    "edith",
-    "belerick",
-    "minotaur"
-   ],
-   "strongAgainst": [
-    "irithel",
-    "moskov",
-    "chou",
-    "granger"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane"
-   ],
-   "releaseOrder": 29,
-   "byRank": {
-    "epic": 51.58,
-    "legend": 50.24,
-    "mythic": 48.96,
-    "honor": 49.74,
-    "glory": 50.36
-   },
-   "recent": {
-    "win": 49.99,
-    "pick": 0.7,
-    "ban": 0.5
-   },
-   "top": {
-    "win": 49.45,
-    "pick": 0.64,
-    "ban": 0.5
-   },
-   "r7": {
-    "all": {
-     "win": 49.99,
-     "pick": 0.7,
-     "ban": 0.5
-    },
-    "epic": {
-     "win": 51.83,
-     "pick": 0.27,
-     "ban": 0.62
-    },
-    "legend": {
-     "win": 50.25,
-     "pick": 0.35,
-     "ban": 0.67
-    },
-    "mythic": {
-     "win": 48.85,
-     "pick": 0.47,
-     "ban": 0.59
-    },
-    "honor": {
-     "win": 49.33,
-     "pick": 0.6,
-     "ban": 0.47
-    },
-    "glory": {
-     "win": 50.17,
-     "pick": 0.85,
-     "ban": 0.45
-    }
-   }
-  },
-  {
    "slug": "atlas",
    "en": "Atlas",
    "ru": "Атлас",
-   "rank": 59,
-   "pick": 0.79,
-   "win": 50.13,
-   "ban": 7.27,
-   "gloryWin": 48.98,
-   "gloryBan": 7.37,
+   "rank": 58,
+   "pick": 0.78,
+   "win": 50.17,
+   "ban": 7.15,
+   "gloryWin": 49.03,
+   "gloryBan": 7.23,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -5041,11 +4959,11 @@
    ],
    "releaseOrder": 41,
    "byRank": {
-    "epic": 54.8,
-    "legend": 53.61,
-    "mythic": 52.39,
-    "honor": 51.26,
-    "glory": 48.98
+    "epic": 54.81,
+    "legend": 53.66,
+    "mythic": 52.47,
+    "honor": 51.33,
+    "glory": 49.03
    },
    "recent": {
     "win": 50.25,
@@ -5091,15 +5009,99 @@
    }
   },
   {
+   "slug": "beatrix",
+   "en": "Beatrix",
+   "ru": "Беатрис",
+   "rank": 59,
+   "pick": 0.66,
+   "win": 50.14,
+   "ban": 0.46,
+   "gloryWin": 50.34,
+   "gloryBan": 0.44,
+   "tier": "B",
+   "lowPick": false,
+   "counters": [
+    "estes",
+    "hanabi",
+    "edith",
+    "belerick",
+    "minotaur"
+   ],
+   "strongAgainst": [
+    "irithel",
+    "moskov",
+    "chou",
+    "granger"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Marksman"
+   ],
+   "lanes": [
+    "Gold Lane"
+   ],
+   "releaseOrder": 29,
+   "byRank": {
+    "epic": 51.61,
+    "legend": 50.25,
+    "mythic": 48.96,
+    "honor": 49.72,
+    "glory": 50.34
+   },
+   "recent": {
+    "win": 49.99,
+    "pick": 0.7,
+    "ban": 0.5
+   },
+   "top": {
+    "win": 49.45,
+    "pick": 0.64,
+    "ban": 0.5
+   },
+   "r7": {
+    "all": {
+     "win": 49.99,
+     "pick": 0.7,
+     "ban": 0.5
+    },
+    "epic": {
+     "win": 51.83,
+     "pick": 0.27,
+     "ban": 0.62
+    },
+    "legend": {
+     "win": 50.25,
+     "pick": 0.35,
+     "ban": 0.67
+    },
+    "mythic": {
+     "win": 48.85,
+     "pick": 0.47,
+     "ban": 0.59
+    },
+    "honor": {
+     "win": 49.33,
+     "pick": 0.6,
+     "ban": 0.47
+    },
+    "glory": {
+     "win": 50.17,
+     "pick": 0.85,
+     "ban": 0.45
+    }
+   }
+  },
+  {
    "slug": "badang",
    "en": "Badang",
    "ru": "Баданг",
    "rank": 60,
    "pick": 1.37,
-   "win": 50.1,
-   "ban": 4.14,
+   "win": 50.09,
+   "ban": 4.16,
    "gloryWin": 49.91,
-   "gloryBan": 5.38,
+   "gloryBan": 5.41,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -5121,10 +5123,10 @@
    ],
    "releaseOrder": 57,
    "byRank": {
-    "epic": 49.81,
-    "legend": 50.06,
-    "mythic": 50.52,
-    "honor": 50.55,
+    "epic": 49.79,
+    "legend": 50.04,
+    "mythic": 50.5,
+    "honor": 50.53,
     "glory": 49.91
    },
    "recent": {
@@ -5171,114 +5173,15 @@
    }
   },
   {
-   "slug": "alice",
-   "en": "Alice",
-   "ru": "Алиса",
-   "rank": 61,
-   "pick": 0.77,
-   "win": 50.08,
-   "ban": 13.35,
-   "gloryWin": 50.24,
-   "gloryBan": 7.94,
-   "tier": "B",
-   "lowPick": false,
-   "counters": [
-    "chip",
-    "gloo",
-    "tigreal",
-    "phoveus",
-    "atlas"
-   ],
-   "strongAgainst": [
-    "diggie",
-    "floryn",
-    "rafaela",
-    "valir",
-    "edith",
-    "estes",
-    "gord",
-    "yve",
-    "angela",
-    "julian",
-    "dyrroth",
-    "karrie",
-    "cici",
-    "thamuz",
-    "lylia",
-    "harley",
-    "baxia"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Tank",
-    "Mage"
-   ],
-   "lanes": [
-    "EXP Lane",
-    "Jungle"
-   ],
-   "releaseOrder": 130,
-   "byRank": {
-    "epic": 49.85,
-    "legend": 49.95,
-    "mythic": 49.82,
-    "honor": 49.8,
-    "glory": 50.24
-   },
-   "recent": {
-    "win": 50.03,
-    "pick": 0.69,
-    "ban": 12.69
-   },
-   "top": {
-    "win": 49.79,
-    "pick": 0.67,
-    "ban": 16.68
-   },
-   "r7": {
-    "all": {
-     "win": 50.03,
-     "pick": 0.69,
-     "ban": 12.69
-    },
-    "epic": {
-     "win": 49.91,
-     "pick": 0.31,
-     "ban": 13.18
-    },
-    "legend": {
-     "win": 49.84,
-     "pick": 0.47,
-     "ban": 20.62
-    },
-    "mythic": {
-     "win": 49.6,
-     "pick": 0.58,
-     "ban": 23.68
-    },
-    "honor": {
-     "win": 49.56,
-     "pick": 0.66,
-     "ban": 18.67
-    },
-    "glory": {
-     "win": 50.22,
-     "pick": 0.78,
-     "ban": 7.69
-    }
-   }
-  },
-  {
    "slug": "nolan",
    "en": "Nolan",
    "ru": "Нолан",
-   "rank": 62,
-   "pick": 1.94,
-   "win": 50.07,
-   "ban": 34.3,
-   "gloryWin": 50.52,
-   "gloryBan": 42.91,
+   "rank": 61,
+   "pick": 1.91,
+   "win": 50.09,
+   "ban": 34.95,
+   "gloryWin": 50.53,
+   "gloryBan": 43.58,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -5286,7 +5189,7 @@
     "floryn",
     "x-borg",
     "yve",
-    "natan"
+    "baxia"
    ],
    "strongAgainst": [
     "saber",
@@ -5304,11 +5207,11 @@
    ],
    "releaseOrder": 12,
    "byRank": {
-    "epic": 49.2,
+    "epic": 49.22,
     "legend": 48.72,
-    "mythic": 48.92,
-    "honor": 49.87,
-    "glory": 50.52
+    "mythic": 48.93,
+    "honor": 49.89,
+    "glory": 50.53
    },
    "recent": {
     "win": 50.12,
@@ -5354,15 +5257,113 @@
    }
   },
   {
+   "slug": "alice",
+   "en": "Alice",
+   "ru": "Алиса",
+   "rank": 62,
+   "pick": 0.77,
+   "win": 50.08,
+   "ban": 13.32,
+   "gloryWin": 50.23,
+   "gloryBan": 7.93,
+   "tier": "B",
+   "lowPick": false,
+   "counters": [
+    "chip",
+    "gloo",
+    "tigreal",
+    "phoveus",
+    "atlas"
+   ],
+   "strongAgainst": [
+    "diggie",
+    "floryn",
+    "rafaela",
+    "valir",
+    "edith",
+    "estes",
+    "gord",
+    "yve",
+    "angela",
+    "julian",
+    "dyrroth",
+    "karrie",
+    "cici",
+    "thamuz",
+    "harley",
+    "baxia"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Tank",
+    "Mage"
+   ],
+   "lanes": [
+    "EXP Lane",
+    "Jungle"
+   ],
+   "releaseOrder": 130,
+   "byRank": {
+    "epic": 49.85,
+    "legend": 49.93,
+    "mythic": 49.8,
+    "honor": 49.79,
+    "glory": 50.23
+   },
+   "recent": {
+    "win": 50.03,
+    "pick": 0.69,
+    "ban": 12.69
+   },
+   "top": {
+    "win": 49.79,
+    "pick": 0.67,
+    "ban": 16.68
+   },
+   "r7": {
+    "all": {
+     "win": 50.03,
+     "pick": 0.69,
+     "ban": 12.69
+    },
+    "epic": {
+     "win": 49.91,
+     "pick": 0.31,
+     "ban": 13.18
+    },
+    "legend": {
+     "win": 49.84,
+     "pick": 0.47,
+     "ban": 20.62
+    },
+    "mythic": {
+     "win": 49.6,
+     "pick": 0.58,
+     "ban": 23.68
+    },
+    "honor": {
+     "win": 49.56,
+     "pick": 0.66,
+     "ban": 18.67
+    },
+    "glory": {
+     "win": 50.22,
+     "pick": 0.78,
+     "ban": 7.69
+    }
+   }
+  },
+  {
    "slug": "hirara",
    "en": "Hirara",
    "ru": "Хирара",
    "rank": 63,
    "pick": 0.61,
-   "win": 50.06,
-   "ban": 67.18,
-   "gloryWin": 49.69,
-   "gloryBan": 83.88,
+   "win": 50.07,
+   "ban": 67.19,
+   "gloryWin": 49.71,
+   "gloryBan": 83.79,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -5383,11 +5384,11 @@
    ],
    "releaseOrder": 1,
    "byRank": {
-    "epic": 51.68,
-    "legend": 51.11,
+    "epic": 51.66,
+    "legend": 51.14,
     "mythic": 49.9,
-    "honor": 51.07,
-    "glory": 49.69
+    "honor": 51.1,
+    "glory": 49.71
    },
    "recent": {
     "win": 50.26,
@@ -5438,9 +5439,9 @@
    "ru": "Леоморд",
    "rank": 64,
    "pick": 0.25,
-   "win": 50.04,
+   "win": 50.05,
    "ban": 0.61,
-   "gloryWin": 50.02,
+   "gloryWin": 50.04,
    "gloryBan": 0.2,
    "tier": "B",
    "lowPick": true,
@@ -5453,8 +5454,7 @@
    ],
    "strongAgainst": [
     "valir",
-    "melissa",
-    "zhuxin"
+    "melissa"
    ],
    "patch": null,
    "orders": 20,
@@ -5466,11 +5466,11 @@
    ],
    "releaseOrder": 67,
    "byRank": {
-    "epic": 51.85,
-    "legend": 50.49,
-    "mythic": 49.69,
+    "epic": 51.9,
+    "legend": 50.51,
+    "mythic": 49.67,
     "honor": 49.94,
-    "glory": 50.02
+    "glory": 50.04
    },
    "recent": {
     "win": 50.12,
@@ -5521,9 +5521,9 @@
    "ru": "Броуди",
    "rank": 65,
    "pick": 0.79,
-   "win": 50.03,
+   "win": 50.04,
    "ban": 1.24,
-   "gloryWin": 50.07,
+   "gloryWin": 50.08,
    "gloryBan": 0.99,
    "tier": "B",
    "lowPick": false,
@@ -5546,10 +5546,10 @@
    "releaseOrder": 34,
    "byRank": {
     "epic": 50.14,
-    "legend": 50.04,
+    "legend": 50.03,
     "mythic": 49.54,
-    "honor": 50.14,
-    "glory": 50.07
+    "honor": 50.15,
+    "glory": 50.08
    },
    "recent": {
     "win": 50.3,
@@ -5602,7 +5602,7 @@
    "pick": 0.54,
    "win": 50,
    "ban": 0.26,
-   "gloryWin": 51.06,
+   "gloryWin": 51.04,
    "gloryBan": 0.09,
    "tier": "B",
    "lowPick": false,
@@ -5637,10 +5637,10 @@
    "releaseOrder": 88,
    "byRank": {
     "epic": 48.61,
-    "legend": 48.84,
-    "mythic": 49.81,
-    "honor": 49.47,
-    "glory": 51.06
+    "legend": 48.82,
+    "mythic": 49.79,
+    "honor": 49.46,
+    "glory": 51.04
    },
    "recent": {
     "win": 50.04,
@@ -5692,17 +5692,17 @@
    "rank": 67,
    "pick": 0.74,
    "win": 49.98,
-   "ban": 2.05,
-   "gloryWin": 48.01,
-   "gloryBan": 0.77,
+   "ban": 2.06,
+   "gloryWin": 48.02,
+   "gloryBan": 0.79,
    "tier": "B",
    "lowPick": false,
    "counters": [
     "layla",
     "zilong",
     "saber",
-    "yin",
-    "valentina"
+    "valentina",
+    "yin"
    ],
    "strongAgainst": [
     "masha",
@@ -5712,12 +5712,10 @@
     "belerick",
     "gloo",
     "kadita",
-    "khaleed",
     "lylia",
     "hylos",
     "harith",
-    "grock",
-    "lancelot"
+    "grock"
    ],
    "patch": null,
    "orders": null,
@@ -5730,11 +5728,11 @@
    ],
    "releaseOrder": 102,
    "byRank": {
-    "epic": 53.56,
-    "legend": 52.08,
-    "mythic": 51.34,
-    "honor": 49.64,
-    "glory": 48.01
+    "epic": 53.58,
+    "legend": 52.11,
+    "mythic": 51.38,
+    "honor": 49.68,
+    "glory": 48.02
    },
    "recent": {
     "win": 49.66,
@@ -5785,10 +5783,10 @@
    "ru": "Пакито",
    "rank": 68,
    "pick": 1.13,
-   "win": 49.93,
-   "ban": 10.43,
-   "gloryWin": 50.12,
-   "gloryBan": 9.59,
+   "win": 49.94,
+   "ban": 10.21,
+   "gloryWin": 50.13,
+   "gloryBan": 9.43,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -5813,11 +5811,11 @@
    ],
    "releaseOrder": 31,
    "byRank": {
-    "epic": 49.71,
+    "epic": 49.74,
     "legend": 49.48,
-    "mythic": 49.17,
-    "honor": 49.99,
-    "glory": 50.12
+    "mythic": 49.16,
+    "honor": 49.98,
+    "glory": 50.13
    },
    "recent": {
     "win": 49.93,
@@ -5868,9 +5866,9 @@
    "ru": "Клинт",
    "rank": 69,
    "pick": 0.74,
-   "win": 49.87,
+   "win": 49.86,
    "ban": 0.66,
-   "gloryWin": 50.15,
+   "gloryWin": 50.14,
    "gloryBan": 0.41,
    "tier": "B",
    "lowPick": false,
@@ -5894,11 +5892,11 @@
    ],
    "releaseOrder": 121,
    "byRank": {
-    "epic": 47.21,
-    "legend": 48.57,
-    "mythic": 49.1,
-    "honor": 50.21,
-    "glory": 50.15
+    "epic": 47.19,
+    "legend": 48.55,
+    "mythic": 49.05,
+    "honor": 50.18,
+    "glory": 50.14
    },
    "recent": {
     "win": 49.7,
@@ -5949,9 +5947,9 @@
    "ru": "Ханзо",
    "rank": 70,
    "pick": 0.35,
-   "win": 49.86,
-   "ban": 4.32,
-   "gloryWin": 49.35,
+   "win": 49.85,
+   "ban": 4.3,
+   "gloryWin": 49.34,
    "gloryBan": 3.13,
    "tier": "B",
    "lowPick": true,
@@ -5968,7 +5966,6 @@
     "natalia",
     "kagura",
     "hirara",
-    "kimmy",
     "helcurt"
    ],
    "patch": null,
@@ -5981,11 +5978,11 @@
    ],
    "releaseOrder": 65,
    "byRank": {
-    "epic": 50.69,
-    "legend": 50.82,
-    "mythic": 50.38,
+    "epic": 50.65,
+    "legend": 50.83,
+    "mythic": 50.36,
     "honor": 50.3,
-    "glory": 49.35
+    "glory": 49.34
    },
    "recent": {
     "win": 49.73,
@@ -6036,15 +6033,15 @@
    "ru": "Ангела",
    "rank": 71,
    "pick": 1.76,
-   "win": 49.83,
-   "ban": 13.47,
-   "gloryWin": 49.49,
-   "gloryBan": 11.24,
+   "win": 49.82,
+   "ban": 13.53,
+   "gloryWin": 49.48,
+   "gloryBan": 11.29,
    "tier": "B",
    "lowPick": false,
    "counters": [
-    "alice",
     "marcel",
+    "alice",
     "balmond",
     "faramis",
     "x-borg"
@@ -6064,11 +6061,11 @@
    ],
    "releaseOrder": 79,
    "byRank": {
-    "epic": 51.77,
+    "epic": 51.79,
     "legend": 50.95,
     "mythic": 50.28,
-    "honor": 49.69,
-    "glory": 49.49
+    "honor": 49.7,
+    "glory": 49.48
    },
    "recent": {
     "win": 49.75,
@@ -6119,10 +6116,10 @@
    "ru": "Икс.Борг",
    "rank": 72,
    "pick": 0.55,
-   "win": 49.82,
+   "win": 49.81,
    "ban": 1.99,
-   "gloryWin": 48.91,
-   "gloryBan": 0.99,
+   "gloryWin": 48.9,
+   "gloryBan": 1.01,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -6153,7 +6150,8 @@
     "zilong",
     "chou",
     "mathilda",
-    "valentina"
+    "valentina",
+    "lancelot"
    ],
    "patch": null,
    "orders": null,
@@ -6165,11 +6163,11 @@
    ],
    "releaseOrder": 51,
    "byRank": {
-    "epic": 51.06,
-    "legend": 51.35,
+    "epic": 51.04,
+    "legend": 51.33,
     "mythic": 50.75,
-    "honor": 50.36,
-    "glory": 48.91
+    "honor": 50.37,
+    "glory": 48.9
    },
    "recent": {
     "win": 49.69,
@@ -6219,11 +6217,11 @@
    "en": "Yin",
    "ru": "Инь",
    "rank": 73,
-   "pick": 0.54,
-   "win": 49.79,
-   "ban": 1.82,
+   "pick": 0.55,
+   "win": 49.8,
+   "ban": 1.83,
    "gloryWin": 49.83,
-   "gloryBan": 0.53,
+   "gloryBan": 0.54,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -6244,7 +6242,6 @@
     "uranus",
     "suyou",
     "hylos",
-    "roger",
     "kimmy",
     "wanwan",
     "grock",
@@ -6263,9 +6260,9 @@
    "releaseOrder": 21,
    "byRank": {
     "epic": 49.99,
-    "legend": 49.71,
+    "legend": 49.74,
     "mythic": 50.23,
-    "honor": 49.33,
+    "honor": 49.34,
     "glory": 49.83
    },
    "recent": {
@@ -6317,9 +6314,9 @@
    "ru": "Джулиан",
    "rank": 74,
    "pick": 0.69,
-   "win": 49.75,
+   "win": 49.74,
    "ban": 0.8,
-   "gloryWin": 49.25,
+   "gloryWin": 49.24,
    "gloryBan": 0.31,
    "tier": "B",
    "lowPick": false,
@@ -6345,11 +6342,11 @@
    ],
    "releaseOrder": 18,
    "byRank": {
-    "epic": 51.04,
+    "epic": 51.06,
     "legend": 50.36,
-    "mythic": 50.05,
-    "honor": 49.83,
-    "glory": 49.25
+    "mythic": 50.04,
+    "honor": 49.82,
+    "glory": 49.24
    },
    "recent": {
     "win": 49.66,
@@ -6401,9 +6398,9 @@
    "rank": 75,
    "pick": 0.63,
    "win": 49.66,
-   "ban": 19.03,
+   "ban": 18.95,
    "gloryWin": 49.71,
-   "gloryBan": 28.5,
+   "gloryBan": 28.24,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -6428,10 +6425,10 @@
    ],
    "releaseOrder": 72,
    "byRank": {
-    "epic": 48.65,
-    "legend": 48.72,
-    "mythic": 49.3,
-    "honor": 49.99,
+    "epic": 48.64,
+    "legend": 48.69,
+    "mythic": 49.28,
+    "honor": 49.97,
     "glory": 49.71
    },
    "recent": {
@@ -6483,15 +6480,15 @@
    "ru": "Уранус",
    "rank": 76,
    "pick": 0.28,
-   "win": 49.59,
+   "win": 49.61,
    "ban": 0.31,
-   "gloryWin": 48.83,
-   "gloryBan": 0.14,
+   "gloryWin": 48.87,
+   "gloryBan": 0.15,
    "tier": "B",
    "lowPick": true,
    "counters": [
-    "argus",
     "gatotkaca",
+    "argus",
     "yin",
     "zhask",
     "phoveus"
@@ -6499,7 +6496,8 @@
    "strongAgainst": [
     "aldous",
     "xavier",
-    "dyrroth"
+    "dyrroth",
+    "luo-yi"
    ],
    "patch": null,
    "orders": null,
@@ -6511,11 +6509,11 @@
    ],
    "releaseOrder": 75,
    "byRank": {
-    "epic": 51.9,
-    "legend": 51.26,
-    "mythic": 50.58,
-    "honor": 49.64,
-    "glory": 48.83
+    "epic": 51.93,
+    "legend": 51.25,
+    "mythic": 50.61,
+    "honor": 49.68,
+    "glory": 48.87
    },
    "recent": {
     "win": 49.76,
@@ -6561,105 +6559,23 @@
    }
   },
   {
-   "slug": "miya",
-   "en": "Miya",
-   "ru": "Мия",
-   "rank": 77,
-   "pick": 2.1,
-   "win": 49.55,
-   "ban": 3.79,
-   "gloryWin": 50.11,
-   "gloryBan": 1.73,
-   "tier": "B",
-   "lowPick": false,
-   "counters": [
-    "saber",
-    "irithel",
-    "harith",
-    "moskov",
-    "kalea"
-   ],
-   "strongAgainst": [
-    "belerick",
-    "gatotkaca"
-   ],
-   "patch": "nerf",
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane"
-   ],
-   "releaseOrder": 133,
-   "byRank": {
-    "epic": 48.09,
-    "legend": 48.72,
-    "mythic": 50,
-    "honor": 49.88,
-    "glory": 50.11
-   },
-   "recent": {
-    "win": 49.55,
-    "pick": 2.06,
-    "ban": 3.57
-   },
-   "top": {
-    "win": 49.93,
-    "pick": 2.16,
-    "ban": 4.11
-   },
-   "r7": {
-    "all": {
-     "win": 49.55,
-     "pick": 2.06,
-     "ban": 3.57
-    },
-    "epic": {
-     "win": 48.06,
-     "pick": 4.84,
-     "ban": 10.05
-    },
-    "legend": {
-     "win": 48.6,
-     "pick": 3.78,
-     "ban": 7.9
-    },
-    "mythic": {
-     "win": 49.85,
-     "pick": 2.79,
-     "ban": 6.23
-    },
-    "honor": {
-     "win": 49.9,
-     "pick": 2.29,
-     "ban": 4.37
-    },
-    "glory": {
-     "win": 50.04,
-     "pick": 1.4,
-     "ban": 1.72
-    }
-   }
-  },
-  {
    "slug": "joy",
    "en": "Joy",
    "ru": "Джой",
-   "rank": 78,
-   "pick": 0.18,
-   "win": 49.54,
-   "ban": 0.32,
-   "gloryWin": 50.08,
-   "gloryBan": 0.35,
+   "rank": 77,
+   "pick": 0.19,
+   "win": 49.57,
+   "ban": 0.33,
+   "gloryWin": 50.09,
+   "gloryBan": 0.37,
    "tier": "B",
    "lowPick": true,
    "counters": [
     "sun",
-    "lolita",
     "x-borg",
-    "yve",
-    "lylia"
+    "lolita",
+    "lylia",
+    "hanabi"
    ],
    "strongAgainst": [
     "bruno",
@@ -6681,11 +6597,11 @@
    ],
    "releaseOrder": 16,
    "byRank": {
-    "epic": 49.71,
-    "legend": 47.93,
-    "mythic": 46.42,
-    "honor": 48.58,
-    "glory": 50.08
+    "epic": 49.8,
+    "legend": 48.05,
+    "mythic": 46.47,
+    "honor": 48.59,
+    "glory": 50.09
    },
    "recent": {
     "win": 49.98,
@@ -6731,23 +6647,105 @@
    }
   },
   {
+   "slug": "miya",
+   "en": "Miya",
+   "ru": "Мия",
+   "rank": 78,
+   "pick": 2.1,
+   "win": 49.54,
+   "ban": 3.77,
+   "gloryWin": 50.09,
+   "gloryBan": 1.73,
+   "tier": "B",
+   "lowPick": false,
+   "counters": [
+    "saber",
+    "irithel",
+    "harith",
+    "moskov",
+    "kalea"
+   ],
+   "strongAgainst": [
+    "belerick",
+    "gatotkaca"
+   ],
+   "patch": "nerf",
+   "orders": null,
+   "roles": [
+    "Marksman"
+   ],
+   "lanes": [
+    "Gold Lane"
+   ],
+   "releaseOrder": 133,
+   "byRank": {
+    "epic": 48.08,
+    "legend": 48.69,
+    "mythic": 49.98,
+    "honor": 49.86,
+    "glory": 50.09
+   },
+   "recent": {
+    "win": 49.55,
+    "pick": 2.06,
+    "ban": 3.57
+   },
+   "top": {
+    "win": 49.93,
+    "pick": 2.16,
+    "ban": 4.11
+   },
+   "r7": {
+    "all": {
+     "win": 49.55,
+     "pick": 2.06,
+     "ban": 3.57
+    },
+    "epic": {
+     "win": 48.06,
+     "pick": 4.84,
+     "ban": 10.05
+    },
+    "legend": {
+     "win": 48.6,
+     "pick": 3.78,
+     "ban": 7.9
+    },
+    "mythic": {
+     "win": 49.85,
+     "pick": 2.79,
+     "ban": 6.23
+    },
+    "honor": {
+     "win": 49.9,
+     "pick": 2.29,
+     "ban": 4.37
+    },
+    "glory": {
+     "win": 50.04,
+     "pick": 1.4,
+     "ban": 1.72
+    }
+   }
+  },
+  {
    "slug": "dyrroth",
    "en": "Dyrroth",
    "ru": "Дариус",
    "rank": 79,
-   "pick": 1.63,
-   "win": 49.46,
+   "pick": 1.64,
+   "win": 49.49,
    "ban": 1.74,
    "gloryWin": 51.27,
-   "gloryBan": 1.02,
+   "gloryBan": 1.03,
    "tier": "B",
    "lowPick": false,
    "counters": [
     "esmeralda",
     "uranus",
     "alice",
-    "valentina",
-    "bruno"
+    "bruno",
+    "valentina"
    ],
    "strongAgainst": [
     "nana",
@@ -6765,8 +6763,8 @@
    "releaseOrder": 49,
    "byRank": {
     "epic": 47.49,
-    "legend": 47.55,
-    "mythic": 48.08,
+    "legend": 47.56,
+    "mythic": 48.09,
     "honor": 50.61,
     "glory": 51.27
    },
@@ -6819,10 +6817,10 @@
    "ru": "Карина",
    "rank": 80,
    "pick": 1,
-   "win": 49.43,
-   "ban": 7.74,
-   "gloryWin": 49.15,
-   "gloryBan": 6.52,
+   "win": 49.45,
+   "ban": 7.93,
+   "gloryWin": 49.18,
+   "gloryBan": 6.74,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -6830,7 +6828,7 @@
     "kimmy",
     "helcurt",
     "ling",
-    "marcel"
+    "lolita"
    ],
    "strongAgainst": [
     "lunox",
@@ -6854,10 +6852,10 @@
    "releaseOrder": 126,
    "byRank": {
     "epic": 50.6,
-    "legend": 49.77,
-    "mythic": 49.84,
-    "honor": 49.3,
-    "glory": 49.15
+    "legend": 49.79,
+    "mythic": 49.86,
+    "honor": 49.33,
+    "glory": 49.18
    },
    "recent": {
     "win": 49.6,
@@ -6903,101 +6901,15 @@
    }
   },
   {
-   "slug": "layla",
-   "en": "Layla",
-   "ru": "Лейла",
-   "rank": 81,
-   "pick": 1.58,
-   "win": 49.41,
-   "ban": 1.7,
-   "gloryWin": 48.28,
-   "gloryBan": 0.59,
-   "tier": "B",
-   "lowPick": false,
-   "counters": [
-    "diggie",
-    "rafaela",
-    "bruno",
-    "faramis",
-    "phoveus"
-   ],
-   "strongAgainst": [
-    "sun",
-    "atlas",
-    "johnson",
-    "hanzo",
-    "hylos",
-    "grock"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane"
-   ],
-   "releaseOrder": 116,
-   "byRank": {
-    "epic": 50.72,
-    "legend": 50.15,
-    "mythic": 50.17,
-    "honor": 49.04,
-    "glory": 48.28
-   },
-   "recent": {
-    "win": 49.33,
-    "pick": 1.43,
-    "ban": 1.58
-   },
-   "top": {
-    "win": 49.22,
-    "pick": 1.61,
-    "ban": 1.73
-   },
-   "r7": {
-    "all": {
-     "win": 49.33,
-     "pick": 1.43,
-     "ban": 1.58
-    },
-    "epic": {
-     "win": 50.87,
-     "pick": 3.12,
-     "ban": 5.43
-    },
-    "legend": {
-     "win": 50.19,
-     "pick": 2.59,
-     "ban": 4.26
-    },
-    "mythic": {
-     "win": 50.21,
-     "pick": 2.19,
-     "ban": 2.87
-    },
-    "honor": {
-     "win": 49.2,
-     "pick": 1.73,
-     "ban": 1.7
-    },
-    "glory": {
-     "win": 48.26,
-     "pick": 0.91,
-     "ban": 0.62
-    }
-   }
-  },
-  {
    "slug": "sora",
    "en": "Sora",
    "ru": "Сора",
-   "rank": 82,
+   "rank": 81,
    "pick": 0.69,
    "win": 49.41,
-   "ban": 4.89,
-   "gloryWin": 49.55,
-   "gloryBan": 3.24,
+   "ban": 4.91,
+   "gloryWin": 49.56,
+   "gloryBan": 3.27,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -7019,11 +6931,11 @@
    ],
    "releaseOrder": 3,
    "byRank": {
-    "epic": 48.59,
-    "legend": 48.98,
+    "epic": 48.56,
+    "legend": 48.99,
     "mythic": 48.99,
-    "honor": 49.3,
-    "glory": 49.55
+    "honor": 49.29,
+    "glory": 49.56
    },
    "recent": {
     "win": 49.48,
@@ -7069,87 +6981,88 @@
    }
   },
   {
-   "slug": "aamon",
-   "en": "Aamon",
-   "ru": "Эймон",
-   "rank": 83,
-   "pick": 0.81,
-   "win": 49.35,
-   "ban": 3.18,
-   "gloryWin": 49.4,
-   "gloryBan": 1.18,
+   "slug": "layla",
+   "en": "Layla",
+   "ru": "Лейла",
+   "rank": 82,
+   "pick": 1.57,
+   "win": 49.39,
+   "ban": 1.69,
+   "gloryWin": 48.27,
+   "gloryBan": 0.6,
    "tier": "B",
    "lowPick": false,
    "counters": [
-    "cici",
-    "marcel",
-    "claude",
+    "diggie",
+    "rafaela",
     "bruno",
-    "hilda"
+    "faramis",
+    "phoveus"
    ],
    "strongAgainst": [
-    "masha",
-    "gloo",
-    "silvanna",
-    "gusion",
-    "hayabusa"
+    "sun",
+    "atlas",
+    "johnson",
+    "hanzo",
+    "hylos",
+    "grock"
    ],
    "patch": null,
    "orders": null,
    "roles": [
-    "Assassin"
+    "Marksman"
    ],
    "lanes": [
-    "Jungle"
+    "Gold Lane"
    ],
-   "releaseOrder": 25,
+   "releaseOrder": 116,
    "byRank": {
-    "epic": 49.18,
-    "legend": 49.39,
-    "mythic": 49.61,
-    "honor": 49.06,
-    "glory": 49.4
+    "epic": 50.73,
+    "legend": 50.14,
+    "mythic": 50.16,
+    "honor": 49.03,
+    "glory": 48.27
    },
    "recent": {
-    "win": 49.15,
-    "pick": 0.8,
-    "ban": 3.43
+    "win": 49.33,
+    "pick": 1.43,
+    "ban": 1.58
    },
    "top": {
     "win": 49.22,
-    "pick": 0.9,
-    "ban": 4.44
+    "pick": 1.61,
+    "ban": 1.73
    },
    "r7": {
     "all": {
-     "win": 49.15,
-     "pick": 0.8,
-     "ban": 3.43
+     "win": 49.33,
+     "pick": 1.43,
+     "ban": 1.58
     },
     "epic": {
-     "win": 48.62,
-     "pick": 0.86,
-     "ban": 6.69
+     "win": 50.87,
+     "pick": 3.12,
+     "ban": 5.43
     },
     "legend": {
-     "win": 49.15,
-     "pick": 1.04,
-     "ban": 7.83
+     "win": 50.19,
+     "pick": 2.59,
+     "ban": 4.26
     },
     "mythic": {
-     "win": 49.49,
-     "pick": 1.07,
-     "ban": 7.16
+     "win": 50.21,
+     "pick": 2.19,
+     "ban": 2.87
     },
     "honor": {
-     "win": 49.01,
-     "pick": 0.98,
-     "ban": 4.68
+     "win": 49.2,
+     "pick": 1.73,
+     "ban": 1.7
     },
     "glory": {
-     "win": 49.15,
-     "pick": 0.65,
-     "ban": 1.47
+     "win": 48.26,
+     "pick": 0.91,
+     "ban": 0.62
     }
    }
   },
@@ -7157,12 +7070,12 @@
    "slug": "karrie",
    "en": "Karrie",
    "ru": "Кэрри",
-   "rank": 84,
+   "rank": 83,
    "pick": 0.6,
-   "win": 49.35,
+   "win": 49.37,
    "ban": 0.9,
-   "gloryWin": 49.46,
-   "gloryBan": 0.68,
+   "gloryWin": 49.49,
+   "gloryBan": 0.69,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -7187,11 +7100,11 @@
    ],
    "releaseOrder": 94,
    "byRank": {
-    "epic": 49.25,
+    "epic": 49.26,
     "legend": 48.53,
     "mythic": 49.03,
-    "honor": 49.71,
-    "glory": 49.46
+    "honor": 49.7,
+    "glory": 49.49
    },
    "recent": {
     "win": 49.5,
@@ -7237,15 +7150,98 @@
    }
   },
   {
+   "slug": "zhuxin",
+   "en": "Zhuxin",
+   "ru": "Чжусинь",
+   "rank": 84,
+   "pick": 0.2,
+   "win": 49.35,
+   "ban": 0.39,
+   "gloryWin": 49.6,
+   "gloryBan": 0.46,
+   "tier": "B",
+   "lowPick": true,
+   "counters": [
+    "lolita",
+    "khufra",
+    "gloo",
+    "obsidia",
+    "sun"
+   ],
+   "strongAgainst": [
+    "diggie",
+    "hayabusa",
+    "arlott"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Mage"
+   ],
+   "lanes": [
+    "Mid Lane"
+   ],
+   "releaseOrder": 9,
+   "byRank": {
+    "epic": 48.21,
+    "legend": 48.25,
+    "mythic": 47.82,
+    "honor": 48.66,
+    "glory": 49.6
+   },
+   "recent": {
+    "win": 49.59,
+    "pick": 0.17,
+    "ban": 0.35
+   },
+   "top": {
+    "win": 48.77,
+    "pick": 0.13,
+    "ban": 0.33
+   },
+   "r7": {
+    "all": {
+     "win": 49.59,
+     "pick": 0.17,
+     "ban": 0.35
+    },
+    "epic": {
+     "win": 48.73,
+     "pick": 0.05,
+     "ban": 0.24
+    },
+    "legend": {
+     "win": 48.13,
+     "pick": 0.05,
+     "ban": 0.28
+    },
+    "mythic": {
+     "win": 47.94,
+     "pick": 0.06,
+     "ban": 0.3
+    },
+    "honor": {
+     "win": 48.54,
+     "pick": 0.09,
+     "ban": 0.29
+    },
+    "glory": {
+     "win": 49.84,
+     "pick": 0.24,
+     "ban": 0.39
+    }
+   }
+  },
+  {
    "slug": "suyou",
    "en": "Suyou",
    "ru": "Су Ё",
    "rank": 85,
-   "pick": 1.54,
-   "win": 49.34,
-   "ban": 2.73,
+   "pick": 1.56,
+   "win": 49.33,
+   "ban": 2.82,
    "gloryWin": 49.12,
-   "gloryBan": 3.02,
+   "gloryBan": 3.14,
    "tier": "B",
    "lowPick": false,
    "counters": [
@@ -7267,10 +7263,10 @@
    ],
    "releaseOrder": 8,
    "byRank": {
-    "epic": 51.39,
-    "legend": 50.36,
+    "epic": 51.48,
+    "legend": 50.37,
     "mythic": 49.41,
-    "honor": 49.66,
+    "honor": 49.65,
     "glory": 49.12
    },
    "recent": {
@@ -7317,14 +7313,99 @@
    }
   },
   {
+   "slug": "aamon",
+   "en": "Aamon",
+   "ru": "Эймон",
+   "rank": 86,
+   "pick": 0.82,
+   "win": 49.32,
+   "ban": 3.22,
+   "gloryWin": 49.36,
+   "gloryBan": 1.21,
+   "tier": "B",
+   "lowPick": false,
+   "counters": [
+    "cici",
+    "marcel",
+    "claude",
+    "bruno",
+    "hilda"
+   ],
+   "strongAgainst": [
+    "masha",
+    "gloo",
+    "silvanna",
+    "gusion",
+    "hayabusa"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Assassin"
+   ],
+   "lanes": [
+    "Jungle"
+   ],
+   "releaseOrder": 25,
+   "byRank": {
+    "epic": 49.15,
+    "legend": 49.35,
+    "mythic": 49.58,
+    "honor": 49.02,
+    "glory": 49.36
+   },
+   "recent": {
+    "win": 49.15,
+    "pick": 0.8,
+    "ban": 3.43
+   },
+   "top": {
+    "win": 49.22,
+    "pick": 0.9,
+    "ban": 4.44
+   },
+   "r7": {
+    "all": {
+     "win": 49.15,
+     "pick": 0.8,
+     "ban": 3.43
+    },
+    "epic": {
+     "win": 48.62,
+     "pick": 0.86,
+     "ban": 6.69
+    },
+    "legend": {
+     "win": 49.15,
+     "pick": 1.04,
+     "ban": 7.83
+    },
+    "mythic": {
+     "win": 49.49,
+     "pick": 1.07,
+     "ban": 7.16
+    },
+    "honor": {
+     "win": 49.01,
+     "pick": 0.98,
+     "ban": 4.68
+    },
+    "glory": {
+     "win": 49.15,
+     "pick": 0.65,
+     "ban": 1.47
+    }
+   }
+  },
+  {
    "slug": "alucard",
    "en": "Alucard",
    "ru": "Алукард",
-   "rank": 86,
+   "rank": 87,
    "pick": 0.44,
    "win": 49.31,
    "ban": 0.29,
-   "gloryWin": 49.47,
+   "gloryWin": 49.46,
    "gloryBan": 0.13,
    "tier": "B",
    "lowPick": true,
@@ -7354,11 +7435,11 @@
    ],
    "releaseOrder": 127,
    "byRank": {
-    "epic": 49.12,
-    "legend": 49.09,
-    "mythic": 49.45,
-    "honor": 49.07,
-    "glory": 49.47
+    "epic": 49.11,
+    "legend": 49.08,
+    "mythic": 49.44,
+    "honor": 49.06,
+    "glory": 49.46
    },
    "recent": {
     "win": 49.34,
@@ -7404,97 +7485,14 @@
    }
   },
   {
-   "slug": "zhuxin",
-   "en": "Zhuxin",
-   "ru": "Чжусинь",
-   "rank": 87,
-   "pick": 0.2,
-   "win": 49.3,
-   "ban": 0.39,
-   "gloryWin": 49.54,
-   "gloryBan": 0.47,
-   "tier": "B",
-   "lowPick": true,
-   "counters": [
-    "lolita",
-    "khufra",
-    "gloo",
-    "obsidia",
-    "leomord"
-   ],
-   "strongAgainst": [
-    "diggie",
-    "hayabusa",
-    "arlott"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Mage"
-   ],
-   "lanes": [
-    "Mid Lane"
-   ],
-   "releaseOrder": 9,
-   "byRank": {
-    "epic": 48.25,
-    "legend": 48.25,
-    "mythic": 47.85,
-    "honor": 48.66,
-    "glory": 49.54
-   },
-   "recent": {
-    "win": 49.59,
-    "pick": 0.17,
-    "ban": 0.35
-   },
-   "top": {
-    "win": 48.77,
-    "pick": 0.13,
-    "ban": 0.33
-   },
-   "r7": {
-    "all": {
-     "win": 49.59,
-     "pick": 0.17,
-     "ban": 0.35
-    },
-    "epic": {
-     "win": 48.73,
-     "pick": 0.05,
-     "ban": 0.24
-    },
-    "legend": {
-     "win": 48.13,
-     "pick": 0.05,
-     "ban": 0.28
-    },
-    "mythic": {
-     "win": 47.94,
-     "pick": 0.06,
-     "ban": 0.3
-    },
-    "honor": {
-     "win": 48.54,
-     "pick": 0.09,
-     "ban": 0.29
-    },
-    "glory": {
-     "win": 49.84,
-     "pick": 0.24,
-     "ban": 0.39
-    }
-   }
-  },
-  {
    "slug": "vexana",
    "en": "Vexana",
    "ru": "Вексана",
    "rank": 88,
-   "pick": 1.44,
+   "pick": 1.42,
    "win": 49.23,
    "ban": 1.13,
-   "gloryWin": 48.51,
+   "gloryWin": 48.52,
    "gloryBan": 0.4,
    "tier": "B",
    "lowPick": false,
@@ -7503,7 +7501,7 @@
     "zhask",
     "odette",
     "chip",
-    "lolita"
+    "freya"
    ],
    "strongAgainst": [],
    "patch": null,
@@ -7516,11 +7514,11 @@
    ],
    "releaseOrder": 96,
    "byRank": {
-    "epic": 50.12,
+    "epic": 50.11,
     "legend": 49.79,
     "mythic": 49.78,
     "honor": 49.27,
-    "glory": 48.51
+    "glory": 48.52
    },
    "recent": {
     "win": 49.19,
@@ -7571,10 +7569,10 @@
    "ru": "Руби",
    "rank": 89,
    "pick": 0.32,
-   "win": 49.22,
+   "win": 49.21,
    "ban": 0.35,
-   "gloryWin": 48.99,
-   "gloryBan": 0.15,
+   "gloryWin": 48.98,
+   "gloryBan": 0.16,
    "tier": "B",
    "lowPick": true,
    "counters": [
@@ -7597,11 +7595,11 @@
    ],
    "releaseOrder": 105,
    "byRank": {
-    "epic": 50.01,
-    "legend": 49.85,
+    "epic": 49.98,
+    "legend": 49.88,
     "mythic": 49.38,
-    "honor": 49.52,
-    "glory": 48.99
+    "honor": 49.53,
+    "glory": 48.98
    },
    "recent": {
     "win": 49.16,
@@ -7651,10 +7649,10 @@
    "en": "Cici",
    "ru": "Чичи",
    "rank": 90,
-   "pick": 0.63,
-   "win": 48.86,
+   "pick": 0.62,
+   "win": 48.84,
    "ban": 1.26,
-   "gloryWin": 48.34,
+   "gloryWin": 48.32,
    "gloryBan": 0.68,
    "tier": "C",
    "lowPick": false,
@@ -7682,11 +7680,11 @@
    ],
    "releaseOrder": 11,
    "byRank": {
-    "epic": 49.54,
-    "legend": 49.87,
-    "mythic": 49.8,
+    "epic": 49.49,
+    "legend": 49.84,
+    "mythic": 49.78,
     "honor": 49.13,
-    "glory": 48.34
+    "glory": 48.32
    },
    "recent": {
     "win": 48.65,
@@ -7737,10 +7735,10 @@
    "ru": "Альфа",
    "rank": 91,
    "pick": 1.27,
-   "win": 48.83,
-   "ban": 0.73,
-   "gloryWin": 48.06,
-   "gloryBan": 0.21,
+   "win": 48.81,
+   "ban": 0.74,
+   "gloryWin": 48.05,
+   "gloryBan": 0.22,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -7768,11 +7766,11 @@
    ],
    "releaseOrder": 106,
    "byRank": {
-    "epic": 50.07,
+    "epic": 50.06,
     "legend": 49.13,
     "mythic": 48.74,
-    "honor": 49.15,
-    "glory": 48.06
+    "honor": 49.14,
+    "glory": 48.05
    },
    "recent": {
     "win": 48.74,
@@ -7823,8 +7821,8 @@
    "ru": "Тамуз",
    "rank": 92,
    "pick": 0.86,
-   "win": 48.81,
-   "ban": 1.66,
+   "win": 48.8,
+   "ban": 1.67,
    "gloryWin": 48.43,
    "gloryBan": 0.47,
    "tier": "C",
@@ -7852,10 +7850,10 @@
    ],
    "releaseOrder": 62,
    "byRank": {
-    "epic": 48.56,
-    "legend": 48.74,
-    "mythic": 49.6,
-    "honor": 49.08,
+    "epic": 48.59,
+    "legend": 48.73,
+    "mythic": 49.59,
+    "honor": 49.09,
     "glory": 48.43
    },
    "recent": {
@@ -7931,10 +7929,10 @@
    ],
    "releaseOrder": 39,
    "byRank": {
-    "epic": 49.32,
-    "legend": 48.67,
+    "epic": 49.31,
+    "legend": 48.68,
     "mythic": 48.31,
-    "honor": 49.02,
+    "honor": 49.01,
     "glory": 48.77
    },
    "recent": {
@@ -7986,18 +7984,18 @@
    "ru": "Новария",
    "rank": 94,
    "pick": 1.18,
-   "win": 48.75,
-   "ban": 3.84,
-   "gloryWin": 48.24,
-   "gloryBan": 2.09,
+   "win": 48.72,
+   "ban": 3.85,
+   "gloryWin": 48.2,
+   "gloryBan": 2.12,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "diggie",
     "valir",
     "luo-yi",
-    "hanabi",
-    "bane"
+    "bane",
+    "hanabi"
    ],
    "strongAgainst": [],
    "patch": null,
@@ -8010,11 +8008,11 @@
    ],
    "releaseOrder": 15,
    "byRank": {
-    "epic": 49.94,
-    "legend": 49.71,
-    "mythic": 49.17,
-    "honor": 49.14,
-    "glory": 48.24
+    "epic": 49.91,
+    "legend": 49.69,
+    "mythic": 49.13,
+    "honor": 49.13,
+    "glory": 48.2
    },
    "recent": {
     "win": 48.38,
@@ -8060,13 +8058,92 @@
    }
   },
   {
+   "slug": "aurora",
+   "en": "Aurora",
+   "ru": "Аврора",
+   "rank": 95,
+   "pick": 0.68,
+   "win": 48.69,
+   "ban": 0.42,
+   "gloryWin": 48.67,
+   "gloryBan": 0.14,
+   "tier": "C",
+   "lowPick": false,
+   "counters": [
+    "lolita",
+    "odette",
+    "saber",
+    "eudora",
+    "fredrinn"
+   ],
+   "strongAgainst": [],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Mage"
+   ],
+   "lanes": [
+    "Mid Lane"
+   ],
+   "releaseOrder": 98,
+   "byRank": {
+    "epic": 48.57,
+    "legend": 48.54,
+    "mythic": 49.15,
+    "honor": 48.62,
+    "glory": 48.67
+   },
+   "recent": {
+    "win": 49.03,
+    "pick": 0.74,
+    "ban": 0.47
+   },
+   "top": {
+    "win": 49.16,
+    "pick": 0.71,
+    "ban": 0.47
+   },
+   "r7": {
+    "all": {
+     "win": 49.03,
+     "pick": 0.74,
+     "ban": 0.47
+    },
+    "epic": {
+     "win": 49.01,
+     "pick": 2.06,
+     "ban": 2.1
+    },
+    "legend": {
+     "win": 48.85,
+     "pick": 1.22,
+     "ban": 1.29
+    },
+    "mythic": {
+     "win": 49.47,
+     "pick": 0.83,
+     "ban": 0.76
+    },
+    "honor": {
+     "win": 49.04,
+     "pick": 0.75,
+     "ban": 0.49
+    },
+    "glory": {
+     "win": 48.98,
+     "pick": 0.56,
+     "ban": 0.17
+    }
+   }
+  },
+  {
    "slug": "lylia",
    "en": "Lylia",
    "ru": "Лилия",
-   "rank": 95,
+   "rank": 96,
    "pick": 0.49,
-   "win": 48.7,
-   "ban": 0.41,
+   "win": 48.68,
+   "ban": 0.42,
    "gloryWin": 47.68,
    "gloryBan": 0.19,
    "tier": "C",
@@ -8075,8 +8152,8 @@
     "johnson",
     "alpha",
     "hanabi",
-    "gatotkaca",
-    "alice"
+    "baxia",
+    "gatotkaca"
    ],
    "strongAgainst": [
     "joy"
@@ -8091,10 +8168,10 @@
    ],
    "releaseOrder": 48,
    "byRank": {
-    "epic": 50.95,
+    "epic": 50.93,
     "legend": 50.58,
-    "mythic": 49.85,
-    "honor": 49.49,
+    "mythic": 49.84,
+    "honor": 49.5,
     "glory": 47.68
    },
    "recent": {
@@ -8144,12 +8221,12 @@
    "slug": "gusion",
    "en": "Gusion",
    "ru": "Госсен",
-   "rank": 96,
+   "rank": 97,
    "pick": 1.26,
    "win": 48.68,
    "ban": 3.23,
-   "gloryWin": 48.83,
-   "gloryBan": 1.9,
+   "gloryWin": 48.81,
+   "gloryBan": 1.92,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -8173,11 +8250,11 @@
    ],
    "releaseOrder": 78,
    "byRank": {
-    "epic": 49.13,
+    "epic": 49.14,
     "legend": 48.6,
-    "mythic": 48.28,
-    "honor": 48.61,
-    "glory": 48.83
+    "mythic": 48.27,
+    "honor": 48.6,
+    "glory": 48.81
    },
    "recent": {
     "win": 48.48,
@@ -8223,100 +8300,21 @@
    }
   },
   {
-   "slug": "aurora",
-   "en": "Aurora",
-   "ru": "Аврора",
-   "rank": 97,
-   "pick": 0.68,
-   "win": 48.68,
-   "ban": 0.41,
-   "gloryWin": 48.65,
-   "gloryBan": 0.14,
-   "tier": "C",
-   "lowPick": false,
-   "counters": [
-    "lolita",
-    "odette",
-    "saber",
-    "eudora",
-    "fredrinn"
-   ],
-   "strongAgainst": [],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Mage"
-   ],
-   "lanes": [
-    "Mid Lane"
-   ],
-   "releaseOrder": 98,
-   "byRank": {
-    "epic": 48.54,
-    "legend": 48.54,
-    "mythic": 49.14,
-    "honor": 48.61,
-    "glory": 48.65
-   },
-   "recent": {
-    "win": 49.03,
-    "pick": 0.74,
-    "ban": 0.47
-   },
-   "top": {
-    "win": 49.16,
-    "pick": 0.71,
-    "ban": 0.47
-   },
-   "r7": {
-    "all": {
-     "win": 49.03,
-     "pick": 0.74,
-     "ban": 0.47
-    },
-    "epic": {
-     "win": 49.01,
-     "pick": 2.06,
-     "ban": 2.1
-    },
-    "legend": {
-     "win": 48.85,
-     "pick": 1.22,
-     "ban": 1.29
-    },
-    "mythic": {
-     "win": 49.47,
-     "pick": 0.83,
-     "ban": 0.76
-    },
-    "honor": {
-     "win": 49.04,
-     "pick": 0.75,
-     "ban": 0.49
-    },
-    "glory": {
-     "win": 48.98,
-     "pick": 0.56,
-     "ban": 0.17
-    }
-   }
-  },
-  {
    "slug": "selena",
    "en": "Selena",
    "ru": "Селена",
    "rank": 98,
    "pick": 1.17,
    "win": 48.67,
-   "ban": 3.81,
-   "gloryWin": 48.3,
-   "gloryBan": 3.17,
+   "ban": 3.74,
+   "gloryWin": 48.29,
+   "gloryBan": 3.11,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "benedetta",
-    "ixia",
     "yve",
+    "ixia",
     "helcurt",
     "x-borg"
    ],
@@ -8334,11 +8332,11 @@
    ],
    "releaseOrder": 71,
    "byRank": {
-    "epic": 51.29,
-    "legend": 49.84,
-    "mythic": 48.7,
-    "honor": 49.15,
-    "glory": 48.3
+    "epic": 51.34,
+    "legend": 49.87,
+    "mythic": 48.73,
+    "honor": 49.16,
+    "glory": 48.29
    },
    "recent": {
     "win": 48.5,
@@ -8389,9 +8387,9 @@
    "ru": "Хилос",
    "rank": 99,
    "pick": 0.27,
-   "win": 48.65,
+   "win": 48.66,
    "ban": 0.22,
-   "gloryWin": 47.17,
+   "gloryWin": 47.2,
    "gloryBan": 0.11,
    "tier": "C",
    "lowPick": true,
@@ -8418,11 +8416,11 @@
    ],
    "releaseOrder": 85,
    "byRank": {
-    "epic": 51.34,
-    "legend": 50.89,
-    "mythic": 50.21,
-    "honor": 49.19,
-    "glory": 47.17
+    "epic": 51.36,
+    "legend": 50.92,
+    "mythic": 50.24,
+    "honor": 49.26,
+    "glory": 47.2
    },
    "recent": {
     "win": 48.93,
@@ -8473,9 +8471,9 @@
    "ru": "Ли Сун-Син",
    "rank": 100,
    "pick": 0.91,
-   "win": 48.63,
-   "ban": 1.8,
-   "gloryWin": 48.46,
+   "win": 48.61,
+   "ban": 1.78,
+   "gloryWin": 48.45,
    "gloryBan": 1.45,
    "tier": "C",
    "lowPick": false,
@@ -8498,11 +8496,11 @@
    ],
    "releaseOrder": 104,
    "byRank": {
-    "epic": 51.57,
-    "legend": 49.66,
-    "mythic": 48.31,
-    "honor": 48.77,
-    "glory": 48.46
+    "epic": 51.52,
+    "legend": 49.62,
+    "mythic": 48.29,
+    "honor": 48.74,
+    "glory": 48.45
    },
    "recent": {
     "win": 48.45,
@@ -8553,9 +8551,9 @@
    "ru": "Клауд",
    "rank": 101,
    "pick": 0.76,
-   "win": 48.5,
+   "win": 48.47,
    "ban": 0.22,
-   "gloryWin": 48.19,
+   "gloryWin": 48.17,
    "gloryBan": 0.14,
    "tier": "C",
    "lowPick": false,
@@ -8580,11 +8578,11 @@
    ],
    "releaseOrder": 69,
    "byRank": {
-    "epic": 51.02,
-    "legend": 49.41,
-    "mythic": 48.59,
-    "honor": 49.09,
-    "glory": 48.19
+    "epic": 50.99,
+    "legend": 49.37,
+    "mythic": 48.56,
+    "honor": 49.05,
+    "glory": 48.17
    },
    "recent": {
     "win": 48.2,
@@ -8635,8 +8633,8 @@
    "ru": "Фовиус",
    "rank": 102,
    "pick": 0.27,
-   "win": 48.45,
-   "ban": 1.04,
+   "win": 48.46,
+   "ban": 1.05,
    "gloryWin": 48.56,
    "gloryBan": 0.5,
    "tier": "C",
@@ -8672,10 +8670,10 @@
    ],
    "releaseOrder": 28,
    "byRank": {
-    "epic": 49.47,
-    "legend": 48.55,
+    "epic": 49.46,
+    "legend": 48.57,
     "mythic": 48.1,
-    "honor": 48.16,
+    "honor": 48.14,
     "glory": 48.56
    },
    "recent": {
@@ -8726,11 +8724,11 @@
    "en": "Lesley",
    "ru": "Лесли",
    "rank": 103,
-   "pick": 2.08,
+   "pick": 2.09,
    "win": 48.39,
-   "ban": 10.24,
-   "gloryWin": 48.65,
-   "gloryBan": 6.29,
+   "ban": 10.35,
+   "gloryWin": 48.63,
+   "gloryBan": 6.43,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -8756,11 +8754,11 @@
    ],
    "releaseOrder": 81,
    "byRank": {
-    "epic": 47.67,
-    "legend": 47.93,
+    "epic": 47.68,
+    "legend": 47.94,
     "mythic": 48.11,
     "honor": 48.3,
-    "glory": 48.65
+    "glory": 48.63
    },
    "recent": {
     "win": 48.24,
@@ -8811,17 +8809,17 @@
    "ru": "Харли",
    "rank": 104,
    "pick": 0.81,
-   "win": 48.35,
-   "ban": 2.87,
-   "gloryWin": 48.63,
+   "win": 48.32,
+   "ban": 2.86,
+   "gloryWin": 48.6,
    "gloryBan": 0.87,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "alice",
+    "joy",
     "valir",
     "melissa",
-    "joy",
     "gord"
    ],
    "strongAgainst": [
@@ -8843,11 +8841,11 @@
    ],
    "releaseOrder": 92,
    "byRank": {
-    "epic": 47.97,
-    "legend": 48.09,
-    "mythic": 48.18,
-    "honor": 48.18,
-    "glory": 48.63
+    "epic": 47.95,
+    "legend": 48.06,
+    "mythic": 48.16,
+    "honor": 48.15,
+    "glory": 48.6
    },
    "recent": {
     "win": 48.11,
@@ -8898,9 +8896,9 @@
    "ru": "Роджер",
    "rank": 105,
    "pick": 0.25,
-   "win": 48.21,
+   "win": 48.2,
    "ban": 0.09,
-   "gloryWin": 46.49,
+   "gloryWin": 46.5,
    "gloryBan": 0.05,
    "tier": "C",
    "lowPick": true,
@@ -8908,8 +8906,8 @@
     "harley",
     "gusion",
     "silvanna",
-    "yin",
-    "helcurt"
+    "helcurt",
+    "saber"
    ],
    "strongAgainst": [
     "leomord"
@@ -8925,11 +8923,11 @@
    ],
    "releaseOrder": 95,
    "byRank": {
-    "epic": 51.12,
+    "epic": 51.11,
     "legend": 50.56,
-    "mythic": 49.79,
-    "honor": 49.17,
-    "glory": 46.49
+    "mythic": 49.82,
+    "honor": 49.21,
+    "glory": 46.5
    },
    "recent": {
     "win": 48.11,
@@ -8980,17 +8978,17 @@
    "ru": "Чан'Э",
    "rank": 106,
    "pick": 0.56,
-   "win": 48.17,
+   "win": 48.16,
    "ban": 0.3,
-   "gloryWin": 46.12,
+   "gloryWin": 46.13,
    "gloryBan": 0.1,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "diggie",
     "gatotkaca",
-    "balmond",
     "x-borg",
+    "balmond",
     "martis"
    ],
    "strongAgainst": [
@@ -9008,11 +9006,11 @@
    ],
    "releaseOrder": 73,
    "byRank": {
-    "epic": 51.34,
-    "legend": 50.25,
-    "mythic": 49.26,
-    "honor": 48.19,
-    "glory": 46.12
+    "epic": 51.31,
+    "legend": 50.27,
+    "mythic": 49.29,
+    "honor": 48.22,
+    "glory": 46.13
    },
    "recent": {
     "win": 48.04,
@@ -9062,11 +9060,11 @@
    "en": "Hayabusa",
    "ru": "Хаябуса",
    "rank": 107,
-   "pick": 0.73,
-   "win": 48.1,
+   "pick": 0.74,
+   "win": 48.08,
    "ban": 1.48,
-   "gloryWin": 48.19,
-   "gloryBan": 0.6,
+   "gloryWin": 48.17,
+   "gloryBan": 0.61,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -9077,7 +9075,6 @@
     "nolan"
    ],
    "strongAgainst": [
-    "fredrinn",
     "badang"
    ],
    "patch": null,
@@ -9090,11 +9087,11 @@
    ],
    "releaseOrder": 113,
    "byRank": {
-    "epic": 47.51,
-    "legend": 47.66,
-    "mythic": 47.8,
-    "honor": 48.33,
-    "glory": 48.19
+    "epic": 47.48,
+    "legend": 47.67,
+    "mythic": 47.79,
+    "honor": 48.31,
+    "glory": 48.17
    },
    "recent": {
     "win": 47.93,
@@ -9148,7 +9145,7 @@
    "win": 47.95,
    "ban": 0.38,
    "gloryWin": 47.54,
-   "gloryBan": 0.15,
+   "gloryBan": 0.16,
    "tier": "C",
    "lowPick": true,
    "counters": [
@@ -9176,9 +9173,9 @@
    "releaseOrder": 80,
    "byRank": {
     "epic": 47.41,
-    "legend": 48.12,
-    "mythic": 48.66,
-    "honor": 48.09,
+    "legend": 48.13,
+    "mythic": 48.67,
+    "honor": 48.12,
     "glory": 47.54
    },
    "recent": {
@@ -9230,9 +9227,9 @@
    "ru": "Чип",
    "rank": 109,
    "pick": 0.04,
-   "win": 47.93,
+   "win": 47.95,
    "ban": 0.23,
-   "gloryWin": 48.29,
+   "gloryWin": 48.3,
    "gloryBan": 0.21,
    "tier": "C",
    "lowPick": true,
@@ -9264,11 +9261,11 @@
    ],
    "releaseOrder": 10,
    "byRank": {
-    "epic": 46.37,
-    "legend": 47.39,
-    "mythic": 47.29,
-    "honor": 47.21,
-    "glory": 48.29
+    "epic": 46.25,
+    "legend": 47.29,
+    "mythic": 47.32,
+    "honor": 47.26,
+    "glory": 48.3
    },
    "recent": {
     "win": 48.08,
@@ -9318,19 +9315,19 @@
    "en": "Kimmy",
    "ru": "Кимми",
    "rank": 110,
-   "pick": 0.75,
-   "win": 47.91,
-   "ban": 0.63,
-   "gloryWin": 48.02,
-   "gloryBan": 0.51,
+   "pick": 0.74,
+   "win": 47.89,
+   "ban": 0.62,
+   "gloryWin": 48,
+   "gloryBan": 0.5,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "sun",
     "atlas",
     "hylos",
-    "yin",
-    "hanzo"
+    "hilda",
+    "yin"
    ],
    "strongAgainst": [
     "karina",
@@ -9349,11 +9346,11 @@
    ],
    "releaseOrder": 63,
    "byRank": {
-    "epic": 48.95,
-    "legend": 47.87,
-    "mythic": 47.14,
-    "honor": 47.91,
-    "glory": 48.02
+    "epic": 48.96,
+    "legend": 47.86,
+    "mythic": 47.12,
+    "honor": 47.88,
+    "glory": 48
    },
    "recent": {
     "win": 47.73,
@@ -9404,10 +9401,10 @@
    "ru": "Хелкарт",
    "rank": 111,
    "pick": 0.63,
-   "win": 47.84,
-   "ban": 4.77,
-   "gloryWin": 46.7,
-   "gloryBan": 2.58,
+   "win": 47.83,
+   "ban": 4.78,
+   "gloryWin": 46.68,
+   "gloryBan": 2.62,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -9445,11 +9442,11 @@
    ],
    "releaseOrder": 83,
    "byRank": {
-    "epic": 48.96,
-    "legend": 48.82,
-    "mythic": 48.73,
-    "honor": 48.08,
-    "glory": 46.7
+    "epic": 48.95,
+    "legend": 48.84,
+    "mythic": 48.75,
+    "honor": 48.1,
+    "glory": 46.68
    },
    "recent": {
     "win": 47.6,
@@ -9500,9 +9497,9 @@
    "ru": "Харит",
    "rank": 112,
    "pick": 0.16,
-   "win": 47.8,
+   "win": 47.79,
    "ban": 0.06,
-   "gloryWin": 48.53,
+   "gloryWin": 48.49,
    "gloryBan": 0.05,
    "tier": "C",
    "lowPick": true,
@@ -9533,11 +9530,11 @@
    ],
    "releaseOrder": 61,
    "byRank": {
-    "epic": 46.76,
-    "legend": 45.94,
-    "mythic": 44.91,
-    "honor": 46.34,
-    "glory": 48.53
+    "epic": 46.92,
+    "legend": 46.01,
+    "mythic": 44.89,
+    "honor": 46.33,
+    "glory": 48.49
    },
    "recent": {
     "win": 47.72,
@@ -9590,7 +9587,7 @@
    "pick": 0.34,
    "win": 47.7,
    "ban": 0.28,
-   "gloryWin": 47.1,
+   "gloryWin": 47.11,
    "gloryBan": 0.11,
    "tier": "C",
    "lowPick": true,
@@ -9598,8 +9595,8 @@
     "silvanna",
     "hanabi",
     "vale",
-    "popol-and-kupa",
-    "argus"
+    "argus",
+    "popol-and-kupa"
    ],
    "strongAgainst": [
     "suyou",
@@ -9616,11 +9613,11 @@
    ],
    "releaseOrder": 97,
    "byRank": {
-    "epic": 51,
-    "legend": 49.54,
+    "epic": 51.01,
+    "legend": 49.55,
     "mythic": 48.57,
-    "honor": 48.28,
-    "glory": 47.1
+    "honor": 48.29,
+    "glory": 47.11
    },
    "recent": {
     "win": 47.62,
@@ -9671,10 +9668,10 @@
    "ru": "Арлотт",
    "rank": 114,
    "pick": 0.54,
-   "win": 47.5,
-   "ban": 0.94,
-   "gloryWin": 47.93,
-   "gloryBan": 1.03,
+   "win": 47.49,
+   "ban": 0.95,
+   "gloryWin": 47.9,
+   "gloryBan": 1.05,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -9685,7 +9682,6 @@
     "kimmy"
    ],
    "strongAgainst": [
-    "argus",
     "zhask",
     "lukas",
     "jawhead"
@@ -9701,11 +9697,11 @@
    ],
    "releaseOrder": 14,
    "byRank": {
-    "epic": 46.96,
+    "epic": 46.97,
     "legend": 46.52,
-    "mythic": 46.4,
-    "honor": 47.03,
-    "glory": 47.93
+    "mythic": 46.38,
+    "honor": 47.01,
+    "glory": 47.9
    },
    "recent": {
     "win": 47.34,
@@ -9758,14 +9754,14 @@
    "pick": 0.59,
    "win": 47.23,
    "ban": 0.44,
-   "gloryWin": 47.52,
+   "gloryWin": 47.54,
    "gloryBan": 0.21,
    "tier": "C",
    "lowPick": false,
    "counters": [
     "saber",
-    "chip",
     "moskov",
+    "chip",
     "khufra",
     "harith"
    ],
@@ -9786,10 +9782,10 @@
    "releaseOrder": 76,
    "byRank": {
     "epic": 46.79,
-    "legend": 46.51,
-    "mythic": 47.32,
-    "honor": 47.5,
-    "glory": 47.52
+    "legend": 46.49,
+    "mythic": 47.3,
+    "honor": 47.49,
+    "glory": 47.54
    },
    "recent": {
     "win": 47.31,
@@ -9835,103 +9831,15 @@
    }
   },
   {
-   "slug": "wanwan",
-   "en": "Wanwan",
-   "ru": "Ванван",
-   "rank": 116,
-   "pick": 0.15,
-   "win": 47.21,
-   "ban": 0.14,
-   "gloryWin": 46.93,
-   "gloryBan": 0.08,
-   "tier": "C",
-   "lowPick": true,
-   "counters": [
-    "yin",
-    "ixia",
-    "atlas",
-    "gloo",
-    "hanabi"
-   ],
-   "strongAgainst": [
-    "khufra",
-    "bruno",
-    "irithel",
-    "lunox",
-    "cyclops",
-    "faramis",
-    "moskov",
-    "phoveus"
-   ],
-   "patch": null,
-   "orders": null,
-   "roles": [
-    "Marksman"
-   ],
-   "lanes": [
-    "Gold Lane"
-   ],
-   "releaseOrder": 45,
-   "byRank": {
-    "epic": 44.95,
-    "legend": 47.45,
-    "mythic": 47.48,
-    "honor": 48.22,
-    "glory": 46.93
-   },
-   "recent": {
-    "win": 46.78,
-    "pick": 0.16,
-    "ban": 0.16
-   },
-   "top": {
-    "win": 47.19,
-    "pick": 0.15,
-    "ban": 0.19
-   },
-   "r7": {
-    "all": {
-     "win": 46.78,
-     "pick": 0.16,
-     "ban": 0.16
-    },
-    "epic": {
-     "win": 44.78,
-     "pick": 0.09,
-     "ban": 0.28
-    },
-    "legend": {
-     "win": 47.3,
-     "pick": 0.1,
-     "ban": 0.28
-    },
-    "mythic": {
-     "win": 47.15,
-     "pick": 0.12,
-     "ban": 0.26
-    },
-    "honor": {
-     "win": 47.92,
-     "pick": 0.16,
-     "ban": 0.21
-    },
-    "glory": {
-     "win": 46.49,
-     "pick": 0.18,
-     "ban": 0.1
-    }
-   }
-  },
-  {
    "slug": "esmeralda",
    "en": "Esmeralda",
    "ru": "Эсмеральда",
-   "rank": 117,
+   "rank": 116,
    "pick": 0.81,
    "win": 47.21,
-   "ban": 2.19,
-   "gloryWin": 46.61,
-   "gloryBan": 1.42,
+   "ban": 2.2,
+   "gloryWin": 46.63,
+   "gloryBan": 1.44,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -9943,6 +9851,7 @@
    ],
    "strongAgainst": [
     "lunox",
+    "fredrinn",
     "natan",
     "guinevere",
     "julian",
@@ -9960,11 +9869,11 @@
    ],
    "releaseOrder": 53,
    "byRank": {
-    "epic": 48.23,
-    "legend": 48.44,
-    "mythic": 48.16,
-    "honor": 47.72,
-    "glory": 46.61
+    "epic": 48.2,
+    "legend": 48.45,
+    "mythic": 48.17,
+    "honor": 47.75,
+    "glory": 46.63
    },
    "recent": {
     "win": 47.18,
@@ -10010,15 +9919,103 @@
    }
   },
   {
+   "slug": "wanwan",
+   "en": "Wanwan",
+   "ru": "Ванван",
+   "rank": 117,
+   "pick": 0.15,
+   "win": 47.17,
+   "ban": 0.14,
+   "gloryWin": 46.89,
+   "gloryBan": 0.08,
+   "tier": "C",
+   "lowPick": true,
+   "counters": [
+    "yin",
+    "ixia",
+    "atlas",
+    "gloo",
+    "hanabi"
+   ],
+   "strongAgainst": [
+    "khufra",
+    "bruno",
+    "irithel",
+    "lunox",
+    "cyclops",
+    "faramis",
+    "moskov",
+    "phoveus"
+   ],
+   "patch": null,
+   "orders": null,
+   "roles": [
+    "Marksman"
+   ],
+   "lanes": [
+    "Gold Lane"
+   ],
+   "releaseOrder": 45,
+   "byRank": {
+    "epic": 44.91,
+    "legend": 47.41,
+    "mythic": 47.46,
+    "honor": 48.2,
+    "glory": 46.89
+   },
+   "recent": {
+    "win": 46.78,
+    "pick": 0.16,
+    "ban": 0.16
+   },
+   "top": {
+    "win": 47.19,
+    "pick": 0.15,
+    "ban": 0.19
+   },
+   "r7": {
+    "all": {
+     "win": 46.78,
+     "pick": 0.16,
+     "ban": 0.16
+    },
+    "epic": {
+     "win": 44.78,
+     "pick": 0.09,
+     "ban": 0.28
+    },
+    "legend": {
+     "win": 47.3,
+     "pick": 0.1,
+     "ban": 0.28
+    },
+    "mythic": {
+     "win": 47.15,
+     "pick": 0.12,
+     "ban": 0.26
+    },
+    "honor": {
+     "win": 47.92,
+     "pick": 0.16,
+     "ban": 0.21
+    },
+    "glory": {
+     "win": 46.49,
+     "pick": 0.18,
+     "ban": 0.1
+    }
+   }
+  },
+  {
    "slug": "nana",
    "en": "Nana",
    "ru": "Нана",
    "rank": 118,
    "pick": 1.53,
    "win": 47.12,
-   "ban": 3.47,
-   "gloryWin": 45.33,
-   "gloryBan": 0.98,
+   "ban": 3.46,
+   "gloryWin": 45.35,
+   "gloryBan": 0.99,
    "tier": "C",
    "lowPick": false,
    "counters": [
@@ -10043,11 +10040,11 @@
    ],
    "releaseOrder": 129,
    "byRank": {
-    "epic": 49.83,
-    "legend": 48.6,
-    "mythic": 47.69,
-    "honor": 46.49,
-    "glory": 45.33
+    "epic": 49.84,
+    "legend": 48.61,
+    "mythic": 47.7,
+    "honor": 46.52,
+    "glory": 45.35
    },
    "recent": {
     "win": 47.13,
@@ -10100,7 +10097,7 @@
    "pick": 0.29,
    "win": 47.05,
    "ban": 0.18,
-   "gloryWin": 46.79,
+   "gloryWin": 46.78,
    "gloryBan": 0.05,
    "tier": "C",
    "lowPick": true,
@@ -10122,11 +10119,11 @@
    ],
    "releaseOrder": 82,
    "byRank": {
-    "epic": 48.1,
-    "legend": 47.49,
+    "epic": 48.09,
+    "legend": 47.51,
     "mythic": 47.05,
-    "honor": 46.73,
-    "glory": 46.79
+    "honor": 46.75,
+    "glory": 46.78
    },
    "recent": {
     "win": 47.11,
@@ -10177,10 +10174,10 @@
    "ru": "Грок",
    "rank": 120,
    "pick": 0.34,
-   "win": 46.84,
+   "win": 46.83,
    "ban": 0.75,
-   "gloryWin": 45.91,
-   "gloryBan": 0.51,
+   "gloryWin": 45.89,
+   "gloryBan": 0.52,
    "tier": "D",
    "lowPick": true,
    "counters": [
@@ -10191,6 +10188,7 @@
     "odette"
    ],
    "strongAgainst": [
+    "cecilion",
     "kaja"
    ],
    "patch": null,
@@ -10204,11 +10202,11 @@
    ],
    "releaseOrder": 90,
    "byRank": {
-    "epic": 50.17,
-    "legend": 48.35,
-    "mythic": 47.51,
-    "honor": 46.84,
-    "glory": 45.91
+    "epic": 50.15,
+    "legend": 48.39,
+    "mythic": 47.55,
+    "honor": 46.85,
+    "glory": 45.89
    },
    "recent": {
     "win": 46.8,
@@ -10259,18 +10257,18 @@
    "ru": "Ло Йи",
    "rank": 121,
    "pick": 0.15,
-   "win": 46.81,
+   "win": 46.8,
    "ban": 0.07,
-   "gloryWin": 46.16,
+   "gloryWin": 46.14,
    "gloryBan": 0.04,
    "tier": "D",
    "lowPick": true,
    "counters": [
     "estes",
-    "baxia",
     "chip",
     "fredrinn",
-    "faramis"
+    "popol-and-kupa",
+    "uranus"
    ],
    "strongAgainst": [
     "novaria"
@@ -10285,11 +10283,11 @@
    ],
    "releaseOrder": 38,
    "byRank": {
-    "epic": 49.22,
+    "epic": 49.24,
     "legend": 47.9,
-    "mythic": 47.05,
-    "honor": 47.06,
-    "glory": 46.16
+    "mythic": 47.03,
+    "honor": 47.07,
+    "glory": 46.14
    },
    "recent": {
     "win": 46.64,
@@ -10342,7 +10340,7 @@
    "pick": 0.61,
    "win": 46.44,
    "ban": 0.39,
-   "gloryWin": 45.21,
+   "gloryWin": 45.22,
    "gloryBan": 0.16,
    "tier": "D",
    "lowPick": false,
@@ -10375,10 +10373,10 @@
    "releaseOrder": 132,
    "byRank": {
     "epic": 46.91,
-    "legend": 47.21,
-    "mythic": 47.37,
+    "legend": 47.22,
+    "mythic": 47.39,
     "honor": 46.23,
-    "glory": 45.21
+    "glory": 45.22
    },
    "recent": {
     "win": 46.53,
@@ -10428,11 +10426,11 @@
    "en": "Zilong",
    "ru": "Зилонг",
    "rank": 123,
-   "pick": 0.71,
-   "win": 46.26,
+   "pick": 0.72,
+   "win": 46.24,
    "ban": 0.52,
-   "gloryWin": 44.97,
-   "gloryBan": 0.26,
+   "gloryWin": 44.96,
+   "gloryBan": 0.27,
    "tier": "D",
    "lowPick": false,
    "counters": [
@@ -10444,6 +10442,7 @@
    ],
    "strongAgainst": [
     "zetian",
+    "khaleed",
     "eudora",
     "badang",
     "johnson",
@@ -10461,11 +10460,11 @@
    ],
    "releaseOrder": 118,
    "byRank": {
-    "epic": 47.06,
+    "epic": 47.08,
     "legend": 46.74,
-    "mythic": 47.09,
+    "mythic": 47.08,
     "honor": 45.93,
-    "glory": 44.97
+    "glory": 44.96
    },
    "recent": {
     "win": 46.15,
@@ -10516,9 +10515,9 @@
    "ru": "Баксий",
    "rank": 124,
    "pick": 0.05,
-   "win": 45.92,
+   "win": 45.91,
    "ban": 0.09,
-   "gloryWin": 45.67,
+   "gloryWin": 45.64,
    "gloryBan": 0.08,
    "tier": "D",
    "lowPick": true,
@@ -10531,11 +10530,12 @@
    ],
    "strongAgainst": [
     "bane",
+    "nolan",
     "clint",
     "x-borg",
     "kaja",
     "karrie",
-    "luo-yi",
+    "lylia",
     "lancelot"
    ],
    "patch": null,
@@ -10549,11 +10549,11 @@
    ],
    "releaseOrder": 47,
    "byRank": {
-    "epic": 49.49,
-    "legend": 47.31,
-    "mythic": 46.03,
-    "honor": 44.98,
-    "glory": 45.67
+    "epic": 49.53,
+    "legend": 47.34,
+    "mythic": 46.04,
+    "honor": 45.01,
+    "glory": 45.64
    },
    "recent": {
     "win": 45.9,
@@ -10604,10 +10604,10 @@
    "ru": "Тигрил",
    "rank": 125,
    "pick": 2.02,
-   "win": 45.62,
-   "ban": 8.29,
-   "gloryWin": 45.15,
-   "gloryBan": 5.45,
+   "win": 45.63,
+   "ban": 8.33,
+   "gloryWin": 45.16,
+   "gloryBan": 5.52,
    "tier": "D",
    "lowPick": false,
    "counters": [
@@ -10633,11 +10633,11 @@
    ],
    "releaseOrder": 128,
    "byRank": {
-    "epic": 48.97,
-    "legend": 46.49,
-    "mythic": 45.28,
-    "honor": 45.59,
-    "glory": 45.15
+    "epic": 48.98,
+    "legend": 46.5,
+    "mythic": 45.3,
+    "honor": 45.6,
+    "glory": 45.16
    },
    "recent": {
     "win": 45.7,
@@ -10688,9 +10688,9 @@
    "ru": "Гатоткача",
    "rank": 126,
    "pick": 0.55,
-   "win": 45.57,
+   "win": 45.56,
    "ban": 0.32,
-   "gloryWin": 44.19,
+   "gloryWin": 44.18,
    "gloryBan": 0.12,
    "tier": "D",
    "lowPick": false,
@@ -10721,10 +10721,10 @@
    "releaseOrder": 93,
    "byRank": {
     "epic": 49.57,
-    "legend": 46.54,
-    "mythic": 45.32,
-    "honor": 44.44,
-    "glory": 44.19
+    "legend": 46.56,
+    "mythic": 45.33,
+    "honor": 44.43,
+    "glory": 44.18
    },
    "recent": {
     "win": 45.48,
@@ -10774,11 +10774,11 @@
    "en": "Chou",
    "ru": "Чу",
    "rank": 127,
-   "pick": 1.05,
-   "win": 44.84,
-   "ban": 3.07,
-   "gloryWin": 44.6,
-   "gloryBan": 1.97,
+   "pick": 1.06,
+   "win": 44.82,
+   "ban": 3.06,
+   "gloryWin": 44.58,
+   "gloryBan": 1.99,
    "tier": "D",
    "lowPick": false,
    "counters": [
@@ -10800,11 +10800,11 @@
    ],
    "releaseOrder": 108,
    "byRank": {
-    "epic": 45.55,
-    "legend": 45.21,
-    "mythic": 44.9,
-    "honor": 45.02,
-    "glory": 44.6
+    "epic": 45.53,
+    "legend": 45.2,
+    "mythic": 44.88,
+    "honor": 45,
+    "glory": 44.58
    },
    "recent": {
     "win": 44.59,
@@ -10854,19 +10854,19 @@
    "en": "Mathilda",
    "ru": "Матильда",
    "rank": 128,
-   "pick": 0.16,
-   "win": 44.77,
-   "ban": 0.36,
-   "gloryWin": 44.4,
-   "gloryBan": 0.48,
+   "pick": 0.17,
+   "win": 44.81,
+   "ban": 0.39,
+   "gloryWin": 44.45,
+   "gloryBan": 0.51,
    "tier": "D",
    "lowPick": true,
    "counters": [
     "natalia",
     "x-borg",
     "valir",
-    "helcurt",
-    "benedetta"
+    "benedetta",
+    "helcurt"
    ],
    "strongAgainst": [
     "cyclops",
@@ -10886,11 +10886,11 @@
    ],
    "releaseOrder": 32,
    "byRank": {
-    "epic": 47.77,
-    "legend": 46.36,
-    "mythic": 45.33,
-    "honor": 45.54,
-    "glory": 44.4
+    "epic": 47.87,
+    "legend": 46.43,
+    "mythic": 45.35,
+    "honor": 45.6,
+    "glory": 44.45
    },
    "recent": {
     "win": 45.05,
@@ -10941,18 +10941,18 @@
    "ru": "Валентина",
    "rank": 129,
    "pick": 0.12,
-   "win": 44.04,
+   "win": 44,
    "ban": 0.1,
-   "gloryWin": 44.43,
+   "gloryWin": 44.39,
    "gloryBan": 0.11,
    "tier": "D",
    "lowPick": true,
    "counters": [
     "carmilla",
     "atlas",
+    "lukas",
     "lolita",
-    "x-borg",
-    "lukas"
+    "x-borg"
    ],
    "strongAgainst": [
     "silvanna",
@@ -10973,11 +10973,11 @@
    ],
    "releaseOrder": 24,
    "byRank": {
-    "epic": 42.59,
-    "legend": 42.33,
-    "mythic": 41.88,
-    "honor": 43.26,
-    "glory": 44.43
+    "epic": 42.37,
+    "legend": 42.34,
+    "mythic": 41.79,
+    "honor": 43.17,
+    "glory": 44.39
    },
    "recent": {
     "win": 43.5,
@@ -11028,10 +11028,10 @@
    "ru": "Грейнджер",
    "rank": 130,
    "pick": 1.35,
-   "win": 42.93,
-   "ban": 1.84,
-   "gloryWin": 44.06,
-   "gloryBan": 1.11,
+   "win": 42.95,
+   "ban": 1.86,
+   "gloryWin": 44.07,
+   "gloryBan": 1.13,
    "tier": "D",
    "lowPick": false,
    "counters": [
@@ -11039,7 +11039,7 @@
     "diggie",
     "beatrix",
     "lunox",
-    "ixia"
+    "yve"
    ],
    "strongAgainst": [
     "hilda",
@@ -11058,10 +11058,10 @@
    "releaseOrder": 55,
    "byRank": {
     "epic": 43.47,
-    "legend": 41.74,
-    "mythic": 40.86,
-    "honor": 41.39,
-    "glory": 44.06
+    "legend": 41.75,
+    "mythic": 40.85,
+    "honor": 41.4,
+    "glory": 44.07
    },
    "recent": {
     "win": 43.25,
@@ -11112,10 +11112,10 @@
    "ru": "Фанни",
    "rank": 131,
    "pick": 0.66,
-   "win": 42.84,
-   "ban": 2.05,
-   "gloryWin": 42.86,
-   "gloryBan": 1.66,
+   "win": 42.81,
+   "ban": 2.06,
+   "gloryWin": 42.83,
+   "gloryBan": 1.67,
    "tier": "D",
    "lowPick": false,
    "counters": [
@@ -11144,11 +11144,11 @@
    ],
    "releaseOrder": 117,
    "byRank": {
-    "epic": 45.56,
-    "legend": 43.97,
-    "mythic": 41.9,
-    "honor": 42.43,
-    "glory": 42.86
+    "epic": 45.57,
+    "legend": 44,
+    "mythic": 41.89,
+    "honor": 42.41,
+    "glory": 42.83
    },
    "recent": {
     "win": 42.48,
@@ -11199,10 +11199,10 @@
    "ru": "Ланселот",
    "rank": 132,
    "pick": 0.47,
-   "win": 42.75,
+   "win": 42.72,
    "ban": 0.46,
-   "gloryWin": 42.13,
-   "gloryBan": 0.16,
+   "gloryWin": 42.11,
+   "gloryBan": 0.17,
    "tier": "D",
    "lowPick": true,
    "counters": [
@@ -11210,7 +11210,7 @@
     "yin",
     "alpha",
     "baxia",
-    "johnson"
+    "x-borg"
    ],
    "strongAgainst": [],
    "patch": null,
@@ -11223,11 +11223,11 @@
    ],
    "releaseOrder": 87,
    "byRank": {
-    "epic": 45.67,
+    "epic": 45.7,
     "legend": 44.39,
-    "mythic": 42.95,
-    "honor": 43.05,
-    "glory": 42.13
+    "mythic": 42.93,
+    "honor": 43.04,
+    "glory": 42.11
    },
    "recent": {
     "win": 42.53,
@@ -11277,18 +11277,18 @@
    "en": "Franco",
    "ru": "Франко",
    "rank": 133,
-   "pick": 1.01,
-   "win": 42.5,
-   "ban": 3.23,
-   "gloryWin": 41.56,
-   "gloryBan": 2.02,
+   "pick": 1.02,
+   "win": 42.55,
+   "ban": 3.25,
+   "gloryWin": 41.62,
+   "gloryBan": 2.05,
    "tier": "D",
    "lowPick": false,
    "counters": [
     "diggie",
     "angela",
-    "floryn",
     "fanny",
+    "floryn",
     "estes"
    ],
    "strongAgainst": [
@@ -11305,11 +11305,11 @@
    ],
    "releaseOrder": 124,
    "byRank": {
-    "epic": 44.98,
-    "legend": 43.1,
-    "mythic": 42.82,
-    "honor": 42.53,
-    "glory": 41.56
+    "epic": 45.05,
+    "legend": 43.17,
+    "mythic": 42.89,
+    "honor": 42.6,
+    "glory": 41.62
    },
    "recent": {
     "win": 43.44,
@@ -11356,5 +11356,5 @@
   }
  ],
  "rolesSource": "https://www.mobilelegends.com/hero",
- "recentUpdated": "2026-12-15T00:41:05"
+ "recentUpdated": "2026-12-16T01:41:07"
 }

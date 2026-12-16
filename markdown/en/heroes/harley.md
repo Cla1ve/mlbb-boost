@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 1.  **48.0%**![](/images/ranks/Epic.webp)Epic
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -314,7 +314,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Who Harley counters
 
@@ -417,7 +417,7 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and Gord.
+Over the last 30 days the toughest opponents are Alice, Joy, Valir, Melissa and Gord.
 
 How do you play Harley?
 
@@ -425,7 +425,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 48.35% across all ranks over 30 days, as of 15 December 2026.
+48.33% at Mythical Glory over the last 7 days and 48.32% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Harley play?
 

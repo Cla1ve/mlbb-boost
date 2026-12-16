@@ -7,7 +7,7 @@ language: en
 
 # MLBB tier list and meta
 
-Meta for December 2026 · 133 heroes · Updated 15 December
+Meta for December 2026 · 133 heroes · Updated 16 December
 
 Find a hero
 
@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Moved down
 
-since December 9
+since December 11
 
 1.  [![](/images/heroes/lukas.webp)LukasB → C](https://boostmlbb.ru/en/heroes/lukas.html)
 2.  [![](/images/heroes/gloo.webp)GlooA → B](https://boostmlbb.ru/en/heroes/gloo.html)

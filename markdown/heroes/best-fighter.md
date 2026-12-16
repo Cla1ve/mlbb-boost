@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие бойцы MLBB
 
-44 героя · Обновлено 15 декабря
+44 героя · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -839,7 +839,7 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/saber.webp)Сабер10 из 44](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/saber.webp)Сабер12 из 44](https://boostmlbb.ru/heroes/saber.html)
 2.  [![](/images/heroes/helcurt.webp)Хелкарт8 из 44](https://boostmlbb.ru/heroes/helcurt.html)
 3.  [![](/images/heroes/phoveus.webp)Фовиус7 из 44](https://boostmlbb.ru/heroes/phoveus.html)
 4.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 44](https://boostmlbb.ru/heroes/x-borg.html)
@@ -850,7 +850,7 @@ D
 
 Кто лучший боец в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 15 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Фрейя и Калеа. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди бойцов?
 
@@ -862,7 +862,7 @@ D
 
 Сколько бойцов в Mobile Legends?
 
-44 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Боец».
+44 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Боец».
 
 Какие предметы чаще всего собирают на бойцах?
 

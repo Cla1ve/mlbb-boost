@@ -62,14 +62,14 @@ Mythical Glory, 7 days
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
 2.  **53.6%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
@@ -367,7 +367,7 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 ### Who counters Aldous
 
-[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ### Who Aldous counters
 
@@ -406,7 +406,7 @@ When Aldous awoke from his daze, he found his people's kingdom all gone and the 
 
 Who counters Aldous in MLBB?
 
-Over the last 30 days the toughest opponents are Uranus, Hanzo, Helcurt, Gatotkaca and Xavier.
+Over the last 30 days the toughest opponents are Uranus, Helcurt, Hanzo, Gatotkaca and Xavier.
 
 How do you play Aldous?
 
@@ -414,7 +414,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-52.58% at Mythical Glory over the last 7 days and 53.41% across all ranks over 30 days, as of 15 December 2026.
+52.58% at Mythical Glory over the last 7 days and 53.40% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Aldous play?
 

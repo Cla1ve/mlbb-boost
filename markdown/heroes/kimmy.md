@@ -72,8 +72,8 @@ A
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Кимми
 
@@ -359,7 +359,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Инь и Ханзо.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Хильда и Инь.
 
 Как играть за Кимми?
 
@@ -367,7 +367,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-47,84% в Мифической славе за последние 7 дней и 47,91% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+47,84% в Мифической славе за последние 7 дней и 47,89% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 

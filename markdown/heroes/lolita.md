@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **55,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лолиту[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -306,7 +306,7 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 ### С кем Лолита выигрывает чаще
 
@@ -417,7 +417,7 @@ D
 
 Какой процент побед у Лолиты сейчас?
 
-53,70% в Мифической славе за последние 7 дней и 53,80% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+53,70% в Мифической славе за последние 7 дней и 53,85% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 

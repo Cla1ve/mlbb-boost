@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -311,7 +311,7 @@ D
 
 ### Кто контрит Фредрина
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Фредрин
 
@@ -438,7 +438,7 @@ D
 
 Кто контрит Фредрина в MLBB?
 
-За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Джой и Хаябуса.
+За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Люнокс, Джой и Эсмеральда.
 
 Как играть за Фредрина?
 
@@ -446,7 +446,7 @@ D
 
 Какой процент побед у Фредрина сейчас?
 
-52,09% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+52,09% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 

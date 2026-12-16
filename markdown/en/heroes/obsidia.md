@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.4%**![](/images/ranks/Legend.webp)Legend
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -463,7 +463,7 @@ Level "Phantom Shadowmeld" first and take the ultimate whenever it is available.
 
 What is Obsidia’s win rate right now?
 
-52.59% at Mythical Glory over the last 7 days and 52.85% across all ranks over 30 days, as of 15 December 2026.
+52.59% at Mythical Glory over the last 7 days and 52.84% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Obsidia play?
 

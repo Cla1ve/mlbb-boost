@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mid laners
 
-30 heroes · Updated 15 December
+30 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -643,8 +643,8 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/lolita.webp)Lolita13 of 30](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Alice6 of 30](https://boostmlbb.ru/en/heroes/alice.html)
+1.  [![](/images/heroes/lolita.webp)Lolita12 of 30](https://boostmlbb.ru/en/heroes/lolita.html)
+2.  [![](/images/heroes/alice.webp)Alice5 of 30](https://boostmlbb.ru/en/heroes/alice.html)
 3.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 30](https://boostmlbb.ru/en/heroes/fredrinn.html)
 4.  [![](/images/heroes/gloo.webp)Gloo5 of 30](https://boostmlbb.ru/en/heroes/gloo.html)
 5.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
@@ -654,7 +654,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 15 December 2026.
+Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 16 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -666,7 +666,7 @@ Estes (36.2%), Eudora (30.6%) and Rafaela (7.3%). That is the share of Mythical 
 
 How many mid laners are there in Mobile Legends?
 
-30 of 133 heroes as of 15 December 2026. The list has every hero that plays the mid lane, according to the game.
+30 of 133 heroes as of 16 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 

@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 15 декабря
+29 героев · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -620,7 +620,7 @@ D
 
 1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
 2.  [![](/images/heroes/benedetta.webp)Бенедетта53,0%](https://boostmlbb.ru/heroes/benedetta.html)
-3.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
+3.  [![](/images/heroes/natalia.webp)Наталья52,4%](https://boostmlbb.ru/heroes/natalia.html)
 4.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Сабер50,4%](https://boostmlbb.ru/heroes/saber.html)
 6.  [![](/images/heroes/julian.webp)Джулиан50,2%](https://boostmlbb.ru/heroes/julian.html)
@@ -629,10 +629,10 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг14 из 29](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг15 из 29](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья7 из 29](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/yve.webp)Ив6 из 29](https://boostmlbb.ru/heroes/yve.html)
-4.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
+3.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
+4.  [![](/images/heroes/yve.webp)Ив5 из 29](https://boostmlbb.ru/heroes/yve.html)
 5.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
 6.  [![](/images/heroes/diggie.webp)Дигги4 из 29](https://boostmlbb.ru/heroes/diggie.html)
 
@@ -640,7 +640,7 @@ D
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 50,0% побед, бан в 82,8% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 15 декабря 2026 года.
+Хирара: тир S, 50,0% побед, бан в 82,8% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -652,7 +652,7 @@ D
 
 Сколько убийц в Mobile Legends?
 
-29 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 

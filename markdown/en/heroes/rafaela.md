@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
 2.  **54.1%**![](/images/ranks/Legend.webp)Legend
-3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -412,11 +412,11 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.36% at Mythical Glory over the last 7 days and 53.84% across all ranks over 30 days, as of 15 December 2026.
+53.36% at Mythical Glory over the last 7 days and 53.83% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (43%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (39%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 

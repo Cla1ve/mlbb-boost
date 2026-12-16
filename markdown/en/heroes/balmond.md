@@ -394,7 +394,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.46% at Mythical Glory over the last 7 days and 46.44% across all ranks over 30 days, as of 15 December 2026.
+45.46% at Mythical Glory over the last 7 days and 46.44% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Balmond play?
 

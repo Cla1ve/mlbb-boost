@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -289,7 +289,7 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 ### Who counters Vexana
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Best teammates for Vexana
 
@@ -400,7 +400,7 @@ These are the southern lands blessed by the old gods, where rainstorms come and 
 
 Who counters Vexana in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Zhask, Odette, Chip and Lolita.
+Over the last 30 days the toughest opponents are Gloo, Zhask, Odette, Chip and Freya.
 
 How do you play Vexana?
 
@@ -408,7 +408,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.52% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 15 December 2026.
+48.52% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Vexana play?
 

@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие маги MLBB
 
-32 героя · Обновлено 15 декабря
+32 героя · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -665,24 +665,24 @@ D
 3.  [![](/images/heroes/gord.webp)Горд52,6%](https://boostmlbb.ru/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Циклоп52,5%](https://boostmlbb.ru/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Цзэтянь51,9%](https://boostmlbb.ru/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Бэйн51,7%](https://boostmlbb.ru/heroes/bane.html)
+6.  [![](/images/heroes/bane.webp)Бэйн51,8%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Кто обыгрывает магов
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/lolita.webp)Лолита15 из 32](https://boostmlbb.ru/heroes/lolita.html)
+1.  [![](/images/heroes/lolita.webp)Лолита14 из 32](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
 3.  [![](/images/heroes/odette.webp)Одетта6 из 32](https://boostmlbb.ru/heroes/odette.html)
-4.  [![](/images/heroes/alice.webp)Алиса5 из 32](https://boostmlbb.ru/heroes/alice.html)
-5.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
-6.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
+4.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
+5.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
+6.  [![](/images/heroes/alice.webp)Алиса4 из 32](https://boostmlbb.ru/heroes/alice.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Эсмеральда: тир S, 46,6% побед, бан в 1,6% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 15 декабря 2026 года.
+Эсмеральда: тир S, 46,6% побед, бан в 1,6% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -694,7 +694,7 @@ D
 
 Сколько магов в Mobile Legends?
 
-32 из 133 героев на 15 декабря 2026 года. В списке все герои роли «Маг».
+32 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 

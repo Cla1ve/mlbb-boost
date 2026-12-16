@@ -416,7 +416,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.41% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 15 December 2026.
+48.41% at Mythical Glory over the last 7 days and 48.80% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Thamuz play?
 

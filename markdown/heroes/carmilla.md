@@ -60,7 +60,7 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -290,7 +290,7 @@ S
 
 ### Кто контрит Кармиллу
 
-[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### Кого контрит Кармилла
 
@@ -345,7 +345,7 @@ S
 
 Кто контрит Кармиллу в MLBB?
 
-За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Джонсон, Хильда и Глу.
+За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Джонсон, Глу и Хильда.
 
 Как играть за Кармиллу?
 
@@ -353,11 +353,11 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,27% в Мифической славе за последние 7 дней и 52,78% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+52,27% в Мифической славе за последние 7 дней и 52,77% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 
-Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (30%) — доля от всех выходов героя за 60 дней.
+Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (29%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Кармиллу в текущей мете?
 

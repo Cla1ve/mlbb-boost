@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cyclops[All counters](https://boostmlbb.ru/#draft)
 
@@ -300,7 +300,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Cyclops counters
 
-[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Best teammates for Cyclops
 
@@ -341,7 +341,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.38% at Mythical Glory over the last 7 days and 51.82% across all ranks over 30 days, as of 15 December 2026.
+51.38% at Mythical Glory over the last 7 days and 51.82% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Cyclops play?
 

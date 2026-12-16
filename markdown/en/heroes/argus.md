@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -454,7 +454,7 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who counters Argus
 
-[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Argus counters
 
@@ -537,7 +537,7 @@ Now, he’s Argus: the only Dark Angel in this world.
 
 Who counters Argus in MLBB?
 
-Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Arlott.
+Over the last 30 days the toughest opponents are Lunox, Karrie, Helcurt, Guinevere and Saber.
 
 How do you play Argus?
 
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.39% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 15 December 2026.
+57.39% at Mythical Glory over the last 7 days and 57.19% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Argus play?
 

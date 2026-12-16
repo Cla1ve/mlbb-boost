@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -418,7 +418,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Stronge
 
 What is Atlas’s win rate right now?
 
-49.25% at Mythical Glory over the last 7 days and 50.13% across all ranks over 30 days, as of 15 December 2026.
+49.25% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Atlas play?
 

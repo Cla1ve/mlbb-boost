@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **46.5%**![](/images/ranks/Legend.webp)Legend
+2.  **46.6%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -312,7 +312,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.04% at Mythical Glory over the last 7 days and 45.57% across all ranks over 30 days, as of 15 December 2026.
+44.04% at Mythical Glory over the last 7 days and 45.56% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Gatotkaca play?
 

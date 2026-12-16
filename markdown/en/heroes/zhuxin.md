@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
-3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
--   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -337,7 +337,7 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who counters Zhuxin
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Who Zhuxin counters
 
@@ -426,7 +426,7 @@ Her existence was undoubtedly worthy of such a wish.
 
 Who counters Zhuxin in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Leomord.
+Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Sun.
 
 How do you play Zhuxin?
 
@@ -434,7 +434,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.84% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 15 December 2026.
+49.84% at Mythical Glory over the last 7 days and 49.35% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Zhuxin play?
 

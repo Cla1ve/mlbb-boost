@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -369,7 +369,7 @@ D
 
 ### Кого контрит Пополь и Купа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Пополь и Купа выигрывает чаще
 
@@ -440,7 +440,7 @@ D
 
 Какой процент побед у Пополя и Купы сейчас?
 
-51,28% в Мифической славе за последние 7 дней и 50,57% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+51,28% в Мифической славе за последние 7 дней и 50,74% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 

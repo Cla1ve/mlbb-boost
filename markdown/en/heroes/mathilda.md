@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.8%**![](/images/ranks/Epic.webp)Epic
+1.  **47.9%**![](/images/ranks/Epic.webp)Epic
 2.  **46.4%**![](/images/ranks/Legend.webp)Legend
-3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **45.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Who Mathilda counters
 
@@ -405,7 +405,7 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Helcurt and Benedetta.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Helcurt.
 
 How do you play Mathilda?
 
@@ -413,7 +413,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-44.70% at Mythical Glory over the last 7 days and 44.77% across all ranks over 30 days, as of 15 December 2026.
+44.70% at Mythical Glory over the last 7 days and 44.81% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Mathilda play?
 

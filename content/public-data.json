@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T21:49:37.696Z",
+  "checkedAt": "2026-12-16T13:33:43.345Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -315,11 +315,24 @@
     }
   ],
   "reviewStats": {
-    "count": 1384,
+    "count": 1385,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2454,
+      "rating": 5,
+      "text": "Блин одна из самых приятных дуо 🔥, и в том, что в роли наставничества получилось у бустера побыть, так ещё и отыграли без поражений все звёзды 🥰, успели закрыть сезон, в общем закрыли гештальт. Советую только этого бустера, не пожалеете 😁",
+      "messageLink": "https://t.me/Cla1ve_boost/2412",
+      "boostType": "party",
+      "rankFrom": "Мифическая честь, 39⭐",
+      "rankTo": "Мифическая слава, 50⭐",
+      "hero": null,
+      "duration": "5ч 24м после оплаты",
+      "booster": "Kris",
+      "published": "2026-12-16"
+    },
     {
       "id": 2452,
       "rating": 5,
@@ -1086,19 +1099,6 @@
       "duration": "4ч 34м после оплаты",
       "booster": "metaldemon",
       "published": "2026-11-19"
-    },
-    {
-      "id": 2334,
-      "rating": 5,
-      "text": "Большое спасибо очень выручили, поддержка отличная. metaldemon от души сделал все красиво и быстро. Всем советую ❤️",
-      "messageLink": "https://t.me/Cla1ve_boost/2264",
-      "boostType": "standard",
-      "rankFrom": "Мифическая честь, 32⭐",
-      "rankTo": "Мифический бессмертный, 120⭐",
-      "hero": null,
-      "duration": "4д 4ч 52м после оплаты",
-      "booster": "metaldemon",
-      "published": "2026-11-18"
     }
   ]
 }

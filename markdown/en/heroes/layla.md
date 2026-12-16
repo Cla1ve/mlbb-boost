@@ -386,7 +386,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.26% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 15 December 2026.
+48.26% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Layla play?
 

@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB marksmen
 
-23 heroes · Updated 15 December
+23 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -537,18 +537,18 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 1.  [![](/images/heroes/edith.webp)Edith54.3%](https://boostmlbb.ru/en/heroes/edith.html)
 2.  [![](/images/heroes/hanabi.webp)Hanabi54.3%](https://boostmlbb.ru/en/heroes/hanabi.html)
 3.  [![](/images/heroes/irithel.webp)Irithel52.6%](https://boostmlbb.ru/en/heroes/irithel.html)
-4.  [![](/images/heroes/bruno.webp)Bruno52.2%](https://boostmlbb.ru/en/heroes/bruno.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-6.  [![](/images/heroes/natan.webp)Natan50.7%](https://boostmlbb.ru/en/heroes/natan.html)
+4.  [![](/images/heroes/bruno.webp)Bruno52.1%](https://boostmlbb.ru/en/heroes/bruno.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa51.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+6.  [![](/images/heroes/natan.webp)Natan50.6%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Who beats marksmen
 
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita5 of 23](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/yin.webp)Yin5 of 23](https://boostmlbb.ru/en/heroes/yin.html)
-3.  [![](/images/heroes/belerick.webp)Belerick4 of 23](https://boostmlbb.ru/en/heroes/belerick.html)
-4.  [![](/images/heroes/joy.webp)Joy4 of 23](https://boostmlbb.ru/en/heroes/joy.html)
+2.  [![](/images/heroes/belerick.webp)Belerick4 of 23](https://boostmlbb.ru/en/heroes/belerick.html)
+3.  [![](/images/heroes/joy.webp)Joy4 of 23](https://boostmlbb.ru/en/heroes/joy.html)
+4.  [![](/images/heroes/yin.webp)Yin4 of 23](https://boostmlbb.ru/en/heroes/yin.html)
 5.  [![](/images/heroes/beatrix.webp)Beatrix3 of 23](https://boostmlbb.ru/en/heroes/beatrix.html)
 6.  [![](/images/heroes/benedetta.webp)Benedetta3 of 23](https://boostmlbb.ru/en/heroes/benedetta.html)
 
@@ -556,7 +556,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best marksman in MLBB right now?
 
-Obsidia: tier S, 52.6% win rate, banned in 66.8% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 15 December 2026.
+Obsidia: tier S, 52.6% win rate, banned in 66.8% of Mythical Glory games over 7 days. Kimmy and Bruno follow. Data as of 16 December 2026.
 
 Which of the marksmen should a beginner pick?
 
@@ -568,7 +568,7 @@ Obsidia (66.8%), Lesley (7.9%) and Hanabi (1.9%). That is the share of Mythical 
 
 How many marksmen are there in Mobile Legends?
 
-23 of 133 heroes as of 15 December 2026. The list has every hero with the Marksman role.
+23 of 133 heroes as of 16 December 2026. The list has every hero with the Marksman role.
 
 Which items do marksmen build most often?
 

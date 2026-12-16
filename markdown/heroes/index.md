@@ -7,7 +7,7 @@ language: ru
 
 # Тир-лист и мета MLBB
 
-Мета на декабрь 2026 · 133 персонажа · Обновлено 15 декабря
+Мета на декабрь 2026 · 133 персонажа · Обновлено 16 декабря
 
 Найти героя
 
@@ -75,7 +75,7 @@ language: ru
 
 ### Опустились
 
-с 9 декабря
+с 11 декабря
 
 1.  [![](/images/heroes/lukas.webp)ЛукасB → C](https://boostmlbb.ru/heroes/lukas.html)
 2.  [![](/images/heroes/gloo.webp)ГлуA → B](https://boostmlbb.ru/heroes/gloo.html)

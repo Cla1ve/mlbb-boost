@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие лесники MLBB
 
-36 героев · Обновлено 15 декабря
+36 героев · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -717,28 +717,28 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
-2.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-4.  [![](/images/heroes/aulus.webp)Аулус51,8%](https://boostmlbb.ru/heroes/aulus.html)
-5.  [![](/images/heroes/bane.webp)Бэйн51,7%](https://boostmlbb.ru/heroes/bane.html)
+2.  [![](/images/heroes/natalia.webp)Наталья52,4%](https://boostmlbb.ru/heroes/natalia.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа51,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+4.  [![](/images/heroes/bane.webp)Бэйн51,8%](https://boostmlbb.ru/heroes/bane.html)
+5.  [![](/images/heroes/aulus.webp)Аулус51,7%](https://boostmlbb.ru/heroes/aulus.html)
 6.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Кто обыгрывает лесников
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг9 из 36](https://boostmlbb.ru/heroes/x-borg.html)
-2.  [![](/images/heroes/natalia.webp)Наталья8 из 36](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/saber.webp)Сабер8 из 36](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг10 из 36](https://boostmlbb.ru/heroes/x-borg.html)
+2.  [![](/images/heroes/saber.webp)Сабер9 из 36](https://boostmlbb.ru/heroes/saber.html)
+3.  [![](/images/heroes/natalia.webp)Наталья8 из 36](https://boostmlbb.ru/heroes/natalia.html)
 4.  [![](/images/heroes/alice.webp)Алиса5 из 36](https://boostmlbb.ru/heroes/alice.html)
 5.  [![](/images/heroes/gloo.webp)Глу5 из 36](https://boostmlbb.ru/heroes/gloo.html)
-6.  [![](/images/heroes/yve.webp)Ив5 из 36](https://boostmlbb.ru/heroes/yve.html)
+6.  [![](/images/heroes/chip.webp)Чип4 из 36](https://boostmlbb.ru/heroes/chip.html)
 
 ## Частые вопросы
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 50,0% побед, бан в 82,8% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 15 декабря 2026 года.
+Хирара: тир S, 50,0% побед, бан в 82,8% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -750,7 +750,7 @@ D
 
 Сколько лесников в Mobile Legends?
 
-36 из 133 героев на 15 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
+36 из 133 героев на 16 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 

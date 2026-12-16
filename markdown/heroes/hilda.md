@@ -63,9 +63,9 @@ C
 
 1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хильду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -324,7 +324,7 @@ C
 
 ### Кого контрит Хильда
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### С кем Хильда выигрывает чаще
 
@@ -393,7 +393,7 @@ C
 
 Какой процент побед у Хильды сейчас?
 
-49,08% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+49,08% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 

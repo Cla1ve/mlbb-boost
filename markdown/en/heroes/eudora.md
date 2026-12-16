@@ -461,7 +461,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. S
 
 What is Eudora’s win rate right now?
 
-50.64% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 15 December 2026.
+50.64% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Eudora play?
 

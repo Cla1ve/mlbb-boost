@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aurora[All counters](https://boostmlbb.ru/#draft)
 
@@ -517,7 +517,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.98% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 15 December 2026.
+48.98% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Aurora play?
 

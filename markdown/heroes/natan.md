@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -330,7 +330,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 ### Кого контрит Натан
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### С кем Натан выигрывает чаще
 
@@ -425,7 +425,7 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Какой процент побед у Натана сейчас?
 
-51,24% в Мифической славе за последние 7 дней и 51,21% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+51,24% в Мифической славе за последние 7 дней и 51,20% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Натана?
 

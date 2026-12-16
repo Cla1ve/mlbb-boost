@@ -64,15 +64,15 @@ D
 2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **46,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Ло Йи
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### Кого контрит Ло Йи
 
@@ -378,7 +378,7 @@ D
 
 Кто контрит Ло Йи в MLBB?
 
-За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Баксий, Чип, Фредрин и Фарамис.
+За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Чип, Фредрин, Пополь и Купа и Уранус.
 
 Как играть за Ло Йи?
 
@@ -386,7 +386,7 @@ D
 
 Какой процент побед у Ло Йи сейчас?
 
-46,03% в Мифической славе за последние 7 дней и 46,81% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+46,03% в Мифической славе за последние 7 дней и 46,80% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Ло Йи?
 

@@ -421,11 +421,11 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.15% at Mythical Glory over the last 7 days and 49.93% across all ranks over 30 days, as of 15 December 2026.
+50.15% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (50%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (52%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 

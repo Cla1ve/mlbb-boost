@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 15 December
+25 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -566,7 +566,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
 3.  [![](/images/heroes/edith.webp)Edith54.3%](https://boostmlbb.ru/en/heroes/edith.html)
 4.  [![](/images/heroes/hilda.webp)Hilda53.6%](https://boostmlbb.ru/en/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Atlas53.0%](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/atlas.webp)Atlas53.1%](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/johnson.webp)Johnson51.7%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Who beats tanks
@@ -584,7 +584,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Masha: tier S, 59.5% win rate, banned in 59.0% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 15 December 2026.
+Masha: tier S, 59.5% win rate, banned in 59.0% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 16 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -596,7 +596,7 @@ Masha (59.0%), Belerick (57.3%) and Carmilla (35.1%). That is the share of Mythi
 
 How many tanks are there in Mobile Legends?
 
-25 of 133 heroes as of 15 December 2026. The list has every hero with the Tank role.
+25 of 133 heroes as of 16 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 

@@ -376,7 +376,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-48.98% at Mythical Glory over the last 7 days and 49.22% across all ranks over 30 days, as of 15 December 2026.
+48.98% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Ruby play?
 

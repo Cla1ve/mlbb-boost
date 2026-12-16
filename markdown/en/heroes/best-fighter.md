@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB fighters
 
-44 heroes · Updated 15 December
+44 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -839,7 +839,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/saber.webp)Saber10 of 44](https://boostmlbb.ru/en/heroes/saber.html)
+1.  [![](/images/heroes/saber.webp)Saber12 of 44](https://boostmlbb.ru/en/heroes/saber.html)
 2.  [![](/images/heroes/helcurt.webp)Helcurt8 of 44](https://boostmlbb.ru/en/heroes/helcurt.html)
 3.  [![](/images/heroes/phoveus.webp)Phoveus7 of 44](https://boostmlbb.ru/en/heroes/phoveus.html)
 4.  [![](/images/heroes/x-borg.webp)X.Borg6 of 44](https://boostmlbb.ru/en/heroes/x-borg.html)
@@ -850,7 +850,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best fighter in MLBB right now?
 
-Masha: tier S, 59.5% win rate, banned in 59.0% of Mythical Glory games over 7 days. Freya and Kalea follow. Data as of 15 December 2026.
+Masha: tier S, 59.5% win rate, banned in 59.0% of Mythical Glory games over 7 days. Freya and Kalea follow. Data as of 16 December 2026.
 
 Which of the fighters should a beginner pick?
 
@@ -862,7 +862,7 @@ Sun (61.6%), Masha (59.0%) and Freya (19.0%). That is the share of Mythical Glor
 
 How many fighters are there in Mobile Legends?
 
-44 of 133 heroes as of 15 December 2026. The list has every hero with the Fighter role.
+44 of 133 heroes as of 16 December 2026. The list has every hero with the Fighter role.
 
 Which items do fighters build most often?
 

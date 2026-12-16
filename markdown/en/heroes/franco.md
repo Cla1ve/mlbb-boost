@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.0%**![](/images/ranks/Epic.webp)Epic
-2.  **43.1%**![](/images/ranks/Legend.webp)Legend
-3.  **42.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **43.2%**![](/images/ranks/Legend.webp)Legend
+3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **41.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -304,7 +304,7 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 ### Who counters Franco
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Who Franco counters
 
@@ -365,7 +365,7 @@ The battle between them is only just beginning.
 
 Who counters Franco in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Angela, Floryn, Fanny and Estes.
+Over the last 30 days the toughest opponents are Diggie, Angela, Fanny, Floryn and Estes.
 
 How do you play Franco?
 
@@ -373,7 +373,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-42.54% at Mythical Glory over the last 7 days and 42.50% across all ranks over 30 days, as of 15 December 2026.
+42.54% at Mythical Glory over the last 7 days and 42.55% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Franco play?
 

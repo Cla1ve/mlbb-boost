@@ -344,7 +344,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.38% at Mythical Glory over the last 7 days and 47.95% across all ranks over 30 days, as of 15 December 2026.
+47.38% at Mythical Glory over the last 7 days and 47.95% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Jawhead play?
 

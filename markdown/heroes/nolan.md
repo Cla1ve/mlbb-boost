@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ S
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Нолан
 
@@ -416,7 +416,7 @@ S
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Ив и Натан.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Ив и Баксий.
 
 Как играть за Нолана?
 
@@ -424,7 +424,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 

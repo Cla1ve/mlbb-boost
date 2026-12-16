@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **44.0%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **42.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
@@ -341,7 +341,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.44% at Mythical Glory over the last 7 days and 42.84% across all ranks over 30 days, as of 15 December 2026.
+42.44% at Mythical Glory over the last 7 days and 42.81% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Fanny play?
 

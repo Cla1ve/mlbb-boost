@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -326,7 +326,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-49.98% at Mythical Glory over the last 7 days and 50.10% across all ranks over 30 days, as of 15 December 2026.
+49.98% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Badang play?
 

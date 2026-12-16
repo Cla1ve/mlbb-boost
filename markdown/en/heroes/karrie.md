@@ -360,7 +360,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.69% at Mythical Glory over the last 7 days and 49.35% across all ranks over 30 days, as of 15 December 2026.
+49.69% at Mythical Glory over the last 7 days and 49.37% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Karrie play?
 

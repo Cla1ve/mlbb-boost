@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 15 December
+32 heroes · Updated 16 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -665,24 +665,24 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 3.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Bane51.7%](https://boostmlbb.ru/en/heroes/bane.html)
+6.  [![](/images/heroes/bane.webp)Bane51.8%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Who beats mages
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/lolita.webp)Lolita15 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
+1.  [![](/images/heroes/lolita.webp)Lolita14 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
 3.  [![](/images/heroes/odette.webp)Odette6 of 32](https://boostmlbb.ru/en/heroes/odette.html)
-4.  [![](/images/heroes/alice.webp)Alice5 of 32](https://boostmlbb.ru/en/heroes/alice.html)
-5.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
-6.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
+4.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
+6.  [![](/images/heroes/alice.webp)Alice4 of 32](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Frequently asked questions
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.6% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 15 December 2026.
+Esmeralda: tier S, 46.6% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 16 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -694,7 +694,7 @@ Eudora (30.6%), Alice (7.7%) and Valir (6.2%). That is the share of Mythical Glo
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 15 December 2026. The list has every hero with the Mage role.
+32 of 133 heroes as of 16 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 

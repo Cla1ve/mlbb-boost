@@ -357,11 +357,11 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.39% at Mythical Glory over the last 7 days and 44.84% across all ranks over 30 days, as of 15 December 2026.
+44.39% at Mythical Glory over the last 7 days and 44.82% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (57%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (59%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 

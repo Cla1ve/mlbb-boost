@@ -65,7 +65,7 @@ D
 2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **45,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### С кем Баксий выигрывает чаще
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Баксия сейчас?
 
-45,44% в Мифической славе за последние 7 дней и 45,92% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+45,44% в Мифической славе за последние 7 дней и 45,91% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 

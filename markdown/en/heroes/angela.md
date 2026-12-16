@@ -67,8 +67,8 @@ Mythical Glory, 7 days
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
@@ -323,7 +323,7 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who counters Angela
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Angela counters
 
@@ -362,7 +362,7 @@ Angela followed Dr. Baker's tutelage, studying hard to understand the world, and
 
 Who counters Angela in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, Faramis and X.Borg.
+Over the last 30 days the toughest opponents are Marcel, Alice, Balmond, Faramis and X.Borg.
 
 How do you play Angela?
 
@@ -370,7 +370,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.42% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 15 December 2026.
+49.42% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Angela play?
 

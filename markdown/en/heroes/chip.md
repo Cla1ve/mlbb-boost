@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.4%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
+1.  **46.3%**![](/images/ranks/Epic.webp)Epic
+2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **47.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
@@ -382,7 +382,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Even thro
 
 What is Chip’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 47.93% across all ranks over 30 days, as of 15 December 2026.
+48.33% at Mythical Glory over the last 7 days and 47.95% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Chip play?
 

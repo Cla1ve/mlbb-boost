@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -455,7 +455,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.30% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 15 December 2026.
+51.30% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lukas play?
 

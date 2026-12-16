@@ -33,7 +33,7 @@ Total**8,000 ₽**
 
 **about 6 h**median Mythic order
 
-**1,384**reviews on Telegram
+**1,385**reviews on Telegram
 
 **135 ₽**per Mythic star
 
@@ -140,6 +140,32 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+K
+
+Booster
+
+Kris
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 39⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Блин одна из самых приятных дуо 🔥, и в том, что в роли наставничества получилось у бустера побыть, так ещё и отыграли без поражений все звёзды 🥰, успели закрыть сезон, в общем закрыли гештальт. Советую только этого бустера, не пожалеете 😁
+
+Time5ч 24м после оплаты
+
+16 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2412)
+
 V
 
 Booster
@@ -165,32 +191,6 @@ Time4ч 55м после оплаты
 15 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2407)
-
-V
-
-Booster
-
-VlapTzy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 31⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 47⭐
-
-спасибо вам, большое, и за подарок тоже отдельное спасибо)
-
-Time16ч 36м после оплаты
-
-14 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2401)
 
 Т
 

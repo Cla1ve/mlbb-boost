@@ -358,7 +358,7 @@ Level "Meisen-e" first and take the ultimate whenever it is available. Stronger 
 
 What is Hirara’s win rate right now?
 
-50.01% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 15 December 2026.
+50.01% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Hirara play?
 

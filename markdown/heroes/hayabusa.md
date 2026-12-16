@@ -338,7 +338,7 @@ C
 
 ### Кого контрит Хаябуса
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ### С кем Хаябуса выигрывает чаще
 
@@ -417,7 +417,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-47,99% в Мифической славе за последние 7 дней и 48,10% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+47,99% в Мифической славе за последние 7 дней и 48,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 

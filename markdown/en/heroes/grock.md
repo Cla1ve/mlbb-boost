@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Grock[All counters](https://boostmlbb.ru/#draft)
@@ -296,7 +296,7 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 ### Who Grock counters
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ### Best teammates for Grock
 
@@ -355,7 +355,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-45.90% at Mythical Glory over the last 7 days and 46.84% across all ranks over 30 days, as of 15 December 2026.
+45.90% at Mythical Glory over the last 7 days and 46.83% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Grock play?
 

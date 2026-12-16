@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Tigreal[All counters](https://boostmlbb.ru/#draft)
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.28% at Mythical Glory over the last 7 days and 45.62% across all ranks over 30 days, as of 15 December 2026.
+45.28% at Mythical Glory over the last 7 days and 45.63% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Tigreal play?
 

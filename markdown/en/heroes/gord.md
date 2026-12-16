@@ -393,7 +393,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.87% at Mythical Glory over the last 7 days and 52.25% across all ranks over 30 days, as of 15 December 2026.
+51.87% at Mythical Glory over the last 7 days and 52.25% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Gord play?
 

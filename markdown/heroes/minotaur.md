@@ -13,7 +13,7 @@ language: ru
 
 B
 
-![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/exp.webp)Линия опытав турнирах
+![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
@@ -59,7 +59,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -68,8 +68,8 @@ B
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -312,7 +312,7 @@ B
 
 ### Кто контрит Минотавра
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Минотавр
 
@@ -383,7 +383,7 @@ B
 
 Кто контрит Минотавра в MLBB?
 
-За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Циклоп, Хуфра и Джонсон.
+За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Циклоп, Сильвана, Хуфра и Джонсон.
 
 Как играть за Минотавра?
 
@@ -391,11 +391,11 @@ B
 
 Какой процент побед у Минотавра сейчас?
 
-54,05% в Мифической славе за последние 7 дней и 54,07% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+54,05% в Мифической славе за последние 7 дней и 54,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
-Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (28%) — доля от всех выходов героя за 60 дней.
+Танк и поддержка, играет в роуме.
 
 Стоит ли брать Минотавра в текущей мете?
 

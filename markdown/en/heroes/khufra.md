@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.1%**![](/images/ranks/Epic.webp)Epic
-2.  **54.7%**![](/images/ranks/Legend.webp)Legend
-3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **55.3%**![](/images/ranks/Epic.webp)Epic
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **55.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
@@ -346,7 +346,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.46% at Mythical Glory over the last 7 days and 55.12% across all ranks over 30 days, as of 15 December 2026.
+55.46% at Mythical Glory over the last 7 days and 55.15% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Khufra play?
 

@@ -342,7 +342,7 @@ C
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
@@ -451,7 +451,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-47,67% в Мифической славе за последние 7 дней и 47,50% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+47,67% в Мифической славе за последние 7 дней и 47,49% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 

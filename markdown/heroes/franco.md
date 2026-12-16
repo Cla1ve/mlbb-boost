@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **45,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **43,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **41,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -304,7 +304,7 @@ D
 
 ### Кто контрит Франко
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### Кого контрит Франко
 
@@ -365,7 +365,7 @@ D
 
 Кто контрит Франко в MLBB?
 
-За последние 30 дней Франко чаще всего обыгрывают Дигги, Ангела, Флорин, Фанни и Эстес.
+За последние 30 дней Франко чаще всего обыгрывают Дигги, Ангела, Фанни, Флорин и Эстес.
 
 Как играть за Франко?
 
@@ -373,7 +373,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-42,54% в Мифической славе за последние 7 дней и 42,50% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+42,54% в Мифической славе за последние 7 дней и 42,55% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Франко?
 

@@ -338,7 +338,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who Hayabusa counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ### Best teammates for Hayabusa
 
@@ -417,7 +417,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-47.99% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 15 December 2026.
+47.99% at Mythical Glory over the last 7 days and 48.08% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Hayabusa play?
 

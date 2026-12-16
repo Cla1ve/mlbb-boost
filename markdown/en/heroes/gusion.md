@@ -414,7 +414,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.53% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 15 December 2026.
+48.53% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Gusion play?
 

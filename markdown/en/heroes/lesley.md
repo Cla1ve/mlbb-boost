@@ -340,7 +340,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.45% at Mythical Glory over the last 7 days and 48.39% across all ranks over 30 days, as of 15 December 2026.
+48.45% at Mythical Glory over the last 7 days and 48.39% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lesley play?
 

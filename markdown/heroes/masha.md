@@ -62,10 +62,10 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **55,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **58,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **59,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **59,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -402,7 +402,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Какой процент побед у Маши сейчас?
 
-59,50% в Мифической славе за последние 7 дней и 58,67% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+59,50% в Мифической славе за последние 7 дней и 58,70% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Маши?
 

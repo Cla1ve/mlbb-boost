@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **54.2%**![](/images/ranks/Epic.webp)Epic
 2.  **54.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
@@ -415,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.75% at Mythical Glory over the last 7 days and 51.66% across all ranks over 30 days, as of 15 December 2026.
+50.75% at Mythical Glory over the last 7 days and 51.67% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Gloo play?
 

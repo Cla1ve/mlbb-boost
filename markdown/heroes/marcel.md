@@ -60,7 +60,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **56,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **57,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -373,7 +373,7 @@ S
 
 ### Кого контрит Марсель
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### С кем Марсель выигрывает чаще
 
@@ -486,7 +486,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,93% в Мифической славе за последние 7 дней и 57,00% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+56,93% в Мифической славе за последние 7 дней и 56,98% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 

@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sora[All counters](https://boostmlbb.ru/#draft)
 
@@ -444,7 +444,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.64% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 15 December 2026.
+49.64% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Sora play?
 

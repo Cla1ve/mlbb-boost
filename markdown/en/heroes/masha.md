@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.5%**![](/images/ranks/Epic.webp)Epic
-2.  **55.5%**![](/images/ranks/Legend.webp)Legend
+2.  **55.4%**![](/images/ranks/Legend.webp)Legend
 3.  **57.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **58.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **59.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **59.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
@@ -402,7 +402,7 @@ Level "Claw Strike" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.50% at Mythical Glory over the last 7 days and 58.67% across all ranks over 30 days, as of 15 December 2026.
+59.50% at Mythical Glory over the last 7 days and 58.70% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Masha play?
 

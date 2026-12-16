@@ -62,7 +62,7 @@ D
 
 1.  **45,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -306,7 +306,7 @@ D
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Ланселот выигрывает чаще
 
@@ -383,7 +383,7 @@ D
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Атлас, Инь, Альфа, Баксий и Джонсон.
+За последние 30 дней Ланселота чаще всего обыгрывают Атлас, Инь, Альфа, Баксий и Икс.Борг.
 
 Как играть за Ланселота?
 
@@ -391,7 +391,7 @@ D
 
 Какой процент побед у Ланселота сейчас?
 
-41,94% в Мифической славе за последние 7 дней и 42,75% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+41,94% в Мифической славе за последние 7 дней и 42,72% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 

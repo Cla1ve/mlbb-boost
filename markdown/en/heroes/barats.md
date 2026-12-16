@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -390,7 +390,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.07% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 15 December 2026.
+52.07% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Barats play?
 

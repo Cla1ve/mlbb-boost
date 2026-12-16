@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **53.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
 
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-51.16% at Mythical Glory over the last 7 days and 51.95% across all ranks over 30 days, as of 15 December 2026.
+51.16% at Mythical Glory over the last 7 days and 51.92% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Benedetta play?
 

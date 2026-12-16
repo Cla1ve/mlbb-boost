@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.5%**![](/images/ranks/Epic.webp)Epic
+1.  **50.4%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
 
@@ -472,7 +472,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.89% at Mythical Glory over the last 7 days and 53.00% across all ranks over 30 days, as of 15 December 2026.
+53.89% at Mythical Glory over the last 7 days and 53.02% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Aulus play?
 

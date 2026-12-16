@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.0%**![](/images/ranks/Epic.webp)Epic
-2.  **47.5%**![](/images/ranks/Legend.webp)Legend
+1.  **44.9%**![](/images/ranks/Epic.webp)Epic
+2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -356,7 +356,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-46.49% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 15 December 2026.
+46.49% at Mythical Glory over the last 7 days and 47.17% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Wanwan play?
 

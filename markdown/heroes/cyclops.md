@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Циклопа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -300,7 +300,7 @@ D
 
 ### Кого контрит Циклоп
 
-[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Циклоп выигрывает чаще
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-51,38% в Мифической славе за последние 7 дней и 51,82% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+51,38% в Мифической славе за последние 7 дней и 51,82% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 

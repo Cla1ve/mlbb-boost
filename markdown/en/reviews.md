@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1384 Reviews
+1385 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1384 published reviews with screenshots
+1385 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,33 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1384 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1385 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+K
+
+Booster
+
+Kris
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 39⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Блин одна из самых приятных дуо 🔥, и в том, что в роли наставничества получилось у бустера побыть, так ещё и отыграли без поражений все звёзды 🥰, успели закрыть сезон, в общем закрыли гештальт. Советую только этого бустера, не пожалеете 😁
+
+Time5ч 24м после оплаты
+
+16 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2412)
 
 V
 
@@ -1608,29 +1634,3 @@ Time4ч 34м после оплаты
 19 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2272)
-
-M
-
-Booster
-
-metaldemon
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 32⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 120⭐
-
-Большое спасибо очень выручили, поддержка отличная. metaldemon от души сделал все красиво и быстро. Всем советую ❤️
-
-Time4д 4ч 52м после оплаты
-
-18 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2264)

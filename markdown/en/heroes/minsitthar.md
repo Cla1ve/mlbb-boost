@@ -439,7 +439,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.28% at Mythical Glory over the last 7 days and 52.63% across all ranks over 30 days, as of 15 December 2026.
+52.28% at Mythical Glory over the last 7 days and 52.62% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Minsitthar play?
 

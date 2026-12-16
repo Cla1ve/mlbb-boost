@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.4%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
@@ -392,7 +392,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-48.01% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 15 December 2026.
+48.01% at Mythical Glory over the last 7 days and 48.47% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Claude play?
 

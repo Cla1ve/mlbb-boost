@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhask[All counters](https://boostmlbb.ru/#draft)
@@ -394,7 +394,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.80% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 15 December 2026.
+51.80% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Zhask play?
 

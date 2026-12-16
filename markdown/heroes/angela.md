@@ -67,8 +67,8 @@ C
 
 ### Кто контрит Ангелу[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
@@ -323,7 +323,7 @@ C
 
 ### Кто контрит Ангелу
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Ангела
 
@@ -362,7 +362,7 @@ C
 
 Кто контрит Ангелу в MLBB?
 
-За последние 30 дней Ангелу чаще всего обыгрывают Алиса, Марсель, Бальмонд, Фарамис и Икс.Борг.
+За последние 30 дней Ангелу чаще всего обыгрывают Марсель, Алиса, Бальмонд, Фарамис и Икс.Борг.
 
 Как играть за Ангелу?
 
@@ -370,7 +370,7 @@ C
 
 Какой процент побед у Ангелы сейчас?
 
-49,42% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 15 декабря 2026 года.
+49,42% в Мифической славе за последние 7 дней и 49,82% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 

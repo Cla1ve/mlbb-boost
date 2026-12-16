@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-34 героя · Обновлено 15 декабря
+34 героя · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ S
 
 Победы, Легенда
 
-56,3%
+56,2%
 
 Сложность
 
@@ -85,7 +85,7 @@ S
 
 Победы, Легенда
 
-55,1%
+55,2%
 
 Сложность
 
@@ -139,7 +139,7 @@ C
 
 Победы, Легенда
 
-54,6%
+54,5%
 
 Сложность
 
@@ -185,7 +185,7 @@ C
 
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
-1.  [![](/images/heroes/belerick.webp)Белерик55,4%](https://boostmlbb.ru/heroes/belerick.html)
+1.  [![](/images/heroes/belerick.webp)Белерик55,5%](https://boostmlbb.ru/heroes/belerick.html)
 2.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,2%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Кармилла54,0%](https://boostmlbb.ru/heroes/carmilla.html)
@@ -217,7 +217,7 @@ C
 
 ### ![](/images/mlbb/filters/support.webp)Простые герои поддержки
 
-1.  [![](/images/heroes/marcel.webp)Марсель55,9%](https://boostmlbb.ru/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Марсель55,8%](https://boostmlbb.ru/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Флорин55,2%](https://boostmlbb.ru/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр54,2%](https://boostmlbb.ru/heroes/minotaur.html)
 4.  [![](/images/heroes/carmilla.webp)Кармилла54,0%](https://boostmlbb.ru/heroes/carmilla.html)
@@ -246,7 +246,7 @@ C
 
 55,4%
 
-56,3%
+56,2%
 
 0,3%
 
@@ -258,7 +258,7 @@ C
 
 55,8%
 
-55,1%
+55,2%
 
 1,6%
 
@@ -270,7 +270,7 @@ C
 
 55,8%
 
-54,6%
+54,5%
 
 1,0%
 
@@ -282,7 +282,7 @@ C
 
 54,5%
 
-54,4%
+54,5%
 
 2,5%
 
@@ -304,7 +304,7 @@ C
 
 30
 
-53,7%
+53,6%
 
 54,8%
 
@@ -318,7 +318,7 @@ C
 
 54,1%
 
-54,0%
+53,9%
 
 1,3%
 
@@ -328,7 +328,7 @@ C
 
 10
 
-53,8%
+53,7%
 
 54,2%
 
@@ -342,7 +342,7 @@ C
 
 52,5%
 
-55,5%
+55,4%
 
 0,5%
 
@@ -402,7 +402,7 @@ C
 
 51,8%
 
-52,4%
+52,3%
 
 2,0%
 
@@ -424,7 +424,7 @@ C
 
 30
 
-51,2%
+51,1%
 
 51,5%
 
@@ -448,9 +448,21 @@ C
 
 30
 
-51,3%
+51,2%
 
 51,2%
+
+0,3%
+
+[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+
+боец
+
+30
+
+51,9%
+
+50,5%
 
 0,3%
 
@@ -462,7 +474,7 @@ C
 
 50,9%
 
-51,6%
+51,5%
 
 0,3%
 
@@ -478,25 +490,13 @@ C
 
 1,6%
 
-[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
-
-боец
-
-30
-
-51,9%
-
-50,5%
-
-0,3%
-
 [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 стрелок
 
 30
 
-50,2%
+50,1%
 
 51,9%
 
@@ -508,7 +508,7 @@ C
 
 20
 
-50,5%
+50,4%
 
 51,2%
 
@@ -532,7 +532,7 @@ C
 
 30
 
-50,2%
+50,1%
 
 50,4%
 
@@ -570,7 +570,7 @@ C
 
 49,8%
 
-50,1%
+50,0%
 
 1,4%
 
@@ -594,7 +594,7 @@ C
 
 49,5%
 
-49,9%
+49,8%
 
 0,6%
 
@@ -616,9 +616,9 @@ C
 
 30
 
-49,3%
+49,4%
 
-49,9%
+49,8%
 
 0,8%
 
