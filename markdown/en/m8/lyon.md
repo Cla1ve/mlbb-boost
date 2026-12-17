@@ -23,7 +23,7 @@ MCT Americas, place 2
 
 M8 matches
 
-1–0
+1–3
 
 ## LYON roster
 
@@ -35,7 +35,7 @@ M8 matches
 
     Joined September 2026
 
-    [![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 6")[![Sora](/images/heroes/sora.webp)](https://boostmlbb.ru/en/heroes/sora.html "Sora: 4")[![Esmeralda](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda: 3")
+    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 2")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -45,7 +45,7 @@ M8 matches
 
     Joined October 2026
 
-    [![Yi Sun-shin](/images/heroes/yi-sun-shin.webp)](https://boostmlbb.ru/en/heroes/yi-sun-shin.html "Yi Sun-shin: 6")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 4")[![Leomord](/images/heroes/leomord.webp)](https://boostmlbb.ru/en/heroes/leomord.html "Leomord: 3")
+    [![Suyou](/images/heroes/suyou.webp)](https://boostmlbb.ru/en/heroes/suyou.html "Suyou: 1")[![Yi Sun-shin](/images/heroes/yi-sun-shin.webp)](https://boostmlbb.ru/en/heroes/yi-sun-shin.html "Yi Sun-shin: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -55,7 +55,7 @@ M8 matches
 
     Joined October 2026
 
-    [![Cecilion](/images/heroes/cecilion.webp)](https://boostmlbb.ru/en/heroes/cecilion.html "Cecilion: 4")[![Valentina](/images/heroes/valentina.webp)](https://boostmlbb.ru/en/heroes/valentina.html "Valentina: 4")[![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 4")
+    [![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 2")[![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")[![Yve](/images/heroes/yve.webp)](https://boostmlbb.ru/en/heroes/yve.html "Yve: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -108,37 +108,37 @@ Wild Card, group A
 
 1:0
 
-December 17, 13:10
+December 17, 13:00
 
 Wild Card, group A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
 
-Bo1
+0:1
 
-December 17, 16:10
+December 17, 15:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo1
+0:1
 
-December 17, 18:10
+December 17, 17:45
 
 Wild Card, group A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
 
-Bo1
+0:1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## LYON heroes
 
-32 games of MCT Americas, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/belerick.webp)**Belerick**7 · 86% wins](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/harith.webp)**Harith**7 · 57% wins](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/obsidia.webp)**Obsidia**6 · 83% wins](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/barats.webp)**Barats**6 · 67% wins](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/yi-sun-shin.webp)**Yi Sun-shin**6 · 50% wins](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/carmilla.webp)**Carmilla**5 · 60% wins](https://boostmlbb.ru/en/heroes/carmilla.html)
+[![](/images/heroes/uranus.webp)**Uranus**2 · 50% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**2 · 50% wins](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/barats.webp)**Barats**2 · 0% wins](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/suyou.webp)**Suyou**1 · 100% wins](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/melissa.webp)**Melissa**1 · 100% wins](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/kalea.webp)**Kalea**1 · 100% wins](https://boostmlbb.ru/en/heroes/kalea.html)
 
 Lane
 
@@ -150,31 +150,31 @@ Most picked
 
 RR
 
-[![](/images/heroes/barats.webp)Barats6](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/sora.webp)Sora4](https://boostmlbb.ru/en/heroes/sora.html "Sora")[![](/images/heroes/esmeralda.webp)Esmeralda3](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")[![](/images/heroes/uranus.webp)Uranus3](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")
+[![](/images/heroes/uranus.webp)Uranus2](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/barats.webp)Barats2](https://boostmlbb.ru/en/heroes/barats.html "Barats")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 bestplayer1
 
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin6](https://boostmlbb.ru/en/heroes/yi-sun-shin.html "Yi Sun-shin")[![](/images/heroes/hirara.webp)Hirara4](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/leomord.webp)Leomord3](https://boostmlbb.ru/en/heroes/leomord.html "Leomord")[![](/images/heroes/nolan.webp)Nolan3](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")
+[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin1](https://boostmlbb.ru/en/heroes/yi-sun-shin.html "Yi Sun-shin")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/lunox.webp)Lunox1](https://boostmlbb.ru/en/heroes/lunox.html "Lunox")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Coleen
 
-[![](/images/heroes/cecilion.webp)Cecilion4](https://boostmlbb.ru/en/heroes/cecilion.html "Cecilion")[![](/images/heroes/valentina.webp)Valentina4](https://boostmlbb.ru/en/heroes/valentina.html "Valentina")[![](/images/heroes/lylia.webp)Lylia4](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/pharsa.webp)Pharsa3](https://boostmlbb.ru/en/heroes/pharsa.html "Pharsa")
+[![](/images/heroes/zhuxin.webp)Zhuxin2](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/yve.webp)Yve1](https://boostmlbb.ru/en/heroes/yve.html "Yve")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Kisler, Mitsuke
 
-[![](/images/heroes/harith.webp)Harith7](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/obsidia.webp)Obsidia6](https://boostmlbb.ru/en/heroes/obsidia.html "Obsidia")[![](/images/heroes/clint.webp)Clint3](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/sun.webp)Sun3](https://boostmlbb.ru/en/heroes/sun.html "Sun")
+[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/harith.webp)Harith1](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Merlin, JOYBOJ
 
-[![](/images/heroes/belerick.webp)Belerick6](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/carmilla.webp)Carmilla4](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/minotaur.webp)Minotaur3](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/atlas.webp)Atlas3](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")
+[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")[![](/images/heroes/belerick.webp)Belerick1](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/grock.webp)Grock1](https://boostmlbb.ru/en/heroes/grock.html "Grock")[![](/images/heroes/khufra.webp)Khufra1](https://boostmlbb.ru/en/heroes/khufra.html "Khufra")
 
 ## Achievements
 
@@ -224,7 +224,7 @@ RR (exp lane), bestplayer1 (jungle), Coleen (mid), Kisler (gold lane), Mitsuke (
 
 When does LYON play at M8?
 
-Next: December 17 at 13:10 Moscow time against Team Yandex.
+The team has finished its M8 run with 1–3 in matches.
 
 How did LYON qualify for M8?
 
@@ -232,4 +232,4 @@ MCT Americas, place 2.
 
 Which heroes does LYON pick most?
 
-Belerick (7), Harith (7), Obsidia (6), Barats (6), Yi Sun-shin (6).
+Uranus (2), Zhuxin (2), Barats (2), Suyou (1), Melissa (1).

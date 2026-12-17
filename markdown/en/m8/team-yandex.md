@@ -23,7 +23,7 @@ MCC S8, place 3
 
 M8 matches
 
-1–0
+4–0
 
 Titles
 
@@ -55,7 +55,7 @@ Titles
 
     Joined July 2026
 
-    [![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 16")[![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 13")[![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 4")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Alice](/images/heroes/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html "Alice: 1")[![Lunox](/images/heroes/lunox.webp)](https://boostmlbb.ru/en/heroes/lunox.html "Lunox: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -65,7 +65,7 @@ Titles
 
     Joined July 2026
 
-    [![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 16")[![Eudora](/images/heroes/eudora.webp)](https://boostmlbb.ru/en/heroes/eudora.html "Eudora: 8")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 4")
+    [![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")[![Kimmy](/images/heroes/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy: 1")[![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -75,7 +75,7 @@ Titles
 
     Joined July 2026
 
-    [![Clint](/images/heroes/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html "Clint: 15")[![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 14")[![Brody](/images/heroes/brody.webp)](https://boostmlbb.ru/en/heroes/brody.html "Brody: 4")
+    [![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 1")[![Clint](/images/heroes/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html "Clint: 1")[![Melissa](/images/heroes/melissa.webp)](https://boostmlbb.ru/en/heroes/melissa.html "Melissa: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
@@ -85,7 +85,7 @@ Titles
 
     Joined July 2026
 
-    [![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 7")[![Marcel](/images/heroes/marcel.webp)](https://boostmlbb.ru/en/heroes/marcel.html "Marcel: 7")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 6")
+    [![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 3")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 1")
 
 -   Flex
 
@@ -114,37 +114,37 @@ Wild Card, group A
 
 1:0
 
-December 17, 13:10
+December 17, 13:00
 
 Wild Card, group A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
 
-Bo1
+1:0
 
-December 17, 15:10
+December 17, 14:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
 
-Bo1
+1:0
 
-December 17, 17:10
+December 17, 16:45
 
 Wild Card, group A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
 
-Bo1
+1:0
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Team Yandex heroes
 
-46 games of MCC S8, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/hirara.webp)**Hirara**17 · 76% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/paquito.webp)**Paquito**16 · 56% wins](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**16 · 50% wins](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/clint.webp)**Clint**15 · 73% wins](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/bruno.webp)**Bruno**14 · 71% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/uranus.webp)**Uranus**10 · 70% wins](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/belerick.webp)**Belerick**3 · 100% wins](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/lukas.webp)**Lukas**2 · 100% wins](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 100% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/xavier.webp)**Xavier**1 · 100% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Bruno**1 · 100% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/valir.webp)**Valir**1 · 100% wins](https://boostmlbb.ru/en/heroes/valir.html)
 
 Lane
 
@@ -156,31 +156,31 @@ Most picked
 
 Castle, Marbon
 
-[![](/images/heroes/uranus.webp)Uranus10](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/esmeralda.webp)Esmeralda9](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")[![](/images/heroes/arlott.webp)Arlott4](https://boostmlbb.ru/en/heroes/arlott.html "Arlott")[![](/images/heroes/barats.webp)Barats3](https://boostmlbb.ru/en/heroes/barats.html "Barats")
+[![](/images/heroes/lukas.webp)Lukas2](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Yustinian
 
-[![](/images/heroes/hirara.webp)Hirara16](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/paquito.webp)Paquito13](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/nolan.webp)Nolan4](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/suyou.webp)Suyou3](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
+[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/alice.webp)Alice1](https://boostmlbb.ru/en/heroes/alice.html "Alice")[![](/images/heroes/lunox.webp)Lunox1](https://boostmlbb.ru/en/heroes/lunox.html "Lunox")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Kodjikk
 
-[![](/images/heroes/zhuxin.webp)Zhuxin16](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/eudora.webp)Eudora8](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")[![](/images/heroes/selena.webp)Selena4](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/novaria.webp)Novaria4](https://boostmlbb.ru/en/heroes/novaria.html "Novaria")
+[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/kimmy.webp)Kimmy1](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/rafaela.webp)Rafaela1](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Black march
 
-[![](/images/heroes/clint.webp)Clint15](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/bruno.webp)Bruno14](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/brody.webp)Brody4](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/obsidia.webp)Obsidia4](https://boostmlbb.ru/en/heroes/obsidia.html "Obsidia")
+[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/brody.webp)Brody1](https://boostmlbb.ru/en/heroes/brody.html "Brody")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 A F K
 
-[![](/images/heroes/atlas.webp)Atlas7](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/marcel.webp)Marcel7](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/gatotkaca.webp)Gatotkaca6](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/belerick.webp)Belerick5](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")
+[![](/images/heroes/belerick.webp)Belerick3](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
 
 ## Achievements
 
@@ -262,7 +262,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-Next: December 17 at 13:10 Moscow time against LYON.
+The team has finished its M8 run with 4–0 in matches.
 
 How did Team Yandex qualify for M8?
 
@@ -274,4 +274,4 @@ BetBoom Rise of Legends Season 11 (2026), Road to BIG OLIMP (2026).
 
 Which heroes does Team Yandex pick most?
 
-Hirara (17), Paquito (16), Zhuxin (16), Clint (15), Bruno (14).
+Belerick (3), Lukas (2), Aulus (2), Xavier (1), Bruno (1).

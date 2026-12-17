@@ -23,7 +23,7 @@ MCT East Asia, 3-е место
 
 Матчи на M8
 
-0–2
+1–3
 
 Титулов
 
@@ -39,7 +39,7 @@ MCT East Asia, 3-е место
 
     В команде с май 2025
 
-    [![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 3")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 2")[![Дариус](/images/heroes/dyrroth.webp)](https://boostmlbb.ru/heroes/dyrroth.html "Дариус: 1")
+    [![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")[![Бенедетта](/images/heroes/benedetta.webp)](https://boostmlbb.ru/heroes/benedetta.html "Бенедетта: 1")[![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -73,7 +73,7 @@ MCT East Asia, 3-е место
 
     В команде с март 2025
 
-    [![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 4")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 4")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 3")
+    [![Ив](/images/heroes/yve.webp)](https://boostmlbb.ru/heroes/yve.html "Ив: 1")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 1")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -83,7 +83,7 @@ MCT East Asia, 3-е место
 
     В команде с апрель 2026
 
-    [![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 4")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 3")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 2")
+    [![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 2")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 2")
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -93,7 +93,7 @@ MCT East Asia, 3-е место
 
     В команде с октябрь 2025
 
-    [![Матильда](/images/heroes/mathilda.webp)](https://boostmlbb.ru/heroes/mathilda.html "Матильда: 4")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 2")
+    [![Матильда](/images/heroes/mathilda.webp)](https://boostmlbb.ru/heroes/mathilda.html "Матильда: 1")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 1")
 
 
 ## Матчи на M8
@@ -114,7 +114,7 @@ Wild Card, группа A
 
 0:1
 
-17 декабря, 12:10
+17 декабря, 12:00
 
 Wild Card, группа A
 
@@ -122,29 +122,29 @@ Wild Card, группа A
 
 0:1
 
-17 декабря, 14:10
+17 декабря, 13:50
 
 Wild Card, группа A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
 
-Bo1
+1:0
 
-17 декабря, 17:10
+17 декабря, 16:45
 
 Wild Card, группа A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)
 
-Bo1
+0:1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Guangzhou Gaming
 
-13 игр отбора MCT East Asia, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/nolan.webp)**Нолан**6 · 50% побед](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/cici.webp)**Чичи**5 · 40% побед](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/paquito.webp)**Пакито**4 · 50% побед](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/mathilda.webp)**Матильда**4 · 50% побед](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/lylia.webp)**Лилия**4 · 50% побед](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/hirara.webp)**Хирара**4 · 50% побед](https://boostmlbb.ru/heroes/hirara.html)
+[![](/images/heroes/claude.webp)**Клауд**2 · 50% побед](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/kimmy.webp)**Кимми**2 · 0% побед](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/sora.webp)**Сора**1 · 100% побед](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/aulus.webp)**Аулус**1 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/xavier.webp)**Ксавьер**1 · 100% побед](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/belerick.webp)**Белерик**1 · 100% побед](https://boostmlbb.ru/heroes/belerick.html)
 
 Линия
 
@@ -156,31 +156,31 @@ Bo1
 
 Modi
 
-[![](/images/heroes/alice.webp)Алиса3](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/carmilla.webp)Кармилла2](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/dyrroth.webp)Дариус1](https://boostmlbb.ru/heroes/dyrroth.html "Дариус")[![](/images/heroes/cici.webp)Чичи1](https://boostmlbb.ru/heroes/cici.html "Чичи")
+[![](/images/heroes/lukas.webp)Лукас1](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/benedetta.webp)Бенедетта1](https://boostmlbb.ru/heroes/benedetta.html "Бенедетта")[![](/images/heroes/sora.webp)Сора1](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/phoveus.webp)Фовиус1](https://boostmlbb.ru/heroes/phoveus.html "Фовиус")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 ReCall, Wolf, Canoneo
 
-[![](/images/heroes/nolan.webp)Нолан6](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/hirara.webp)Хирара4](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/suyou.webp)Су Ё2](https://boostmlbb.ru/heroes/suyou.html "Су Ё")[![](/images/heroes/paquito.webp)Пакито1](https://boostmlbb.ru/heroes/paquito.html "Пакито")
+[![](/images/heroes/barats.webp)Бартс1](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/baxia.webp)Баксий1](https://boostmlbb.ru/heroes/baxia.html "Баксий")[![](/images/heroes/aulus.webp)Аулус1](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 xYing
 
-[![](/images/heroes/eudora.webp)Эйдора4](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/lylia.webp)Лилия4](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/zhuxin.webp)Чжусинь3](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/yve.webp)Ив1](https://boostmlbb.ru/heroes/yve.html "Ив")
+[![](/images/heroes/yve.webp)Ив1](https://boostmlbb.ru/heroes/yve.html "Ив")[![](/images/heroes/lylia.webp)Лилия1](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Cy
 
-[![](/images/heroes/cici.webp)Чичи4](https://boostmlbb.ru/heroes/cici.html "Чичи")[![](/images/heroes/paquito.webp)Пакито3](https://boostmlbb.ru/heroes/paquito.html "Пакито")[![](/images/heroes/claude.webp)Клауд2](https://boostmlbb.ru/heroes/claude.html "Клауд")[![](/images/heroes/harith.webp)Харит2](https://boostmlbb.ru/heroes/harith.html "Харит")
+[![](/images/heroes/claude.webp)Клауд2](https://boostmlbb.ru/heroes/claude.html "Клауд")[![](/images/heroes/kimmy.webp)Кимми2](https://boostmlbb.ru/heroes/kimmy.html "Кимми")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 Meii
 
-[![](/images/heroes/mathilda.webp)Матильда4](https://boostmlbb.ru/heroes/mathilda.html "Матильда")[![](/images/heroes/belerick.webp)Белерик3](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/kalea.webp)Калеа2](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")
+[![](/images/heroes/mathilda.webp)Матильда1](https://boostmlbb.ru/heroes/mathilda.html "Матильда")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/belerick.webp)Белерик1](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")
 
 ## Достижения
 
@@ -292,7 +292,7 @@ Modi (линия опыта), ReCall (лес), Wolf (лес), Canoneo (лес), 
 
 Когда Guangzhou Gaming играет на M8?
 
-Следующий матч — 17 декабря в 14:10 по Москве против Saigon Phantom.
+Команда завершила выступление на M8 со счётом матчей 1–3.
 
 Как Guangzhou Gaming попала на M8?
 
@@ -304,4 +304,4 @@ MCT EA x ACL 2026 (2026), MLBB China Masters Season 2 (2026), Shanghai Esports M
 
 Каких героев чаще берёт Guangzhou Gaming?
 
-Нолан (6), Чичи (5), Пакито (4), Матильда (4), Лилия (4).
+Клауд (2), Кимми (2), Сора (1), Аулус (1), Ксавьер (1).

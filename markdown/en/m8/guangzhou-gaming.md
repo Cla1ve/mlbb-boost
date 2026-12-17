@@ -23,7 +23,7 @@ MCT East Asia, place 3
 
 M8 matches
 
-0–2
+1–3
 
 Titles
 
@@ -39,7 +39,7 @@ Titles
 
     Joined May 2025
 
-    [![Alice](/images/heroes/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html "Alice: 3")[![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 2")[![Dyrroth](/images/heroes/dyrroth.webp)](https://boostmlbb.ru/en/heroes/dyrroth.html "Dyrroth: 1")
+    [![Lukas](/images/heroes/lukas.webp)](https://boostmlbb.ru/en/heroes/lukas.html "Lukas: 1")[![Benedetta](/images/heroes/benedetta.webp)](https://boostmlbb.ru/en/heroes/benedetta.html "Benedetta: 1")[![Sora](/images/heroes/sora.webp)](https://boostmlbb.ru/en/heroes/sora.html "Sora: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -73,7 +73,7 @@ Titles
 
     Joined March 2025
 
-    [![Eudora](/images/heroes/eudora.webp)](https://boostmlbb.ru/en/heroes/eudora.html "Eudora: 4")[![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 4")[![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 3")
+    [![Yve](/images/heroes/yve.webp)](https://boostmlbb.ru/en/heroes/yve.html "Yve: 1")[![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 1")[![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -83,7 +83,7 @@ Titles
 
     Joined April 2026
 
-    [![Cici](/images/heroes/cici.webp)](https://boostmlbb.ru/en/heroes/cici.html "Cici: 4")[![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 3")[![Claude](/images/heroes/claude.webp)](https://boostmlbb.ru/en/heroes/claude.html "Claude: 2")
+    [![Claude](/images/heroes/claude.webp)](https://boostmlbb.ru/en/heroes/claude.html "Claude: 2")[![Kimmy](/images/heroes/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy: 2")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
@@ -93,7 +93,7 @@ Titles
 
     Joined October 2025
 
-    [![Mathilda](/images/heroes/mathilda.webp)](https://boostmlbb.ru/en/heroes/mathilda.html "Mathilda: 4")[![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 3")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 2")
+    [![Mathilda](/images/heroes/mathilda.webp)](https://boostmlbb.ru/en/heroes/mathilda.html "Mathilda: 1")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 1")[![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 1")
 
 
 ## M8 matches
@@ -114,7 +114,7 @@ Wild Card, group A
 
 0:1
 
-December 17, 12:10
+December 17, 12:00
 
 Wild Card, group A
 
@@ -122,29 +122,29 @@ Wild Card, group A
 
 0:1
 
-December 17, 14:10
+December 17, 13:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo1
+1:0
 
-December 17, 17:10
+December 17, 16:45
 
 Wild Card, group A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
 
-Bo1
+0:1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Guangzhou Gaming heroes
 
-13 games of MCT East Asia, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/nolan.webp)**Nolan**6 · 50% wins](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/cici.webp)**Cici**5 · 40% wins](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/paquito.webp)**Paquito**4 · 50% wins](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/mathilda.webp)**Mathilda**4 · 50% wins](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/lylia.webp)**Lylia**4 · 50% wins](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/hirara.webp)**Hirara**4 · 50% wins](https://boostmlbb.ru/en/heroes/hirara.html)
+[![](/images/heroes/claude.webp)**Claude**2 · 50% wins](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/kimmy.webp)**Kimmy**2 · 0% wins](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/sora.webp)**Sora**1 · 100% wins](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/aulus.webp)**Aulus**1 · 100% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/xavier.webp)**Xavier**1 · 100% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/belerick.webp)**Belerick**1 · 100% wins](https://boostmlbb.ru/en/heroes/belerick.html)
 
 Lane
 
@@ -156,31 +156,31 @@ Most picked
 
 Modi
 
-[![](/images/heroes/alice.webp)Alice3](https://boostmlbb.ru/en/heroes/alice.html "Alice")[![](/images/heroes/carmilla.webp)Carmilla2](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/dyrroth.webp)Dyrroth1](https://boostmlbb.ru/en/heroes/dyrroth.html "Dyrroth")[![](/images/heroes/cici.webp)Cici1](https://boostmlbb.ru/en/heroes/cici.html "Cici")
+[![](/images/heroes/lukas.webp)Lukas1](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")[![](/images/heroes/benedetta.webp)Benedetta1](https://boostmlbb.ru/en/heroes/benedetta.html "Benedetta")[![](/images/heroes/sora.webp)Sora1](https://boostmlbb.ru/en/heroes/sora.html "Sora")[![](/images/heroes/phoveus.webp)Phoveus1](https://boostmlbb.ru/en/heroes/phoveus.html "Phoveus")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 ReCall, Wolf, Canoneo
 
-[![](/images/heroes/nolan.webp)Nolan6](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/hirara.webp)Hirara4](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/suyou.webp)Suyou2](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")[![](/images/heroes/paquito.webp)Paquito1](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")
+[![](/images/heroes/barats.webp)Barats1](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/baxia.webp)Baxia1](https://boostmlbb.ru/en/heroes/baxia.html "Baxia")[![](/images/heroes/aulus.webp)Aulus1](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 xYing
 
-[![](/images/heroes/eudora.webp)Eudora4](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")[![](/images/heroes/lylia.webp)Lylia4](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/zhuxin.webp)Zhuxin3](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/yve.webp)Yve1](https://boostmlbb.ru/en/heroes/yve.html "Yve")
+[![](/images/heroes/yve.webp)Yve1](https://boostmlbb.ru/en/heroes/yve.html "Yve")[![](/images/heroes/lylia.webp)Lylia1](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Cy
 
-[![](/images/heroes/cici.webp)Cici4](https://boostmlbb.ru/en/heroes/cici.html "Cici")[![](/images/heroes/paquito.webp)Paquito3](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/claude.webp)Claude2](https://boostmlbb.ru/en/heroes/claude.html "Claude")[![](/images/heroes/harith.webp)Harith2](https://boostmlbb.ru/en/heroes/harith.html "Harith")
+[![](/images/heroes/claude.webp)Claude2](https://boostmlbb.ru/en/heroes/claude.html "Claude")[![](/images/heroes/kimmy.webp)Kimmy2](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Meii
 
-[![](/images/heroes/mathilda.webp)Mathilda4](https://boostmlbb.ru/en/heroes/mathilda.html "Mathilda")[![](/images/heroes/belerick.webp)Belerick3](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/kalea.webp)Kalea2](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")
+[![](/images/heroes/mathilda.webp)Mathilda1](https://boostmlbb.ru/en/heroes/mathilda.html "Mathilda")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")[![](/images/heroes/belerick.webp)Belerick1](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")
 
 ## Achievements
 
@@ -292,7 +292,7 @@ Modi (exp lane), ReCall (jungle), Wolf (jungle), Canoneo (jungle), xYing (mid), 
 
 When does Guangzhou Gaming play at M8?
 
-Next: December 17 at 14:10 Moscow time against Saigon Phantom.
+The team has finished its M8 run with 1–3 in matches.
 
 How did Guangzhou Gaming qualify for M8?
 
@@ -304,4 +304,4 @@ MCT EA x ACL 2026 (2026), MLBB China Masters Season 2 (2026), Shanghai Esports M
 
 Which heroes does Guangzhou Gaming pick most?
 
-Nolan (6), Cici (5), Paquito (4), Mathilda (4), Lylia (4).
+Claude (2), Kimmy (2), Sora (1), Aulus (1), Xavier (1).

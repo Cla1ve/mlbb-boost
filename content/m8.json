@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:27:21Z",
+ "updated": "2026-12-17T16:53:25Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -65,7 +65,7 @@
           "nolan"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=t1uW7sYApD8"
        }
       ]
      },
@@ -117,7 +117,7 @@
           "valir"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=l9mQ_ItIRKA&t=1s"
        }
       ]
      },
@@ -169,7 +169,7 @@
           "harley"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=XAK0u_rxS_o"
        }
       ]
      },
@@ -183,7 +183,7 @@
        0
       ],
       "winner": 1,
-      "at": "2026-12-17T16:10:00+07:00",
+      "at": "2026-12-17T16:00:00+07:00",
       "day": "2026-12-17",
       "games": [
        {
@@ -221,7 +221,7 @@
           "lance"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=Vpd0PXJl3KU&t=3s"
        }
       ]
      },
@@ -230,14 +230,17 @@
       "bo": 1,
       "a": "lyon",
       "b": "team yandex",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T17:10:00+07:00",
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
+      "at": "2026-12-17T17:00:00+07:00",
       "day": "2026-12-17",
       "games": [
        {
-        "w": 0,
-        "len": "",
+        "w": 2,
+        "len": "10:55",
         "picks": [
          [
           "barats",
@@ -270,7 +273,7 @@
           "lance"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=-2ZI2bk9o3c&t=3s"
        }
       ]
      },
@@ -279,50 +282,260 @@
       "bo": 1,
       "a": "saigon phantom",
       "b": "guangzhou gaming",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T18:10:00+07:00",
-      "day": "2026-12-17"
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
+      "at": "2026-12-17T17:50:00+07:00",
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 2,
+        "len": "10:56",
+        "picks": [
+         [
+          "alice",
+          "hirara",
+          "selena",
+          "melissa",
+          "gatotkaca"
+         ],
+         [
+          "sora",
+          "aulus",
+          "xavier",
+          "claude",
+          "belerick"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "phoveus",
+          "atlas",
+          "lylia",
+          "arlott"
+         ],
+         [
+          "kalea",
+          "freya",
+          "clint",
+          "carmilla",
+          "gloo"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=G1RPIcg8fxY&t=4s"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M7",
       "bo": 1,
       "a": "titan esports club ar",
       "b": "team yandex",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T19:10:00+07:00",
-      "day": "2026-12-17"
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
+      "at": "2026-12-17T18:50:00+07:00",
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 2,
+        "len": "14:36",
+        "picks": [
+         [
+          "barats",
+          "aulus",
+          "xavier",
+          "karrie",
+          "carmilla"
+         ],
+         [
+          "lukas",
+          "alice",
+          "zhuxin",
+          "melissa",
+          "belerick"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "kalea",
+          "freya",
+          "arlott",
+          "yu zhong"
+         ],
+         [
+          "hirara",
+          "esmeralda",
+          "phoveus",
+          "clint",
+          "harith"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=QgWWArvNZjM&t=2s"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M8",
       "bo": 1,
       "a": "saigon phantom",
       "b": "lyon",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T20:10:00+07:00",
-      "day": "2026-12-17"
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
+      "at": "2026-12-17T19:50:00+07:00",
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 1,
+        "len": "12:57",
+        "picks": [
+         [
+          "sora",
+          "aulus",
+          "valir",
+          "claude",
+          "carmilla"
+         ],
+         [
+          "barats",
+          "hirara",
+          "yve",
+          "bruno",
+          "grock"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "fanny",
+          "lylia",
+          "atlas",
+          "mathilda"
+         ],
+         [
+          "freya",
+          "kalea",
+          "belerick",
+          "lukas",
+          "uranus"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=Sy3gmcp3tPQ"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M9",
       "bo": 1,
       "a": "guangzhou gaming",
       "b": "team yandex",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T21:10:00+07:00",
-      "day": "2026-12-17"
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
+      "at": "2026-12-17T20:45:00+07:00",
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 2,
+        "len": "15:38",
+        "picks": [
+         [
+          "phoveus",
+          "suyou",
+          "valir",
+          "kimmy",
+          "atlas"
+         ],
+         [
+          "freya",
+          "lunox",
+          "rafaela",
+          "brody",
+          "belerick"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "kalea",
+          "clint",
+          "xavier",
+          "melissa"
+         ],
+         [
+          "aulus",
+          "lylia",
+          "esmeralda",
+          "hirara",
+          "nolan"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=mHno4CP_Dts"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M10",
       "bo": 1,
       "a": "titan esports club ar",
       "b": "lyon",
-      "score": null,
-      "winner": 0,
-      "at": "2026-12-17T22:10:00+07:00",
-      "day": "2026-12-17"
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
+      "at": "2026-12-17T21:45:00+07:00",
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 1,
+        "len": "12:07",
+        "picks": [
+         [
+          "lukas",
+          "hirara",
+          "xavier",
+          "beatrix",
+          "masha"
+         ],
+         [
+          "uranus",
+          "lunox",
+          "zhuxin",
+          "clint",
+          "khufra"
+         ]
+        ],
+        "bans": [
+         [
+          "fanny",
+          "marcel",
+          "kalea",
+          "valentina",
+          "suyou"
+         ],
+         [
+          "aulus",
+          "valir",
+          "freya",
+          "carmilla",
+          "belerick"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=qNOyZm91Ofo"
+       }
+      ]
      }
     ]
    },
@@ -448,7 +661,7 @@
       {
        "id": "M8WILDCARD-R1M1",
        "bo": 5,
-       "a": "",
+       "a": "saigon phantom",
        "b": "",
        "score": null,
        "winner": 0,
@@ -458,7 +671,7 @@
       {
        "id": "M8WILDCARD-R1M2",
        "bo": 5,
-       "a": "",
+       "a": "titan esports club ar",
        "b": "",
        "score": null,
        "winner": 0,
@@ -499,7 +712,8 @@
    "aurora gaming",
    "dreammax e-sports",
    "falcon esports",
-   "vigor apex"
+   "vigor apex",
+   "team yandex"
   ],
   "rounds": [
    {
@@ -1217,7 +1431,7 @@
   },
   "team yandex": {
    "name": "Team Yandex",
-   "short": "YNDX",
+   "short": "TY",
    "logo": "/images/esports/teams/team-yandex.webp"
   },
   "aurevia team": {

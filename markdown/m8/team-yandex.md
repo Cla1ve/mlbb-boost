@@ -23,7 +23,7 @@ MCC S8, 3-е место
 
 Матчи на M8
 
-1–0
+4–0
 
 Титулов
 
@@ -55,7 +55,7 @@ MCC S8, 3-е место
 
     В команде с июль 2026
 
-    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 16")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 13")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 4")
+    [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")[![Люнокс](/images/heroes/lunox.webp)](https://boostmlbb.ru/heroes/lunox.html "Люнокс: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -65,7 +65,7 @@ MCC S8, 3-е место
 
     В команде с июль 2026
 
-    [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 16")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 8")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 4")
+    [![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 1")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -75,7 +75,7 @@ MCC S8, 3-е место
 
     В команде с июль 2026
 
-    [![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 15")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 14")[![Броуди](/images/heroes/brody.webp)](https://boostmlbb.ru/heroes/brody.html "Броуди: 4")
+    [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 1")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 1")[![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -85,7 +85,7 @@ MCC S8, 3-е место
 
     В команде с июль 2026
 
-    [![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 7")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 7")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 6")
+    [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
 
 -   Замена
 
@@ -114,37 +114,37 @@ Wild Card, группа A
 
 1:0
 
-17 декабря, 13:10
+17 декабря, 13:00
 
 Wild Card, группа A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/m8/lyon.html)
 
-Bo1
+1:0
 
-17 декабря, 15:10
+17 декабря, 14:50
 
 Wild Card, группа A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
 
-Bo1
+1:0
 
-17 декабря, 17:10
+17 декабря, 16:45
 
 Wild Card, группа A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)
 
-Bo1
+1:0
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Team Yandex
 
-46 игр отбора MCC S8, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/hirara.webp)**Хирара**17 · 76% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/paquito.webp)**Пакито**16 · 56% побед](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**16 · 50% побед](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/clint.webp)**Клинт**15 · 73% побед](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/bruno.webp)**Бруно**14 · 71% побед](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/uranus.webp)**Уранус**10 · 70% побед](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/belerick.webp)**Белерик**3 · 100% побед](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/lukas.webp)**Лукас**2 · 100% побед](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/aulus.webp)**Аулус**2 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/xavier.webp)**Ксавьер**1 · 100% побед](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Бруно**1 · 100% побед](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/valir.webp)**Валир**1 · 100% побед](https://boostmlbb.ru/heroes/valir.html)
 
 Линия
 
@@ -156,31 +156,31 @@ Bo1
 
 Castle, Marbon
 
-[![](/images/heroes/uranus.webp)Уранус10](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/esmeralda.webp)Эсмеральда9](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда")[![](/images/heroes/arlott.webp)Арлотт4](https://boostmlbb.ru/heroes/arlott.html "Арлотт")[![](/images/heroes/barats.webp)Бартс3](https://boostmlbb.ru/heroes/barats.html "Бартс")
+[![](/images/heroes/lukas.webp)Лукас2](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/freya.webp)Фрейя1](https://boostmlbb.ru/heroes/freya.html "Фрейя")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Yustinian
 
-[![](/images/heroes/hirara.webp)Хирара16](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/paquito.webp)Пакито13](https://boostmlbb.ru/heroes/paquito.html "Пакито")[![](/images/heroes/nolan.webp)Нолан4](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/suyou.webp)Су Ё3](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
+[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/alice.webp)Алиса1](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/lunox.webp)Люнокс1](https://boostmlbb.ru/heroes/lunox.html "Люнокс")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Kodjikk
 
-[![](/images/heroes/zhuxin.webp)Чжусинь16](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/eudora.webp)Эйдора8](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/selena.webp)Селена4](https://boostmlbb.ru/heroes/selena.html "Селена")[![](/images/heroes/novaria.webp)Новария4](https://boostmlbb.ru/heroes/novaria.html "Новария")
+[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/kimmy.webp)Кимми1](https://boostmlbb.ru/heroes/kimmy.html "Кимми")[![](/images/heroes/zhuxin.webp)Чжусинь1](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/rafaela.webp)Рафаэль1](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Black march
 
-[![](/images/heroes/clint.webp)Клинт15](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/bruno.webp)Бруно14](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/brody.webp)Броуди4](https://boostmlbb.ru/heroes/brody.html "Броуди")[![](/images/heroes/obsidia.webp)Обсидия4](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")
+[![](/images/heroes/bruno.webp)Бруно1](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/brody.webp)Броуди1](https://boostmlbb.ru/heroes/brody.html "Броуди")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 A F K
 
-[![](/images/heroes/atlas.webp)Атлас7](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/marcel.webp)Марсель7](https://boostmlbb.ru/heroes/marcel.html "Марсель")[![](/images/heroes/gatotkaca.webp)Гатоткача6](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/belerick.webp)Белерик5](https://boostmlbb.ru/heroes/belerick.html "Белерик")
+[![](/images/heroes/belerick.webp)Белерик3](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")
 
 ## Достижения
 
@@ -262,7 +262,7 @@ Castle (линия опыта), Yustinian (лес), Kodjikk (мид), Black marc
 
 Когда Team Yandex играет на M8?
 
-Следующий матч — 17 декабря в 13:10 по Москве против LYON.
+Команда завершила выступление на M8 со счётом матчей 4–0.
 
 Как Team Yandex попала на M8?
 
@@ -274,4 +274,4 @@ BetBoom Rise of Legends Season 11 (2026), Road to BIG OLIMP (2026).
 
 Каких героев чаще берёт Team Yandex?
 
-Хирара (17), Пакито (16), Чжусинь (16), Клинт (15), Бруно (14).
+Белерик (3), Лукас (2), Аулус (2), Ксавьер (1), Бруно (1).

@@ -23,7 +23,7 @@ MCT SEA, place 4
 
 M8 matches
 
-1–1
+2–2
 
 Titles
 
@@ -55,7 +55,7 @@ Titles
 
     Joined September 2025
 
-    [![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 2")[![Harley](/images/heroes/harley.webp)](https://boostmlbb.ru/en/heroes/harley.html "Harley: 2")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 2")
+    [![Suyou](/images/heroes/suyou.webp)](https://boostmlbb.ru/en/heroes/suyou.html "Suyou: 1")[![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -65,7 +65,7 @@ Titles
 
     Joined September 2026
 
-    [![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 2")[![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 2")[![Yve](/images/heroes/yve.webp)](https://boostmlbb.ru/en/heroes/yve.html "Yve: 1")
+    [![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 1")[![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 1")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -99,7 +99,7 @@ Titles
 
     Joined April 2026
 
-    [![Masha](/images/heroes/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html "Masha: 4")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 1")[![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 1")
+    [![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 2")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 1")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 1")
 
 
 ## M8 matches
@@ -128,29 +128,29 @@ Wild Card, group A
 
 0:1
 
-December 17, 14:10
+December 17, 13:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
 
-Bo1
+0:1
 
-December 17, 16:10
+December 17, 15:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
 
-Bo1
+1:0
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Saigon Phantom heroes
 
-8 games of MCT SEA, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/masha.webp)**Masha**4 · 75% wins](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/clint.webp)**Clint**4 · 50% wins](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/melissa.webp)**Melissa**3 · 67% wins](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/carmilla.webp)**Carmilla**3 · 67% wins](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/barats.webp)**Barats**2 · 100% wins](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/harley.webp)**Harley**2 · 100% wins](https://boostmlbb.ru/en/heroes/harley.html)
+[![](/images/heroes/melissa.webp)**Melissa**3 · 33% wins](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/sora.webp)**Sora**2 · 100% wins](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/carmilla.webp)**Carmilla**2 · 50% wins](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/suyou.webp)**Suyou**1 · 100% wins](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/lylia.webp)**Lylia**1 · 100% wins](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/kalea.webp)**Kalea**1 · 100% wins](https://boostmlbb.ru/en/heroes/kalea.html)
 
 Lane
 
@@ -162,31 +162,31 @@ Most picked
 
 Meow, HHN
 
-[![](/images/heroes/barats.webp)Barats2](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/carmilla.webp)Carmilla2](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/esmeralda.webp)Esmeralda1](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")
+[![](/images/heroes/sora.webp)Sora2](https://boostmlbb.ru/en/heroes/sora.html "Sora")[![](/images/heroes/uranus.webp)Uranus1](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/alice.webp)Alice1](https://boostmlbb.ru/en/heroes/alice.html "Alice")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Jowga
 
-[![](/images/heroes/nolan.webp)Nolan2](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/harley.webp)Harley2](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/hirara.webp)Hirara2](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
+[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")[![](/images/heroes/paquito.webp)Paquito1](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/aulus.webp)Aulus1](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Hehehehehehe
 
-[![](/images/heroes/valir.webp)Valir2](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/lylia.webp)Lylia2](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/yve.webp)Yve1](https://boostmlbb.ru/en/heroes/yve.html "Yve")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")
+[![](/images/heroes/lylia.webp)Lylia1](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 HoàngTĐ, Daylight, Rai
 
-[![](/images/heroes/clint.webp)Clint4](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/melissa.webp)Melissa3](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/claude.webp)Claude1](https://boostmlbb.ru/en/heroes/claude.html "Claude")
+[![](/images/heroes/melissa.webp)Melissa3](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/claude.webp)Claude1](https://boostmlbb.ru/en/heroes/claude.html "Claude")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 GNART
 
-[![](/images/heroes/masha.webp)Masha4](https://boostmlbb.ru/en/heroes/masha.html "Masha")[![](/images/heroes/gatotkaca.webp)Gatotkaca1](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/marcel.webp)Marcel1](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")
+[![](/images/heroes/carmilla.webp)Carmilla2](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")[![](/images/heroes/gatotkaca.webp)Gatotkaca1](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")
 
 ## Achievements
 
@@ -284,7 +284,7 @@ Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (
 
 When does Saigon Phantom play at M8?
 
-Next: December 17 at 14:10 Moscow time against Guangzhou Gaming.
+Next: December 19 at 11:15 Moscow time.
 
 How did Saigon Phantom qualify for M8?
 
@@ -296,4 +296,4 @@ Vietnam MLBB Championship Fall 2026 (2026), Vietnam MLBB Championship Spring 202
 
 Which heroes does Saigon Phantom pick most?
 
-Masha (4), Clint (4), Melissa (3), Carmilla (3), Barats (2).
+Melissa (3), Sora (2), Carmilla (2), Suyou (1), Lylia (1).

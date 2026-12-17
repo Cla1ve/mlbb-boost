@@ -23,7 +23,7 @@ MCT Americas, 2-е место
 
 Матчи на M8
 
-1–0
+1–3
 
 ## Состав LYON
 
@@ -35,7 +35,7 @@ MCT Americas, 2-е место
 
     В команде с сентябрь 2026
 
-    [![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 6")[![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 4")[![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 3")
+    [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 2")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -45,7 +45,7 @@ MCT Americas, 2-е место
 
     В команде с октябрь 2026
 
-    [![Ли Сун-Син](/images/heroes/yi-sun-shin.webp)](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син: 6")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 4")[![Леоморд](/images/heroes/leomord.webp)](https://boostmlbb.ru/heroes/leomord.html "Леоморд: 3")
+    [![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 1")[![Ли Сун-Син](/images/heroes/yi-sun-shin.webp)](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син: 1")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -55,7 +55,7 @@ MCT Americas, 2-е место
 
     В команде с октябрь 2026
 
-    [![Сесилион](/images/heroes/cecilion.webp)](https://boostmlbb.ru/heroes/cecilion.html "Сесилион: 4")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 4")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 4")
+    [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Ив](/images/heroes/yve.webp)](https://boostmlbb.ru/heroes/yve.html "Ив: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -108,37 +108,37 @@ Wild Card, группа A
 
 1:0
 
-17 декабря, 13:10
+17 декабря, 13:00
 
 Wild Card, группа A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)
 
-Bo1
+0:1
 
-17 декабря, 16:10
+17 декабря, 15:50
 
 Wild Card, группа A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
 
-Bo1
+0:1
 
-17 декабря, 18:10
+17 декабря, 17:45
 
 Wild Card, группа A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
 
-Bo1
+0:1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои LYON
 
-32 игры отбора MCT Americas, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/belerick.webp)**Белерик**7 · 86% побед](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/harith.webp)**Харит**7 · 57% побед](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/obsidia.webp)**Обсидия**6 · 83% побед](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/barats.webp)**Бартс**6 · 67% побед](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/yi-sun-shin.webp)**Ли Сун-Син**6 · 50% побед](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/carmilla.webp)**Кармилла**5 · 60% побед](https://boostmlbb.ru/heroes/carmilla.html)
+[![](/images/heroes/uranus.webp)**Уранус**2 · 50% побед](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**2 · 50% побед](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/barats.webp)**Бартс**2 · 0% побед](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/suyou.webp)**Су Ё**1 · 100% побед](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/melissa.webp)**Мелисса**1 · 100% побед](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/kalea.webp)**Калеа**1 · 100% побед](https://boostmlbb.ru/heroes/kalea.html)
 
 Линия
 
@@ -150,31 +150,31 @@ Bo1
 
 RR
 
-[![](/images/heroes/barats.webp)Бартс6](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/sora.webp)Сора4](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/esmeralda.webp)Эсмеральда3](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда")[![](/images/heroes/uranus.webp)Уранус3](https://boostmlbb.ru/heroes/uranus.html "Уранус")
+[![](/images/heroes/uranus.webp)Уранус2](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/barats.webp)Бартс2](https://boostmlbb.ru/heroes/barats.html "Бартс")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 bestplayer1
 
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син6](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син")[![](/images/heroes/hirara.webp)Хирара4](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/leomord.webp)Леоморд3](https://boostmlbb.ru/heroes/leomord.html "Леоморд")[![](/images/heroes/nolan.webp)Нолан3](https://boostmlbb.ru/heroes/nolan.html "Нолан")
+[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син1](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син")[![](/images/heroes/hirara.webp)Хирара1](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/lunox.webp)Люнокс1](https://boostmlbb.ru/heroes/lunox.html "Люнокс")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Coleen
 
-[![](/images/heroes/cecilion.webp)Сесилион4](https://boostmlbb.ru/heroes/cecilion.html "Сесилион")[![](/images/heroes/valentina.webp)Валентина4](https://boostmlbb.ru/heroes/valentina.html "Валентина")[![](/images/heroes/lylia.webp)Лилия4](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/pharsa.webp)Фаша3](https://boostmlbb.ru/heroes/pharsa.html "Фаша")
+[![](/images/heroes/zhuxin.webp)Чжусинь2](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/yve.webp)Ив1](https://boostmlbb.ru/heroes/yve.html "Ив")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Kisler, Mitsuke
 
-[![](/images/heroes/harith.webp)Харит7](https://boostmlbb.ru/heroes/harith.html "Харит")[![](/images/heroes/obsidia.webp)Обсидия6](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")[![](/images/heroes/clint.webp)Клинт3](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/sun.webp)Сан3](https://boostmlbb.ru/heroes/sun.html "Сан")
+[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/harith.webp)Харит1](https://boostmlbb.ru/heroes/harith.html "Харит")[![](/images/heroes/bruno.webp)Бруно1](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 Merlin, JOYBOJ
 
-[![](/images/heroes/belerick.webp)Белерик6](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/carmilla.webp)Кармилла4](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/minotaur.webp)Минотавр3](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/atlas.webp)Атлас3](https://boostmlbb.ru/heroes/atlas.html "Атлас")
+[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/belerick.webp)Белерик1](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/grock.webp)Грок1](https://boostmlbb.ru/heroes/grock.html "Грок")[![](/images/heroes/khufra.webp)Хуфра1](https://boostmlbb.ru/heroes/khufra.html "Хуфра")
 
 ## Достижения
 
@@ -224,7 +224,7 @@ RR (линия опыта), bestplayer1 (лес), Coleen (мид), Kisler (ли�
 
 Когда LYON играет на M8?
 
-Следующий матч — 17 декабря в 13:10 по Москве против Team Yandex.
+Команда завершила выступление на M8 со счётом матчей 1–3.
 
 Как LYON попала на M8?
 
@@ -232,4 +232,4 @@ RR (линия опыта), bestplayer1 (лес), Coleen (мид), Kisler (ли�
 
 Каких героев чаще берёт LYON?
 
-Белерик (7), Харит (7), Обсидия (6), Бартс (6), Ли Сун-Син (6).
+Уранус (2), Чжусинь (2), Бартс (2), Су Ё (1), Мелисса (1).

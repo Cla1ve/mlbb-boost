@@ -23,7 +23,7 @@ MPL MENA S10, place 2
 
 M8 matches
 
-1–1
+2–2
 
 ## Titan Esports Club AR roster
 
@@ -35,7 +35,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 6")[![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 5")[![Esmeralda](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda: 4")
+    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 1")[![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 1")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -45,7 +45,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 8")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 6")[![Suyou](/images/heroes/suyou.webp)](https://boostmlbb.ru/en/heroes/suyou.html "Suyou: 5")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Lancelot](/images/heroes/lancelot.webp)](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -87,7 +87,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 6")[![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 5")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 4")
+    [![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")[![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")[![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 1")
 
 
 ## M8 matches
@@ -108,7 +108,7 @@ Wild Card, group A
 
 0:1
 
-December 17, 12:10
+December 17, 12:00
 
 Wild Card, group A
 
@@ -116,29 +116,29 @@ Wild Card, group A
 
 1:0
 
-December 17, 15:10
+December 17, 14:50
 
 Wild Card, group A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
 
-Bo1
+0:1
 
-December 17, 18:10
+December 17, 17:45
 
 Wild Card, group A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
 
-Bo1
+1:0
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Titan Esports Club AR heroes
 
-29 games of MPL MENA S10, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/carmilla.webp)**Carmilla**11 · 82% wins](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/paquito.webp)**Paquito**11 · 73% wins](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/harith.webp)**Harith**8 · 75% wins](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**7 · 43% wins](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/hirara.webp)**Hirara**6 · 83% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/rafaela.webp)**Rafaela**6 · 83% wins](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/xavier.webp)**Xavier**3 · 67% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 50% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/freya.webp)**Freya**1 · 100% wins](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/harith.webp)**Harith**1 · 100% wins](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/atlas.webp)**Atlas**1 · 100% wins](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/lukas.webp)**Lukas**1 · 100% wins](https://boostmlbb.ru/en/heroes/lukas.html)
 
 Lane
 
@@ -150,31 +150,31 @@ Most picked
 
 Alpho
 
-[![](/images/heroes/uranus.webp)Uranus6](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/carmilla.webp)Carmilla5](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/esmeralda.webp)Esmeralda4](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")[![](/images/heroes/lukas.webp)Lukas4](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")
+[![](/images/heroes/uranus.webp)Uranus1](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/barats.webp)Barats1](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/lukas.webp)Lukas1](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Throwboy
 
-[![](/images/heroes/paquito.webp)Paquito8](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/hirara.webp)Hirara6](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/suyou.webp)Suyou5](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")[![](/images/heroes/aulus.webp)Aulus4](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")
+[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/lancelot.webp)Lancelot1](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Sanz, Quanok
 
-[![](/images/heroes/zhuxin.webp)Zhuxin7](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/valentina.webp)Valentina5](https://boostmlbb.ru/en/heroes/valentina.html "Valentina")[![](/images/heroes/rafaela.webp)Rafaela5](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")[![](/images/heroes/eudora.webp)Eudora3](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")
+[![](/images/heroes/xavier.webp)Xavier3](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Venox, Carvi
 
-[![](/images/heroes/harith.webp)Harith8](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/freya.webp)Freya3](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/bruno.webp)Bruno3](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/melissa.webp)Melissa2](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")
+[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/harith.webp)Harith1](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/karrie.webp)Karrie1](https://boostmlbb.ru/en/heroes/karrie.html "Karrie")[![](/images/heroes/beatrix.webp)Beatrix1](https://boostmlbb.ru/en/heroes/beatrix.html "Beatrix")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 boro
 
-[![](/images/heroes/carmilla.webp)Carmilla6](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/atlas.webp)Atlas5](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/minotaur.webp)Minotaur4](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/gatotkaca.webp)Gatotkaca3](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")
+[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/masha.webp)Masha1](https://boostmlbb.ru/en/heroes/masha.html "Masha")
 
 ## Achievements
 
@@ -214,7 +214,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-Next: December 17 at 15:10 Moscow time against Team Yandex.
+Next: December 19 at 15:25 Moscow time.
 
 How did Titan Esports Club AR qualify for M8?
 
@@ -222,4 +222,4 @@ MPL MENA S10, place 2.
 
 Which heroes does Titan Esports Club AR pick most?
 
-Carmilla (11), Paquito (11), Harith (8), Zhuxin (7), Hirara (6).
+Xavier (3), Aulus (2), Freya (1), Harith (1), Atlas (1).
