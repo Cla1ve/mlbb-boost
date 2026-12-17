@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#lapu-lapu)[**Патч 2.1.88**17 июня 2026_▼_НерфНовое: наносимый урон −6%](https://boostmlbb.ru/patches/2-1-88.html#lapu-lapu)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#lapu-lapu)
 
 ### Другие бойцы этой линии
 
@@ -315,9 +315,9 @@ D
 
 ## Изменения Лапу-Лапу в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#lapu-lapu)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#lapu-lapu)19 ноября 2026_▲_Бафф
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/lapu-lapu-1.webp)1-й навык · Клинки правосудия_▲_
 
@@ -431,4 +431,4 @@ D
 
 Когда последний раз меняли Лапу-Лапу?
 
-В патче 2.1.88 от 17 июня 2026 года Лапу-Лапу ослабили. На тестовом сервере (2.2.34) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Лапу-Лапу усилили. Изменения затронули 1-й навык и ультимейт.

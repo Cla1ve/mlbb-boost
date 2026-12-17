@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#kalea)[**Patch 2.2.16a**October 14, 2026_▲_BuffKalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential.](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)
+[**Patch S43 (Dec 16)**December 16, 2026_▼_NerfKalea was a little too strong, so her early fights get weaker.](https://boostmlbb.ru/en/patches/s43-dec-16.html#kalea)
 
 ### More fighters on this lane
 
@@ -279,23 +279,18 @@ Kalea grabs an enemy hero with her tail and slams them down in the Joystick's di
 
 ## Kalea patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#kalea)December 16, 2026_▼_Nerf
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#kalea)December 4, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
-
--   HP Regen12% of Max HP→10 (+ 0.2 × hero level)% of Max HP
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#kalea)November 26, 2026_▼_Nerf
+Kalea was a little too strong, so her early fights get weaker.
 
 #### ![](/images/mlbb/skills/kalea-0.webp)Passive_▼_
 
--   Third enhanced Basic Attack base damage120→100
+-   Third Enhanced Basic Attack Base Damage120→100
+-   HP Regen12% of Max HP→(9 + 0.2 \* Hero Level)% of Max HP
 
 #### ![](/images/mlbb/skills/kalea-1.webp)Skill 1_▼_
 
--   Base damage200–450→150–400
+-   Base Damage200–450→150–400
 
 #### [Patch 2.2.16a](https://boostmlbb.ru/en/patches/2-2-16a.html#kalea)October 14, 2026_▲_Buff
 
@@ -452,4 +447,4 @@ A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldr
 
 When was Kalea last changed?
 
-In patch 2.2.16a (October 14, 2026) Kalea was buffed. The test server (2.2.38) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Kalea was nerfed.

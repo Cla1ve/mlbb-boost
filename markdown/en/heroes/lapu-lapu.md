@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#lapu-lapu)[**Patch 2.1.88**June 17, 2026_▼_NerfNew: Damage Dealt -6%](https://boostmlbb.ru/en/patches/2-1-88.html#lapu-lapu)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#lapu-lapu)
 
 ### More fighters on this lane
 
@@ -315,9 +315,9 @@ This skill cannot be interrupted.
 
 ## Lapu-Lapu patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#lapu-lapu)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#lapu-lapu)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/lapu-lapu-1.webp)Skill 1_▲_
 
@@ -431,4 +431,4 @@ A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Dominance Ice 
 
 When was Lapu-Lapu last changed?
 
-In patch 2.1.88 (June 17, 2026) Lapu-Lapu was nerfed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Lapu-Lapu was buffed.

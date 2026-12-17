@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.88**June 17, 2026_▲_BuffSlightly increased Khufra's early-to-mid game damage.](https://boostmlbb.ru/en/patches/2-1-88.html#khufra)
+[**Patch S43 (Dec 16)**December 16, 2026_◆_AdjustedHis enhanced Basic Attack is now used up as soon as he attacks, not when the damage lands.](https://boostmlbb.ru/en/patches/s43-dec-16.html#khufra)
 
 ### More tanks on this lane
 
@@ -271,6 +271,10 @@ Khufra pushes back all enemy targets around him toward his front (this skill can
 
 ## Khufra patch history
 
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#khufra)December 16, 2026_◆_Adjusted
+
+His enhanced Basic Attack is now used up as soon as he attacks, not when the damage lands.
+
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#khufra)June 17, 2026_▲_Buff
 
 Slightly increased Khufra's early-to-mid game damage.
@@ -362,4 +366,4 @@ A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise 
 
 When was Khufra last changed?
 
-In patch 2.1.88 (June 17, 2026) Khufra was buffed.
+In patch S43 (Dec 16) (December 16, 2026) Khufra was adjusted.

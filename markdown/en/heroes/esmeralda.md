@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#esmeralda)[**Patch 2.1.90**July 2, 2026_▲_BuffSlightly increased Esmeralda's early-to-mid game performance.](https://boostmlbb.ru/en/patches/2-1-90.html#esmeralda)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#esmeralda)
 
 ### More tanks on this lane
 
@@ -275,21 +275,14 @@ Esmeralda coheres the power of Astrospace into her two weapons - Stardust and Fr
 
 ## Esmeralda patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#esmeralda)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#esmeralda)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/esmeralda-2.webp)Skill 2_▼_
-
--   Base Physical Damage220/265/320/385/460/545→220/255/300/355/420/495
--   Base Magic Damage280/335/400/475/560/655→280/325/380/445/520/605
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#esmeralda)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/esmeralda-2.webp)Skill 2_▲_
 
--   Base Physical Damage240/280/320/360/400/440→220/265/320/385/460/545
--   Base Magic Damage300/350/400/450/500/550→280/335/400/475/560/655
+-   Base Physical Damage240/280/320/360/400/440→220/255/300/355/420/495
+-   Base Magic Damage300/350/400/450/500/550→280/325/380/445/520/605
 
 #### ![](/images/mlbb/skills/esmeralda-3.webp)Ultimate_▲_
 
@@ -382,4 +375,4 @@ A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Blood Wing
 
 When was Esmeralda last changed?
 
-In patch 2.1.90 (July 2, 2026) Esmeralda was buffed. The test server (2.2.36) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Esmeralda was buffed.

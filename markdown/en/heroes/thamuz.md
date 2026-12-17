@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#thamuz)[**Patch 2.1.30**November 4, 2025_▲_BuffThamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability.](https://boostmlbb.ru/en/patches/2-1-30.html#thamuz)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#thamuz)
 
 ### More fighters on this lane
 
@@ -314,11 +314,11 @@ Meanwhile, Thamuz gains 800 (+0.5 Extra Max HP) Max HP, immediately healing for 
 
 ## Thamuz patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#thamuz)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#thamuz)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
-#### ![](/images/mlbb/skills/thamuz-0.webp)Passive_▲_
+#### ![](/images/mlbb/skills/thamuz-0.webp)Passive_◆_
 
 -   Lava Damage55 (+ 8 \* Hero Level) (+ 60% Total Physical Attack)→60 (+ 10 \* Hero Level) (+ 50% Total Physical Attack)
 
@@ -432,4 +432,4 @@ A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and 
 
 When was Thamuz last changed?
 
-In patch 2.1.30 (November 4, 2025) Thamuz was buffed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Thamuz was buffed.

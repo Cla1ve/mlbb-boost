@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#ruby)[**Patch 2.1.88**June 17, 2026_▲_BuffAs a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it.](https://boostmlbb.ru/en/patches/2-1-88.html#ruby)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#ruby)
 
 ### More fighters on this lane
 
@@ -269,33 +269,23 @@ Ruby sweeps her scythe in the target direction, dealing 600 (+2 Total Physical A
 
 ## Ruby patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#ruby)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#ruby)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/ruby-0.webp)Passive_▼_
-
--   Hybrid Defense per stack8–36→8–25
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#ruby)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/ruby-0.webp)Passive_▲_
-
--   Hybrid Defense Per Stack8-25→8-36 (scales with hero level)
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/ruby-1.webp)Skill 1_▲_
 
--   Scythe Damage280/320/360/400/440/480 (+ 110% Total Physical Attack)→250/300/360/430/510/600 (+ 120% Total Physical Attack)
--   Shockwave Damage140/160/180/200/220/240 (+ 55% Total Physical Attack)→125/150/180/215/255/300 (+ 60% Total Physical Attack)
+-   Scythe Damage280/320/360/400/440/480 (+ 110% Total Physical Attack)→250/290/340/400/470/550 (+ 120% Total Physical Attack)
+-   Shockwave Damage140/160/180/200/220/240 (+ 55% Total Physical Attack)→125/145/170/200/235/275 (+ 60% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/ruby-2.webp)Skill 2_▼_
 
--   Damage Per Hit60-185 (+ 55% Total Physical Attack)→85-185 (+ 35% Total Physical Attack)
+-   Damage Per Hit60–185 (+ 55% Total Physical Attack)→85–185 (+ 35% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/ruby-3.webp)Ultimate_▲_
 
 -   Base Damage600/900/1,200→600/825/1,200
--   Cooldown40-30s→36-24s
+-   Cooldown40–30s→36–24s
 
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#ruby)June 17, 2026_▲_Buff
 
@@ -392,4 +382,4 @@ A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force B
 
 When was Ruby last changed?
 
-In patch 2.1.88 (June 17, 2026) Ruby was buffed. The test server (2.2.36) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Ruby was buffed.

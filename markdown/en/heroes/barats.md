@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#barats)[**Patch 2.1.40**December 25, 2025_▲_BuffThe payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this.](https://boostmlbb.ru/en/patches/2-1-40.html#barats)
+[**Patch S43 (Dec 16)**December 16, 2026_▼_NerfBarats gains more from skill levels like the other EXP Lane heroes, but his Physical bonus drops because he was already strong.](https://boostmlbb.ru/en/patches/s43-dec-16.html#barats)
 
 ### More tanks on this lane
 
@@ -274,21 +274,14 @@ If Detona successfully devours an enemy, he immediately gains max stacks of Big 
 
 ## Barats patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#barats)December 16, 2026_▼_Nerf
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#barats)December 4, 2026_▼_Nerf
+Barats gains more from skill levels like the other EXP Lane heroes, but his Physical bonus drops because he was already strong.
 
 #### ![](/images/mlbb/skills/barats-1.webp)Skill 1_▼_
 
--   Oil base damage60/75/95/120/150/185→60/75/92/112/135/160
--   Detonation base damage120/150/190/240/300/370→120/150/185/225/270/320
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#barats)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/barats-1.webp)Skill 1_◆_
-
--   Oil Base Damage60/80/100/120/140/160→60/75/95/120/150/185
--   Detonation Damage120/160/200/240/280/320 (+ 180% Total Physical Attack)→120/150/190/240/300/370 (+ 150% Total Physical Attack)
+-   Oil Base Damage60/80/100/120/140/160→60/75/92/112/135/160
+-   Detonation Damage120/160/200/240/280/320 (+ 180% Total Physical Attack)→120/150/185/225/270/320 (+ 150% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/barats-3.webp)Ultimate_▲_
 
@@ -406,4 +399,4 @@ A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guard
 
 When was Barats last changed?
 
-In patch 2.1.40 (December 25, 2025) Barats was buffed. The test server (2.2.38) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Barats was nerfed.

@@ -75,7 +75,7 @@ C
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.36**26 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-36.html#angela)[**Патч 2.1.88**17 июня 2026_▲_БаффОптимизированы затраты маны на навыки.](https://boostmlbb.ru/patches/2-1-88.html#angela)
+[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#angela)
 
 ### Другие герои поддержки этой линии
 
@@ -275,13 +275,9 @@ C
 
 ## Изменения Ангелы в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#angela)16 декабря 2026_◆_Изменён
 
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#angela)26 ноября 2026_◆_Изменён
-
-#### ![](/images/mlbb/skills/angela-3.webp)3-й навык · Защитник сердца
-
--   Когда Ангела прикрепляется к союзнику, её портрет сразу пропадает с мини-карты, а на портрете союзника появляется метка.
+When Angela attaches to an ally with her Ultimate, her own minimap portrait now disappears at once, and a special marker on the ally’s portrait shows who she is attached to.
 
 #### [Патч 2.1.88](https://boostmlbb.ru/patches/2-1-88.html#angela)17 июня 2026_▲_Бафф
 
@@ -386,4 +382,4 @@ C
 
 Когда последний раз меняли Ангелу?
 
-В патче 2.1.88 от 17 июня 2026 года Ангелу усилили. Изменения затронули 1-й навык и 2-й навык. На тестовом сервере (2.2.36) проверяют новые правки.
+В патче S43 (Dec 16) от 16 декабря 2026 года Ангелу изменили.

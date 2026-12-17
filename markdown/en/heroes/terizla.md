@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)[**Patch 2.1.67**April 22, 2026_▲_BuffWe've removed Terizla's Mana system, making his skills free to cast. This aims to resolve the awkward 'Full HP, No Mana' situations and provide a smoother gameplay experience.](https://boostmlbb.ru/en/patches/2-1-67.html#terizla)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#terizla)
 
 ### More tanks on this lane
 
@@ -272,9 +272,9 @@ Terizla jumps to the designated area, dealing 300 (+1 Total Physical Attack) Phy
 
 ## Terizla patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#terizla)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#terizla)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/terizla-2.webp)Skill 2_▲_
 
@@ -406,4 +406,4 @@ A full build: Rapid Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Gua
 
 When was Terizla last changed?
 
-In patch 2.1.67 (April 22, 2026) Terizla was buffed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Terizla was buffed.

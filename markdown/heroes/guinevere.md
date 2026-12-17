@@ -75,7 +75,7 @@ C
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#guinevere)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#guinevere)
 
 ### Другие бойцы этой линии
 
@@ -277,9 +277,9 @@ C
 
 ## Изменения Гвиневры в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#guinevere)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#guinevere)19 ноября 2026_▲_Бафф
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/guinevere-1.webp)1-й навык · Волна энергии_▲_
 
@@ -288,8 +288,6 @@ C
 #### ![](/images/mlbb/skills/guinevere-3.webp)Ультимейт · Фиолетовый реквием_▲_
 
 -   Суммарный базовый урон880/1 100/1 320→880/1 210/1 760
-
-С 4 ноября 2025 года Гвиневра не менялась в патчах основного сервера.
 
 [Все патчи MLBB](https://boostmlbb.ru/patches/)
 
@@ -362,4 +360,4 @@ C
 
 Когда последний раз меняли Гвиневру?
 
-На тестовом сервере (2.2.34) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Гвиневру усилили. Изменения затронули 1-й навык и ультимейт.

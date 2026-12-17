@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverWanwan gains more damage in the mid-to-late game.](https://boostmlbb.ru/en/patches/test/2-2-38.html#wanwan)[**Patch 2.1.67**April 22, 2026_▲_BuffSlightly increased the hero's early-game laning capability.](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffWanwan deals more damage in the mid-to-late game.](https://boostmlbb.ru/en/patches/s43-dec-16.html#wanwan)
 
 ### More marksmen on this lane
 
@@ -269,19 +269,13 @@ Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit 
 
 ## Wanwan patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#wanwan)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#wanwan)December 4, 2026_▲_Buff
-
-Wanwan gains more damage in the mid-to-late game.
+Wanwan deals more damage in the mid-to-late game.
 
 #### ![](/images/mlbb/skills/wanwan-0.webp)Passive_▲_
 
--   Extra damage for exposing a weakness67 + 3 × hero level→20 (+50% Total Physical Attack)
-
-#### ![](/images/mlbb/skills/wanwan-3.webp)Ultimate_▲_
-
--   Total Physical Attack bonus35%→40%
+-   Extra Damage When Exposing a Weakness67 + 3 \* hero level→63 + 7 \* hero level
 
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#wanwan)April 22, 2026_▲_Buff
 
@@ -372,4 +366,4 @@ A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold
 
 When was Wanwan last changed?
 
-In patch 2.1.67 (April 22, 2026) Wanwan was buffed. The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Wanwan was buffed.

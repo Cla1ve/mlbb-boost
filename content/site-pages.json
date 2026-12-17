@@ -6786,12 +6786,12 @@
     },
     {
       "pathname": "/patches/",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-17",
       "ruOnly": true
     },
     {
       "pathname": "/patches/test/",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-17",
       "ruOnly": true
     },
     {
@@ -7040,6 +7040,21 @@
     {
       "pathname": "/skins/suyou/frostblade-duelist.html",
       "lastmod": "2026-12-14",
+      "ruOnly": true
+    },
+    {
+      "pathname": "/patches/s43-dec-16.html",
+      "lastmod": "2026-12-17",
+      "ruOnly": true
+    },
+    {
+      "pathname": "/patches/test/2-2-42.html",
+      "lastmod": "2026-12-17",
+      "ruOnly": true
+    },
+    {
+      "pathname": "/patches/test/2-2-40.html",
+      "lastmod": "2026-12-17",
       "ruOnly": true
     }
   ]

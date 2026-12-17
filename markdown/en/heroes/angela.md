@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#angela)[**Patch 2.1.88**June 17, 2026_▲_BuffOptimized the Mana Cost of her skills.](https://boostmlbb.ru/en/patches/2-1-88.html#angela)
+[**Patch S43 (Dec 16)**December 16, 2026_◆_AdjustedWhen Angela attaches to an ally with her Ultimate, her own minimap portrait now disappears at once, and a special marker on the ally’s portrait shows who she is attached to.](https://boostmlbb.ru/en/patches/s43-dec-16.html#angela)
 
 ### More supports on this lane
 
@@ -275,13 +275,9 @@ Angela can cast this skill again to cancel the channeling or detach herself from
 
 ## Angela patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#angela)December 16, 2026_◆_Adjusted
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#angela)November 26, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/angela-3.webp)Skill 3
-
--   When Angela attaches to an ally, her minimap portrait immediately disappears. A marker on the ally’s portrait shows who is carrying her.
+When Angela attaches to an ally with her Ultimate, her own minimap portrait now disappears at once, and a special marker on the ally’s portrait shows who she is attached to.
 
 #### [Patch 2.1.88](https://boostmlbb.ru/en/patches/2-1-88.html#angela)June 17, 2026_▲_Buff
 
@@ -386,4 +382,4 @@ A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice 
 
 When was Angela last changed?
 
-In patch 2.1.88 (June 17, 2026) Angela was buffed. The test server (2.2.36) includes a adjusted under review.
+In patch S43 (Dec 16) (December 16, 2026) Angela was adjusted.

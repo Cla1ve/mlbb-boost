@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#obsidia)[**Patch 2.1.95a**August 25, 2026_▲_BuffTo improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking.](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)
+[**Patch S43 (Dec 16)**December 16, 2026_▼_NerfObsidia is meant to peak late, but her early game was a bit too strong. Lower base Physical Attack and Skill 1 damage ease her lane pressure.](https://boostmlbb.ru/en/patches/s43-dec-16.html#obsidia)
 
 ### More marksmen on this lane
 
@@ -277,23 +277,17 @@ While tethered, Obsidia can move through obstacles and use Basic Attacks while m
 
 ## Obsidia patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#obsidia)December 16, 2026_▼_Nerf
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#obsidia)December 4, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
-
--   Damage275–450 (+80% Total Physical Attack)→275–450 (+70% Total Physical Attack)
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#obsidia)November 26, 2026_▼_Nerf
+Obsidia is meant to peak late, but her early game was a bit too strong. Lower base Physical Attack and Skill 1 damage ease her lane pressure.
 
 #### Attributes_▼_
 
--   Base Attack120→112
+-   Base Physical Attack120→112
 
 #### ![](/images/mlbb/skills/obsidia-1.webp)Skill 1_▼_
 
--   Base damage325–500→275–450
+-   Damage325–500 (+ 80% Total Physical Attack)→275–450 (+ 70% Total Physical Attack)
 
 #### [Patch 2.1.95a](https://boostmlbb.ru/en/patches/2-1-95a.html#obsidia)August 25, 2026_▲_Buff
 
@@ -479,4 +473,4 @@ A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff,
 
 When was Obsidia last changed?
 
-In patch 2.1.95a (August 25, 2026) Obsidia was buffed. The test server (2.2.38) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Obsidia was nerfed.

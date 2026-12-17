@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#yu-zhong)[**Patch 2.1.47**January 28, 2026_▼_NerfSlightly reduced his dominance in the early to mid game.](https://boostmlbb.ru/en/patches/2-1-47.html#yu-zhong)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#yu-zhong)
 
 ### More fighters on this lane
 
@@ -287,11 +287,11 @@ Upon exiting the Black Dragon Form, Yu Zhong enters Dragonoid Form, gaining incr
 
 ## Yu Zhong patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#yu-zhong)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#yu-zhong)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
-#### ![](/images/mlbb/skills/yu-zhong-1.webp)Skill 1_◆_
+#### ![](/images/mlbb/skills/yu-zhong-1.webp)Skill 1_▲_
 
 -   Inner Circle Base Damage220/280/340/400→200/260/340/440
 
@@ -398,4 +398,4 @@ A full build: Tough Boots, War Axe, Oracle, Queen's Wings, Hunter Strike and Bru
 
 When was Yu Zhong last changed?
 
-In patch 2.1.47 (January 28, 2026) Yu Zhong was nerfed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Yu Zhong was buffed.

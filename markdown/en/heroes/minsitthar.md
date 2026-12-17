@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)[**Patch 2.1.90**July 2, 2026_▲_BuffReduced the Ultimate's early-to-mid game cooldown and increased its late-game damage.](https://boostmlbb.ru/en/patches/2-1-90.html#minsitthar)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#minsitthar)
 
 ### More fighters on this lane
 
@@ -307,9 +307,9 @@ Enemies in the field are slowed by 30% and cannot use movement skills.
 
 ## Minsitthar patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#minsitthar)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#minsitthar)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/minsitthar-0.webp)Passive_▲_
 
@@ -455,4 +455,4 @@ A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, S
 
 When was Minsitthar last changed?
 
-In patch 2.1.90 (July 2, 2026) Minsitthar was buffed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Minsitthar was buffed.

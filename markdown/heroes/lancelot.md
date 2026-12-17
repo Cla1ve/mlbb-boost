@@ -76,7 +76,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.38**4 декабря 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#lancelot)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)
 
 ### Другие убийцы этой линии
 
@@ -269,21 +269,13 @@ D
 
 ## Изменения Ланселота в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#lancelot)4 декабря 2026_▲_Бафф
-
-#### ![](/images/mlbb/skills/lancelot-0.webp)Пассивный · Порез души_▲_
-
--   Бонус урона действует наSkills only→Skills and Basic Attacks
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#lancelot)26 ноября 2026_▲_Бафф
-
-Ланселот чаще делает рывки. Пассивный навык теперь усиливает урон навыков, а ультимейт отдаёт часть раннего урона за меньшую перезарядку.
+Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 #### ![](/images/mlbb/skills/lancelot-0.webp)Пассивный · Порез души_▼_
 
--   Бонус урона действует наЛюбой урон→Только урон навыков
+-   Бонус уронаIncreases all damage→Increases skill and basic attack damage only
 
 #### ![](/images/mlbb/skills/lancelot-1.webp)1-й навык · Прокол_▲_
 
@@ -297,8 +289,6 @@ D
 
 -   Перезарядка36–28 с→27–21 с
 -   Базовый урон350–500→300–500
-
-С 4 ноября 2025 года Ланселот не менялся в патчах основного сервера.
 
 [Все патчи MLBB](https://boostmlbb.ru/patches/)
 
@@ -407,4 +397,4 @@ D
 
 Когда последний раз меняли Ланселота?
 
-На тестовом сервере (2.2.38) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Ланселота усилили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и ультимейт.

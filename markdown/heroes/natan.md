@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.38**4 декабря 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#natan)[**Патч 2.1.67**22 апреля 2026_▼_НерфГерой изменён вслед за правкой характеристик и затрат маны у стрелков.](https://boostmlbb.ru/patches/2-1-67.html#natan)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#natan)
 
 ### Другие стрелки этой линии
 
@@ -277,15 +277,15 @@ D
 
 ## Изменения Натана в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#natan)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#natan)4 декабря 2026_▲_Бафф
-
-Natan can build stacks more easily when fighting away from minion waves.
+Natan fights better when no minion wave is around.
 
 #### ![](/images/mlbb/skills/natan-0.webp)Пассивный · "Теория всего"_▲_
 
--   Skill hits on enemy heroes or summoned units grant 2 stacks of Entanglement.
+-   Natan gains 2 stacks of Entanglement when his skills hit enemy heroes or summoned units.
+-   Attack Speed per Entanglement Stack7,5% на всех уровнях→4,5% + 0,2% × ур. героя
+-   Movement Speed per Entanglement Stack5% на всех уровнях→3,5% + 0,1% × ур. героя
 
 #### [Патч 2.1.67](https://boostmlbb.ru/patches/2-1-67.html#natan)22 апреля 2026_▼_Нерф
 
@@ -441,4 +441,4 @@ Natan can build stacks more easily when fighting away from minion waves.
 
 Когда последний раз меняли Натана?
 
-В патче 2.1.67 от 22 апреля 2026 года Натана ослабили. Изменения затронули характеристики и ультимейт. На тестовом сервере (2.2.38) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Натана усилили. Изменения затронули пассивный навык.

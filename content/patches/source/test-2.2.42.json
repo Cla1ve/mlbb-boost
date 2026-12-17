@@ -1,0 +1,100 @@
+{
+ "server": "test",
+ "version": "2.2.42",
+ "slug": "2-2-42-advanced",
+ "title": "Patch Notes 2.2.42 — Advance Server",
+ "summary": "A short Advance note: Sun’s experimental changes are rolled back, and the revamped Natalia loses early damage and gets a longer Ultimate cooldown. Bang Bang Overdrive and Skill Draft rebalance dozens of heroes, and Miya’s Modena Butterfly skin is disabled for now.",
+ "released": "2026-12-17",
+ "sourceUpdated": "2026-12-17T13:20:35.837Z",
+ "sections": [
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-sun",
+     "title": "Sun",
+     "type": "adjust",
+     "summary": null,
+     "body": "The recent experimental changes to Sun are reverted.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-natalia",
+     "title": "Natalia",
+     "type": "nerf",
+     "summary": null,
+     "body": "The revamped Natalia was too strong early after her last change. Her Passive hits softer early and harder late, Skill 1 now scales its creep and minion damage with level, and her Ultimate deals less damage on a longer cooldown.\n[Passive] (~)\nDamage: 360 + 30 * Hero Level (+ 80% Total Physical Attack) >> 320 + 35 * Hero Level (+ 80% Total Physical Attack)\nDamage Against Creeps: 110% >> 115%\n[Skill 1] (↓)\nDamage Against Minions and Creeps: 150% >> 100%–150%\n[Ultimate] (↓)\nCooldown: 28–16s >> 32–20s\nDamage per Strike: 80–160 + 60% Extra Physical Attack + (4 + 0.7% Extra Physical Attack)% of the target's Lost HP >> 70–130 + 60% Extra Physical Attack + (3 + 0.6% Extra Physical Attack)% of the target's Lost HP",
+     "link": {
+      "type": "hero",
+      "slug": "natalia",
+      "name": "Natalia"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/cc8265f7-627a-43a3-9737-b77da9df984d-natalia-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-miya-modena-butterfly",
+     "title": "Miya “Modena Butterfly”",
+     "type": "info",
+     "summary": null,
+     "body": "Miya’s “Modena Butterfly” skin is disabled for now.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-overdrive",
+     "title": "Bang Bang Overdrive",
+     "type": "adjust",
+     "summary": null,
+     "body": "38 heroes are boosted and 27 reduced for balance in this variant.\nBoosted: Lancelot, Suyou, Hayabusa, Hirara, Arlott, Nana, Harley, Johnson, Marcel, Gusion, Benedetta, Atlas, Vale, Fredrinn, Beatrix, Martis, Balmond, Ling, Diggie, Leomord, Alice, Tigreal, Phoveus, Guinevere, Hilda, Selena, Fanny, Yve, Dyrroth, Sora, Kimmy, Terizla, Cici, Franco, Khaleed, Minotaur, Joy, and revamped Natalia.\nReduced: Khufra, Edith, Chip, Sun, Harith, Ixia, Hanabi, Hylos, Faramis, Saber, Irithel, Estes, Argus, Valir, Natan, Lesley, Alpha, Layla, Odette, Aulus, Rafaela, Cyclops, Floryn, Karrie, Claude, Obsidia, and Clint.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-skill-draft",
+     "title": "Bang Bang Skill Draft",
+     "type": "adjust",
+     "summary": null,
+     "body": "32 heroes are boosted and 27 reduced, along with seven skills.\nBoosted heroes: Joy, Zilong, Kimmy, Xavier, Fanny, Arlott, X.Borg, Benedetta, Franco, Minsitthar, Diggie, Harley, Balmond, Aldous, Yin, Ling, Angela, Baxia, Lapu-Lapu, Kaja, Helcurt, Zhuxin, Akai, Khaleed, Kalea, Valentina, Luo Yi, Phoveus, Hayabusa, Hanzo, Silvanna, and Hylos.\nReduced heroes: Belerick, Zhask, Popol and Kupa, Leomord, Bruno, Miya, Chip, Edith, Freya, Yve, Roger, Alice, Carmilla, Dyrroth, Sun, Melissa, Lylia, Jawhead, Uranus, Eudora, Karina, Ixia, Layla, Irithel, Gatotkaca, Obsidia, and Claude.\nBoosted skills: Decimation, Living Chariot, Full Throttle, The Way of Dragon, and Golden Hour.\nReduced skills: Eternal Evil and Space Escape.\nHeroes deal more damage to buildings.\nRespawn time is slightly longer.\nHeroes and their summons deal more damage to the Golem.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "natalia": {
+   "passive": "Assassin Instinct",
+   "skill_1": "Claw Dash",
+   "skill_2": "Smoke Bomb",
+   "ultimate": "The Hunt"
+  }
+ }
+}

@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverNatan can build stacks more easily when fighting away from minion waves.](https://boostmlbb.ru/en/patches/test/2-2-38.html#natan)[**Patch 2.1.67**April 22, 2026_▼_NerfAdjusted the hero to align with Marksman attributes and Mana Cost adjustments.](https://boostmlbb.ru/en/patches/2-1-67.html#natan)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffNatan fights better when no minion wave is around.](https://boostmlbb.ru/en/patches/s43-dec-16.html#natan)
 
 ### More marksmen on this lane
 
@@ -277,15 +277,15 @@ Each cast reduces other skills' remaining cooldowns by 50%. The Reverse-Clone wi
 
 ## Natan patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#natan)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#natan)December 4, 2026_▲_Buff
-
-Natan can build stacks more easily when fighting away from minion waves.
+Natan fights better when no minion wave is around.
 
 #### ![](/images/mlbb/skills/natan-0.webp)Passive_▲_
 
--   Skill hits on enemy heroes or summoned units grant 2 stacks of Entanglement.
+-   Natan gains 2 stacks of Entanglement when his skills hit enemy heroes or summoned units.
+-   Attack Speed per Entanglement Stack7.5% at all levels→4.5% + 0.2% \* hero level
+-   Movement Speed per Entanglement Stack5% at all levels→3.5% + 0.1% \* hero level
 
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#natan)April 22, 2026_▼_Nerf
 
@@ -441,4 +441,4 @@ A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, 
 
 When was Natan last changed?
 
-In patch 2.1.67 (April 22, 2026) Natan was nerfed. The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Natan was buffed.

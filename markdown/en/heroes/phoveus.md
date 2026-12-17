@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#phoveus)[**Patch 2.1.88**June 17, 2026_▼_NerfSlightly reduced the hero's laning ability in the early game.](https://boostmlbb.ru/en/patches/2-1-88.html#phoveus)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#phoveus)
 
 ### More fighters on this lane
 
@@ -274,21 +274,21 @@ Infernal Pursuit can only be used when there are enemies with Sinner's Mark near
 
 ## Phoveus patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#phoveus)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#phoveus)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/phoveus-0.webp)Passive_▲_
 
--   Enhanced Basic Attack Bonus DamageApprox. 4%-6%→4%-8% of the target's Max HP (scales with hero level)
--   ShieldApprox. 8%-12%→8%-16% of the hero's Max HP (scales with hero level)
+-   Enhanced Basic Attack Bonus Damagearound 4%–6%→4%–8% of the target's Max HP (scales with hero level)
+-   Shieldaround 8%–12%→8%–16% of the hero's Max HP (scales with hero level)
 
-#### ![](/images/mlbb/skills/phoveus-1.webp)Skill 1_▲_
+#### ![](/images/mlbb/skills/phoveus-1.webp)Skill 1_▼_
 
--   Base Damage200/260/320/380/440/500→200/250/310/380/460/550
--   Phantom Seer Base Damage100/130/160/190/220/250→100/125/155/190/230/275
+-   Base Damage200/260/320/380/440/500→200/240/290/350/420/500
+-   Phantom Seer Base Damage100/130/160/190/220/250→100/120/145/175/210/250
 
-#### ![](/images/mlbb/skills/phoveus-3.webp)Ultimate_◆_
+#### ![](/images/mlbb/skills/phoveus-3.webp)Ultimate_▲_
 
 -   Base Damage250/375/500→250/325/525
 -   Bonus Damage Based on Target's Max HP5%/7.5%/10%→5%/7%/10%
@@ -430,4 +430,4 @@ A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and A
 
 When was Phoveus last changed?
 
-In patch 2.1.88 (June 17, 2026) Phoveus was nerfed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Phoveus was buffed.

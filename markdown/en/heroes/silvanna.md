@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#silvanna)
 
 ### More fighters on this lane
 
@@ -279,9 +279,9 @@ Silvanna gains 100% Attack Speed and 40% Lifesteal when in the Circle.
 
 ## Silvanna patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#silvanna)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#silvanna)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/silvanna-2.webp)Skill 2_▲_
 
@@ -290,8 +290,6 @@ Test servervalues may change
 #### ![](/images/mlbb/skills/silvanna-3.webp)Ultimate_▲_
 
 -   Base Damage350/500/650→350/500/700
-
-Silvanna has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
 
@@ -370,4 +368,4 @@ A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy,
 
 When was Silvanna last changed?
 
-The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Silvanna was buffed.

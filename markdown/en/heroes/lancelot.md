@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#lancelot)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffLancelot’s dash skills come back faster and his mid-game damage goes up.](https://boostmlbb.ru/en/patches/s43-dec-16.html#lancelot)
 
 ### More assassins on this lane
 
@@ -269,21 +269,13 @@ After a short delay, Lancelot performs an executioner's strike in the target dir
 
 ## Lancelot patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#lancelot)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#lancelot)December 4, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▲_
-
--   Damage bonus applies toSkills only→Skills and Basic Attacks
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lancelot)November 26, 2026_▲_Buff
-
-Lancelot can dash more often. His passive now boosts skill damage, and his Ultimate trades some early damage for a shorter cooldown.
+Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 #### ![](/images/mlbb/skills/lancelot-0.webp)Passive_▼_
 
--   Damage bonus applies toAll damage→Skill damage only
+-   Damage BonusIncreases all damage→Increases skill and basic attack damage only
 
 #### ![](/images/mlbb/skills/lancelot-1.webp)Skill 1_▲_
 
@@ -291,14 +283,12 @@ Lancelot can dash more often. His passive now boosts skill damage, and his Ultim
 
 #### ![](/images/mlbb/skills/lancelot-2.webp)Skill 2_▲_
 
--   Base damage220–370→220–420
+-   Base Damage220–370→220–420
 
 #### ![](/images/mlbb/skills/lancelot-3.webp)Ultimate_▲_
 
 -   Cooldown36–28s→27–21s
--   Base damage350–500→300–500
-
-Lancelot has not changed on the live server since November 4, 2025.
+-   Base Damage350–500→300–500
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
 
@@ -407,4 +397,4 @@ A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Bla
 
 When was Lancelot last changed?
 
-The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Lancelot was buffed.

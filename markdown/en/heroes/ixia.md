@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.1.67**April 22, 2026_◆_AdjustedTo balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability.](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffIn Mythical Honor matches:](https://boostmlbb.ru/en/patches/s43-dec-16.html#ixia)
 
 ### More marksmen on this lane
 
@@ -273,6 +273,14 @@ Ixia reassembles her weapon into 6 smaller weapons and enters the Full Barrage s
 
 ## Ixia patch history
 
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#ixia)December 16, 2026_▲_Buff
+
+In Mythical Honor matches:
+
+#### ![](/images/mlbb/skills/ixia-2.webp)Skill 2_▲_
+
+-   Cooldown11–9s→9–7s
+
 #### [Patch 2.1.67](https://boostmlbb.ru/en/patches/2-1-67.html#ixia)April 22, 2026_◆_Adjusted
 
 To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage.
@@ -426,4 +434,4 @@ A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Ma
 
 When was Ixia last changed?
 
-In patch 2.1.67 (April 22, 2026) Ixia was adjusted.
+In patch S43 (Dec 16) (December 16, 2026) Ixia was buffed.

@@ -74,7 +74,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#uranus)[**Patch 2.2.23**November 11, 2026_◆_AdjustedChanged Basic Attack's Splash Damage to Magic Damage.](https://boostmlbb.ru/en/patches/2-2-23.html#uranus)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#uranus)
 
 ### More tanks on this lane
 
@@ -273,9 +273,9 @@ Uranus directly gains 5 stacks of Radiance, increasing shields received and HP R
 
 ## Uranus patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#uranus)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#uranus)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/uranus-1.webp)Skill 1_▲_
 
@@ -355,4 +355,4 @@ A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cui
 
 When was Uranus last changed?
 
-In patch 2.2.23 (November 11, 2026) Uranus was adjusted. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Uranus was buffed.

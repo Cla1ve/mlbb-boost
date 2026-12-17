@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest serverMasha gets stronger early and mid-game combat and slightly weaker late-game performance.](https://boostmlbb.ru/en/patches/test/2-2-38.html#masha)[**Patch 2.2.23**November 11, 2026_▼_NerfTo improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2.](https://boostmlbb.ru/en/patches/2-2-23.html#masha)
+[**Patch S43 (Dec 16)**December 16, 2026_▼_NerfMasha loses mobility and crowd control but gets a stronger lane and faster wave clear. As an EXP Lane hero she also gains more from skill levels.](https://boostmlbb.ru/en/patches/s43-dec-16.html#masha)
 
 ### More tanks on this lane
 
@@ -281,49 +281,37 @@ Masha charges toward an enemy hero, dealing 300 (+0.5 Extra Max HP) Physical Dam
 
 ## Masha patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#masha)December 16, 2026_▼_Nerf
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#masha)December 4, 2026_▲_Buff
-
-Masha gets stronger early and mid-game combat and slightly weaker late-game performance.
-
-#### ![](/images/mlbb/skills/masha-0.webp)Passive_◆_
-
--   Damaging creeps no longer grants Feral. Skills can now break the target’s Wound.
--   Enhanced Basic Attacks after breaking a Wound3→2
--   Attack Speed boost30%→60%
--   Enhanced Basic Attack damage2 (+ 0.2 × hero level + 0.5% Extra Physical Attack)% of the target’s Max HP→3.5 (+1% Extra Physical Attack)% of the target’s Max HP
--   Passive HP recovery from enhanced Basic Attacks(3% + 0.2 × hero level)% of own Max HP→150 + 15 × hero level
-
-#### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▲_
-
--   Damage60–110→100–175
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#masha)November 26, 2026_▼_Nerf
-
-Masha loses mobility and crowd control. Her skills can now inflict Wounds on minions to help her clear waves.
+Masha loses mobility and crowd control but gets a stronger lane and faster wave clear. As an EXP Lane hero she also gains more from skill levels.
 
 #### ![](/images/mlbb/skills/masha-0.webp)Passive_▲_
 
--   Masha loses the Resilience bonus while Feral.
--   Feral Movement Speed bonus15% + (1% × hero level)→15% at all levels
--   Feral Attack Speed bonus15% + (1% × hero level)→30% at all levels
+-   Dealing damage to creeps no longer grants Feral.
+-   New Effect: Skills can now break the target's Wound.
+-   Enhanced Basic Attacks After Breaking a Wound3→2
+-   Enhanced Basic Attack Damage2 (+ 0.2 \* hero level + 0.5% Extra Physical Attack)% of the target's Max HP→(3.5 + 0.1 \* hero level + 1% Extra Physical Attack)% of the target's Max HP
+-   Enhanced Basic Attack HP Recovery(3% + 0.2 \* hero level)% of own Max HP→100 + 100 \* hero level (50% of this amount against non-hero units)
+-   New Effect: Masha's skills now also inflict Wounds when dealing damage to minions.
+-   Removed Effect: Masha no longer gains Resilience while Feral.
+-   Movement Speed Bonus While Feral15% (+ 1% \* Hero Level)→15% at all levels
+-   Attack Speed Bonus While Feral15% + (1% x Hero Level)→60% at all levels
 
 #### ![](/images/mlbb/skills/masha-1.webp)Skill 1_◆_
 
--   Damage250/290/330/370/410/450 (+55% Total Physical Attack)→200/230/270/320/380/450 (+80% Total Physical Attack)
--   This skill loses its extra damage to minions.
+-   Damage250/290/330/370/410/450 (+ 55% Total Physical Attack)→200/230/270/320/380/450 (+ 80% Total Physical Attack)
+-   Removed Effect: Extra damage to minions.
 
 #### ![](/images/mlbb/skills/masha-2.webp)Skill 2_▼_
 
--   Losing an HP bar no longer resets skill cooldowns.
--   Slow50% for 1s→30% for 1.5s
--   Damage60/96/132/168/204/240 (+40% Extra Physical Attack)→60/70/80/90/100/110 (+25% Extra Physical Attack)
+-   Removed Effect: Losing an HP bar no longer resets skill cooldowns.
+-   Slow Effect50% for 1s→30% for 1.5s
+-   Damage60–240 (+ 40% Extra Physical Attack)→100–175 (+ 25% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/masha-3.webp)Ultimate_▼_
 
--   Damage300/450/600 (+50% Extra HP)→200/350/600 (+120% Total Physical Attack)
--   Stun duration1s→0.5s
+-   Damage300/450/600 (+ 50% Extra HP)→200/350/600 (+ 120% Total Physical Attack)
+-   Stun Duration1s→0.5s
 
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#masha)November 11, 2026_▼_Nerf
 
@@ -418,4 +406,4 @@ A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demo
 
 When was Masha last changed?
 
-In patch 2.2.23 (November 11, 2026) Masha was nerfed. The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Masha was nerfed.

@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)[**Patch 2.1.30**November 4, 2025_▲_BuffWhen Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full.](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#benedetta)
 
 ### More fighters on this lane
 
@@ -313,18 +313,18 @@ Benedetta clenches Alecto, dashes forward (Benedetta is untargetable during the 
 
 ## Benedetta patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#benedetta)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#benedetta)November 26, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/benedetta-1.webp)Skill 1_▲_
 
--   Shadow damage200/240/280/320/360/400→200/240/290/350/420/500
--   Slash damage75/100/125/150/175/200→75/90/110/135/165/200
+-   Shadow Damage200/240/280/320/360/400→200/240/290/350/420/500
+-   Slash Damage75/100/125/150/175/200→75/90/110/135/165/200
 
 #### ![](/images/mlbb/skills/benedetta-3.webp)Ultimate_▲_
 
--   Base damage1560/1820/2080→1560/1885/2405
+-   Base Damage1560/1820/2080→1560/1885/2405
 
 #### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#benedetta)November 4, 2025_▲_Buff
 
@@ -432,4 +432,4 @@ A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, 
 
 When was Benedetta last changed?
 
-In patch 2.1.30 (November 4, 2025) Benedetta was buffed. The test server (2.2.36) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Benedetta was buffed.

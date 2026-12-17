@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#aldous)[**Patch 2.2.23**November 11, 2026_▲_BuffReduced Aldous's downtime between trades during the laning phase and increased his late-game Damage Reduction.](https://boostmlbb.ru/en/patches/2-2-23.html#aldous)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#aldous)
 
 ### More fighters on this lane
 
@@ -318,9 +318,9 @@ Aldous can interrupt the target's Recall while dashing.
 
 ## Aldous patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#aldous)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#aldous)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/aldous-1.webp)Skill 1_▲_
 
@@ -430,4 +430,4 @@ A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gol
 
 When was Aldous last changed?
 
-In patch 2.2.23 (November 11, 2026) Aldous was buffed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Aldous was buffed.

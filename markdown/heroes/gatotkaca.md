@@ -77,7 +77,7 @@ B
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.32**12 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-32.html#gatotkaca)[**Патч 2.1.88**17 июня 2026_▲_БаффНемного выросла живучесть героя в начале и середине матча вслед за изменением характеристик героев роума.](https://boostmlbb.ru/patches/2-1-88.html#gatotkaca)
+[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)
 
 ### Другие танки этой линии
 
@@ -235,13 +235,9 @@ B
 
 ## Изменения Гатоткачи в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)16 декабря 2026_◆_Изменён
 
-#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#gatotkaca)12 ноября 2026_◆_Изменён
-
-#### ![](/images/mlbb/skills/gatotkaca-3.webp)Ультимейт · Аватар стража
-
--   Во время ультимейта Гатоткачи важнее видеть место приземления, чем его самого. Теперь с начала применения камера остаётся на области приземления и не возвращается к нему — вся область видна до конца.
+Once his Ultimate starts, the camera now stays on the landing area instead of returning to him, so the whole area stays in view. Quick casts no longer auto-target certain nearby enemies.
 
 #### [Патч 2.1.88](https://boostmlbb.ru/patches/2-1-88.html#gatotkaca)17 июня 2026_▲_Бафф
 
@@ -328,4 +324,4 @@ B
 
 Когда последний раз меняли Гатоткачу?
 
-В патче 2.1.88 от 17 июня 2026 года Гатоткачу усилили. Изменения затронули характеристики. На тестовом сервере (2.2.32) проверяют новые правки.
+В патче S43 (Dec 16) от 16 декабря 2026 года Гатоткачу изменили.

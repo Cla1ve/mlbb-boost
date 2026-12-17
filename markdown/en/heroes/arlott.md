@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#arlott)[**Patch 2.1.30**November 4, 2025_▼_NerfArlott's damage was too high with the defense build, so we've slightly reduced his Base Damage.](https://boostmlbb.ru/en/patches/2-1-30.html#arlott)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#arlott)
 
 ### More fighters on this lane
 
@@ -311,9 +311,9 @@ Cooldown **24 s**
 
 ## Arlott patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#arlott)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#arlott)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/arlott-2.webp)Skill 2_▲_
 
@@ -322,7 +322,7 @@ Test servervalues may change
 
 #### ![](/images/mlbb/skills/arlott-3.webp)Ultimate_◆_
 
--   Damage400/600/800 (+ 80% Total Physical Attack)→325/445/650 (+ 100% Total Physical Attack)
+-   Damage400/600/800 (+ 80% Total Physical Attack)→325/475/725 (+ 100% Total Physical Attack)
 
 #### [Patch 2.1.30](https://boostmlbb.ru/en/patches/2-1-30.html#arlott)November 4, 2025_▼_Nerf
 
@@ -467,4 +467,4 @@ A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and
 
 When was Arlott last changed?
 
-In patch 2.1.30 (November 4, 2025) Arlott was nerfed. The test server (2.2.34) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Arlott was buffed.

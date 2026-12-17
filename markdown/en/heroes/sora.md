@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.34**November 19, 2026_◆_Adjustedtest server](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)[**Patch 2.1.67**April 22, 2026_▼_NerfAlthough slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4.](https://boostmlbb.ru/en/patches/2-1-67.html#sora)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#sora)
 
 ### More fighters on this lane
 
@@ -281,11 +281,11 @@ Swipe right to ascend into Torrent for 10s. Sora gains Control Immunity. After a
 
 ## Sora patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#sora)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#sora)November 19, 2026_◆_Adjusted
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
-#### ![](/images/mlbb/skills/sora-1.webp)Skill 1_◆_
+#### ![](/images/mlbb/skills/sora-1.webp)Skill 1_▲_
 
 -   Strike's Base Damage140/156/172/188/204/220→130/150/175/205/240/280
 -   Lunge's Base Damage240/280/320/360/400/440→220/260/308/364/428/500
@@ -464,4 +464,4 @@ A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Bre
 
 When was Sora last changed?
 
-In patch 2.1.67 (April 22, 2026) Sora was nerfed. The test server (2.2.34) includes a adjusted under review.
+In patch S43 (Dec 16) (December 16, 2026) Sora was buffed.

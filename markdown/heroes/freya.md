@@ -75,7 +75,7 @@ S
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.34**19 ноября 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#freya)[**Патч 2.2.23 (Dec 2)**2 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/2-2-23-dec-2.html#freya)
+[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#freya)
 
 ### Другие бойцы этой линии
 
@@ -313,15 +313,15 @@ S
 
 ## Изменения Фрейи в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#freya)16 декабря 2026_◆_Изменён
 
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#freya)19 ноября 2026_◆_Изменён
+Freya gains more from skill levels like the other EXP Lane heroes, but her Physical bonus drops because she was already strong.
 
-#### ![](/images/mlbb/skills/freya-2.webp)2-й навык · Натиск валькирии_▼_
+#### ![](/images/mlbb/skills/freya-2.webp)2-й навык · Натиск валькирии_◆_
 
 -   Базовый урон150/180/210/240/270/300→130/155/185/220/260/305
 
-#### ![](/images/mlbb/skills/freya-3.webp)Ультимейт · Пришествие валькирии_▲_
+#### ![](/images/mlbb/skills/freya-3.webp)Ультимейт · Пришествие валькирии_◆_
 
 -   Базовый урон300/425/550→300/425/600
 -   Урон усиленной базовой атаки100/150/200 (+70% общей физической атаки)→100/150/240 (+60% общей физической атаки)
@@ -488,4 +488,4 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Когда последний раз меняли Фрейю?
 
-В патче 2.2.23 (Dec 2) от 2 декабря 2026 года Фрейю усилили. Изменения затронули 2-й навык. На тестовом сервере (2.2.34) проверяют новые правки.
+В патче S43 (Dec 16) от 16 декабря 2026 года Фрейю изменили. Изменения затронули 2-й навык и ультимейт.

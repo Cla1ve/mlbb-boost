@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.34**19 ноября 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-34.html#silvanna)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)
 
 ### Другие бойцы этой линии
 
@@ -279,9 +279,9 @@ D
 
 ## Изменения Сильваны в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#silvanna)19 ноября 2026_▲_Бафф
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/silvanna-2.webp)2-й навык · Спиральное удушение_▲_
 
@@ -290,8 +290,6 @@ D
 #### ![](/images/mlbb/skills/silvanna-3.webp)Ультимейт · Имперское правосудие_▲_
 
 -   Базовый урон350/500/650→350/500/700
-
-С 4 ноября 2025 года Сильвана не менялась в патчах основного сервера.
 
 [Все патчи MLBB](https://boostmlbb.ru/patches/)
 
@@ -372,4 +370,4 @@ D
 
 Когда последний раз меняли Сильвану?
 
-На тестовом сервере (2.2.34) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Сильвану усилили. Изменения затронули 2-й навык и ультимейт.

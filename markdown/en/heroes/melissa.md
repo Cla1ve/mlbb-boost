@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#melissa)[**Patch 2.2.23**November 11, 2026_▲_BuffLast patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage.](https://boostmlbb.ru/en/patches/2-2-23.html#melissa)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffMelissa’s laning still needed help. The bonus she had only in Mythical Honor now applies at every rank, and her lane strength goes up a little.](https://boostmlbb.ru/en/patches/s43-dec-16.html#melissa)
 
 ### More marksmen on this lane
 
@@ -282,9 +282,9 @@ The field will move with Melissa once, when she's about to move out of the bound
 
 ## Melissa patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#melissa)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#melissa)December 4, 2026_▲_Buff
+Melissa’s laning still needed help. The bonus she had only in Mythical Honor now applies at every rank, and her lane strength goes up a little.
 
 #### ![](/images/mlbb/skills/melissa-1.webp)Skill 1_▲_
 
@@ -478,4 +478,4 @@ A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Mal
 
 When was Melissa last changed?
 
-In patch 2.2.23 (November 11, 2026) Melissa was buffed. The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Melissa was buffed.

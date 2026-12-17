@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_▲_Bufftest server](https://boostmlbb.ru/en/patches/test/2-2-38.html#lukas)[**Patch 2.2.23**November 11, 2026_◆_AdjustedDespite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin.](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffInstead of the skill-level change, Lukas gets more early damage because his laning was weak.](https://boostmlbb.ru/en/patches/s43-dec-16.html#lukas)
 
 ### More fighters on this lane
 
@@ -286,19 +286,13 @@ Ultimate
 
 ## Lukas patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#lukas)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#lukas)December 4, 2026_▲_Buff
+Instead of the skill-level change, Lukas gets more early damage because his laning was weak.
 
 #### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_▲_
 
--   Pulverize damage400/464/544/640/752/880→500/540/590/650/720/800
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#lukas)November 26, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/lukas-1.webp)Skill 1_◆_
-
--   Pulverize damage400/480/560/640/720/800→400/464/544/640/752/880
+-   Pulverize Damage400/480/560/640/720/800→500/540/590/650/720/800
 
 #### [Patch 2.2.23](https://boostmlbb.ru/en/patches/2-2-23.html#lukas)November 11, 2026_◆_Adjusted
 
@@ -471,4 +465,4 @@ A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and
 
 When was Lukas last changed?
 
-In patch 2.2.23 (November 11, 2026) Lukas was adjusted. The test server (2.2.38) includes a buff under review.
+In patch S43 (Dec 16) (December 16, 2026) Lukas was buffed.

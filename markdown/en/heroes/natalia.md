@@ -77,7 +77,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_◆_Adjustedtest serverThe revamped Natalia now unlocks bush Conceal with her Ultimate.](https://boostmlbb.ru/en/patches/test/2-2-38.html#natalia)
+[**Patch 2.2.42**December 17, 2026_▼_Nerftest serverThe revamped Natalia was too strong early after her last change.](https://boostmlbb.ru/en/patches/test/2-2-42.html#natalia)
 
 ### More assassins on this lane
 
@@ -277,78 +277,23 @@ Cooldown **3 s**
 
 Test servervalues may change
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#natalia)December 4, 2026_◆_Adjusted
+#### [Patch 2.2.42](https://boostmlbb.ru/en/patches/test/2-2-42.html#natalia)December 17, 2026_▼_Nerf
 
-The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.
+The revamped Natalia was too strong early after her last change. Her Passive hits softer early and harder late, Skill 1 now scales its creep and minion damage with level, and her Ultimate deals less damage on a longer cooldown.
 
 #### ![](/images/mlbb/skills/natalia-0.webp)Passive_◆_
 
--   Conceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.
--   Enhanced Basic Attacks now deal 110% damage to creeps.
-
-#### ![](/images/mlbb/skills/natalia-2.webp)Skill 2_▼_
-
--   Smoke duration6s→5s
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Ultimate_◆_
-
--   Natalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.
--   Damage per hit110–220 (+85% Extra Physical Attack)→80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#natalia)November 26, 2026_◆_Adjusted
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Passive_▼_
-
--   Natalia loses the 15% Movement Speed bonus on entering Conceal. Her passive dash also loses its 125% damage modifier against creeps.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▲_
-
--   Cooldown10–6s→8–6s
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Ultimate_▲_
-
--   The Ultimate hits a slightly larger area.
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#natalia)November 19, 2026_▲_Buff
-
-We've improved revamped Natalia's Conceal visuals, skill transitions, and smoke interactions.
-
-We've also adjusted how her state is displayed during her Ultimate to help her move more smoothly between stealth and ambushes.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Passive_▲_
-
--   Effect Optimization: Improved the visual transitions when entering and exiting Conceal.
--   Dash Damage300 + 25 \* Hero Level (+ 80% Total Physical Attack)→360 + 30 \* Hero Level (+ 80% Total Physical Attack)
+-   Damage360 + 30 \* Hero Level (+ 80% Total Physical Attack)→320 + 35 \* Hero Level (+ 80% Total Physical Attack)
+-   Damage Against Creeps110%→115%
 
 #### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▼_
 
--   Skill Damage250-350 (+ 50% Total Physical Attack)→200-300 (+ 50% Total Physical Attack)
+-   Damage Against Minions and Creeps150%→100%–150%
 
-#### ![](/images/mlbb/skills/natalia-2.webp)Skill 2_▲_
+#### ![](/images/mlbb/skills/natalia-3.webp)Ultimate_▼_
 
--   New Effect: The Ultimate can now expand the smoke area. Other skills now expand it significantly more.
--   Cooldown12-8s→8s at all levels
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Skill 3_▲_
-
--   Effect Adjustment: Removed invincibility during the Ultimate. Natalia now remains in Conceal throughout the Ultimate and returns to her pre-cast state when it ends.
--   Cooldown34-26s→28-16s
-
-#### [Patch 2.2.32](https://boostmlbb.ru/en/patches/test/2-2-32.html#natalia)November 12, 2026_◆_Adjusted
-
-Reverted last week's changes to Natalia's Passive and adjusted its dash damage. Base damage now scales with level, and only the Physical Attack Bonus portion of the dash damage can crit. Also increased its damage against creeps. Skill 1 now deals extra damage to minions.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Passive_◆_
-
--   Removed Effect: Converts every 1% Crit Chance into 3 Physical Attack.
--   Removed Effect: Converts every 1% Crit Damage into 2 Physical Attack.
--   Dash Damage300 (+110% Total Physical Attack)→300 (+ 25\* Hero Level) (+ 80% Total Physical Attack)
--   Only the Physical Attack Bonus portion can Crit.
--   New Effect: Deals 125% dash damage to creeps.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)Skill 1_▲_
-
--   New Effect: Deals 150% extra damage to minions.
+-   Cooldown28–16s→32–20s
+-   Damage per Strike80–160 + 60% Extra Physical Attack + (4 + 0.7% Extra Physical Attack)% of the target's Lost HP→70–130 + 60% Extra Physical Attack + (3 + 0.6% Extra Physical Attack)% of the target's Lost HP
 
 Natalia has not changed on the live server since November 4, 2025.
 
@@ -417,4 +362,4 @@ A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roa
 
 When was Natalia last changed?
 
-The test server (2.2.38) includes a adjusted under review.
+The test server (2.2.42) includes a nerf under review.

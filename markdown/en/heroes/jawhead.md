@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#jawhead)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#jawhead)
 
 ### More fighters on this lane
 
@@ -271,25 +271,17 @@ Jawhead charges into the target enemy hero, dealing 350 (+1.5 Total Physical Att
 
 ## Jawhead patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#jawhead)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#jawhead)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▼_
-
--   Base damage per hit115/140/170/205/245/290→115/135/160/190/225/265
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#jawhead)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/jawhead-1.webp)Skill 1_▲_
 
--   Damage Per Hit135/160/185/210/235/260 (+ 30% Total Physical Attack)→115/140/170/205/245/290 (+ 50% Total Physical Attack)
+-   Damage Per Hit135/160/185/210/235/260 (+ 30% Total Physical Attack)→115/135/160/190/225/265 (+ 50% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/jawhead-3.webp)Ultimate_▲_
 
 -   Base Damage350/475/600→350/480/700
-
-Jawhead has not changed on the live server since November 4, 2025.
 
 [All MLBB patches](https://boostmlbb.ru/en/patches/)
 
@@ -360,4 +352,4 @@ A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Gu
 
 When was Jawhead last changed?
 
-The test server (2.2.36) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Jawhead was buffed.

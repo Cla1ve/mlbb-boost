@@ -77,7 +77,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.38**4 декабря 2026_◆_Изменёнтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#natalia)
+[**Патч 2.2.42**17 декабря 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-42.html#natalia)
 
 ### Другие убийцы этой линии
 
@@ -277,78 +277,23 @@ D
 
 Тестовый серверцифры могут измениться
 
-#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#natalia)4 декабря 2026_◆_Изменён
+#### [Патч 2.2.42](https://boostmlbb.ru/patches/test/2-2-42.html#natalia)17 декабря 2026_▼_Нерф
 
-The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims to limit her early roaming after the previous changes only slightly raised her Jungle pick rate. Her Ultimate now deals extra damage based on how much HP the target has lost.
+The revamped Natalia was too strong early after her last change. Her Passive hits softer early and harder late, Skill 1 now scales its creep and minion damage with level, and her Ultimate deals less damage on a longer cooldown.
 
 #### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
 
--   Conceal on entering a bush moves to the Ultimate’s passive. Alert Mark and the effects of her enhanced Basic Attack carry over.
--   Enhanced Basic Attacks now deal 110% damage to creeps.
-
-#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▼_
-
--   Smoke duration6 с→5 с
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_◆_
-
--   Natalia becomes Concealed shortly after entering a bush or smoke and gains 15% Movement Speed while Concealed. The Ultimate no longer preserves the Conceal state she had before casting.
--   Damage per hit110–220 (+85% дополнительной физической атаки)→80–160 (+60% Extra Physical Attack) + (4 + 0.7% × Extra Physical Attack)% of the enemy hero’s lost HP
-
-#### [Патч 2.2.36](https://boostmlbb.ru/patches/test/2-2-36.html#natalia)26 ноября 2026_◆_Изменён
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▼_
-
--   Наталья больше не получает 15% скорости передвижения при входе в маскировку, а пассивный рывок теряет 125% урона по монстрам.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
-
--   Перезарядка10–6 с→8–6 с
-
-#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_▲_
-
--   Ультимейт задевает немного большую область.
-
-#### [Патч 2.2.34](https://boostmlbb.ru/patches/test/2-2-34.html#natalia)19 ноября 2026_▲_Бафф
-
-У обновлённой Натальи улучшены эффекты маскировки, переходы навыков и взаимодействие с дымом.
-
-Мы также изменили отображение её состояния во время ультимейта, чтобы она плавнее переходила от невидимости к засаде.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_▲_
-
--   Эффекты: плавнее переходы при входе в маскировку и выходе из неё.
--   Урон рывка300 + 25 × ур. героя (+80% общей физической атаки)→360 + 30 × ур. героя (+80% общей физической атаки)
+-   Урон360 + 30 × ур. героя (+80% общей физической атаки)→320 + 35 × ур. героя (+80% общей физической атаки)
+-   Damage Against Creeps110%→115%
 
 #### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▼_
 
--   Урон навыка250–350 (+50% общей физической атаки)→200–300 (+50% общей физической атаки)
+-   Damage Against Minions and Creeps150%→100–150%
 
-#### ![](/images/mlbb/skills/natalia-2.webp)2-й навык · Дымовая шашка_▲_
+#### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_▼_
 
--   Новый эффект: Ультимейт теперь расширяет область дыма. Другие навыки расширяют её заметно сильнее.
--   Перезарядка12–8 с→8 с на всех уровнях
-
-#### ![](/images/mlbb/skills/natalia-3.webp)3-й навык · Охота_▲_
-
--   Изменение эффекта: Убрана неуязвимость во время ультимейта. Теперь Наталья всё время ультимейта остаётся в маскировке, а после него возвращается в прежнее состояние.
--   Перезарядка34–26 с→28–16 с
-
-#### [Патч 2.2.32](https://boostmlbb.ru/patches/test/2-2-32.html#natalia)12 ноября 2026_◆_Изменён
-
-Откатили прошлонедельные изменения пассивного навыка Натальи и изменили урон рывка: базовый урон растёт с уровнем, крит наносит только бонус от физической атаки. Урон по монстрам вырос, 1-й навык наносит доп. урон миньонам.
-
-#### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
-
--   Убран эффект: Каждый 1% шанса крита превращается в 3 физической атаки.
--   Убран эффект: Каждый 1% крит. урона превращается в 2 физической атаки.
--   Урон рывка300 (+110% общей физической атаки)→300 (+25 × ур. героя) (+80% общей физической атаки)
--   Крит. урон наносит только бонус от физической атаки.
--   Новый эффект: Наносит монстрам 125% урона рывка.
-
-#### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▲_
-
--   Новый эффект: Наносит миньонам 150% доп. урона.
+-   Перезарядка28–16 с→32–20 с
+-   Damage per Strike80–160 + 60% Extra Physical Attack + (4 + 0.7% Extra Physical Attack)% of the target's Lost HP→70–130 + 60% Extra Physical Attack + (3 + 0.6% Extra Physical Attack)% of the target's Lost HP
 
 С 4 ноября 2025 года Наталья не менялась в патчах основного сервера.
 
@@ -417,4 +362,4 @@ The revamped Natalia now unlocks bush Conceal with her Ultimate. The test aims t
 
 Когда последний раз меняли Наталью?
 
-На тестовом сервере (2.2.38) проверяют новые правки.
+На тестовом сервере (2.2.42) проверяют новое ослабление.

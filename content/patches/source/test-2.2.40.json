@@ -1,0 +1,220 @@
+{
+ "server": "test",
+ "version": "2.2.40",
+ "slug": "2-2-40-advanced",
+ "title": "Patch Notes 2.2.40 — Advance Server",
+ "summary": "New hero Noctis arrives for a limited test group, and Natan, Wanwan and Masha lose part of last week’s buffs. Kalea and Sun are toned down, the Glowing Lantern test gets shorter rounds, and Bang Bang Mode moves the Golem Duel to 10 minutes and closes Physique for now.",
+ "released": "2026-12-11",
+ "sourceUpdated": "2026-12-17T13:20:35.254Z",
+ "sections": [
+  {
+   "key": "new-hero",
+   "title": "New Hero",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "new-hero-noctis",
+     "title": "Noctis",
+     "type": "new",
+     "summary": null,
+     "body": "Noctis, Remnant of Light, chains leaps, landings and enhanced Basic Attacks to stay on top of a fight. He can change direction in the air, and his Ultimate marks let him keep the leap chain going.\n[Passive – Unquenched]\nAfter dealing damage to non-minion units 3 times in total, Noctis recovers HP.\n[Skill 1 – Falling Star]\nNoctis rises into the Soaring state with more Movement Speed and can cross terrain. He picks a landing spot, deals Physical Damage there and gets an enhanced Basic Attack. Each enhanced hit lets him soar again, up to 3 times. Lethal damage during the skill puts him into a feigned death until he lands.\n[Skill 2 – Chasing Light]\nA quick dash. Used during Falling Star, it also keeps him in the air longer.\n[Ultimate – The Mist]\nAn expanding ring of mist deals Physical Damage and slows, and bounces back once when it hits terrain. Enhanced Basic Attacks on marked enemy heroes use up the marks, and each one gives an extra Soaring jump after the first 3. Cast during Falling Star, it extends the Soaring time and releases the mist on landing.",
+     "link": {
+      "type": "hero",
+      "slug": "noctis",
+      "name": "Noctis"
+     },
+     "image": null
+    },
+    {
+     "id": "new-hero-new-hero-testing-rules",
+     "title": "New hero testing rules",
+     "type": "info",
+     "summary": null,
+     "body": "Testing of new heroes is no longer open to every Advance Server player. Noctis is unlocked only for randomly chosen players, and more players get access in batches over the next Advance Server patches. The test is expected to run for several weeks.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "hero-adjustments",
+   "title": "Hero Adjustments",
+   "kind": "hero-adjustments",
+   "entries": [
+    {
+     "id": "hero-adjustments-natan",
+     "title": "Natan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Getting 2 Passive stacks from skill hits made Natan too strong in the early lane. His early game drops a little; his late game stays the same.\n[Passive] (↓)\nAttack Speed per Entanglement Stack: 7.5% at all levels >> 4.5% + 0.2% * hero level\nMovement Speed per Entanglement Stack: 5% at all levels >> 3.5% + 0.1% * hero level",
+     "link": {
+      "type": "hero",
+      "slug": "natan",
+      "name": "Natan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/1fd1a61d-7805-4f93-aedd-fe16a29b8508-natan-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-wanwan",
+     "title": "Wanwan",
+     "type": "nerf",
+     "summary": null,
+     "body": "Part of the last patch's Wanwan buff is taken back.\n[Passive] (↓)\nExtra Damage When Exposing a Weakness: 20 (+ 50% Total Physical Attack) >> 65 + 5 * hero level",
+     "link": {
+      "type": "hero",
+      "slug": "wanwan",
+      "name": "Wanwan"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/3e785094-8ea7-45de-bbc2-f743011a114c-wanwan-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-kalea",
+     "title": "Kalea",
+     "type": "nerf",
+     "summary": null,
+     "body": "[Passive] (↓)\nHP Recovery: (10 + 0.2 * Hero Level)% Max HP >> (9 + 0.2 * Hero Level)% Max HP",
+     "link": {
+      "type": "hero",
+      "slug": "kalea",
+      "name": "Kalea"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/c213eee2-c1a4-4217-9774-398cea5f795b-kalea-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-sun",
+     "title": "Sun",
+     "type": "nerf",
+     "summary": null,
+     "body": "Sun's burst was a little too hard to play against.\n[Skill 3] (↓)\nThis skill no longer counts as a Basic Attack.",
+     "link": {
+      "type": "hero",
+      "slug": "sun",
+      "name": "Sun"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/321a9294-3d14-4396-b914-4bfaf7e9a49e-sun-head-icon-1242-1.png"
+    },
+    {
+     "id": "hero-adjustments-masha",
+     "title": "Masha",
+     "type": "nerf",
+     "summary": null,
+     "body": "Some of last patch's Masha buffs are taken back, and her mid-to-late-game damage goes up.\n[Passive] (↓)\nEnhanced Basic Attack Base Damage: 3.5% of the target's Max HP >> (3% + 0.1% * Hero Level) of the target's Max HP\nEnhanced Basic Attack's HP Recovery: 150 + (15 * Hero Level) >> 100 (+ 10 * Hero Level)\nNew Effect: HP recovery from the enhanced Basic Attack is reduced to 50% against non-hero units.",
+     "link": {
+      "type": "hero",
+      "slug": "masha",
+      "name": "Masha"
+     },
+     "image": "https://pub-e84afa73fae64ae686299c15286b2f7c.r2.dev/media/heroes/head-icons/959f722b-bfe9-42e1-b5d9-74a9cabb5d5d-masha-head-icon-1242-1.png"
+    }
+   ]
+  },
+  {
+   "key": "battlefield-adjustments",
+   "title": "Battlefield Adjustments",
+   "kind": "battlefield-adjustments",
+   "entries": [
+    {
+     "id": "battlefield-adjustments-glowing-lantern",
+     "title": "Glowing Lantern",
+     "type": "adjust",
+     "summary": null,
+     "body": "Battlefield effect test: rounds are shorter and the breaks between them longer.\nRound Duration: 90s >> 80s\nInterval Between Rounds: 30s >> 45s",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "system-adjustments",
+   "title": "System Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "system-adjustments-saber-skins",
+     "title": "Saber skins",
+     "type": "info",
+     "summary": null,
+     "body": "Saber’s skins are unavailable for now while they are updated to match his changed skill effects.",
+     "link": null,
+     "image": null
+    }
+   ]
+  },
+  {
+   "key": "mode-adjustments",
+   "title": "Mode Adjustments",
+   "kind": "system-adjustments",
+   "entries": [
+    {
+     "id": "mode-adjustments-bang-bang-mode",
+     "title": "Bang Bang Mode",
+     "type": "adjust",
+     "summary": null,
+     "body": "The Golem Duel now starts at the 10-minute mark.\nThe Golem has less HP.\nHeroes and their summons have a higher per-hit damage cap against the Golem.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-overdrive",
+     "title": "Bang Bang Overdrive",
+     "type": "nerf",
+     "summary": null,
+     "body": "Players get slightly less Movement Speed.\nThe extra Attack Speed after 6 minutes and from the Overdrive Core is slightly lower.\nThe note also rebalances a list of heroes in this variant. Our recording shows the list only in part; Wanwan and Harley are among the boosted heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-skill-draft",
+     "title": "Bang Bang Skill Draft",
+     "type": "adjust",
+     "summary": null,
+     "body": "The base Movement Speed bonus is lower, and an extra bonus now kicks in after 6 minutes.\nThe note also rebalances a list of heroes in this variant. Our recording shows the list only in part; Natan, Melissa and Masha are among the reduced heroes.",
+     "link": null,
+     "image": null
+    },
+    {
+     "id": "mode-adjustments-bang-bang-physique",
+     "title": "Bang Bang Physique",
+     "type": "removed",
+     "summary": null,
+     "body": "Physique is closed for now while Moonton works on its balance and gameplay.",
+     "link": null,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "natan": {
+   "passive": "Theory of Everything",
+   "skill_1": "Superposition",
+   "skill_2": "Interference!",
+   "ultimate": "Entropy?"
+  },
+  "wanwan": {
+   "passive": "Tiger Pace",
+   "skill_1": "Swallow’s Path",
+   "skill_2": "Needles in Flowers",
+   "ultimate": "Crossbow of Tang"
+  },
+  "kalea": {
+   "passive": "Surge of Life",
+   "skill_1": "Wavebreaker",
+   "skill_2": "Tidal Strike",
+   "ultimate": "Tsunami Slam"
+  },
+  "sun": {
+   "passive": "Simian God",
+   "skill_1": "Endless Variety",
+   "skill_2": "Swift Exchange",
+   "ultimate": "Instantaneous Move",
+   "skill_4": "Clone Techniques"
+  },
+  "masha": {
+   "passive": "Primal Pact",
+   "skill_1": "Feral Swipe",
+   "skill_2": "Claw Strike",
+   "ultimate": "Savage Maul"
+  }
+ }
+}

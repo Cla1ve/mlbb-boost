@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.38**4 декабря 2026_▲_Баффтестовый сервер](https://boostmlbb.ru/patches/test/2-2-38.html#wanwan)[**Патч 2.1.67**22 апреля 2026_▲_БаффНемного усилен герой на линии в начале матча.](https://boostmlbb.ru/patches/2-1-67.html#wanwan)
+[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#wanwan)
 
 ### Другие стрелки этой линии
 
@@ -269,19 +269,13 @@ D
 
 ## Изменения Ванван в патчах
 
-Тестовый серверцифры могут измениться
+#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#wanwan)16 декабря 2026_▲_Бафф
 
-#### [Патч 2.2.38](https://boostmlbb.ru/patches/test/2-2-38.html#wanwan)4 декабря 2026_▲_Бафф
-
-Wanwan gains more damage in the mid-to-late game.
+Wanwan deals more damage in the mid-to-late game.
 
 #### ![](/images/mlbb/skills/wanwan-0.webp)Пассивный · Шаг тигра_▲_
 
--   Extra damage for exposing a weakness67 + 3 × ур. героя→20 (+50% общей физической атаки)
-
-#### ![](/images/mlbb/skills/wanwan-3.webp)Ультимейт · Арбалет Тана_▲_
-
--   Total Physical Attack bonus35%→40%
+-   Extra Damage When Exposing a Weakness67 + 3 × ур. героя→63 + 7 × ур. героя
 
 #### [Патч 2.1.67](https://boostmlbb.ru/patches/2-1-67.html#wanwan)22 апреля 2026_▲_Бафф
 
@@ -372,4 +366,4 @@ Wanwan gains more damage in the mid-to-late game.
 
 Когда последний раз меняли Ванван?
 
-В патче 2.1.67 от 22 апреля 2026 года Ванван усилили. Изменения затронули характеристики, 1-й навык и 2-й навык. На тестовом сервере (2.2.38) проверяют новое усиление.
+В патче S43 (Dec 16) от 16 декабря 2026 года Ванван усилили. Изменения затронули пассивный навык.

@@ -75,7 +75,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.38**December 4, 2026_◆_Adjustedtest serverSome earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.](https://boostmlbb.ru/en/patches/test/2-2-38.html#argus)[**Patch 2.2.16**September 16, 2026_▲_BuffBased on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus.](https://boostmlbb.ru/en/patches/2-2-16.html#argus)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#argus)
 
 ### More fighters on this lane
 
@@ -316,49 +316,13 @@ Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+
 
 ## Argus patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#argus)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.38](https://boostmlbb.ru/en/patches/test/2-2-38.html#argus)December 4, 2026_◆_Adjusted
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
-Some earlier changes were reverted for further testing. The remaining adjustments align Argus with other EXP Lane heroes and give him more from higher skill levels.
+#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_▲_
 
-#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_◆_
-
--   Damage120/132/144/156/168/180 (+100% Total Physical Attack)→130/155/185/220/260/305 (+80% Total Physical Attack)
--   Attack Speed bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
-
-#### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
-
--   Base damage300/450/600→300/450/700
-
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#argus)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
-
--   Crit Chance20%–50% with hero level→30% at all levels
--   Demonic Slash damage6% of the target’s Max HP→5% of the target’s Max HP
--   Demonic Slash now slows enemies by 30% for 0.5s.
-
-#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▼_
-
--   The slow moves from this skill to Demonic Slash.
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#argus)November 19, 2026_▲_Buff
-
-#### ![](/images/mlbb/skills/argus-0.webp)Passive_◆_
-
--   Demonic Slash Damage90 (+ 25% Total Physical Attack)→6% of the target's Max HP
--   Removed the effect that ignored 30% of the target's Physical Defense.
--   Crit Chance30% at all levels→20% + 2% \* Hero Level
-
-#### ![](/images/mlbb/skills/argus-1.webp)Skill 1_▲_
-
--   Slow Effect40% for 2s→30% for 3s
-
-#### ![](/images/mlbb/skills/argus-2.webp)Skill 2_◆_
-
--   Damage120/132/144/156/168/180 (+ 100% Total Physical Attack)→130/155/185/220/260/305 (+ 80% Total Physical Attack)
--   Attack Speed Bonus30%/35%/40%/45%/50%/55%→30%/35%/41%/48%/56%/65%
+-   Damage120/132/144/156/168/180 (+ 100% Total Physical Attack)→130/150/175/205/240/280 (+ 80% Total Physical Attack)
 
 #### ![](/images/mlbb/skills/argus-3.webp)Ultimate_▲_
 
@@ -561,4 +525,4 @@ A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker
 
 When was Argus last changed?
 
-In patch 2.2.16 (September 16, 2026) Argus was buffed. The test server (2.2.38) includes a adjusted under review.
+In patch S43 (Dec 16) (December 16, 2026) Argus was buffed.

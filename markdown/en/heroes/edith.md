@@ -76,7 +76,7 @@ Mythical Glory, 7 days
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
-[**Patch 2.2.36**November 26, 2026_▼_Nerftest server](https://boostmlbb.ru/en/patches/test/2-2-36.html#edith)[**Patch 2.2.16**September 16, 2026_▲_BuffSlightly increased Edith's initiative and flexibility.](https://boostmlbb.ru/en/patches/2-2-16.html#edith)
+[**Patch S43 (Dec 16)**December 16, 2026_▲_BuffPart of the EXP Lane update: this hero’s skills gain more from each skill level.](https://boostmlbb.ru/en/patches/s43-dec-16.html#edith)
 
 ### More tanks on this lane
 
@@ -314,15 +314,9 @@ Cooldown **40 s**
 
 ## Edith patch history
 
-Test servervalues may change
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#edith)December 16, 2026_▲_Buff
 
-#### [Patch 2.2.36](https://boostmlbb.ru/en/patches/test/2-2-36.html#edith)November 26, 2026_▼_Nerf
-
-#### ![](/images/mlbb/skills/edith-3.webp)Ultimate_▼_
-
--   Cooldown40/33/26s→40/37/34s
-
-#### [Patch 2.2.34](https://boostmlbb.ru/en/patches/test/2-2-34.html#edith)November 19, 2026_▲_Buff
+Part of the EXP Lane update: this hero’s skills gain more from each skill level.
 
 #### ![](/images/mlbb/skills/edith-1.webp)Skill 1_▲_
 
@@ -330,9 +324,8 @@ Test servervalues may change
 
 #### ![](/images/mlbb/skills/edith-3.webp)Ultimate_▲_
 
--   Basic Attack Damage35/50/65 (+ 75% Total Physical Attack) (+ 25% Magic Power)→120/165/240 (+ 25% Magic Power)
+-   Basic Attack Damage35/50/65 (+ 75% Total Physical Attack) (+ 25% Magic Power)→130/160/210 (+ 25% Magic Power)
 -   Base Shield350/500/650→350/500/750
--   Cooldown40/37/34s→40/33/26s
 
 #### [Patch 2.2.16](https://boostmlbb.ru/en/patches/2-2-16.html#edith)September 16, 2026_▲_Buff
 
@@ -492,4 +485,4 @@ A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Conc
 
 When was Edith last changed?
 
-In patch 2.2.16 (September 16, 2026) Edith was buffed. The test server (2.2.36) includes a nerf under review.
+In patch S43 (Dec 16) (December 16, 2026) Edith was buffed.
