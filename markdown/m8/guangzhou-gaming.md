@@ -23,7 +23,7 @@ MCT East Asia, 3-е место
 
 Матчи на M8
 
-0–1
+0–2
 
 Титулов
 
@@ -120,7 +120,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
 
-Bo1
+0:1
 
 17 декабря, 14:10
 
@@ -292,7 +292,7 @@ Modi (линия опыта), ReCall (лес), Wolf (лес), Canoneo (лес), 
 
 Когда Guangzhou Gaming играет на M8?
 
-Следующий матч — 17 декабря в 12:10 по Москве против Titan Esports Club AR.
+Следующий матч — 17 декабря в 14:10 по Москве против Saigon Phantom.
 
 Как Guangzhou Gaming попала на M8?
 

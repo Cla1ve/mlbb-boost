@@ -59,15 +59,15 @@ language: ru
 
 4
 
-![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
 
-0–1
+1–1
 
 5
 
-![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
 
-0–1
+0–2
 
 Группа B
 
@@ -111,7 +111,7 @@ language: ru
 
 #### 17 декабря, четверг
 
-09:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**1**![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR**0** 10:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming**0**![](/images/esports/teams/lyon.webp)LYON**1** 11:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_**1** 12:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 13:10Bo1![](/images/esports/teams/lyon.webp)LYON![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 14:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 15:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 16:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/lyon.webp)LYON 17:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 18:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/lyon.webp)LYON
+09:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**1**![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR**0** 10:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming**0**![](/images/esports/teams/lyon.webp)LYON**1** 11:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_**1** 12:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR**1**![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming**0** 13:10Bo1![](/images/esports/teams/lyon.webp)LYON![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 14:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 15:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 16:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/lyon.webp)LYON 17:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_ 18:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/lyon.webp)LYON
 
 #### 18 декабря, пятница
 

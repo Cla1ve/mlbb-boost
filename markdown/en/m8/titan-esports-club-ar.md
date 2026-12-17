@@ -23,7 +23,7 @@ MPL MENA S10, place 2
 
 M8 matches
 
-0–1
+1–1
 
 ## Titan Esports Club AR roster
 
@@ -114,7 +114,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
 
-Bo1
+1:0
 
 December 17, 15:10
 
@@ -214,7 +214,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-Next: December 17 at 12:10 Moscow time against Guangzhou Gaming.
+Next: December 17 at 15:10 Moscow time against Team Yandex.
 
 How did Titan Esports Club AR qualify for M8?
 

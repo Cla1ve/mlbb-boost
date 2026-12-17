@@ -23,7 +23,7 @@ MCT East Asia, place 3
 
 M8 matches
 
-0–1
+0–2
 
 Titles
 
@@ -120,7 +120,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
 
-Bo1
+0:1
 
 December 17, 14:10
 
@@ -292,7 +292,7 @@ Modi (exp lane), ReCall (jungle), Wolf (jungle), Canoneo (jungle), xYing (mid), 
 
 When does Guangzhou Gaming play at M8?
 
-Next: December 17 at 12:10 Moscow time against Titan Esports Club AR.
+Next: December 17 at 14:10 Moscow time against Saigon Phantom.
 
 How did Guangzhou Gaming qualify for M8?
 

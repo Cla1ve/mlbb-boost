@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:40:19Z",
+ "updated": "2026-12-17T10:27:21Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -136,7 +136,7 @@
       "games": [
        {
         "w": 2,
-        "len": "",
+        "len": "11:54",
         "picks": [
          [
           "uranus",
@@ -178,10 +178,52 @@
       "bo": 1,
       "a": "titan esports club ar",
       "b": "guangzhou gaming",
-      "score": null,
-      "winner": 0,
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
       "at": "2026-12-17T16:10:00+07:00",
-      "day": "2026-12-17"
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 1,
+        "len": "15:37",
+        "picks": [
+         [
+          "freya",
+          "aulus",
+          "xavier",
+          "harith",
+          "atlas"
+         ],
+         [
+          "benedetta",
+          "baxia",
+          "lylia",
+          "kimmy",
+          "kalea"
+         ]
+        ],
+        "bans": [
+         [
+          "carmilla",
+          "hirara",
+          "phove",
+          "esme",
+          "lukas"
+         ],
+         [
+          "marcel",
+          "uranus",
+          "clint",
+          "melissa",
+          "lance"
+         ]
+        ],
+        "vod": ""
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M5",
@@ -191,7 +233,46 @@
       "score": null,
       "winner": 0,
       "at": "2026-12-17T17:10:00+07:00",
-      "day": "2026-12-17"
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 0,
+        "len": "",
+        "picks": [
+         [
+          "barats",
+          "yss",
+          "xavier",
+          "harith",
+          "belerick"
+         ],
+         [
+          "valir",
+          "aulus",
+          "kimmy",
+          "clint",
+          "kalea"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "freya",
+          "melissa",
+          "uranus",
+          "arlott"
+         ],
+         [
+          "fanny",
+          "lylia",
+          "hirara",
+          "suyou",
+          "lance"
+         ]
+        ],
+        "vod": ""
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M6",
