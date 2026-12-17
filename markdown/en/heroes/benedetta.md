@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.16% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.2%
+51.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 ### Who counters Benedetta
 
-[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### Who Benedetta counters
 
@@ -408,7 +408,7 @@ This is not just a battle between her and the Abyss, it is also a war between he
 
 Who counters Benedetta in MLBB?
 
-Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Ixia and Atlas.
+Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Atlas and Ixia.
 
 How do you play Benedetta?
 
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-51.16% at Mythical Glory over the last 7 days and 51.92% across all ranks over 30 days, as of 16 December 2026.
+51.07% at Mythical Glory over the last 7 days and 51.90% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.3%) and wins 51.2%.
+Tier D, #94 of 133 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.4%) and wins 51.1%.
 
 What is the best build for Benedetta?
 

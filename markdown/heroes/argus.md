@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,39% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,36% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -458,7 +458,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 ### Кого контрит Аргус
 
-[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Аргус выигрывает чаще
 
@@ -545,7 +545,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Какой процент побед у Аргуса сейчас?
 
-57,39% в Мифической славе за последние 7 дней и 57,19% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+57,36% в Мифической славе за последние 7 дней и 57,20% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -553,7 +553,7 @@ Some earlier changes were reverted for further testing. The remaining adjustment
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 0,9%) и выигрывает 57,4%.
+Тир C, 63-е место из 133 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,0% матчей (бан 0,9%) и выигрывает 57,4%.
 
 Какая сборка на Аргуса лучшая?
 

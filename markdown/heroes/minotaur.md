@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 54,05% побед, тир B."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 54,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -13,11 +13,11 @@ language: ru
 
 B
 
-![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
+![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/exp.webp)Линия опытав турнирах
 
 Победы
 
-54,0%
+54,1%
 
 Выбор
 
@@ -31,7 +31,7 @@ B
 
 -   [**№26**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№7**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№7**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ B
 1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **54,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **53,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -391,15 +391,15 @@ B
 
 Какой процент побед у Минотавра сейчас?
 
-54,05% в Мифической славе за последние 7 дней и 54,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+54,08% в Мифической славе за последние 7 дней и 54,10% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
-Танк и поддержка, играет в роуме.
+Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (26%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир B, 26-е место из 133 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 26,7% игр; в Мифической славе за 7 дней герой попадает в драфт 22,1% матчей (бан 10,3%) и выигрывает 54,0%.
+Тир B, 26-е место из 133 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 26,7% игр; в Мифической славе за 7 дней герой попадает в драфт 22,0% матчей (бан 10,3%) и выигрывает 54,1%.
 
 Какая сборка на Минотавра лучшая?
 

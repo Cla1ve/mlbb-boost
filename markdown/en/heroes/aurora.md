@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 48.98% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 49.03% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -517,7 +517,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-48.98% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 16 December 2026.
+49.03% at Mythical Glory over the last 7 days and 48.70% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Aurora play?
 

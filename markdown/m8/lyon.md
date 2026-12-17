@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCT Americas, 2-е место
 
+Матчи на M8
+
+1–0
+
 ## Состав LYON
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
@@ -57,7 +61,7 @@ MCT Americas, 2-е место
 
     Kisler
 
-    Соединенные Штаты
+    Kisler Ganash Ayso Esperanza · Соединенные Штаты
 
     В команде с сентябрь 2026
 
@@ -65,7 +69,7 @@ MCT Americas, 2-е место
 
     Mitsuke
 
-    Соединенные Штаты
+    Mark Joshua Cabansag · Соединенные Штаты
 
     В команде с сентябрь 2026
 
@@ -73,7 +77,7 @@ MCT Americas, 2-е место
 
     Merlin
 
-    Соединенные Штаты
+    Donn Joshua Camacho Palado · Соединенные Штаты
 
     В команде с сентябрь 2026
 
@@ -102,7 +106,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)
 
-Bo1
+1:0
 
 17 декабря, 13:10
 
@@ -220,7 +224,7 @@ RR (линия опыта), bestplayer1 (лес), Coleen (мид), Kisler (ли�
 
 Когда LYON играет на M8?
 
-Следующий матч — 17 декабря в 10:10 по Москве против Guangzhou Gaming.
+Следующий матч — 17 декабря в 13:10 по Москве против Team Yandex.
 
 Как LYON попала на M8?
 

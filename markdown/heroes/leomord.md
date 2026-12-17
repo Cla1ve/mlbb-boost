@@ -30,7 +30,7 @@ C
 Мифическая слава, 7 дней
 
 -   [**№62**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№12**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Леоморда[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -329,7 +329,7 @@ C
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### С кем Леоморд выигрывает чаще
 
@@ -438,7 +438,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 50,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,12% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 

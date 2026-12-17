@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№118**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№32**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№31**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№40**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ D
 
 1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 

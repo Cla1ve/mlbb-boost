@@ -1,6 +1,6 @@
 ---
 title: "Joy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 50.29% win rate, tier D."
+description: "Joy in Mobile Legends: ranked build, skill combos, how to play and who counters Joy. Assassin, 50.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/joy.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.3%
+50.2%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#97**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#24**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#23**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **46.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -288,7 +288,7 @@ This skill unlocks when Joy acquires Beat Energy. Casting this skill with 3 Beat
 
 ### Who Joy counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Best teammates for Joy
 
@@ -397,7 +397,7 @@ Level "Meow, Rhythm of Joy!" first and take the ultimate whenever it is availabl
 
 What is Joy’s win rate right now?
 
-50.29% at Mythical Glory over the last 7 days and 49.57% across all ranks over 30 days, as of 16 December 2026.
+50.22% at Mythical Glory over the last 7 days and 49.59% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Joy play?
 
@@ -405,7 +405,7 @@ Assassin, played in the jungle.
 
 Is Joy strong in the current meta?
 
-Tier D, #97 of 133 heroes and #22 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.8%) and wins 50.3%.
+Tier D, #97 of 133 heroes and #22 among assassins. In professional games over the last month Joy is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.8%) and wins 50.2%.
 
 What is the best build for Joy?
 

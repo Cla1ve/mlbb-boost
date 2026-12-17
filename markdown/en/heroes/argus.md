@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.39% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.36% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -458,7 +458,7 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who Argus counters
 
-[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Argus
 
@@ -545,7 +545,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.39% at Mythical Glory over the last 7 days and 57.19% across all ranks over 30 days, as of 16 December 2026.
+57.36% at Mythical Glory over the last 7 days and 57.20% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Argus play?
 
@@ -553,7 +553,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.9%) and wins 57.4%.
+Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.9%) and wins 57.4%.
 
 What is the best build for Argus?
 

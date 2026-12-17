@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.14% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.1%
+47.2%
 
 Pick rate
 
@@ -344,7 +344,7 @@ New: Damage Dealt -6%
 
 ### Who Lapu-Lapu counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
 
 ### Best teammates for Lapu-Lapu
 
@@ -415,7 +415,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.14% at Mythical Glory over the last 7 days and 47.70% across all ranks over 30 days, as of 16 December 2026.
+47.16% at Mythical Glory over the last 7 days and 47.69% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -423,7 +423,7 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.2%.
 
 What is the best build for Lapu-Lapu?
 

@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,04% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,00% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -32,7 +32,7 @@ B
 -   [**№34**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№10**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ B
 
 1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -271,7 +271,7 @@ B
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Гатоткача выигрывает чаще
 
@@ -312,7 +312,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,04% в Мифической славе за последние 7 дней и 45,56% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+44,00% в Мифической славе за последние 7 дней и 45,55% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 

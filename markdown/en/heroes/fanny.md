@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.44% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.25% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-42.4%
+42.3%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#21**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
@@ -282,7 +282,7 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Who Fanny counters
 
@@ -333,7 +333,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Yve, Gloo, Granger, Clint and Kimmy.
+Over the last 30 days the toughest opponents are Gloo, Yve, Granger, Clint and Kimmy.
 
 How do you play Fanny?
 
@@ -341,7 +341,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.44% at Mythical Glory over the last 7 days and 42.81% across all ranks over 30 days, as of 16 December 2026.
+42.25% at Mythical Glory over the last 7 days and 42.77% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Fanny play?
 
@@ -349,7 +349,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.5% of matches (banned in 1.8%) and wins 42.4%.
+Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 1.8%) and wins 42.3%.
 
 What is the best build for Fanny?
 

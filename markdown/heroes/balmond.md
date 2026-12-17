@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,46% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,48% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№35**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№34**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ D
 1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бальмонда[Все контрпики](https://boostmlbb.ru/#draft)
@@ -394,7 +394,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,46% в Мифической славе за последние 7 дней и 46,44% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+45,48% в Мифической славе за последние 7 дней и 46,44% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 

@@ -21,6 +21,10 @@ Qualified
 
 MCT SEA, place 4
 
+M8 matches
+
+1–1
+
 Titles
 
 3
@@ -114,7 +118,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)
 
-Bo1
+1:0
 
 December 17, 11:10
 
@@ -122,7 +126,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
 
-Bo1
+0:1
 
 December 17, 14:10
 
@@ -280,7 +284,7 @@ Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (
 
 When does Saigon Phantom play at M8?
 
-Next: December 17 at 09:10 Moscow time against Titan Esports Club AR.
+Next: December 17 at 14:10 Moscow time against Guangzhou Gaming.
 
 How did Saigon Phantom qualify for M8?
 

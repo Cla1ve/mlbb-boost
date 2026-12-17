@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCT SEA, 4-е место
 
+Матчи на M8
+
+1–1
+
 Титулов
 
 3
@@ -114,7 +118,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
 
-Bo1
+1:0
 
 17 декабря, 11:10
 
@@ -122,7 +126,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/m8/team-yandex.html)
 
-Bo1
+0:1
 
 17 декабря, 14:10
 
@@ -280,7 +284,7 @@ Meow (линия опыта), HHN (линия опыта), Jowga (лес), Heheh
 
 Когда Saigon Phantom играет на M8?
 
-Следующий матч — 17 декабря в 09:10 по Москве против Titan Esports Club AR.
+Следующий матч — 17 декабря в 14:10 по Москве против Guangzhou Gaming.
 
 Как Saigon Phantom попала на M8?
 

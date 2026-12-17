@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.30% win rate, tier C."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.3%
+51.4%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-14.2%
+13.7%
 
 Mythical Glory, 7 days
 
 -   [**#46**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#10**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#10**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -455,7 +455,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.30% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 16 December 2026.
+51.39% at Mythical Glory over the last 7 days and 50.82% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lukas play?
 
@@ -463,7 +463,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier C, #46 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 21.3% of matches (banned in 14.2%) and wins 51.3%.
+Tier C, #46 of 133 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 20.7% of matches (banned in 13.7%) and wins 51.4%.
 
 What is the best build for Lukas?
 

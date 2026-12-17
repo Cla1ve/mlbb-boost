@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,51% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,52% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -68,8 +68,8 @@ D
 ### Кто контрит Иксию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
@@ -315,7 +315,7 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Иксия
 
@@ -402,7 +402,7 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Фредрин.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Флорин, Лолита, Циклоп и Фредрин.
 
 Как играть за Иксию?
 
@@ -410,7 +410,7 @@ D
 
 Какой процент побед у Иксии сейчас?
 
-50,51% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -418,7 +418,7 @@ D
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 85-е место из 133 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,6%) и выигрывает 50,5%.
+Тир D, 85-е место из 133 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,6%) и выигрывает 50,5%.
 
 Какая сборка на Иксию лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.89% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.9%
+1.0%
 
 Mythical Glory, 7 days
 
 -   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#24**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -301,7 +301,7 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Johnson
 
@@ -390,7 +390,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-47.89% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 16 December 2026.
+47.87% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Johnson play?
 
@@ -398,7 +398,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #98 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 0.9%) and wins 47.9%.
+Tier D, #98 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 1.0%) and wins 47.9%.
 
 What is the best build for Johnson?
 

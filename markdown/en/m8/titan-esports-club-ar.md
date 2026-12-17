@@ -21,6 +21,10 @@ Qualified
 
 MPL MENA S10, place 2
 
+M8 matches
+
+0–1
+
 ## Titan Esports Club AR roster
 
 -   ![](/images/mlbb/filters/exp.webp)EXP Lane
@@ -102,7 +106,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo1
+0:1
 
 December 17, 12:10
 
@@ -210,7 +214,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-Next: December 17 at 09:10 Moscow time against Saigon Phantom.
+Next: December 17 at 12:10 Moscow time against Guangzhou Gaming.
 
 How did Titan Esports Club AR qualify for M8?
 

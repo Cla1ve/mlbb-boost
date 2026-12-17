@@ -21,6 +21,10 @@ Qualified
 
 MCT Americas, place 2
 
+M8 matches
+
+1–0
+
 ## LYON roster
 
 -   ![](/images/mlbb/filters/exp.webp)EXP Lane
@@ -57,7 +61,7 @@ MCT Americas, place 2
 
     Kisler
 
-    United States
+    Kisler Ganash Ayso Esperanza · United States
 
     Joined September 2026
 
@@ -65,7 +69,7 @@ MCT Americas, place 2
 
     Mitsuke
 
-    United States
+    Mark Joshua Cabansag · United States
 
     Joined September 2026
 
@@ -73,7 +77,7 @@ MCT Americas, place 2
 
     Merlin
 
-    United States
+    Donn Joshua Camacho Palado · United States
 
     Joined September 2026
 
@@ -102,7 +106,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
 
-Bo1
+1:0
 
 December 17, 13:10
 
@@ -220,7 +224,7 @@ RR (exp lane), bestplayer1 (jungle), Coleen (mid), Kisler (gold lane), Mitsuke (
 
 When does LYON play at M8?
 
-Next: December 17 at 10:10 Moscow time against Guangzhou Gaming.
+Next: December 17 at 13:10 Moscow time against Team Yandex.
 
 How did LYON qualify for M8?
 

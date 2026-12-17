@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.02% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.03% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -62,16 +62,16 @@ Mythical Glory, 7 days
 1.  **47.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Clint[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -337,7 +337,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Clint
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Clint counters
 
@@ -402,7 +402,7 @@ He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
 Who counters Clint in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Lunox, Belerick and Baxia.
+Over the last 30 days the toughest opponents are Lolita, Karina, Baxia, Lunox and Belerick.
 
 How do you play Clint?
 
@@ -410,7 +410,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.02% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 16 December 2026.
+50.03% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Clint play?
 
@@ -418,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.5%) and wins 50.0%.
+Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Clint?
 

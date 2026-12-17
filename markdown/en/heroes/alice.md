@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#15**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#5**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#5**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#3**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -305,7 +305,7 @@ New: Damage Dealt -6%
 
 ### Who counters Alice
 
-[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### Who Alice counters
 
@@ -376,7 +376,7 @@ Love and hatred are long dead; only power and desire can forge eternity.
 
 Who counters Alice in MLBB?
 
-Over the last 30 days the toughest opponents are Chip, Gloo, Tigreal, Phoveus and Atlas.
+Over the last 30 days the toughest opponents are Chip, Gloo, Tigreal, Phoveus and Khufra.
 
 How do you play Alice?
 
@@ -384,7 +384,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.22% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 16 December 2026.
+50.22% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Alice play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.08% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.12% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -32,7 +32,7 @@ Mythical Glory, 7 days
 -   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#18**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
@@ -324,7 +324,7 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 ### Who Hilda counters
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
 ### Best teammates for Hilda
 
@@ -393,7 +393,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.08% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 16 December 2026.
+49.12% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Hilda play?
 
@@ -401,7 +401,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 6.3%) and wins 49.1%.
+Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 6.3%) and wins 49.1%.
 
 What is the best build for Hilda?
 

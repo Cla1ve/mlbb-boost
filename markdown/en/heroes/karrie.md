@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.69% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -360,7 +360,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.69% at Mythical Glory over the last 7 days and 49.37% across all ranks over 30 days, as of 16 December 2026.
+49.72% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Karrie play?
 
@@ -368,7 +368,7 @@ Marksman, played in the Gold Lane.
 
 Is Karrie strong in the current meta?
 
-Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.8%) and wins 49.7%.
+Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.8%) and wins 49.7%.
 
 What is the best build for Karrie?
 

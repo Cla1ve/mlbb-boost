@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.33% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.27% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#39**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#9**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#11**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.1%**![](/images/ranks/Legend.webp)Legend
-3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -425,7 +425,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.33% at Mythical Glory over the last 7 days and 48.32% across all ranks over 30 days, as of 16 December 2026.
+48.27% at Mythical Glory over the last 7 days and 48.30% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Harley play?
 

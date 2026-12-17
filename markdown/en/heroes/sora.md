@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.64% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.69% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -17,11 +17,11 @@ B
 
 Win rate
 
-49.6%
+49.7%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.6%**![](/images/ranks/Epic.webp)Epic
+1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -355,6 +355,10 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 [![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
+### Who Sora counters
+
+[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+
 ### Best teammates for Sora
 
 Win rate gain with this hero on the team, 30 days.
@@ -444,7 +448,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.64% at Mythical Glory over the last 7 days and 49.41% across all ranks over 30 days, as of 16 December 2026.
+49.69% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Sora play?
 
@@ -452,7 +456,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 3.6%) and wins 49.6%.
+Tier B, #35 of 133 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.6%) and wins 49.7%.
 
 What is the best build for Sora?
 

@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.46% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.48% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#129**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#35**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#34**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#43**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **46.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.2%**![](/images/ranks/Legend.webp)Legend
 3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Balmond[All counters](https://boostmlbb.ru/#draft)
@@ -394,7 +394,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.46% at Mythical Glory over the last 7 days and 46.44% across all ranks over 30 days, as of 16 December 2026.
+45.48% at Mythical Glory over the last 7 days and 46.44% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Balmond play?
 

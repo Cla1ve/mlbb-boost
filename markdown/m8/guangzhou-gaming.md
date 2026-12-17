@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCT East Asia, 3-е место
 
+Матчи на M8
+
+0–1
+
 Титулов
 
 3
@@ -108,7 +112,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/m8/lyon.html)
 
-Bo1
+0:1
 
 17 декабря, 12:10
 
@@ -288,7 +292,7 @@ Modi (линия опыта), ReCall (лес), Wolf (лес), Canoneo (лес), 
 
 Когда Guangzhou Gaming играет на M8?
 
-Следующий матч — 17 декабря в 10:10 по Москве против LYON.
+Следующий матч — 17 декабря в 12:10 по Москве против Titan Esports Club AR.
 
 Как Guangzhou Gaming попала на M8?
 

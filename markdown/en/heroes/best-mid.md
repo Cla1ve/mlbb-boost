@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Zhuxin, Kimmy and Eudora lead the mid laners right now. Zhuxin wins 49.8% of Mythical Glory games over 7 days and is banned in 0.4% of them. The list has 30 heroes, 6 of them in tier S or A.
+Zhuxin, Kimmy and Eudora lead the mid laners right now. Zhuxin wins 49.9% of Mythical Glory games over 7 days and is banned in 0.4% of them. The list has 30 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ A
 
 Win rate
 
-49.8%
+49.9%
 
 Pick rate
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.6%
+50.7%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-30.6%
+30.5%
 
 [
 
@@ -203,7 +203,7 @@ Pro
 
 A
 
-49.8%
+49.9%
 
 0.2%
 
@@ -223,7 +223,7 @@ A
 
 0.5%
 
-57.1%
+57.2%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-50.6%
+50.7%
 
 1.6%
 
-30.6%
+30.5%
 
-35.6%
+35.5%
 
 4
 
@@ -245,7 +245,7 @@ A
 
 A
 
-48.2%
+48.1%
 
 1.3%
 
@@ -287,7 +287,7 @@ A
 
 B
 
-53.2%
+53.3%
 
 1.3%
 
@@ -301,7 +301,7 @@ B
 
 B
 
-43.8%
+43.7%
 
 0.2%
 
@@ -319,7 +319,7 @@ B
 
 0.6%
 
-36.2%
+36.3%
 
 9.3%
 
@@ -333,7 +333,7 @@ B
 
 0.7%
 
-7.3%
+7.2%
 
 14.7%
 
@@ -347,7 +347,7 @@ C
 
 0.9%
 
-2.1%
+2.2%
 
 13.8%
 
@@ -357,7 +357,7 @@ C
 
 B
 
-50.9%
+50.7%
 
 0.1%
 
@@ -375,7 +375,7 @@ C
 
 2.4%
 
-3.2%
+3.3%
 
 4.8%
 
@@ -385,7 +385,7 @@ C
 
 C
 
-47.9%
+47.8%
 
 1.2%
 
@@ -399,7 +399,7 @@ C
 
 C
 
-50.6%
+50.7%
 
 0.7%
 
@@ -417,7 +417,7 @@ D
 
 1.2%
 
-2.0%
+2.1%
 
 0.1%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-51.0%
+50.9%
 
 0.9%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50.7%
+50.8%
 
 0.9%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-46.8%
+46.7%
 
 0.2%
 
@@ -525,9 +525,9 @@ D
 
 D
 
-50.9%
+50.8%
 
-0.4%
+0.5%
 
 0.1%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50.3%
+50.2%
 
 0.1%
 
@@ -636,7 +636,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 2.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
 3.  [![](/images/heroes/zhask.webp)Zhask53.5%](https://boostmlbb.ru/en/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
-5.  [![](/images/heroes/cyclops.webp)Cyclops52.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
+5.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
 6.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Who beats mid laners
@@ -654,7 +654,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 16 December 2026.
+Zhuxin: tier A, 49.9% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 16 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -662,7 +662,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (36.2%), Eudora (30.6%) and Rafaela (7.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (36.3%), Eudora (30.5%) and Rafaela (7.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 

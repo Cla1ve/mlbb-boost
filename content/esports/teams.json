@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:38:44Z",
+ "updated": "2026-12-17T08:40:16Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -7618,7 +7618,7 @@
    "roster": [
     {
      "nick": "RR",
-     "page": "RR",
+     "page": "RR (Canadian player)",
      "country": "CA",
      "name": "",
      "position": "EXP Lane",
@@ -7644,7 +7644,7 @@
      "nick": "Kisler",
      "page": "Kisler",
      "country": "US",
-     "name": "",
+     "name": "Kisler Ganash Ayso Esperanza",
      "position": "Gold Lane",
      "joined": "2026-09-05"
     },
@@ -7652,7 +7652,7 @@
      "nick": "Mitsuke",
      "page": "Mitsuke",
      "country": "US",
-     "name": "",
+     "name": "Mark Joshua Cabansag",
      "position": "Gold Lane",
      "joined": "2026-09-12"
     },
@@ -7660,7 +7660,7 @@
      "nick": "Merlin",
      "page": "Merlin",
      "country": "US",
-     "name": "",
+     "name": "Donn Joshua Camacho Palado",
      "position": "Roamer",
      "joined": "2026-09-05"
     },
@@ -7987,20 +7987,20 @@
      "joined": "2026-08-25"
     },
     {
+     "nick": "Orb1t",
+     "page": "Orb1t",
+     "country": "RU",
+     "name": "",
+     "position": "Jungler",
+     "joined": "2026-10-08"
+    },
+    {
      "nick": "ONESHOT",
      "page": "ONESHOT",
      "country": "RU",
      "name": "Alexander Sharkov",
      "position": "Jungler (Stand-in)",
      "joined": "2026-11-02"
-    },
-    {
-     "nick": "Orb1t",
-     "page": "Orb1t",
-     "country": "RU",
-     "name": "",
-     "position": "Jungler",
-     "joined": "2026-12-16"
     },
     {
      "nick": "Bober",

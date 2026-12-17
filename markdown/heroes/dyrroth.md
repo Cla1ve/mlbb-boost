@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,11% побед, тир C."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,14% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -30,7 +30,6 @@ C
 Мифическая слава, 7 дней
 
 -   [**№57**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -68,8 +67,8 @@ C
 
 ### Кто контрит Дариуса[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
@@ -341,7 +340,7 @@ C
 
 ### Кто контрит Дариуса
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Дариус
 
@@ -410,7 +409,7 @@ C
 
 Кто контрит Дариуса в MLBB?
 
-За последние 30 дней Дариуса чаще всего обыгрывают Эсмеральда, Уранус, Алиса, Бруно и Валентина.
+За последние 30 дней Дариуса чаще всего обыгрывают Уранус, Эсмеральда, Алиса, Бруно и Валентина.
 
 Как играть за Дариуса?
 
@@ -418,7 +417,7 @@ C
 
 Какой процент побед у Дариуса сейчас?
 
-51,11% в Мифической славе за последние 7 дней и 49,49% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,14% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Дариуса?
 
@@ -426,7 +425,7 @@ C
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир C, 57-е место из 133 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 1,1%) и выигрывает 51,1%.
+Тир C, 57-е место из 133 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,7% матчей (бан 1,1%) и выигрывает 51,1%.
 
 Какая сборка на Дариуса лучшая?
 

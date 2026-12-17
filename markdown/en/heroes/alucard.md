@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#118**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#31**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 

@@ -1,6 +1,6 @@
 ---
 title: "Грок MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грок, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грока. Танк и боец, 45,90% побед, тир D."
+description: "Грок, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грока. Танк и боец, 45,80% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/grock.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,9%
+45,8%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№21**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№22**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ D
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,8 +72,8 @@ D
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -292,7 +292,7 @@ D
 
 ### Кто контрит Грока
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### Кого контрит Грок
 
@@ -347,7 +347,7 @@ D
 
 Кто контрит Грока в MLBB?
 
-За последние 30 дней Грока чаще всего обыгрывают Джонсон, Лейла, Инь, Дигги и Одетта.
+За последние 30 дней Грока чаще всего обыгрывают Джонсон, Лейла, Инь, Одетта и Дигги.
 
 Как играть за Грока?
 
@@ -355,7 +355,7 @@ D
 
 Какой процент побед у Грока сейчас?
 
-45,90% в Мифической славе за последние 7 дней и 46,83% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+45,80% в Мифической славе за последние 7 дней и 46,82% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Грока?
 
@@ -363,7 +363,7 @@ D
 
 Стоит ли брать Грока в текущей мете?
 
-Тир D, 82-е место из 133 героев и 15-е среди танков. В турнирах за последний месяц Грока берут или банят в 2,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,6%) и выигрывает 45,9%.
+Тир D, 84-е место из 133 героев и 15-е среди танков. В турнирах за последний месяц Грока берут или банят в 2,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,6%) и выигрывает 45,8%.
 
 Какая сборка на Грока лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,50% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,51% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -25,14 +25,14 @@ S
 
 Баны
 
-59,0%
+58,7%
 
 Мифическая слава, 7 дней
 
 -   [**№1**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№1**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№1**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№1**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -357,7 +357,7 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 ### Кого контрит Маша
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Маша выигрывает чаще
 
@@ -402,15 +402,15 @@ Masha gets stronger early and mid-game combat and slightly weaker late-game perf
 
 Какой процент побед у Маши сейчас?
 
-59,50% в Мифической славе за последние 7 дней и 58,70% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+59,51% в Мифической славе за последние 7 дней и 58,72% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
-Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (84%) — доля от всех выходов героя за 60 дней.
+Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (82%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 65,0% матчей (бан 59,0%) и выигрывает 59,5%.
+Тир S, 1-е место из 133 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 98,6% игр; в Мифической славе за 7 дней герой попадает в драфт 64,7% матчей (бан 58,7%) и выигрывает 59,5%.
 
 Какая сборка на Машу лучшая?
 

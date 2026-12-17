@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,35% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,38% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -25,7 +25,7 @@ B
 
 Баны
 
-1,0%
+1,1%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ B
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Броуди[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -312,7 +312,7 @@ B
 
 ### Кто контрит Броуди
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### С кем Броуди выигрывает чаще
 
@@ -405,7 +405,7 @@ B
 
 Кто контрит Броуди в MLBB?
 
-За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Джой.
+За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Хелкарт.
 
 Как играть за Броуди?
 
@@ -413,7 +413,7 @@ B
 
 Какой процент побед у Броуди сейчас?
 
-50,35% в Мифической славе за последние 7 дней и 50,04% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,38% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -421,7 +421,7 @@ B
 
 Стоит ли брать Броуди в текущей мете?
 
-Тир B, 38-е место из 133 героев и 6-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 18,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,0%) и выигрывает 50,4%.
+Тир B, 38-е место из 133 героев и 6-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 18,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 1,1%) и выигрывает 50,4%.
 
 Какая сборка на Броуди лучшая?
 

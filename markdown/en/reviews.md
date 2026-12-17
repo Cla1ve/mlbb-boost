@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1385 Reviews
+1388 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1385 published reviews with screenshots
+1388 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,59 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1385 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1388 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+M
+
+Booster
+
+Mitsu
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Epic.webp)Эпик II, 3⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+все быстро и очень круто!!!
+
+Time2ч 6м после оплаты
+
+16 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2415)
+
+B
+
+Booster
+
+britanskiy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда III, 1⭐
+
+Очень быстро все сделали, с отличными оценками
+
+Time3ч 45м после оплаты
+
+16 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2413)
 
 K
 
@@ -1578,59 +1630,3 @@ Time8ч 47м после оплаты
 21 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2276)
-
-Я
-
-Booster
-
-Ясик
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 180⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 185⭐
-
-Очень вежливый тащер, просто порвал всех, невероятный бустер, берите смело
-
-HeroХарли
-
-Time1ч 31м после оплаты
-
-20 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2275)
-
-M
-
-Booster
-
-metaldemon
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 157⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 168⭐
-
-Отличная работа, приятный и общительный бустер, доволен
-
-HeroХарли нолан
-
-Time4ч 34м после оплаты
-
-19 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2272)

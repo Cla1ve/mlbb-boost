@@ -55,7 +55,7 @@ language: ru
 
 На герое 125 ₽/⭐
 
-В пати 200 ₽/⭐
+В пати 195 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=epic-5&fs=1)
 
@@ -63,13 +63,13 @@ language: ru
 
 ### Легенда
 
-Стандарт 115 ₽/⭐
+Стандарт 110 ₽/⭐
 
 На роли 125 ₽/⭐
 
-На герое 140 ₽/⭐
+На герое 135 ₽/⭐
 
-В пати 225 ₽/⭐
+В пати 220 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1)
 
@@ -83,7 +83,7 @@ language: ru
 
 На герое235 ₽/победа
 
-В пати465 ₽/победа
+В пати460 ₽/победа
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html)
 
@@ -97,7 +97,7 @@ language: ru
 
 На герое 165 ₽/⭐
 
-В пати 335 ₽/⭐
+В пати 330 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=0)
 
@@ -111,7 +111,7 @@ language: ru
 
 На герое 180 ₽/⭐
 
-В пати 360 ₽/⭐
+В пати 350 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25)
 

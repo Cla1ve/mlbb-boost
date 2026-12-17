@@ -42,33 +42,33 @@ W–L
 
 1
 
-![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom
+![](/images/esports/teams/lyon.webp)LYON
 
-0–0
+1–0
 
 2
 
-![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
 
-0–0
+1–0
 
 3
 
-![](/images/esports/teams/lyon.webp)LYON
+![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom
 
-0–0
+1–1
 
 4
 
-![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
 
-0–0
+0–1
 
 5
 
-![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
+![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
 
-0–0
+0–1
 
 Group B
 
@@ -112,7 +112,7 @@ W–L
 
 #### Thursday, December 17
 
-09:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR 10:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/lyon.webp)LYON 11:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 12:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 13:10Bo1![](/images/esports/teams/lyon.webp)LYON![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 14:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 15:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 16:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/lyon.webp)LYON 17:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 18:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/lyon.webp)LYON
+09:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**1**![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR**0** 10:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming**0**![](/images/esports/teams/lyon.webp)LYON**1** 11:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_**1** 12:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 13:10Bo1![](/images/esports/teams/lyon.webp)LYON![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 14:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming 15:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 16:10Bo1![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/lyon.webp)LYON 17:10Bo1![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_ 18:10Bo1![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR![](/images/esports/teams/lyon.webp)LYON
 
 #### Friday, December 18
 
@@ -276,7 +276,7 @@ Match details
 
 ## The meta before M8
 
-Picked or banned by professional teams: share of 1042 tournament games over 30 days. [Tier list](https://boostmlbb.ru/en/heroes/)
+Picked or banned by professional teams: share of 1037 tournament games over 30 days. [Tier list](https://boostmlbb.ru/en/heroes/)
 
 [![](/images/heroes/masha.webp)**Masha**99% · tier S](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/freya.webp)**Freya**90% · tier S](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**86% · tier S](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/kalea.webp)**Kalea**80% · tier S](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/atlas.webp)**Atlas**78% · tier S](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/nolan.webp)**Nolan**76% · tier S](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/esmeralda.webp)**Esmeralda**75% · tier S](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/aulus.webp)**Aulus**72% · tier S](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**71% · tier S](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**69% · tier A](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/paquito.webp)**Paquito**68% · tier S](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/carmilla.webp)**Carmilla**66% · tier S](https://boostmlbb.ru/en/heroes/carmilla.html)
 

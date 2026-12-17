@@ -1,6 +1,6 @@
 ---
 title: "Хелкарт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,49% побед, тир D."
+description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/helcurt.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,5%
+46,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№103**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№25**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№25**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Хелкарт
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ### С кем Хелкарт выигрывает чаще
 
@@ -387,7 +387,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-46,49% в Мифической славе за последние 7 дней и 47,83% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+46,41% в Мифической славе за последние 7 дней и 47,81% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -395,7 +395,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 102-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 3,1%) и выигрывает 46,5%.
+Тир D, 103-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 3,1%) и выигрывает 46,4%.
 
 Какая сборка на Хелкарта лучшая?
 

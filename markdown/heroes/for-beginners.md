@@ -193,7 +193,7 @@ C
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
 1.  [![](/images/heroes/hilda.webp)Хильда54,3%](https://boostmlbb.ru/heroes/hilda.html)
-2.  [![](/images/heroes/masha.webp)Маша54,0%](https://boostmlbb.ru/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Маша53,9%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minsitthar.webp)Минситтар53,8%](https://boostmlbb.ru/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Сильвана52,3%](https://boostmlbb.ru/heroes/silvanna.html)
 
@@ -280,7 +280,7 @@ C
 
 10
 
-54,5%
+54,6%
 
 54,5%
 
@@ -414,7 +414,7 @@ C
 
 51,9%
 
-51,3%
+51,2%
 
 0,3%
 
@@ -424,7 +424,7 @@ C
 
 30
 
-51,1%
+51,2%
 
 51,5%
 
@@ -454,27 +454,15 @@ C
 
 0,3%
 
-[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
-
-боец
-
-30
-
-51,9%
-
-50,5%
-
-0,3%
-
 [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 танк, боец
 
 20
 
-50,9%
+50,8%
 
-51,5%
+51,6%
 
 0,3%
 
@@ -489,6 +477,18 @@ C
 51,8%
 
 1,6%
+
+[![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+
+боец
+
+30
+
+51,8%
+
+50,5%
+
+0,2%
 
 [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
@@ -508,9 +508,9 @@ C
 
 20
 
-50,4%
+50,5%
 
-51,2%
+51,1%
 
 0,5%
 
@@ -548,7 +548,7 @@ C
 
 50,1%
 
-0,7%
+0,6%
 
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
@@ -559,18 +559,6 @@ C
 50,1%
 
 49,8%
-
-1,4%
-
-[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
-
-боец
-
-30
-
-49,8%
-
-50,0%
 
 1,4%
 
@@ -586,13 +574,25 @@ C
 
 1,7%
 
+[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+
+боец
+
+30
+
+49,8%
+
+50,0%
+
+1,4%
+
 [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 боец
 
 20
 
-49,5%
+49,4%
 
 49,8%
 
@@ -628,7 +628,7 @@ C
 
 20
 
-49,8%
+49,9%
 
 48,6%
 

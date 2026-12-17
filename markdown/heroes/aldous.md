@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,58% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,53% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,6%
+52,5%
 
 Выбор
 
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -68,8 +68,8 @@ D
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
@@ -367,7 +367,7 @@ D
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ### Кого контрит Алдос
 
@@ -408,7 +408,7 @@ D
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Хелкарт, Ханзо, Гатоткача и Ксавьер.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Хелкарт, Гатоткача и Ксавьер.
 
 Как играть за Алдоса?
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-52,58% в Мифической славе за последние 7 дней и 53,40% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,53% в Мифической славе за последние 7 дней и 53,38% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -424,7 +424,7 @@ D
 
 Стоит ли брать Алдоса в текущей мете?
 
-Тир D, 107-е место из 133 героев и 35-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,4%) и выигрывает 52,6%.
+Тир D, 107-е место из 133 героев и 35-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,4%) и выигрывает 52,5%.
 
 Какая сборка на Алдоса лучшая?
 

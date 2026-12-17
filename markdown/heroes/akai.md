@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,77% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,75% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№115**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№28**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -321,7 +321,7 @@ D
 
 ### Кого контрит Акай
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Акай выигрывает чаще
 
@@ -446,7 +446,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,77% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,75% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -454,7 +454,7 @@ D
 
 Стоит ли брать Акая в текущей мете?
 
-Тир D, 114-е место из 133 героев и 20-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,8%) и выигрывает 49,8%.
+Тир D, 115-е место из 133 героев и 20-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,8%) и выигрывает 49,8%.
 
 Какая сборка на Акая лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.40% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 53.35% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -25,13 +25,14 @@ Pick rate
 
 Ban rate
 
-20.3%
+20.7%
 
 Mythical Glory, 7 days
 
 -   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#11**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#11**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -380,7 +381,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.40% at Mythical Glory over the last 7 days and 51.61% across all ranks over 30 days, as of 16 December 2026.
+53.35% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Saber play?
 
@@ -388,7 +389,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #48 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 29.9% of matches (banned in 20.3%) and wins 53.4%.
+Tier C, #48 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 30.4% of matches (banned in 20.7%) and wins 53.4%.
 
 What is the best build for Saber?
 

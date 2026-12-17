@@ -21,6 +21,10 @@ Qualified
 
 MCT East Asia, place 3
 
+M8 matches
+
+0–1
+
 Titles
 
 3
@@ -108,7 +112,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/lyon.webp)[LYON](https://boostmlbb.ru/en/m8/lyon.html)
 
-Bo1
+0:1
 
 December 17, 12:10
 
@@ -288,7 +292,7 @@ Modi (exp lane), ReCall (jungle), Wolf (jungle), Canoneo (jungle), xYing (mid), 
 
 When does Guangzhou Gaming play at M8?
 
-Next: December 17 at 10:10 Moscow time against LYON.
+Next: December 17 at 12:10 Moscow time against Titan Esports Club AR.
 
 How did Guangzhou Gaming qualify for M8?
 

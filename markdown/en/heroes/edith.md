@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.23% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.24% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#122**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -476,7 +476,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.23% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 16 December 2026.
+52.24% at Mythical Glory over the last 7 days and 53.03% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Edith play?
 
@@ -484,7 +484,7 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier D, #122 of 133 heroes and #23 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 52.2%.
+Tier D, #125 of 133 heroes and #23 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 52.2%.
 
 What is the best build for Edith?
 

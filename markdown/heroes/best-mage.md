@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,6% побед и бан в 1,6% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
+Среди магов сейчас лидируют Эсмеральда, Чжусинь и Алиса. Эсмеральда: 46,7% побед и бан в 1,6% матчей Мифической славы за 7 дней. В списке 32 героя, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-46,6%
+46,7%
 
 Выбор
 
@@ -81,7 +81,7 @@ A
 
 Победы
 
-49,8%
+49,9%
 
 Выбор
 
@@ -203,7 +203,7 @@ A
 
 S
 
-46,6%
+46,7%
 
 0,9%
 
@@ -217,7 +217,7 @@ S
 
 A
 
-49,8%
+49,9%
 
 0,2%
 
@@ -251,7 +251,7 @@ A
 
 0,5%
 
-57,1%
+57,2%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-50,6%
+50,7%
 
 1,6%
 
-30,6%
+30,5%
 
-35,6%
+35,5%
 
 6
 
@@ -273,7 +273,7 @@ A
 
 A
 
-48,2%
+48,1%
 
 1,3%
 
@@ -315,7 +315,7 @@ A
 
 B
 
-53,2%
+53,3%
 
 1,3%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-43,8%
+43,7%
 
 0,2%
 
@@ -361,7 +361,7 @@ C
 
 0,9%
 
-2,1%
+2,2%
 
 13,8%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-50,9%
+50,7%
 
 0,1%
 
@@ -389,7 +389,7 @@ C
 
 2,4%
 
-3,2%
+3,3%
 
 4,8%
 
@@ -399,7 +399,7 @@ C
 
 C
 
-48,2%
+48,1%
 
 0,2%
 
@@ -413,7 +413,7 @@ C
 
 C
 
-47,9%
+47,8%
 
 1,2%
 
@@ -427,7 +427,7 @@ C
 
 C
 
-50,6%
+50,7%
 
 0,7%
 
@@ -441,7 +441,7 @@ C
 
 D
 
-51,0%
+50,9%
 
 0,9%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-50,7%
+50,8%
 
 0,9%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-46,8%
+46,7%
 
 0,2%
 
@@ -539,9 +539,9 @@ D
 
 D
 
-50,9%
+50,8%
 
-0,4%
+0,5%
 
 0,1%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50,3%
+50,2%
 
 0,1%
 
@@ -663,7 +663,7 @@ D
 1.  [![](/images/heroes/valir.webp)Валир54,1%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Заск53,5%](https://boostmlbb.ru/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Горд52,6%](https://boostmlbb.ru/heroes/gord.html)
-4.  [![](/images/heroes/cyclops.webp)Циклоп52,5%](https://boostmlbb.ru/heroes/cyclops.html)
+4.  [![](/images/heroes/cyclops.webp)Циклоп52,4%](https://boostmlbb.ru/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Цзэтянь51,9%](https://boostmlbb.ru/heroes/zetian.html)
 6.  [![](/images/heroes/bane.webp)Бэйн51,8%](https://boostmlbb.ru/heroes/bane.html)
 
@@ -674,7 +674,7 @@ D
 1.  [![](/images/heroes/lolita.webp)Лолита14 из 32](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Глу6 из 32](https://boostmlbb.ru/heroes/gloo.html)
 3.  [![](/images/heroes/odette.webp)Одетта6 из 32](https://boostmlbb.ru/heroes/odette.html)
-4.  [![](/images/heroes/atlas.webp)Атлас5 из 32](https://boostmlbb.ru/heroes/atlas.html)
+4.  [![](/images/heroes/chip.webp)Чип5 из 32](https://boostmlbb.ru/heroes/chip.html)
 5.  [![](/images/heroes/fredrinn.webp)Фредрин5 из 32](https://boostmlbb.ru/heroes/fredrinn.html)
 6.  [![](/images/heroes/alice.webp)Алиса4 из 32](https://boostmlbb.ru/heroes/alice.html)
 
@@ -682,7 +682,7 @@ D
 
 Кто лучший маг в MLBB сейчас?
 
-Эсмеральда: тир S, 46,6% побед, бан в 1,6% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 16 декабря 2026 года.
+Эсмеральда: тир S, 46,7% побед, бан в 1,6% матчей Мифической славы за 7 дней. Следом идут Чжусинь и Алиса. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -690,7 +690,7 @@ D
 
 Каких магов чаще всего банят?
 
-Эйдора (30,6%), Алиса (7,7%) и Валир (6,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эйдора (30,5%), Алиса (7,7%) и Валир (6,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 

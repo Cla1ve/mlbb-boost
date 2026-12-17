@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 49,98% побед, тир C."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 50,05% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -31,7 +31,7 @@ C
 
 -   [**№55**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№16**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -326,7 +326,7 @@ C
 
 Какой процент побед у Баданга сейчас?
 
-49,98% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,05% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Баданга?
 

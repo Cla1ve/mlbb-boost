@@ -76,7 +76,7 @@ Party
 
 235 ₽
 
-465 ₽
+460 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -194,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 185 ₽ for an account boost and 465 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 185 ₽ for an account boost and 460 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

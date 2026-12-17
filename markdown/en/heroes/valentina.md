@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.78% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.70% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-43.8%
+43.7%
 
 Pick rate
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **42.4%**![](/images/ranks/Epic.webp)Epic
+1.  **42.3%**![](/images/ranks/Epic.webp)Epic
 2.  **42.3%**![](/images/ranks/Legend.webp)Legend
 3.  **41.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -343,7 +343,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Valentina
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Who Valentina counters
 
@@ -424,7 +424,7 @@ Since then, Valentina had been hiding among the shadows, silently waiting for th
 
 Who counters Valentina in MLBB?
 
-Over the last 30 days the toughest opponents are Carmilla, Atlas, Lukas, Lolita and X.Borg.
+Over the last 30 days the toughest opponents are Carmilla, Atlas, Lukas, X.Borg and Lolita.
 
 How do you play Valentina?
 
@@ -432,7 +432,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-43.78% at Mythical Glory over the last 7 days and 44.00% across all ranks over 30 days, as of 16 December 2026.
+43.70% at Mythical Glory over the last 7 days and 43.96% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Valentina play?
 
@@ -440,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.8%.
+Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.7%.
 
 What is the best build for Valentina?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,99% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,98% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№110**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бэйна[Все контрпики](https://boostmlbb.ru/#draft)
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-51,99% в Мифической славе за последние 7 дней и 51,73% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,98% в Мифической славе за последние 7 дней и 51,75% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 

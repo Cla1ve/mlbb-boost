@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.26% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#84**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#83**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Layla[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
@@ -307,7 +307,7 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 ### Who counters Layla
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Layla counters
 
@@ -378,7 +378,7 @@ With the malefic gun in Layla's hands, no evil stands a chance in front of her, 
 
 Who counters Layla in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Rafaela, Bruno, Faramis and Phoveus.
+Over the last 30 days the toughest opponents are Diggie, Bruno, Rafaela, Faramis and Phoveus.
 
 How do you play Layla?
 
@@ -386,7 +386,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.26% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 16 December 2026.
+48.28% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Layla play?
 
@@ -394,7 +394,7 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #84 of 133 heroes and #16 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 0.6%) and wins 48.3%.
+Tier D, #83 of 133 heroes and #16 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 0.6%) and wins 48.3%.
 
 What is the best build for Layla?
 

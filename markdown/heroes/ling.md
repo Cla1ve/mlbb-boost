@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,52% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№79**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№18**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№18**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -336,7 +336,7 @@ D
 
 ### Кто контрит Линга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Линг
 
@@ -385,7 +385,7 @@ D
 
 Кто контрит Линга в MLBB?
 
-За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Ханзо, Атлас и Сильвана.
+За последние 30 дней Линга чаще всего обыгрывают Глу, Икс.Борг, Атлас, Ханзо и Сильвана.
 
 Как играть за Линга?
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,52% в Мифической славе за последние 7 дней и 52,16% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,45% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Линга?
 

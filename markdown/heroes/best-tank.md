@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,5% побед и бан в 59,0% матчей Мифической славы за 7 дней. В списке 25 героев, из них 8 в тире S или A.
+Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,5% побед и бан в 58,7% матчей Мифической славы за 7 дней. В списке 25 героев, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-59,0%
+58,7%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-35,1%
+34,9%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-6,0%
+5,9%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,6%
 
-59,0%
+58,7%
 
 98,6%
 
@@ -221,7 +221,7 @@ S
 
 1,5%
 
-35,1%
+34,9%
 
 66,3%
 
@@ -235,7 +235,7 @@ S
 
 0,8%
 
-6,0%
+5,9%
 
 77,8%
 
@@ -245,7 +245,7 @@ S
 
 S
 
-46,6%
+46,7%
 
 0,9%
 
@@ -315,7 +315,7 @@ A
 
 B
 
-54,0%
+54,1%
 
 1,2%
 
@@ -333,7 +333,7 @@ B
 
 0,7%
 
-31,5%
+31,2%
 
 25,9%
 
@@ -377,7 +377,7 @@ C
 
 6,3%
 
-1,5%
+1,6%
 
 14
 
@@ -385,7 +385,7 @@ C
 
 D
 
-47,6%
+47,7%
 
 0,2%
 
@@ -399,7 +399,7 @@ D
 
 D
 
-45,9%
+45,8%
 
 0,3%
 
@@ -408,20 +408,6 @@ D
 2,2%
 
 16
-
-[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
-
-D
-
-52,1%
-
-0,7%
-
-1,4%
-
-0,3%
-
-17
 
 [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 
@@ -435,6 +421,20 @@ D
 
 0,2%
 
+17
+
+[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+
+D
+
+52,1%
+
+0,7%
+
+1,4%
+
+0,3%
+
 18
 
 [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
@@ -445,7 +445,7 @@ D
 
 0,6%
 
-0,9%
+1,0%
 
 —
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50,0%
+50,1%
 
 0,3%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45,4%
+45,3%
 
 0,1%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48,3%
+48,2%
 
 0,1%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-53,7%
+53,8%
 
 0,1%
 
@@ -562,12 +562,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/minotaur.webp)Минотавр55,0%](https://boostmlbb.ru/heroes/minotaur.html)
+1.  [![](/images/heroes/minotaur.webp)Минотавр54,9%](https://boostmlbb.ru/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
 3.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
-4.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
+4.  [![](/images/heroes/hilda.webp)Хильда53,7%](https://boostmlbb.ru/heroes/hilda.html)
 5.  [![](/images/heroes/atlas.webp)Атлас53,1%](https://boostmlbb.ru/heroes/atlas.html)
-6.  [![](/images/heroes/johnson.webp)Джонсон51,7%](https://boostmlbb.ru/heroes/johnson.html)
+6.  [![](/images/heroes/johnson.webp)Джонсон51,8%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Кто обыгрывает танков
 
@@ -584,7 +584,7 @@ D
 
 Кто лучший танк в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 16 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 58,7% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 
@@ -592,7 +592,7 @@ D
 
 Каких танков чаще всего банят?
 
-Маша (59,0%), Белерик (57,3%) и Кармилла (35,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Маша (58,7%), Белерик (57,3%) и Кармилла (34,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько танков в Mobile Legends?
 

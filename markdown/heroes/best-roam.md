@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие роумеры MLBB
 
-34 героя · Обновлено 16 декабря
+35 героев · Обновлено 16 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди роумеров сейчас лидируют Маша, Марсель и Калеа. Маша: 59,5% побед и бан в 59,0% матчей Мифической славы за 7 дней. В списке 34 героя, из них 6 в тире S или A.
+Среди роумеров сейчас лидируют Маша, Марсель и Калеа. Маша: 59,5% побед и бан в 58,7% матчей Мифической славы за 7 дней. В списке 35 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-59,0%
+58,7%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-66,8%
+66,7%
 
 [
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-14,4%
+14,5%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 0,6%
 
-59,0%
+58,7%
 
 98,6%
 
@@ -221,7 +221,7 @@ S
 
 0,3%
 
-66,8%
+66,7%
 
 86,1%
 
@@ -235,7 +235,7 @@ S
 
 0,8%
 
-14,4%
+14,5%
 
 79,6%
 
@@ -249,7 +249,7 @@ S
 
 1,5%
 
-35,1%
+34,9%
 
 66,3%
 
@@ -263,7 +263,7 @@ S
 
 0,8%
 
-6,0%
+5,9%
 
 77,8%
 
@@ -287,7 +287,7 @@ S
 
 B
 
-54,0%
+54,1%
 
 1,2%
 
@@ -305,7 +305,7 @@ B
 
 0,7%
 
-31,5%
+31,2%
 
 25,9%
 
@@ -319,7 +319,7 @@ B
 
 0,6%
 
-36,2%
+36,3%
 
 9,3%
 
@@ -343,7 +343,7 @@ B
 
 B
 
-44,4%
+44,3%
 
 1,0%
 
@@ -361,17 +361,31 @@ B
 
 0,7%
 
-7,3%
+7,2%
 
 14,7%
 
 13
 
+[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+
+C
+
+53,4%
+
+1,0%
+
+20,7%
+
+3,4%
+
+14
+
 [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 C
 
-49,4%
+49,5%
 
 1,9%
 
@@ -379,7 +393,7 @@ C
 
 3,1%
 
-14
+15
 
 [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
@@ -389,11 +403,11 @@ C
 
 1,3%
 
-16,8%
+16,9%
 
 —
 
-15
+16
 
 [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
@@ -403,11 +417,11 @@ C
 
 0,8%
 
-25,1%
+24,7%
 
 0,7%
 
-16
+17
 
 [![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
@@ -421,7 +435,7 @@ C
 
 4,8%
 
-17
+18
 
 [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
@@ -435,7 +449,7 @@ C
 
 2,6%
 
-18
+19
 
 [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
@@ -447,15 +461,15 @@ C
 
 6,3%
 
-1,5%
+1,6%
 
-19
+20
 
 [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 D
 
-56,1%
+56,0%
 
 0,3%
 
@@ -463,13 +477,13 @@ D
 
 0,8%
 
-20
+21
 
 [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 D
 
-47,6%
+47,7%
 
 0,2%
 
@@ -477,13 +491,13 @@ D
 
 4,7%
 
-21
+22
 
 [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 D
 
-45,9%
+45,8%
 
 0,3%
 
@@ -491,7 +505,7 @@ D
 
 2,2%
 
-22
+23
 
 [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 
@@ -505,13 +519,13 @@ D
 
 0,2%
 
-23
+24
 
 [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 D
 
-44,7%
+44,8%
 
 0,3%
 
@@ -519,7 +533,7 @@ D
 
 3,9%
 
-24
+25
 
 [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -529,17 +543,17 @@ D
 
 0,6%
 
-0,9%
+1,0%
 
 —
 
-25
+26
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-46,5%
+46,4%
 
 0,5%
 
@@ -547,7 +561,7 @@ D
 
 —
 
-26
+27
 
 [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
@@ -561,13 +575,13 @@ D
 
 1,4%
 
-27
+28
 
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 D
 
-49,9%
+49,8%
 
 0,3%
 
@@ -575,7 +589,7 @@ D
 
 —
 
-28
+29
 
 [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
@@ -589,13 +603,13 @@ D
 
 —
 
-29
+30
 
 [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 D
 
-45,4%
+45,3%
 
 0,1%
 
@@ -603,13 +617,13 @@ D
 
 1,0%
 
-30
+31
 
 [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 D
 
-48,3%
+48,2%
 
 0,1%
 
@@ -617,13 +631,13 @@ D
 
 0,9%
 
-31
+32
 
 [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 D
 
-50,3%
+50,2%
 
 0,1%
 
@@ -631,13 +645,13 @@ D
 
 0,6%
 
-32
+33
 
 [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 D
 
-47,4%
+47,3%
 
 0,3%
 
@@ -645,13 +659,13 @@ D
 
 —
 
-33
+34
 
 [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 D
 
-53,7%
+53,8%
 
 0,1%
 
@@ -659,7 +673,7 @@ D
 
 —
 
-34
+35
 
 [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
@@ -675,12 +689,12 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3206.webp)Господство льдау 14 из 34](https://boostmlbb.ru/items/dominance-ice.html)
--   [![](/images/mlbb/items/2212.webp)Штормовой поясу 10 из 34](https://boostmlbb.ru/items/thunder-belt.html)
--   [![](/images/mlbb/items/3112.webp)Фляга Оазисау 10 из 34](https://boostmlbb.ru/items/flask-of-the-oasis.html)
--   [![](/images/mlbb/items/3109.webp)Мимолетное времяу 7 из 34](https://boostmlbb.ru/items/fleeting-time.html)
--   [![](/images/mlbb/items/3212.webp)Наплечник наказанияу 7 из 34](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [![](/images/mlbb/items/3203.webp)Древняя кирасау 6 из 34](https://boostmlbb.ru/items/antique-cuirass.html)
+-   [![](/images/mlbb/items/3206.webp)Господство льдау 14 из 35](https://boostmlbb.ru/items/dominance-ice.html)
+-   [![](/images/mlbb/items/2212.webp)Штормовой поясу 10 из 35](https://boostmlbb.ru/items/thunder-belt.html)
+-   [![](/images/mlbb/items/3112.webp)Фляга Оазисау 10 из 35](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+-   [![](/images/mlbb/items/3109.webp)Мимолетное времяу 7 из 35](https://boostmlbb.ru/items/fleeting-time.html)
+-   [![](/images/mlbb/items/3212.webp)Наплечник наказанияу 7 из 35](https://boostmlbb.ru/items/chastise-pauldron.html)
+-   [![](/images/mlbb/items/3203.webp)Древняя кирасау 6 из 35](https://boostmlbb.ru/items/antique-cuirass.html)
 
 Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 16 и «Исцеление» у 9. Эмблема танка у 14, эмблема поддержки у 13.
 
@@ -688,29 +702,29 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/minotaur.webp)Минотавр55,0%](https://boostmlbb.ru/heroes/minotaur.html)
+1.  [![](/images/heroes/minotaur.webp)Минотавр54,9%](https://boostmlbb.ru/heroes/minotaur.html)
 2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
 3.  [![](/images/heroes/rafaela.webp)Рафаэль54,4%](https://boostmlbb.ru/heroes/rafaela.html)
 4.  [![](/images/heroes/floryn.webp)Флорин54,2%](https://boostmlbb.ru/heroes/floryn.html)
-5.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
+5.  [![](/images/heroes/hilda.webp)Хильда53,7%](https://boostmlbb.ru/heroes/hilda.html)
 6.  [![](/images/heroes/atlas.webp)Атлас53,1%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Кто обыгрывает роумеров
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/johnson.webp)Джонсон8 из 34](https://boostmlbb.ru/heroes/johnson.html)
-2.  [![](/images/heroes/alice.webp)Алиса6 из 34](https://boostmlbb.ru/heroes/alice.html)
-3.  [![](/images/heroes/saber.webp)Сабер6 из 34](https://boostmlbb.ru/heroes/saber.html)
-4.  [![](/images/heroes/helcurt.webp)Хелкарт5 из 34](https://boostmlbb.ru/heroes/helcurt.html)
-5.  [![](/images/heroes/valir.webp)Валир5 из 34](https://boostmlbb.ru/heroes/valir.html)
-6.  [![](/images/heroes/x-borg.webp)Икс.Борг5 из 34](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/johnson.webp)Джонсон7 из 35](https://boostmlbb.ru/heroes/johnson.html)
+2.  [![](/images/heroes/alice.webp)Алиса6 из 35](https://boostmlbb.ru/heroes/alice.html)
+3.  [![](/images/heroes/saber.webp)Сабер6 из 35](https://boostmlbb.ru/heroes/saber.html)
+4.  [![](/images/heroes/helcurt.webp)Хелкарт5 из 35](https://boostmlbb.ru/heroes/helcurt.html)
+5.  [![](/images/heroes/valir.webp)Валир5 из 35](https://boostmlbb.ru/heroes/valir.html)
+6.  [![](/images/heroes/x-borg.webp)Икс.Борг5 из 35](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Частые вопросы
 
 Кто лучший роумер в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 59,0% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 16 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 58,7% матчей Мифической славы за 7 дней. Следом идут Марсель и Калеа. Данные на 16 декабря 2026 года.
 
 Что выбрать новичку среди роумеров?
 
@@ -718,12 +732,12 @@ D
 
 Каких роумеров чаще всего банят?
 
-Марсель (66,8%), Маша (59,0%) и Белерик (57,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Марсель (66,7%), Маша (58,7%) и Белерик (57,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько роумеров в Mobile Legends?
 
-34 из 133 героев на 16 декабря 2026 года. В списке все, кто играет роум по данным игры.
+35 из 133 героев на 16 декабря 2026 года. В списке все, кто играет роум по данным игры.
 
 Какие предметы чаще всего собирают на роумерах?
 
-В самой частой сборке героя чаще всего встречаются «Господство льда» (у 14 из 34), «Штормовой пояс» (у 10 из 34) и «Фляга Оазиса» (у 10 из 34). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Господство льда» (у 14 из 35), «Штормовой пояс» (у 10 из 35) и «Фляга Оазиса» (у 10 из 35). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

@@ -81,8 +81,8 @@ Dominance Ice
 -   [![](/images/heroes/terizla.webp)Тэризла59,3%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/akai.webp)Акай55,6%](https://boostmlbb.ru/heroes/akai.html#build)
 -   [![](/images/heroes/chip.webp)Чип53,0%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/edith.webp)Эдит59,3%](https://boostmlbb.ru/heroes/edith.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака50,8%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/edith.webp)Эдит59,3%](https://boostmlbb.ru/heroes/edith.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита65,4%](https://boostmlbb.ru/heroes/lolita.html#build)
 -   [![](/images/heroes/franco.webp)Франко49,0%](https://boostmlbb.ru/heroes/franco.html#build)
 

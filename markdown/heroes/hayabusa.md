@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,99% побед, тир C."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,94% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,0%
+47,9%
 
 Выбор
 
@@ -30,7 +30,7 @@ C
 Мифическая слава, 7 дней
 
 -   [**№69**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№15**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№15**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -334,7 +334,7 @@ C
 
 ### Кто контрит Хаябусу
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Хаябуса
 
@@ -409,7 +409,7 @@ C
 
 Кто контрит Хаябусу в MLBB?
 
-За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Ив, Чжусинь, Икс.Борг и Нолан.
+За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Ив, Чжусинь, Грейнджер и Икс.Борг.
 
 Как играть за Хаябусу?
 
@@ -417,7 +417,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-47,99% в Мифической славе за последние 7 дней и 48,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+47,94% в Мифической славе за последние 7 дней и 48,07% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -425,7 +425,7 @@ C
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир C, 69-е место из 133 героев и 14-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 0,7%) и выигрывает 48,0%.
+Тир C, 69-е место из 133 героев и 14-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 0,7%) и выигрывает 47,9%.
 
 Какая сборка на Хаябусу лучшая?
 

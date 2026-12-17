@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.11% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.14% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -30,7 +30,6 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#57**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -68,8 +67,8 @@ Mythical Glory, 7 days
 
 ### Who counters Dyrroth[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
@@ -341,7 +340,7 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who counters Dyrroth
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Dyrroth counters
 
@@ -410,7 +409,7 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 Who counters Dyrroth in MLBB?
 
-Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Bruno and Valentina.
+Over the last 30 days the toughest opponents are Uranus, Esmeralda, Alice, Bruno and Valentina.
 
 How do you play Dyrroth?
 
@@ -418,7 +417,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.11% at Mythical Glory over the last 7 days and 49.49% across all ranks over 30 days, as of 16 December 2026.
+51.14% at Mythical Glory over the last 7 days and 49.51% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -426,7 +425,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 1.1%) and wins 51.1%.
+Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 1.1%) and wins 51.1%.
 
 What is the best build for Dyrroth?
 

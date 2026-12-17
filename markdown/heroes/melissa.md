@@ -21,7 +21,7 @@ C
 
 Выбор
 
-0,4%
+0,3%
 
 Баны
 
@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -365,7 +365,7 @@ C
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Кого контрит Мелисса
 
@@ -454,7 +454,7 @@ C
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Пополь и Купа.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Маша.
 
 Как играть за Мелиссу?
 
@@ -462,7 +462,7 @@ C
 
 Какой процент побед у Мелиссы сейчас?
 
-51,96% в Мифической славе за последние 7 дней и 51,07% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,96% в Мифической славе за последние 7 дней и 51,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,7 +470,7 @@ C
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,5%) и выигрывает 52,0%.
+Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,5%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 

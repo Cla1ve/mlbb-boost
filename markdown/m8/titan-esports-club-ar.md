@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MPL MENA S10, 2-е место
 
+Матчи на M8
+
+0–1
+
 ## Состав Titan Esports Club AR
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
@@ -102,7 +106,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
 
-Bo1
+0:1
 
 17 декабря, 12:10
 
@@ -210,7 +214,7 @@ Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид)
 
 Когда Titan Esports Club AR играет на M8?
 
-Следующий матч — 17 декабря в 09:10 по Москве против Saigon Phantom.
+Следующий матч — 17 декабря в 12:10 по Москве против Guangzhou Gaming.
 
 Как Titan Esports Club AR попала на M8?
 

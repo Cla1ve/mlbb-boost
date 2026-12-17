@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.17% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **51.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -389,7 +389,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-50.17% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 16 December 2026.
+50.13% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -397,7 +397,7 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.5%) and wins 50.2%.
+Tier D, #76 of 133 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.5%) and wins 50.1%.
 
 What is the best build for Beatrix?
 

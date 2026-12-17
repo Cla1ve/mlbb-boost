@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.68% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.69% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -377,7 +377,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.68% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 16 December 2026.
+47.69% at Mythical Glory over the last 7 days and 48.67% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Lylia play?
 

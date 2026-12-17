@@ -41,6 +41,14 @@ MCC S8, place 2
 
     Joined August 2026
 
+-   ![](/images/mlbb/filters/jungle.webp)Jungle
+
+    Orb1t
+
+    Russia
+
+    Joined October 2026
+
 -   ![](/images/mlbb/filters/jungle.webp)Jungle (temporary)
 
     ONESHOT
@@ -48,14 +56,6 @@ MCC S8, place 2
     Alexander Sharkov · Russia
 
     Joined November 2026
-
--   ![](/images/mlbb/filters/jungle.webp)Jungle
-
-    Orb1t
-
-    Russia
-
-    Joined December 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -152,7 +152,7 @@ BadKot
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
-Magistor, ONESHOT, Orb1t
+Magistor, Orb1t, ONESHOT
 
 [![](/images/heroes/harley.webp)Harley18](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/hirara.webp)Hirara13](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/paquito.webp)Paquito6](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")
 

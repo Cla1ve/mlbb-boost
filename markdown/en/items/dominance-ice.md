@@ -79,8 +79,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/terizla.webp)Terizla59.3%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.6%](https://boostmlbb.ru/en/heroes/akai.html#build)
 -   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/edith.webp)Edith59.3%](https://boostmlbb.ru/en/heroes/edith.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead50.8%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/edith.webp)Edith59.3%](https://boostmlbb.ru/en/heroes/edith.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita65.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 -   [![](/images/heroes/franco.webp)Franco49.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
 

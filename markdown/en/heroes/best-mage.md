@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.6% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 32 heroes, 8 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 32 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-46.6%
+46.7%
 
 Pick rate
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-49.8%
+49.9%
 
 Pick rate
 
@@ -203,7 +203,7 @@ Pro
 
 S
 
-46.6%
+46.7%
 
 0.9%
 
@@ -217,7 +217,7 @@ S
 
 A
 
-49.8%
+49.9%
 
 0.2%
 
@@ -251,7 +251,7 @@ A
 
 0.5%
 
-57.1%
+57.2%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-50.6%
+50.7%
 
 1.6%
 
-30.6%
+30.5%
 
-35.6%
+35.5%
 
 6
 
@@ -273,7 +273,7 @@ A
 
 A
 
-48.2%
+48.1%
 
 1.3%
 
@@ -315,7 +315,7 @@ A
 
 B
 
-53.2%
+53.3%
 
 1.3%
 
@@ -329,7 +329,7 @@ B
 
 B
 
-43.8%
+43.7%
 
 0.2%
 
@@ -361,7 +361,7 @@ C
 
 0.9%
 
-2.1%
+2.2%
 
 13.8%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-50.9%
+50.7%
 
 0.1%
 
@@ -389,7 +389,7 @@ C
 
 2.4%
 
-3.2%
+3.3%
 
 4.8%
 
@@ -399,7 +399,7 @@ C
 
 C
 
-48.2%
+48.1%
 
 0.2%
 
@@ -413,7 +413,7 @@ C
 
 C
 
-47.9%
+47.8%
 
 1.2%
 
@@ -427,7 +427,7 @@ C
 
 C
 
-50.6%
+50.7%
 
 0.7%
 
@@ -441,7 +441,7 @@ C
 
 D
 
-51.0%
+50.9%
 
 0.9%
 
@@ -469,7 +469,7 @@ D
 
 D
 
-50.7%
+50.8%
 
 0.9%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-46.8%
+46.7%
 
 0.2%
 
@@ -539,9 +539,9 @@ D
 
 D
 
-50.9%
+50.8%
 
-0.4%
+0.5%
 
 0.1%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50.3%
+50.2%
 
 0.1%
 
@@ -663,7 +663,7 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 1.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Zhask53.5%](https://boostmlbb.ru/en/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
-4.  [![](/images/heroes/cyclops.webp)Cyclops52.5%](https://boostmlbb.ru/en/heroes/cyclops.html)
+4.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
 5.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
 6.  [![](/images/heroes/bane.webp)Bane51.8%](https://boostmlbb.ru/en/heroes/bane.html)
 
@@ -674,7 +674,7 @@ How many heroes of this list it beats, by official counters.
 1.  [![](/images/heroes/lolita.webp)Lolita14 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
 3.  [![](/images/heroes/odette.webp)Odette6 of 32](https://boostmlbb.ru/en/heroes/odette.html)
-4.  [![](/images/heroes/atlas.webp)Atlas5 of 32](https://boostmlbb.ru/en/heroes/atlas.html)
+4.  [![](/images/heroes/chip.webp)Chip5 of 32](https://boostmlbb.ru/en/heroes/chip.html)
 5.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
 6.  [![](/images/heroes/alice.webp)Alice4 of 32](https://boostmlbb.ru/en/heroes/alice.html)
 
@@ -682,7 +682,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.6% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 16 December 2026.
+Esmeralda: tier S, 46.7% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 16 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -690,7 +690,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (30.6%), Alice (7.7%) and Valir (6.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (30.5%), Alice (7.7%) and Valir (6.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,94% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№130**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№36**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№35**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№28**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -306,7 +306,7 @@ D
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### С кем Ланселот выигрывает чаще
 
@@ -383,7 +383,7 @@ D
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Атлас, Инь, Альфа, Баксий и Икс.Борг.
+За последние 30 дней Ланселота чаще всего обыгрывают Атлас, Инь, Альфа, Икс.Борг и Эйдора.
 
 Как играть за Ланселота?
 
@@ -391,7 +391,7 @@ D
 
 Какой процент побед у Ланселота сейчас?
 
-41,94% в Мифической славе за последние 7 дней и 42,72% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+41,87% в Мифической славе за последние 7 дней и 42,69% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -399,7 +399,7 @@ D
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир D, 130-е место из 133 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,2%) и выигрывает 41,9%.
+Тир D, 130-е место из 133 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,2%) и выигрывает 41,9%.
 
 Какая сборка на Ланселота лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.77% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#115**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#28**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -321,7 +321,7 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who Akai counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Akai
 
@@ -446,7 +446,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.77% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 16 December 2026.
+49.75% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Akai play?
 
@@ -454,7 +454,7 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #114 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #115 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
 
 What is the best build for Akai?
 

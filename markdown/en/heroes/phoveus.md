@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.57% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.62% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -414,7 +414,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.57% at Mythical Glory over the last 7 days and 48.46% across all ranks over 30 days, as of 16 December 2026.
+48.62% at Mythical Glory over the last 7 days and 48.48% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Phoveus play?
 

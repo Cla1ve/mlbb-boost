@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,26% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,28% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№84**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -68,8 +68,8 @@ D
 ### Кто контрит Лейлу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
@@ -307,7 +307,7 @@ D
 
 ### Кто контрит Лейлу
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Лейла
 
@@ -378,7 +378,7 @@ D
 
 Кто контрит Лейлу в MLBB?
 
-За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Рафаэль, Бруно, Фарамис и Фовиус.
+За последние 30 дней Лейлу чаще всего обыгрывают Дигги, Бруно, Рафаэль, Фарамис и Фовиус.
 
 Как играть за Лейлу?
 
@@ -386,7 +386,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,26% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,28% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -394,7 +394,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 84-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 0,6%) и выигрывает 48,3%.
+Тир D, 83-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 0,6%) и выигрывает 48,3%.
 
 Какая сборка на Лейлу лучшая?
 

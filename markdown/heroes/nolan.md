@@ -21,16 +21,16 @@ S
 
 Выбор
 
-2,0%
+1,9%
 
 Баны
 
-47,8%
+47,9%
 
 Мифическая слава, 7 дней
 
 -   [**№4**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№2**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№2**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№2**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -299,11 +299,11 @@ S
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Нолан
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Нолан выигрывает чаще
 
@@ -416,7 +416,7 @@ S
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Ив и Баксий.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Флорин, Икс.Борг, Баксий и Ив.
 
 Как играть за Нолана?
 
@@ -424,7 +424,7 @@ S
 
 Какой процент побед у Нолана сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 50,10% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -432,7 +432,7 @@ S
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 67,4% матчей (бан 47,8%) и выигрывает 50,5%.
+Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 67,3% матчей (бан 47,9%) и выигрывает 50,5%.
 
 Какая сборка на Нолана лучшая?
 

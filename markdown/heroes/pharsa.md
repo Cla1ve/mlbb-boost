@@ -1,6 +1,6 @@
 ---
 title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,80% побед, тир D."
+description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,8%
+46,7%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№102**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№24**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№23**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -69,8 +69,8 @@ D
 ### Кто контрит Фашу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
@@ -311,7 +311,7 @@ D
 
 ### Кто контрит Фашу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### С кем Фаша выигрывает чаще
 
@@ -346,7 +346,7 @@ D
 
 Кто контрит Фашу в MLBB?
 
-За последние 30 дней Фашу чаще всего обыгрывают Лолита, Мелисса, Ив, Ханаби и Дариус.
+За последние 30 дней Фашу чаще всего обыгрывают Лолита, Ив, Мелисса, Ханаби и Дариус.
 
 Как играть за Фашу?
 
@@ -354,7 +354,7 @@ D
 
 Какой процент побед у Фаши сейчас?
 
-46,80% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+46,74% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Фаши?
 
@@ -362,7 +362,7 @@ D
 
 Стоит ли брать Фашу в текущей мете?
 
-Тир D, 103-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,8%.
+Тир D, 102-е место из 133 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,7%.
 
 Какая сборка на Фашу лучшая?
 

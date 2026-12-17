@@ -1,6 +1,6 @@
 ---
 title: "Белерик MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 50,80% побед, тир S."
+description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 50,84% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/belerick.html
 language: ru
 ---
@@ -31,7 +31,7 @@ S
 
 -   [**№13**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
 -   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№6**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№6**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ S
 
 1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Белерика[Все контрпики](https://boostmlbb.ru/#draft)
@@ -298,7 +298,7 @@ S
 
 ### Кого контрит Белерик
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Белерик выигрывает чаще
 
@@ -359,15 +359,15 @@ S
 
 Какой процент побед у Белерика сейчас?
 
-50,80% в Мифической славе за последние 7 дней и 52,07% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,84% в Мифической славе за последние 7 дней и 52,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Белерика?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (38%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (39%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 13-е место из 133 героев и 5-е среди танков. В турнирах за последний месяц Белерика берут или банят в 46,0% игр; в Мифической славе за 7 дней герой попадает в драфт 73,1% матчей (бан 57,3%) и выигрывает 50,8%.
+Тир S, 13-е место из 133 героев и 5-е среди танков. В турнирах за последний месяц Белерика берут или банят в 46,0% игр; в Мифической славе за 7 дней герой попадает в драфт 73,0% матчей (бан 57,3%) и выигрывает 50,8%.
 
 Какая сборка на Белерика лучшая?
 

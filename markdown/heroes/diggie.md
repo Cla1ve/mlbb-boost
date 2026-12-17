@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,06% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,03% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-56,1%
+56,0%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№71**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди роумеровиз 34](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,16 +59,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Дигги
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Кого контрит Дигги
 
@@ -333,7 +333,7 @@ D
 
 Кто контрит Дигги в MLBB?
 
-За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Обсидия, Гвиневра и Валир.
+За последние 30 дней Дигги чаще всего обыгрывают Чжусинь, Алиса, Обсидия, Гвиневра и Валир.
 
 Как играть за Дигги?
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Дигги сейчас?
 
-56,06% в Мифической славе за последние 7 дней и 54,98% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+56,03% в Мифической славе за последние 7 дней и 54,99% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ D
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир D, 71-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 6,3%) и выигрывает 56,1%.
+Тир D, 71-е место из 133 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 6,3%) и выигрывает 56,0%.
 
 Какая сборка на Дигги лучшая?
 

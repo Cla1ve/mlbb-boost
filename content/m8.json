@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:00:10Z",
+ "updated": "2026-12-17T08:40:19Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -22,30 +22,156 @@
       "bo": 1,
       "a": "saigon phantom",
       "b": "titan esports club ar",
-      "score": null,
-      "winner": 0,
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
       "at": "2026-12-17T13:10:00+07:00",
-      "day": "2026-12-17"
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 1,
+        "len": "14:00",
+        "picks": [
+         [
+          "sora",
+          "suyou",
+          "lylia",
+          "melissa",
+          "kalea"
+         ],
+         [
+          "uranus",
+          "lancelot",
+          "valir",
+          "bruno",
+          "minotaur"
+         ]
+        ],
+        "bans": [
+         [
+          "marcel",
+          "atlas",
+          "fanny",
+          "aulus",
+          "belerick"
+         ],
+         [
+          "freya",
+          "hirara",
+          "carmilla",
+          "alice",
+          "nolan"
+         ]
+        ],
+        "vod": ""
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M2",
       "bo": 1,
       "a": "guangzhou gaming",
       "b": "lyon",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-17T14:10:00+07:00",
-      "day": "2026-12-17"
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 2,
+        "len": "13:41",
+        "picks": [
+         [
+          "lukas",
+          "barats",
+          "yve",
+          "claude",
+          "mathilda"
+         ],
+         [
+          "uranus",
+          "suyou",
+          "zhuxin",
+          "melissa",
+          "kalea"
+         ]
+        ],
+        "bans": [
+         [
+          "fanny",
+          "lancelot",
+          "clint",
+          "harley",
+          "hayabusa"
+         ],
+         [
+          "freya",
+          "marcel",
+          "esmeralda",
+          "lylia",
+          "valir"
+         ]
+        ],
+        "vod": ""
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M3",
       "bo": 1,
       "a": "saigon phantom",
       "b": "team yandex",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-17T15:10:00+07:00",
-      "day": "2026-12-17"
+      "day": "2026-12-17",
+      "games": [
+       {
+        "w": 2,
+        "len": "",
+        "picks": [
+         [
+          "uranus",
+          "paquito",
+          "zhuxin",
+          "melissa",
+          "carmilla"
+         ],
+         [
+          "lukas",
+          "aulus",
+          "xavier",
+          "bruno",
+          "belerick"
+         ]
+        ],
+        "bans": [
+         [
+          "freya",
+          "kalea",
+          "marcel",
+          "alice",
+          "arlott"
+         ],
+         [
+          "esmeralda",
+          "hirara",
+          "lylia",
+          "suyou",
+          "harley"
+         ]
+        ],
+        "vod": ""
+       }
+      ]
      },
      {
       "id": "M8WCGROUPA-M4",

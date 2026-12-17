@@ -30,7 +30,7 @@ A
 Мифическая слава, 7 дней
 
 -   [**№15**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№5**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№5**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№3**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -73,7 +73,7 @@ A
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -305,7 +305,7 @@ A
 
 ### Кто контрит Алису
 
-[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Кого контрит Алиса
 
@@ -378,7 +378,7 @@ A
 
 Кто контрит Алису в MLBB?
 
-За последние 30 дней Алису чаще всего обыгрывают Чип, Глу, Тигрил, Фовиус и Атлас.
+За последние 30 дней Алису чаще всего обыгрывают Чип, Глу, Тигрил, Фовиус и Хуфра.
 
 Как играть за Алису?
 
@@ -386,7 +386,7 @@ A
 
 Какой процент побед у Алисы сейчас?
 
-50,22% в Мифической славе за последние 7 дней и 50,08% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,22% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 

@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,02% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,03% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -62,16 +62,16 @@ B
 1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клинта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -337,7 +337,7 @@ B
 
 ### Кто контрит Клинта
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Клинт
 
@@ -402,7 +402,7 @@ B
 
 Кто контрит Клинта в MLBB?
 
-За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Люнокс, Белерик и Баксий.
+За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Баксий, Люнокс и Белерик.
 
 Как играть за Клинта?
 
@@ -410,7 +410,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-50,02% в Мифической славе за последние 7 дней и 49,86% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,03% в Мифической славе за последние 7 дней и 49,84% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -418,7 +418,7 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 37-е место из 133 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 0,5%) и выигрывает 50,0%.
+Тир B, 37-е место из 133 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,5%) и выигрывает 50,0%.
 
 Какая сборка на Клинта лучшая?
 

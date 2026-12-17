@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.97% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.0%
+50.9%
 
 Pick rate
 
@@ -413,7 +413,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-50.97% at Mythical Glory over the last 7 days and 50.77% across all ranks over 30 days, as of 16 December 2026.
+50.93% at Mythical Glory over the last 7 days and 50.76% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Kadita play?
 
@@ -421,7 +421,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #74 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.0%) and wins 51.0%.
+Tier D, #74 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.0%) and wins 50.9%.
 
 What is the best build for Kadita?
 

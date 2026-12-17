@@ -41,6 +41,14 @@ MCC S8, 2-е место
 
     В команде с август 2026
 
+-   ![](/images/mlbb/filters/jungle.webp)Лес
+
+    Orb1t
+
+    Россия
+
+    В команде с октябрь 2026
+
 -   ![](/images/mlbb/filters/jungle.webp)Лес (временно)
 
     ONESHOT
@@ -48,14 +56,6 @@ MCC S8, 2-е место
     Alexander Sharkov · Россия
 
     В команде с ноябрь 2026
-
--   ![](/images/mlbb/filters/jungle.webp)Лес
-
-    Orb1t
-
-    Россия
-
-    В команде с декабрь 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -152,7 +152,7 @@ BadKot
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
-Magistor, ONESHOT, Orb1t
+Magistor, Orb1t, ONESHOT
 
 [![](/images/heroes/harley.webp)Харли18](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/hirara.webp)Хирара13](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/nolan.webp)Нолан9](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/paquito.webp)Пакито6](https://boostmlbb.ru/heroes/paquito.html "Пакито")
 

@@ -193,7 +193,7 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
 1.  [![](/images/heroes/hilda.webp)Hilda54.3%](https://boostmlbb.ru/en/heroes/hilda.html)
-2.  [![](/images/heroes/masha.webp)Masha54.0%](https://boostmlbb.ru/en/heroes/masha.html)
+2.  [![](/images/heroes/masha.webp)Masha53.9%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.8%](https://boostmlbb.ru/en/heroes/minsitthar.html)
 4.  [![](/images/heroes/silvanna.webp)Silvanna52.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
@@ -280,7 +280,7 @@ marksman
 
 10
 
-54.5%
+54.6%
 
 54.5%
 
@@ -414,7 +414,7 @@ tank
 
 51.9%
 
-51.3%
+51.2%
 
 0.3%
 
@@ -424,7 +424,7 @@ support
 
 30
 
-51.1%
+51.2%
 
 51.5%
 
@@ -454,27 +454,15 @@ tank
 
 0.3%
 
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-fighter
-
-30
-
-51.9%
-
-50.5%
-
-0.3%
-
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 tank, fighter
 
 20
 
-50.9%
+50.8%
 
-51.5%
+51.6%
 
 0.3%
 
@@ -489,6 +477,18 @@ mage
 51.8%
 
 1.6%
+
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+fighter
+
+30
+
+51.8%
+
+50.5%
+
+0.2%
 
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
@@ -508,9 +508,9 @@ fighter
 
 20
 
-50.4%
+50.5%
 
-51.2%
+51.1%
 
 0.5%
 
@@ -548,7 +548,7 @@ fighter
 
 50.1%
 
-0.7%
+0.6%
 
 [![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
 
@@ -559,18 +559,6 @@ mage
 50.1%
 
 49.8%
-
-1.4%
-
-[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
-
-fighter
-
-30
-
-49.8%
-
-50.0%
 
 1.4%
 
@@ -586,13 +574,25 @@ mage
 
 1.7%
 
+[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+
+fighter
+
+30
+
+49.8%
+
+50.0%
+
+1.4%
+
 [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 fighter
 
 20
 
-49.5%
+49.4%
 
 49.8%
 
@@ -628,7 +628,7 @@ mage
 
 20
 
-49.8%
+49.9%
 
 48.6%
 

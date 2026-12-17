@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,44% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 42,25% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-42,4%
+42,3%
 
 Выбор
 
@@ -30,7 +30,7 @@ A
 Мифическая слава, 7 дней
 
 -   [**№21**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№6**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -68,8 +68,8 @@ A
 
 ### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
@@ -282,7 +282,7 @@ A
 
 ### Кто контрит Фанни
 
-[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Фанни
 
@@ -333,7 +333,7 @@ A
 
 Кто контрит Фанни в MLBB?
 
-За последние 30 дней Фанни чаще всего обыгрывают Ив, Глу, Грейнджер, Клинт и Кимми.
+За последние 30 дней Фанни чаще всего обыгрывают Глу, Ив, Грейнджер, Клинт и Кимми.
 
 Как играть за Фанни?
 
@@ -341,7 +341,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-42,44% в Мифической славе за последние 7 дней и 42,81% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+42,25% в Мифической славе за последние 7 дней и 42,77% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -349,7 +349,7 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 21-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,5% матчей (бан 1,8%) и выигрывает 42,4%.
+Тир A, 21-е место из 133 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 43,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 1,8%) и выигрывает 42,3%.
 
 Какая сборка на Фанни лучшая?
 

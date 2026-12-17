@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.54% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.48% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#131**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#34**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#35**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.0%**![](/images/ranks/Epic.webp)Epic
+1.  **45.1%**![](/images/ranks/Epic.webp)Epic
 2.  **43.2%**![](/images/ranks/Legend.webp)Legend
-3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **41.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **41.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -373,7 +373,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-42.54% at Mythical Glory over the last 7 days and 42.55% across all ranks over 30 days, as of 16 December 2026.
+42.48% at Mythical Glory over the last 7 days and 42.59% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,7 +381,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 11.9% of matches (banned in 2.6%) and wins 42.5%.
+Tier D, #131 of 133 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 2.6%) and wins 42.5%.
 
 What is the best build for Franco?
 

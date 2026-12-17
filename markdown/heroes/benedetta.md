@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,16% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,2%
+51,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,3%
+0,4%
 
 Мифическая слава, 7 дней
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -341,7 +341,7 @@ D
 
 ### Кто контрит Бенедетту
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ### Кого контрит Бенедетта
 
@@ -408,7 +408,7 @@ D
 
 Кто контрит Бенедетту в MLBB?
 
-За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Иксия и Атлас.
+За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Атлас и Иксия.
 
 Как играть за Бенедетту?
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-51,16% в Мифической славе за последние 7 дней и 51,92% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,07% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,7 +424,7 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 94-е место из 133 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,3%) и выигрывает 51,2%.
+Тир D, 94-е место из 133 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,4%) и выигрывает 51,1%.
 
 Какая сборка на Бенедетту лучшая?
 

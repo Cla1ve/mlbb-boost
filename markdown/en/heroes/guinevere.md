@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.46% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.48% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-1.3%
+1.4%
 
 Ban rate
 
-1.8%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -344,7 +344,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.46% at Mythical Glory over the last 7 days and 51.19% across all ranks over 30 days, as of 16 December 2026.
+51.48% at Mythical Glory over the last 7 days and 51.20% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -352,7 +352,7 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #68 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 1.8%) and wins 51.5%.
+Tier C, #68 of 133 heroes and #21 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 1.9%) and wins 51.5%.
 
 What is the best build for Guinevere?
 

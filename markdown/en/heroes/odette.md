@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.86% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.81% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-50.9%
+50.8%
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
@@ -390,7 +390,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-50.86% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 16 December 2026.
+50.81% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Odette play?
 
@@ -398,7 +398,7 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #109 of 133 heroes and #25 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 50.9%.
+Tier D, #109 of 133 heroes and #25 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.1%) and wins 50.8%.
 
 What is the best build for Odette?
 

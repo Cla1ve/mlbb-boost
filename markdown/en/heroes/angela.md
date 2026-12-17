@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.42% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.48% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.4%
+49.5%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#13**among roamersof 34](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -370,7 +370,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.42% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 16 December 2026.
+49.48% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Angela play?
 
@@ -378,7 +378,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #49 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 11.5%) and wins 49.4%.
+Tier C, #49 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.8% of matches (banned in 11.5%) and wins 49.5%.
 
 What is the best build for Angela?
 

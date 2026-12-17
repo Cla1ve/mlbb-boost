@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,33% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,27% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -30,7 +30,7 @@ B
 Мифическая слава, 7 дней
 
 -   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№9**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,9 +61,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -425,7 +425,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,33% в Мифической славе за последние 7 дней и 48,32% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,27% в Мифической славе за последние 7 дней и 48,30% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Харли?
 

@@ -21,6 +21,10 @@ Qualified
 
 MCC S8, place 3
 
+M8 matches
+
+1–0
+
 Titles
 
 2
@@ -108,7 +112,7 @@ Wild Card, group A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo1
+1:0
 
 December 17, 13:10
 
@@ -258,7 +262,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-Next: December 17 at 11:10 Moscow time against Saigon Phantom.
+Next: December 17 at 13:10 Moscow time against LYON.
 
 How did Team Yandex qualify for M8?
 

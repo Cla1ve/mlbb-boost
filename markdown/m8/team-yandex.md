@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCC S8, 3-е место
 
+Матчи на M8
+
+1–0
+
 Титулов
 
 2
@@ -108,7 +112,7 @@ Wild Card, группа A
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
 
-Bo1
+1:0
 
 17 декабря, 13:10
 
@@ -258,7 +262,7 @@ Castle (линия опыта), Yustinian (лес), Kodjikk (мид), Black marc
 
 Когда Team Yandex играет на M8?
 
-Следующий матч — 17 декабря в 11:10 по Москве против Saigon Phantom.
+Следующий матч — 17 декабря в 13:10 по Москве против LYON.
 
 Как Team Yandex попала на M8?
 

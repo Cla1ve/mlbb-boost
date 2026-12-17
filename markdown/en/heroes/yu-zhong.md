@@ -1,6 +1,6 @@
 ---
 title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.71% win rate, tier B."
+description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.69% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
 ---
@@ -382,7 +382,7 @@ Level "Dragon Tail" first and take the ultimate whenever it is available. Even t
 
 What is Yu Zhong’s win rate right now?
 
-48.71% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 16 December 2026.
+48.69% at Mythical Glory over the last 7 days and 48.76% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -390,7 +390,7 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.7%.
+Tier B, #36 of 133 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.7%.
 
 What is the best build for Yu Zhong?
 

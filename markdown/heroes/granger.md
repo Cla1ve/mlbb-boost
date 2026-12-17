@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,21% побед, тир D."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -263,7 +263,7 @@ D
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
@@ -352,7 +352,7 @@ D
 
 Какой процент побед у Грейнджера сейчас?
 
-44,21% в Мифической славе за последние 7 дней и 42,95% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+44,23% в Мифической славе за последние 7 дней и 42,98% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -360,7 +360,7 @@ D
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир D, 64-е место из 133 героев и 12-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 1,4%) и выигрывает 44,2%.
+Тир D, 64-е место из 133 героев и 12-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 16,4% матчей (бан 1,4%) и выигрывает 44,2%.
 
 Какая сборка на Грейнджера лучшая?
 

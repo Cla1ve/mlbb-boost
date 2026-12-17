@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.99% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.98% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#26**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.99% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 16 December 2026.
+51.98% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 16 December 2026.
 
 What role and lane does Bane play?
 
