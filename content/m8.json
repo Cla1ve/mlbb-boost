@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:50:09Z",
+ "updated": "2026-12-18T21:51:15Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -597,7 +597,7 @@
           "aulus"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=kZnbRjMvhg0"
        }
       ]
      },
@@ -649,7 +649,7 @@
           "paquito"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=RlU8AxnBdME"
        }
       ]
      },
@@ -668,7 +668,7 @@
       "games": [
        {
         "w": 2,
-        "len": "",
+        "len": "12:01",
         "picks": [
          [
           "sora",
@@ -701,7 +701,7 @@
           "minotaur"
          ]
         ],
-        "vod": ""
+        "vod": "https://www.youtube.com/watch?v=Izm2jsyDB44"
        }
       ]
      },
@@ -710,70 +710,364 @@
       "bo": 1,
       "a": "fut esports",
       "b": "leon esports th",
-      "score": null,
-      "winner": 0,
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
       "at": "2026-12-18T16:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 1,
+        "len": "10:59",
+        "picks": [
+         [
+          "ruby",
+          "aulus",
+          "xavier",
+          "brody",
+          "kalea"
+         ],
+         [
+          "uranus",
+          "harley",
+          "eudora",
+          "clint",
+          "marcel"
+         ]
+        ],
+        "bans": [
+         [
+          "carmilla",
+          "lukas",
+          "phoveus",
+          "bruno",
+          "fredrinn"
+         ],
+         [
+          "atlas",
+          "selena",
+          "freya",
+          "barats",
+          "alice"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=LHXQ1KvtHsw"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M5",
       "bo": 1,
       "a": "aurevia team",
       "b": "dianfengyaoguai",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-18T17:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 2,
+        "len": "14:37",
+        "picks": [
+         [
+          "barats",
+          "harley",
+          "lylia",
+          "bruno",
+          "carmilla"
+         ],
+         [
+          "uranus",
+          "aulus",
+          "zhuxin",
+          "melissa",
+          "atlas"
+         ]
+        ],
+        "bans": [
+         [
+          "freya",
+          "kalea",
+          "marcel",
+          "rafaela",
+          "valentina"
+         ],
+         [
+          "esmeralda",
+          "selena",
+          "valir",
+          "lunox",
+          "lukas"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=SoWPoCxJ_Tg"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M6",
       "bo": 1,
       "a": "tenacity",
       "b": "leon esports th",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-18T18:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 2,
+        "len": "11:16",
+        "picks": [
+         [
+          "sora",
+          "lukas",
+          "rafaela",
+          "bruno",
+          "minotaur"
+         ],
+         [
+          "uranus",
+          "aulus",
+          "zhuxin",
+          "brody",
+          "kalea"
+         ]
+        ],
+        "bans": [
+         [
+          "freya",
+          "marcel",
+          "hirara",
+          "valentina",
+          "phoveus"
+         ],
+         [
+          "atlas",
+          "fanny",
+          "esmeralda",
+          "suyou",
+          "paquito"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=29roXNtbjBY"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M7",
       "bo": 1,
       "a": "fut esports",
       "b": "dianfengyaoguai",
-      "score": null,
-      "winner": 0,
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
       "at": "2026-12-18T19:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 1,
+        "len": "16:18",
+        "picks": [
+         [
+          "lukas",
+          "hirara",
+          "xavier",
+          "bruno",
+          "belerick"
+         ],
+         [
+          "uranus",
+          "nolan",
+          "valir",
+          "melissa",
+          "marcel"
+         ]
+        ],
+        "bans": [
+         [
+          "kalea",
+          "atlas",
+          "aulus",
+          "pharsa",
+          "valentina"
+         ],
+         [
+          "esmeralda",
+          "selena",
+          "freya",
+          "clint",
+          "brody"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=IPErwHyUlDM"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M8",
       "bo": 1,
       "a": "tenacity",
       "b": "aurevia team",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-18T20:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 2,
+        "len": "14:08",
+        "picks": [
+         [
+          "arlott",
+          "fredrinn",
+          "selena",
+          "clint",
+          "novaria"
+         ],
+         [
+          "barats",
+          "aulus",
+          "valentina",
+          "bruno",
+          "gatotkaca"
+         ]
+        ],
+        "bans": [
+         [
+          "uranus",
+          "freya",
+          "marcel",
+          "atlas",
+          "carmilla"
+         ],
+         [
+          "fanny",
+          "esmeralda",
+          "kalea",
+          "belerick",
+          "estes"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=5ltquSQRPxE"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M9",
       "bo": 1,
       "a": "leon esports th",
       "b": "dianfengyaoguai",
-      "score": null,
-      "winner": 0,
+      "score": [
+       1,
+       0
+      ],
+      "winner": 1,
       "at": "2026-12-18T21:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 1,
+        "len": "19:12",
+        "picks": [
+         [
+          "carmilla",
+          "aulus",
+          "kimmy",
+          "brody",
+          "kalea"
+         ],
+         [
+          "freya",
+          "suyou",
+          "zhuxin",
+          "bruno",
+          "minotaur"
+         ]
+        ],
+        "bans": [
+         [
+          "atlas",
+          "hirara",
+          "alice",
+          "paquito",
+          "marcel"
+         ],
+         [
+          "esmeralda",
+          "selena",
+          "phoveus",
+          "xavier",
+          "yve"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=5u3rkuJ71Sw"
+       }
+      ]
      },
      {
       "id": "M8WCGROUPB-M10",
       "bo": 1,
       "a": "fut esports",
       "b": "aurevia team",
-      "score": null,
-      "winner": 0,
+      "score": [
+       0,
+       1
+      ],
+      "winner": 2,
       "at": "2026-12-18T22:10:00+07:00",
-      "day": "2026-12-18"
+      "day": "2026-12-18",
+      "games": [
+       {
+        "w": 2,
+        "len": "18:56",
+        "picks": [
+         [
+          "phoveus",
+          "harley",
+          "valir",
+          "bruno",
+          "belerick"
+         ],
+         [
+          "freya",
+          "baxia",
+          "lylia",
+          "melissa",
+          "badang"
+         ]
+        ],
+        "bans": [
+         [
+          "kalea",
+          "barats",
+          "aulus",
+          "carmilla",
+          "atlas"
+         ],
+         [
+          "selena",
+          "hirara",
+          "marcel",
+          "zhuxin",
+          "xavier"
+         ]
+        ],
+        "vod": "https://www.youtube.com/watch?v=U14BuRhD1W8"
+       }
+      ]
      }
     ]
    }
@@ -787,8 +1081,8 @@
       {
        "id": "M8WILDCARD-R1M1",
        "bo": 5,
-       "a": "",
-       "b": "",
+       "a": "saigon phantom",
+       "b": "leon esports th",
        "score": null,
        "winner": 0,
        "at": "2026-12-19T15:15:00+07:00",
@@ -797,8 +1091,8 @@
       {
        "id": "M8WILDCARD-R1M2",
        "bo": 5,
-       "a": "",
-       "b": "",
+       "a": "fut esports",
+       "b": "titan esports club ar",
        "score": null,
        "winner": 0,
        "at": "2026-12-19T19:25:00+07:00",
@@ -826,20 +1120,21 @@
  },
  "swiss": {
   "teams": [
-   "team falcons",
-   "team falcons ph",
-   "aurora gaming ph",
-   "selangor red giants",
-   "team rey",
-   "team spirit",
-   "the mongolz",
-   "natus vincere",
-   "bigetron by vitality",
+   "aurevia team",
    "aurora gaming",
+   "aurora gaming ph",
+   "bigetron by vitality",
    "dreammax e-sports",
    "falcon esports",
-   "vigor apex",
-   "team yandex"
+   "natus vincere",
+   "selangor red giants",
+   "team falcons",
+   "team falcons ph",
+   "team rey",
+   "team spirit",
+   "team yandex",
+   "the mongolz",
+   "vigor apex"
   ],
   "rounds": [
    {
@@ -1585,6 +1880,41 @@
    "short": "LEON",
    "logo": "/images/esports/teams/leon-esports-th.webp"
   },
+  "aurora gaming": {
+   "name": "Aurora Gaming",
+   "short": "AUR",
+   "logo": "/images/esports/teams/aurora-gaming.webp"
+  },
+  "aurora gaming ph": {
+   "name": "Aurora Gaming PH",
+   "short": "RORA",
+   "logo": "/images/esports/teams/aurora-gaming-ph.webp"
+  },
+  "bigetron by vitality": {
+   "name": "Bigetron by Vitality",
+   "short": "BTR",
+   "logo": "/images/esports/teams/bigetron-by-vitality.webp"
+  },
+  "dreammax e-sports": {
+   "name": "DreamMax e-Sports",
+   "short": "DMX",
+   "logo": "/images/esports/teams/dreammax-e-sports.webp"
+  },
+  "falcon esports": {
+   "name": "Falcon Esports",
+   "short": "FCON",
+   "logo": "/images/esports/teams/falcon-esports.webp"
+  },
+  "natus vincere": {
+   "name": "Natus Vincere",
+   "short": "NAVI",
+   "logo": "/images/esports/teams/natus-vincere.webp"
+  },
+  "selangor red giants": {
+   "name": "Selangor Red Giants",
+   "short": "SRG",
+   "logo": "/images/esports/teams/selangor-red-giants.webp"
+  },
   "team falcons": {
    "name": "Team Falcons",
    "short": "FLCM",
@@ -1594,16 +1924,6 @@
    "name": "Team Falcons PH",
    "short": "FLCP",
    "logo": "/images/esports/teams/team-falcons-ph.webp"
-  },
-  "aurora gaming ph": {
-   "name": "Aurora Gaming PH",
-   "short": "RORA",
-   "logo": "/images/esports/teams/aurora-gaming-ph.webp"
-  },
-  "selangor red giants": {
-   "name": "Selangor Red Giants",
-   "short": "SRG",
-   "logo": "/images/esports/teams/selangor-red-giants.webp"
   },
   "team rey": {
    "name": "Team Rey",
@@ -1619,31 +1939,6 @@
    "name": "The MongolZ",
    "short": "MGLZ",
    "logo": "/images/esports/teams/the-mongolz.webp"
-  },
-  "natus vincere": {
-   "name": "Natus Vincere",
-   "short": "NAVI",
-   "logo": "/images/esports/teams/natus-vincere.webp"
-  },
-  "bigetron by vitality": {
-   "name": "Bigetron by Vitality",
-   "short": "BTR",
-   "logo": "/images/esports/teams/bigetron-by-vitality.webp"
-  },
-  "aurora gaming": {
-   "name": "Aurora Gaming",
-   "short": "AUR",
-   "logo": "/images/esports/teams/aurora-gaming.webp"
-  },
-  "dreammax e-sports": {
-   "name": "DreamMax e-Sports",
-   "short": "DMX",
-   "logo": "/images/esports/teams/dreammax-e-sports.webp"
-  },
-  "falcon esports": {
-   "name": "Falcon Esports",
-   "short": "FCON",
-   "logo": "/images/esports/teams/falcon-esports.webp"
   },
   "vigor apex": {
    "name": "Vigor Apex",

@@ -23,7 +23,7 @@ MTC Türkiye S8, 2-е место
 
 Матчи на M8
 
-1–0
+3–1
 
 ## Состав FUT Esports
 
@@ -35,7 +35,7 @@ MTC Türkiye S8, 2-е место
 
     В команде с март 2026
 
-    [![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 10")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 8")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 4")
+    [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 1")[![Руби](/images/heroes/ruby.webp)](https://boostmlbb.ru/heroes/ruby.html "Руби: 1")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -45,7 +45,7 @@ MTC Türkiye S8, 2-е место
 
     В команде с март 2026
 
-    [![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 16")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 12")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 7")
+    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 2")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 1")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -55,7 +55,7 @@ MTC Türkiye S8, 2-е место
 
     В команде с март 2026
 
-    [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 14")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 12")[![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 11")
+    [![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 2")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 1")[![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -81,7 +81,7 @@ MTC Türkiye S8, 2-е место
 
     В команде с сентябрь 2025
 
-    [![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 8")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 7")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 7")
+    [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 2")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
 
 
 ## Матчи на M8
@@ -108,7 +108,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)
 
-Bo1
+1:0
 
 18 декабря, 15:10
 
@@ -116,7 +116,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
 
-Bo1
+1:0
 
 18 декабря, 18:10
 
@@ -124,15 +124,23 @@ Wild Card, группа B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
 
-Bo1
+0:1
+
+19 декабря, 15:25
+
+Wild Card, полуфинал
+
+![](/images/esports/teams/titan-esports-club-ar.webp)[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)
+
+Bo5
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои FUT Esports
 
-50 игр отбора MTC Türkiye S8, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/nolan.webp)**Нолан**16 · 81% побед](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/valentina.webp)**Валентина**16 · 75% побед](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/alice.webp)**Алиса**15 · 73% побед](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/selena.webp)**Селена**14 · 71% побед](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/rafaela.webp)**Рафаэль**12 · 67% побед](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/hirara.webp)**Хирара**12 · 67% побед](https://boostmlbb.ru/heroes/hirara.html)
+[![](/images/heroes/bruno.webp)**Бруно**3 · 67% побед](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/hirara.webp)**Хирара**2 · 100% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/xavier.webp)**Ксавьер**2 · 100% побед](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/belerick.webp)**Белерик**2 · 50% побед](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/uranus.webp)**Уранус**1 · 100% побед](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/selena.webp)**Селена**1 · 100% побед](https://boostmlbb.ru/heroes/selena.html)
 
 Линия
 
@@ -144,31 +152,31 @@ Bo1
 
 Ekşi
 
-[![](/images/heroes/barats.webp)Бартс10](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/alice.webp)Алиса8](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/valentina.webp)Валентина4](https://boostmlbb.ru/heroes/valentina.html "Валентина")[![](/images/heroes/belerick.webp)Белерик4](https://boostmlbb.ru/heroes/belerick.html "Белерик")
+[![](/images/heroes/uranus.webp)Уранус1](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/ruby.webp)Руби1](https://boostmlbb.ru/heroes/ruby.html "Руби")[![](/images/heroes/lukas.webp)Лукас1](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/phoveus.webp)Фовиус1](https://boostmlbb.ru/heroes/phoveus.html "Фовиус")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Kazue
 
-[![](/images/heroes/nolan.webp)Нолан16](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/hirara.webp)Хирара12](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/alice.webp)Алиса7](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/paquito.webp)Пакито4](https://boostmlbb.ru/heroes/paquito.html "Пакито")
+[![](/images/heroes/hirara.webp)Хирара2](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус1](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/harley.webp)Харли1](https://boostmlbb.ru/heroes/harley.html "Харли")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Saiki
 
-[![](/images/heroes/selena.webp)Селена14](https://boostmlbb.ru/heroes/selena.html "Селена")[![](/images/heroes/valentina.webp)Валентина12](https://boostmlbb.ru/heroes/valentina.html "Валентина")[![](/images/heroes/rafaela.webp)Рафаэль11](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")[![](/images/heroes/zhuxin.webp)Чжусинь8](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")
+[![](/images/heroes/xavier.webp)Ксавьер2](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/selena.webp)Селена1](https://boostmlbb.ru/heroes/selena.html "Селена")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Rx, Ranque
 
-[![](/images/heroes/paquito.webp)Пакито8](https://boostmlbb.ru/heroes/paquito.html "Пакито")[![](/images/heroes/moskov.webp)Москов7](https://boostmlbb.ru/heroes/moskov.html "Москов")[![](/images/heroes/obsidia.webp)Обсидия6](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")[![](/images/heroes/claude.webp)Клауд5](https://boostmlbb.ru/heroes/claude.html "Клауд")
+[![](/images/heroes/bruno.webp)Бруно3](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/brody.webp)Броуди1](https://boostmlbb.ru/heroes/brody.html "Броуди")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 Blotzfet
 
-[![](/images/heroes/minotaur.webp)Минотавр8](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/marcel.webp)Марсель7](https://boostmlbb.ru/heroes/marcel.html "Марсель")[![](/images/heroes/kalea.webp)Калеа7](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/belerick.webp)Белерик6](https://boostmlbb.ru/heroes/belerick.html "Белерик")
+[![](/images/heroes/belerick.webp)Белерик2](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")
 
 ## Достижения
 
@@ -258,7 +266,7 @@ Ekşi (линия опыта), Kazue (лес), Saiki (мид), Rx (линия з
 
 Когда FUT Esports играет на M8?
 
-Следующий матч — 18 декабря в 12:10 по Москве против Leon Esports TH.
+Следующий матч — 19 декабря в 15:25 по Москве против Titan Esports Club AR.
 
 Как FUT Esports попала на M8?
 
@@ -266,4 +274,4 @@ Ekşi (линия опыта), Kazue (лес), Saiki (мид), Rx (линия з
 
 Каких героев чаще берёт FUT Esports?
 
-Нолан (16), Валентина (16), Алиса (15), Селена (14), Рафаэль (12).
+Бруно (3), Хирара (2), Ксавьер (2), Белерик (2), Уранус (1).

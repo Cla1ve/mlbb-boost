@@ -144,6 +144,14 @@ Wild Card, group A
 
 1:0
 
+December 19, 11:15
+
+Wild Card, semifinal
+
+![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)
+
+Bo5
+
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Saigon Phantom heroes
@@ -284,7 +292,7 @@ Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (
 
 When does Saigon Phantom play at M8?
 
-The team has finished its M8 run with 2–2 in matches.
+Next: December 19 at 11:15 Moscow time against Leon Esports TH.
 
 How did Saigon Phantom qualify for M8?
 

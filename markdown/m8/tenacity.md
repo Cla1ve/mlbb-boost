@@ -23,7 +23,7 @@ MCT SEA, 5-е место
 
 Матчи на M8
 
-0–2
+0–4
 
 ## Состав Tenacity
 
@@ -35,7 +35,7 @@ MCT SEA, 5-е место
 
     В команде с март 2026
 
-    [![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 2")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")
+    [![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")[![Арлотт](/images/heroes/arlott.webp)](https://boostmlbb.ru/heroes/arlott.html "Арлотт: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -45,7 +45,7 @@ MCT SEA, 5-е место
 
     В команде с март 2026
 
-    [![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 4")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")[![Фанни](/images/heroes/fanny.webp)](https://boostmlbb.ru/heroes/fanny.html "Фанни: 1")
+    [![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -55,7 +55,7 @@ MCT SEA, 5-е место
 
     В команде с май 2026
 
-    [![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 2")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 1")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 1")
+    [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -81,7 +81,7 @@ MCT SEA, 5-е место
 
     В команде с август 2026
 
-    [![Маша](/images/heroes/masha.webp)](https://boostmlbb.ru/heroes/masha.html "Маша: 3")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 1")
+    [![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 1")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")
 
 
 ## Матчи на M8
@@ -116,7 +116,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)
 
-Bo1
+0:1
 
 18 декабря, 16:10
 
@@ -124,15 +124,15 @@ Wild Card, группа B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
 
-Bo1
+0:1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Tenacity
 
-7 игр отбора MCT SEA, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/bruno.webp)**Бруно**4 · 100% побед](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/nolan.webp)**Нолан**4 · 75% побед](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/masha.webp)**Маша**3 · 67% побед](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/esmeralda.webp)**Эсмеральда**2 · 50% побед](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/valir.webp)**Валир**2 · 50% побед](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/barats.webp)**Бартс**2 · 50% побед](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/sora.webp)**Сора**2 · 0% побед](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/selena.webp)**Селена**2 · 0% побед](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/bruno.webp)**Бруно**2 · 0% побед](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/alice.webp)**Алиса**1 · 0% побед](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/lancelot.webp)**Ланселот**1 · 0% побед](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/xavier.webp)**Ксавьер**1 · 0% побед](https://boostmlbb.ru/heroes/xavier.html)
 
 Линия
 
@@ -144,31 +144,31 @@ Bo1
 
 Songjinwoo
 
-[![](/images/heroes/esmeralda.webp)Эсмеральда2](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда")[![](/images/heroes/barats.webp)Бартс2](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/alice.webp)Алиса1](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/uranus.webp)Уранус1](https://boostmlbb.ru/heroes/uranus.html "Уранус")
+[![](/images/heroes/sora.webp)Сора2](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/alice.webp)Алиса1](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/arlott.webp)Арлотт1](https://boostmlbb.ru/heroes/arlott.html "Арлотт")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Water
 
-[![](/images/heroes/nolan.webp)Нолан4](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/hirara.webp)Хирара1](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/fanny.webp)Фанни1](https://boostmlbb.ru/heroes/fanny.html "Фанни")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
+[![](/images/heroes/lancelot.webp)Ланселот1](https://boostmlbb.ru/heroes/lancelot.html "Ланселот")[![](/images/heroes/hirara.webp)Хирара1](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/lukas.webp)Лукас1](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/fredrinn.webp)Фредрин1](https://boostmlbb.ru/heroes/fredrinn.html "Фредрин")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Lordguyz
 
-[![](/images/heroes/valir.webp)Валир2](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/lylia.webp)Лилия1](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/zhuxin.webp)Чжусинь1](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")
+[![](/images/heroes/selena.webp)Селена2](https://boostmlbb.ru/heroes/selena.html "Селена")[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/rafaela.webp)Рафаэль1](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Genolrez, Gunnz
 
-[![](/images/heroes/bruno.webp)Бруно4](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/obsidia.webp)Обсидия1](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")
+[![](/images/heroes/bruno.webp)Бруно2](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 J4ZBIN
 
-[![](/images/heroes/masha.webp)Маша3](https://boostmlbb.ru/heroes/masha.html "Маша")[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/belerick.webp)Белерик1](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")
+[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/gatotkaca.webp)Гатоткача1](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/novaria.webp)Новария1](https://boostmlbb.ru/heroes/novaria.html "Новария")
 
 ## Достижения
 
@@ -228,7 +228,7 @@ Songjinwoo (линия опыта), Water (лес), Lordguyz (мид), Genolrez 
 
 Когда Tenacity играет на M8?
 
-Следующий матч — 18 декабря в 14:10 по Москве против Leon Esports TH.
+Команда завершила выступление на M8 со счётом матчей 0–4.
 
 Как Tenacity попала на M8?
 
@@ -236,4 +236,4 @@ Songjinwoo (линия опыта), Water (лес), Lordguyz (мид), Genolrez 
 
 Каких героев чаще берёт Tenacity?
 
-Бруно (4), Нолан (4), Маша (3), Эсмеральда (2), Валир (2).
+Сора (2), Селена (2), Бруно (2), Алиса (1), Ланселот (1).

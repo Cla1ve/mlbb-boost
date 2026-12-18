@@ -23,7 +23,7 @@ MCC S8, place 2
 
 M8 matches
 
-1–0
+3–1
 
 ## Aurevia Team roster
 
@@ -35,7 +35,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 13")[![Cici](/images/heroes/cici.webp)](https://boostmlbb.ru/en/heroes/cici.html "Cici: 9")[![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 8")
+    [![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 2")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -69,7 +69,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Valentina](/images/heroes/valentina.webp)](https://boostmlbb.ru/en/heroes/valentina.html "Valentina: 18")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 8")[![Kimmy](/images/heroes/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy: 7")
+    [![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 2")[![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")[![Valentina](/images/heroes/valentina.webp)](https://boostmlbb.ru/en/heroes/valentina.html "Valentina: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -79,7 +79,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Clint](/images/heroes/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html "Clint: 20")[![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 10")[![Brody](/images/heroes/brody.webp)](https://boostmlbb.ru/en/heroes/brody.html "Brody: 7")
+    [![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 2")[![Clint](/images/heroes/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html "Clint: 1")[![Melissa](/images/heroes/melissa.webp)](https://boostmlbb.ru/en/heroes/melissa.html "Melissa: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
@@ -89,7 +89,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 12")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 7")[![Marcel](/images/heroes/marcel.webp)](https://boostmlbb.ru/en/heroes/marcel.html "Marcel: 6")
+    [![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 2")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 1")[![Badang](/images/heroes/badang.webp)](https://boostmlbb.ru/en/heroes/badang.html "Badang: 1")
 
 
 ## M8 matches
@@ -116,7 +116,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)
 
-Bo1
+0:1
 
 December 18, 16:10
 
@@ -124,7 +124,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/en/m8/tenacity.html)
 
-Bo1
+1:0
 
 December 18, 18:10
 
@@ -132,15 +132,15 @@ Wild Card, group B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
 
-Bo1
+1:0
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Aurevia Team heroes
 
-56 games of MCC S8, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/clint.webp)**Clint**20 · 55% wins](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/harley.webp)**Harley**18 · 61% wins](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/valentina.webp)**Valentina**18 · 39% wins](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/hirara.webp)**Hirara**13 · 62% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Uranus**13 · 62% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/carmilla.webp)**Carmilla**12 · 75% wins](https://boostmlbb.ru/en/heroes/carmilla.html)
+[![](/images/heroes/freya.webp)**Freya**2 · 100% wins](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 100% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/carmilla.webp)**Carmilla**2 · 50% wins](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/barats.webp)**Barats**2 · 50% wins](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/lylia.webp)**Lylia**2 · 50% wins](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/bruno.webp)**Bruno**2 · 50% wins](https://boostmlbb.ru/en/heroes/bruno.html)
 
 Lane
 
@@ -152,31 +152,31 @@ Most picked
 
 BadKot
 
-[![](/images/heroes/uranus.webp)Uranus13](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/cici.webp)Cici9](https://boostmlbb.ru/en/heroes/cici.html "Cici")[![](/images/heroes/freya.webp)Freya8](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/barats.webp)Barats6](https://boostmlbb.ru/en/heroes/barats.html "Barats")
+[![](/images/heroes/freya.webp)Freya2](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/barats.webp)Barats2](https://boostmlbb.ru/en/heroes/barats.html "Barats")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Magistor, Orb1t, ONESHOT
 
-[![](/images/heroes/harley.webp)Harley18](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/hirara.webp)Hirara13](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/paquito.webp)Paquito6](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")
+[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/baxia.webp)Baxia1](https://boostmlbb.ru/en/heroes/baxia.html "Baxia")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Bober
 
-[![](/images/heroes/valentina.webp)Valentina18](https://boostmlbb.ru/en/heroes/valentina.html "Valentina")[![](/images/heroes/selena.webp)Selena8](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/kimmy.webp)Kimmy7](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")[![](/images/heroes/eudora.webp)Eudora6](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")
+[![](/images/heroes/lylia.webp)Lylia2](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valentina.webp)Valentina1](https://boostmlbb.ru/en/heroes/valentina.html "Valentina")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Super Egorka
 
-[![](/images/heroes/clint.webp)Clint20](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/bruno.webp)Bruno10](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/brody.webp)Brody7](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/aulus.webp)Aulus5](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")
+[![](/images/heroes/bruno.webp)Bruno2](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Fangor
 
-[![](/images/heroes/carmilla.webp)Carmilla12](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/minotaur.webp)Minotaur7](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/marcel.webp)Marcel6](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/belerick.webp)Belerick6](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")
+[![](/images/heroes/carmilla.webp)Carmilla2](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/gatotkaca.webp)Gatotkaca1](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/badang.webp)Badang1](https://boostmlbb.ru/en/heroes/badang.html "Badang")
 
 ## Achievements
 
@@ -224,7 +224,7 @@ BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka 
 
 When does Aurevia Team play at M8?
 
-Next: December 18 at 13:10 Moscow time against DianFengYaoGuai.
+The team has finished its M8 run with 3–1 in matches.
 
 How did Aurevia Team qualify for M8?
 
@@ -232,4 +232,4 @@ MCC S8, place 2.
 
 Which heroes does Aurevia Team pick most?
 
-Clint (20), Harley (18), Valentina (18), Hirara (13), Uranus (13).
+Freya (2), Aulus (2), Carmilla (2), Barats (2), Lylia (2).

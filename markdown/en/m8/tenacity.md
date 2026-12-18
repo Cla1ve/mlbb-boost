@@ -23,7 +23,7 @@ MCT SEA, place 5
 
 M8 matches
 
-0–2
+0–4
 
 ## Tenacity roster
 
@@ -35,7 +35,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Esmeralda](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda: 2")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 2")[![Alice](/images/heroes/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html "Alice: 1")
+    [![Sora](/images/heroes/sora.webp)](https://boostmlbb.ru/en/heroes/sora.html "Sora: 2")[![Alice](/images/heroes/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html "Alice: 1")[![Arlott](/images/heroes/arlott.webp)](https://boostmlbb.ru/en/heroes/arlott.html "Arlott: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -45,7 +45,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 4")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")[![Fanny](/images/heroes/fanny.webp)](https://boostmlbb.ru/en/heroes/fanny.html "Fanny: 1")
+    [![Lancelot](/images/heroes/lancelot.webp)](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")[![Lukas](/images/heroes/lukas.webp)](https://boostmlbb.ru/en/heroes/lukas.html "Lukas: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -55,7 +55,7 @@ M8 matches
 
     Joined May 2026
 
-    [![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 2")[![Lylia](/images/heroes/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html "Lylia: 1")[![Zhuxin](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin: 1")
+    [![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 2")[![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")[![Rafaela](/images/heroes/rafaela.webp)](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -81,7 +81,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Masha](/images/heroes/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html "Masha: 3")[![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")[![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 1")
+    [![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 1")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")
 
 
 ## M8 matches
@@ -116,7 +116,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)
 
-Bo1
+0:1
 
 December 18, 16:10
 
@@ -124,15 +124,15 @@ Wild Card, group B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/en/m8/aurevia-team.html)
 
-Bo1
+0:1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Tenacity heroes
 
-7 games of MCT SEA, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/bruno.webp)**Bruno**4 · 100% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/nolan.webp)**Nolan**4 · 75% wins](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/masha.webp)**Masha**3 · 67% wins](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/esmeralda.webp)**Esmeralda**2 · 50% wins](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/valir.webp)**Valir**2 · 50% wins](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/barats.webp)**Barats**2 · 50% wins](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/sora.webp)**Sora**2 · 0% wins](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/selena.webp)**Selena**2 · 0% wins](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/bruno.webp)**Bruno**2 · 0% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/alice.webp)**Alice**1 · 0% wins](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/lancelot.webp)**Lancelot**1 · 0% wins](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/xavier.webp)**Xavier**1 · 0% wins](https://boostmlbb.ru/en/heroes/xavier.html)
 
 Lane
 
@@ -144,31 +144,31 @@ Most picked
 
 Songjinwoo
 
-[![](/images/heroes/esmeralda.webp)Esmeralda2](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")[![](/images/heroes/barats.webp)Barats2](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/alice.webp)Alice1](https://boostmlbb.ru/en/heroes/alice.html "Alice")[![](/images/heroes/uranus.webp)Uranus1](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")
+[![](/images/heroes/sora.webp)Sora2](https://boostmlbb.ru/en/heroes/sora.html "Sora")[![](/images/heroes/alice.webp)Alice1](https://boostmlbb.ru/en/heroes/alice.html "Alice")[![](/images/heroes/arlott.webp)Arlott1](https://boostmlbb.ru/en/heroes/arlott.html "Arlott")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Water
 
-[![](/images/heroes/nolan.webp)Nolan4](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/fanny.webp)Fanny1](https://boostmlbb.ru/en/heroes/fanny.html "Fanny")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
+[![](/images/heroes/lancelot.webp)Lancelot1](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/lukas.webp)Lukas1](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")[![](/images/heroes/fredrinn.webp)Fredrinn1](https://boostmlbb.ru/en/heroes/fredrinn.html "Fredrinn")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Lordguyz
 
-[![](/images/heroes/valir.webp)Valir2](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/lylia.webp)Lylia1](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")
+[![](/images/heroes/selena.webp)Selena2](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/xavier.webp)Xavier1](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/rafaela.webp)Rafaela1](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Genolrez, Gunnz
 
-[![](/images/heroes/bruno.webp)Bruno4](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/obsidia.webp)Obsidia1](https://boostmlbb.ru/en/heroes/obsidia.html "Obsidia")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")
+[![](/images/heroes/bruno.webp)Bruno2](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 J4ZBIN
 
-[![](/images/heroes/masha.webp)Masha3](https://boostmlbb.ru/en/heroes/masha.html "Masha")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/belerick.webp)Belerick1](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
+[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/gatotkaca.webp)Gatotkaca1](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/novaria.webp)Novaria1](https://boostmlbb.ru/en/heroes/novaria.html "Novaria")
 
 ## Achievements
 
@@ -228,7 +228,7 @@ Songjinwoo (exp lane), Water (jungle), Lordguyz (mid), Genolrez (gold lane), Gun
 
 When does Tenacity play at M8?
 
-Next: December 18 at 14:10 Moscow time against Leon Esports TH.
+The team has finished its M8 run with 0–4 in matches.
 
 How did Tenacity qualify for M8?
 
@@ -236,4 +236,4 @@ MCT SEA, place 5.
 
 Which heroes does Tenacity pick most?
 
-Bruno (4), Nolan (4), Masha (3), Esmeralda (2), Valir (2).
+Sora (2), Selena (2), Bruno (2), Alice (1), Lancelot (1).

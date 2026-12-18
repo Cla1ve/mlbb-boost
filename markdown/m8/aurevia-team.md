@@ -23,7 +23,7 @@ MCC S8, 2-е место
 
 Матчи на M8
 
-1–0
+3–1
 
 ## Состав Aurevia Team
 
@@ -35,7 +35,7 @@ MCC S8, 2-е место
 
     В команде с август 2026
 
-    [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 13")[![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 9")[![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 8")
+    [![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 2")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -69,7 +69,7 @@ MCC S8, 2-е место
 
     В команде с август 2026
 
-    [![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 18")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 8")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 7")
+    [![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -79,7 +79,7 @@ MCC S8, 2-е место
 
     В команде с август 2026
 
-    [![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 20")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 10")[![Броуди](/images/heroes/brody.webp)](https://boostmlbb.ru/heroes/brody.html "Броуди: 7")
+    [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 2")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 1")[![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -89,7 +89,7 @@ MCC S8, 2-е место
 
     В команде с август 2026
 
-    [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 12")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 7")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 6")
+    [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 2")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 1")[![Баданг](/images/heroes/badang.webp)](https://boostmlbb.ru/heroes/badang.html "Баданг: 1")
 
 
 ## Матчи на M8
@@ -116,7 +116,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
 
-Bo1
+0:1
 
 18 декабря, 16:10
 
@@ -124,7 +124,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
 
-Bo1
+1:0
 
 18 декабря, 18:10
 
@@ -132,15 +132,15 @@ Wild Card, группа B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo1
+1:0
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Aurevia Team
 
-56 игр отбора MCC S8, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/clint.webp)**Клинт**20 · 55% побед](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/harley.webp)**Харли**18 · 61% побед](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/valentina.webp)**Валентина**18 · 39% побед](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/hirara.webp)**Хирара**13 · 62% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Уранус**13 · 62% побед](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/carmilla.webp)**Кармилла**12 · 75% побед](https://boostmlbb.ru/heroes/carmilla.html)
+[![](/images/heroes/freya.webp)**Фрейя**2 · 100% побед](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/aulus.webp)**Аулус**2 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/carmilla.webp)**Кармилла**2 · 50% побед](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/barats.webp)**Бартс**2 · 50% побед](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/lylia.webp)**Лилия**2 · 50% побед](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/bruno.webp)**Бруно**2 · 50% побед](https://boostmlbb.ru/heroes/bruno.html)
 
 Линия
 
@@ -152,31 +152,31 @@ Bo1
 
 BadKot
 
-[![](/images/heroes/uranus.webp)Уранус13](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/cici.webp)Чичи9](https://boostmlbb.ru/heroes/cici.html "Чичи")[![](/images/heroes/freya.webp)Фрейя8](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/barats.webp)Бартс6](https://boostmlbb.ru/heroes/barats.html "Бартс")
+[![](/images/heroes/freya.webp)Фрейя2](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/barats.webp)Бартс2](https://boostmlbb.ru/heroes/barats.html "Бартс")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Magistor, Orb1t, ONESHOT
 
-[![](/images/heroes/harley.webp)Харли18](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/hirara.webp)Хирара13](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/nolan.webp)Нолан9](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/paquito.webp)Пакито6](https://boostmlbb.ru/heroes/paquito.html "Пакито")
+[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/harley.webp)Харли1](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/baxia.webp)Баксий1](https://boostmlbb.ru/heroes/baxia.html "Баксий")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Bober
 
-[![](/images/heroes/valentina.webp)Валентина18](https://boostmlbb.ru/heroes/valentina.html "Валентина")[![](/images/heroes/selena.webp)Селена8](https://boostmlbb.ru/heroes/selena.html "Селена")[![](/images/heroes/kimmy.webp)Кимми7](https://boostmlbb.ru/heroes/kimmy.html "Кимми")[![](/images/heroes/eudora.webp)Эйдора6](https://boostmlbb.ru/heroes/eudora.html "Эйдора")
+[![](/images/heroes/lylia.webp)Лилия2](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/xavier.webp)Ксавьер1](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/valentina.webp)Валентина1](https://boostmlbb.ru/heroes/valentina.html "Валентина")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Super Egorka
 
-[![](/images/heroes/clint.webp)Клинт20](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/bruno.webp)Бруно10](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/brody.webp)Броуди7](https://boostmlbb.ru/heroes/brody.html "Броуди")[![](/images/heroes/aulus.webp)Аулус5](https://boostmlbb.ru/heroes/aulus.html "Аулус")
+[![](/images/heroes/bruno.webp)Бруно2](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 Fangor
 
-[![](/images/heroes/carmilla.webp)Кармилла12](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/minotaur.webp)Минотавр7](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/marcel.webp)Марсель6](https://boostmlbb.ru/heroes/marcel.html "Марсель")[![](/images/heroes/belerick.webp)Белерик6](https://boostmlbb.ru/heroes/belerick.html "Белерик")
+[![](/images/heroes/carmilla.webp)Кармилла2](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/gatotkaca.webp)Гатоткача1](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/badang.webp)Баданг1](https://boostmlbb.ru/heroes/badang.html "Баданг")
 
 ## Достижения
 
@@ -224,7 +224,7 @@ BadKot (линия опыта), Magistor (лес), Orb1t (лес), Bober (мид
 
 Когда Aurevia Team играет на M8?
 
-Следующий матч — 18 декабря в 13:10 по Москве против DianFengYaoGuai.
+Команда завершила выступление на M8 со счётом матчей 3–1.
 
 Как Aurevia Team попала на M8?
 
@@ -232,4 +232,4 @@ BadKot (линия опыта), Magistor (лес), Orb1t (лес), Bober (мид
 
 Каких героев чаще берёт Aurevia Team?
 
-Клинт (20), Харли (18), Валентина (18), Хирара (13), Уранус (13).
+Фрейя (2), Аулус (2), Кармилла (2), Бартс (2), Лилия (2).

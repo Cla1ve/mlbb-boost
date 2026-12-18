@@ -23,7 +23,7 @@ MCT East Asia, place 2
 
 M8 matches
 
-1–0
+2–2
 
 Titles
 
@@ -55,7 +55,7 @@ Titles
 
     Joined March 2026
 
-    [![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 9")[![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 3")[![Suyou](/images/heroes/suyou.webp)](https://boostmlbb.ru/en/heroes/suyou.html "Suyou: 1")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 1")[![Suyou](/images/heroes/suyou.webp)](https://boostmlbb.ru/en/heroes/suyou.html "Suyou: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -81,7 +81,7 @@ Titles
 
     Joined February 2024
 
-    [![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 8")[![Claude](/images/heroes/claude.webp)](https://boostmlbb.ru/en/heroes/claude.html "Claude: 3")[![Esmeralda](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda: 2")
+    [![Melissa](/images/heroes/melissa.webp)](https://boostmlbb.ru/en/heroes/melissa.html "Melissa: 3")[![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
@@ -124,7 +124,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/en/m8/aurevia-team.html)
 
-Bo1
+1:0
 
 December 18, 15:10
 
@@ -132,7 +132,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
 
-Bo1
+0:1
 
 December 18, 17:10
 
@@ -140,15 +140,15 @@ Wild Card, group B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)
 
-Bo1
+0:1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## DianFengYaoGuai heroes
 
-16 games of MCT East Asia, the qualifier, times picked
+4 games at M8, times picked
 
-[![](/images/heroes/nolan.webp)**Nolan**9 · 67% wins](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/paquito.webp)**Paquito**9 · 67% wins](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/eudora.webp)**Eudora**5 · 80% wins](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/alice.webp)**Alice**5 · 60% wins](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/kimmy.webp)**Kimmy**5 · 60% wins](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/rafaela.webp)**Rafaela**4 · 75% wins](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/melissa.webp)**Melissa**3 · 67% wins](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 100% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/atlas.webp)**Atlas**2 · 100% wins](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/uranus.webp)**Uranus**2 · 50% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/zhuxin.webp)**Zhuxin**2 · 50% wins](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/barats.webp)**Barats**1 · 100% wins](https://boostmlbb.ru/en/heroes/barats.html)
 
 Lane
 
@@ -160,31 +160,31 @@ Most picked
 
 FishGod, ZERROO
 
-[![](/images/heroes/alice.webp)Alice4](https://boostmlbb.ru/en/heroes/alice.html "Alice")[![](/images/heroes/uranus.webp)Uranus3](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/yu-zhong.webp)Yu Zhong2](https://boostmlbb.ru/en/heroes/yu-zhong.html "Yu Zhong")[![](/images/heroes/sora.webp)Sora2](https://boostmlbb.ru/en/heroes/sora.html "Sora")
+[![](/images/heroes/uranus.webp)Uranus2](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/barats.webp)Barats1](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 zaoshui
 
-[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/aulus.webp)Aulus3](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")
+[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/nolan.webp)Nolan1](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Yione, Unicorn
 
-[![](/images/heroes/eudora.webp)Eudora5](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")[![](/images/heroes/kimmy.webp)Kimmy5](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")[![](/images/heroes/lylia.webp)Lylia3](https://boostmlbb.ru/en/heroes/lylia.html "Lylia")[![](/images/heroes/rafaela.webp)Rafaela1](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")
+[![](/images/heroes/zhuxin.webp)Zhuxin2](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/rafaela.webp)Rafaela1](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Loong
 
-[![](/images/heroes/paquito.webp)Paquito8](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/claude.webp)Claude3](https://boostmlbb.ru/en/heroes/claude.html "Claude")[![](/images/heroes/esmeralda.webp)Esmeralda2](https://boostmlbb.ru/en/heroes/esmeralda.html "Esmeralda")[![](/images/heroes/cici.webp)Cici1](https://boostmlbb.ru/en/heroes/cici.html "Cici")
+[![](/images/heroes/melissa.webp)Melissa3](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 zzzed, Swim
 
-[![](/images/heroes/rafaela.webp)Rafaela3](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela")[![](/images/heroes/gatotkaca.webp)Gatotkaca3](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/atlas.webp)Atlas3](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/marcel.webp)Marcel2](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")
+[![](/images/heroes/atlas.webp)Atlas2](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/marcel.webp)Marcel1](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")
 
 ## Achievements
 
@@ -304,7 +304,7 @@ FishGod (exp lane), ZERROO (exp lane), zaoshui (jungle), Yione (mid), Loong (gol
 
 When does DianFengYaoGuai play at M8?
 
-Next: December 18 at 13:10 Moscow time against Aurevia Team.
+The team has finished its M8 run with 2–2 in matches.
 
 How did DianFengYaoGuai qualify for M8?
 
@@ -316,4 +316,4 @@ MLBB China Masters 2025 Season 1 (2025).
 
 Which heroes does DianFengYaoGuai pick most?
 
-Nolan (9), Paquito (9), Eudora (5), Alice (5), Kimmy (5).
+Melissa (3), Aulus (2), Atlas (2), Uranus (2), Zhuxin (2).

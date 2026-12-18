@@ -81,31 +81,31 @@ language: ru
 
 ![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_
 
-1–0
+3–1
 
 2
 
 ![](/images/esports/teams/fut-esports.webp)FUT Esports
 
-1–0
+3–1
 
 3
 
 ![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
 
-1–0
+2–2
 
 4
 
 ![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
 
-0–1
+2–2
 
 5
 
 ![](/images/esports/teams/tenacity.webp)Tenacity
 
-0–2
+0–4
 
 ### Матчи групп
 
@@ -115,7 +115,7 @@ language: ru
 
 #### 18 декабря, пятница
 
-09:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**1** 10:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**0**![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_**1** 11:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai**1** 12:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH 13:10Bo1![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 14:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH 15:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 16:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_ 17:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai 18:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_
+09:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**1** 10:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**0**![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_**1** 11:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai**1** 12:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports**1**![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**0** 13:10Bo1![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_**0**![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai**1** 14:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**1** 15:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports**1**![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai**0** 16:10Bo1![](/images/esports/teams/tenacity.webp)Tenacity**0**![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_**1** 17:10Bo1![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**1**![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai**0** 18:10Bo1![](/images/esports/teams/fut-esports.webp)FUT Esports**0**![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_**1**
 
 ### Плей-офф Wild Card
 
@@ -123,9 +123,9 @@ language: ru
 
 #### ПолуфиналыBo5
 
-19 дек, 11:15Bo5Не определенаНе определена
+19 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
 
-19 дек, 15:25Bo5Не определенаНе определена
+19 дек, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
 
 #### Финал Wild CardBo5
 
@@ -275,9 +275,9 @@ vs
 
 ## Мета M8: кого берут и банят
 
-Доля из 13 сыгранных игр, где героя взяли или забанили.
+Доля из 20 сыгранных игр, где героя взяли или забанили.
 
-[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/marcel.webp)**Марсель**100%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/aulus.webp)**Аулус**92%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/melissa.webp)**Мелисса**85%](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/hirara.webp)**Хирара**85%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Уранус**77%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/belerick.webp)**Белерик**77%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**77%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/lylia.webp)**Лилия**69%](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/xavier.webp)**Ксавьер**69%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/atlas.webp)**Атлас**62%](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/marcel.webp)**Марсель**100%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/aulus.webp)**Аулус**95%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/uranus.webp)**Уранус**75%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/atlas.webp)**Атлас**75%](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/hirara.webp)**Хирара**75%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/carmilla.webp)**Кармилла**75%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/melissa.webp)**Мелисса**70%](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/belerick.webp)**Белерик**65%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/xavier.webp)**Ксавьер**65%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Бруно**60%](https://boostmlbb.ru/heroes/bruno.html)
 
 ## Частые вопросы
 

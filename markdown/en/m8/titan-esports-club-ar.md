@@ -132,6 +132,14 @@ Wild Card, group A
 
 1:0
 
+December 19, 15:25
+
+Wild Card, semifinal
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
+
+Bo5
+
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Titan Esports Club AR heroes
@@ -214,7 +222,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-The team has finished its M8 run with 2–2 in matches.
+Next: December 19 at 15:25 Moscow time against FUT Esports.
 
 How did Titan Esports Club AR qualify for M8?
 

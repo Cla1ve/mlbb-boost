@@ -132,6 +132,14 @@ Wild Card, группа A
 
 1:0
 
+19 декабря, 15:25
+
+Wild Card, полуфинал
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
+
+Bo5
+
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Titan Esports Club AR
@@ -214,7 +222,7 @@ Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид)
 
 Когда Titan Esports Club AR играет на M8?
 
-Команда завершила выступление на M8 со счётом матчей 2–2.
+Следующий матч — 19 декабря в 15:25 по Москве против FUT Esports.
 
 Как Titan Esports Club AR попала на M8?
 

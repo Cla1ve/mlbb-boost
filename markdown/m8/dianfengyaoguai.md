@@ -23,7 +23,7 @@ MCT East Asia, 2-е место
 
 Матчи на M8
 
-1–0
+2–2
 
 Титулов
 
@@ -55,7 +55,7 @@ MCT East Asia, 2-е место
 
     В команде с март 2026
 
-    [![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 9")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 3")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 1")
+    [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 1")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -81,7 +81,7 @@ MCT East Asia, 2-е место
 
     В команде с февраль 2024
 
-    [![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 8")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 3")[![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 2")
+    [![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 3")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -124,7 +124,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
 
-Bo1
+1:0
 
 18 декабря, 15:10
 
@@ -132,7 +132,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo1
+0:1
 
 18 декабря, 17:10
 
@@ -140,15 +140,15 @@ Wild Card, группа B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)
 
-Bo1
+0:1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои DianFengYaoGuai
 
-16 игр отбора MCT East Asia, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/nolan.webp)**Нолан**9 · 67% побед](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/paquito.webp)**Пакито**9 · 67% побед](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/eudora.webp)**Эйдора**5 · 80% побед](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/alice.webp)**Алиса**5 · 60% побед](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/kimmy.webp)**Кимми**5 · 60% побед](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/rafaela.webp)**Рафаэль**4 · 75% побед](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/melissa.webp)**Мелисса**3 · 67% побед](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/aulus.webp)**Аулус**2 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/atlas.webp)**Атлас**2 · 100% побед](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/uranus.webp)**Уранус**2 · 50% побед](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**2 · 50% побед](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/barats.webp)**Бартс**1 · 100% побед](https://boostmlbb.ru/heroes/barats.html)
 
 Линия
 
@@ -160,31 +160,31 @@ Bo1
 
 FishGod, ZERROO
 
-[![](/images/heroes/alice.webp)Алиса4](https://boostmlbb.ru/heroes/alice.html "Алиса")[![](/images/heroes/uranus.webp)Уранус3](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/yu-zhong.webp)Чонг2](https://boostmlbb.ru/heroes/yu-zhong.html "Чонг")[![](/images/heroes/sora.webp)Сора2](https://boostmlbb.ru/heroes/sora.html "Сора")
+[![](/images/heroes/uranus.webp)Уранус2](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/barats.webp)Бартс1](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/freya.webp)Фрейя1](https://boostmlbb.ru/heroes/freya.html "Фрейя")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 zaoshui
 
-[![](/images/heroes/nolan.webp)Нолан9](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/aulus.webp)Аулус3](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")[![](/images/heroes/hirara.webp)Хирара1](https://boostmlbb.ru/heroes/hirara.html "Хирара")
+[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/nolan.webp)Нолан1](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Yione, Unicorn
 
-[![](/images/heroes/eudora.webp)Эйдора5](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/kimmy.webp)Кимми5](https://boostmlbb.ru/heroes/kimmy.html "Кимми")[![](/images/heroes/lylia.webp)Лилия3](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/rafaela.webp)Рафаэль1](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")
+[![](/images/heroes/zhuxin.webp)Чжусинь2](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/rafaela.webp)Рафаэль1](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Loong
 
-[![](/images/heroes/paquito.webp)Пакито8](https://boostmlbb.ru/heroes/paquito.html "Пакито")[![](/images/heroes/claude.webp)Клауд3](https://boostmlbb.ru/heroes/claude.html "Клауд")[![](/images/heroes/esmeralda.webp)Эсмеральда2](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда")[![](/images/heroes/cici.webp)Чичи1](https://boostmlbb.ru/heroes/cici.html "Чичи")
+[![](/images/heroes/melissa.webp)Мелисса3](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/bruno.webp)Бруно1](https://boostmlbb.ru/heroes/bruno.html "Бруно")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 zzzed, Swim
 
-[![](/images/heroes/rafaela.webp)Рафаэль3](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль")[![](/images/heroes/gatotkaca.webp)Гатоткача3](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/atlas.webp)Атлас3](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/marcel.webp)Марсель2](https://boostmlbb.ru/heroes/marcel.html "Марсель")
+[![](/images/heroes/atlas.webp)Атлас2](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/marcel.webp)Марсель1](https://boostmlbb.ru/heroes/marcel.html "Марсель")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")
 
 ## Достижения
 
@@ -304,7 +304,7 @@ FishGod (линия опыта), ZERROO (линия опыта), zaoshui (лес
 
 Когда DianFengYaoGuai играет на M8?
 
-Следующий матч — 18 декабря в 13:10 по Москве против Aurevia Team.
+Команда завершила выступление на M8 со счётом матчей 2–2.
 
 Как DianFengYaoGuai попала на M8?
 
@@ -316,4 +316,4 @@ MLBB China Masters 2025 Season 1 (2025).
 
 Каких героев чаще берёт DianFengYaoGuai?
 
-Нолан (9), Пакито (9), Эйдора (5), Алиса (5), Кимми (5).
+Мелисса (3), Аулус (2), Атлас (2), Уранус (2), Чжусинь (2).

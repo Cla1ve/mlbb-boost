@@ -23,7 +23,7 @@ MSL Thailand S2, чемпион
 
 Матчи на M8
 
-0–1
+2–2
 
 Титулов
 
@@ -55,7 +55,7 @@ MSL Thailand S2, чемпион
 
     В команде с июль 2026
 
-    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 9")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 8")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 6")
+    [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Фредрин](/images/heroes/fredrinn.webp)](https://boostmlbb.ru/heroes/fredrinn.html "Фредрин: 1")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -65,7 +65,7 @@ MSL Thailand S2, чемпион
 
     В команде с июль 2026
 
-    [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 9")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 8")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 4")
+    [![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 2")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 1")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -91,7 +91,7 @@ MSL Thailand S2, чемпион
 
     В команде с июль 2026
 
-    [![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 7")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 6")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 5")
+    [![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 2")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 2")
 
 
 ## Матчи на M8
@@ -118,7 +118,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo1
+0:1
 
 18 декабря, 14:10
 
@@ -126,7 +126,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
 
-Bo1
+1:0
 
 18 декабря, 17:10
 
@@ -134,15 +134,23 @@ Wild Card, группа B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
 
-Bo1
+1:0
+
+19 декабря, 11:15
+
+Wild Card, полуфинал
+
+![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
+
+Bo5
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Leon Esports TH
 
-39 игр отбора MSL Thailand S2, сколько раз брали
+4 игры на M8, сколько раз брали
 
-[![](/images/heroes/carmilla.webp)**Кармилла**14 · 100% побед](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/brody.webp)**Броуди**11 · 91% побед](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/freya.webp)**Фрейя**10 · 60% побед](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/hirara.webp)**Хирара**9 · 100% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/zhuxin.webp)**Чжусинь**9 · 56% побед](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/aulus.webp)**Аулус**8 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)
+[![](/images/heroes/brody.webp)**Броуди**3 · 67% побед](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/uranus.webp)**Уранус**3 · 33% побед](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/aulus.webp)**Аулус**2 · 100% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/kalea.webp)**Калеа**2 · 100% побед](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/eudora.webp)**Эйдора**2 · 0% побед](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/marcel.webp)**Марсель**2 · 0% побед](https://boostmlbb.ru/heroes/marcel.html)
 
 Линия
 
@@ -154,31 +162,31 @@ Bo1
 
 Jvckkk, Kairo
 
-[![](/images/heroes/carmilla.webp)Кармилла9](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/lukas.webp)Лукас8](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/freya.webp)Фрейя4](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/cici.webp)Чичи4](https://boostmlbb.ru/heroes/cici.html "Чичи")
+[![](/images/heroes/uranus.webp)Уранус3](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/carmilla.webp)Кармилла1](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Xerross
 
-[![](/images/heroes/hirara.webp)Хирара9](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус8](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/nolan.webp)Нолан6](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син6](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син")
+[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/fredrinn.webp)Фредрин1](https://boostmlbb.ru/heroes/fredrinn.html "Фредрин")[![](/images/heroes/harley.webp)Харли1](https://boostmlbb.ru/heroes/harley.html "Харли")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Karnnz
 
-[![](/images/heroes/zhuxin.webp)Чжусинь9](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/kimmy.webp)Кимми8](https://boostmlbb.ru/heroes/kimmy.html "Кимми")[![](/images/heroes/eudora.webp)Эйдора4](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/selena.webp)Селена4](https://boostmlbb.ru/heroes/selena.html "Селена")
+[![](/images/heroes/eudora.webp)Эйдора2](https://boostmlbb.ru/heroes/eudora.html "Эйдора")[![](/images/heroes/zhuxin.webp)Чжусинь1](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/kimmy.webp)Кимми1](https://boostmlbb.ru/heroes/kimmy.html "Кимми")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Lrizz, SuperManes
 
-[![](/images/heroes/brody.webp)Броуди11](https://boostmlbb.ru/heroes/brody.html "Броуди")[![](/images/heroes/bruno.webp)Бруно6](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/freya.webp)Фрейя6](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/obsidia.webp)Обсидия4](https://boostmlbb.ru/heroes/obsidia.html "Обсидия")
+[![](/images/heroes/brody.webp)Броуди3](https://boostmlbb.ru/heroes/brody.html "Броуди")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 Sylvie
 
-[![](/images/heroes/minotaur.webp)Минотавр7](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/gatotkaca.webp)Гатоткача6](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/carmilla.webp)Кармилла5](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/marcel.webp)Марсель5](https://boostmlbb.ru/heroes/marcel.html "Марсель")
+[![](/images/heroes/marcel.webp)Марсель2](https://boostmlbb.ru/heroes/marcel.html "Марсель")[![](/images/heroes/kalea.webp)Калеа2](https://boostmlbb.ru/heroes/kalea.html "Калеа")
 
 ## Достижения
 
@@ -234,7 +242,7 @@ Jvckkk (линия опыта), Kairo (линия опыта), Xerross (лес),
 
 Когда Leon Esports TH играет на M8?
 
-Следующий матч — 18 декабря в 12:10 по Москве против FUT Esports.
+Следующий матч — 19 декабря в 11:15 по Москве против Saigon Phantom.
 
 Как Leon Esports TH попала на M8?
 
@@ -246,4 +254,4 @@ MSL Thailand Season 2 (2026), MLBB Super League Thailand Season 2 - Open Qualifi
 
 Каких героев чаще берёт Leon Esports TH?
 
-Кармилла (14), Броуди (11), Фрейя (10), Хирара (9), Чжусинь (9).
+Броуди (3), Уранус (3), Аулус (2), Калеа (2), Эйдора (2).
