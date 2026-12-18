@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:53:25Z",
+ "updated": "2026-12-18T05:50:15Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -661,7 +661,7 @@
       {
        "id": "M8WILDCARD-R1M1",
        "bo": 5,
-       "a": "saigon phantom",
+       "a": "",
        "b": "",
        "score": null,
        "winner": 0,
@@ -671,7 +671,7 @@
       {
        "id": "M8WILDCARD-R1M2",
        "bo": 5,
-       "a": "titan esports club ar",
+       "a": "",
        "b": "",
        "score": null,
        "winner": 0,

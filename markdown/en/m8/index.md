@@ -124,9 +124,9 @@ Second and third places play knockout matches, best of five. The winner goes to 
 
 #### SemifinalsBo5
 
-Dec 19, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon PhantomTBD
+Dec 19, 11:15Bo5TBDTBD
 
-Dec 19, 15:25Bo5![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club ARTBD
+Dec 19, 15:25Bo5TBDTBD
 
 #### Wild Card finalBo5
 

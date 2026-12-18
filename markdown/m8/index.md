@@ -123,9 +123,9 @@ language: ru
 
 #### ПолуфиналыBo5
 
-19 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon PhantomНе определена
+19 дек, 11:15Bo5Не определенаНе определена
 
-19 дек, 15:25Bo5![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club ARНе определена
+19 дек, 15:25Bo5Не определенаНе определена
 
 #### Финал Wild CardBo5
 

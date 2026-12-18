@@ -284,7 +284,7 @@ Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (
 
 When does Saigon Phantom play at M8?
 
-Next: December 19 at 11:15 Moscow time.
+The team has finished its M8 run with 2–2 in matches.
 
 How did Saigon Phantom qualify for M8?
 

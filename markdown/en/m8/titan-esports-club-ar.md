@@ -214,7 +214,7 @@ Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane)
 
 When does Titan Esports Club AR play at M8?
 
-Next: December 19 at 15:25 Moscow time.
+The team has finished its M8 run with 2–2 in matches.
 
 How did Titan Esports Club AR qualify for M8?
 
