@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.75% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+46.7%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#126**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#33**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#126**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#34**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+1.  **50.8%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -77,8 +77,8 @@ Mythical Glory, 7 days
 
 ### Best teammates for Roger
 
--   [![](/images/heroes/ixia.webp)Ixia+2.5%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Layla+2.5%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Layla+2.4%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.2%](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
@@ -88,11 +88,11 @@ Mythical Glory, 7 days
 
 ## Roger build
 
-Build 1critBuild 2early gameBuild 3crit, durability
+Build 1critBuild 2early gameBuild 3crit, durabilityBuild 4damage
 
 ### Gold · crit
 
-11,180 gold · patch 2.2.23
+11,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -128,7 +128,7 @@ Inspire
 
 ### Jungle · early game
 
-10,540 gold · patch 2.2.23
+10,540 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -164,7 +164,7 @@ Retribution
 
 ### Jungle · crit, durability
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -172,6 +172,42 @@ Retribution
 4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · damage
+
+11,030 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
@@ -250,7 +286,7 @@ Passive
 
 Roger can freely switch between human and wolf forms.
 
-In human form, Roger's attack deals extra damage equal to 4% of the target's current Max HP. In wolf form, his attack deals extra damage equal to 4% of the target's \[lost C6HP.
+In human form, Roger's attack deals extra damage equal to 4% of the target's current Max HP. In wolf form, his attack deals extra damage equal to 4% of the target's Lost HP
 
 Extra damage against creeps is capped at 60.
 
@@ -262,9 +298,9 @@ Cooldown **7 Mana Cost: 50 s**
 
 Roger fires two quick shots in the target direction, dealing a total of 250 (+1.25 Total Physical Attack) Physical Damage to the enemy hit.
 
-The first shot is a hunter net that slows the enemy by 80% for 1.5s.
+**First Shot:** Fires a hunting net that slows the enemy by 80% for 1.5s.
 
-The second is a bullet that reduces the enemy's Physical Defense by 10 for 5s.
+**Second Shot:** Fires a bullet that reduces the enemy's Physical Defense by 10 for 5s.
 
 Skill 2
 
@@ -280,7 +316,7 @@ Ultimate
 
 Cooldown **7.5 s**
 
-Roger lunges in the target direction and turns into wolf form, dealing 150 (+1 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 90% for 0.8s.
+Roger lunges forward and turns into wolf form, dealing 150 (+1 Extra Physical Attack) Physical Damage to enemies in the landing area and slowing them by 90% for 0.8s.
 
 **Passive:** In wolf form, Roger gains 20 Hybrid Defense and 25 Movement Speed.
 
@@ -304,8 +340,8 @@ Roger has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/ixia.webp)Ixia+2.5%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/layla.webp)Layla+2.5%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/layla.webp)Layla+2.4%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/ixia.webp)Ixia+2.2%](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/lesley.webp)Lesley+2.1%](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
 
@@ -318,6 +354,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Roger story
 
 > A werewolf wandering in the dark forests longing for revenge
+
+A wolf hunter who turned into a werewolf.
 
 Roger was once a human being. During a battle with the werewolf White Fang, he was killed by White Fang's sharp teeth and resurrected as a werewolf. Roger, who had been reborn, vowed to take revenge and eradicate the threat of the werewolves from this world.
 
@@ -355,7 +393,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.75% at Mythical Glory over the last 7 days and 48.20% across all ranks over 30 days, as of 16 December 2026.
+46.71% at Mythical Glory over the last 7 days and 48.26% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Roger play?
 
@@ -363,8 +401,8 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #126 of 133 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.8%.
+Tier D, #126 of 134 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.7%.
 
 What is the best build for Roger?
 
-A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.10% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.21% of matches.

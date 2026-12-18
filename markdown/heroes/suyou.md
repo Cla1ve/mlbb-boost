@@ -1,6 +1,6 @@
 ---
 title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,08% побед, тир A."
+description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,09% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
 ---
@@ -21,7 +21,7 @@ A
 
 Выбор
 
-2,3%
+2,2%
 
 Баны
 
@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№23**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№23**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -85,11 +85,11 @@ A
 
 ## Сборка на Су Ё
 
-Сборка 1живучесть, вампиризмСборка 2живучестьСборка 3ранний темп
+Сборка 1живучесть, вампиризмСборка 2живучестьСборка 3ранний темпСборка 4стандарт
 
 ### Опыт · живучесть, вампиризм
 
-11 270 золота · патч 2.2.23
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -125,7 +125,7 @@ A
 
 ### Лес · живучесть
 
-12 150 золота · патч 2.2.23
+12 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -161,7 +161,7 @@ A
 
 ### Лес · ранний темп
 
-11 170 золота · патч 2.2.23
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -187,6 +187,42 @@ A
 -   ![](/images/mlbb/talents/531.webp)
 
     Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+12 120 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -318,10 +354,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/dori.webp)Дори+2,8%](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,2%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/harith.webp)Харит+1,2%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/odette.webp)Одетта+1,1%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Су Ё
 
@@ -381,7 +417,7 @@ A
 
 Какой процент побед у Су Ё сейчас?
 
-49,08% в Мифической славе за последние 7 дней и 49,32% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,09% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Су Ё?
 
@@ -389,11 +425,11 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 23-е место из 133 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,2% матчей (бан 4,7%) и выигрывает 49,1%.
+Тир A, 23-е место из 134 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,1% матчей (бан 4,7%) и выигрывает 49,1%.
 
 Какая сборка на Су Ё лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,16% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,34% матчей.
 
 Когда последний раз меняли Су Ё?
 

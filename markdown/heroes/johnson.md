@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,87% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№98**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Джонсона
 
-Сборка 1стандартСборка 2Острый удар, ловляСборка 3стандарт
+Сборка 1стандартСборка 2Острый удар, ловляСборка 3стандартСборка 4стандарт
 
 ### Роум · стандарт
 
-10 960 золота · патч 2.2.23
+10 960 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · Острый удар, ловля
 
-11 030 золота · патч 2.2.23
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · стандарт
 
-10 440 золота · патч 2.2.23
+10 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -193,6 +193,42 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Роум · стандарт
+
+10 200 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
 
 ## Как играть за Джонсона
 
@@ -239,7 +275,9 @@ D
 
 ### Подушка безопасности
 
-Когда ОЗ Джонсона ниже 30%, он получает 300 (+7 общей физической защиты) ед. щита на 10 сек. Перезарядка: 100 сек.
+Когда ОЗ Джонсона ниже 30%, он получает 300 (+7 общей физической защиты) ед. щита на 10 сек.
+
+**Перезарядка:** 100 сек.
 
 1-й навык
 
@@ -247,7 +285,9 @@ D
 
 Перезарядка **8 с**
 
-Джонсон бросает гаечный ключ в указанное место, нанося 120 (+2.2 общей физической защиты) единиц магического урона врагам на пути. Враги вокруг точки приземления будут оглушены на 0.8 сек.
+Джонсон бросает гаечный ключ в указанное место, нанося 120 (+2.2 общей физической защиты) единиц магического урона врагам на пути.
+
+Враги вокруг точки приземления будут оглушены на 0.8 сек.
 
 2-й навык
 
@@ -255,9 +295,9 @@ D
 
 Перезарядка **10 с**
 
-Джонсон поднимает щит, непрерывно нанося 120 (+0.6 общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении, снижая их скорость передвижения и Магическая защита на 10% (складывается до 3 раз) на 2 сек.
+Джонсон поднимает щит, непрерывно нанося 120 (+0.6 общей магической силы) единиц магического урона врагам в веерообразной области в указанном направлении. Каждое попадание снижает их скорость передвижения на 10% и Магическая защита на 10% на 2 сек. (до 3 зарядов).
 
-Пока щит поднят, Джонсон может использовать базовые атаки и применять навыки.
+Пока щит поднят, Джонсон может использовать базовые атаки и навыки.
 
 Ультимейт
 
@@ -269,7 +309,7 @@ D
 
 **Активный:** Джонсон превращается в автомобиль. Ближайшие союзные герои могут использовать "Запрыгнуть" и сесть в автомобиль (только 1 за раз). При столкновении с вражеским героем автомобиль взрывается, нанося 300 (+2.4 общей физической защиты)–450 (+3.6 общей физической защиты) единиц магического урона ближайшим врагам, оглушая их на 0.5–1 сек. (зависит от времени вождения). Он также создает наэлектризованную зону в этом месте, которая постоянно наносит 60 (+0.2 общей магической силы) единиц магического урона и замедляет находящихся в ней врагов.
 
-Местоположение Джонсона раскрывается врагам на 3 сек., когда он применяет этот навык.
+Местоположение Джонсона раскрывается врагам на 5 сек., когда он применяет этот навык.
 
 ## Изменения Джонсона в патчах
 
@@ -297,20 +337,20 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Джонсон выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/silvanna.webp)Сильвана+1,7%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/change.webp)Чан'Э+1,7%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,5%](https://boostmlbb.ru/heroes/julian.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+1,8%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,6%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,6%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,6%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Джонсона
 
@@ -322,7 +362,7 @@ D
 
 > Поехали, прокатимся!
 
-Суперкиборг, способный превращаться в автомобиль и подвозить своих союзников к месту боя.
+Киборг, который вдавил педаль газа в пол, чтобы оставить свою вселенную позади, а в итоге оказался в Эрудитио, городе в Землях Рассвета.
 
 Джонсон был легендой мира Варис, где скорость решает всё. Здесь автогонки были монополией богатых и знати, пока Джонсон не стал первым простолюдином, сломавшим это правило. Но едва он потряс мир победой в своей первой официальной гонке, как бесследно исчез.
 
@@ -382,7 +422,7 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Валентина и Инь.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Инь и Франко.
 
 Как играть за Джонсона?
 
@@ -390,7 +430,7 @@ D
 
 Какой процент побед у Джонсона сейчас?
 
-47,87% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -398,11 +438,11 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 98-е место из 133 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,0% матчей (бан 1,0%) и выигрывает 47,9%.
+Тир D, 97-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 1,0%) и выигрывает 47,9%.
 
 Какая сборка на Джонсона лучшая?
 
-Полная сборка: «Магические ботинки», «Мимолетное время», «Господство льда», «Шипованная броня», «Щит валькирии» и «Бессмертие»; эмблема танка с талантами «Прочность», «Стойкость» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,92% матчей.
+Полная сборка: «Магические ботинки», «Мимолетное время», «Господство льда», «Шипованная броня», «Щит валькирии» и «Бессмертие»; эмблема танка с талантами «Прочность», «Стойкость» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Господство льда», «Древняя кираса» и «Шипованная броня» выигрывают 56,64% матчей.
 
 Когда последний раз меняли Джонсона?
 

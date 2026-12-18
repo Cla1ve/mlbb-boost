@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.51% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.46% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-58.7%
+58.5%
 
 Mythical Glory, 7 days
 
--   [**#1**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#1**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#1**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,19 +61,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.5%**![](/images/ranks/Epic.webp)Epic
-2.  **55.4%**![](/images/ranks/Legend.webp)Legend
-3.  **57.5%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.1%**![](/images/ranks/Epic.webp)Epic
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+3.  **57.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **58.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Masha build
 
-Build 1Encourage, durabilityBuild 2durabilityBuild 3standard
+Build 1Encourage, durabilityBuild 2durabilityBuild 3standardBuild 4sustain
 
 ### Roam · Encourage, durability
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -125,7 +125,7 @@ Petrify
 
 ### EXP · durability
 
-10,880 gold · patch 2.2.23
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -161,7 +161,7 @@ Sprint
 
 ### Jungle · standard
 
-11,230 gold · patch 2.2.23
+11,230 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
+
+### EXP · sustain
+
+11,050 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Masha
 
@@ -234,8 +270,8 @@ Even through the game, from 55.9% to 58.7%. Pick fights by your items rather tha
 ### Level-up priority
 
 1.  ![](/images/mlbb/skills/masha-3.webp)Savage Maul
-2.  ![](/images/mlbb/skills/masha-2.webp)Claw Strike
-3.  ![](/images/mlbb/skills/masha-1.webp)Feral Swipe
+2.  ![](/images/mlbb/skills/masha-1.webp)Feral Swipe
+3.  ![](/images/mlbb/skills/masha-2.webp)Claw Strike
 
 ## Skills
 
@@ -245,11 +281,11 @@ Passive
 
 ### Primal Pact
 
-**Bear's Blessing:** Masha has 3 HP bars, each inheriting 50% of her Equipment HP bonuses. Each time an HP bar breaks, she removes control effects on herself and blocks one instance of damage. Dealing damage to enemy heroes or creeps builds Feral, which converts into HP after she leaves combat.
+**Bear's Blessing:** Masha has 3 HP bars, each inheriting 50% of her HP bonuses from Equipment and Talents. Each time an HP bar breaks, she removes control effects on herself and blocks one instance of damage. Dealing damage to enemy heroes builds Feral, which converts into HP after she leaves combat.
 
-**Power of Wildness:** When Masha's skills damage an enemy hero, a Wound appears on a random side of the target. Breaking a Wound with a Basic Attack puts her into the Feral state.
+**Power of Wildness:** When Masha's skills damage an enemy hero or a minion, a Wound appears on a random side of the target. Breaking a Wound with a skill or Basic Attack puts her into the Feral state.
 
-**Feral State:** For 3s, Masha gains 15 (+1 × hero level)% Resilience, Attack Speed, and Movement Speed. Her next 3 Basic Attacks become fan-shaped claw strikes, dealing extra Physical Damage equal to 3 (+0.005 Extra Physical Attack) (+0.2 × hero level)% Max HP to enemies in the area (not against Turrets) and recovering 4 (+0.4 × hero level)% HP.
+**Feral State:** For 3s, Masha gains 15% Movement Speed. Her next 2 Basic Attacks become fan-shaped claw strikes with 60% bonus Attack Speed, dealing extra Physical Damage equal to 3.5 (+0.01 Extra Physical Attack)% Max HP to enemies in the area (not against Turrets) and recovering 150 (+15 × hero level) HP.
 
 Breaking another Wound during the Feral state refreshes the state's duration. Up to 6 claw strikes can be stored.
 
@@ -259,7 +295,7 @@ Skill 1
 
 Cooldown **8 s**
 
-Masha releases energy forward, dealing 250 (+0.55 Total Physical Attack) Physical Damage to enemies in its path. It deals 150% damage to minions.
+Masha releases energy forward, dealing 200 (+0.8 Total Physical Attack) Physical Damage to enemies in its path.
 
 Skill 2
 
@@ -267,9 +303,7 @@ Skill 2
 
 Cooldown **9 s**
 
-Masha dashes in the target direction, dealing 120 (+0.8 Extra Physical Attack) Physical Damage and reducing enemy heroes' Movement Speed by 50% for 1s on hit.
-
-Whenever an HP bar is depleted, the cooldown of Claw Strike resets.
+Masha dashes in the target direction, then deals 100 (+0.25 Total Physical Attack) Physical Damage and slows targets hit by 30% for 1.5s.
 
 Ultimate
 
@@ -277,7 +311,7 @@ Ultimate
 
 Cooldown **42 s**
 
-Masha charges toward an enemy hero, dealing 300 (+0.5 Extra Max HP) Physical Damage and stunning them for 1s while knocking back nearby enemies.
+Masha charges toward an enemy hero, dealing 200 (+1.2 Total Physical Attack) Physical Damage and stunning them for 0.5s while knocking back nearby enemies.
 
 ## Masha patch history
 
@@ -341,20 +375,20 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who counters Masha
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Masha counters
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Masha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/xavier.webp)Xavier+2.1%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/xavier.webp)Xavier+2.0%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/saber.webp)Saber+1.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Masha skins
 
@@ -366,7 +400,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > The fire of battle never extinguishes.
 
-Guardian of the Direbears.
+A lone mercenary who wields the power of the Bear Spirit to defend both Northern Vale and her Direbear tribe.
 
 There was a land in the far north called Northern Vale, which was covered by winter snow all year round. It was also known as the land closest to the Frozen Sea. In their long history, the Sarmi Tribe and the Bears shared their land. Having a common ancestor, they never attacked each other and lived in harmony. As time passed, they developed a spiritual bond. Such peace was maintained for a long time.
 
@@ -382,27 +416,27 @@ She used her own cloth to bind the wounds sustained by the bears and placed them
 
 Who counters Masha in MLBB?
 
-Over the last 30 days the toughest opponents are Lesley, Eudora, Aamon, Johnson and Cici.
+Over the last 30 days the toughest opponents are Lesley, Aamon, Eudora, Cici and Johnson.
 
 How do you play Masha?
 
-Level "Claw Strike" first and take the ultimate whenever it is available. Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
+Level "Feral Swipe" first and take the ultimate whenever it is available. Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
 
 What is Masha’s win rate right now?
 
-59.51% at Mythical Glory over the last 7 days and 58.72% across all ranks over 30 days, as of 16 December 2026.
+59.46% at Mythical Glory over the last 7 days and 58.59% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (82%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (81%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 133 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.6% of them; at Mythical Glory over 7 days the hero is in the draft of 64.7% of matches (banned in 58.7%) and wins 59.5%.
+Tier S, #1 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.9% of them; at Mythical Glory over 7 days the hero is in the draft of 64.6% of matches (banned in 58.5%) and wins 59.5%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 64.19% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 64.29% of matches.
 
 When was Masha last changed?
 

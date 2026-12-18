@@ -194,6 +194,14 @@ Meii
 
 Призовые
 
+2027-01-23
+
+M8 World Championship
+
+22-е место
+
+$7,500
+
 2026-10-31
 
 MCT EA 2026 Ulaanbaatar
@@ -265,14 +273,6 @@ MLBB China Masters 2025 Season 1
 2-е место
 
 2:3
-
-2025-08-17
-
-MLBB China Masters 2025: Closed Qualifier
-
-3-е место
-
-4:3
 
 2025-05-04
 

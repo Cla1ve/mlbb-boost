@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.68% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.69% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#9**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#1**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Esmeralda build
 
-Build 1durability, sustainBuild 2durability, damageBuild 3standard
+Build 1durability, sustainBuild 2durability, damageBuild 3standardBuild 4standard
 
 ### EXP · durability, sustain
 
-10,830 gold · patch 2.2.23
+10,830 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · durability, damage
 
-11,870 gold · patch 2.2.23
+11,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### Jungle · standard
 
-11,470 gold · patch 2.2.23
+11,470 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -193,6 +193,42 @@ Support
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
+
+### EXP · standard
+
+10,850 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ## How to play Esmeralda
 
@@ -261,7 +297,7 @@ Skill 2
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Esmeralda waves Stardust and Frostmoon, dealing 240 (+0.6 Total Physical Attack) Physical Damage and 300 (+1.2 Total Magic Power) Magic Damage to nearby enemies. Each time she deals damage to a hero, the cooldown of Frostmoon Shield is reduced by 1.5s (damaging non-hero units grants a 0.5s reduction) and the enemy's Movement Speed is reduced by 20% for 1.5s.
+Esmeralda waves Stardust and Frostmoon, dealing 220 (+0.6 Total Physical Attack) Physical Damage and 280 (+1.2 Total Magic Power) Magic Damage to nearby enemies. Each time she deals damage to a hero, the cooldown of Frostmoon Shield is reduced by 1.5s (damaging non-hero units grants a 0.5s reduction) and the enemy's Movement Speed is reduced by 20% for 1.5s.
 
 Ultimate
 
@@ -312,7 +348,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who counters Esmeralda
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Who Esmeralda counters
 
@@ -322,7 +358,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+1.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/nolan.webp)Nolan+1.4%](https://boostmlbb.ru/en/heroes/nolan.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
@@ -337,7 +373,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Mysterious astrologer
 
-A mysterious astrologer.
+An Astrologer who guards the Starmoon Casket and follows its guidance back to the ancient city, determined to personally seal away the tyrant Khufra once more.
 
 Born into a family of Agelta astrologers, she is the greatest astrologers on the Land of Dawn. Through the treasure star-moon box, she learned the fact that the tyrant Khufra was about to wake up. The re-sealing of Khufra became her new mission as an astrologer.
 
@@ -351,7 +387,7 @@ After becoming the successor of the astrologers, Esmeralda guards the Starmoon C
 
 Who counters Esmeralda in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Marcel and Aldous.
+Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Aldous and Marcel.
 
 How do you play Esmeralda?
 
@@ -359,7 +395,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.68% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 16 December 2026.
+46.69% at Mythical Glory over the last 7 days and 47.27% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -367,7 +403,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 133 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.6%) and wins 46.7%.
+Tier S, #9 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.6%) and wins 46.7%.
 
 What is the best build for Esmeralda?
 

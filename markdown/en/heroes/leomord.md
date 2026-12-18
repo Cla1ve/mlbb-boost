@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.12% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.14% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Leomord build
 
-Build 1standardBuild 2anti healing, durabilityBuild 3durability
+Build 1standardBuild 2anti healing, durabilityBuild 3durabilityBuild 4crit
 
 ### Jungle · standard
 
-11,530 gold · patch 2.2.23
+11,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · anti healing, durability
 
-11,520 gold · patch 2.2.23
+11,520 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### EXP · durability
 
-12,290 gold · patch 2.2.23
+12,290 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,6 +193,42 @@ Fighter
 ![](/images/mlbb/spells/20040.webp)
 
 Sprint
+
+### Jungle · crit
+
+11,560 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Leomord
 
@@ -264,7 +300,7 @@ Skill 2
 
 Cooldown **12 s**
 
-Leomord charges in a designated direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemies along the way and slowing them by 30% for 1s.
+Leomord charges in the target direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemies along the way and slowing them by 30% for 1s.
 
 Ultimate
 
@@ -325,19 +361,19 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who counters Leomord
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Who Leomord counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Best teammates for Leomord
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+1.2%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Joy+3.6%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Leomord skins
@@ -350,7 +386,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Valour and royalty in a dead body.
 
-A sworn knight who vowed to guard Necrokeep until his last breath.
+A loyal knight who slew the lord he held dear with the blade that symbolized his oath. Now he keeps eternal watch over Necrokeep.
 
 Perched upon the crags of the Lantis Mountains, the colossal spires of Ridgeburg overlooked the blackened plains of the Abyss. The rot had almost crept up to the city's outskirts, but no farther. For thousands of years, the fortified towers had stood guard right at the doorstep of the Abyss, keeping the Moniyan Empire untouched by its blight.
 
@@ -430,7 +466,7 @@ From that day a hundred years ago, his life no longer belonged to himself, but t
 
 Who counters Leomord in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Eudora and Roger.
+Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Roger and Eudora.
 
 How do you play Leomord?
 
@@ -438,7 +474,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 16 December 2026.
+50.14% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Leomord play?
 
@@ -446,7 +482,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #62 of 133 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #61 of 134 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
 
 What is the best build for Leomord?
 

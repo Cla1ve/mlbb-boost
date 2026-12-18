@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,30% побед, тир A."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,34% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -21,7 +21,7 @@ A
 
 Выбор
 
-1,8%
+1,7%
 
 Баны
 
@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№24**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№7**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№5**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№24**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№5**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,11 @@ A
 
 ## Сборка на Цзэтянь
 
-Сборка 1контроль, перезарядкаСборка 2уронСборка 3контроль, помощь команде
+Сборка 1контроль, перезарядкаСборка 2уронСборка 3контроль, помощь командеСборка 4стандарт
 
 ### Мид · контроль, перезарядка
 
-12 040 золота · патч 2.2.23
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ A
 
 ### Мид · урон
 
-12 240 золота · патч 2.2.23
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ A
 
 ### Мид · контроль, помощь команде
 
-10 820 золота · патч 2.2.23
+10 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -193,6 +193,42 @@ A
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
+
+### Мид · стандарт
+
+12 090 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Цзэтянь
 
@@ -316,10 +352,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Харли+2,2%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/gusion.webp)Госсен+1,2%](https://boostmlbb.ru/heroes/gusion.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,7%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,1%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Цзэтянь
 
@@ -409,7 +445,7 @@ A
 
 Какой процент побед у Цзэтянь сейчас?
 
-50,30% в Мифической славе за последние 7 дней и 50,72% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,34% в Мифической славе за последние 7 дней и 50,77% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 
@@ -417,11 +453,11 @@ A
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир A, 24-е место из 133 героев и 7-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 30,0% игр; в Мифической славе за 7 дней герой попадает в драфт 21,1% матчей (бан 3,6%) и выигрывает 50,3%.
+Тир A, 24-е место из 134 героев и 7-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 30,1% игр; в Мифической славе за 7 дней герой попадает в драфт 21,0% матчей (бан 3,6%) и выигрывает 50,3%.
 
 Какая сборка на Цзэтянь лучшая?
 
-Полная сборка: «Магические ботинки», «Пылающий жезл», «Мимолетное время», «Жезл молний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 57,64% матчей.
+Полная сборка: «Магические ботинки», «Пылающий жезл», «Мимолетное время», «Жезл молний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 57,72% матчей.
 
 Когда последний раз меняли Цзэтянь?
 

@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -77,22 +77,22 @@ D
 
 ### С кем Хелкарт выигрывает чаще
 
--   [![](/images/heroes/hylos.webp)Хилос+3,0%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,8%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Акай+2,8%](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/khufra.webp)Хуфра+2,7%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/akai.webp)Акай+2,9%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,9%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,8%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,6%](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Хелкарта
 
-Сборка 1ловляСборка 2живучесть, уронСборка 3Острый удар, взрывной урон
+Сборка 1ловляСборка 2живучесть, уронСборка 3Острый удар, взрывной уронСборка 4живучесть
 
 ### Лес · ловля
 
-11 040 золота · патч 2.2.23
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -128,7 +128,7 @@ D
 
 ### Лес · живучесть, урон
 
-11 010 золота · патч 2.2.23
+11 010 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -164,7 +164,7 @@ D
 
 ### Роум · Острый удар, взрывной урон
 
-10 420 золота · патч 2.2.23
+10 420 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -197,6 +197,42 @@ D
 ![](/images/mlbb/spells/20070.webp)
 
 Оцепенение
+
+### Лес · живучесть
+
+11 160 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Хелкарта
 
@@ -244,11 +280,11 @@ D
 
 ### Тень Стикса
 
-Хелкарт остается в состоянии скрытности, пока его не заметит вражеская команда, получая 15% дополнительной скорости передвижения и продолжительно восстанавливая (+0.3 общей физической атаки) ОЗ, если он не наносил урона.
+Находясь вне дальности обзора врагов, Хелкарт переходит в состояние скрытности, получает 15% скорости передвижения и восстанавливает (+0.3 общей физической атаки) ОЗ в секунду, пока не наносит урон.
 
-Когда его заметят, он получит 50% дополнительной скорости атаки и 50% дополнительной скорости передвижения (со временем снижается) на 4 сек., а эффект скрытности прекратится через 0.75 сек.
+Попав в дальность обзора врагов, Хелкарт получает 50% скорости передвижения, которая постепенно снижается, и 50% скорости атаки на 4 сек. Он покидает состояние скрытности через 0.75 сек.
 
-Любой герой, убитый после атаки Хелкарта, оставляет после себя темный туман, который взрывается и распространяется с перезарядкой 10 сек. Хелкарт использует темный туман для маскировки.
+Когда вражеский герой погибает после получения урона от Хелкарта, на месте его гибели появляется распространяющийся "Темный туман". Внутри "Темного тумана" Хелкарт получает "Маскировку". Перезарядка: 10 сек.
 
 1-й навык
 
@@ -256,9 +292,9 @@ D
 
 Перезарядка **15 с**
 
-**Пассивный:** когда Хелкарт находится в состоянии скрытности, ужас также поражает вражеских героев и ненадолго раскрывает их. Его перезарядка сокращается в 3 р. быстрее обычного.
+**Пассивный:** пока Хелкарт находится в состоянии скрытности, перезарядка этого навыка идет в 3 раз быстрее. Пораженные враги повергаются в ужас и ненадолго становятся видимыми.
 
-**Активный:** Хелкарт перемещается в указанное место и наносит 150 (+0.7 общей физической атаки) единиц физического урона врагам в области действия, снижая их скорость передвижения на 60% на 0.75 сек.
+**Активный:** Хелкарт перемещается в указанное место, нанося 150 (+0.7 общей физической атаки) единиц физического урона врагам в области и замедляя их на 60% на 0.75 сек.
 
 2-й навык
 
@@ -266,9 +302,9 @@ D
 
 Перезарядка **4 с**
 
-**Пассивный:** за каждые 1.5 сек. нахождения в состоянии скрытности или за каждую базовую атаку Хелкарт получает 1 "Смертоносный клинок". Можно накопить до 5 "Смертоносных клинков".
+**Пассивный:** пока Хелкарт находится в состоянии скрытности, он получает 1 "Смертоносный клинок" кажд. 1.5 сек. и при каждой базовой атаке. Он может накопить до 5 "Смертоносных клинков".
 
-**Активный:** Хелкарт выпускает вперед все "Смертоносные клинки", каждый из которых наносит врагам 180 (+0.5 дополнительной физической атаки) единиц физического урона (миньоны и монстры получают только 70% урона).
+**Активный:** Хелкарт выпускает вперед все "Смертоносные клинки", каждый из которых наносит врагам 180 (+0.5 дополнительной физической атаки) единиц физического урона (урон по миньонам и монстрам снижен до 70%).
 
 "Смертоносный клинок" считается базовой атакой, но не может наносить критический урон.
 
@@ -278,7 +314,7 @@ D
 
 Перезарядка **60 с**
 
-Хелкарт призывает "Темную ночь", которая уменьшает дальность обзора всех врагов и блокирует им обмен обзором с союзниками на 3 сек. Во время "Темной ночи" Хелкарт получает 40% дополнительной скорости передвижения.
+Хелкарт призывает "Темную ночь", которая уменьшает дальность обзора всех врагов и блокирует им обмен обзором с союзниками на 3 сек. В это время Хелкарт получает 40% скорости передвижения.
 
 "Темная ночь" позволяет Хелкарту легко покинуть зону видимости врагов.
 
@@ -296,16 +332,16 @@ D
 
 ### Кого контрит Хелкарт
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Хелкарт выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hylos.webp)Хилос+3,0%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,8%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Акай+2,8%](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/khufra.webp)Хуфра+2,7%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/akai.webp)Акай+2,9%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,9%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Хилос+2,8%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,6%](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Скины Хелкарта
 
@@ -316,6 +352,8 @@ D
 ## История Хелкарта
 
 > Ночной кошмар Бездны, готовый предать любого, чтобы выжить
+
+Предатель Бездны, который таится в тени и ставит выживание превыше всего.
 
 Рождённый в клане Стикс в Бездне, Хелкарт нёс клеймо предательства своего клана, восставшего против Владычицы Бездны. И всё же он вступил в Трибунал и казнил предателей ради той самой Владычицы — даже собственных сородичей. Клан Стикс предал свою госпожу, но ради выживания Хелкарт готов был предать даже свой народ. А когда кланы Бездны поднялись против Владычицы, именно Хелкарт нанёс смертельный удар... Воистину, он родился во тьме и шёл во тьме. Предатель по рождению — но даже у предателя есть право жить. Он выживет, и никто его не остановит.
 
@@ -387,7 +425,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-46,41% в Мифической славе за последние 7 дней и 47,81% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+46,41% в Мифической славе за последние 7 дней и 47,72% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -395,8 +433,8 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 103-е место из 133 героев и 24-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 3,1%) и выигрывает 46,4%.
+Тир D, 102-е место из 134 героев и 23-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 3,1%) и выигрывает 46,4%.
 
 Какая сборка на Хелкарта лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Меч охотника на демонов», «Удар охотника», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Клинок семи морей» и «Меч охотника на демонов» выигрывают 54,08% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Меч охотника на демонов», «Удар охотника», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Клинок семи морей» и «Меч охотника на демонов» выигрывают 53,97% матчей.

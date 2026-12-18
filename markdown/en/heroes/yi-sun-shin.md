@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#14**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,18 +62,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
--   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Yi Sun-shin build
 
-Build 1standardBuild 2pick-off, early gameBuild 3late game
+Build 1standardBuild 2pick-off, early gameBuild 3late gameBuild 4standard
 
 ### Jungle · standard
 
-12,230 gold · patch 2.2.23
+12,230 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · pick-off, early game
 
-10,720 gold · patch 2.2.23
+10,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · late game
 
-11,360 gold · patch 2.2.23
+11,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -183,6 +183,42 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+12,020 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -248,7 +284,7 @@ Passive
 
 Yi Sun-shin attacks with his longbow or glaive based on his distance from the target.
 
-**Weapon Mastery:** After each weapon swap, his next 2 Basic Attacks gain extra Attack Speed and deal 70% and 55% Crit Damage respectively. He also gains 15% Movement Speed for 1s.
+**Weapon Mastery:** After each weapon switch, the next 2 Basic Attacks gain extra Attack Speed, dealing 70% and 55% Crit Damage respectively. Yi Sun-shin also gains 15% Movement Speed for 1s.
 
 Skill 1
 
@@ -256,7 +292,7 @@ Skill 1
 
 Cooldown **12 Mana Cost: 50 s**
 
-Yi Sun-shin dashes forward and slashes with his glaive, dealing 150 (+0.4 Total Physical Attack) Physical Damage and gaining Control Immunity for 0.4s.
+Yi Sun-shin dashes forward and slashes with his glaive, dealing 150 (+0.4 Total Physical Attack) Physical Damage to enemies and gaining Control Immunity for 0.4s.
 
 Each Weapon Mastery triggered reduces the cooldown of Traceless by 1s.
 
@@ -266,7 +302,7 @@ Skill 2
 
 Cooldown **11 Mana Cost: 60 s**
 
-**Tap:** Yi Sun-shin slashes swiftly with his glaive, dealing 240 (+0.8 Total Physical Attack) Physical Damage.
+**Tap:** Yi Sun-shin slashes swiftly with his glaive, dealing 240 (+0.8 Total Physical Attack) Physical Damage to enemies.
 
 **Hold:** Yi Sun-shin shoots a powerful arrow forward, dealing 240 (+0.8 Total Physical Attack) Physical Damage to the target (damage scales with hold time, up to 200%).
 
@@ -278,9 +314,9 @@ Ultimate
 
 Cooldown **60 Mana Cost: 150 s**
 
-Yi Sun-shin summons a turtle ship and reveals the whole map for 2s. The turtle ship lasts up to 10s, during which he gains 70% burst Movement Speed (decays to 20% over 2s).
+Yi Sun-shin summons a turtle ship and grants vision of the entire map for 2s. The turtle ship lasts for up to 10s, during which he gains 70% burst Movement Speed that decays to 20% over 2s.
 
-**Use Again:** Yi Sun-shin commands the turtle ship to ram the target area, dealing 160 (+0.5 Total Physical Attack) Physical Damage to enemies in the center and stunning them for 0.8s. Meanwhile, he commands the naval fleet to launch 3 waves of cannon attacks over a larger area. Each wave deals 160 (+0.5 Total Physical Attack) Physical Damage and slows enemies by 30%.
+**Use Again:** Yi Sun-shin commands the turtle ship to ram into the target area, dealing 160 (+0.5 Total Physical Attack) Physical Damage to enemies at the center and stunning them for 0.8s. Meanwhile, his naval fleet launches 3 waves of cannon attacks over a larger area. Each wave deals 160 (+0.5 Total Physical Attack) Physical Damage and slows enemies by 30% for 0.66s.
 
 Casting this skill immediately triggers Weapon Mastery.
 
@@ -324,16 +360,16 @@ Yi Sun-shin can trigger his Control Immunity too often and for too long, making 
 
 ### Who counters Yi Sun-shin
 
-[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Yi Sun-shin
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/dori.webp)Dori+2.8%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/freya.webp)Freya+1.3%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/odette.webp)Odette+1.0%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/chip.webp)Chip+1.2%](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Yi Sun-shin skins
 
@@ -344,6 +380,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Yi Sun-shin story
 
 > They call me a hero,because I saved my nation from falling apart.
+
+A general clad in dragon armor who guards the coastal waters.
 
 The City of the Dragon is located in the northeast Cadia Riverlands, connecting the Frozen Sea and the Sea of Hope. It is the only passage for all ships sailing from the Northern Vale to Cadia Riverlands and further south. The geological advantage allowed the city to develop foreign trade business, making it a prosperous harbor and a booming city.
 
@@ -379,7 +417,7 @@ The pirates of the two sea areas were devastated in this battle and were incapab
 
 Who counters Yi Sun-shin in MLBB?
 
-Over the last 30 days the toughest opponents are Khufra, Thamuz, Benedetta, Melissa and Ruby.
+Over the last 30 days the toughest opponents are Dori, Khufra, Thamuz, Benedetta and Wanwan.
 
 How do you play Yi Sun-shin?
 
@@ -387,7 +425,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.34% at Mythical Glory over the last 7 days and 48.60% across all ranks over 30 days, as of 16 December 2026.
+48.34% at Mythical Glory over the last 7 days and 48.73% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -395,11 +433,11 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #66 of 133 heroes and #13 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 13.0% of matches (banned in 1.5%) and wins 48.3%.
+Tier C, #68 of 134 heroes and #14 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.3% of them; at Mythical Glory over 7 days the hero is in the draft of 13.0% of matches (banned in 1.5%) and wins 48.3%.
 
 What is the best build for Yi Sun-shin?
 
-A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 53.92% of matches.
+A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 54.31% of matches.
 
 When was Yi Sun-shin last changed?
 

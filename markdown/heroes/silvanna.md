@@ -1,6 +1,6 @@
 ---
 title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 50,95% побед, тир D."
+description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 51,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№92**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -87,7 +87,7 @@ D
 
 ### Опыт · живучесть, ловля
 
-11 680 золота · патч 2.2.23
+11 680 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · вампиризм
 
-10 730 золота · патч 2.2.23
+10 730 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · стандарт
 
-11 890 золота · патч 2.2.23
+11 890 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -261,7 +261,7 @@ D
 
 Перезарядка **5 Mana Cost: 35 с**
 
-Сильвана делает выпад копьем в указанном направлении и вращает его 6 р., получая 350 (+1.5 общей магической силы) ед. щита. Каждое вращение наносит 165 (+0.45 общей магической силы) единиц магического урона и слегка притягивает цели к центру. Каждые 50% дополнительной скорости атаки Сильваны увеличивают количество вращений копья на 1.
+Сильвана делает выпад копьем в указанном направлении и вращает его 6 р., получая 350 (+1.5 общей магической силы) ед. щита. Каждое вращение наносит 150 (+0.45 общей магической силы) единиц магического урона и слегка притягивает цели к центру. Каждые 50% дополнительной скорости атаки Сильваны увеличивают количество вращений копья на 1.
 
 Этот навык наносит только 50% урона против миньонов.
 
@@ -301,16 +301,16 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кого контрит Сильвана
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### С кем Сильвана выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hilda.webp)Хильда+2,5%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,1%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/hilda.webp)Хильда+2,4%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/khaleed.webp)Халид+2,1%](https://boostmlbb.ru/heroes/khaleed.html)
 -   [![](/images/heroes/lolita.webp)Лолита+2,1%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/khaleed.webp)Халид+2,0%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,1%](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Скины Сильваны
 
@@ -322,7 +322,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Принцесса Монийской империи
 
-Принцесса Монийской империи.
+Старшая принцесса империи и бесстрашный имперский рыцарь.
 
 Принцесса Монийской империи. Когда её младший брат пропал, она взвалила на себя бремя страны, вступила в ряды Имперских рыцарей и стала лучшей рыцаршей ордена.
 
@@ -354,7 +354,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Сильваны сейчас?
 
-50,95% в Мифической славе за последние 7 дней и 51,67% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,02% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Сильваны?
 
@@ -362,11 +362,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Сильвану в текущей мете?
 
-Тир D, 92-е место из 133 героев и 31-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,0%) и выигрывает 51,0%.
+Тир D, 92-е место из 134 героев и 31-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,0%) и выигрывает 51,0%.
 
 Какая сборка на Сильвану лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Райское перо», «Палочка гения» и «Концентрированная энергия» выигрывают 56,95% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Райское перо», «Палочка гения» и «Концентрированная энергия» выигрывают 56,98% матчей.
 
 Когда последний раз меняли Сильвану?
 

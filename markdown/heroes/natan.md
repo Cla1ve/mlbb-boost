@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№106**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -87,7 +87,7 @@ D
 
 ### Золото · урон
 
-11 620 золота · патч 2.2.23
+11 620 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · взрывной урон, помощь команде
 
-11 720 золота · патч 2.2.23
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · контроль
 
-10 530 золота · патч 2.2.23
+10 530 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -241,7 +241,7 @@ D
 
 ### "Теория всего"
 
-Натан получает заряд "Запутанности" каждый раз, когда он или его обратный клон поражают врага навыком (до 6 зарядов). Каждый заряд длится 2.5 сек. и дает 7.5% скорости атаки и 5% скорости передвижения.
+Натан получает заряд "Запутанности" каждый раз, когда он или его обратный клон поражают врага навыком, или два заряда за попадание по вражескому герою или призванному юниту (до 6 зарядов). Каждый заряд длится 2.5 сек. и дает 7.5% скорости атаки и 5% скорости передвижения.
 
 Снаряды базовой атаки Натана вернутся к нему после достижения максимальной дальности, нанося дополнительно 30 (+0.5 общей физической атаки) (+0.6 общей магической силы) единиц магического урона врагам на пути (наследуется часть эффектов атаки). При попадании по врагу длительность "Запутанности" обновляется.
 
@@ -326,20 +326,20 @@ Natan fights better when no minion wave is around.
 
 ### Кто контрит Натана
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Натан
 
-[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### С кем Натан выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+4,9%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/fanny.webp)Фанни+1,8%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/faramis.webp)Фарамис+1,8%](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/saber.webp)Сабер+1,4%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/diggie.webp)Дигги+4,5%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/dori.webp)Дори+3,3%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/fanny.webp)Фанни+1,9%](https://boostmlbb.ru/heroes/fanny.html)
+-   [![](/images/heroes/lancelot.webp)Ланселот+1,9%](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Скины Натана
 
@@ -351,7 +351,7 @@ Natan fights better when no minion wave is around.
 
 > В отчаянии я вижу самые светлые надежды.
 
-Спаситель, который путешествует сквозь время и пространство.
+Он — спаситель, который прошел сквозь время и пространство, неся с собой последнюю надежду континента.
 
 Земли Рассвета родились из пустоты и в пустоту вернутся.
 
@@ -417,7 +417,7 @@ Natan fights better when no minion wave is around.
 
 Кто контрит Натана в MLBB?
 
-За последние 30 дней Натана чаще всего обыгрывают Сан, Глу, Заск, Эсмеральда и Пополь и Купа.
+За последние 30 дней Натана чаще всего обыгрывают Сан, Глу, Заск, Эсмеральда и Джонсон.
 
 Как играть за Натана?
 
@@ -425,7 +425,7 @@ Natan fights better when no minion wave is around.
 
 Какой процент побед у Натана сейчас?
 
-51,26% в Мифической славе за последние 7 дней и 51,21% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,26% в Мифической славе за последние 7 дней и 51,62% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -433,11 +433,11 @@ Natan fights better when no minion wave is around.
 
 Стоит ли брать Натана в текущей мете?
 
-Тир D, 106-е место из 133 героев и 19-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,1%) и выигрывает 51,3%.
+Тир D, 106-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,1%) и выигрывает 51,3%.
 
 Какая сборка на Натана лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,22% матчей.
+Полная сборка: «Сапоги заклинателя», «Райское перо», «Концентрированная энергия», «Говорящий с ветром», «Божественный меч» и «Священный кристалл»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Эгида». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 54,97% матчей.
 
 Когда последний раз меняли Натана?
 

@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MSL Thailand S2, чемпион
 
+Матчи на M8
+
+0–1
+
 Титулов
 
 2
@@ -106,7 +110,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/m8/aurevia-team.html)
 
-Bo1
+0:1
 
 18 декабря, 12:10
 
@@ -230,7 +234,7 @@ Jvckkk (линия опыта), Kairo (линия опыта), Xerross (лес),
 
 Когда Leon Esports TH играет на M8?
 
-Следующий матч — 18 декабря в 10:10 по Москве против Aurevia Team.
+Следующий матч — 18 декабря в 12:10 по Москве против FUT Esports.
 
 Как Leon Esports TH попала на M8?
 

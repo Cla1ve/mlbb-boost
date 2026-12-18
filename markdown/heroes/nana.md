@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,58% побед, тир D."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,63% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,9%
+1,0%
 
 Баны
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№132**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№32**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№30**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№133**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№31**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нану[Все контрпики](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ D
 
 ### Мид · взрывной урон, ловля
 
-12 090 золота · патч 2.2.23
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль, перезарядка
 
-12 060 золота · патч 2.2.23
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-11 770 золота · патч 2.2.23
+11 770 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
@@ -324,9 +324,9 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,3%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/zilong.webp)Зилонг+1,6%](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,6%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+1,5%](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,4%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Наны
@@ -339,7 +339,7 @@ D
 
 > Нас ждут приключения!
 
-Маленький беззаботный леонин.
+Маленькая леонинка получила благословение и силы лучшей подруги и пока только учится управлять новыми способностями.
 
 После Бесконечной войны Земли Рассвета были покрыты шрамами, но Лунный лес Азрии по-прежнему купался в свете Богини Луны. Кроме эльфов, в этом густом лесу обитали и другие диковинные создания, жившие вольно и беспечно. Ссор здесь почти не случалось.
 
@@ -397,7 +397,7 @@ D
 
 Какой процент побед у Наны сейчас?
 
-45,58% в Мифической славе за последние 7 дней и 47,12% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+45,63% в Мифической славе за последние 7 дней и 47,09% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Наны?
 
@@ -405,7 +405,7 @@ D
 
 Стоит ли брать Нану в текущей мете?
 
-Тир D, 132-е место из 133 героев и 32-е среди магов. В турнирах за последний месяц Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 1,1%) и выигрывает 45,6%.
+Тир D, 133-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,1%) и выигрывает 45,6%.
 
 Какая сборка на Нану лучшая?
 

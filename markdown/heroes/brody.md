@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,38% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,36% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№38**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№39**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ B
 
 ## Сборка на Броуди
 
-Сборка 1стандартСборка 2против взрывного уронаСборка 3взрывной урон
+Сборка 1стандартСборка 2против взрывного уронаСборка 3взрывной уронСборка 4вампиризм, урон
 
 ### Золото · стандарт
 
-10 370 золота · патч 2.2.23
+10 370 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -123,7 +123,7 @@ B
 
 ### Золото · против взрывного урона
 
-10 850 золота · патч 2.2.23
+10 850 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -159,7 +159,7 @@ B
 
 ### Золото · взрывной урон
 
-10 710 золота · патч 2.2.23
+10 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -192,6 +192,42 @@ B
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Золото · вампиризм, урон
+
+10 700 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
 
 ## Как играть за Броуди
 
@@ -312,16 +348,16 @@ B
 
 ### Кто контрит Броуди
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Броуди выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harith.webp)Харит+3,1%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,3%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Броуди
 
@@ -405,7 +441,7 @@ B
 
 Кто контрит Броуди в MLBB?
 
-За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Хелкарт.
+За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Джой.
 
 Как играть за Броуди?
 
@@ -413,7 +449,7 @@ B
 
 Какой процент побед у Броуди сейчас?
 
-50,38% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,36% в Мифической славе за последние 7 дней и 50,10% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -421,11 +457,11 @@ B
 
 Стоит ли брать Броуди в текущей мете?
 
-Тир B, 38-е место из 133 героев и 6-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 18,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 1,1%) и выигрывает 50,4%.
+Тир B, 39-е место из 134 героев и 6-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 17,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,1%) и выигрывает 50,4%.
 
 Какая сборка на Броуди лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Губительный пулемет», «Золотой метеор» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,73% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Губительный пулемет», «Золотой метеор» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,63% матчей.
 
 Когда последний раз меняли Броуди?
 

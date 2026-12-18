@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,03% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 50,01% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№37**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -83,11 +83,11 @@ B
 
 ## Сборка на Клинта
 
-Сборка 1критСборка 2взрывной урон, проникновениеСборка 3против взрывного уронаСборка 4крит
+Сборка 1критСборка 2взрывной урон, проникновениеСборка 3против взрывного уронаСборка 4гибрид
 
 ### Золото · крит
 
-12 710 золота · патч 2.2.23
+12 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -123,7 +123,7 @@ B
 
 ### Золото · взрывной урон, проникновение
 
-11 630 золота · патч 2.2.23
+11 630 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -159,7 +159,7 @@ B
 
 ### Золото · против взрывного урона
 
-11 440 золота · патч 2.2.23
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -193,41 +193,41 @@ B
 
 Очищение
 
-### Золото · крит
+### Золото · гибрид
 
-11 720 золота · патч 2.2.23
+12 070 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-2.  [_2_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-6.  [_6_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема убийцы
+Эмблема бойца
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Фатальность
+    Разрыв
 
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Нечестивая ярость
+    Квантовый заряд
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Очищение
+Вспышка
 
 ## Как играть за Клинта
 
@@ -296,7 +296,7 @@ B
 
 Перезарядка **10 Mana Cost: 80 с**
 
-Клинт выстреливает сетью в указанном направлении, слегка отпрыгивая и нанося 140 (+0.3 общей физической атаки) (+1.5 общей магической силы) единиц физического урона первому пораженному врагу, а также обездвиживая его на 1.2 сек.
+Клинт выстреливает сетью в указанном направлении, совершая рывок назад и нанося 140 (+0.3 общей физической атаки) (+1.5 общей магической силы) единиц физического урона первому пораженному врагу, а также обездвиживая его на 1.2 сек.
 
 При попадании по врагу перезарядка навыка сократится на 40%.
 
@@ -306,9 +306,9 @@ B
 
 Перезарядка **1.5 Mana Cost: 50 с**
 
-Клинт запускает гранату в указанном направлении, которая взрывается при попадании по первому врагу, нанося 280 (+1 общей физической атаки) единиц физического урона и замедляя его на 50% на 0.5 сек.
+Клинт запускает гранату в указанном направлении. Она взрывается при попадании по первому врагу, нанося 280 (+1 общей физической атаки) единиц физического урона и замедляя его на 50% на 0.5 сек.
 
-Клинт получает новую гранату каждые 10 сек. (до 3).
+Клинт получает 1 заряд гранаты кажд. 10 сек. (до 3 зарядов).
 
 ## Изменения Клинта в патчах
 
@@ -347,10 +347,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+4,7%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Роджер+1,9%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,4%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,0%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/dori.webp)Дори+1,9%](https://boostmlbb.ru/heroes/dori.html)
 
 ## Скины Клинта
 
@@ -410,7 +410,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-50,03% в Мифической славе за последние 7 дней и 49,84% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,01% в Мифической славе за последние 7 дней и 49,86% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -418,11 +418,11 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 37-е место из 133 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,5%) и выигрывает 50,0%.
+Тир B, 38-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,5%) и выигрывает 50,0%.
 
 Какая сборка на Клинта лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Бесконечная битва», «Пронзающий небеса» и «Губительный пулемет» выигрывают 54,87% матчей.
+Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Бесконечная битва», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,01% матчей.
 
 Когда последний раз меняли Клинта?
 

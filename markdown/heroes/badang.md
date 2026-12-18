@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№55**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -39,14 +39,14 @@ C
 
 ### Сборка на Баданга[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 4.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 5.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,47 @@ C
 
 ## Сборка на Баданга
 
-Сборка 1против лечения, вампиризмСборка 2живучесть, контроль
+Сборка 1стандартСборка 2против лечения, вампиризмСборка 3живучесть, контрольСборка 4помощь команде
+
+### Опыт · стандарт
+
+11 040 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ### Опыт · против лечения, вампиризм
 
-11 180 золота · патч 2.2.23
+11 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
@@ -124,7 +160,7 @@ C
 
 ### Опыт · живучесть, контроль
 
-11 160 золота · патч 2.2.23
+11 160 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -157,6 +193,42 @@ C
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
+
+### Роум · помощь команде
+
+10 980 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Баданга
 
@@ -259,10 +331,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+1,6%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,7%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана+1,2%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/argus.webp)Аргус+1,2%](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/aldous.webp)Алдос+1,1%](https://boostmlbb.ru/heroes/aldous.html)
 
 ## Скины Баданга
 
@@ -326,7 +398,7 @@ C
 
 Какой процент побед у Баданга сейчас?
 
-50,05% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,05% в Мифической славе за последние 7 дней и 50,08% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Баданга?
 
@@ -334,11 +406,11 @@ C
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир C, 55-е место из 133 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 4,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,9% матчей (бан 5,6%) и выигрывает 50,0%.
+Тир C, 55-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 4,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,8% матчей (бан 5,6%) и выигрывает 50,0%.
 
 Какая сборка на Баданга лучшая?
 
-Полная сборка: «Сапоги воина», «Трезубец», «Меч охотника на демонов», «Коса коррозии», «Злобный рык» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 57,34% матчей.
+Полная сборка: «Прочные сапоги», «Меч охотника на демонов», «Золотой посох», «Коса коррозии», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 57,13% матчей.
 
 Когда последний раз меняли Баданга?
 

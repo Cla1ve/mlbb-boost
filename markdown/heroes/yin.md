@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,66% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,70% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -25,12 +25,12 @@ D
 
 Баны
 
-0,6%
+0,7%
 
 Мифическая слава, 7 дней
 
--   [**№111**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№28**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Иня
 
-Сборка 1ловляСборка 2взрывной урон, поздняя играСборка 3живучесть
+Сборка 1ловляСборка 2взрывной урон, поздняя играСборка 3живучестьСборка 4вампиризм
 
 ### Лес · ловля
 
-11 950 золота · патч 2.2.23
+11 950 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -125,7 +125,7 @@ D
 
 ### Опыт · взрывной урон, поздняя игра
 
-12 060 золота · патч 2.2.23
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ D
 
 ### Лес · живучесть
 
-11 170 золота · патч 2.2.23
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,6 +194,42 @@ D
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Опыт · вампиризм
+
+11 170 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Иня
 
@@ -307,14 +343,14 @@ D
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Инь выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/hilda.webp)Хильда+2,0%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
 
@@ -418,7 +454,7 @@ D
 
 Какой процент побед у Иня сейчас?
 
-49,66% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,70% в Мифической славе за последние 7 дней и 49,69% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -426,11 +462,11 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 111-е место из 133 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,6%) и выигрывает 49,7%.
+Тир D, 111-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Иня лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Топор войны» выигрывают 53,25% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Топор войны» выигрывают 53,21% матчей.
 
 Когда последний раз меняли Иня?
 

@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.34% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.38% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.3%
+45.4%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-6.3%
+6.4%
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#86**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#23**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **46.5%**![](/images/ranks/Legend.webp)Legend
+1.  **46.8%**![](/images/ranks/Epic.webp)Epic
+2.  **46.4%**![](/images/ranks/Legend.webp)Legend
 3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+-   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -87,7 +87,7 @@ Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physical, utilit
 
 ### Roam · Encourage, durability
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · Conceal, pick-off
 
-11,220 gold · patch 2.2.23
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · anti physical, utility
 
-11,080 gold · patch 2.2.23
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -310,7 +310,7 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 ### Who counters Tigreal
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ### Who Tigreal counters
 
@@ -320,10 +320,10 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+6.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+2.6%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/estes.webp)Estes+2.4%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.0%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/estes.webp)Estes+2.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.1%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Tigreal skins
 
@@ -335,7 +335,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > For honor！
 
-Leader of the Light's Order, guardian of the Moniyan Empire.
+A knight and shield of the Moniyan Empire, bringing the light of dawn to all.
 
 Tigreal was born into the noble Witting family. Since the establishment of the Moniyan Empire, the Witting family has continuously provided military talents for the empire, and has guarded Moniyan’s imperial power and national security for generations. Tigreal’s generation is no exception. His father Gareth is the empire’s Minister of Defense and the emperor’s right-hand man, while his uncle Eckert is in charge of the border guards stationed at the most dangerous area between the southern part of the empire and the land of despair.
 
@@ -361,7 +361,7 @@ After that, Tigreal returned to Moniyan, returned to the Knights of Light, and b
 
 Who counters Tigreal in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Zilong, Lesley, Franco and Alucard.
+Over the last 30 days the toughest opponents are Estes, Zilong, Franco, Lesley and Alucard.
 
 How do you play Tigreal?
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.34% at Mythical Glory over the last 7 days and 45.64% across all ranks over 30 days, as of 16 December 2026.
+45.38% at Mythical Glory over the last 7 days and 45.60% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,11 +377,11 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #87 of 133 heroes and #16 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 23.9% of matches (banned in 6.3%) and wins 45.3%.
+Tier D, #86 of 134 heroes and #16 among tanks. In professional games over the last month Tigreal is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 24.0% of matches (banned in 6.4%) and wins 45.4%.
 
 What is the best build for Tigreal?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.52% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 48.38% of matches.
 
 When was Tigreal last changed?
 

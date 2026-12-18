@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.16% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.14% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.2%
+48.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Cici build
 
-Build 1durabilityBuild 2standardBuild 3anti healing, sustain
+Build 1durabilityBuild 2standardBuild 3anti healing, sustainBuild 4standard
 
 ### EXP · durability
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### EXP · standard
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Sprint
 
 ### EXP · anti healing, sustain
 
-11,170 gold · patch 2.2.23
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -192,6 +192,36 @@ Fighter
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
+
+### Gold · standard
+
+11,250 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
 
 ## How to play Cici
 
@@ -246,7 +276,7 @@ Skill 1
 
 Cooldown **6.5 s**
 
-Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3.5 (+0.012 Extra Physical Attack)% of the target's Max HP per hit. Cici can move and use other skills during this attack.
+Cici uses Yoyo to continuously attack the nearest enemy within range (prioritizing heroes) for 3.5s, hitting them up to 10 times, and dealing Physical Damage equal to 65 plus 3 (+0.012 Extra Physical Attack)% of the target's Max HP per hit. Cici can move and use other skills during this attack.
 
 If there is no enemy within range, Yoyo will attack Turrets or the Base instead.
 
@@ -266,9 +296,9 @@ Ultimate
 
 Cooldown **40 s**
 
-Cici throws Yoyo at the target enemy hero and links them with another nearby enemy hero, dealing 100 (+0.1 Total Physical Attack) Physical Damage, slowing them by 30%, and pulling them together for 4s.
+Cici throws Yoyo at the target enemy hero and links them to another nearby enemy hero, dealing 100 (+0.1 Total Physical Attack) Physical Damage. The link lasts 4s. Both heroes are slowed by 30% and cannot move beyond a set distance from each other. Their positions are continuously revealed throughout the link.
 
-During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the same time. If only one target is within the range of Yo-Yo Blitz, Cici will attack the target twice, but the damage of the second attack will be reduced to 25%.
+While linked, Yo-Yo Blitz can attack both targets at once. If only one linked target is within Yo-Yo Blitz's range, Cici attacks that target twice, with the 2nd attack dealing 25% damage.
 
 ## Cici patch history
 
@@ -340,9 +370,9 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
 
 ## Cici skins
 
@@ -470,19 +500,19 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Strong
 
 What is Cici’s win rate right now?
 
-48.16% at Mythical Glory over the last 7 days and 48.82% across all ranks over 30 days, as of 16 December 2026.
+48.14% at Mythical Glory over the last 7 days and 48.79% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (56%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (55%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier A, #27 of 133 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.7%) and wins 48.2%.
+Tier A, #27 of 134 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.6% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.7%) and wins 48.1%.
 
 What is the best build for Cici?
 
-A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.69% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.52% of matches.
 
 When was Cici last changed?
 

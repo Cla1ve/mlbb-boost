@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,16% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,17% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№86**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,19 +59,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лапу-Лапу[Все контрпики](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -87,7 +87,7 @@ D
 
 ### Опыт · вампиризм
 
-10 950 золота · патч 2.2.23
+10 950 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · живучесть
 
-11 260 золота · патч 2.2.23
+11 260 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -195,7 +195,7 @@ D
 
 ### Опыт · стандарт
 
-9 400 золота · патч 2.2.23
+9 400 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2004.webp)Молот гнева](https://boostmlbb.ru/items/fury-hammer.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
@@ -287,9 +287,9 @@ D
 
 Перезарядка **6 с**
 
-Лапу-Лапу бросает два клинка-бумеранга в указанном направлении. Каждый клинок наносит 140 (+0.5 общей физической атаки) единиц физического урона врагам на пути туда и обратно.
+Лапу-Лапу бросает два клинка-бумеранга в указанном направлении. Каждый клинок наносит 130 (+0.5 общей физической атаки) единиц физического урона врагам на пути туда и обратно.
 
-Враги, пораженные обоими бумерангами, получат 50% урона от второго удара.
+Враги, пораженные обоими бумерангами, получают 50% урона от второго удара.
 
 2-й навык
 
@@ -340,20 +340,20 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Кого контрит Лапу-Лапу
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### С кем Лапу-Лапу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+2,6%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Сан+2,3%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/masha.webp)Маша+1,6%](https://boostmlbb.ru/heroes/masha.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/dori.webp)Дори+4,4%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,7%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Сан+2,0%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/wanwan.webp)Ванван+1,5%](https://boostmlbb.ru/heroes/wanwan.html)
 
 ## Скины Лапу-Лапу
 
@@ -407,7 +407,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Вэйл, Аргус и Пополь и Купа.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Дори, Сильвана, Ханаби, Аргус и Вэйл.
 
 Как играть за Лапу-Лапу?
 
@@ -415,7 +415,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,16% в Мифической славе за последние 7 дней и 47,69% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+47,17% в Мифической славе за последние 7 дней и 47,98% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -423,11 +423,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 86-е место из 133 героев и 27-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,2%.
+Тир D, 87-е место из 134 героев и 27-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,2%.
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,20% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,69% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

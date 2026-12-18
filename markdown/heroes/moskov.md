@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,80% побед, тир C."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,78% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Москова[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Москова
 
-Сборка 1стандартСборка 2живучестьСборка 3контроль
+Сборка 1стандартСборка 2живучестьСборка 3контрольСборка 4стандарт
 
 ### Золото · стандарт
 
-11 100 золота · патч 2.2.23
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · живучесть
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ C
 
 ### Золото · контроль
 
-11 190 золота · патч 2.2.23
+11 190 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -192,6 +192,42 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
+
+### Золото · стандарт
+
+11 100 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
 
 ## Как играть за Москова
 
@@ -249,7 +285,7 @@ C
 
 Перезарядка **10 Mana Cost: 50 с**
 
-Москов телепортируется в указанное место, увеличивая скорость атаки в 1.15 р. от обычной на 3 сек. В это время его базовые атаки наносят (+0.1 общей физической атаки) урона врагам позади основной цели.
+Москов телепортируется в указанное место, увеличивая скорость атаки в 1.15 р. от обычной на 3 сек. В это время его базовые атаки наносят (+1.1 общей физической атаки) урона врагам позади основной цели.
 
 2-й навык
 
@@ -303,16 +339,16 @@ C
 
 ### Кого контрит Москов
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### С кем Москов выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/faramis.webp)Фарамис+2,1%](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/harith.webp)Харит+1,9%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/phoveus.webp)Фовиус+1,3%](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/faramis.webp)Фарамис+1,9%](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/masha.webp)Маша+1,3%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/harith.webp)Харит+1,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,2%](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Скины Москова
 
@@ -392,7 +428,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-50,80% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,78% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -400,11 +436,11 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 56-е место из 133 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 0,2%) и выигрывает 50,8%.
+Тир C, 56-е место из 134 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,7% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 0,2%) и выигрывает 50,8%.
 
 Какая сборка на Москова лучшая?
 
-Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,28% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,43% матчей.
 
 Когда последний раз меняли Москова?
 

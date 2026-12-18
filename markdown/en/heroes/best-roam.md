@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB roamers
 
-35 heroes · Updated 16 December
+35 heroes · Updated 17 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 58.7% of them. The list has 35 heroes, 6 of them in tier S or A.
+Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 58.5% of them. The list has 35 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-58.7%
+58.5%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Win rate
 
-56.9%
+56.8%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-66.7%
+66.6%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-14.5%
+14.6%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0.6%
 
-58.7%
+58.5%
 
-98.6%
+98.9%
 
 2
 
@@ -217,11 +217,11 @@ S
 
 S
 
-56.9%
+56.8%
 
 0.3%
 
-66.7%
+66.6%
 
 86.1%
 
@@ -235,9 +235,9 @@ S
 
 0.8%
 
-14.5%
+14.6%
 
-79.6%
+79.8%
 
 4
 
@@ -249,7 +249,7 @@ S
 
 1.5%
 
-34.9%
+34.8%
 
 66.3%
 
@@ -273,13 +273,13 @@ S
 
 S
 
-50.8%
+50.9%
 
 1.6%
 
-57.3%
+57.2%
 
-46.0%
+45.7%
 
 7
 
@@ -293,7 +293,7 @@ B
 
 10.3%
 
-26.7%
+26.6%
 
 8
 
@@ -305,7 +305,7 @@ B
 
 0.7%
 
-31.2%
+31.1%
 
 25.9%
 
@@ -321,7 +321,7 @@ B
 
 36.3%
 
-9.3%
+9.4%
 
 10
 
@@ -335,7 +335,7 @@ B
 
 0.1%
 
-23.7%
+23.6%
 
 11
 
@@ -349,7 +349,7 @@ B
 
 2.1%
 
-16.1%
+16.0%
 
 12
 
@@ -357,13 +357,13 @@ B
 
 B
 
-53.4%
+53.5%
 
 0.7%
 
 7.2%
 
-14.7%
+14.5%
 
 13
 
@@ -375,7 +375,7 @@ C
 
 1.0%
 
-20.7%
+20.9%
 
 3.4%
 
@@ -389,7 +389,7 @@ C
 
 1.9%
 
-11.5%
+11.6%
 
 3.1%
 
@@ -403,7 +403,7 @@ C
 
 1.3%
 
-16.9%
+17.0%
 
 —
 
@@ -413,11 +413,11 @@ C
 
 C
 
-50.0%
+49.9%
 
 0.8%
 
-24.7%
+24.5%
 
 0.7%
 
@@ -445,7 +445,7 @@ C
 
 0.6%
 
-5.0%
+5.1%
 
 2.6%
 
@@ -455,7 +455,7 @@ C
 
 C
 
-49.1%
+49.2%
 
 0.5%
 
@@ -511,29 +511,15 @@ D
 
 D
 
-45.3%
+45.4%
 
 1.8%
 
-6.3%
+6.4%
 
 0.2%
 
 24
-
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.8%
-
-0.3%
-
-1.2%
-
-3.9%
-
-25
 
 [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -547,7 +533,7 @@ D
 
 —
 
-26
+25
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -560,6 +546,20 @@ D
 3.1%
 
 —
+
+26
+
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+
+D
+
+44.8%
+
+0.3%
+
+1.2%
+
+3.7%
 
 27
 
@@ -581,11 +581,11 @@ D
 
 D
 
-49.8%
+49.7%
 
 0.3%
 
-1.4%
+1.5%
 
 —
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45.3%
+45.2%
 
 0.1%
 
@@ -623,13 +623,13 @@ D
 
 D
 
-48.2%
+48.1%
 
 0.1%
 
 0.2%
 
-0.9%
+0.8%
 
 32
 
@@ -637,13 +637,13 @@ D
 
 D
 
-50.2%
+50.1%
 
 0.1%
 
 0.4%
 
-0.6%
+0.7%
 
 33
 
@@ -689,42 +689,42 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3206.webp)Dominance Ice14 of 35](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Dominance Ice15 of 35](https://boostmlbb.ru/en/items/dominance-ice.html)
 -   [![](/images/mlbb/items/2212.webp)Thunder Belt10 of 35](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/3112.webp)Flask of the Oasis10 of 35](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
--   [![](/images/mlbb/items/3109.webp)Fleeting Time7 of 35](https://boostmlbb.ru/en/items/fleeting-time.html)
+-   [![](/images/mlbb/items/3109.webp)Fleeting Time8 of 35](https://boostmlbb.ru/en/items/fleeting-time.html)
 -   [![](/images/mlbb/items/3212.webp)Chastise Pauldron7 of 35](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [![](/images/mlbb/items/3203.webp)Antique Cuirass6 of 35](https://boostmlbb.ru/en/items/antique-cuirass.html)
+-   [![](/images/mlbb/items/3203.webp)Antique Cuirass5 of 35](https://boostmlbb.ru/en/items/antique-cuirass.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 16 and Revitalize on 9. Tank on 14, Support on 13.
+The three core items of every hero’s most common build. Spell: Flicker on 16 and Revitalize on 9. Support on 15, Tank on 12.
 
 ## Who to pick solo
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur54.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
-2.  [![](/images/heroes/khufra.webp)Khufra54.7%](https://boostmlbb.ru/en/heroes/khufra.html)
-3.  [![](/images/heroes/rafaela.webp)Rafaela54.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
-4.  [![](/images/heroes/floryn.webp)Floryn54.2%](https://boostmlbb.ru/en/heroes/floryn.html)
-5.  [![](/images/heroes/hilda.webp)Hilda53.7%](https://boostmlbb.ru/en/heroes/hilda.html)
-6.  [![](/images/heroes/atlas.webp)Atlas53.1%](https://boostmlbb.ru/en/heroes/atlas.html)
+2.  [![](/images/heroes/khufra.webp)Khufra54.9%](https://boostmlbb.ru/en/heroes/khufra.html)
+3.  [![](/images/heroes/floryn.webp)Floryn54.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+4.  [![](/images/heroes/rafaela.webp)Rafaela54.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
+5.  [![](/images/heroes/hilda.webp)Hilda53.6%](https://boostmlbb.ru/en/heroes/hilda.html)
+6.  [![](/images/heroes/atlas.webp)Atlas53.0%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Who beats roamers
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/johnson.webp)Johnson7 of 35](https://boostmlbb.ru/en/heroes/johnson.html)
+1.  [![](/images/heroes/johnson.webp)Johnson8 of 35](https://boostmlbb.ru/en/heroes/johnson.html)
 2.  [![](/images/heroes/alice.webp)Alice6 of 35](https://boostmlbb.ru/en/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Saber6 of 35](https://boostmlbb.ru/en/heroes/saber.html)
 4.  [![](/images/heroes/helcurt.webp)Helcurt5 of 35](https://boostmlbb.ru/en/heroes/helcurt.html)
-5.  [![](/images/heroes/valir.webp)Valir5 of 35](https://boostmlbb.ru/en/heroes/valir.html)
-6.  [![](/images/heroes/x-borg.webp)X.Borg5 of 35](https://boostmlbb.ru/en/heroes/x-borg.html)
+5.  [![](/images/heroes/x-borg.webp)X.Borg5 of 35](https://boostmlbb.ru/en/heroes/x-borg.html)
+6.  [![](/images/heroes/yin.webp)Yin5 of 35](https://boostmlbb.ru/en/heroes/yin.html)
 
 ## Frequently asked questions
 
 Who is the best roamer in MLBB right now?
 
-Masha: tier S, 59.5% win rate, banned in 58.7% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 16 December 2026.
+Masha: tier S, 59.5% win rate, banned in 58.5% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 17 December 2026.
 
 Which of the roamers should a beginner pick?
 
@@ -732,12 +732,12 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which roamers get banned most?
 
-Marcel (66.7%), Masha (58.7%) and Belerick (57.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Marcel (66.6%), Masha (58.5%) and Belerick (57.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many roamers are there in Mobile Legends?
 
-35 of 133 heroes as of 16 December 2026. The list has every hero that plays roam, according to the game.
+35 of 134 heroes as of 17 December 2026. The list has every hero that plays roam, according to the game.
 
 Which items do roamers build most often?
 
-The most common builds most often include Dominance Ice (14 of 35), Thunder Belt (10 of 35) and Flask of the Oasis (10 of 35). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Dominance Ice (15 of 35), Thunder Belt (10 of 35) and Flask of the Oasis (10 of 35). Every hero’s full build is on its page, in the Build tab.

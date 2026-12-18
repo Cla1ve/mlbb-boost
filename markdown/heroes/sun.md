@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,33% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,34% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -25,12 +25,12 @@ B
 
 Баны
 
-61,6%
+61,5%
 
 Мифическая слава, 7 дней
 
--   [**№32**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№32**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ B
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ B
 
 ## Сборка на Сана
 
-Сборка 1стандартСборка 2стандартСборка 3живучестьСборка 4живучесть
+Сборка 1стандартСборка 2стандартСборка 3живучестьСборка 4стандарт
 
 ### Опыт · стандарт
 
-10 880 золота · патч 2.2.23
+10 880 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ B
 
 ### Лес · стандарт
 
-11 030 золота · патч 2.2.23
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ B
 
 ### Опыт · живучесть
 
-11 130 золота · патч 2.2.23
+11 130 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,16 +194,16 @@ B
 
 Месть
 
-### Роум · живучесть
+### Роум · стандарт
 
-10 390 золота · патч 2.2.23
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 
 #### Эмблема и таланты
 
@@ -219,16 +219,16 @@ B
 
     Благословение природы
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Квантовый заряд
+    Временное правление
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20050.webp)
+![](/images/mlbb/spells/20040.webp)
 
-Исцеление
+Спринт
 
 ## Как играть за Сана
 
@@ -278,9 +278,11 @@ B
 
 ### Бог-обезьяна
 
-У врагов, пораженных Саном или его двойниками, Физическая защита снижается на 5% (складывается до 6 раз). Сан восстанавливает ОЗ в размере 75 плюс 15% от физической атаки двойника каждый раз, когда тот наносит урон.
+У врагов, пораженных Саном или его двойником, Физическая защита снижается на 5% за каждый заряд (до 6 зарядов).
 
-Базовые атаки Сана или его двойников наносят 65 единиц дополнительного урона монстрам.
+При каждом попадании атаки двойника Сан восстанавливает 75 (+15% от Физическая атака двойника) ОЗ.
+
+Базовые атаки Сана и его двойника наносят монстрам 65 дополнительного урона.
 
 1-й навык
 
@@ -290,7 +292,7 @@ B
 
 Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+0.4 общей физической атаки) единиц физического урона врагам на его пути.
 
-При попадании по вражескому герою или монстру либо по достижении максимальной дальности Золотой посох превращается в двойника, который преследует врагов. Двойник наследует показатели Сана, наносит 60% от урона Сана и получает 150% урона в течение 5 сек.
+При попадании по вражескому герою или монстру либо по достижении максимальной дальности Золотой посох превращается в двойника, который преследует врагов. Двойник наследует показатели Сана, наносит 35% от урона Сана и получает 180% урона в течение 5 сек.
 
 Этот навык имеет общий уровень и перезарядку с навыком "Быстрый обмен".
 
@@ -302,9 +304,9 @@ B
 
 Сан бросает свой Золотой посох в указанном направлении, нанося 280 (+0.4 общей физической атаки) ед. физического урона врагам на своем пути.
 
-Он призывает двойника на своей позиции, который наследует его показатели, наносит 60% урона и получает 150% урона в течение 5 сек.
+Он оставляет двойника на своей позиции, чтобы запутать врагов. Двойник наследует его показатели, наносит 35% от его урона и получает 180% от урона, который обычно получил бы Сан. Длится 5 сек.
 
-Сан превращается в Золотой посох и маскируется, появляясь на максимальной дальности.
+Сан маскируется и перемещается по траектории Золотого посоха, появляясь в конечной точке.
 
 3-й навык
 
@@ -312,7 +314,9 @@ B
 
 Перезарядка **5 Mana Cost: 40 с**
 
-Сан приказывает своим двойникам атаковать указанного врага вместе с ним, нанося цели 270 (+0.4 общей физической атаки) единиц физического урона и замедляя ее и врагов позади нее на 25% (может складываться) на 1.5 сек. Это считается уроном базовой атаки и может активировать эффекты атаки, но не может нанести критический удар.
+Сан приказывает двойнику или двойникам атаковать указанного врага вместе с ним, нанося цели 270 (+0.6 общей физической атаки) единиц физического урона и замедляя ее и врагов позади нее на 25%. Замедление может складываться и длится 1.5 сек.
+
+Это считается уроном базовой атаки и может активировать эффекты атаки, но не может нанести критический удар.
 
 Ультимейт
 
@@ -320,7 +324,7 @@ B
 
 Перезарядка **32 с**
 
-Сан призывает двойника, который наследует его показатели, наносит 80% урона и получает 120% урона в течение 8 сек.
+Сан призывает двойника, который наследует его показатели, наносит 50% урона и получает 120% урона в течение 8 сек.
 
 ## Изменения Сана в патчах
 
@@ -383,20 +387,20 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Сан выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/x-borg.webp)Икс.Борг+2,5%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+2,6%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+2,4%](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/terizla.webp)Тэризла+2,4%](https://boostmlbb.ru/heroes/terizla.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+2,3%](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,3%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/cici.webp)Чичи+2,3%](https://boostmlbb.ru/heroes/cici.html)
 
 ## Скины Сана
 
@@ -407,6 +411,8 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 ## История Сана
 
 > Бессмертный Король обезьян, решительный и непреклонный, словно гора
+
+Древняя обезьяна, рожденная из камня. Пробудившись после веков забвения, она со временем достигла просветления и обрела имя.
 
 Сан, бессмертный горный дух, рождённый из волшебного камня, свободно странствовал между небом и землёй, пока однажды его внимание не привлёк плач стайки панд. От них он и узнал, что существует смерть. Пока он пытался осмыслить это внезапное открытие, панды приняли его за божество горы. Особенно к Сану привязался маленький панда по имени Ли Ли, который целыми днями собирал персики для Короля обезьян. Но однажды деревню панд накрыл внезапный паводок, и Ли Ли, искавшего персики, унесло потоком. Сан опоздал и, несмотря на мольбы других панд, не мог вернуть друга из мёртвых. Тогда Сан впервые узнал, что такое утрата. Не в силах понять своё горе, он погрузился в глубокий сон. Прошли тысячелетия, и прошло бы ещё много, если бы Сана не разбудила битва драконов. Сразив Чёрного дракона и сам того не зная спасая Речную долину Кадиа, он спросил Серебряного дракона о бессмертии и о том, как найти своё предназначение. Вместо ответа дракон дал ему имя Сан и поручил стать стражем этой земли. Но что это значит? Сан снова погрузился в раздумья...
 
@@ -486,7 +492,7 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Харли, Дигги, Сабер и Лейла.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Харли, Сабер, Дигги и Лейла.
 
 Как играть за Сана?
 
@@ -494,7 +500,7 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 Какой процент побед у Сана сейчас?
 
-52,33% в Мифической славе за последние 7 дней и 53,92% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,34% в Мифической славе за последние 7 дней и 53,81% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -502,11 +508,11 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 133 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,6% матчей (бан 61,6%) и выигрывает 52,3%.
+Тир B, 32-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,5% матчей (бан 61,5%) и выигрывает 52,3%.
 
 Какая сборка на Сана лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Говорящий с ветром»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром» и «Трезубец» выигрывают 59,95% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Говорящий с ветром»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Убийственный пир»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром» и «Трезубец» выигрывают 60,00% матчей.
 
 Когда последний раз меняли Сана?
 

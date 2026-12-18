@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.62% win rate, tier C."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.58% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -21,17 +21,17 @@ Win rate
 
 Pick rate
 
-2.4%
+2.5%
 
 Ban rate
 
-3.3%
+3.4%
 
 Mythical Glory, 7 days
 
--   [**#47**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#14**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#13**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ Build 1poke, cooldownBuild 2burstBuild 3anti burst
 
 ### Mid · poke, cooldown
 
-12,060 gold · patch 2.2.23
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · burst
 
-12,060 gold · patch 2.2.23
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -271,7 +271,7 @@ Ultimate
 
 Cooldown **56 Mana Cost: 120 s**
 
-Xavier unleashes a beam of Mystic magic in the target direction, dealing 600 (+1.8 Total Magic Power) Magic Damage to all enemies along its path.
+Xavier unleashes a beam of mystic magic in the target direction, dealing 600 (+1.8 Total Magic Power) Magic Damage to all enemies along its path. It also reveals their positions.
 
 Once cast, he also directly enters the Transcendence state and resets the state's duration.
 
@@ -348,15 +348,15 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 ### Who Xavier counters
 
-[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Xavier
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+4.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+3.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/masha.webp)Masha+2.1%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.7%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/kalea.webp)Kalea+1.9%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Xavier skins
@@ -369,7 +369,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > This time … the choice is mine.
 
-Former member of the Knights of Light who's determined to forge a path of his own.
+The youngest Arbiter of Light, who ultimately chose conscience over his duty to punish heretics.
 
 "The fear and dread of you shall be upon every beast and fowl. Your verdict be accepted by every soul that walks the earth. And every path Light shines upon, by your hand shall they be drawn."—Arbiter of Light
 
@@ -431,7 +431,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.62% at Mythical Glory over the last 7 days and 52.33% across all ranks over 30 days, as of 16 December 2026.
+52.58% at Mythical Glory over the last 7 days and 52.37% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,11 +439,11 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #47 of 133 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 27.7% of matches (banned in 3.3%) and wins 52.6%.
+Tier C, #46 of 134 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 27.9% of matches (banned in 3.4%) and wins 52.6%.
 
 What is the best build for Xavier?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Genius Wand, Sky Piercer and Lightning Truncheon first win 53.06% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Genius Wand, Sky Piercer and Lightning Truncheon first win 53.26% of matches.
 
 When was Xavier last changed?
 

@@ -46,12 +46,12 @@ Parts cost 1,400, assembly adds 640 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.0%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/lylia.webp)Lylia53.0%](https://boostmlbb.ru/en/heroes/lylia.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.3%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/lylia.webp)Lylia53.2%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Valir59.2%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela59.3%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela59.2%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg57.8%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/gord.webp)Gord56.0%](https://boostmlbb.ru/en/heroes/gord.html#build)
+-   [![](/images/heroes/gord.webp)Gord55.9%](https://boostmlbb.ru/en/heroes/gord.html#build)
 
 ## Patch changes
 

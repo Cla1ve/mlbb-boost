@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.00% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.04% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#11**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -41,13 +41,13 @@ Mythical Glory, 7 days
 ### Gatotkaca build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-4.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20050.webp)Revitalize
+![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
 
 ### Attributes
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
 2.  **46.6%**![](/images/ranks/Legend.webp)Legend
 3.  **45.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -85,11 +85,47 @@ Mythical Glory, 7 days
 
 ## Gatotkaca build
 
-Build 1durabilityBuild 2hybrid
+Build 1durabilityBuild 2durabilityBuild 3hybrid
+
+### EXP · durability
+
+10,700 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ### Roam · durability
 
-11,000 gold · patch 2.2.23
+11,000 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -125,7 +161,7 @@ Revitalize
 
 ### EXP · hybrid
 
-10,800 gold · patch 2.2.23
+10,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -205,9 +241,9 @@ Passive
 
 ### Steel Bones
 
-Gatotkaca gains Physical Defense equal to 2% of his lost HP (up to 200). He gains 5 Rage (up to 100) for every 300 damage taken (calculated before reduction).
+Gatotkaca converts 2% of his Lost HP into Physical Defense (up to 200). He gains 5 Rage (up to 100) for every 300 damage taken (calculated before reduction).
 
-Upon reaching 25 Rage, Gatotkaca's next Basic Attack is enhanced, consuming all Rage to deal (+1 Total Physical Attack) (+2 Total Magic Power) (+ 8.2-11 \* Consumed Rage) Magic Damage (scales with hero level) and recover (8 \* Consumed Rage) HP.
+Upon reaching 25 Rage, Gatotkaca's next Basic Attack is enhanced, consuming all Rage to deal (+1 Total Physical Attack) + (+2 Total Magic Power) + (8.2-11 \* Consumed Rage) Magic Damage to the target and recover (8 \* Consumed Rage) HP. The damage scales with hero level.
 
 Skill 1
 
@@ -215,7 +251,9 @@ Skill 1
 
 Cooldown **8 s**
 
-Gatotkaca slams the ground, creating a shattered zone in the target direction while dealing 200 (+1.5 Total Magic Power) Magic Damage to enemies within. Enemies in the shattered zone will take 100 (+0.2 Total Magic Power) Magic Damage per second and be slowed by 30%.
+Gatotkaca slams the ground, dealing 200 (+1.5 Total Magic Power) Magic Damage to enemies in the target direction and leaving shattered ground.
+
+Enemies on the shattered ground take 100 (+0.2 Total Magic Power) Magic Damage per second and are slowed by 30%.
 
 Skill 2
 
@@ -223,15 +261,17 @@ Skill 2
 
 Cooldown **12 s**
 
-Gatotkaca begins channeling, then sprints in the target direction with a battle cry, taunting enemies on the path to attack him, dealing 200 (+1 Total Magic Power) Magic Damage for 0.9 - 1.5s. The taunt duration and sprint distance scale with the channel time. Canceling the skill reduces 50% of the remaining cooldown.
+Gatotkaca begins channeling, then dashes in the target direction with a battle cry, dealing 200 (+1 Total Magic Power) Magic Damage to enemies on the path and taunting them for 0.9 - 1.5s. The taunt duration and sprint distance scale with the channel time.
+
+Canceling the skill reduces 50% of the remaining cooldown.
 
 Ultimate
 
 ### Avatar of the Guardian
 
-Gatotkaca jumps to the target location, dealing 500 (+3 Total Magic Power) Magic Damage to nearby enemies and knocking them airborne for 1s. Enemies near the center of the area will be knocked airborne for a longer duration, while enemies on the fringes will be pulled to the center.
+Gatotkaca jumps to the target location, dealing 500 (+3 Total Magic Power) Magic Damage to enemies within and knocking them airborne for 1s. Enemies near the center are knocked airborne for longer, while those at the edge are pulled into the center.
 
-The camera will move with the skill indicator but won't grant extra sight.
+Dragging the skill indicator moves the camera with it but does not provide additional vision.
 
 ## Gatotkaca patch history
 
@@ -267,16 +307,16 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 ### Who Gatotkaca counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Gatotkaca
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.0%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/estes.webp)Estes+1.8%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Gatotkaca skins
 
@@ -308,7 +348,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.00% at Mythical Glory over the last 7 days and 45.55% across all ranks over 30 days, as of 16 December 2026.
+44.04% at Mythical Glory over the last 7 days and 45.48% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -316,11 +356,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier B, #34 of 133 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 44.0%.
+Tier B, #34 of 134 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 23.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 44.0%.
 
 What is the best build for Gatotkaca?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Radiant Armor, Chastise Pauldron and Immortality, the Tank emblem with Vitality, Tenacity and Concussive Blast and Revitalize. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.75% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Oracle, Antique Cuirass and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Concentrated Energy, Queen's Wings and Sky Piercer first win 54.36% of matches.
 
 When was Gatotkaca last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.50% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.48% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-5.0%
+5.1%
 
 Mythical Glory, 7 days
 
--   [**#67**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#67**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#18**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.3%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+1.  **57.3%**![](/images/ranks/Epic.webp)Epic
+2.  **55.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Khufra build
 
-Build 1ConcealBuild 2Encourage, durabilityBuild 3anti physical
+Build 1ConcealBuild 2Encourage, durabilityBuild 3anti physicalBuild 4standard
 
 ### Roam · Conceal
 
-10,680 gold · patch 2.2.23
+10,680 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti physical
 
-10,730 gold · patch 2.2.23
+10,730 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -193,6 +193,42 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
+
+### Gold · standard
+
+12,110 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Khufra
 
@@ -307,10 +343,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+4.0%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Kalea+3.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Khufra skins
 
@@ -322,7 +358,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Sealed ancient tyrant
 
-Sealed ancient tyrant.
+A ruthless conqueror who once ruled the Western Expanse has returned. Driven by love and hatred, he vows to reclaim everything he lost.
 
 The ruler of the ancient city of Tivacan was furious, cold blooded and greedy. In order to obtain the help of the astrologers, the astrologer Esmeralda launched a crazy pursuit. Esmeralda was bewitched by him at first, but she awakened and sealed him up. Now he is about to wake up and continue to battle of destiny with the descendants of the astrologers.
 
@@ -350,7 +386,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.50% at Mythical Glory over the last 7 days and 55.18% across all ranks over 30 days, as of 16 December 2026.
+55.48% at Mythical Glory over the last 7 days and 55.28% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Khufra play?
 
@@ -358,11 +394,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #67 of 133 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 5.0%) and wins 55.5%.
+Tier C, #67 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 5.1%) and wins 55.5%.
 
 What is the best build for Khufra?
 
-A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.93% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.92% of matches.
 
 When was Khufra last changed?
 

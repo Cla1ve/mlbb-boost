@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.09% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 48.03% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.1%
+48.0%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#22**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#4**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#4**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+1.  **50.7%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Selena build
 
-Build 1burst, pick-offBuild 2durability, controlBuild 3Encourage, pick-off
+Build 1burst, pick-offBuild 2durability, controlBuild 3Encourage, pick-offBuild 4damage
 
 ### Mid · burst, pick-off
 
-12,240 gold · patch 2.2.23
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### Mid · durability, control
 
-10,970 gold · patch 2.2.23
+10,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### Roam · Encourage, pick-off
 
-11,970 gold · patch 2.2.23
+11,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
@@ -183,6 +183,42 @@ Mage
 -   ![](/images/mlbb/talents/121.webp)
 
     Wilderness Blessing
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · damage
+
+11,410 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -244,9 +280,9 @@ Passive
 
 Selena can switch freely between her two forms.
 
-**Elven Form:** Selena applies Abyssal Mark when her skills deal damage. Marks last 8s and can stack up to 2 times.
+**Elven Form:** Selena applies Abyssal Mark when her skills hit a target. Marks last 8s and can stack up to 2 times.
 
-**Abyssal Form:** Selena's Basic Attacks become melee and deal (+0.25 Total Magic Power) additional Magic Damage. Her skills deal 240-450 (+0.4 Total Magic Power) additional Magic Damage to enemies with Abyssal Mark and consume their mark stacks by 1. This damage is increased to 250% against Creeps and Minions.
+**Abyssal Form:** Selena's Basic Attacks become melee and deal (+1 Total Physical Attack) (+0.25 Total Magic Power) Magic Damage. Her skills deal 240-450 (+0.4 Total Magic Power) additional Magic Damage to enemies with Abyssal Mark and consume their mark stacks by 1. This damage is increased to 250% against creeps and minions.
 
 Skill 1
 
@@ -254,11 +290,11 @@ Skill 1
 
 Cooldown **8 Mana Cost: 70 s**
 
-Selena summons an Abyssal Devil to lurk underground. The Abyssal Devil will attach itself to any enemy that approaches, inflicting a stack of Abyssal Mark and reducing their Movement Speed by 50% for 1s. The Abyssal Devil then explodes, dealing 350 (+1.5 Total Magic Power) Magic Damage to enemies in the area and reducing their Movement Speed by 50% for 1s.
+Selena summons an Abyssal Devil to lurk underground. The Abyssal Devil attaches itself to any enemy that approaches, inflicting a stack of Abyssal Mark and slowing them by 50% for 1s. The Abyssal Devil then explodes, dealing 350 (+1.5 Total Magic Power) Magic Damage to enemies in the area and slowing them by 50% for 1s.
 
-Each additional Abyssal Devil on an enemy increases the final damage by 50%.
+Each Abyssal Devil on an enemy increases the final damage by 50%.
 
-Each Abyssal Devil can lurk up to 60s and up to 3 Abyssal Devils can exist at the same time.
+Each Abyssal Devil can lurk up to 60s, and up to 3 Abyssal Devils can exist at the same time.
 
 Skill 2
 
@@ -302,7 +338,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Selena counters
 
@@ -312,10 +348,10 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.8%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.4%](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## Selena skins
 
@@ -326,6 +362,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Selena story
 
 > Dark Elf girl who fell into the Abyss
+
+Sacrificed to the Abyss by her people, she was chosen by the God of Darkness for the power in her blood. Now the Abyssal Witch commands demons of the Abyss, shifting between innocence and cruelty in an instant.
 
 In the Southern Moniyan Empire, a bottomless abyss is carved into a barren landscape—As if an ancient demon used a powerful blade to permanently scar the Land of Dawn. The local populace call this place the Abyss. In ancient times, this was the realm of the God of Darkness. In recent times, in the god's absence, its followers yearn for its return. The demons who dwelled in the darkest depths of the Abyss tirelessly schemed to strengthen their power over the darkness. Many misguided believers offered sacrifices to the Abyss, unknowingly feeding the demons, formed of dark energy in its purest form, always lurking in the darkness waiting to devour the carcasses for sacrifices. They then used the sacrifices to breed the "Abyssal Demons," demonic creatures formed by the purest dark energy, which could perfectly blend into the darkness to wait and engulf the prey.
 
@@ -339,7 +377,7 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, Ixia, Yve, Helcurt and X.Borg.
+Over the last 30 days the toughest opponents are Benedetta, Ixia, Helcurt, Yve and X.Borg.
 
 How do you play Selena?
 
@@ -347,7 +385,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Stron
 
 What is Selena’s win rate right now?
 
-48.09% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 16 December 2026.
+48.03% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Selena play?
 
@@ -355,11 +393,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #22 of 133 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 2.6%) and wins 48.1%.
+Tier A, #22 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 35.9% of them; at Mythical Glory over 7 days the hero is in the draft of 15.6% of matches (banned in 2.6%) and wins 48.0%.
 
 What is the best build for Selena?
 
-A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Glowing Wand, Enchanted Talisman and Wishing Lantern first win 53.05% of matches.
+A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Glowing Wand, Enchanted Talisman and Wishing Lantern first win 53.18% of matches.
 
 When was Selena last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.64% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.70% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.6%
+51.7%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
-3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
+3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Hanabi build
 
-Build 1damageBuild 2durabilityBuild 3standard
+Build 1damageBuild 2durabilityBuild 3standardBuild 4standard
 
 ### Gold · damage
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Aegis
 
 ### Gold · durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Aegis
 
 ### Gold · standard
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -185,6 +185,42 @@ Fighter
 -   ![](/images/mlbb/talents/132.webp)
 
     Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
+
+### Gold · standard
+
+11,460 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
 
 
 #### Battle spell
@@ -241,9 +277,9 @@ Passive
 
 ### Ninjutsu: Petal Barrage
 
-Hanabi's Basic Attacks and skills launch Petal Blades upon hitting a target, dealing 30% damage and bouncing up to 4 times to nearby enemies. Petal Blades launched by Basic Attacks inherit Attack Effects.
+Hanabi's Basic Attacks and skills launch Petal Blades upon hitting an enemy. The blades bounce to nearby enemies up to 4 times, dealing 30% damage per bounce (Basic Attack bounces can trigger attack effects).
 
-If bounces from the same Basic Attack or skill hit the same target multiple times, subsequent bounces deal 30% less damage.
+If bounces from the same Basic Attack or skill hit the same target multiple times, each subsequent hit deals 30% less damage to that target.
 
 Skill 1
 
@@ -261,7 +297,7 @@ Skill 2
 
 Cooldown **8 Mana Cost: 50 s**
 
-Hanabi fires the energy Kunai in the targeted direction, dealing 350 (+0.8 Total Physical Attack) Physical Damage to enemies along the way and reducing their Movement Speed by 60% for 1s. Enemy units hit will also be marked, allowing Hanabi's next Bounce Damage from Basic Attacks to deal 30 (+1 Total Physical Attack) Physical Damage on them with no damage decay.
+Hanabi fires an energy Kunai in the target direction, dealing 350 (+0.8 Total Physical Attack) Physical Damage to the target and slowing them by 60% for 1s. Enemy units hit are also marked. Hanabi's next Basic Attack bounce deals 30 (+1 Total Physical Attack) Physical Damage to marked targets without damage decay.
 
 Ultimate
 
@@ -269,7 +305,9 @@ Ultimate
 
 Cooldown **40 Mana Cost: 120 s**
 
-Hanabi throws Higanbana in the targeted direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to the first enemy hero hit and immobilizing them for 0.8s. After 1s, Higanbana will bloom at the location of the first hit, dealing 300 (+0.5 Total Physical Attack) Physical Damage to nearby enemies. Subsequent hits on the same target decay to 30% damage.
+Hanabi throws Higanbana in the target direction, dealing 300 (+0.5 Total Physical Attack) Physical Damage to enemy heroes hit and immobilizing them for 0.8s.
+
+After 1s, Higanbana blooms at the location of each target hit. The first bloom deals 300 (+0.5 Total Physical Attack) Physical Damage to enemies in the area. Damage from each subsequent bloom is reduced to 30%.
 
 ## Hanabi patch history
 
@@ -316,7 +354,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/franco.webp)Franco+2.1%](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.6%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Hanabi skins
 
@@ -328,7 +366,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Hanabi, sannjyo!
 
-Leader of the Scarlet Sect, in the Scarlet Shadow of the Cadia Riverlands.
+The Scarlet Sect leader who once dreamed of becoming the strongest ninja, but learned that winning wasn't everything and embraced her true self.
 
 The Higanbana blooms on the shore, as if consumed in flames. Unable to relinquish their obsessions, the lost souls plunge into the abyss. They no longer remember their past lives, and the future is a mystery. They are lured to this place, which condemns them to hell.
 
@@ -398,7 +436,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.64% at Mythical Glory over the last 7 days and 53.03% across all ranks over 30 days, as of 16 December 2026.
+51.70% at Mythical Glory over the last 7 days and 52.94% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -406,11 +444,11 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #50 of 133 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.3% of matches (banned in 2.0%) and wins 51.6%.
+Tier C, #50 of 134 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.3% of matches (banned in 2.0%) and wins 51.7%.
 
 What is the best build for Hanabi?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.43% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.19% of matches.
 
 When was Hanabi last changed?
 

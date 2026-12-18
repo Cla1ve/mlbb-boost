@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.01% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.99% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#30**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#30**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **49.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -87,7 +87,7 @@ Build 1standardBuild 2durabilityBuild 3control
 
 ### Gold · standard
 
-10,980 gold · patch 2.2.23
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -123,7 +123,7 @@ Purify
 
 ### Gold · durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · control
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -257,9 +257,9 @@ Skill 2
 
 Cooldown **13 Mana Cost: 90 s**
 
-Claude conjures a mirror image of Dexter at the target location that automatically attacks nearby enemies for 5.5s. The mirror image's Basic Attacks deal 25 (+0.25 Total Physical Attack) Physical Damage and trigger Claude's Attack Effects.
+Claude conjures a mirror image of Dexter at the target location that automatically attacks nearby enemies for 5.5s. The Dexter mirror image's Basic Attacks deal 25 (+0.25 Total Physical Attack) Physical Damage and trigger Claude's Attack Effects.
 
-**Use Again:** Claude switches places with the mirror image.
+**Use Again:** Claude switches places with the Dexter mirror image.
 
 Ultimate
 
@@ -267,7 +267,9 @@ Ultimate
 
 Cooldown **50 Mana Cost: 100 s**
 
-Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+0.4 Total Physical Attack) Physical Damage to up to two enemies with each shot (counts as Basic Attack Damage). Claude also gains a 20 (+0.03 Total Physical Attack) shield each time the Ultimate deals damage to an enemy.
+Claude and Dexter rapidly fire at nearby enemies for 3s, dealing 40 (+0.4 Total Physical Attack) Physical Damage to up to two enemies with each shot (counts as Basic Attack Damage).
+
+Claude also gains a 20 (+0.03 Total Physical Attack)shield each time the Ultimate deals damage to an enemy.
 
 ## Claude patch history
 
@@ -327,10 +329,10 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+1.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/roger.webp)Roger+1.0%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/karina.webp)Karina+1.0%](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/harith.webp)Harith+2.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.2%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/karina.webp)Karina+1.1%](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Claude skins
 
@@ -342,7 +344,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Come on Dexter, it's our showtime!
 
-An excellent thief who comes and goes without a trace.
+An elusive thief from Los Pecados who trained under a legendary thief and now travels with Dexter the monkey, determined to exact revenge.
 
 Claude was born in Los Pecados, a western city in the Land of Dawn. An infamous city of sins without a ruler or order, lawless and ravaged by crime.
 
@@ -392,7 +394,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-48.01% at Mythical Glory over the last 7 days and 48.45% across all ranks over 30 days, as of 16 December 2026.
+47.99% at Mythical Glory over the last 7 days and 48.47% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Claude play?
 
@@ -400,11 +402,11 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 133 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.2%) and wins 48.0%.
+Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Claude?
 
-A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.08% of matches.
+A full build: Warrior Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Gun and Wind of Nature, the Fighter emblem with Thrill, Bargain Hunter and Quantum Charge and Purify. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 53.15% of matches.
 
 When was Claude last changed?
 

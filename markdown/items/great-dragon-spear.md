@@ -1,6 +1,6 @@
 ---
 title: "Копье Великого дракона в MLBB: цена 2140, сборка и эффект | MLBB Boost"
-description: "Копье Великого дракона (Great Dragon Spear) в Mobile Legends: 2 140 золота, +70 физическая атака, +10% сокращение перезарядки, +20% шанс крит. удара. Собирают Аргус."
+description: "Копье Великого дракона (Great Dragon Spear) в Mobile Legends: 2 140 золота, +70 физическая атака, +10% сокращение перезарядки, +20% шанс крит. удара."
 canonical: https://boostmlbb.ru/items/great-dragon-spear.html
 language: ru
 ---
@@ -47,7 +47,8 @@ Great Dragon Spear
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/argus.webp)Аргус65,3%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/argus.webp)Аргус65,5%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья60,4%](https://boostmlbb.ru/heroes/natalia.html#build)
 
 ## История
 
@@ -73,4 +74,4 @@ Great Dragon Spear
 
 Каким героям собирать предмет «Копье Великого дракона»?
 
-Предмет есть в популярных сборках 1 героя в рейтинге, среди них Аргус.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Аргус и Наталья.

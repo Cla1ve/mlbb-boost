@@ -11,7 +11,7 @@ language: en
 
 # Saigon Phantom
 
-Vietnam · Vietnam
+Southeast Asia · Vietnam
 
 At M8
 

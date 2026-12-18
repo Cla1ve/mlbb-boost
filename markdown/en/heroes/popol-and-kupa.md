@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.35% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.37% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#118**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
 
@@ -88,7 +88,7 @@ Build 1pick-offBuild 2pick-offBuild 3durability
 
 ### Jungle · pick-off
 
-11,830 gold · patch 2.2.23
+11,830 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Gold · pick-off
 
-11,780 gold · patch 2.2.23
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Gold · durability
 
-11,900 gold · patch 2.2.23
+11,900 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -243,11 +243,11 @@ Passive
 
 ### We Are Friends
 
-Kupa recovers 10% Max HP per second after not taking damage for 5s. When Kupa dies, Popol can Pray for 3s to revive it. Cooldown: 30s.
+Kupa recovers 10% Max HP per second after not taking damage for 5s. When he's downed, Popol can Pray for 3s to bring him right back. Cooldown: 30s.
 
 Kupa has 3500 (+350 × hero level) Max HP and inherits 100% of Popol's other attributes and equipment effects.
 
-Kupa deals 77 (+3 × hero level) extra True Damage to creeps.
+Kupa deals 70 extra True Damage to creeps.
 
 Skill 1
 
@@ -255,9 +255,9 @@ Skill 1
 
 Cooldown **7 Mana Cost: 50 s**
 
-Popol throws a spear at the target, signaling Kupa to attack and dealing 80 (+0.7 Total Physical Attack) Physical Damage. Kupa then bites the target, dealing 40 (+0.4 Total Physical Attack) Physical Damage and slowing them by 99% for 0.75s.
+Popol throws a spear at the target, signaling Kupa to attack and dealing 150 (+0.7 Total Physical Attack) Physical Damage. Kupa then bites the target, dealing 100 (+0.4 Total Physical Attack) Physical Damage and slowing them by 99% for 0.75s.
 
-While marked by the spear, whenever Popol or Kupa hits the target with a Basic Attack, both gain 7% Attack Speed and 3% Movement Speed for 4s (up to 3 stacks).
+While marked by the spear, whenever Popol or Kupa hits the target with a Basic Attack, both gain 3% Movement Speed for 4s (up to 3 stacks).
 
 **Alpha Wolf Form:** Kupa strikes fiercely, dealing 120 (+1.4 Total Physical Attack) Physical Damage to the target and nearby enemies and knocking them airborne for 0.5s.
 
@@ -267,7 +267,7 @@ Skill 2
 
 Cooldown **10 Mana Cost: 50 s**
 
-Popol calls Kupa back and gains a 240 (+2.0 Extra Physical Attack) shield. He can then ride Kupa for 1.5s, gaining 250 Movement Speed while mounted. Kupa also continuously recovers 20% of its Max HP.
+Popol calls Kupa back, removes any slow effects on himself, and gains a 350 (+2.0 Extra Physical Attack) shield. He can then ride Kupa for 1.5s, gaining 250 Movement Speed while mounted. Kupa also continuously recovers 20% of its Max HP.
 
 Popol can use a Basic Attack to end the Mounted state early. After returning, Kupa follows Popol until Popol attacks an enemy.
 
@@ -291,7 +291,7 @@ Cooldown **38 Mana Cost: 100 s**
 
 Popol and Kupa enter the Enraged state for 9s.
 
-During this time, Kupa turns into Alpha Wolf Form.
+During this time, Kupa turns into Alpha Wolf Form, immediately recovering full HP and gaining 1500 extra Max HP, while enhancing its other skills.
 
 ## Popol and Kupa patch history
 
@@ -369,16 +369,16 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Popol and Kupa counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Popol and Kupa
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/lesley.webp)Lesley+2.3%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/granger.webp)Granger+2.0%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/brody.webp)Brody+1.9%](https://boostmlbb.ru/en/heroes/brody.html)
+-   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.5%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/granger.webp)Granger+2.2%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## Popol and Kupa skins
 
@@ -390,7 +390,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Popol and Kupa are the best partners in the world!
 
-Boy and an Icefield Wolf, partners who understand each other well.
+The bravest young hunter and the fiercest Frost Wolf King were once mortal enemies. Now they roam the snowy plains as inseparable hunting partners.
 
 The Feldans are an ordinary nomad tribe in the middle of Northern Vale. Like many local people, they reside near the forest and live a peaceful and slow-paced life as hunters.
 
@@ -440,7 +440,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Ev
 
 What is Popol and Kupa’s win rate right now?
 
-51.35% at Mythical Glory over the last 7 days and 50.87% across all ranks over 30 days, as of 16 December 2026.
+51.37% at Mythical Glory over the last 7 days and 51.05% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -448,11 +448,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #119 of 133 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.4%.
+Tier D, #118 of 134 heroes and #21 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.4%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 53.86% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 54.15% of matches.
 
 When was Popol and Kupa last changed?
 

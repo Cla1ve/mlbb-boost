@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.80% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.78% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#56**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.1%**![](/images/ranks/Legend.webp)Legend
+1.  **48.7%**![](/images/ranks/Epic.webp)Epic
+2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Moskov[All counters](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Moskov build
 
-Build 1standardBuild 2durabilityBuild 3control
+Build 1standardBuild 2durabilityBuild 3controlBuild 4standard
 
 ### Gold · standard
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · control
 
-11,190 gold · patch 2.2.23
+11,190 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -192,6 +192,42 @@ Fighter
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Gold · standard
+
+11,100 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
 
 ## How to play Moskov
 
@@ -249,7 +285,7 @@ Skill 1
 
 Cooldown **10 Mana Cost: 50 s**
 
-Moskov teleports to the target location, increasing his Attack Speed to 1.15 times its normal value for 3s. During this time, his Basic Attacks deal (+0.1 Total Physical Attack) damage to enemies behind the primary target.
+Moskov teleports to the target location, increasing his Attack Speed to 1.15 times its normal value for 3s. During this time, his Basic Attacks deal (+1.1 Total Physical Attack) damage to enemies behind the primary target.
 
 Skill 2
 
@@ -303,16 +339,16 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 ### Who Moskov counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
 ### Best teammates for Moskov
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/faramis.webp)Faramis+2.1%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/harith.webp)Harith+1.9%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.3%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.9%](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.2%](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Moskov skins
 
@@ -392,7 +428,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-50.80% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 16 December 2026.
+50.78% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Moskov play?
 
@@ -400,11 +436,11 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #56 of 133 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.2%) and wins 50.8%.
+Tier C, #56 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.2%) and wins 50.8%.
 
 What is the best build for Moskov?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.28% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.43% of matches.
 
 When was Moskov last changed?
 

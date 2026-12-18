@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.16% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.09% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-55.2%
+55.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#20**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+1.  **55.0%**![](/images/ranks/Epic.webp)Epic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -87,7 +87,7 @@ Build 1standardBuild 2durability, sustainBuild 3anti burst
 
 ### Gold · standard
 
-11,160 gold · patch 2.2.23
+11,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability, sustain
 
-11,310 gold · patch 2.2.23
+11,310 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · anti burst
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -242,9 +242,9 @@ Passive
 
 ### Mecha Legs
 
-Bruno gains 2.5% extra Crit Chance each time he deals damage with his skills (up to 8 stacks).
+Each time Bruno deals skill damage, he gains 2.5% extra Crit Chance (up to 8 stacks).
 
-Bruno has higher Physical Attack but only gains 80% extra Attack Speed from all sources.
+Bruno has increased Physical Attack, but gains only 80% of all bonus Attack Speed.
 
 Skill 1
 
@@ -252,7 +252,7 @@ Skill 1
 
 Cooldown **10 Mana Cost: 50 s**
 
-Bruno kicks a Powerball on his next Basic Attack, gaining 1 Movement Speed for 48%s. It deals 75 (+1 Total Physical Attack) Physical Damage to the target, and slows them by 30% for 0.5s.
+Bruno kicks a Powerball on his next Basic Attack, gaining 48% Movement Speed for 1s. It deals 75 (+1 Total Physical Attack) Physical Damage to the target and slows them by 30% for 0.5s.
 
 The Powerball then bounces back toward Bruno and lands on the ground. He or allied heroes can retrieve the Powerball for another attack and reduce the cooldown of Slide by 1s.
 
@@ -270,7 +270,7 @@ Ultimate
 
 Cooldown **38 Mana Cost: 140 s**
 
-Bruno kicks an Energy Ball at a target hero, dealing 200 (+0.8 Total Physical Attack) Physical Damage. It knocks them back to the edge of Bruno's attack range, stuns them for 0.5s, and slows them by 80% for 2s.
+Bruno kicks an Energy Ball at a target hero, dealing 200 (+0.8 Total Physical Attack) Physical Damage. It knocks them back to the edge of Bruno's attack range, stuns them for 0.5s, and slows them by 80%, rapidly decaying over 2s.
 
 The Energy Ball then bounces among enemy units (up to 10 times), prioritizing enemy heroes. Each bounce deals 100 (+0.4 Total Physical Attack) Physical Damage.
 
@@ -300,7 +300,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Bruno
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Who Bruno counters
 
@@ -310,10 +310,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/dori.webp)Dori+3.4%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Bruno skins
 
@@ -325,7 +325,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Time to take the field!
 
-The captain of the Eruditio Rangers who returned to the "pitch" thanks to advanced prosthetics.
+The captain of the Eruditio Rangers lost his legs, but never his love of the game. Now he defends the city with high-tech prosthetics and tactics drawn from the soccer field.
 
 Bruno's duties as the captain of the Eruditio Rangers kept him very busy, but what little spare time he did have was spent playing football with the children at the market. He was always cheerful and enthusiastic, and would bring gifts and treats for the children. He was a superstar in their eyes, and they loved hearing him tell stories about his past, and how he became so good at football.
 
@@ -399,7 +399,7 @@ Bruno is no longer traveling these days, but he has never strayed from the path 
 
 Who counters Bruno in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Ling, Fanny, Joy and Obsidia.
+Over the last 30 days the toughest opponents are Wanwan, Ling, Joy, Fanny and Obsidia.
 
 How do you play Bruno?
 
@@ -407,7 +407,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Even t
 
 What is Bruno’s win rate right now?
 
-55.16% at Mythical Glory over the last 7 days and 54.33% across all ranks over 30 days, as of 16 December 2026.
+55.09% at Mythical Glory over the last 7 days and 54.45% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,11 +415,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 133 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.4% of matches (banned in 1.4%) and wins 55.2%.
+Tier A, #20 of 134 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.0% of them; at Mythical Glory over 7 days the hero is in the draft of 13.7% of matches (banned in 1.4%) and wins 55.1%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.62% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.94% of matches.
 
 When was Bruno last changed?
 

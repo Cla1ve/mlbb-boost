@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.13% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.11% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-8.0%
+7.9%
 
 Mythical Glory, 7 days
 
--   [**#12**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#4**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.7%**![](/images/ranks/Epic.webp)Epic
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Paquito build
 
-Build 1standardBuild 2sustainBuild 3burst, pick-off
+Build 1standardBuild 2sustainBuild 3burst, pick-offBuild 4sustain
 
 ### Jungle · standard
 
-10,590 gold · patch 2.2.23
+10,590 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### EXP · sustain
 
-11,260 gold · patch 2.2.23
+11,260 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · burst, pick-off
 
-11,250 gold · patch 2.2.23
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -187,6 +187,42 @@ Assassin
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### EXP · sustain
+
+11,910 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
 
 
 #### Battle spell
@@ -264,9 +300,9 @@ Skill 2
 
 Cooldown **7 s**
 
-Paquito dashes forward and throws a jab, dealing 200 (+1.65 Total Physical Attack) Physical Damage to enemies in his path and at the destination.
+Paquito dashes forward and throws a jab, dealing 300 (+0.8 Total Physical Attack) Physical Damage to enemies in his path and at the destination.
 
-**Champ Stance:** Paquito's jab becomes fiercer, dealing 300 (+2.1 Total Physical Attack) Physical Damage to enemies hit.
+**Champ Stance:** Paquito's jab becomes fiercer, dealing 450 (+1 Total Physical Attack) Physical Damage to enemies hit.
 
 The jab stops upon hitting a hero or creep.
 
@@ -274,7 +310,7 @@ Ultimate
 
 ### Knockout Strike
 
-Cooldown **15 s**
+Cooldown **18 s**
 
 Paquito launches an elbow strike at enemies in the target direction, dealing 250 (+0.5 Total Physical Attack) Physical Damage and knocking them back to the destination.
 
@@ -362,8 +398,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/masha.webp)Masha+1.0%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+1.0%](https://boostmlbb.ru/en/heroes/guinevere.html)
 -   [![](/images/heroes/bane.webp)Bane+0.9%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+0.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## Paquito skins
 
@@ -375,7 +411,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > A punch for a punch！
 
-A mortal hero who fights demons with nothing but his fists—and the iron will to protect his tribe.
+A resilient warrior who fights Demons with nothing but his fists and the iron will to protect his people.
 
 The Abyss grew in power, thrusting the Land of Dawn once more into the thick mists of eternal war. It was a true calamity that spread suffering throughout the Land of Dawn. Especially the Moniyan Empire's southern frontier. The creeping threat and corruption of the Abyss plunged this place into ruins and it stands now as a barren wilderness.
 
@@ -421,19 +457,19 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.13% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 16 December 2026.
+50.11% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (49%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (47%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 
-Tier S, #12 of 133 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.5% of them; at Mythical Glory over 7 days the hero is in the draft of 20.6% of matches (banned in 8.0%) and wins 50.1%.
+Tier S, #12 of 134 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 67.4% of them; at Mythical Glory over 7 days the hero is in the draft of 20.5% of matches (banned in 7.9%) and wins 50.1%.
 
 What is the best build for Paquito?
 
-A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sea Halberd and Malefic Roar first win 53.52% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 55.73% of matches.
 
 When was Paquito last changed?
 

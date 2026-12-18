@@ -50,13 +50,14 @@ Parts cost 1,330, assembly adds 700 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/freya.webp)Freya62.3%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Aulus57.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/freya.webp)Freya62.6%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Aulus57.4%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth54.3%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Aldous62.1%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan61.1%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Roger55.1%](https://boostmlbb.ru/en/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Zilong53.0%](https://boostmlbb.ru/en/heroes/zilong.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous62.4%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/bane.webp)Bane58.4%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan61.0%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.2%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.9%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes
 
@@ -100,4 +101,4 @@ What does Rose Gold Meteor give?
 
 Which heroes build Rose Gold Meteor?
 
-It is in the popular ranked builds of 7 heroes, among them Freya, Aulus, Dyrroth, Aldous, Wanwan and Roger.
+It is in the popular ranked builds of 8 heroes, among them Freya, Aulus, Dyrroth, Aldous, Bane and Wanwan.

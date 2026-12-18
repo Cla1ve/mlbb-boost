@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,20% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 50,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,2%
+50,1%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№27**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№25**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Фарамиса
 
-Сборка 1живучестьСборка 2взрывной уронСборка 3Поощрение, взрывной урон
+Сборка 1живучестьСборка 2взрывной уронСборка 3Поощрение, взрывной уронСборка 4взрывной урон, урон
 
 ### Мид · живучесть
 
-11 990 золота · патч 2.2.23
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
@@ -125,7 +125,7 @@ D
 
 ### Мид · взрывной урон
 
-12 090 золота · патч 2.2.23
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -161,7 +161,7 @@ D
 
 ### Роум · Поощрение, взрывной урон
 
-12 010 золота · патч 2.2.23
+12 010 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -175,6 +175,42 @@ D
 ![](/images/mlbb/emblems/20005.webp)
 
 Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · взрывной урон, урон
+
+11 440 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -328,10 +364,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+3,4%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/kaja.webp)Кайя+2,7%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/saber.webp)Сабер+2,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/kaja.webp)Кайя+3,1%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/chip.webp)Чип+2,4%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,4%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Фарамиса
 
@@ -343,7 +379,7 @@ D
 
 > Жить — значит обманывать смерть.
 
-Некромант из Некрокипа, решивший найти лекарство от эрозии тумана.
+Некромант, который добровольно позволил Туману осквернить себя, чтобы постичь тайны жизни и смерти и отплатить за добро.
 
 Фарамис происходил из древнего рода лекарей. С помощью родового посоха, передававшегося в семье, его дед соединил магию и медицину и нашёл лекарства от многих некогда неизлечимых болезней. За этот подвиг одарённый лекарь получил от Монийской империи титул, и с тех пор семья служила королевскому дому личными лекарями.
 
@@ -401,7 +437,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-50,20% в Мифической славе за последние 7 дней и 50,23% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,06% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -409,11 +445,11 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 120-е место из 133 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,4%) и выигрывает 50,2%.
+Тир D, 120-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,4%) и выигрывает 50,1%.
 
 Какая сборка на Фарамиса лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Фонарь желаний», «Пылающий жезл», «Палочка гения», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Палочка гения» выигрывают 57,38% матчей.
+Полная сборка: «Сапоги заклинателя», «Фонарь желаний», «Пылающий жезл», «Палочка гения», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Священный кристалл» и «Кровавые крылья» выигрывают 57,26% матчей.
 
 Когда последний раз меняли Фарамиса?
 

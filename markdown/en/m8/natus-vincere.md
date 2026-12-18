@@ -1,6 +1,6 @@
 ---
 title: "Natus Vincere MLBB: roster, M8 matches and results | MLBB Boost"
-description: "Natus Vincere at M8, the Mobile Legends world championship: roster (Karss, Febbb, Andoryuuu, Joshua, Jiizee), match schedule and results, most picked heroes by lane."
+description: "Natus Vincere at M8, the Mobile Legends world championship: roster (Karss, Febbb, Joshua, Jiizee, Zeonn), match schedule and results, most picked heroes by lane."
 canonical: https://boostmlbb.ru/en/m8/natus-vincere.html
 language: en
 ---
@@ -41,19 +41,13 @@ MPL Indonesia S18, place 2
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
-    Andoryuuu
-
-    Andrew Lew Flora · Philippines
-
-    Joined August 2025
-
--   ![](/images/mlbb/filters/jungle.webp)Jungle
-
     Joshua
 
     Joshua Adonai Nathan Kurniawan · Indonesia
 
     Joined August 2026
+
+    [![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 17")[![Paquito](/images/heroes/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html "Paquito: 14")[![Nolan](/images/heroes/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html "Nolan: 9")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -112,7 +106,7 @@ Karss, Febbb
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
-Andoryuuu, Joshua
+Joshua
 
 [![](/images/heroes/hirara.webp)Hirara17](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/paquito.webp)Paquito14](https://boostmlbb.ru/en/heroes/paquito.html "Paquito")[![](/images/heroes/nolan.webp)Nolan9](https://boostmlbb.ru/en/heroes/nolan.html "Nolan")[![](/images/heroes/aulus.webp)Aulus6](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")
 
@@ -206,7 +200,7 @@ $30,000
 
 Who plays for Natus Vincere in MLBB?
 
-Karss (exp lane), Febbb (exp lane), Andoryuuu (jungle), Joshua (jungle), Jiizee (mid), Zeonn (gold lane), Aprho (roam).
+Karss (exp lane), Febbb (exp lane), Joshua (jungle), Jiizee (mid), Zeonn (gold lane), Aprho (roam).
 
 When does Natus Vincere play at M8?
 

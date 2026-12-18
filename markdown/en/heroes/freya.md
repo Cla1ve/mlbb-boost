@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.25% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.23% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.3%
+53.2%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-19.3%
+19.4%
 
 Mythical Glory, 7 days
 
--   [**#5**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#5**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
@@ -87,7 +87,7 @@ Build 1standardBuild 2standardBuild 3anti burst, burstBuild 4standard
 
 ### EXP · standard
 
-11,430 gold · patch 2.2.23
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### Jungle · standard
 
-12,210 gold · patch 2.2.23
+12,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Retribution
 
 ### EXP · anti burst, burst
 
-11,050 gold · patch 2.2.23
+11,050 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -195,14 +195,14 @@ Vengeance
 
 ### EXP · standard
 
-11,450 gold · patch 2.2.23
+13,430 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -210,24 +210,24 @@ Vengeance
 
 Fighter
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Thrill
+    Swift
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Festival of Blood
+    Weapons Master
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    War Cry
+    Brave Smite
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Vengeance
+Flicker
 
 ## How to play Freya
 
@@ -297,9 +297,9 @@ Skill 2
 
 Cooldown **0.396 s**
 
-Freya charges forward and slashes, dealing 150 (+0.5 Total Physical Attack) Physical Damage and slowing enemies by 30% for 0.5s. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.
+Freya charges forward and slashes, dealing 130 (+0.5 Total Physical Attack) Physical Damage and slowing enemies by 30% for 0.5s. This skill has no base cooldown but consumes 2 Sacred Orbs per cast.
 
-This skill deals 50% damage to creeps.
+This skill deals 70% damage to creeps.
 
 Ultimate
 
@@ -309,7 +309,7 @@ Cooldown **60 s**
 
 Freya dives toward the target area, gaining Control Immunity. She deals 300 (+0.75 Total Physical Attack) Physical Damage to enemies along her path and in the landing area. Enemies hit are slowed by 40% for 2s.
 
-Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Speed. Her Basic Attacks deal 100 (+0.7 Total Physical Attack) Splash Damage (only the bonus Physical Damage can Crit).
+Upon landing, Freya enters the Valkyrie state for 10s and gains 30 Movement Speed. Her Basic Attacks deal 100 (+0.6 Total Physical Attack) Splash Damage (only the bonus Physical Damage can Crit).
 
 ## Freya patch history
 
@@ -418,7 +418,7 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/yve.webp)Yve+3.8%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/chip.webp)Chip+2.3%](https://boostmlbb.ru/en/heroes/chip.html)
 
@@ -432,7 +432,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I am a daughter of Northern Vale. I swear to protect it till my last breath.
 
-The Valkyrie who guards the Northern Vale.
+The sword that splits through the eternal frost, the shield that pursues the dawn: a true Valkyrie.
 
 Valkyries were distinguished and revered fighters among the warlike Northern Vale folks. The bravest and strongest female warriors in each tribe would be chosen to join their rank and take up the responsibility of guiding the spirits of fallen heroes into Valhalla and keeping the peace in Northern Vale. Becoming a Valkyrie would bring glory to everyone in the tribe, it was the greatest achievement one could ever dream for. But such a glory came with a price, and Valkyries had to make huge sacrifices for their privilege. “They shall never marry or bear children, they shall dedicate their entire live to the Northern Vale.”
 
@@ -472,19 +472,19 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-53.25% at Mythical Glory over the last 7 days and 51.12% across all ranks over 30 days, as of 16 December 2026.
+53.23% at Mythical Glory over the last 7 days and 51.08% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (56%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (52%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 
-Tier S, #5 of 133 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 33.1% of matches (banned in 19.3%) and wins 53.3%.
+Tier S, #5 of 134 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.1% of them; at Mythical Glory over 7 days the hero is in the draft of 33.2% of matches (banned in 19.4%) and wins 53.2%.
 
 What is the best build for Freya?
 
-A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.13% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.16% of matches.
 
 When was Freya last changed?
 

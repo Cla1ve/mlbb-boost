@@ -11,7 +11,7 @@ language: ru
 
 # Saigon Phantom
 
-Vietnam · Vietnam
+Юго-Восточная Азия · Vietnam
 
 На M8
 

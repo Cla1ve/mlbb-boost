@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.48% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.51% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-11.5%
+11.6%
 
 Mythical Glory, 7 days
 
--   [**#49**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Angela build
 
-Build 1FavorBuild 2anti healing, durabilityBuild 3standard
+Build 1FavorBuild 2anti healing, durabilityBuild 3standardBuild 4standard
 
 ### Roam · Favor
 
-11,710 gold · patch 2.2.23
+11,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · anti healing, durability
 
-10,650 gold · patch 2.2.23
+10,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · standard
 
-11,790 gold · patch 2.2.23
+11,790 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -192,6 +192,42 @@ Support
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Roam · standard
+
+11,710 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ## How to play Angela
 
@@ -239,7 +275,9 @@ Passive
 
 ### Smart Heart
 
-Angela gains 5% extra Movement Speed for 4s each time she casts a skill (up to 20%). When she's attached to an allied hero, the Movement Speed boost is transferred to the allied hero.
+Angela gains 5% extra Movement Speed for 4s each time she casts a skill (up to 20%).
+
+While attached to an allied hero, this Movement Speed boost applies to that hero.
 
 Skill 1
 
@@ -247,9 +285,7 @@ Skill 1
 
 Cooldown **2 Mana Cost: 60 s**
 
-Angela sends Love Waves in the target direction, dealing 170 (+0.8 Total Magic Power) Magic Damage to enemies hit, revealing their positions briefly, and applying a stack of Lover's Mark (up to 5 stacks). Each stack of Lover's Mark increases the damage by 20% and slows enemies hit by 8% for 3s.
-
-Love Waves also restore 150 (+0.75 Total Magic Power) HP to allied heroes hit. Angela can store up to 5 charges of this skill, and the charge time is affected by Cooldown Reduction.
+Angela sends Love Waves in the target direction, dealing 170 (+0.8 Total Magic Power) Magic Damage to enemies hit, briefly revealing their positions, and applying a stack of Lover's Mark (up to 5 stacks). Each Lover's Mark stack lasts 3s, increases damage by 20% and slows enemies hit by 8%. The wave also recovers 150 (+0.75 Total Magic Power) HP for allied heroes hit. Each recharge grants 1 charge, with up to 5 charges stored. Recharge time is affected by Cooldown Reduction.
 
 When attached to allies, this skill's cooldown is reduced by 50%.
 
@@ -259,7 +295,9 @@ Skill 2
 
 Cooldown **13 Mana Cost: 90 s**
 
-Angela launches a Puppet String at the target enemy (excluding minions), dealing 300 (+0.4 Total Magic Power) Magic Damage and gradually slowing them by up to 80%. If the enemy is still connected to the string after 3s, they'll be immobilized for 1.5s and take 450 (+0.6 Total Magic Power) Magic Damage.
+Angela launches a Puppet String at the target enemy (excluding minions), dealing 300 (+0.4 Total Magic Power) Magic Damage. The string gradually slows the target by up to 80%.
+
+If the enemy is still connected to the string after 3s, they'll be immobilized for 1.5s and take 450 (+0.6 Total Magic Power) Magic Damage.
 
 Each stack of Lover's Mark increases the final damage by 20%.
 
@@ -269,9 +307,9 @@ Ultimate
 
 Cooldown **60 Mana Cost: 100 s**
 
-Angela begins channeling, applying a 600 (+1.5 Total Magic Power) shield to the target allied hero regardless of distance. Once attached to an ally, the shield remains until detached. After the channeling is complete, she attaches herself to the allied hero for 20s, during which she can cast skills at zero Mana cost.
+Angela begins channeling, applying a 600 (+1.5 Total Magic Power) shield to the target allied hero regardless of distance. Once attached to an ally, the shield remains until detached. After channeling, she attaches herself to the allied hero for 20s, during which she can cast all skills at zero Mana cost.
 
-Angela can cast this skill again to cancel the channeling or detach herself from the allied hero. The attaching state will end early if the allied hero is killed.
+**Use Again:** Angela detaches from the allied hero. The attaching state ends early if the allied hero is killed.
 
 ## Angela patch history
 
@@ -323,16 +361,16 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who Angela counters
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Best teammates for Angela
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/carmilla.webp)Carmilla+3.6%](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/uranus.webp)Uranus+3.6%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.6%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Angela skins
 
@@ -343,6 +381,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Angela story
 
 > Artificial human made in Laboratory 1718
+
+A kindhearted, self-aware android girl determined to find the creator she calls her father.
 
 An android created by the founder of Laboratory 1718, Dr. Baker. It was the first life form created without using human body or soul. In order to gain the knowledge of her, other scientists in the lab went after Dr. Baker. Before taken away, Dr. Baker stuffed her into a flight capsule to escape.
 
@@ -366,7 +406,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.48% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 16 December 2026.
+49.51% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Angela play?
 
@@ -374,11 +414,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #49 of 133 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.8% of matches (banned in 11.5%) and wins 49.5%.
+Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.9% of matches (banned in 11.6%) and wins 49.5%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.71% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.72% of matches.
 
 When was Angela last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.87% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.9%
+41.8%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#35**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#131**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#36**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.7%**![](/images/ranks/Epic.webp)Epic
-2.  **44.4%**![](/images/ranks/Legend.webp)Legend
+1.  **47.6%**![](/images/ranks/Epic.webp)Epic
+2.  **44.6%**![](/images/ranks/Legend.webp)Legend
 3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Lancelot build
 
@@ -88,7 +88,7 @@ Build 1pick-offBuild 2early gameBuild 3durability
 
 ### Jungle · pick-off
 
-12,480 gold · patch 2.2.23
+12,480 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,720 gold · patch 2.2.23
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · durability
 
-11,530 gold · patch 2.2.23
+11,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -239,13 +239,13 @@ Passive
 
 ### Soul Cutter
 
-Each time Lancelot charges, his damage is increased by 7.5% for 4s, up to 30%.
+Each time Lancelot dashes, his skill and Basic Attack damage increases by 7.5% for 4s. This effect can stack, up to 30%.
 
 Skill 1
 
 ### Puncture
 
-Cooldown **14 Mana Cost: 40 s**
+Cooldown **10 Mana Cost: 40 s**
 
 Lancelot charges in the target direction, dealing 150 (+0.5 Total Physical Attack) Physical Damage to enemies in his path and marking the first unmarked enemy hit with Sword Mark for 3s.
 
@@ -257,15 +257,19 @@ Skill 2
 
 Cooldown **11 Mana Cost: 60 s**
 
-Lancelot strikes in the target direction 3 times, each time dealing 220 (+1.2 Extra Physical Attack) Physical Damage to enemies hit (damage is reduced when multiple enemies are hit). He's untargetable during this process. Enemies in the center of the area take all the 3 hits and are slowed by 20% for 0.5s. The slow effect can stack.
+Lancelot strikes enemies in the area, dealing 220 (+1.2 Extra Physical Attack) Physical Damage up to 3 times. Damage is reduced when multiple enemies are hit. He is untargetable while casting.
+
+Enemies hit are slowed by 20% for 0.5s. The slow effect can stack.
 
 Ultimate
 
 ### Phantom Execution
 
-Cooldown **36 Mana Cost: 100 s**
+Cooldown **27 Mana Cost: 100 s**
 
-After a short delay, Lancelot performs an executioner's strike in the target direction, dealing 350 (+1.7 Total Physical Attack) Physical Damage to enemies hit. He is invincible throughout the process.
+After briefly charging, Lancelot performs an executioner's strike in the target direction, dealing 300 (+1.7 Total Physical Attack) Physical Damage to enemies hit.
+
+He is invincible while charging.
 
 ## Lancelot patch history
 
@@ -296,16 +300,16 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Who counters Lancelot
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Best teammates for Lancelot
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.0%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Joy+1.4%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/miya.webp)Miya+0.8%](https://boostmlbb.ru/en/heroes/miya.html)
+-   [![](/images/heroes/dori.webp)Dori+4.4%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/angela.webp)Angela+2.8%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+1.6%](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Lancelot skins
 
@@ -373,7 +377,7 @@ As brutal wars were waged throughout the Land of Dawn, the Blade of Roses was ab
 
 Who counters Lancelot in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Yin, Alpha, X.Borg and Eudora.
+Over the last 30 days the toughest opponents are Dori, Atlas, Yin, Alpha and Johnson.
 
 How do you play Lancelot?
 
@@ -381,7 +385,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-41.87% at Mythical Glory over the last 7 days and 42.69% across all ranks over 30 days, as of 16 December 2026.
+41.83% at Mythical Glory over the last 7 days and 43.19% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -389,11 +393,11 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier D, #130 of 133 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.2%) and wins 41.9%.
+Tier D, #131 of 134 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.2%) and wins 41.8%.
 
 What is the best build for Lancelot?
 
-A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Blade of Despair and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 47.08% of matches.
+A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Blade of Despair and Queen's Wings, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 47.99% of matches.
 
 When was Lancelot last changed?
 

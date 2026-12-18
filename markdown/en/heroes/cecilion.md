@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.66% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.65% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.7%
+50.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#61**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#17**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#15**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1standardBuild 2durabilityBuild 3standardBuild 4damage
 
 ### Mid · standard
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability
 
-11,020 gold · patch 2.2.23
+11,020 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Gold · standard
 
-12,100 gold · patch 2.2.23
+12,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -196,7 +196,7 @@ Flicker
 
 ### Mid · damage
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -360,16 +360,16 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Best teammates for Cecilion
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/harith.webp)Harith+1.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Harley+1.7%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/harith.webp)Harith+1.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/gusion.webp)Gusion+1.1%](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Cecilion skins
 
@@ -381,7 +381,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Only love and night are everlasting.
 
-Carmilla's Blood Demon lover.
+A Blood Demon hiding among humans as an opera star, embracing eternal night with his beloved.
 
 Many years ago, enjoying the night opera performed by Cecilion was the most popular form of entertainment for the people of Castle Aberleen. It was always full house at the theatre each time this most famous opera actor performed. Everyone was attracted by his indescribable beauty and talent. However, the applause, love and cheers from human beings didn’t make Cecilion feel happy. He was one of the Blood Demons, and it was hard for him to open his mind to humans.
 
@@ -415,7 +415,7 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Phoveus and Grock.
+Over the last 30 days the toughest opponents are Lolita, Barats, Fredrinn, Grock and Phoveus.
 
 How do you play Cecilion?
 
@@ -423,7 +423,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.66% at Mythical Glory over the last 7 days and 50.51% across all ranks over 30 days, as of 16 December 2026.
+50.65% at Mythical Glory over the last 7 days and 50.49% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -431,11 +431,11 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #61 of 133 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.2%) and wins 50.7%.
+Tier C, #62 of 134 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.2%) and wins 50.6%.
 
 What is the best build for Cecilion?
 
-A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 54.67% of matches.
+A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 54.43% of matches.
 
 When was Cecilion last changed?
 

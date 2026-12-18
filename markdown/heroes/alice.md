@@ -1,6 +1,6 @@
 ---
 title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 50,22% побед, тир A."
+description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 50,25% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-50,2%
+50,3%
 
 Выбор
 
@@ -25,13 +25,13 @@ A
 
 Баны
 
-7,7%
+7,6%
 
 Мифическая слава, 7 дней
 
--   [**№15**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№5**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№3**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№3**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,16 +61,16 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алису[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
@@ -85,11 +85,11 @@ A
 
 ## Сборка на Алису
 
-Сборка 1против взрывного урона, взрывной уронСборка 2живучесть, вампиризмСборка 3живучесть, вампиризм
+Сборка 1против взрывного урона, взрывной уронСборка 2живучесть, вампиризмСборка 3живучесть, вампиризмСборка 4стандарт
 
 ### Опыт · против взрывного урона, взрывной урон
 
-10 780 золота · патч 2.2.23
+10 780 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -125,7 +125,7 @@ A
 
 ### Опыт · живучесть, вампиризм
 
-10 750 золота · патч 2.2.23
+10 750 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -161,7 +161,7 @@ A
 
 ### Лес · живучесть, вампиризм
 
-10 800 золота · патч 2.2.23
+10 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
@@ -187,6 +187,42 @@ A
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+10 780 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -264,7 +300,7 @@ A
 
 Перезарядка **4 с**
 
-Алиса исполняет смертельный танец, нанося 350 (+1.3 общей магической силы) единиц магического урона ближайшим врагам и замедляя их на 70% на 1 сек.
+Алиса исполняет смертельный танец, нанося 300 (+1.3 общей магической силы) единиц магического урона ближайшим врагам и замедляя их на 70% на 1 сек.
 
 Если "Кровавый банкет" активен, навык также обжигает врагов, нанося 300% от урона "Кровавого банкета" и восстанавливая такое же количество ОЗ.
 
@@ -276,7 +312,7 @@ A
 
 Алиса окружает себя кровью, получая иммунитет к контролю и 50% снижения урона, замедляясь при этом на 50%.
 
-Через 1.5 сек. она обрушивается сверху, нанося 500 (+2 общей магической силы) (+0.20 доп. макс. ОЗ) единиц магического урона всем врагам в области и обездвиживая их на 1 сек.
+Через 1.5 сек. она обрушивается сверху, нанося 475 (+2 общей магической силы) (+0.15 доп. макс. ОЗ) единиц магического урона всем врагам в области и обездвиживая их на 1 сек.
 
 Во время подготовки ультимейта Алиса не может использовать никакие навыки героя, кроме "Алой тени".
 
@@ -305,11 +341,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Алису
 
-[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Кого контрит Алиса
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### С кем Алиса выигрывает чаще
 
@@ -317,7 +353,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 -   [![](/images/heroes/cici.webp)Чичи+2,6%](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта+2,5%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/argus.webp)Аргус+2,4%](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/argus.webp)Аргус+2,5%](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,4%](https://boostmlbb.ru/heroes/angela.html)
 
 ## Скины Алисы
@@ -330,7 +366,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Королева Бездны, разрушившая чужие жизни.
 
-Королева демонов крови и одна из двух доминирующих сил в Бездне.
+Она правит демонами крови Бездны. Ее могущество закалено кровью.
 
 Когда-то любовь была для Алисы всем — её девичьими мечтами, мерой её ценности и верой, что заставляла её защищать семью даже в заточении у Монастыря Света. В конце концов любовь стала теми самыми оковами, что приковали её к семье. Когда ложь наконец раскрылась, Алиса ясно увидела, что единственная правда в этом мире — сила и власть. Она проложила путь по костям, чтобы стать Королевой Крови Бездны. Алиса больше никогда не позволит себе быть пешкой: со своего нового трона она сама будет двигать фигуры.
 
@@ -378,7 +414,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Алису в MLBB?
 
-За последние 30 дней Алису чаще всего обыгрывают Чип, Глу, Тигрил, Фовиус и Хуфра.
+За последние 30 дней Алису чаще всего обыгрывают Глу, Чип, Тигрил, Фовиус и Хуфра.
 
 Как играть за Алису?
 
@@ -386,7 +422,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Алисы сейчас?
 
-50,22% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,25% в Мифической славе за последние 7 дней и 50,12% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -394,11 +430,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 15-е место из 133 героев и 6-е среди танков. В турнирах за последний месяц Алису берут или банят в 57,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,5% матчей (бан 7,7%) и выигрывает 50,2%.
+Тир A, 15-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Алису берут или банят в 57,5% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 7,6%) и выигрывает 50,3%.
 
 Какая сборка на Алису лучшая?
 
-Полная сборка: «Прочные сапоги», «Часы судьбы», «Оракул», «Крылья королевы», «Господство льда» и «Зимняя корона»; эмблема танка с талантами «Живучесть», «Стойкость» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Часы судьбы», «Оракул» и «Концентрированная энергия» выигрывают 56,93% матчей.
+Полная сборка: «Прочные сапоги», «Часы судьбы», «Оракул», «Крылья королевы», «Господство льда» и «Зимняя корона»; эмблема танка с талантами «Живучесть», «Стойкость» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Часы судьбы», «Оракул» и «Концентрированная энергия» выигрывают 56,82% матчей.
 
 Когда последний раз меняли Алису?
 

@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.69% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.71% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#8**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#6**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+1.  **50.3%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1standardBuild 2durability, controlBuild 3anti burst
 
 ### Mid · standard
 
-12,060 gold · patch 2.2.23
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability, control
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Mid · anti burst
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -318,7 +318,7 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 ### Who counters Lylia
 
-[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Who Lylia counters
 
@@ -328,10 +328,10 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+5.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Harley+2.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.4%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/yin.webp)Yin+1.2%](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/valentina.webp)Valentina+1.1%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/gusion.webp)Gusion+1.1%](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Lylia skins
 
@@ -369,7 +369,7 @@ Lylia, however, enjoyed the vibe, as she felt, she was having a thrilling and fu
 
 Who counters Lylia in MLBB?
 
-Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Baxia and Gatotkaca.
+Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Gatotkaca and Baxia.
 
 How do you play Lylia?
 
@@ -377,7 +377,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.69% at Mythical Glory over the last 7 days and 48.67% across all ranks over 30 days, as of 16 December 2026.
+47.71% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lylia play?
 
@@ -385,11 +385,11 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #25 of 133 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #25 of 134 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.6% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Lylia?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 53.11% of matches.
+A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Enchanted Talisman, Glowing Wand and Wishing Lantern first win 52.04% of matches.
 
 When was Lylia last changed?
 

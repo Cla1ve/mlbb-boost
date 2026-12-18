@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,69% побед, тир B."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,67% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№36**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -83,11 +83,11 @@ B
 
 ## Сборка на Чонга
 
-Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3урон
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3уронСборка 4живучесть
 
 ### Опыт · вампиризм
 
-11 010 золота · патч 2.2.23
+11 010 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ B
 
 ### Опыт · против лечения, живучесть
 
-11 040 золота · патч 2.2.23
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ B
 
 ### Опыт · урон
 
-11 190 золота · патч 2.2.23
+11 190 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -185,6 +185,42 @@ B
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
+### Опыт · живучесть
+
+10 820 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
 
 
 #### Заклинание
@@ -253,7 +289,7 @@ B
 
 Перезарядка **6 с**
 
-Чонг наделяет свой плащ силой и превращает его в оружие, которое после небольшой задержки атакует ближайших врагов. Внутренняя область плаща наносит 220 (+1 дополнительной физической атаки) единиц физического урона, а заостренный край наносит 275% урона и применяет 2 заряда частицы Ша.
+Чонг наделяет свой плащ силой и превращает его в оружие, которое после небольшой задержки атакует ближайших врагов. Внутренняя область плаща наносит 200 (+1 дополнительной физической атаки) единиц физического урона, а заостренный край наносит 275% урона и применяет 2 заряда частицы Ша.
 
 2-й навык
 
@@ -319,10 +355,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+2,4%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,3%](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/bane.webp)Бэйн+2,1%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,5%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/dori.webp)Дори+1,7%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Чонга
 
@@ -382,7 +418,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Чонга сейчас?
 
-48,69% в Мифической славе за последние 7 дней и 48,76% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,67% в Мифической славе за последние 7 дней и 48,87% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -390,11 +426,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир B, 36-е место из 133 героев и 12-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
+Тир B, 36-е место из 134 героев и 12-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
 
 Какая сборка на Чонга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Оракул», «Крылья королевы», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 57,08% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Оракул», «Крылья королевы», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 56,89% матчей.
 
 Когда последний раз меняли Чонга?
 

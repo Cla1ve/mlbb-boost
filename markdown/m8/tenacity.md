@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCT SEA, 5-е место
 
+Матчи на M8
+
+0–2
+
 ## Состав Tenacity
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
@@ -96,7 +100,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo1
+0:1
 
 18 декабря, 11:10
 
@@ -104,7 +108,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/m8/dianfengyaoguai.html)
 
-Bo1
+0:1
 
 18 декабря, 14:10
 
@@ -224,7 +228,7 @@ Songjinwoo (линия опыта), Water (лес), Lordguyz (мид), Genolrez 
 
 Когда Tenacity играет на M8?
 
-Следующий матч — 18 декабря в 09:10 по Москве против FUT Esports.
+Следующий матч — 18 декабря в 14:10 по Москве против Leon Esports TH.
 
 Как Tenacity попала на M8?
 

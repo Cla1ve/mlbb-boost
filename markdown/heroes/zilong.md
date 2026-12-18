@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№133**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№134**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№44**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№29**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Зилонга
 
-Сборка 1ловляСборка 2крит, пушСборка 3живучесть
+Сборка 1ловляСборка 2крит, пушСборка 3живучестьСборка 4вампиризм, урон
 
 ### Опыт · ловля
 
-10 680 золота · патч 2.2.23
+10 680 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · крит, пуш
 
-11 210 золота · патч 2.2.23
+11 210 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · живучесть
 
-11 150 золота · патч 2.2.23
+11 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -193,6 +193,42 @@ D
 ![](/images/mlbb/spells/20030.webp)
 
 Вдохновение
+
+### Опыт · вампиризм, урон
+
+12 490 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Зилонга
 
@@ -240,11 +276,11 @@ D
 
 ### Огонь дракона
 
-После нанесения урона базовыми атаками или навыками 3 р. Зилонг активирует "Огонь дракона" при следующей базовой атаке, нанося цели удар 3 р. Каждый удар наносит 80 (+0.3 общей физической атаки) урона базовой атаки и восстанавливает себе 50 (+0.2 общей физической атаки) ОЗ.
+После нанесения урона врагам базовыми атаками или навыками 3 р. Зилонг активирует "Огонь дракона" при следующей базовой атаке, нанося цели удар 3 р. Каждый удар наносит 70 (+0.2 общей физической атаки) (+5\*Уровень героя) урона базовой атаки и восстанавливает ему 50 (+0.15 общей физической атаки) (+3\*Уровень героя) ОЗ.
 
-Базовая атака Зилонга наносит 100 (+0.8 общей физической атаки) единиц физического урона.
+Базовые атаки Зилонга наносят 100 (+0.6 общей физической атаки) (+7\*Уровень героя) единиц физического урона.
 
-Если ОЗ цели ниже 50%, весь урон, наносимый навыками и базовыми атаками Зилонга, увеличивается на 30.
+Зилонг наносит на 30 больше урона навыками и базовыми атаками целям, у которых меньше 50% ОЗ.
 
 1-й навык
 
@@ -252,7 +288,7 @@ D
 
 Перезарядка **12 Mana Cost: 80 с**
 
-Зилонг ​​перебрасывает указанного врага за спину, нанося 250 (+0.8 общей физической атаки) единиц физического урона.
+Зилонг ​​перебрасывает указанного врага за спину, нанося 250 (+0.6 общей физической атаки) единиц физического урона.
 
 2-й навык
 
@@ -260,7 +296,7 @@ D
 
 Перезарядка **12 Mana Cost: 40 с**
 
-Зилонг бросается к указанному врагу, нанося 250 (+0.6 общей физической атаки) единиц физического урона и снижая Физическая защита цели на 15 на 2 сек.
+Зилонг бросается к указанному врагу, нанося 250 (+0.8 общей физической атаки) единиц физического урона и снижая Физическая защита цели на 15 на 2 сек.
 
 Перезарядка "Удара копья" сбрасывается каждый раз, когда Зилонг убивает врага.
 
@@ -272,7 +308,7 @@ D
 
 Зилонг снимает с себя все эффекты замедления и получает 40% скорости передвижения, 35% скорости атаки и иммунитет к замедлению на 7.5 сек.
 
-В этот период "Огонь дракона" срабатывает после каждых 2 базовых атак (вместо 3).
+В этот период "Огонь дракона" срабатывает после каждых 2 атак вместо каждых 3 атак.
 
 ## Изменения Зилонга в патчах
 
@@ -337,7 +373,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Зилонга
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Зилонг
 
@@ -347,10 +383,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gloo.webp)Глу+3,0%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,7%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Баксий+2,3%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/hilda.webp)Хильда+2,2%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,9%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,4%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Баксий+2,0%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Зилонга
 
@@ -392,7 +428,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Зилонга в MLBB?
 
-За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Дигги, Чичи, Фанни и Ксавьер.
+За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Дигги, Чичи, Фанни и Кэрри.
 
 Как играть за Зилонга?
 
@@ -400,7 +436,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Зилонга сейчас?
 
-44,90% в Мифической славе за последние 7 дней и 46,24% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+44,90% в Мифической славе за последние 7 дней и 46,14% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -408,11 +444,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 133-е место из 133 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,4% матчей (бан 0,3%) и выигрывает 44,9%.
+Тир D, 134-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,3%) и выигрывает 44,9%.
 
 Какая сборка на Зилонга лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,32% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,18% матчей.
 
 Когда последний раз меняли Зилонга?
 

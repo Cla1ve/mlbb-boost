@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.22% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.25% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.2%
+50.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-7.7%
+7.6%
 
 Mythical Glory, 7 days
 
--   [**#15**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#5**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#3**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#15**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#3**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,16 +61,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+1.  **50.8%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Alice build
 
-Build 1anti burst, burstBuild 2durability, sustainBuild 3durability, sustain
+Build 1anti burst, burstBuild 2durability, sustainBuild 3durability, sustainBuild 4standard
 
 ### EXP · anti burst, burst
 
-10,780 gold · patch 2.2.23
+10,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### EXP · durability, sustain
 
-10,750 gold · patch 2.2.23
+10,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -161,7 +161,7 @@ Vengeance
 
 ### Jungle · durability, sustain
 
-10,800 gold · patch 2.2.23
+10,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
@@ -187,6 +187,42 @@ Tank
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+10,780 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -264,7 +300,7 @@ Skill 2
 
 Cooldown **4 s**
 
-Alice performs a deadly dance, dealing 350 (+1.3 Total Magic Power) Magic Damage to nearby enemies and slowing them by 70% for 1s.
+Alice performs a deadly dance, dealing 300 (+1.3 Total Magic Power) Magic Damage to nearby enemies and slowing them by 70% for 1s.
 
 If Blood Banquet is active, the skill also scorches enemies, dealing 300% of Blood Banquet's damage and recovering the same amount of HP.
 
@@ -276,7 +312,7 @@ Cooldown **60 s**
 
 Alice surrounds herself with blood, gaining Control Immunity and 50% Damage Reduction while slowing herself by 50%.
 
-After 1.5s, she descends from above, dealing 500 (+2 Total Magic Power) (+0.20 Extra Max HP) Magic Damage to all enemies in range and immobilizing them for 1s.
+After 1.5s, she descends from above, dealing 475 (+2 Total Magic Power) (+0.15 Extra Max HP) Magic Damage to all enemies in range and immobilizing them for 1s.
 
 While charging her Ultimate, Alice cannot use any hero skills other than Scarlet Shadow.
 
@@ -305,11 +341,11 @@ New: Damage Dealt -6%
 
 ### Who counters Alice
 
-[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### Who Alice counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Best teammates for Alice
 
@@ -317,7 +353,7 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/cici.webp)Cici+2.6%](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+2.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/argus.webp)Argus+2.4%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/argus.webp)Argus+2.5%](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Alice skins
@@ -329,6 +365,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Alice story
 
 > The Queen of the Abyss who ruined lives of others.
+
+She reigns over the Blood Demons of the Abyss, her power forged in blood.
 
 Love was once everything to Alice - her maiden dreams, the measure of her worth, and the faith that drove her to protect her family even while imprisoned by the Monastery of Light. In the end, love became the very shackles that bound her to her family. When the lies were finally exposed, Alice saw with clarity that power and authority were the only truths in this world. She paved a path of bones to become the Abyss's Queen of Blood. Alice would never allow herself to be a pawn again - from her new throne, she would be the one who moved the pieces.
 
@@ -376,7 +414,7 @@ Love and hatred are long dead; only power and desire can forge eternity.
 
 Who counters Alice in MLBB?
 
-Over the last 30 days the toughest opponents are Chip, Gloo, Tigreal, Phoveus and Khufra.
+Over the last 30 days the toughest opponents are Gloo, Chip, Tigreal, Phoveus and Khufra.
 
 How do you play Alice?
 
@@ -384,7 +422,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-50.22% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 16 December 2026.
+50.25% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Alice play?
 
@@ -392,11 +430,11 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 133 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 7.7%) and wins 50.2%.
+Tier A, #15 of 134 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.5% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 7.6%) and wins 50.3%.
 
 What is the best build for Alice?
 
-A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.93% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Queen's Wings, Dominance Ice and Winter Crown, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.82% of matches.
 
 When was Alice last changed?
 

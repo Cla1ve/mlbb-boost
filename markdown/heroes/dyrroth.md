@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,14% побед, тир C."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,17% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -17,11 +17,11 @@ C
 
 Победы
 
-51,1%
+51,2%
 
 Выбор
 
-1,1%
+1,2%
 
 Баны
 
@@ -29,7 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№57**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +72,7 @@ C
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,11 +84,11 @@ C
 
 ## Сборка на Дариуса
 
-Сборка 1стандартСборка 2ловляСборка 3живучесть, вампиризм
+Сборка 1стандартСборка 2ловляСборка 3живучесть, вампиризмСборка 4живучесть
 
 ### Лес · стандарт
 
-10 360 золота · патч 2.2.23
+10 360 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -123,7 +124,7 @@ C
 
 ### Опыт · ловля
 
-11 020 золота · патч 2.2.23
+11 020 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -159,7 +160,7 @@ C
 
 ### Опыт · живучесть, вампиризм
 
-11 320 золота · патч 2.2.23
+11 320 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -192,6 +193,42 @@ C
 ![](/images/mlbb/spells/20070.webp)
 
 Оцепенение
+
+### Опыт · живучесть
+
+10 750 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Дариуса
 
@@ -243,7 +280,7 @@ C
 
 Когда ярость Дариуса достигает 50%, он усиливает "Взрывной удар" и "Призрачный шаг".
 
-После каждых 2 базовых атак Дариус применяет круговой удар, нанося (+1.5 общей физической атаки)- (+1.8 общей физической атаки) единиц (зависит от уровня) физического урона врагам в круге (усиленный урон не действует на башни) и восстанавливая 7%-10% Макс. ОЗ (зависит от уровня, вдвое меньше против миньонов и башен). Этот удар не активирует эффекты атаки.
+После каждых 2 базовых атак Дариус применяет круговой удар, нанося 125 (+0.75 общей физической атаки) - 475 (+0.75 общей физической атаки) единиц (зависит от уровня) физического урона врагам в круге (усиленный урон не действует на башни) и восстанавливая 5% - 12% Макс. ОЗ (зависит от уровня, вдвое меньше против миньонов и башен). Этот удар не активирует эффекты атаки.
 
 Каждый раз, когда он наносит урон врагу, перезарядка "Взрывного удара" и "Призрачного шага" сокращается на 1 сек.
 
@@ -255,7 +292,7 @@ C
 
 Перезарядка **6 с**
 
-Дариус применяет взрывной удар в указанном направлении. Каждый взрыв наносит врагам 240 (+0.6 общей физической атаки) единиц физического урона и замедляет их на 25% на 1.5 сек. (Урон по одной и той же цели снижается. По миньонам урон снижается до 75%.)
+Дариус применяет взрывной удар в указанном направлении. Каждый взрыв наносит врагам 200 (+0.7 общей физической атаки) единиц физического урона и замедляет их на 25% на 1.5 сек. (Урон по одной и той же цели снижается. По миньонам урон снижается до 75%.)
 
 **Усиление Бездны:** "Взрывной удар" получает больший радиус и наносит 140% от первоначального урона, а его эффект замедления удваивается.
 
@@ -331,7 +368,7 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 ### Кто контрит Дариуса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ### Кого контрит Дариус
 
@@ -341,10 +378,10 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lolita.webp)Лолита+2,2%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Лолита+2,1%](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Линг+1,9%](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,7%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
 
 ## Скины Дариуса
 
@@ -400,7 +437,7 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Кто контрит Дариуса в MLBB?
 
-За последние 30 дней Дариуса чаще всего обыгрывают Уранус, Эсмеральда, Алиса, Бруно и Валентина.
+За последние 30 дней Дариуса чаще всего обыгрывают Уранус, Эсмеральда, Алиса, Бруно и Москов.
 
 Как играть за Дариуса?
 
@@ -408,7 +445,7 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Какой процент побед у Дариуса сейчас?
 
-51,14% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,17% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Дариуса?
 
@@ -416,11 +453,11 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир C, 57-е место из 133 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,7% матчей (бан 1,1%) и выигрывает 51,1%.
+Тир C, 57-е место из 134 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,8% игр; в Мифической славе за 7 дней герой попадает в драфт 12,8% матчей (бан 1,1%) и выигрывает 51,2%.
 
 Какая сборка на Дариуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Пронзающий небеса», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Золотой метеор» выигрывают 54,26% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Пронзающий небеса», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 57,22% матчей.
 
 Когда последний раз меняли Дариуса?
 

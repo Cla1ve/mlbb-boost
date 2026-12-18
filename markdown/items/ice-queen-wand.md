@@ -48,12 +48,12 @@ Ice Queen Wand
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь56,0%](https://boostmlbb.ru/heroes/zhuxin.html#build)
--   [![](/images/heroes/lylia.webp)Лилия53,0%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь56,3%](https://boostmlbb.ru/heroes/zhuxin.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия53,2%](https://boostmlbb.ru/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,2%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль59,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль59,2%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг57,8%](https://boostmlbb.ru/heroes/x-borg.html#build)
--   [![](/images/heroes/gord.webp)Горд56,0%](https://boostmlbb.ru/heroes/gord.html#build)
+-   [![](/images/heroes/gord.webp)Горд55,9%](https://boostmlbb.ru/heroes/gord.html#build)
 
 ## Изменения в патчах
 

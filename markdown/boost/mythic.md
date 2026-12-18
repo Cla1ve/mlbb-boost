@@ -11,7 +11,7 @@ language: ru
 
 # Буст Мифика в Mobile Legends
 
-Звёзды в Мифике, Чести, Славе и Бессмертном. Звезда — от 135 ₽, точную сумму покажет калькулятор.
+Звёзды в Мифике, Чести, Славе и Бессмертном. Звезда — от 130 ₽, точную сумму покажет калькулятор.
 
 [Рассчитать стоимость](https://boostmlbb.ru/order.html?type=standard)[Написать в Telegram](https://t.me/cla1ve_boost_bot?start=site)
 
@@ -33,9 +33,9 @@ language: ru
 
 **около 6 ч**медиана на заказ в Мифике
 
-**1 388**отзывов в Telegram
+**1 395**отзывов в Telegram
 
-**135 ₽**за звезду Мифика
+**130 ₽**за звезду Мифика
 
 ## Цены за звезду
 
@@ -57,21 +57,21 @@ language: ru
 
 185 ₽
 
-205 ₽
+200 ₽
 
-235 ₽
+230 ₽
 
-460 ₽
+455 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
-135 ₽
+130 ₽
 
 145 ₽
 
 165 ₽
 
-330 ₽
+325 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -81,7 +81,7 @@ language: ru
 
 180 ₽
 
-350 ₽
+345 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -109,7 +109,7 @@ language: ru
 
 Цены по обычному бусту, время — медиана выполненных заказов на таком отрезке.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 025 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 625 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 8 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 1 950 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 625 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 8 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Какой формат выбрать
 
@@ -140,6 +140,58 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
+V
+
+Бустер
+
+valetace
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На роли
+
+Старт![](/images/ranks/Epic.webp)Эпик II, 1⭐
+
+Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Все отлично, и очень быстро!
+
+Срок11ч 4м после оплаты
+
+18 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2423)
+
+M
+
+Бустер
+
+Mina
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На роли
+
+Старт![](/images/ranks/Legend.webp)Легенда II, 0⭐
+
+Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Все быстро, качественно с хорошим вр и оценками
+
+Срок4ч 36м после оплаты
+
+17 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2421)
+
 K
 
 Бустер
@@ -165,60 +217,6 @@ Kris
 16 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2412)
-
-V
-
-Бустер
-
-VlapTzy
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На роли
-
-Старт![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 640⭐
-
-Цель![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 655⭐
-
-Все очень быстро и с отличными оценками
-
-Срок4ч 55м после оплаты
-
-15 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2407)
-
-Т
-
-Бустер
-
-Терпение
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Mythic.webp)Мифик, 8⭐
-
-Цель![](/images/ranks/Mythic.webp)Мифик, 15⭐
-
-Машины, спасибо всем причастным
-
-Геройнана
-
-Срок4ч 24м после оплаты
-
-14 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2398)
 
 ## Посчитайте свой путь
 

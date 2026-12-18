@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,75% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 49,76% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№115**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№115**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Акая
 
-Сборка 1Маскировка, ловляСборка 2Поощрение, живучестьСборка 3живучесть, контроль
+Сборка 1Маскировка, ловляСборка 2Поощрение, живучестьСборка 3живучесть, контрольСборка 4стандарт
 
 ### Роум · Маскировка, ловля
 
-11 220 золота · патч 2.2.23
+11 220 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · Поощрение, живучесть
 
-11 600 золота · патч 2.2.23
+11 600 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть, контроль
 
-11 430 золота · патч 2.2.23
+11 430 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -178,6 +178,42 @@ D
 -   ![](/images/mlbb/talents/711.webp)
 
     Прочность
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 590 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -328,9 +364,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,5%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Наталья+3,4%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,8%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,7%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,3%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,9%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,6%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## Скины Акая
 
@@ -342,7 +378,7 @@ D
 
 > Акай выходит на сцену!
 
-Всемогущий панда-герой долины Потока.
+Панда, мечтавший стать героем и ставший величайшим защитником своей родины.
 
 В долине Потока не было героев — только пухлые панды.
 
@@ -446,7 +482,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-49,75% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,76% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -454,11 +490,11 @@ D
 
 Стоит ли брать Акая в текущей мете?
 
-Тир D, 115-е место из 133 героев и 20-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,8%) и выигрывает 49,8%.
+Тир D, 115-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 0,8%) и выигрывает 49,8%.
 
 Какая сборка на Акая лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Древняя кираса», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Защитный шлем» и «Господство льда» выигрывают 55,64% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Древняя кираса», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Защитный шлем» выигрывают 55,25% матчей.
 
 Когда последний раз меняли Акая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.42% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.45% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.4%
+53.5%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#10**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.1%**![](/images/ranks/Legend.webp)Legend
+1.  **54.2%**![](/images/ranks/Epic.webp)Epic
+2.  **54.0%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -88,7 +88,7 @@ Build 1controlBuild 2FavorBuild 3anti healing, sustain
 
 ### Roam · control
 
-10,900 gold · patch 2.2.23
+10,900 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Sprint
 
 ### Roam · Favor
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti healing, sustain
 
-10,650 gold · patch 2.2.23
+10,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -238,7 +238,7 @@ Passive
 
 ### Divine Resurrection
 
-Rafaela can cast a special skill every 10s. After channeling for 2.5s, she instantly resurrects an ally and increases their Movement Speed by 30% for 5s (taking damage from heroes and Legend Creeps interrupts channeling and puts the skill on base cooldown).
+Rafaela can cast a special skill every 10s. After channeling for 2.5s, she resurrects an ally and increases their Movement Speed by 30% for 5s (taking damage from heroes and legend creeps interrupts channeling and puts the skill on base cooldown).
 
 This skill's cooldown is increased by 600% of the target's remaining respawn time, capped at 240s. This skill is not affected by Cooldown Reduction.
 
@@ -248,7 +248,9 @@ Skill 1
 
 Cooldown **5 Mana Cost: 45 s**
 
-Rafaela strikes the three nearest enemies with Light of Retribution, dealing them 350 (+1.2 Total Magic Power) Magic Damage, briefly revealing their positions, and slowing them by 40% for 1.5s. Enemies hit by Light of Retribution again within 6s will take 20% extra damage (this effect stacks up to 3 times).
+Rafaela strikes the three nearest enemies with Light of Retribution, dealing 350 (+1.2 Total Magic Power) Magic Damage, briefly revealing their positions, and slowing them by 40% for 1.5s.
+
+Repeated hits on the same enemy within 6s deal 20% extra damage (up to 3 stacks).
 
 Skill 2
 
@@ -256,7 +258,7 @@ Skill 2
 
 Cooldown **10.5 Mana Cost: 75 s**
 
-Rafaela calls upon Holy Light, recovering 100 (+0.35 Total Magic Power) HP to nearby allied heroes, plus an additional 150 (+0.65 Total Magic Power) HP to herself and the most injured allied hero in range. She also increases the Movement Speed of nearby allied heroes by 30% and grants Slow Immunity for 1s.
+Rafaela calls upon Holy Light, recovering 100 (+0.35 Total Magic Power) HP to nearby allied heroes, and an additional 150 (+0.65 Total Magic Power) HP to herself and the allied hero with the lowest HP in range. Nearby allied heroes also gain 30% Movement Speed and Slow Immunity for 1s.
 
 Every 10 Magic Power increases the Movement Speed bonus by 1%.
 
@@ -335,10 +337,10 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.1%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+3.9%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.4%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Atlas+3.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+3.1%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/saber.webp)Saber+2.6%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Rafaela skins
 
@@ -350,7 +352,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Healing prayers for you!
 
-An angel loved and respected by the people of this world.
+A compassionate angel, celebrated by others yet forever haunted by her inability to save her fallen older brother.
 
 With the end of the Golden Era, a monstrous Abyssal fissure had once more been rent within the Land of Dawn, and from its depths dark energies surged forth again.
 
@@ -412,19 +414,19 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.42% at Mythical Glory over the last 7 days and 53.83% across all ranks over 30 days, as of 16 December 2026.
+53.45% at Mythical Glory over the last 7 days and 53.88% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (46%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (41%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #42 of 133 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.7% of them; at Mythical Glory over 7 days the hero is in the draft of 14.4% of matches (banned in 7.2%) and wins 53.4%.
+Tier B, #42 of 134 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 14.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.4% of matches (banned in 7.2%) and wins 53.5%.
 
 What is the best build for Rafaela?
 
-A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 61.41% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 61.30% of matches.
 
 When was Rafaela last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,29% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№95**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№22**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Ханзо
 
@@ -88,7 +88,7 @@ D
 
 ### Лес · стандарт
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · взрывной урон, ловля
 
-12 250 золота · патч 2.2.23
+12 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · ранний темп
 
-10 510 золота · патч 2.2.23
+10 510 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -196,7 +196,7 @@ D
 
 ### Лес · живучесть
 
-10 930 золота · патч 2.2.23
+10 930 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
@@ -276,15 +276,19 @@ D
 
 ### Амэ-но Хабакири
 
-Урон, нанесенный базовыми атаками и навыками Ханзо, накладывает на цель заряд "Темного ниндзюцу", до 5 зарядов. "Ниндзюцу: пир демона" можно применять только к целям с полными зарядами "Темного ниндзюцу".
+Урон, нанесенный базовыми атаками и навыками Ханзо, накладывает на цель заряд "Темного ниндзюцу", до 5 зарядов.
+
+"Ниндзюцу: пир демона" можно применять только к целям с полными зарядами "Темного ниндзюцу".
 
 1-й навык
 
 ### Ниндзюцу: пир демона
 
-Навык можно использовать только на целях с макс. количеством зарядов "Темного ниндзюцу". При использовании на монстре Ханзо мгновенно поглощает его и переваривает в течение некоторого времени, восстанавливая 20% ОЗ.
+Ханзо может применять этот навык только к целям с максимальным числом зарядов "Темного ниндзюцу". Если цель — обычный монстр, Ханзо пожирает его и постепенно переваривает, после чего восстанавливает ОЗ в размере 20% от Макс. ОЗ.
 
-При использовании на Черепахе, Лорде или вражеских героях наносит 600 (+1.2 дополнительной физической атаки) единиц физического урона, восстанавливает 150 (+0.8 общей физической атаки) ОЗ и сокращает перезарядку этого навыка на 60%.
+При применении к Черепахе, Лорду или вражеским героям Ханзо наносит 600 (+1.2 дополнительной физической атаки) единиц физического урона и восстанавливает 150 (+0.8 общей физической атаки) ОЗ.
+
+Это также сокращает перезарядку навыка на 60%.
 
 2-й навык
 
@@ -306,7 +310,9 @@ D
 
 В форме Ханекаге тело Ханзо неуязвимо, а Ханекаге игнорирует препятствия и получает 50% скорости передвижения и 30% скорости атаки.
 
-**Повторное использование или гибель:** Ханекаге возвращается к телу Ханзо, восстанавливая 360 (+1 дополнительной физической атаки) ОЗ и обретая неуловимость для прицела во время возвращения. Если Ханекаге будет убит, Ханзо замедлится на 50% и раскроет свое местоположение на 6 сек., а перезарядка навыка удвоится.
+**Повторное использование или гибель:** Ханекаге возвращается к телу Ханзо, восстанавливая 360 (+1 дополнительной физической атаки) ОЗ и обретая неуловимость для прицела во время возвращения.
+
+Если Ханекаге будет убит, Ханзо замедлится на 50% и раскроет свое местоположение на 6 сек., а перезарядка навыка удвоится.
 
 ## Изменения Ханзо в патчах
 
@@ -375,20 +381,20 @@ D
 
 ### Кто контрит Ханзо
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,4%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/aldous.webp)Алдос+1,6%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,5%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,5%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Ханзо
 
@@ -399,6 +405,8 @@ D
 ## История Ханзо
 
 > Гениальный ниндзя из фракции Тени, который находится на распутье
+
+Когда-то Ханзо был самым смертоносным ниндзя фракции Тени. Узнав, что фракция приносила в жертву собственных учеников, чтобы наделить силой демонический меч, он в ярости завладел Амэ-но Хабакири. Теперь этот грозный ниндзя намерен свергнуть прогнившую Алую тень.
 
 Гениальный ниндзя секты Тени из Алой Тени. В погоне за великой силой он впустил в своё тело «Ханекагэ» и питал «Ханекагэ» плотью и кровью врагов. Обретя силу, он забрал из Алой Тени сильнейшее высшее ниндзюцу и Амэ-но-Хабакири и всё дальше уходил по пути убийства.
 
@@ -448,7 +456,7 @@ D
 
 Кто контрит Ханзо в MLBB?
 
-За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Лейла.
+За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Атлас.
 
 Как играть за Ханзо?
 
@@ -456,7 +464,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-49,29% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,27% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -464,11 +472,11 @@ D
 
 Стоит ли брать Ханзо в текущей мете?
 
-Тир D, 95-е место из 133 героев и 20-е среди убийц. В турнирах за последний месяц Ханзо берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 3,2%) и выигрывает 49,3%.
+Тир D, 96-е место из 134 героев и 21-е среди убийц. В турнирах за последний месяц Ханзо берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 3,2%) и выигрывает 49,3%.
 
 Какая сборка на Ханзо лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема поддержки с талантами «Проворность», «Благословение природы» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Штормовой пояс» и «Кираса грубой силы» выигрывают 50,65% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема поддержки с талантами «Проворность», «Благословение природы» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Штормовой пояс» и «Кираса грубой силы» выигрывают 50,60% матчей.
 
 Когда последний раз меняли Ханзо?
 

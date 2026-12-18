@@ -46,13 +46,11 @@ Parts cost 1,380, assembly adds 500 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/atlas.webp)Atlas52.4%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca51.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.0%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal49.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/baxia.webp)Baxia55.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal49.4%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia54.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 -   [![](/images/heroes/edith.webp)Edith59.3%](https://boostmlbb.ru/en/heroes/edith.html#build)
--   [![](/images/heroes/lolita.webp)Lolita60.9%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita61.0%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story
 
@@ -78,4 +76,4 @@ What does Radiant Armor give?
 
 Which heroes build Radiant Armor?
 
-It is in the popular ranked builds of 8 heroes, among them Atlas, Gatotkaca, Hylos, Grock, Tigreal and Baxia.
+It is in the popular ranked builds of 6 heroes, among them Atlas, Grock, Tigreal, Baxia, Edith and Lolita.

@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.20% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.2%
+50.1%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#27**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#25**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#25**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+1.  **49.4%**![](/images/ranks/Epic.webp)Epic
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Faramis build
 
-Build 1durabilityBuild 2burstBuild 3Encourage, burst
+Build 1durabilityBuild 2burstBuild 3Encourage, burstBuild 4burst, damage
 
 ### Mid · durability
 
-11,990 gold · patch 2.2.23
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
@@ -125,7 +125,7 @@ Purify
 
 ### Mid · burst
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -161,7 +161,7 @@ Purify
 
 ### Roam · Encourage, burst
 
-12,010 gold · patch 2.2.23
+12,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -175,6 +175,42 @@ Purify
 ![](/images/mlbb/emblems/20005.webp)
 
 Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · burst, damage
+
+11,440 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -328,10 +364,10 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+3.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/kaja.webp)Kaja+2.7%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/saber.webp)Saber+2.3%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/kaja.webp)Kaja+3.1%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/chip.webp)Chip+2.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/saber.webp)Saber+2.4%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Faramis skins
 
@@ -343,7 +379,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > To live is to trick the reaper.
 
-A necromancer in Necrokeep who's determined to find a cure for the Mist.
+A necromancer who willingly let the Mist corrupt him to unravel the mysteries of life and death and repay a kindness.
 
 Faramis came from a long line of physicians. With the ancestral staff passed down the family, his grandfather combined magic and medicine and developed cures for many once-incurable diseases. The feat earned the gifted physician a title from the Moniyan Empire, and the family had since served the royalties as their personal physicians.
 
@@ -401,7 +437,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 50.23% across all ranks over 30 days, as of 16 December 2026.
+50.06% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Faramis play?
 
@@ -409,11 +445,11 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #120 of 133 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.2%.
+Tier D, #120 of 134 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.1%.
 
 What is the best build for Faramis?
 
-A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 57.38% of matches.
+A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Holy Crystal and Blood Wings first win 57.26% of matches.
 
 When was Faramis last changed?
 

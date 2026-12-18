@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.72% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#75**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Karrie build
 
-Build 1standardBuild 2durabilityBuild 3late game
+Build 1standardBuild 2durabilityBuild 3late gameBuild 4attack speed, damage
 
 ### Gold · standard
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · late game
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -192,6 +192,42 @@ Fighter
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Gold · attack speed, damage
+
+11,120 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
 
 ## How to play Karrie
 
@@ -241,9 +277,9 @@ Passive
 
 ### Lightwheel Mark
 
-Karrie's Basic Attacks and skills apply a stack of Lightwheel Mark on hit.
+Karrie's Basic Attacks and skills apply 1 stack of Lightwheel Mark on hit, lasting 5s. Once a target has 5 stacks, the marks form a lightwheel that pierces the target, dealing True Damage equal to 5 (+0.01 Extra Physical Attack)% of their Max HP.
 
-Once a target has 5 stacks of Lightwheel Marks, the marks will turn into a lightwheel, dealing True Damage equal to 5 of the target's Max HP to them (only up to 5 damage against creeps).
+Damage dealt to creeps is capped at 300.
 
 Skill 1
 
@@ -251,7 +287,9 @@ Skill 1
 
 Cooldown **8 Mana Cost: 65 s**
 
-Karrie releases a sphere of surging energy in the target direction, dealing 250 (+0.2 Total Physical Attack) Physical Damage to enemies in its path. The sphere will stop upon hitting an enemy hero or reaching its max travel distance, continuously dealing 150 (+0.1 Total Physical Attack) Physical Damage to nearby enemies and slowing them by 80% for 1s.
+Karrie releases a sphere of surging energy in the target direction, dealing 250 (+0.2 Total Physical Attack) Physical Damage to enemies in its path.
+
+The sphere stops upon hitting an enemy hero or reaching its max travel distance, continuously dealing 150 (+0.1 Total Physical Attack) Physical Damage to nearby enemies and slowing them by 80% for 1s.
 
 Skill 2
 
@@ -259,9 +297,9 @@ Skill 2
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Karrie dashes in the target direction while throwing a lightwheel at the nearest enemy, dealing 150 (+0.7 Total Physical Attack) Physical Damage and applying a stack of Lightwheel Mark on them.
+Karrie dashes in the target direction while launching 1 lightwheel(s) at the nearest enemy. Each lightwheel deals 150 (+0.7 Total Physical Attack) Physical Damage and applies 1 stack of Lightwheel Mark.
 
-When in Dual Wield state, Karrie throws two lightwheels instead.
+While in the Dual Wield state, Karrie launches 2 lightwheels at the nearest enemy instead.
 
 Ultimate
 
@@ -269,7 +307,9 @@ Ultimate
 
 Cooldown **35 Mana Cost: 100 s**
 
-Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic Attack deals 50 (+0.5 Total Physical Attack) Physical Damage and throws 2 lightwheels that inherit a portion of Attack Effects.
+Karrie enters Dual Wield state for 10s, gaining 30% Movement Speed. Each Basic Attack throws 2 lightwheels that inherit a portion of Attack Effects.
+
+While in the Dual Wield state, each Basic Attack deals only 50 (+0.5 Total Physical Attack) Physical Damage.
 
 ## Karrie patch history
 
@@ -315,19 +355,19 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Karrie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Who Karrie counters
 
-[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Best teammates for Karrie
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+2.9%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg+1.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.2%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/alice.webp)Alice+1.1%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Karrie skins
@@ -340,7 +380,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > A Yasson marksman who came from another dimension. Summoned by the prophet, she is determined to break the prophecy.
 
-Indifferent and powerful Yasson.
+A warrior of another race who came to the Land of Dawn to save their kingdom.
 
 Karrie was trained by the Empire to become a war machine from when she was a child because of her incredible talent. After one battle, the seriously wounded Karrie fused with the consciousness of an alien prophet, so she knew the fate of the demise of her hometown, and to find a way to break the prophecy, she left Alaghat.
 
@@ -352,7 +392,7 @@ Alaghat is a mysterious technique empire. There lives a strange humanoid race - 
 
 Who counters Karrie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Esmeralda, Baxia, Balmond and Hylos.
+Over the last 30 days the toughest opponents are Alice, Esmeralda, Baxia, Balmond and Uranus.
 
 How do you play Karrie?
 
@@ -360,7 +400,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.72% at Mythical Glory over the last 7 days and 49.40% across all ranks over 30 days, as of 16 December 2026.
+49.73% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Karrie play?
 
@@ -368,11 +408,11 @@ Marksman, played in the Gold Lane.
 
 Is Karrie strong in the current meta?
 
-Tier D, #75 of 133 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.8%) and wins 49.7%.
+Tier D, #75 of 134 heroes and #14 among marksmen. In professional games over the last month Karrie is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.8%) and wins 49.7%.
 
 What is the best build for Karrie?
 
-A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.43% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Corrosion Scythe, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Festival of Blood and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.26% of matches.
 
 When was Karrie last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 50.08% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 50.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#108**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#108**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+1.  **51.6%**![](/images/ranks/Epic.webp)Epic
+2.  **51.5%**![](/images/ranks/Legend.webp)Legend
 3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -88,7 +88,7 @@ Build 1standardBuild 2durabilityBuild 3anti healing, sustain
 
 ### EXP · standard
 
-11,440 gold · patch 2.2.23
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · durability
 
-10,910 gold · patch 2.2.23
+10,910 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### EXP · anti healing, sustain
 
-11,300 gold · patch 2.2.23
+11,300 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -258,9 +258,9 @@ Skill 2
 
 Cooldown **9 s**
 
-Terizla swings his hammer in a fan-shaped area ahead. This skill can be cast up to 3 times. The first two attacks deal 90 (+1.35 Total Physical Attack) Physical Damage each, while the third deals 225 (+2.2 Total Physical Attack) Physical Damage. Enemies hit will also be slowed by 20% for 1.25s (the Slowing Effect can stack).
+Terizla swings his hammer in a fan-shaped area ahead up to 3 times and can reposition using the Joystick while swinging. The first two swings each deal 90 (+1.35 Total Physical Attack) Physical Damage. The third deals 225 (+2.2 Total Physical Attack) Physical Damage. Each hit also slows enemies by 20% for 1.25s (the slow effect can stack).
 
-Deals only 80% damage to Minions.
+Deals only 80% damage to minions.
 
 Ultimate
 
@@ -309,10 +309,10 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Terizla skins
 
@@ -324,7 +324,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Ten years of imprisonment...
 
-Once an eccentric master smith, but now an avenger siding with the Abyss.
+After falling into the Abyss, he began forging demonic weapons for Alice. His only goal is to exact revenge by destroying the Church with his own hands.
 
 As one of the most powerful institutions in the Land of Dawn, the Inquisition of the Monastery of Light evoked both extreme reverence and absolute dread from its people. The very thought of having to traverse its hallowed halls and cryptic depths would send an involuntary shudder even among the most devout followers of Light. For at the very depths of this solemn place was the Gate of Rebirth, the dungeon holding the Church's deepest secret—a past so dark it could leave even the bravest of souls petrified in fear.
 
@@ -390,7 +390,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 50.66% across all ranks over 30 days, as of 16 December 2026.
+50.12% at Mythical Glory over the last 7 days and 50.72% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Terizla play?
 
@@ -398,11 +398,11 @@ Tank and fighter, played in the EXP Lane.
 
 Is Terizla strong in the current meta?
 
-Tier D, #108 of 133 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 50.1%.
+Tier D, #108 of 134 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 50.1%.
 
 What is the best build for Terizla?
 
-A full build: Rapid Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.44% of matches.
+A full build: Rapid Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 57.60% of matches.
 
 When was Terizla last changed?
 

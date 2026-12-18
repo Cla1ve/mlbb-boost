@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,01% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,05% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№59**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,17 +60,17 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
--   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Мию
 
-Сборка 1стандартСборка 2критСборка 3поздняя играСборка 4стандарт
+Сборка 1стандартСборка 2критСборка 3поздняя играСборка 4крит
 
 ### Золото · стандарт
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · крит
 
-11 180 золота · патч 2.2.23
+11 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -159,7 +159,7 @@ C
 
 ### Золото · поздняя игра
 
-11 160 золота · патч 2.2.23
+11 160 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -193,26 +193,26 @@ C
 
 Вдохновение
 
-### Золото · стандарт
+### Золото · крит
 
-12 140 золота · патч 2.2.23
+11 270 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Эмблема стрелка
+Эмблема бойца
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Трепет
+    Фатальность
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -277,7 +277,7 @@ C
 
 Каждый раз, когда базовая атака Мии поражает цель, она получает 5% скорости атаки на 4 сек. (до 5 зарядов).
 
-При максимальном количестве зарядов каждая базовая атака также призывает лунную тень для атаки цели, которая наносит 25 (+0.2 общей физической атаки) единиц физического урона, наследуя 20% эффектов атаки.
+При максимальном количестве зарядов каждая базовая атака также призывает лунную тень для атаки цели, которая наносит 25 (+0.2 общей физической атаки) единиц физического урона.
 
 1-й навык
 
@@ -285,7 +285,7 @@ C
 
 Перезарядка **11 Mana Cost: 60 с**
 
-Базовые атаки Мии выпускают 2 дополнительные разделенные стрелы, каждая из которых наследует 30% эффектов атаки. Они наносят 10 (+1.0 общей физической атаки) единиц физического урона основной цели и 30% урона другим целям.
+Базовые атаки Мии выпускают 2 дополнительные разделенные стрелы, которые наносят 10 (+1.0 общей физической атаки) единиц физического урона основной цели и 30% урона другим целям.
 
 Этот эффект длится 4 сек.
 
@@ -369,7 +369,7 @@ C
 
 ### Кто контрит Мию
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### Кого контрит Мия
 
@@ -379,9 +379,9 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gloo.webp)Глу+2,1%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,0%](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/roger.webp)Роджер+1,7%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,6%](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/belerick.webp)Белерик+1,3%](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Скины Мии
@@ -462,7 +462,7 @@ C
 
 Кто контрит Мию в MLBB?
 
-За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Харит, Москов и Калеа.
+За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Харит и Калеа.
 
 Как играть за Мию?
 
@@ -470,7 +470,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-50,01% в Мифической славе за последние 7 дней и 49,53% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,05% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -478,11 +478,11 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 59-е место из 133 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 4,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 1,7%) и выигрывает 50,0%.
+Тир C, 59-е место из 134 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 1,7%) и выигрывает 50,0%.
 
 Какая сборка на Мию лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 56,03% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 56,05% матчей.
 
 Когда последний раз меняли Мию?
 

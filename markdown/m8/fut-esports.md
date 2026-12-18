@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MTC Türkiye S8, 2-е место
 
+Матчи на M8
+
+1–0
+
 ## Состав FUT Esports
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
@@ -96,7 +100,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
 
-Bo1
+1:0
 
 18 декабря, 12:10
 
@@ -254,7 +258,7 @@ Ekşi (линия опыта), Kazue (лес), Saiki (мид), Rx (линия з
 
 Когда FUT Esports играет на M8?
 
-Следующий матч — 18 декабря в 09:10 по Москве против Tenacity.
+Следующий матч — 18 декабря в 12:10 по Москве против Leon Esports TH.
 
 Как FUT Esports попала на M8?
 

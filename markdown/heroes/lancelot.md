@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,87% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,83% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-41,9%
+41,8%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№130**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№35**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№131**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№36**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№28**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **45,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ланселота[Все контрпики](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Ланселота
 
@@ -88,7 +88,7 @@ D
 
 ### Лес · ловля
 
-12 480 золота · патч 2.2.23
+12 480 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · ранний темп
 
-11 720 золота · патч 2.2.23
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть
 
-11 530 золота · патч 2.2.23
+11 530 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -239,13 +239,13 @@ D
 
 ### Порез души
 
-Каждый раз, когда Ланселот совершает рывок, его урон увеличивается на 7.5% на 4 сек., вплоть до 30%.
+Каждый раз, когда Ланселот делает рывок, его урон от навыков и базовой атаки увеличивается на 7.5% на 4 сек. Этот эффект суммируется вплоть до 30%.
 
 1-й навык
 
 ### Прокол
 
-Перезарядка **14 Mana Cost: 40 с**
+Перезарядка **10 Mana Cost: 40 с**
 
 Ланселот совершает рывок в указанном направлении, нанося 150 (+0.5 общей физической атаки) единиц физического урона врагам на пути и накладывая "Метку меча" на первого пораженного врага без метки на 3 сек.
 
@@ -257,15 +257,19 @@ D
 
 Перезарядка **11 Mana Cost: 60 с**
 
-Ланселот совершает 3 удара в указанном направлении, каждый раз нанося 220 (+1.2 дополнительной физической атаки) единиц физического урона пораженным врагам (урон уменьшается, если поражено несколько врагов). Во время этого процесса он неуловим для прицела. Враги в центре области получают все 3 удара и замедляются на 20% на 0.5 сек. Эффект замедления может складываться.
+Ланселот поражает врагов в области, нанося им 220 (+1.2 дополнительной физической атаки) единиц физического урона до 3 р. При поражении нескольких врагов урон снижается. Во время применения Ланселот получает неуловимость для прицела.
+
+Пораженные враги замедляются на 20% на 0.5 сек. Эффект замедления суммируется.
 
 Ультимейт
 
 ### Призрачная казнь
 
-Перезарядка **36 Mana Cost: 100 с**
+Перезарядка **27 Mana Cost: 100 с**
 
-После небольшой задержки Ланселот совершает карающий удар в указанном направлении, нанося 350 (+1.7 общей физической атаки) единиц физического урона пораженным врагам. Во время этого процесса он неуязвим.
+После короткой подготовки Ланселот совершает карающий удар в указанном направлении, нанося 300 (+1.7 общей физической атаки) единиц физического урона пораженным врагам.
+
+Во время подготовки он неуязвим.
 
 ## Изменения Ланселота в патчах
 
@@ -296,16 +300,16 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### С кем Ланселот выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+3,0%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/joy.webp)Джой+1,4%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,3%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/miya.webp)Мия+0,8%](https://boostmlbb.ru/heroes/miya.html)
+-   [![](/images/heroes/dori.webp)Дори+4,4%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,8%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/wanwan.webp)Ванван+1,6%](https://boostmlbb.ru/heroes/wanwan.html)
 
 ## Скины Ланселота
 
@@ -373,7 +377,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Атлас, Инь, Альфа, Икс.Борг и Эйдора.
+За последние 30 дней Ланселота чаще всего обыгрывают Дори, Атлас, Инь, Альфа и Джонсон.
 
 Как играть за Ланселота?
 
@@ -381,7 +385,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Какой процент побед у Ланселота сейчас?
 
-41,87% в Мифической славе за последние 7 дней и 42,69% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+41,83% в Мифической славе за последние 7 дней и 43,19% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -389,11 +393,11 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир D, 130-е место из 133 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,2%) и выигрывает 41,9%.
+Тир D, 131-е место из 134 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,2%) и выигрывает 41,8%.
 
 Какая сборка на Ланселота лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 47,08% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 47,99% матчей.
 
 Когда последний раз меняли Ланселота?
 

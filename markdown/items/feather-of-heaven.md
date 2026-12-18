@@ -53,11 +53,11 @@ Feather of Heaven
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/kimmy.webp)Кимми54,4%](https://boostmlbb.ru/heroes/kimmy.html#build)
--   [![](/images/heroes/harith.webp)Харит54,9%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/kimmy.webp)Кимми48,1%](https://boostmlbb.ru/heroes/kimmy.html#build)
+-   [![](/images/heroes/harith.webp)Харит55,0%](https://boostmlbb.ru/heroes/harith.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана57,0%](https://boostmlbb.ru/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Джулиан52,1%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Натан54,2%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан51,9%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/natan.webp)Натан55,0%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/edith.webp)Эдит59,3%](https://boostmlbb.ru/heroes/edith.html#build)
 
 ## Изменения в патчах

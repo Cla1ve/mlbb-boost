@@ -100,7 +100,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**4**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-34.html)
-6.  [**12**Nov**Patch 2.2.32**Buffs for Ixia, nerfs to Popol and Kupa and Atlas![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/patches/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
+6.  [**12**Nov**Patch 2.2.32**Buffs for Ixia, nerfs to Popol and Kupa and Atlas![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
 
     -   _▲_**1**buffs
     -   _▼_**2**nerfs

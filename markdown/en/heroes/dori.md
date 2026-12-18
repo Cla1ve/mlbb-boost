@@ -1,0 +1,301 @@
+---
+title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 43.40% win rate, tier D."
+canonical: https://boostmlbb.ru/en/heroes/dori.html
+language: en
+---
+
+[Tier list](https://boostmlbb.ru/en/heroes/)
+
+![Dori hero art](/images/heroes/art/dori.webp)
+
+# Dori
+
+D
+
+![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
+
+Win rate
+
+43.4%
+
+Pick rate
+
+0.0%
+
+Ban rate
+
+1.1%
+
+Mythical Glory, 7 days
+
+-   [**#128**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#30**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Story](https://boostmlbb.ru/#lore)
+
+## Overview
+
+### Attributes
+
+-   Durability**20**
+-   Offense**90**
+-   Control**50**
+-   Difficulty**10**
+
+-   Poke
+-   Control
+
+### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
+
+-   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+
+### Patch changes[Full history](https://boostmlbb.ru/#patches)
+
+[**Patch S43 (Dec 16)**December 16, 2026_✦_NewDori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captain of the Whimsical Wonders troupe. She swings a banner to cast magic rings of different sizes.](https://boostmlbb.ru/en/patches/s43-dec-16.html#dori)
+
+### More mages on this lane
+
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+
+## Dori build
+
+Build 1Build 2
+
+Win rate
+
+48.7%
+
+Pick rate
+
+7.3%
+
+#### Core items
+
+-   [
+
+    ![](/images/mlbb/items/3110.webp)
+
+    Lightning Truncheon
+
+
+
+    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [
+
+    ![](/images/mlbb/items/3111.webp)
+
+    Genius Wand
+
+
+
+    ](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [
+
+    ![](/images/mlbb/items/3102.webp)
+
+    Holy Crystal
+
+
+
+    ](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Spell
+
+![](/images/mlbb/spells/20100.webp)Flicker
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+Win rate
+
+50.1%
+
+Pick rate
+
+6.3%
+
+#### Core items
+
+-   [
+
+    ![](/images/mlbb/items/2106.webp)
+
+    Enchanted Talisman
+
+
+
+    ](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [
+
+    ![](/images/mlbb/items/3110.webp)
+
+    Lightning Truncheon
+
+
+
+    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [
+
+    ![](/images/mlbb/items/3105.webp)
+
+    Glowing Wand
+
+
+
+    ](https://boostmlbb.ru/en/items/glowing-wand.html)
+
+#### Spell
+
+![](/images/mlbb/spells/20100.webp)Flicker
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+## Skills
+
+![](/images/mlbb/skills/dori-0.webp)Passive**Merry Mark**![](/images/mlbb/skills/dori-1.webp)Skill 1**Timid Courage**![](/images/mlbb/skills/dori-2.webp)Skill 2**Banner Twirl**![](/images/mlbb/skills/dori-3.webp)Ultimate**Starlit Parade**
+
+Passive
+
+### Merry Mark
+
+Dori's skill damage applies a mark to targets for 4.5s. Hitting a marked enemy with a skill again detonates the mark, dealing 215 (+15 × hero level) (+1.1 Total Magic Power) extra Magic Damage.
+
+Each time Dori casts a skill, she gains 30% Movement Speed for 1s.
+
+Skill 1
+
+### Timid Courage
+
+Cooldown **14 Mana Cost: 75 s**
+
+Dori gains a 300 (+1.5 Total Magic Power) shield for 3s, knocking back nearby enemies and dealing 250 (+0.8 Total Magic Power) Magic Damage.
+
+Skill 2
+
+### Banner Twirl
+
+Cooldown **3.5 Mana Cost: 50 s**
+
+After a short delay, Dori deals 300 (+1.2 Total Magic Power) Magic Damage to enemies in a ring around her, slowing them by 15% for 1.5s.
+
+Ultimate
+
+### Starlit Parade
+
+Cooldown **14 Mana Cost: 75 s**
+
+After a short delay, Dori deals 360 (+1.5 Total Magic Power) Magic Damage to enemies in a large ring area, stunning them for 1s.
+
+## Dori patch history
+
+#### [Patch S43 (Dec 16)](https://boostmlbb.ru/en/patches/s43-dec-16.html#dori)December 16, 2026_✦_New
+
+Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captain of the Whimsical Wonders troupe. She swings a banner to cast magic rings of different sizes.
+
+#### ![](/images/mlbb/skills/dori-0.webp)Passive – Merry Mark
+
+-   Her skills mark enemies. Hitting a marked enemy with another skill deals extra damage, and every skill cast gives her Movement Speed.
+
+#### ![](/images/mlbb/skills/dori-1.webp)Skill 1 – Timid Courage
+
+-   Damages nearby enemies, knocks them back and gives Dori a shield.
+
+#### ![](/images/mlbb/skills/dori-2.webp)Skill 2 – Banner Twirl
+
+-   Damages and slows enemies inside a ring.
+
+#### ![](/images/mlbb/skills/dori-3.webp)Skill 3 – Starlit Parade
+
+-   Damages and stuns enemies inside a larger ring.
+
+[All MLBB patches](https://boostmlbb.ru/en/patches/)
+
+## Dori counters
+
+### Who counters Dori
+
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+
+### Who Dori counters
+
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+
+### Best teammates for Dori
+
+Win rate gain with this hero on the team, 30 days.
+
+-   [![](/images/heroes/phoveus.webp)Phoveus+4.5%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/lancelot.webp)Lancelot+4.4%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+4.4%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+
+## Dori story
+
+The stage manager who waves her banner to protect her troupe and the smiles on every face.
+
+[Calculate a boost on Dori](https://boostmlbb.ru/en/order.html?type=hero&hero=dori&hn=Dori)
+
+## Frequently asked questions
+
+Who counters Dori in MLBB?
+
+Over the last 30 days the toughest opponents are Masha, Natalia, Lolita, Sun and Obsidia.
+
+What is Dori’s win rate right now?
+
+43.40% at Mythical Glory over the last 7 days and 43.40% across all ranks over 30 days, as of 17 December 2026.
+
+What role and lane does Dori play?
+
+Mage, played in the Mid Lane.
+
+Is Dori strong in the current meta?
+
+Tier D, #128 of 134 heroes and #32 among mages. In professional games over the last month Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 1.1%) and wins 43.4%.
+
+What is the best build for Dori?
+
+The most popular ranked build: Lightning Truncheon, Genius Wand and Holy Crystal as core items, the Mage emblem with Thrill, Bargain Hunter and Lethal Ignition, and Flicker. It wins 48.74% of matches.
+
+When was Dori last changed?
+
+In patch S43 (Dec 16) (December 16, 2026) Dori was added.

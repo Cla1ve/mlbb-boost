@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,20% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№21**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Эймона
 
@@ -88,7 +88,7 @@ D
 
 ### Лес · взрывной урон
 
-11 820 золота · патч 2.2.23
+11 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · урон
 
-11 840 золота · патч 2.2.23
+11 840 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · ранний темп
 
-11 220 золота · патч 2.2.23
+11 220 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -196,7 +196,7 @@ D
 
 ### Лес · стандарт
 
-11 970 золота · патч 2.2.23
+11 970 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -342,10 +342,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lolita.webp)Лолита+1,3%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/gloo.webp)Глу+1,1%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/akai.webp)Акай+1,1%](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/grock.webp)Грок+1,0%](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,2%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,1%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/akai.webp)Акай+1,0%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/belerick.webp)Белерик+1,0%](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Скины Эймона
 
@@ -356,6 +356,8 @@ D
 ## История Эймона
 
 > Если нельзя и то и другое, лучше внушать страх, чем любовь.
+
+Наследник дома Пэксли, убийца, действующий из тени и готовый запятнать руки кровью, чтобы защитить свою семью.
 
 Детский плач разорвал тихий рассвет замка Аберлин. У дома Пэксли, самого могущественного и влиятельного герцогства Монийской империи, наконец появился наследник.
 
@@ -397,7 +399,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-49,20% в Мифической славе за последние 7 дней и 49,29% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,21% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -405,11 +407,11 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 93-е место из 133 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,5%) и выигрывает 49,2%.
+Тир D, 93-е место из 134 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,5%) и выигрывает 49,2%.
 
 Какая сборка на Эймона лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,83% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,87% матчей.
 
 Когда последний раз меняли Эймона?
 

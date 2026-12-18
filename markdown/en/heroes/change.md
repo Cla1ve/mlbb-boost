@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.20% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#123**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#30**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#28**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#123**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#28**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Chang'e build
 
-Build 1standardBuild 2attack speed, pushBuild 3anti burst, control
+Build 1standardBuild 2attack speed, pushBuild 3anti burst, controlBuild 4standard
 
 ### Mid · standard
 
-12,240 gold · patch 2.2.23
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · attack speed, push
 
-11,820 gold · patch 2.2.23
+11,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -160,7 +160,7 @@ Sprint
 
 ### Mid · anti burst, control
 
-11,740 gold · patch 2.2.23
+11,740 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
@@ -178,6 +178,42 @@ Mage
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20080.webp)
+
+Purify
+
+### Mid · standard
+
+12,060 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -240,7 +276,7 @@ Passive
 
 ### Trouble Maker
 
-Each time Chang'e deals damage to an enemy, she leaves a mark on them that reduces their Movement Speed by 1% (up to 20%).
+Each time Chang'e deals damage to an enemy, she leaves a mark on them. Each mark slows the target by 1% (up to 20%).
 
 Skill 1
 
@@ -248,9 +284,9 @@ Skill 1
 
 Cooldown **7 Mana Cost: 60 s**
 
-Chang'e sends an energy sphere in the target direction, dealing 350 (+1.3 Total Magic Power) Magic Damage to enemies in its path and slowing them by 10% for 1.5s.
+Chang'e sends an energy sphere in the target direction, dealing 350 (+1.3 Total Magic Power) Magic Damage to the target and slowing them by 10% for 1.5s.
 
-**Crescent Moon:** The Crescent Moon sends 4 extra energy spheres along with Chang'e's, each dealing 20% damage and slowing enemies hit. The slow effect can stack (up to 20%).
+**Crescent Moon:** Crescent Moon sends 4 extra energy spheres along with Chang'e's. Each deals 20% of the energy sphere's damage as Magic Damage and slows enemies hit. The slow effect can stack (up to 20%).
 
 Skill 2
 
@@ -258,9 +294,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 60 s**
 
-Chang'e summons the Crescent Moon, gaining a permanent 300 (+1.5 Total Magic Power) shield and 10% Movement Speed until the shield is broken. Each time she casts a skill, she gains an extra 50% Movement Speed that decays over 2.5s.
+Chang'e summons the Crescent Moon, gaining a permanent 300 (+1.5 Total Magic Power) shield and 10% Movement Speed until the shield is broken. Each time she casts a skill, she gains 50% extra Movement Speed that decays over 2.5s.
 
-**Crescent Moon:** Enhances her Basic Attacks to deal 20 (+0.35 Total Magic Power) extra Magic Damage 2 times.
+Crescent Moon enhances her Basic Attacks to deal 20 (+0.35 Total Magic Power) extra Magic Damage 2 times.
 
 Each time Chang'e deals Magic Damage with her Basic Attacks or skills, this skill's cooldown is reduced by 0.2s.
 
@@ -270,9 +306,9 @@ Ultimate
 
 Cooldown **24 Mana Cost: 120 s**
 
-Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors in the target direction, each dealing 60 (+0.21 Total Magic Power) Magic Damage to the first enemy hit. This skill deals 100% extra damage to minions and creeps.
+Chang'e gains 10% Movement Speed for 4s. During this time, she fires 30 meteors forward, each dealing 60 (+0.21 Total Magic Power) Magic Damage to the first enemy hit. This skill deals 200% damage to minions and creeps.
 
-**Crescent Moon:** Fires meteors alongside Chang'e, each dealing 33% damage.
+**Crescent Moon:** Fires meteors forward alongside Chang'e, each dealing 33% of the damage dealt by Chang'e's meteors.
 
 ## Chang'e patch history
 
@@ -328,9 +364,9 @@ Chang'e's tower pushing efficiency in the early-mid game is too high compared to
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harley.webp)Harley+2.1%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/harley.webp)Harley+2.0%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.7%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+1.5%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Chang'e skins
@@ -371,7 +407,7 @@ Level "Starmoon Shockwave" first and take the ultimate whenever it is available.
 
 What is Chang'e’s win rate right now?
 
-46.20% at Mythical Glory over the last 7 days and 48.16% across all ranks over 30 days, as of 16 December 2026.
+46.22% at Mythical Glory over the last 7 days and 48.13% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Chang'e play?
 
@@ -379,11 +415,11 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier D, #123 of 133 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.2%.
+Tier D, #123 of 134 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.2%.
 
 What is the best build for Chang'e?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 55.95% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Wishing Lantern, the Mage emblem with Thrill, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 55.94% of matches.
 
 When was Chang'e last changed?
 

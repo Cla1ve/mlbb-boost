@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.98% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#110**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#26**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#110**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#26**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.9%**![](/images/ranks/Epic.webp)Epic
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 ### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
@@ -89,7 +89,7 @@ Build 1standardBuild 2standardBuild 3sustainBuild 4durability, sustain
 
 ### Jungle · standard
 
-12,270 gold · patch 2.2.23
+12,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### EXP · standard
 
-11,340 gold · patch 2.2.23
+11,340 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · sustain
 
-11,720 gold · patch 2.2.23
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -197,7 +197,7 @@ Flicker
 
 ### Jungle · durability, sustain
 
-11,080 gold · patch 2.2.23
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -283,7 +283,7 @@ Passive
 
 ### Shark Bite
 
-Bane infuses his weapon with a stack of Power of Tide each time he uses a skill (up to 2 stacks). Each of his subsequent Basic Attacks consumes a stack to deal (+0.95 Total Physical Attack) (+ 4 (+0.4 × hero level)% target's Max HP) Physical Damage to nearby enemies.
+Bane infuses his weapon with 1 stack of Power of Tide each time he uses a skill, up to 2 stacks. His next Basic Attack consumes 1 stack(s) to deal Physical Damage equal to (+0.95 Total Physical Attack) + 4 (+0.4 × hero level)% target's Max HP to nearby enemies.
 
 Skill 1
 
@@ -315,7 +315,7 @@ Cooldown **40 Mana Cost: 120 s**
 
 Bane summons a school of sharks to charge in the target direction, dealing 700 (+0.8 Total Physical Attack) (+1.5 Total Magic Power) Magic Damage to enemies hit, knocking them airborne for 0.6s, and slowing them by 75% (decays over 3s).
 
-This skill deals 40% damage to turrets.
+This skill deals only 40% of its normal damage to Turrets.
 
 ## Bane patch history
 
@@ -337,7 +337,7 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 ### Who counters Bane
 
-[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Bane counters
 
@@ -347,10 +347,10 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sora.webp)Sora+2.7%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/arlott.webp)Arlott+2.7%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/uranus.webp)Uranus+2.1%](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/arlott.webp)Arlott+2.8%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/sora.webp)Sora+2.8%](https://boostmlbb.ru/en/heroes/sora.html)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.1%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Bane skins
 
@@ -362,7 +362,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Target locked
 
-Cruel pirate leader, Franco's sworn enemy.
+An ambitious, ruthless pirate captain who fused with a deep-sea monster during a life-or-death battle and was reborn as the Frozen King.
 
 The excellent jewelry and fur products of the people of the Northern Vale not only gave rise to their booming maritime trade economy, but also brought about many illegal dealings, such as with the notorious pirates of the Northern Vale. For a long time, the pirates of the Frozen Sea and other sea regions existed as bands. They divided territory between themselves, and held to a principle of non-interference, plundering only merchant ships that passed through their own territories to enrich themselves. This became the de facto rule of the pirate community.
 
@@ -398,7 +398,7 @@ The game was only just beginning.
 
 Who counters Bane in MLBB?
 
-Over the last 30 days the toughest opponents are Phoveus, Baxia, Odette, Khufra and Belerick.
+Over the last 30 days the toughest opponents are Phoveus, Odette, Baxia, Khufra and Belerick.
 
 How do you play Bane?
 
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.98% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 16 December 2026.
+51.96% at Mythical Glory over the last 7 days and 51.79% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Bane play?
 
@@ -414,11 +414,11 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #110 of 133 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 52.0%.
+Tier D, #110 of 134 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 52.0%.
 
 What is the best build for Bane?
 
-A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 55.18% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 55.13% of matches.
 
 When was Bane last changed?
 

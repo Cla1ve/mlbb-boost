@@ -45,16 +45,16 @@ Parts cost 1,430, assembly adds 740 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla57.0%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla56.9%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus55.9%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/badang.webp)Badang57.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus56.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Badang57.1%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie58.5%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/grock.webp)Grock53.5%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Johnson56.9%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/baxia.webp)Baxia52.3%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Chip53.6%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Franco49.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.8%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson56.6%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia51.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Chip54.5%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/franco.webp)Franco49.1%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Patch changes
 

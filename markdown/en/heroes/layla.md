@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.28% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.3%
+48.4%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#83**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.7%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Layla build
 
-Build 1crit, pokeBuild 2durabilityBuild 3anti burst
+Build 1crit, pokeBuild 2durabilityBuild 3anti burstBuild 4standard
 
 ### Gold · crit, poke
 
-11,180 gold · patch 2.2.23
+11,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · anti burst
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -192,6 +192,42 @@ Assassin
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Gold · standard
+
+11,460 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/1007.webp)Swift Crossbow](https://boostmlbb.ru/en/items/swift-crossbow.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Layla
 
@@ -311,15 +347,15 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 ### Who Layla counters
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Layla
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/roger.webp)Roger+2.5%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Roger+2.4%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
 -   [![](/images/heroes/franco.webp)Franco+1.4%](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## Layla skins
@@ -332,7 +368,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Ready? Go!
 
-The backbone of the Eruditio Rangers who is also known as the Shining Star.
+The star of the Eruditio Rangers, packing some serious firepower.
 
 "Layla Grant, a prominent member of the Eruditio Rangers, bravely protected the core of Eruditio tech—the Starlium Reactor, during a vicious attack on Eruditio just a day earlier. While her actions protected civilization, they also proved that the youth of the city possessed resilience and perseverance and that the love and belonging for this home they shared was the life force flowing through the veins of Eruditians. Thus, the honorary title of "Shining Star" was given to her.
 
@@ -386,7 +422,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-48.28% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 16 December 2026.
+48.35% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Layla play?
 
@@ -394,11 +430,11 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #83 of 133 heroes and #16 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 0.6%) and wins 48.3%.
+Tier D, #83 of 134 heroes and #16 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 0.6%) and wins 48.4%.
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.46% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 54.29% of matches.
 
 When was Layla last changed?
 

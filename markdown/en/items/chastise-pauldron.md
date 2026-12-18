@@ -49,23 +49,21 @@ Parts cost 1,330, assembly adds 770 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla58.1%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla58.2%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.8%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/belerick.webp)Belerick58.3%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Uranus57.8%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/minotaur.webp)Minotaur63.3%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca51.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/khufra.webp)Khufra60.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.0%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick58.1%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus57.9%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/minotaur.webp)Minotaur63.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra60.9%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu54.0%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/fredrinn.webp)Fredrinn59.5%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed56.7%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/akai.webp)Akai56.1%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/baxia.webp)Baxia55.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Chip53.6%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/lolita.webp)Lolita59.6%](https://boostmlbb.ru/en/heroes/lolita.html#build)
--   [![](/images/heroes/balmond.webp)Balmond52.4%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu54.6%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn59.7%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
+-   [![](/images/heroes/khaleed.webp)Khaleed56.3%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/akai.webp)Akai55.9%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia54.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/chip.webp)Chip54.5%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita65.3%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Patch changes
 
@@ -101,4 +99,4 @@ What does Chastise Pauldron give?
 
 Which heroes build Chastise Pauldron?
 
-It is in the popular ranked builds of 17 heroes, among them Carmilla, Atlas, Belerick, Uranus, Minotaur and Gatotkaca.
+It is in the popular ranked builds of 15 heroes, among them Carmilla, Atlas, Belerick, Uranus, Minotaur and Khufra.

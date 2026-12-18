@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 46.36% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 46.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.4%
+46.3%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#113**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.9%**![](/images/ranks/Epic.webp)Epic
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -87,7 +87,7 @@ Build 1standardBuild 2durabilityBuild 3burst
 
 ### Gold · standard
 
-12,010 gold · patch 2.2.23
+12,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -123,7 +123,7 @@ Inspire
 
 ### Gold · durability
 
-12,240 gold · patch 2.2.23
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · burst
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -239,7 +239,7 @@ Passive
 
 ### Tiger Pace
 
-Enemy heroes hit by Wanwan's attacks will have their weaknesses and positions exposed for 5s. When hitting an enemy's weakness, Wanwan deals 67 (+3 × hero level) extra True Damage and increases their damage taken from her subsequent attacks by 10% for 5s.
+Enemy heroes hit by Wanwan's attacks will have their weaknesses and positions exposed for 5s. When hitting an enemy's weakness, Wanwan deals 20 (+0.5 Total Physical Attack) extra True Damage and increases their damage taken from her subsequent attacks by 10% for 5s.
 
 Wanwan can dash a short distance after each arrow fired from her Basic Attack. The dash speed scales with her Attack Speed.
 
@@ -263,7 +263,7 @@ Ultimate
 
 ### Crossbow of Tang
 
-Wanwan leaps into the air and becomes untargetable, firing arrows at the target enemy hero for 2.5s in rapid succession, dealing 60 (+0.35 Total Physical Attack) Physical Damage per arrow. If the target is killed during this attack, Wanwan will switch to another enemy hero in her attack range, gain 30% Attack Speed, and extend the skill duration by 1s (this effect can trigger up to 3 times). Wanwan can trigger Tiger Pace upon killing an enemy and at the end of the duration.
+Wanwan leaps into the air and becomes untargetable, firing arrows at the target enemy hero for 2.5s in rapid succession, dealing 60 (+0.4 Total Physical Attack) Physical Damage per arrow. If the target is killed during this attack, Wanwan will switch to another enemy hero in her attack range, gain 30% Attack Speed, and extend the skill duration by 1s (this effect can trigger up to 3 times). Wanwan can trigger Tiger Pace upon killing an enemy and at the end of the duration.
 
 Crossbow of Tang can only be cast on enemy heroes with all their weaknesses hit and Wanwan gains 100% Movement Speed during the duration. This damage is regarded as Basic Attack damage, and the firing rate scales with Wanwan's Attack Speed.
 
@@ -305,16 +305,16 @@ Slightly increased the hero's early-game laning capability.
 
 ### Who Wanwan counters
 
-[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Best teammates for Wanwan
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+4.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/dori.webp)Dori+1.9%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/lancelot.webp)Lancelot+1.6%](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## Wanwan skins
 
@@ -350,7 +350,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-46.36% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 16 December 2026.
+46.28% at Mythical Glory over the last 7 days and 47.55% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -358,11 +358,11 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #113 of 133 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 46.4%.
+Tier D, #113 of 134 heroes and #20 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 46.3%.
 
 What is the best build for Wanwan?
 
-A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Sky Piercer and Demon Hunter Sword first win 50.06% of matches.
+A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Sky Piercer and Demon Hunter Sword first win 51.46% of matches.
 
 When was Wanwan last changed?
 

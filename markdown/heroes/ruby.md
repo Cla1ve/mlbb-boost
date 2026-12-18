@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,96% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,94% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,0%
+48,9%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№90**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Руби
 
-Сборка 1вампиризм, контрольСборка 2стандартСборка 3живучесть, ловля
+Сборка 1вампиризм, контрольСборка 2стандартСборка 3живучесть, ловляСборка 4Стандарт
 
 ### Опыт · вампиризм, контроль
 
-11 330 золота · патч 2.2.23
+11 330 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · стандарт
 
-11 430 золота · патч 2.2.23
+11 430 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Роум · живучесть, ловля
 
-10 700 золота · патч 2.2.23
+10 700 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -185,6 +185,42 @@ D
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Стандарт
+
+11 590 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
 
 
 #### Заклинание
@@ -239,9 +275,9 @@ D
 
 ### Давай потанцуем!
 
-Навыки Руби имеют процент вампиризма от навыков в размере 75% (ее базовые атаки не могут активировать вампиризм). За каждые потерянные 1% ОЗ ее процент вампиризма от навыков увеличивается на 1%, вплоть до 150%.
+Навыки Руби имеют процент вампиризма от навыков в размере 75%, а ее базовые атаки не могут активировать вампиризм. За кажд. 1% Потерянные ОЗ ее процент вампиризма от навыков увеличивается на 1%, вплоть до 150%.
 
-После каждого применения навыка Руби может совершить рывок в другое место и получить 8-25 ед. Гибридная защита (зависит от уровня) на 4 сек. (складывается до 3 раз).
+После применения навыка Руби может совершить рывок в указанном направлении и получить 8-25 ед. Гибридная защита (зависит от уровня) на 4 сек. (до 3 зарядов).
 
 1-й навык
 
@@ -249,7 +285,7 @@ D
 
 Перезарядка **4 Mana Cost: 25 с**
 
-Руби взмахивает косой, нанося 280 (+1.1 общей физической атаки) единиц физического урона пораженным врагам. Затем она выпускает ударную волну в том же направлении, нанося 140 (+0.55 общей физической атаки) единиц физического урона пораженным врагам и замедляя их на 40% на 1 сек.
+Руби взмахивает косой, нанося 250 (+1.2 общей физической атаки) единиц физического урона пораженным врагам. Затем она выпускает ударную волну в том же направлении, нанося 125 (+0.6 общей физической атаки) единиц физического урона пораженным врагам и замедляя их на 40% на 1 сек.
 
 2-й навык
 
@@ -257,13 +293,13 @@ D
 
 Перезарядка **7 Mana Cost: 50 с**
 
-Руби дважды взмахивает гигантской косой вокруг себя, каждый раз нанося 60 (+0.55 общей физической атаки) единиц физического урона ближайшим врагам, оглушая их на 0.5 сек. и медленно притягивая к себе.
+Руби взмахивает косой вокруг себя 2 р. Каждый взмах наносит 85 (+0.35 общей физической атаки) единиц физического урона ближайшим врагам, оглушает их на 0.5 сек. и постепенно притягивает к ней.
 
 Ультимейт
 
 ### Я обиделась!
 
-Перезарядка **40 Mana Cost: 80 с**
+Перезарядка **36 Mana Cost: 80 с**
 
 Руби атакует косой в указанном направлении, нанося 600 (+2 общей физической атаки) единиц физического урона пораженным врагам, притягивая их к себе и оглушая на 0.5 сек.
 
@@ -313,20 +349,16 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Руби
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
-
-### Кого контрит Руби
-
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### С кем Руби выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/faramis.webp)Фарамис+1,8%](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Сан+1,3%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/dori.webp)Дори+1,6%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,4%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Руби
 
@@ -338,7 +370,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Девушка, воспитанная Роджером
 
-Девушка, воспитанная Роджером.
+Девушка обезумела от ярости, когда волчья стая погубила ее семью. Теперь она жаждет отомстить волкам.
 
 На деревню, где жила Руби, напали оборотни. В час опасности появился Роджер и помог отбить оборотней. Роджер научил Руби сражаться и подарил ей косу, чтобы она могла защитить себя и деревню.
 
@@ -360,7 +392,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Руби в MLBB?
 
-За последние 30 дней Руби чаще всего обыгрывают Глу, Сан, Аргус, Карина и Люнокс.
+За последние 30 дней Руби чаще всего обыгрывают Глу, Сан, Карина, Аргус и Люнокс.
 
 Как играть за Руби?
 
@@ -368,7 +400,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Руби сейчас?
 
-48,96% в Мифической славе за последние 7 дней и 49,22% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,94% в Мифической славе за последние 7 дней и 49,36% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Руби?
 
@@ -376,11 +408,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Руби в текущей мете?
 
-Тир D, 89-е место из 133 героев и 29-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 49,0%.
+Тир D, 90-е место из 134 героев и 30-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 48,9%.
 
 Какая сборка на Руби лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Кираса грубой силы» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 56,66% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Кираса грубой силы» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 56,92% матчей.
 
 Когда последний раз меняли Руби?
 

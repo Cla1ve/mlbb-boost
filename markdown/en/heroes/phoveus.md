@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.62% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.67% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.6%
+48.7%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#40**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Phoveus[All counters](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Phoveus build
 
-Build 1sustainBuild 2anti healing, durabilityBuild 3pick-off, utility
+Build 1sustainBuild 2anti healing, durabilityBuild 3pick-off, utilityBuild 4Standard
 
 ### EXP · sustain
 
-11,250 gold · patch 2.2.23
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### EXP · anti healing, durability
 
-10,850 gold · patch 2.2.23
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -159,7 +159,7 @@ Vengeance
 
 ### EXP · pick-off, utility
 
-10,850 gold · patch 2.2.23
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -185,6 +185,42 @@ Fighter
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Standard
+
+10,690 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
 
 
 #### Battle spell
@@ -240,7 +276,7 @@ Passive
 
 ### Demonic Force
 
-Phoveus's next Basic Attack charges at the enemy, knocking them back, dealing extra Magic Damage equal to 4% - 6% of the enemy's Max HP (scales with level), and gaining a 8% - 12% Max HP shield. Cooldown: 26s-14s (based on Infernal Pursuit's level).
+Phoveus's next Basic Attack charges at the enemy, knocking them back, dealing extra Magic Damage equal to 4% - 8% of the enemy's Max HP (scales with level), and gaining a 8% - 16% Max HP shield. Cooldown: 26s-14s (based on Infernal Pursuit's level).
 
 **Astaros' Gaze:** Whenever an enemy hero blinks, dashes, or is displaced within 8 units, reduces the cooldown of Demonic Force by 20% and other skills by 0.5s.
 
@@ -319,20 +355,20 @@ Phoveus is strong in the early and mid game but struggles in the late game. We h
 
 ### Who counters Phoveus
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Phoveus counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Best teammates for Phoveus
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/dori.webp)Dori+4.5%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/lukas.webp)Lukas+1.9%](https://boostmlbb.ru/en/heroes/lukas.html)
 -   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/sun.webp)Sun+1.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/julian.webp)Julian+1.4%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Phoveus skins
 
@@ -406,7 +442,7 @@ The monolith now imprisoned two souls, yet Phoveus had never felt more liberated
 
 Who counters Phoveus in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Harith, Freya, Valentina and Benedetta.
+Over the last 30 days the toughest opponents are Wanwan, Harith, Freya, Dori and Valentina.
 
 How do you play Phoveus?
 
@@ -414,7 +450,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.62% at Mythical Glory over the last 7 days and 48.48% across all ranks over 30 days, as of 16 December 2026.
+48.67% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -422,11 +458,11 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #40 of 133 heroes and #13 among fighters. In professional games over the last month Phoveus is picked or banned in 18.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.6%) and wins 48.6%.
+Tier B, #40 of 134 heroes and #13 among fighters. In professional games over the last month Phoveus is picked or banned in 18.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.6%) and wins 48.7%.
 
 What is the best build for Phoveus?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Oracle and Queen's Wings first win 57.32% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 55.97% of matches.
 
 When was Phoveus last changed?
 

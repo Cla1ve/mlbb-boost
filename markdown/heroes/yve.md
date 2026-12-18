@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 50,73% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 50,64% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,7%
+50,6%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№12**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,19 +60,19 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ B
 
 ### Мид · контроль
 
-12 030 золота · патч 2.2.23
+12 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ B
 
 ### Мид · живучесть
 
-11 990 золота · патч 2.2.23
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ B
 
 ### Мид · против взрывного урона, контроль
 
-10 810 золота · патч 2.2.23
+10 810 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -309,20 +309,20 @@ B
 
 ### Кто контрит Ив
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Кого контрит Ив
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Ив выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+12,2%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+7,9%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/kalea.webp)Калеа+4,1%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+11,5%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+8,8%](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/freya.webp)Фрейя+3,8%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/kalea.webp)Калеа+3,7%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Ив
 
@@ -334,7 +334,7 @@ B
 
 > Между мирами существует равновесие, ради которого я создана.
 
-Хранительница равновесия Вселенной.
+Охотник из высшего измерения, уроженец Митлоры, использует силу звезд, чтобы поддерживать космическое равновесие.
 
 Первой Ив обнаружила Аврора. Впервые в Землях Рассвета появилось столь таинственное, холодное и бесстрастное существо.
 
@@ -374,7 +374,7 @@ B
 
 Кто контрит Ив в MLBB?
 
-За последние 30 дней Ив чаще всего обыгрывают Лолита, Икс.Борг, Бартс, Бальмонд и Алиса.
+За последние 30 дней Ив чаще всего обыгрывают Лолита, Икс.Борг, Бартс, Алиса и Бальмонд.
 
 Как играть за Ив?
 
@@ -382,7 +382,7 @@ B
 
 Какой процент побед у Ив сейчас?
 
-50,73% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,64% в Мифической славе за последние 7 дней и 51,25% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Ив?
 
@@ -390,11 +390,11 @@ B
 
 Стоит ли брать Ив в текущей мете?
 
-Тир B, 45-е место из 133 героев и 13-е среди магов. В турнирах за последний месяц Ив берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 50,7%.
+Тир B, 45-е место из 134 героев и 13-е среди магов. В турнирах за последний месяц Ив берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 50,6%.
 
 Какая сборка на Ив лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл снежной королевы», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Фонарь желаний» и «Божественный меч» выигрывают 53,89% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл снежной королевы», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Фонарь желаний» и «Божественный меч» выигрывают 53,60% матчей.
 
 Когда последний раз меняли Ив?
 

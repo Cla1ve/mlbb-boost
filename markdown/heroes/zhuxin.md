@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,85% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,76% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,9%
+49,8%
 
 Выбор
 
@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№14**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№2**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№1**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№14**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№1**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ A
 
 ### Мид · контроль
 
-11 590 золота · патч 2.2.23
+11 590 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ A
 
 ### Мид · живучесть, урон
 
-12 090 золота · патч 2.2.23
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ A
 
 ### Мид · против взрывного урона, помощь команде
 
-10 750 золота · патч 2.2.23
+10 750 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -240,9 +240,11 @@ A
 
 ### Алые бабочки
 
-При каждом использовании "Сияния фонаря" Чжусинь преобразует потраченную ману в алых бабочек (15), которые следуют за ее Фонарем духов. После прекращения использования "Сияния фонаря" алые бабочки постепенно исчезнут и каждая восстановит 5% от ее макс. маны.
+Каждый раз, когда Чжусинь поражает цель во время поддержания "Сияния фонаря", потраченная мана превращается в алых бабочек, которые следуют за ее Фонарем духов (до 15).
 
-У Чжусинь изначально большое значение базовой макс. маны, которое не зависит от ее уровня.
+Когда она прекращает поддерживать "Сияние фонаря", алые бабочки постепенно исчезают, и каждая восстанавливает ей 5% максимальной маны.
+
+У Чжусинь высокое базовое значение максимальной маны, но оно не растет с повышением уровня.
 
 1-й навык
 
@@ -337,7 +339,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Кого контрит Чжусинь
 
@@ -347,10 +349,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/yve.webp)Ив+12,2%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/kagura.webp)Кагура+12,1%](https://boostmlbb.ru/heroes/kagura.html)
--   [![](/images/heroes/valentina.webp)Валентина+11,9%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/odette.webp)Одетта+8,7%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/kagura.webp)Кагура+12,0%](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/yve.webp)Ив+11,5%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Валентина+10,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/odette.webp)Одетта+9,0%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Чжусинь
 
@@ -426,7 +428,7 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Леоморд.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Сан.
 
 Как играть за Чжусинь?
 
@@ -434,7 +436,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,85% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,76% в Мифической славе за последние 7 дней и 49,52% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -442,11 +444,11 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 14-е место из 133 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,4%) и выигрывает 49,9%.
+Тир A, 14-е место из 134 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,4%) и выигрывает 49,8%.
 
 Какая сборка на Чжусинь лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,01% матчей.
+Полная сборка: «Сапоги-скороходы», «Часы судьбы», «Жезл снежной королевы», «Пылающий жезл», «Фонарь желаний» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Пылающий жезл» и «Жезл снежной королевы» выигрывают 56,27% матчей.
 
 Когда последний раз меняли Чжусинь?
 

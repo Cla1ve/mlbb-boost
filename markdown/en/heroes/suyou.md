@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.08% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.09% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-2.3%
+2.2%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#23**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#7**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#23**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+1.  **51.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Suyou build
 
-Build 1durability, sustainBuild 2durabilityBuild 3early game
+Build 1durability, sustainBuild 2durabilityBuild 3early gameBuild 4standard
 
 ### EXP · durability, sustain
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -125,7 +125,7 @@ Vengeance
 
 ### Jungle · durability
 
-12,150 gold · patch 2.2.23
+12,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · early game
 
-11,170 gold · patch 2.2.23
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -187,6 +187,42 @@ Assassin
 -   ![](/images/mlbb/talents/531.webp)
 
     Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+12,120 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
 #### Battle spell
@@ -318,10 +354,10 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/dori.webp)Dori+2.8%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Suyou skins
 
@@ -381,7 +417,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.08% at Mythical Glory over the last 7 days and 49.32% across all ranks over 30 days, as of 16 December 2026.
+49.09% at Mythical Glory over the last 7 days and 49.43% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Suyou play?
 
@@ -389,11 +425,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #23 of 133 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.2% of matches (banned in 4.7%) and wins 49.1%.
+Tier A, #23 of 134 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.1% of matches (banned in 4.7%) and wins 49.1%.
 
 What is the best build for Suyou?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.16% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 53.34% of matches.
 
 When was Suyou last changed?
 

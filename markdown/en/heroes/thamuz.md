@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.47% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.55% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#82**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#82**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
-2.  **48.8%**![](/images/ranks/Legend.webp)Legend
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Thamuz build
 
-Build 1durabilityBuild 2standardBuild 3standardBuild 4sustain
+Build 1durabilityBuild 2standardBuild 3standardBuild 4burst, penetration
 
 ### Jungle · durability
 
-11,480 gold · patch 2.2.23
+11,480 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · standard
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### EXP · standard
 
-11,050 gold · patch 2.2.23
+11,050 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,16 +194,16 @@ Fighter
 
 Flicker
 
-### EXP · sustain
+### EXP · burst, penetration
 
-11,480 gold · patch 2.2.23
+12,730 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -219,9 +219,9 @@ Fighter
 
     Festival of Blood
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Temporal Reign
+    Concussive Blast
 
 
 #### Battle spell
@@ -280,7 +280,7 @@ Passive
 
 ### Grand Lord Lava
 
-Thamuz's Basic Attacks have a chance of 10%–60% (scaling with Lava's Rage) to conjure Lava Energy beneath the target that erupts after a brief delay, dealing 55 (+0.6 Total Physical Attack)(+8 × hero level) True Damage. Basic Attacks that don't trigger Lava Energy increase Thamuz's Lava's Rage.
+Thamuz's Basic Attacks have a chance of 10%–60% (scaling with Lava's Rage) to conjure Lava Energy beneath the target that erupts after a brief delay, dealing 60 (+0.5 Total Physical Attack)(+10 × hero level) True Damage. Basic Attacks that don't trigger Lava Energy increase Thamuz's Lava's Rage.
 
 While Thamuz is without his Scythes, he gains 25% Movement Speed. After retrieving his Scythes, his next Basic Attack slows the target by 30% and is guaranteed to trigger Lava Energy.
 
@@ -288,7 +288,7 @@ Skill 1
 
 ### Molten Scythes
 
-Thamuz tosses Scythes in the target direction. After traveling a set distance or hitting the first enemy hero, they deal 120 (+0.6 Total Physical Attack) Physical Damage. The Scythes will then slow nearby enemies by 30% and deal 45 (+0.2 Extra Physical Attack) Physical Damage every 0.5s.
+Thamuz tosses Scythes in the target direction. After traveling a set distance or hitting the first enemy hero, they deal 120 (+0.6 Total Physical Attack) Physical Damage. The Scythes will then slow nearby enemies by 30% and deal 40 (+0.2 Extra Physical Attack) Physical Damage every 0.5s.
 
 After leaving Thamuz for a short time or reaching a set distance, the Scythes return to him, dragging enemies along their path toward Thamuz. Thamuz can move toward the Scythes or cast the skill again to retrieve them.
 
@@ -310,7 +310,7 @@ Cooldown **38 s**
 
 Thamuz spouts the lava within, dealing 300 (+0.8 Total Physical Attack) Physical Damage to nearby enemies and creating a Cauterant Zone around himself. The Cauterant Zone lasts 9s and deals 30 (+0.1 Extra Physical Attack) Physical Damage every 0.5s to enemies in the area.
 
-Meanwhile, Thamuz gains 800 (+0.5 Extra Max HP) Max HP, immediately healing for the same amount, and gains 60% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
+Meanwhile, Thamuz gains 800 (+0.5 Extra Max HP) Max HP, immediately healing for the same amount, and gains 50% Attack Speed. Each time his Basic Attacks or Scythes deal damage, he recovers 1.5% Max HP.
 
 ## Thamuz patch history
 
@@ -349,20 +349,20 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 ### Who counters Thamuz
 
-[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Who Thamuz counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Best teammates for Thamuz
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.6%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+1.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.7%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.3%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+2.2%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.7%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## Thamuz skins
 
@@ -373,6 +373,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Thamuz story
 
 > The lord of the Fire Demons who seeks to reignite the flames of the Abyss through war and violence.
+
+The lord of the Abyssal Fire Demons, defending his people's future with lava and an iron fist.
 
 In the deepest depths of the Abyss, molten magma churns at the birthplace of the formidable Fire Demons. Among them was Thamuz, who rose to become the mightiest Fire Demon and their leader. With his overwhelming strength and blazing temper, he controls the depths of the Abyss with an iron first. Now, as the corruption seeping through the Abyss threatens to wipe out his race, Thamuz seeks to ascend to godhood and crush fate with his own hands. To this end, he and his Fire Demons will burn everything to ash, until nothing is left.
 
@@ -408,7 +410,7 @@ I will become the new sun of the Abyss, and my blood will ensure that the lava b
 
 Who counters Thamuz in MLBB?
 
-Over the last 30 days the toughest opponents are Alucard, Alice, Faramis, Odette and Saber.
+Over the last 30 days the toughest opponents are Alucard, Alice, Odette, Saber and Faramis.
 
 How do you play Thamuz?
 
@@ -416,7 +418,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 16 December 2026.
+48.55% at Mythical Glory over the last 7 days and 48.80% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -424,11 +426,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #82 of 133 heroes and #25 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.9% of matches (banned in 0.5%) and wins 48.5%.
+Tier D, #82 of 134 heroes and #25 among fighters. In professional games over the last month Thamuz is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.9% of matches (banned in 0.5%) and wins 48.5%.
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.41% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.54% of matches.
 
 When was Thamuz last changed?
 

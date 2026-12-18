@@ -21,6 +21,10 @@ Qualified
 
 MSL Thailand S2, champion
 
+M8 matches
+
+0–1
+
 Titles
 
 2
@@ -106,7 +110,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/en/m8/aurevia-team.html)
 
-Bo1
+0:1
 
 December 18, 12:10
 
@@ -230,7 +234,7 @@ Jvckkk (exp lane), Kairo (exp lane), Xerross (jungle), Karnnz (mid), Lrizz (gold
 
 When does Leon Esports TH play at M8?
 
-Next: December 18 at 10:10 Moscow time against Aurevia Team.
+Next: December 18 at 12:10 Moscow time against FUT Esports.
 
 How did Leon Esports TH qualify for M8?
 

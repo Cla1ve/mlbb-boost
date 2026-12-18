@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#85**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,17 +59,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+1.  **49.0%**![](/images/ranks/Epic.webp)Epic
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ixia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Ixia build
 
-Build 1standardBuild 2late gameBuild 3durability
+Build 1standardBuild 2late gameBuild 3durabilityBuild 4standard
 
 ### Gold · standard
 
-10,620 gold · patch 2.2.23
+10,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · late game
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Purify
 
 ### Gold · durability
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -177,6 +177,42 @@ Marksman
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · standard
+
+11,160 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+4.  [_4_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -269,7 +305,9 @@ Ultimate
 
 Cooldown **42 Mana Cost: 120 s**
 
-Ixia reassembles her weapon into 6 smaller weapons and enters the Full Barrage state for 4s. In this state, Ixia's Basic Attacks and skills can hit enemies in the large fan-shaped area in front of her, but not outside it. Ixia's Basic Attacks can hit up to 6 enemy units (prioritizes heroes), and Siphon Starlium will fire simultaneously with her normal Basic Attacks.
+Ixia reassembles her weapon into 6 smaller weapons and enters the Full Barrage state for 4s. In this state, Ixia's Basic Attacks and skills can hit enemies in the large fan-shaped area in front of her, but not outside it.
+
+Ixia's Basic Attacks can hit up to 6 enemy units (prioritizes heroes), and Siphon Starlium will fire simultaneously with her normal Basic Attacks.
 
 ## Ixia patch history
 
@@ -323,7 +361,7 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who counters Ixia
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Ixia counters
 
@@ -333,10 +371,10 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.6%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Baxia+3.7%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/estes.webp)Estes+2.9%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.8%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Harith+4.6%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Baxia+4.3%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ixia skins
 
@@ -410,7 +448,7 @@ The traveler was taken back by her words and become lost in his thoughts for a m
 
 Who counters Ixia in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Floryn, Lolita, Cyclops and Fredrinn.
+Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops and Fredrinn.
 
 How do you play Ixia?
 
@@ -418,7 +456,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.52% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 16 December 2026.
+50.52% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Ixia play?
 
@@ -426,11 +464,11 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #85 of 133 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
+Tier D, #85 of 134 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
 
 What is the best build for Ixia?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Sky Piercer and Corrosion Scythe first win 53.74% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Sky Piercer and Corrosion Scythe first win 53.43% of matches.
 
 When was Ixia last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.29% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 52.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#88**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,16 +59,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.1%**![](/images/ranks/Epic.webp)Epic
-2.  **53.4%**![](/images/ranks/Legend.webp)Legend
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Minsitthar[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 -   [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
@@ -87,7 +87,7 @@ Build 1damageBuild 2durabilityBuild 3ConcealBuild 4crit, damage
 
 ### EXP · damage
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-10,750 gold · patch 2.2.23
+10,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · Conceal
 
-10,600 gold · patch 2.2.23
+10,600 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -195,7 +195,7 @@ Flicker
 
 ### EXP · crit, damage
 
-10,880 gold · patch 2.2.23
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
@@ -275,7 +275,7 @@ Passive
 
 ### Mark of the King
 
-Minsitthar's Basic Attacks and skills apply a stack of Mark of the King, up to 5 stacks. Upon reaching max stacks, the next attack detonates all Mark of the King stacks, dealing Physical Damage equal to 400 (+0.06 Max HP) of Minsitthar's Max HP and stunning the target for 0.8s while healing Minsitthar for 400 (+0.06 Max HP) HP. Can only trigger once every 6s on the same target.
+Minsitthar's Basic Attacks and skills apply a stack of Mark of the King, up to 5 stacks. Upon reaching max stacks, the next attack detonates all Mark of the King stacks, dealing Physical Damage equal to 300(+20 × hero level) (+0.06 Max HP) of Minsitthar's Max HP and stunning the target for 0.8s while healing Minsitthar for 400 (+0.06 Max HP) HP. Can only trigger once every 6s on the same target.
 
 Skill 1
 
@@ -334,7 +334,7 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 ### Who counters Minsitthar
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Who Minsitthar counters
 
@@ -344,10 +344,10 @@ Reduced the Ultimate's early-to-mid game cooldown and increased its late-game da
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/balmond.webp)Balmond+1.6%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/hylos.webp)Hylos+1.3%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/balmond.webp)Balmond+1.5%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/karina.webp)Karina+1.3%](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## Minsitthar skins
 
@@ -431,7 +431,7 @@ But the bright sun still shines upon the unvarying land of Mahar Pura as always.
 
 Who counters Minsitthar in MLBB?
 
-Over the last 30 days the toughest opponents are Freya, Phoveus, Martis, Harith and Karrie.
+Over the last 30 days the toughest opponents are Phoveus, Freya, Martis, Harith and Karrie.
 
 How do you play Minsitthar?
 
@@ -439,7 +439,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-52.29% at Mythical Glory over the last 7 days and 52.62% across all ranks over 30 days, as of 16 December 2026.
+52.32% at Mythical Glory over the last 7 days and 52.67% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -447,11 +447,11 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier D, #88 of 133 heroes and #28 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 2.9%) and wins 52.3%.
+Tier D, #89 of 134 heroes and #29 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 2.9%) and wins 52.3%.
 
 What is the best build for Minsitthar?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 59.81% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Malefic Roar, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 60.01% of matches.
 
 When was Minsitthar last changed?
 

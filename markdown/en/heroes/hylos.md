@@ -1,6 +1,6 @@
 ---
 title: "Hylos MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 47.67% win rate, tier D."
+description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 47.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hylos.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#73**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Hylos build
 
-Build 1standardBuild 2standardBuild 3Conceal
+Build 1standardBuild 2standardBuild 3ConcealBuild 4standard
 
 ### Jungle · standard
 
-10,990 gold · patch 2.2.23
+10,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Roam · standard
 
-10,830 gold · patch 2.2.23
+10,830 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ Revitalize
 
 ### Roam · Conceal
 
-10,720 gold · patch 2.2.23
+10,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -178,6 +178,42 @@ Tank
 -   ![](/images/mlbb/talents/811.webp)
 
     Agility
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
+### EXP · standard
+
+11,070 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -250,9 +286,9 @@ Skill 1
 
 Cooldown **12 s**
 
-Hylos gains 50% Movement Speed and causes his next Basic Attack within 3s to deal 300 (+0.8 Total Magic Power) Magic Damage to the target, knocking back and stunning them for 1s.
+Hylos gains 50% Movement Speed that rapidly decays over 3s. During this time, his next Basic Attack deals 300 (+0.8 Total Magic Power) Magic Damage to the target, knocking them back and stunning them for 1s.
 
-The extra Movement Speed rapidly decays over the duration and vanishes after the next Basic Attack.
+The Movement Speed boost ends after the attack.
 
 Skill 2
 
@@ -260,9 +296,11 @@ Skill 2
 
 Cooldown **1 s**
 
-Hylos releases the Ring of Punishment, dealing 100 (+0.2 Total Magic Power) Magic Damage to nearby enemies per second while slowing them by 4% and reducing their Attack Speed by 7.5% for 2.5s (up to 8 stacks). Each stack also increases the enemy's damage taken from the Ring of Punishment by 5%. The Ring of Punishment consumes 30 Mana per second when it's active.
+Hylos releases the Ring of Punishment, dealing 100 (+0.2 Total Magic Power) Magic Damage to nearby enemies per second and reducing their Movement Speed by 4% and Attack Speed by 7.5% for 2.5s (up to 8 stacks).
 
-**Use Again:** Hylos cancels the Ring of Punishment.
+Each stack increases Ring of Punishment's damage by 5%. While active, it consumes 30 Mana per second.
+
+**Use Again:** Cancels the Ring of Punishment.
 
 Ultimate
 
@@ -272,7 +310,9 @@ Cooldown **40 s**
 
 Hylos creates a huge pathway in the target direction, reducing enemies' Movement Speed by 75% for 1s. The pathway lasts 6s.
 
-When on the pathway, Hylos gains Slow Immunity and recovers 3% Max HP per second. Allied heroes moving along the pathway gain 60% extra Movement Speed, while enemy heroes on the pathway will be slowed by 25%.
+While on the pathway, Hylos gains Slow Immunity and recovers 3% Max HP per second.
+
+Allied heroes moving in the pathway's direction gain 60% extra Movement Speed, while enemy heroes moving on it are slowed by 25%.
 
 ## Hylos patch history
 
@@ -302,20 +342,20 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Hylos counters
 
-[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Best teammates for Hylos
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+3.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+3.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.8%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Hylos skins
 
@@ -339,7 +379,7 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Nana, Vale, Johnson and Gatotkaca.
+Over the last 30 days the toughest opponents are Layla, Nana, Vale, Johnson and Yin.
 
 How do you play Hylos?
 
@@ -347,7 +387,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-47.67% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 16 December 2026.
+47.71% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Hylos play?
 
@@ -355,11 +395,11 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier D, #73 of 133 heroes and #14 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 47.7%.
+Tier D, #73 of 134 heroes and #14 among tanks. In professional games over the last month Hylos is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 47.7%.
 
 What is the best build for Hylos?
 
-A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 55.17% of matches.
+A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 55.16% of matches.
 
 When was Hylos last changed?
 

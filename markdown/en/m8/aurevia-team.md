@@ -21,6 +21,10 @@ Qualified
 
 MCC S8, place 2
 
+M8 matches
+
+1–0
+
 ## Aurevia Team roster
 
 -   ![](/images/mlbb/filters/exp.webp)EXP Lane
@@ -104,7 +108,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/en/m8/leon-esports-th.html)
 
-Bo1
+1:0
 
 December 18, 13:10
 
@@ -220,7 +224,7 @@ BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka 
 
 When does Aurevia Team play at M8?
 
-Next: December 18 at 10:10 Moscow time against Leon Esports TH.
+Next: December 18 at 13:10 Moscow time against DianFengYaoGuai.
 
 How did Aurevia Team qualify for M8?
 

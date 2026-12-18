@@ -1,6 +1,6 @@
 ---
 title: "Natus Vincere (НАВИ) MLBB: состав, матчи на M8 и результаты"
-description: "Natus Vincere на M8 по Mobile Legends: состав (Karss, Febbb, Andoryuuu, Joshua, Jiizee), расписание и результаты матчей, любимые герои по линиям."
+description: "Natus Vincere на M8 по Mobile Legends: состав (Karss, Febbb, Joshua, Jiizee, Zeonn), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/natus-vincere.html
 language: ru
 ---
@@ -41,19 +41,13 @@ MPL Indonesia S18, 2-е место
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
-    Andoryuuu
-
-    Andrew Lew Flora · Филиппины
-
-    В команде с август 2025
-
--   ![](/images/mlbb/filters/jungle.webp)Лес
-
     Joshua
 
     Joshua Adonai Nathan Kurniawan · Индонезия
 
     В команде с август 2026
+
+    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 17")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 14")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 9")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -112,7 +106,7 @@ Karss, Febbb
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
-Andoryuuu, Joshua
+Joshua
 
 [![](/images/heroes/hirara.webp)Хирара17](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/paquito.webp)Пакито14](https://boostmlbb.ru/heroes/paquito.html "Пакито")[![](/images/heroes/nolan.webp)Нолан9](https://boostmlbb.ru/heroes/nolan.html "Нолан")[![](/images/heroes/aulus.webp)Аулус6](https://boostmlbb.ru/heroes/aulus.html "Аулус")
 
@@ -206,7 +200,7 @@ $30,000
 
 Кто играет в Natus Vincere по MLBB?
 
-Karss (линия опыта), Febbb (линия опыта), Andoryuuu (лес), Joshua (лес), Jiizee (мид), Zeonn (линия золота), Aprho (роум).
+Karss (линия опыта), Febbb (линия опыта), Joshua (лес), Jiizee (мид), Zeonn (линия золота), Aprho (роум).
 
 Когда Natus Vincere играет на M8?
 

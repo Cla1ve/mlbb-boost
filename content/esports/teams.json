@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:40:16Z",
+ "updated": "2026-12-18T08:31:47Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -726,14 +726,6 @@
      "name": "Rio Wijaya",
      "position": "EXP Lane",
      "joined": "2026-08-06"
-    },
-    {
-     "nick": "Andoryuuu",
-     "page": "Andoryuuu",
-     "country": "PH",
-     "name": "Andrew Lew Flora",
-     "position": "Jungler",
-     "joined": "2025-08-21"
     },
     {
      "nick": "Joshua",
@@ -6240,7 +6232,7 @@
    "place": 4,
    "page": "Saigon Phantom",
    "location": "Vietnam",
-   "region": "Vietnam",
+   "region": "Southeast Asia",
    "created": "",
    "facebook": "saigonphantommlbb",
    "roster": [
@@ -7405,6 +7397,14 @@
    ],
    "achievements": [
     {
+     "date": "2027-01-23",
+     "place": "22nd - 23rd",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "",
+     "prize": "$7,500"
+    },
+    {
      "date": "2026-10-31",
      "place": "3rd",
      "tier": "A",
@@ -7466,14 +7466,6 @@
      "tier": "A",
      "tournament": "MLBB China Masters 2025 Season 1",
      "result": "2:3",
-     "prize": ""
-    },
-    {
-     "date": "2025-08-17",
-     "place": "3rd",
-     "tier": "Qualifier",
-     "tournament": "MLBB China Masters 2025: Closed Qualifier",
-     "result": "4:3",
      "prize": ""
     },
     {
@@ -7618,9 +7610,9 @@
    "roster": [
     {
      "nick": "RR",
-     "page": "RR (Canadian player)",
+     "page": "RR",
      "country": "CA",
-     "name": "",
+     "name": "Rosevelt Zuniga",
      "position": "EXP Lane",
      "joined": "2026-09-05"
     },
@@ -7674,6 +7666,14 @@
     }
    ],
    "achievements": [
+    {
+     "date": "2027-01-23",
+     "place": "20th - 21st",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "",
+     "prize": "$7,500"
+    },
     {
      "date": "2026-11-14",
      "place": "2nd",
@@ -8504,7 +8504,7 @@
   },
   "team yandex": {
    "name": "Team Yandex",
-   "short": "YNDX",
+   "short": "TY",
    "logo": "/images/esports/teams/team-yandex.webp",
    "slug": "team-yandex",
    "start": "wildcard",

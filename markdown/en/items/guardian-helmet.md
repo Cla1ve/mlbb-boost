@@ -49,12 +49,12 @@ Parts cost 1,400, assembly adds 1,100 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha64.2%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/kalea.webp)Kalea55.5%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/masha.webp)Masha64.3%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea55.3%](https://boostmlbb.ru/en/heroes/kalea.html#build)
 -   [![](/images/heroes/belerick.webp)Belerick60.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.3%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/akai.webp)Akai55.6%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Lolita59.6%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/akai.webp)Akai55.3%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita59.3%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Patch changes
 

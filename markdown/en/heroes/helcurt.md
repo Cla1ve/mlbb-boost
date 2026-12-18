@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#103**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#25**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#26**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#26**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.0%**![](/images/ranks/Epic.webp)Epic
+1.  **47.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -77,22 +77,22 @@ Mythical Glory, 7 days
 
 ### Best teammates for Helcurt
 
--   [![](/images/heroes/hylos.webp)Hylos+3.0%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Akai+2.8%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/khufra.webp)Khufra+2.7%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.9%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.8%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Helcurt build
 
-Build 1pick-offBuild 2durability, damageBuild 3Dire Hit, burst
+Build 1pick-offBuild 2durability, damageBuild 3Dire Hit, burstBuild 4durability
 
 ### Jungle · pick-off
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -128,7 +128,7 @@ Retribution
 
 ### Jungle · durability, damage
 
-11,010 gold · patch 2.2.23
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -164,7 +164,7 @@ Retribution
 
 ### Roam · Dire Hit, burst
 
-10,420 gold · patch 2.2.23
+10,420 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -197,6 +197,42 @@ Assassin
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
+
+### Jungle · durability
+
+11,160 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Helcurt
 
@@ -244,11 +280,11 @@ Passive
 
 ### Shadow of Styx
 
-Helcurt remains in Prowler state until spotted by the enemy team, gaining 15% extra Movement Speed, and continuously regenerating (+0.3 Total Physical Attack) HP if he has not dealt any damage.
+Helcurt enters the Prowler state while out of enemies' sight range, gaining 15% Movement Speed and recovering (+0.3 Total Physical Attack) HP per second while not dealing damage.
 
-He gains 50% extra Attack Speed and 50% extra Movement Speed (decreasing over time) for 4s upon being spotted and leaves Prowler state 0.75s later.
+Upon entering enemies' sight range, Helcurt gains 50% Movement Speed that gradually decays and 50% Attack Speed for 4s. He leaves the Prowler state after 0.75s.
 
-Any hero killed after being hit by Helcurt leaves a dark fog that explodes and spreads with a cooldown of 10s. Helcurt Conceals himself while within the dark fog.
+When an enemy hero dies after taking damage from Helcurt, a spreading Dark Fog forms at their location. Helcurt becomes Concealed within the Dark Fog. Cooldown: 10s.
 
 Skill 1
 
@@ -256,9 +292,9 @@ Skill 1
 
 Cooldown **15 s**
 
-**Passive:** When Helcurt is in the Prowler state, Terrify also affects enemy heroes hit and briefly reveals them. Its cooldown decreases 3 times as fast as normal.
+**Passive:** When Helcurt is in the Prowler state, this skill's cooldown counts down at 3 times the normal rate. Enemies hit are Terrified and briefly revealed.
 
-**Active:** Helcurt blinks to the target location and deals 150 (+0.7 Total Physical Attack) Physical Damage to enemies in the area, reducing their Movement Speed by 60% for 0.75s.
+**Active:** Helcurt blinks to the target location, dealing 150 (+0.7 Total Physical Attack) Physical Damage to enemies in the area and slowing them by 60% for 0.75s.
 
 Skill 2
 
@@ -266,9 +302,9 @@ Skill 2
 
 Cooldown **4 s**
 
-**Passive:** Helcurt gains 1 Deadly Stinger for every 1.5s spent in Prowler state or on each Basic Attack. Up to 5 Deadly Stingers can be stored.
+**Passive:** While Helcurt is in the Prowler state, he gains 1 Deadly Stinger every 1.5s and with each Basic Attack. He can store up to 5 Deadly Stingers.
 
-**Active:** Helcurt fires all Deadly Stingers forward, each dealing 180 (+0.5 Extra Physical Attack) Physical Damage to enemies (minions and creeps take only 70% of the damage).
+**Active:** Helcurt fires all Deadly Stingers forward, each dealing 180 (+0.5 Extra Physical Attack) Physical Damage to enemies (damage against minions and creeps is reduced to 70%).
 
 Deadly Stinger counts as a Basic Attack but cannot Crit.
 
@@ -278,7 +314,7 @@ Ultimate
 
 Cooldown **60 s**
 
-Helcurt summons the Dark Night, reducing all enemies' sight range and blocking ally vision sharing for 3s. During Dark Night, Helcurt gains 40% extra Movement Speed.
+Helcurt summons the Dark Night, reducing all enemies' sight range and blocking ally vision sharing for 3s. During this time, Helcurt gains 40% Movement Speed.
 
 The Dark Night makes it easier for Helcurt to leave enemies' sight range.
 
@@ -296,16 +332,16 @@ Helcurt has not changed on the live server since November 4, 2025.
 
 ### Who Helcurt counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Best teammates for Helcurt
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hylos.webp)Hylos+3.0%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.8%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Akai+2.8%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/khufra.webp)Khufra+2.7%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.9%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/hylos.webp)Hylos+2.8%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Helcurt skins
 
@@ -316,6 +352,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Helcurt story
 
 > The nightmare of the Abyss who is willing to betray anyone in order to survive.
+
+A traitor to the Abyss who lurks in the shadows, putting survival above all else.
 
 Born into the Styx Clan of the Abyss, Helcurt bore the stigma of his clan's betrayal against the Sovereign of the Abyss. Yet he joined the Tribunal, executing traitors for the very same Sovereign—even his own kin. The Styx Clan had betrayed their master, but in order to survive, Helcurt would even betray his own people. And when the clans of the Abyss rose against the Sovereign, it was Helcurt who struck the fatal blow... Indeed, he was born in darkness and walked among darkness. A traitor by birth, however, even a traitor has the right to live. He will survive, and no one will stop him.
 
@@ -387,7 +425,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-46.41% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 16 December 2026.
+46.41% at Mythical Glory over the last 7 days and 47.72% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -395,8 +433,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #103 of 133 heroes and #24 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 3.1%) and wins 46.4%.
+Tier D, #102 of 134 heroes and #23 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 3.1%) and wins 46.4%.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 54.08% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.97% of matches.

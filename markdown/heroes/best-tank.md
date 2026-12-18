@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие танки MLBB
 
-25 героев · Обновлено 16 декабря
+25 героев · Обновлено 17 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,5% побед и бан в 58,7% матчей Мифической славы за 7 дней. В списке 25 героев, из них 8 в тире S или A.
+Среди танков сейчас лидируют Маша, Кармилла и Атлас. Маша: 59,5% побед и бан в 58,5% матчей Мифической славы за 7 дней. В списке 25 героев, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-58,7%
+58,5%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-34,9%
+34,8%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0,6%
 
-58,7%
+58,5%
 
-98,6%
+98,9%
 
 2
 
@@ -221,7 +221,7 @@ S
 
 1,5%
 
-34,9%
+34,8%
 
 66,3%
 
@@ -251,7 +251,7 @@ S
 
 1,6%
 
-75,0%
+75,1%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 S
 
-50,8%
+50,9%
 
 1,6%
 
-57,3%
+57,2%
 
-46,0%
+45,7%
 
 6
 
@@ -273,13 +273,13 @@ S
 
 A
 
-50,2%
+50,3%
 
 0,8%
 
-7,7%
+7,6%
 
-57,1%
+57,5%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 0,2%
 
-55,8%
+55,7%
 
 8
 
@@ -307,7 +307,7 @@ A
 
 2,1%
 
-42,7%
+42,6%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 10,3%
 
-26,7%
+26,6%
 
 10
 
@@ -333,7 +333,7 @@ B
 
 0,7%
 
-31,2%
+31,1%
 
 25,9%
 
@@ -349,7 +349,7 @@ B
 
 0,1%
 
-23,7%
+23,6%
 
 12
 
@@ -361,7 +361,7 @@ C
 
 0,6%
 
-5,0%
+5,1%
 
 2,6%
 
@@ -371,7 +371,7 @@ C
 
 C
 
-49,1%
+49,2%
 
 0,5%
 
@@ -413,11 +413,11 @@ D
 
 D
 
-45,3%
+45,4%
 
 1,8%
 
-6,3%
+6,4%
 
 0,2%
 
@@ -433,7 +433,7 @@ D
 
 1,4%
 
-0,3%
+0,2%
 
 18
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45,3%
+45,2%
 
 0,1%
 
@@ -497,13 +497,13 @@ D
 
 D
 
-48,2%
+48,1%
 
 0,1%
 
 0,2%
 
-0,9%
+0,8%
 
 23
 
@@ -511,7 +511,7 @@ D
 
 D
 
-52,2%
+52,3%
 
 0,2%
 
@@ -549,25 +549,25 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3206.webp)Господство льдау 13 из 25](https://boostmlbb.ru/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Господство льдау 14 из 25](https://boostmlbb.ru/items/dominance-ice.html)
 -   [![](/images/mlbb/items/3204.webp)Оракулу 8 из 25](https://boostmlbb.ru/items/oracle.html)
 -   [![](/images/mlbb/items/2212.webp)Штормовой поясу 7 из 25](https://boostmlbb.ru/items/thunder-belt.html)
 -   [![](/images/mlbb/items/3212.webp)Наплечник наказанияу 6 из 25](https://boostmlbb.ru/items/chastise-pauldron.html)
--   [![](/images/mlbb/items/3203.webp)Древняя кирасау 5 из 25](https://boostmlbb.ru/items/antique-cuirass.html)
 -   [![](/images/mlbb/items/2208.webp)Крылья королевыу 4 из 25](https://boostmlbb.ru/items/queens-wings.html)
+-   [![](/images/mlbb/items/3109.webp)Мимолетное времяу 4 из 25](https://boostmlbb.ru/items/fleeting-time.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 9 и «Исцеление» у 5. Эмблема танка у 14, эмблема поддержки у 6.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 9 и «Исцеление» у 5. Эмблема танка у 12, эмблема поддержки у 8.
 
 ## Кого брать в соло
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/minotaur.webp)Минотавр54,9%](https://boostmlbb.ru/heroes/minotaur.html)
-2.  [![](/images/heroes/khufra.webp)Хуфра54,7%](https://boostmlbb.ru/heroes/khufra.html)
-3.  [![](/images/heroes/edith.webp)Эдит54,3%](https://boostmlbb.ru/heroes/edith.html)
-4.  [![](/images/heroes/hilda.webp)Хильда53,7%](https://boostmlbb.ru/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Атлас53,1%](https://boostmlbb.ru/heroes/atlas.html)
-6.  [![](/images/heroes/johnson.webp)Джонсон51,8%](https://boostmlbb.ru/heroes/johnson.html)
+2.  [![](/images/heroes/khufra.webp)Хуфра54,9%](https://boostmlbb.ru/heroes/khufra.html)
+3.  [![](/images/heroes/edith.webp)Эдит54,2%](https://boostmlbb.ru/heroes/edith.html)
+4.  [![](/images/heroes/hilda.webp)Хильда53,6%](https://boostmlbb.ru/heroes/hilda.html)
+5.  [![](/images/heroes/atlas.webp)Атлас53,0%](https://boostmlbb.ru/heroes/atlas.html)
+6.  [![](/images/heroes/johnson.webp)Джонсон51,7%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Кто обыгрывает танков
 
@@ -577,14 +577,14 @@ D
 2.  [![](/images/heroes/silvanna.webp)Сильвана6 из 25](https://boostmlbb.ru/heroes/silvanna.html)
 3.  [![](/images/heroes/alucard.webp)Алукард5 из 25](https://boostmlbb.ru/heroes/alucard.html)
 4.  [![](/images/heroes/argus.webp)Аргус5 из 25](https://boostmlbb.ru/heroes/argus.html)
-5.  [![](/images/heroes/lolita.webp)Лолита5 из 25](https://boostmlbb.ru/heroes/lolita.html)
-6.  [![](/images/heroes/saber.webp)Сабер5 из 25](https://boostmlbb.ru/heroes/saber.html)
+5.  [![](/images/heroes/saber.webp)Сабер5 из 25](https://boostmlbb.ru/heroes/saber.html)
+6.  [![](/images/heroes/yin.webp)Инь5 из 25](https://boostmlbb.ru/heroes/yin.html)
 
 ## Частые вопросы
 
 Кто лучший танк в MLBB сейчас?
 
-Маша: тир S, 59,5% побед, бан в 58,7% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 16 декабря 2026 года.
+Маша: тир S, 59,5% побед, бан в 58,5% матчей Мифической славы за 7 дней. Следом идут Кармилла и Атлас. Данные на 17 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 
@@ -592,12 +592,12 @@ D
 
 Каких танков чаще всего банят?
 
-Маша (58,7%), Белерик (57,3%) и Кармилла (34,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Маша (58,5%), Белерик (57,2%) и Кармилла (34,8%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько танков в Mobile Legends?
 
-25 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Танк».
+25 из 134 героев на 17 декабря 2026 года. В списке все герои роли «Танк».
 
 Какие предметы чаще всего собирают на танках?
 
-В самой частой сборке героя чаще всего встречаются «Господство льда» (у 13 из 25), «Оракул» (у 8 из 25) и «Штормовой пояс» (у 7 из 25). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Господство льда» (у 14 из 25), «Оракул» (у 8 из 25) и «Штормовой пояс» (у 7 из 25). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

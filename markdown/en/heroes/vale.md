@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.18% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#28**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#26**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#26**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+1.  **50.7%**![](/images/ranks/Epic.webp)Epic
 2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1burst, pick-offBuild 2controlBuild 3anti burst
 
 ### Mid · burst, pick-off
 
-11,990 gold · patch 2.2.23
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · control
 
-11,990 gold · patch 2.2.23
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-11,970 gold · patch 2.2.23
+11,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -238,7 +238,7 @@ Passive
 
 ### Windtalk
 
-Vale gains 1 stack of Windtalk each time he gets a kill or an assist that increases his Movement Speed by 8. This effect can stack up to 10 times.
+Vale gains 1 stack of Windtalk for each enemy hero kill or assist. Each stack grants 8 Movement Speed, up to 10 stacks.
 
 Skill 1
 
@@ -254,7 +254,9 @@ Skill 2
 
 Cooldown **12 Mana Cost: 70 s**
 
-Vale sends a whirlwind in the target direction, dealing 350 (+1 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s (each enemy can only be knocked airborne 1 time). When the whirlwind reaches its destination, it will remain for 1.6s while continuously dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in range.
+Vale sends a whirlwind in the target direction, dealing 350 (+1 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. Each enemy can only be knocked airborne 1 time(s).
+
+When the whirlwind reaches its destination, it will remain for 1.6s while continuously dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in range.
 
 Ultimate
 
@@ -262,9 +264,11 @@ Ultimate
 
 Cooldown **36 Mana Cost: 120 s**
 
-Vale summons a windstorm at the target location, dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in the area and slowing them by 20% while continuously pulling them into its center. After 1s, the windstorm will explode, dealing 900 (+2.4 Total Magic Power) Magic Damage.
+Vale summons a windstorm at the target location, dealing a total of 150 (+0.3 Total Magic Power) Magic Damage to enemies in the area and slowing them by 20% while continuously pulling them into its center.
 
-The remaining whirlwinds will also be pulled into the center.
+After 1s, the windstorm explodes, dealing 900 (+2.4 Total Magic Power) Magic Damage to enemies in the area.
+
+The remaining whirlwinds also pull enemies toward the windstorm's center.
 
 ## Vale patch history
 
@@ -295,7 +299,7 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 ### Who counters Vale
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Vale counters
 
@@ -305,10 +309,10 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.2%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.4%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.3%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Vale skins
 
@@ -319,6 +323,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Vale story
 
 > Heir to Wind Fort, wind mage
+
+The King of Wind Fort, awaiting the day he and his best friend fulfill their vow.
 
 A magician of Wind Fort and the only genius in the entire family who can change the form of wind magic at will. Once a close friend of Valir of Fire Throat. After the changes in the Land of Fire and Valir left his hometown, Vale has always adhered to the agreement he made with him, waiting for his return.
 
@@ -334,7 +340,7 @@ As time went on, the day of The pact was coming soon. Vale's magical abilities t
 
 Who counters Vale in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Silvanna.
+Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Floryn.
 
 How do you play Vale?
 
@@ -342,7 +348,7 @@ Level "Wind Blade" first and take the ultimate whenever it is available. Stronge
 
 What is Vale’s win rate right now?
 
-49.18% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 16 December 2026.
+49.22% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Vale play?
 
@@ -350,11 +356,11 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier D, #121 of 133 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.2%.
+Tier D, #121 of 134 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.2%.
 
 What is the best build for Vale?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.41% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Divine Glaive first win 55.37% of matches.
 
 When was Vale last changed?
 

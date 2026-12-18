@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.30% win rate, tier A."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 50.34% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.8%
+1.7%
 
 Ban rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#24**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#7**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#5**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.6%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+1.  **51.8%**![](/images/ranks/Epic.webp)Epic
+2.  **51.6%**![](/images/ranks/Legend.webp)Legend
 3.  **52.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Zetian build
 
-Build 1control, cooldownBuild 2damageBuild 3control, utility
+Build 1control, cooldownBuild 2damageBuild 3control, utilityBuild 4standard
 
 ### Mid · control, cooldown
 
-12,040 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · damage
 
-12,240 gold · patch 2.2.23
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · control, utility
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -193,6 +193,42 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Mid · standard
+
+12,090 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Zetian
 
@@ -316,10 +352,10 @@ Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage out
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+2.2%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/gusion.webp)Gusion+1.2%](https://boostmlbb.ru/en/heroes/gusion.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.7%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Saber+1.1%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Zetian skins
 
@@ -409,7 +445,7 @@ Level "Phoenix Strike" first and take the ultimate whenever it is available. Eve
 
 What is Zetian’s win rate right now?
 
-50.30% at Mythical Glory over the last 7 days and 50.72% across all ranks over 30 days, as of 16 December 2026.
+50.34% at Mythical Glory over the last 7 days and 50.77% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Zetian play?
 
@@ -417,11 +453,11 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier A, #24 of 133 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.1% of matches (banned in 3.6%) and wins 50.3%.
+Tier A, #24 of 134 heroes and #7 among mages. In professional games over the last month Zetian is picked or banned in 30.1% of them; at Mythical Glory over 7 days the hero is in the draft of 21.0% of matches (banned in 3.6%) and wins 50.3%.
 
 What is the best build for Zetian?
 
-A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.64% of matches.
+A full build: Magic Boots, Glowing Wand, Fleeting Time, Lightning Truncheon, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 57.72% of matches.
 
 When was Zetian last changed?
 

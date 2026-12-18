@@ -46,17 +46,18 @@ Holy Crystal
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/harith.webp)Харит54,9%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/harith.webp)Харит55,0%](https://boostmlbb.ru/heroes/harith.html#build)
 -   [![](/images/heroes/novaria.webp)Новария53,6%](https://boostmlbb.ru/heroes/novaria.html#build)
--   [![](/images/heroes/karina.webp)Карина56,4%](https://boostmlbb.ru/heroes/karina.html#build)
--   [![](/images/heroes/gusion.webp)Госсен54,7%](https://boostmlbb.ru/heroes/gusion.html#build)
--   [![](/images/heroes/kadita.webp)Кадита57,2%](https://boostmlbb.ru/heroes/kadita.html#build)
--   [![](/images/heroes/aamon.webp)Эймон53,8%](https://boostmlbb.ru/heroes/aamon.html#build)
--   [![](/images/heroes/joy.webp)Джой52,5%](https://boostmlbb.ru/heroes/joy.html#build)
--   [![](/images/heroes/odette.webp)Одетта57,7%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис57,8%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/zhask.webp)Заск58,2%](https://boostmlbb.ru/heroes/zhask.html#build)
--   [![](/images/heroes/change.webp)Чан'Э56,0%](https://boostmlbb.ru/heroes/change.html#build)
+-   [![](/images/heroes/karina.webp)Карина56,5%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/gusion.webp)Госсен55,0%](https://boostmlbb.ru/heroes/gusion.html#build)
+-   [![](/images/heroes/kadita.webp)Кадита57,4%](https://boostmlbb.ru/heroes/kadita.html#build)
+-   [![](/images/heroes/aamon.webp)Эймон53,9%](https://boostmlbb.ru/heroes/aamon.html#build)
+-   [![](/images/heroes/joy.webp)Джой52,6%](https://boostmlbb.ru/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Одетта55,9%](https://boostmlbb.ru/heroes/odette.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис57,3%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/zhask.webp)Заск57,6%](https://boostmlbb.ru/heroes/zhask.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э55,9%](https://boostmlbb.ru/heroes/change.html#build)
+-   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## Изменения в патчах
 
@@ -92,4 +93,4 @@ Holy Crystal
 
 Каким героям собирать предмет «Священный кристалл»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Харит, Новария, Карина, Госсен, Кадита и Эймон.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Харит, Новария, Карина, Госсен, Кадита и Эймон.

@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,22% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№101**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№24**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№100**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -77,10 +77,10 @@ D
 
 ### С кем Джулиан выигрывает чаще
 
--   [![](/images/heroes/sora.webp)Сора+1,7%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,5%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Другие бойцы этой линии
 
@@ -88,11 +88,11 @@ D
 
 ## Сборка на Джулиана
 
-Сборка 1взрывной уронСборка 2стандартСборка 3ловляСборка 4вампиризм, урон
+Сборка 1взрывной уронСборка 2стандартСборка 3ловляСборка 4вампиризм
 
 ### Опыт · взрывной урон
 
-11 780 золота · патч 2.2.23
+11 780 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -122,7 +122,7 @@ D
 
 ### Лес · стандарт
 
-11 620 золота · патч 2.2.23
+11 620 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -158,7 +158,7 @@ D
 
 ### Мид · ловля
 
-11 070 золота · патч 2.2.23
+11 070 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -192,16 +192,16 @@ D
 
 Вспышка
 
-### Лес · вампиризм, урон
+### Опыт · вампиризм
 
-10 650 золота · патч 2.2.23
+10 850 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -209,24 +209,24 @@ D
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Проворность
+    Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Опытный охотник
+    Кровавое пиршество
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Возмездие
+Месть
 
 ## Как играть за Джулиана
 
@@ -326,10 +326,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sora.webp)Сора+1,7%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,6%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,5%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Джулиана
 
@@ -341,7 +341,7 @@ D
 
 > Я — больше, чем оружие.
 
-Ворон-убийца из Церкви света, юнец, который ищет свой дом...
+Юный убийца из числа Воронов Церкви Света. Он ищет место, которое сможет назвать домом.
 
 Десять лет назад зимней ночью на крепость Гильдии вольных кузнецов обрушилась снежная буря.
 
@@ -449,7 +449,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,22% в Мифической славе за последние 7 дней и 49,74% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,21% в Мифической славе за последние 7 дней и 49,69% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,8 +457,8 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 101-е место из 133 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,3%) и выигрывает 49,2%.
+Тир D, 100-е место из 134 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,3%) и выигрывает 49,2%.
 
 Какая сборка на Джулиана лучшая?
 
-Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 52,10% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,92% матчей.

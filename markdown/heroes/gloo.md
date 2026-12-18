@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,76% побед, тир B."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,78% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -25,11 +25,11 @@ B
 
 Баны
 
-31,2%
+31,1%
 
 Мифическая слава, 7 дней
 
--   [**№29**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№8**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -88,7 +88,7 @@ B
 
 ### Опыт · стандарт
 
-10 830 золота · патч 2.2.23
+10 830 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -124,7 +124,7 @@ B
 
 ### Роум · Поощрение, живучесть
 
-11 140 золота · патч 2.2.23
+11 140 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ B
 
 ### Опыт · против физического урона
 
-11 070 золота · патч 2.2.23
+11 070 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -243,9 +243,9 @@ B
 
 ### Липко, липко
 
-Навыки Глу накладывают на врагов заряд "Липкости" при попадании, снижая их скорость передвижения на 4% на 6 сек. (до 5 зарядов).
+При попадании навыки Глу накладывают на врагов заряд "Липкости" и замедляют их на 4% на 6 сек. (макс. зарядов: 5). При максимальном количестве зарядов "Липкость" непрерывно раскрывает местоположение цели.
 
-Каждый заряд "Липкости" на атакующем враге снижает наносимый им урон по Глу на 3%.
+Каждый заряд "Липкости" на атакующем снижает наносимый им урон по Глу на 3%.
 
 1-й навык
 
@@ -328,16 +328,16 @@ B
 
 ### Кого контрит Глу
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### С кем Глу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zilong.webp)Зилонг+3,0%](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,5%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/aldous.webp)Алдос+2,3%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/zilong.webp)Зилонг+2,9%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,2%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Глу
 
@@ -415,7 +415,7 @@ B
 
 Какой процент побед у Глу сейчас?
 
-50,76% в Мифической славе за последние 7 дней и 51,70% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,78% в Мифической славе за последние 7 дней и 51,74% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -423,11 +423,11 @@ B
 
 Стоит ли брать Глу в текущей мете?
 
-Тир B, 29-е место из 133 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 38,1% матчей (бан 31,2%) и выигрывает 50,8%.
+Тир B, 29-е место из 134 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 38,0% матчей (бан 31,1%) и выигрывает 50,8%.
 
 Какая сборка на Глу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Проклятый шлем», «Пылающий жезл», «Оракул», «Древняя кираса» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Пылающий жезл» и «Оракул» выигрывают 57,58% матчей.
+Полная сборка: «Сапоги-скороходы», «Проклятый шлем», «Пылающий жезл», «Оракул», «Древняя кираса» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Благословение природы» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Пылающий жезл» и «Оракул» выигрывают 57,56% матчей.
 
 Когда последний раз меняли Глу?
 

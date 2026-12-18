@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.47% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.2%
+1.3%
 
 Ban rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#72**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#16**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#16**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#16**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,27 +72,27 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Gusion
 
--   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.2%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.2%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.3%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.1%](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 ## Gusion build
 
-Build 1burstBuild 2burstBuild 3early gameBuild 4damage
+Build 1burstBuild 2burstBuild 3early gameBuild 4standard
 
 ### Jungle · burst
 
-11,850 gold · patch 2.2.23
+11,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -128,7 +128,7 @@ Retribution
 
 ### Mid · burst
 
-12,040 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -164,7 +164,7 @@ Petrify
 
 ### Jungle · early game
 
-11,440 gold · patch 2.2.23
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -198,41 +198,41 @@ Assassin
 
 Retribution
 
-### Roam · damage
+### Jungle · standard
 
-10,840 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Support
+Assassin
 
 -   ![](/images/mlbb/talents/1211.webp)
 
     Fatal
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Festival of Blood
+    Master Assassin
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Focusing Mark
+    Lethal Ignition
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20030.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Inspire
+Retribution
 
 ## How to play Gusion
 
@@ -285,7 +285,9 @@ Passive
 
 ### Dagger Specialist
 
-Each skill cast adds a rune to Gusion's dagger (stacks up to 4 times). Each stack enhances Gusion's next Basic Attack to deal additional damage equal to 3% of the target's Max HP and recover 50 (+0.25 Total Magic Power) HP for himself.
+Each skill cast adds a rune to Gusion's dagger (up to 4 stacks).
+
+Each stack enhances Gusion's next Basic Attack to deal extra damage equal to 3% of the target's Max HP. The attack also recovers 50 (+0.25 Total Magic Power) HP for Gusion per stack.
 
 Skill 1
 
@@ -295,7 +297,9 @@ Cooldown **9 Mana Cost: 50 s**
 
 Gusion throws a dagger in the target direction, dealing 200 (+0.5 Total Magic Power) Magic Damage to the first enemy hit and marking them.
 
-**Use Again:** Gusion moves behind the marked enemy, dealing 200 (+1 Total Magic Power) Magic Damage to them. This skill cannot be interrupted while Gusion is moving behind the marked enemy.
+**Use Again:** Gusion moves behind the marked enemy, dealing 200 (+1 Total Magic Power) Magic Damage to them.
+
+This skill cannot be interrupted while Gusion is moving behind the marked enemy.
 
 Skill 2
 
@@ -303,7 +307,7 @@ Skill 2
 
 Cooldown **9 Mana Cost: 60 s**
 
-Gusion throws a volley of daggers in the target direction, each dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies hit and slowing them by 6% for 2s (when hit by multiple daggers, the slow effect can stack up to 30%).
+Gusion throws a volley of daggers forward, each dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies hit and slowing them by 6% for 2s (when hit by multiple daggers, the slow effect can stack up to 30%).
 
 **Use Again:** Gusion recalls the daggers, each dealing 65 (+0.4 Total Magic Power) Magic Damage to enemies in its path.
 
@@ -313,7 +317,7 @@ Ultimate
 
 Cooldown **24 Mana Cost: 100 s**
 
-Gusion dashes to the target location, resetting the cooldowns of Sword Spike and Shadowblade Slaughter. If Shadowblade Slaughter was cast once before the reset, Gusion can throw another five daggers on his next Shadowblade Slaughter cast, and recall a total of ten daggers afterward.
+Gusion dashes to the target location, resetting the cooldowns of Sword Spike and Shadowblade Slaughter. If Shadowblade Slaughter was cast once before the reset, Gusion can throw another 5 daggers on his next Shadowblade Slaughter cast, and recall a total of 10 daggers afterward.
 
 **Use Again:** Gusion dashes a short distance in the target direction.
 
@@ -327,7 +331,7 @@ Gusion has not changed on the live server since November 4, 2025.
 
 ### Who counters Gusion
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Gusion counters
 
@@ -337,10 +341,10 @@ Gusion has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Zhask+1.2%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Lylia+1.2%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Zetian+1.2%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.5%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.3%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.1%](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gusion skins
 
@@ -352,7 +356,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I'm bound by nothing - be it family or destiny.
 
-Rebellious son of House Paxley.
+Born into a family of mages, this gifted young man chose steel over spells and set out on a journey with a shortsword.
 
 House Paxley ruled over Castle Aberleen in the south of Moniyan. Generations of the house had guarded these areas for the Moniyan Empire, defending against the invasion of the Abyss.
 
@@ -406,7 +410,7 @@ Aamon thought to himself as he watched Gusion walk away: "What I can do is to gi
 
 Who counters Gusion in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Yve, Valir, X.Borg and Natalia.
+Over the last 30 days the toughest opponents are Aamon, Yve, Valir, Natalia and X.Borg.
 
 How do you play Gusion?
 
@@ -414,7 +418,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 16 December 2026.
+48.45% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Gusion play?
 
@@ -422,8 +426,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #72 of 133 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.5% of matches (banned in 2.1%) and wins 48.5%.
+Tier D, #71 of 134 heroes and #15 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.6% of matches (banned in 2.1%) and wins 48.5%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.68% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 55.00% of matches.

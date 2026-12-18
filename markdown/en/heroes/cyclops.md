@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.37% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.39% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#91**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#21**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#20**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.1%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Cyclops build
 
-Build 1cooldownBuild 2standardBuild 3anti burst, control
+Build 1cooldownBuild 2standardBuild 3anti burst, controlBuild 4standard
 
 ### Mid · cooldown
 
-11,080 gold · patch 2.2.23
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Jungle · standard
 
-12,030 gold · patch 2.2.23
+12,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Mid · anti burst, control
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -193,6 +193,42 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Mid · standard
+
+11,830 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Cyclops
 
@@ -246,7 +282,7 @@ Skill 1
 
 Cooldown **7.5 Mana Cost: 50 s**
 
-Cyclops casts two Stardust Disks in the target direction, each dealing 240 (+0.6 Total Magic Power) Magic Damage to enemies in its path.
+Cyclops casts 2 Stardust Disks in the target direction, each dealing 240 (+0.6 Total Magic Power) Magic Damage to enemies in its path.
 
 Skill 2
 
@@ -256,9 +292,7 @@ Cooldown **14 Mana Cost: 60 s**
 
 Cyclops conjures Starlit Spheres around himself, gaining 50% Movement Speed that decays over 2s.
 
-The Starlit Spheres automatically seek and attack nearby enemies (prioritizing enemy heroes), and explode on contact to deal 200 (+0.65 Total Magic Power) Magic Damage.
-
-Subsequent hits on the same target deal reduced damage.
+The Starlit Spheres automatically seek and attack nearby enemies (prioritizing enemy heroes), and explode on contact to deal 200 (+0.65 Total Magic Power) Magic Damage. Subsequent hits on the same target deal reduced damage.
 
 Ultimate
 
@@ -266,7 +300,7 @@ Ultimate
 
 Cooldown **26 Mana Cost: 60 s**
 
-Cyclops creates a Planetary Sphere that tracks the target enemy hero or creep, dealing 500 (+1.2 Total Magic Power) Magic Damage and immobilizing them for 0.75-1.5s (scales with Planetary Sphere's travel distance).
+Cyclops creates a Planetary Sphere that tracks the target enemy hero or creep, dealing 500 (+1.2 Total Magic Power) Magic Damage and immobilizing them for 0.75 - 1.5s (scales with Planetary Sphere's travel distance).
 
 ## Cyclops patch history
 
@@ -306,10 +340,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/novaria.webp)Novaria+2.7%](https://boostmlbb.ru/en/heroes/novaria.html)
--   [![](/images/heroes/vale.webp)Vale+2.6%](https://boostmlbb.ru/en/heroes/vale.html)
--   [![](/images/heroes/nana.webp)Nana+2.3%](https://boostmlbb.ru/en/heroes/nana.html)
--   [![](/images/heroes/zetian.webp)Zetian+2.2%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/novaria.webp)Novaria+2.5%](https://boostmlbb.ru/en/heroes/novaria.html)
+-   [![](/images/heroes/vale.webp)Vale+2.4%](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/kagura.webp)Kagura+2.1%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/zhask.webp)Zhask+2.1%](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## Cyclops skins
 
@@ -319,7 +353,7 @@ Win rate gain with this hero on the team, 30 days.
 
 ## Cyclops story
 
-A celestial traveler in the universe.
+A one-eyed alien Mage who relentlessly pursues powerful foes with starlight, determined to defeat them all.
 
 To the far east of the Land of Dawn, lies the unexplored Land of the Giants, home to Cyclops, a one-eyed dwarf-giant, with a surprisingly tiny frame. As Cyclops grew up, he turned out to be much different from other Giants, not only was he small in proportion, but also was he unique. As such, unlike the other Giants, he couldn't really rely on brute force.
 
@@ -341,7 +375,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.37% at Mythical Glory over the last 7 days and 51.81% across all ranks over 30 days, as of 16 December 2026.
+51.39% at Mythical Glory over the last 7 days and 51.79% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -349,11 +383,11 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #91 of 133 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.5%) and wins 51.4%.
+Tier D, #91 of 134 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.5%) and wins 51.4%.
 
 What is the best build for Cyclops?
 
-A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.55% of matches.
+A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.59% of matches.
 
 When was Cyclops last changed?
 

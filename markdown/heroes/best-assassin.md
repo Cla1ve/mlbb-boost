@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 16 декабря
+29 героев · Обновлено 17 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-8,0%
+7,9%
 
 [
 
@@ -155,13 +155,13 @@ S
 
 ](https://boostmlbb.ru/items/hunter-strike.html)[
 
-![](/images/mlbb/items/3013.webp)
+![](/images/mlbb/items/2014.webp)
 
-Трезубец
+Пронзающий небеса
 
 
 
-](https://boostmlbb.ru/items/sea-halberd.html)[
+](https://boostmlbb.ru/items/sky-piercer.html)[
 
 ![](/images/mlbb/items/3001.webp)
 
@@ -209,7 +209,7 @@ S
 
 82,7%
 
-71,2%
+71,1%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 47,9%
 
-76,3%
+76,5%
 
 3
 
@@ -235,9 +235,9 @@ S
 
 1,3%
 
-8,0%
+7,9%
 
-67,5%
+67,4%
 
 4
 
@@ -245,13 +245,13 @@ S
 
 A
 
-42,3%
+42,1%
 
 0,8%
 
 1,8%
 
-43,1%
+43,0%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-48,1%
+48,0%
 
 1,3%
 
 2,6%
 
-36,2%
+35,9%
 
 6
 
@@ -275,7 +275,7 @@ A
 
 49,1%
 
-2,3%
+2,2%
 
 4,7%
 
@@ -293,7 +293,7 @@ B
 
 3,6%
 
-19,3%
+19,4%
 
 8
 
@@ -319,7 +319,7 @@ C
 
 1,0%
 
-20,7%
+20,9%
 
 3,4%
 
@@ -333,7 +333,7 @@ C
 
 2,2%
 
-8,0%
+8,1%
 
 2,1%
 
@@ -349,9 +349,23 @@ C
 
 1,2%
 
-7,1%
+7,0%
 
 12
+
+[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+
+C
+
+48,0%
+
+0,8%
+
+0,7%
+
+3,8%
+
+13
 
 [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
@@ -361,11 +375,11 @@ D
 
 0,9%
 
-9,2%
+9,3%
 
 0,1%
 
-13
+14
 
 [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
@@ -377,21 +391,7 @@ C
 
 1,5%
 
-3,5%
-
-14
-
-[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
-
-C
-
-47,9%
-
-0,8%
-
-0,7%
-
-3,8%
+3,3%
 
 15
 
@@ -401,7 +401,7 @@ D
 
 48,5%
 
-1,2%
+1,3%
 
 2,1%
 
@@ -417,7 +417,7 @@ D
 
 0,9%
 
-2,0%
+2,1%
 
 0,8%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-51,5%
+51,4%
 
 0,9%
 
@@ -451,11 +451,25 @@ D
 
 19
 
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+50,1%
+
+0,4%
+
+0,8%
+
+0,8%
+
+20
+
 [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 D
 
-51,1%
+51,0%
 
 0,5%
 
@@ -463,7 +477,7 @@ D
 
 0,7%
 
-20
+21
 
 [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
@@ -477,35 +491,7 @@ D
 
 0,1%
 
-21
-
-[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
-
-D
-
-44,8%
-
-0,3%
-
-1,2%
-
-3,9%
-
 22
-
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-50,2%
-
-0,4%
-
-0,8%
-
-0,8%
-
-23
 
 [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
@@ -519,7 +505,7 @@ D
 
 0,0%
 
-24
+23
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
@@ -533,6 +519,20 @@ D
 
 —
 
+24
+
+[![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+
+D
+
+44,8%
+
+0,3%
+
+1,2%
+
+3,7%
+
 25
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
@@ -543,7 +543,7 @@ D
 
 0,4%
 
-0,6%
+0,7%
 
 —
 
@@ -553,11 +553,11 @@ D
 
 D
 
-49,8%
+49,7%
 
 0,3%
 
-1,4%
+1,5%
 
 —
 
@@ -581,13 +581,13 @@ D
 
 D
 
-41,9%
+41,8%
 
 0,5%
 
 0,2%
 
-0,3%
+0,2%
 
 29
 
@@ -608,7 +608,7 @@ D
 -   [![](/images/mlbb/items/3009.webp)Удар охотникау 10 из 29](https://boostmlbb.ru/items/hunter-strike.html)
 -   [![](/images/mlbb/items/2013.webp)Топор войныу 8 из 29](https://boostmlbb.ru/items/war-axe.html)
 -   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 7 из 29](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/3001.webp)Злобный рыку 7 из 29](https://boostmlbb.ru/items/malefic-roar.html)
+-   [![](/images/mlbb/items/3001.webp)Злобный рыку 6 из 29](https://boostmlbb.ru/items/malefic-roar.html)
 -   [![](/images/mlbb/items/3004.webp)Бесконечная битвау 5 из 29](https://boostmlbb.ru/items/endless-battle.html)
 -   [![](/images/mlbb/items/3007.webp)Клинок семи морейу 5 из 29](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 
@@ -618,10 +618,10 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/ling.webp)Линг53,5%](https://boostmlbb.ru/heroes/ling.html)
-2.  [![](/images/heroes/benedetta.webp)Бенедетта53,0%](https://boostmlbb.ru/heroes/benedetta.html)
+1.  [![](/images/heroes/ling.webp)Линг53,4%](https://boostmlbb.ru/heroes/ling.html)
+2.  [![](/images/heroes/benedetta.webp)Бенедетта52,9%](https://boostmlbb.ru/heroes/benedetta.html)
 3.  [![](/images/heroes/natalia.webp)Наталья52,4%](https://boostmlbb.ru/heroes/natalia.html)
-4.  [![](/images/heroes/hanzo.webp)Ханзо50,6%](https://boostmlbb.ru/heroes/hanzo.html)
+4.  [![](/images/heroes/hanzo.webp)Ханзо50,5%](https://boostmlbb.ru/heroes/hanzo.html)
 5.  [![](/images/heroes/saber.webp)Сабер50,4%](https://boostmlbb.ru/heroes/saber.html)
 6.  [![](/images/heroes/julian.webp)Джулиан50,2%](https://boostmlbb.ru/heroes/julian.html)
 
@@ -629,18 +629,18 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/x-borg.webp)Икс.Борг15 из 29](https://boostmlbb.ru/heroes/x-borg.html)
+1.  [![](/images/heroes/x-borg.webp)Икс.Борг14 из 29](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья7 из 29](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
-4.  [![](/images/heroes/yve.webp)Ив5 из 29](https://boostmlbb.ru/heroes/yve.html)
-5.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
-6.  [![](/images/heroes/diggie.webp)Дигги4 из 29](https://boostmlbb.ru/heroes/diggie.html)
+3.  [![](/images/heroes/yve.webp)Ив6 из 29](https://boostmlbb.ru/heroes/yve.html)
+4.  [![](/images/heroes/ixia.webp)Иксия5 из 29](https://boostmlbb.ru/heroes/ixia.html)
+5.  [![](/images/heroes/atlas.webp)Атлас4 из 29](https://boostmlbb.ru/heroes/atlas.html)
+6.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
 
 ## Частые вопросы
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 50,0% побед, бан в 82,7% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 16 декабря 2026 года.
+Хирара: тир S, 50,0% побед, бан в 82,7% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 17 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -648,11 +648,11 @@ D
 
 Каких убийц чаще всего банят?
 
-Хирара (82,7%), Нолан (47,9%) и Сабер (20,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (82,7%), Нолан (47,9%) и Сабер (20,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько убийц в Mobile Legends?
 
-29 из 133 героев на 16 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 134 героев на 17 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 

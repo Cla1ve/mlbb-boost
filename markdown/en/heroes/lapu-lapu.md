@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.16% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 47.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#86**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,19 +59,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+1.  **52.0%**![](/images/ranks/Epic.webp)Epic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -87,7 +87,7 @@ Build 1sustainBuild 2durabilityBuild 3durabilityBuild 4standard
 
 ### EXP · sustain
 
-10,950 gold · patch 2.2.23
+10,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Vengeance
 
 ### Jungle · durability
 
-11,260 gold · patch 2.2.23
+11,260 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -195,7 +195,7 @@ Retribution
 
 ### EXP · standard
 
-9,400 gold · patch 2.2.23
+9,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2004.webp)Fury Hammer](https://boostmlbb.ru/en/items/fury-hammer.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
@@ -287,7 +287,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Lapu-Lapu releases two boomerangs in the target direction, each boomerang dealing 140 (+0.5 Total Physical Attack) Physical Damage to enemies hit on its way out and back.
+Lapu-Lapu throws two boomerangs in the target direction. Each deals 130 (+0.5 Total Physical Attack) Physical Damage to enemies hit on its way out and back.
 
 Enemies hit by both boomerangs take 50% damage from the second hit.
 
@@ -340,20 +340,20 @@ New: Damage Dealt -6%
 
 ### Who counters Lapu-Lapu
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Who Lapu-Lapu counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Lapu-Lapu
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+2.6%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Sun+2.3%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/masha.webp)Masha+1.6%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/dori.webp)Dori+4.4%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.7%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+1.5%](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Lapu-Lapu skins
 
@@ -407,7 +407,7 @@ After this battle, the Moniyan invaders, who had lost their leader, were unable 
 
 Who counters Lapu-Lapu in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Hanabi, Vale, Argus and Popol and Kupa.
+Over the last 30 days the toughest opponents are Dori, Silvanna, Hanabi, Argus and Vale.
 
 How do you play Lapu-Lapu?
 
@@ -415,7 +415,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.16% at Mythical Glory over the last 7 days and 47.69% across all ranks over 30 days, as of 16 December 2026.
+47.17% at Mythical Glory over the last 7 days and 47.98% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -423,11 +423,11 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #86 of 133 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.2%.
+Tier D, #87 of 134 heroes and #27 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.2%.
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Dominance Ice and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.20% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Dominance Ice and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.69% of matches.
 
 When was Lapu-Lapu last changed?
 

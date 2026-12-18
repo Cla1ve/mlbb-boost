@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,52% побед, тир D."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,54% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№118**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№31**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№40**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -89,7 +89,7 @@ D
 
 ### Лес · взрывной урон
 
-12 160 золота · патч 2.2.23
+12 160 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -125,7 +125,7 @@ D
 
 ### Лес · вампиризм
 
-12 470 золота · патч 2.2.23
+12 470 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ D
 
 ### Опыт · живучесть
 
-11 590 золота · патч 2.2.23
+11 590 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -197,14 +197,14 @@ D
 
 ### Лес · стандарт
 
-12 100 золота · патч 2.2.23
+11 830 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Эмблема и таланты
 
@@ -212,17 +212,17 @@ D
 
 Обычная эмблема
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Разрыв
+    Ловкость
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Опытный охотник
+    Кровавое пиршество
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Квантовый заряд
+    Временное правление
 
 
 #### Заклинание
@@ -343,10 +343,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/tigreal.webp)Тигрил+1,9%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,3%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/kaja.webp)Кайя+1,2%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+2,0%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/chip.webp)Чип+1,4%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,2%](https://boostmlbb.ru/heroes/benedetta.html)
 
 ## Скины Алукарда
 
@@ -358,7 +358,7 @@ D
 
 > Демоны омоются своей кровью. Свет принадлежит праведным.
 
-Охотник на демонов, ненавидящий тьму.
+Охотник на демонов, на чьи плечи легло наследие так называемого мятежника. Он сражается из тени, чтобы защитить других.
 
 Последняя великая война — славное воспоминание для жителей Монийской империи. Могучий Орден Света вместе с Имперской пограничной стражей уничтожил демонические твердыни на перевале между Монийской империей и Бесплодными землями, отбросив нечисть в глубь Покинутых пустошей. Но для юного Алукарда война была лишь страшным воспоминанием о боли и горе. Второй полк его отца понёс тяжёлые потери из-за опрометчивого одиночного наступления. Отец Алукарда пропал в бою, и позже Орден Света объявил его погибшим.
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Алукарда сейчас?
 
-49,52% в Мифической славе за последние 7 дней и 49,31% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,54% в Мифической славе за последние 7 дней и 49,36% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -404,11 +404,11 @@ D
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир D, 118-е место из 133 героев и 40-е среди бойцов. В турнирах за последний месяц Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,1%) и выигрывает 49,5%.
+Тир D, 117-е место из 134 героев и 40-е среди бойцов. В турнирах за последний месяц Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,1%) и выигрывает 49,5%.
 
 Какая сборка на Алукарда лучшая?
 
-Полная сборка: «Прочные сапоги», «Удар охотника», «Бесконечная битва», «Клинок отчаяния», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Бесконечная битва» и «Клинок отчаяния» выигрывают 61,38% матчей.
+Полная сборка: «Прочные сапоги», «Удар охотника», «Бесконечная битва», «Клинок отчаяния», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Бесконечная битва» и «Клинок отчаяния» выигрывают 61,06% матчей.
 
 Когда последний раз меняли Алукарда?
 

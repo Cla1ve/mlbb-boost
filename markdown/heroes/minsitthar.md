@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,29% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,32% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№88**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,16 +59,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
@@ -87,7 +87,7 @@ D
 
 ### Опыт · урон
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-10 750 золота · патч 2.2.23
+10 750 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -159,7 +159,7 @@ D
 
 ### Роум · Маскировка
 
-10 600 золота · патч 2.2.23
+10 600 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -195,7 +195,7 @@ D
 
 ### Опыт · крит, урон
 
-10 880 золота · патч 2.2.23
+10 880 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
@@ -275,7 +275,7 @@ D
 
 ### Метка короля
 
-Базовые атаки и навыки Минситтара накладывают заряд метки короля, до 5 зарядов. При достижении максимального количества зарядов следующая атака взрывает все заряды метки короля, нанося физический урон в размере 400 (+0.06 Макс. ОЗ) от макс. ОЗ Минситтара и оглушая цель на 0.8 сек., а также одновременно исцеляя Минситтара на 400 (+0.06 Макс. ОЗ) единиц ОЗ. Может срабатывать только один раз каждые 6 сек. на одну и ту же цель.
+Базовые атаки и навыки Минситтара накладывают заряд метки короля, до 5 зарядов. При достижении максимального количества зарядов следующая атака взрывает все заряды метки короля, нанося физический урон в размере 300(+20\*Уровень героя) (+0.06 Макс. ОЗ) от макс. ОЗ Минситтара и оглушая цель на 0.8 сек., а также одновременно исцеляя Минситтара на 400 (+0.06 Макс. ОЗ) единиц ОЗ. Может срабатывать только один раз каждые 6 сек. на одну и ту же цель.
 
 1-й навык
 
@@ -334,7 +334,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Минситтара
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Минситтар
 
@@ -344,10 +344,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/balmond.webp)Бальмонд+1,6%](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/hylos.webp)Хилос+1,3%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/balmond.webp)Бальмонд+1,5%](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/karina.webp)Карина+1,3%](https://boostmlbb.ru/heroes/karina.html)
 
 ## Скины Минситтара
 
@@ -359,7 +359,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Пусть кровь моих врагов струится с моего копья!
 
-Принц Города Песков, невероятный воин
+Молодой король, что привел народ Махар-Пуры к победе над захватчиками.
 
 Я стояла под высокой крепостной стеной — это был лишь ещё один день в обыденной жизни незаметной служанки.
 
@@ -431,7 +431,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Минситтара в MLBB?
 
-За последние 30 дней Минситтара чаще всего обыгрывают Фрейя, Фовиус, Мартис, Харит и Кэрри.
+За последние 30 дней Минситтара чаще всего обыгрывают Фовиус, Фрейя, Мартис, Харит и Кэрри.
 
 Как играть за Минситтара?
 
@@ -439,7 +439,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Минситтара сейчас?
 
-52,29% в Мифической славе за последние 7 дней и 52,62% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,32% в Мифической славе за последние 7 дней и 52,67% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -447,11 +447,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 88-е место из 133 героев и 28-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,9%) и выигрывает 52,3%.
+Тир D, 89-е место из 134 героев и 29-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,9%) и выигрывает 52,3%.
 
 Какая сборка на Минситтара лучшая?
 
-Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,81% матчей.
+Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 60,01% матчей.
 
 Когда последний раз меняли Минситтара?
 

@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.33% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.34% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-61.6%
+61.5%
 
 Mythical Glory, 7 days
 
--   [**#32**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#8**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.9%**![](/images/ranks/Legend.webp)Legend
+1.  **53.9%**![](/images/ranks/Epic.webp)Epic
+2.  **55.6%**![](/images/ranks/Legend.webp)Legend
 3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Sun build
 
-Build 1standardBuild 2standardBuild 3durabilityBuild 4durability
+Build 1standardBuild 2standardBuild 3durabilityBuild 4standard
 
 ### EXP · standard
 
-10,880 gold · patch 2.2.23
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Jungle · standard
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### EXP · durability
 
-11,130 gold · patch 2.2.23
+11,130 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,16 +194,16 @@ Fighter
 
 Vengeance
 
-### Roam · durability
+### Roam · standard
 
-10,390 gold · patch 2.2.23
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
@@ -219,16 +219,16 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Quantum Charge
+    Temporal Reign
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20050.webp)
+![](/images/mlbb/spells/20040.webp)
 
-Revitalize
+Sprint
 
 ## How to play Sun
 
@@ -278,9 +278,11 @@ Passive
 
 ### Simian God
 
-Enemies hit by Sun or his Doppelgangers will have their Physical Defense reduced by 5% (stacks up to 6 times). Sun recovers HP equal to 75 plus 15% of the Doppelganger's Physical Attack each time a Doppelganger deals damage.
+Enemies hit by Sun or his Doppelganger have their Physical Defense reduced by 5% per stack (up to 6 stacks).
 
-Sun or his Doppelgangers' Basic Attacks deal 65 extra damage to creeps.
+Each time the Doppelganger's attack hits, Sun recovers 75 (+ 15% Doppelganger's Physical Attack) HP.
+
+Basic Attacks from Sun and his Doppelganger deal 65 extra damage to creeps.
 
 Skill 1
 
@@ -290,7 +292,7 @@ Cooldown **6.5 Mana Cost: 70 s**
 
 Sun hurls his Golden Staff in the target direction, dealing 280 (+0.4 Total Physical Attack) Physical Damage to enemies in its path.
 
-Upon hitting an enemy hero or creep, or upon reaching maximum range, the Golden Staff transforms into a Doppelganger that pursues enemies. The Doppelganger inherits Sun's attributes, deals 60% of Sun's damage, and takes 150% damage for 5s.
+Upon hitting an enemy hero or creep, or upon reaching maximum range, the Golden Staff transforms into a Doppelganger that pursues enemies. The Doppelganger inherits Sun's attributes, deals 35% of Sun's damage, and takes 180% damage for 5s.
 
 This skill shares its level and cooldown with Swift Exchange.
 
@@ -302,9 +304,9 @@ Cooldown **6.5 Mana Cost: 70 s**
 
 Sun hurls his Golden Staff in the target direction, dealing 280 (+0.4 Total Physical Attack) Physical Damage to enemies in its path.
 
-He conjures a Doppelganger at his location that inherits his attributes, deals 60% damage, and takes 150% damage for 5s.
+He leaves a Doppelganger at his location to confuse enemies. It inherits his attributes, deals 35% of his damage, and takes 180% of the damage normally taken by Sun. It lasts 5s.
 
-Sun transforms into the Golden Staff and becomes concealed, reappearing at its maximum range.
+Sun becomes concealed and travels along the Golden Staff's path, reappearing at its final location.
 
 Skill 3
 
@@ -312,7 +314,9 @@ Skill 3
 
 Cooldown **5 Mana Cost: 40 s**
 
-Sun commands his Doppelgangers to strike at the target enemy with him, dealing 270 (+0.4 Total Physical Attack) Physical Damage and slowing the target and enemies behind them by 25% (can be stacked) for 1.5s. This counts as Basic Attack damage and can trigger Attack Effects but cannot Crit.
+Sun commands his Doppelganger(s) to attack the target enemy with him, dealing 270 (+0.6 Total Physical Attack) Physical Damage and slowing the target and enemies behind them by 25%. The slow can stack and lasts 1.5s.
+
+This counts as Basic Attack damage and can trigger Attack Effects, but cannot Crit.
 
 Ultimate
 
@@ -320,7 +324,7 @@ Ultimate
 
 Cooldown **32 s**
 
-Sun summons a Doppelganger that inherits his attributes, deals 80% damage, and takes 120% damage for 8s.
+Sun summons a Doppelganger that inherits his attributes, deals 50% damage, and takes 120% damage for 8s.
 
 ## Sun patch history
 
@@ -383,20 +387,20 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who counters Sun
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 ### Who Sun counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Sun
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/x-borg.webp)X.Borg+2.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/balmond.webp)Balmond+2.4%](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
--   [![](/images/heroes/balmond.webp)Balmond+2.3%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/cici.webp)Cici+2.3%](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## Sun skins
 
@@ -407,6 +411,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Sun story
 
 > The immortal Monkey King, resolute and unyielding like the mountain that bore him.
+
+An ancient monkey born of stone who awoke from ages of oblivion, eventually finding enlightenment and receiving his name.
 
 Sun, the immortal mountain spirit born from a magical stone, roamed freely between heaven and earth until one day, when the cries of a group of pandas caught his attention. It was from them that he learned the existence of death. While confused by this sudden revelation, he was mistaken by the pandas for the deity of the mountain. In particular, a small panda named Li Li became infatuated with Sun and devoted his days to picking peaches for the Monkey King. But when a flash flood struck the panda village one day, Li Li was lost to the torrents while looking for peaches. Sun arrived too late, and despite the pleas of the other pandas, he did not have the ability to bring his friend back from the dead. It was then that Sun experienced loss for the first time. Unable to comprehend his grief, he fell into a deep slumber. Millennia passed, and many more would have passed by had Sun not been awakened by a battle between dragons. After slaying the Black Dragon and unknowingly saving the Cadia Riverlands, he asked the Silver Dragon about immortality and finding one's purpose. Instead of the answer he sought, the dragon gave him the name Sun and the task of being the guardian of the land. But what does that entail? Sun was once again lost in thought...
 
@@ -486,7 +492,7 @@ Sometimes, Sun would still get lost in thought, not realizing whether a few mome
 
 Who counters Sun in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Harley, Diggie, Saber and Layla.
+Over the last 30 days the toughest opponents are Jawhead, Harley, Saber, Diggie and Layla.
 
 How do you play Sun?
 
@@ -494,7 +500,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.33% at Mythical Glory over the last 7 days and 53.92% across all ranks over 30 days, as of 16 December 2026.
+52.34% at Mythical Glory over the last 7 days and 53.81% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Sun play?
 
@@ -502,11 +508,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 133 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.6% of matches (banned in 61.6%) and wins 52.3%.
+Tier B, #32 of 134 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.5% of matches (banned in 61.5%) and wins 52.3%.
 
 What is the best build for Sun?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 59.95% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 60.00% of matches.
 
 When was Sun last changed?
 

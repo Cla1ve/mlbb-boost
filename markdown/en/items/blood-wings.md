@@ -43,15 +43,15 @@ Parts cost 1,640, assembly adds 460 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora56.5%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/valentina.webp)Valentina52.4%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/yve.webp)Yve53.0%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/vexana.webp)Vexana49.7%](https://boostmlbb.ru/en/heroes/vexana.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda52.9%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/aurora.webp)Aurora55.5%](https://boostmlbb.ru/en/heroes/aurora.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa53.0%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
--   [![](/images/heroes/faramis.webp)Faramis57.8%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Vale54.1%](https://boostmlbb.ru/en/heroes/vale.html#build)
--   [![](/images/heroes/nana.webp)Nana52.5%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/selena.webp)Selena55.8%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina52.3%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/yve.webp)Yve52.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora55.4%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa53.2%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda53.3%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.3%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Vale54.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
+-   [![](/images/heroes/nana.webp)Nana52.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -77,4 +77,4 @@ What does Blood Wings give?
 
 Which heroes build Blood Wings?
 
-It is in the popular ranked builds of 10 heroes, among them Eudora, Valentina, Yve, Vexana, Mathilda and Aurora.
+It is in the popular ranked builds of 10 heroes, among them Eudora, Selena, Valentina, Yve, Aurora and Pharsa.

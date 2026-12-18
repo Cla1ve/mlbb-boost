@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,09% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,15% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -29,7 +29,7 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№16**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№16**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -58,19 +58,19 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -86,7 +86,7 @@ A
 
 ### Опыт · стандарт
 
-11 140 золота · патч 2.2.23
+11 140 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -122,7 +122,7 @@ A
 
 ### Опыт · вампиризм
 
-10 390 золота · патч 2.2.23
+10 390 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -158,7 +158,7 @@ A
 
 ### Опыт · против физического урона, живучесть
 
-10 490 золота · патч 2.2.23
+10 490 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -237,9 +237,9 @@ A
 
 ### Сияние
 
-При каждом получении урона Уранус получает заряд "Сияния". Каждый заряд восстанавливает 1.2-11.2 ОЗ (увеличивается с уровнем) кажд. 0.8 сек. в течение 10 сек., максимум 20 зар.
+Каждый раз, когда Урануса атакуют, он получает 1 заряд "Сияния" (максимум зарядов: 20). Каждый заряд действует 10 сек. и восстанавливает 1.2-11.2 ОЗ каждые 0.8 сек. (объем восстановления увеличивается с уровнем).
 
-Базовые атаки Урануса наносят (+0.8 общей физической атаки) (+4-8 × заряды "Сияния") магического урона (увеличивается с уровнем).
+Базовые атаки Урануса наносят (+0.8 общей физической атаки) единиц магического урона плюс 4-8 единиц магического урона за каждый заряд "Сияния" (урон за заряд увеличивается с уровнем).
 
 1-й навык
 
@@ -247,7 +247,7 @@ A
 
 Перезарядка **4 Mana Cost: 60 с**
 
-Уранус высвобождает 2 энергетических лезвия, которые вращаются вокруг него, нанося 155 (+0.3 общей магической силы) (+6 × заряды "Сияния") магического урона пораженным врагам и замедляя их на 30% в течение 2 сек.
+Уранус высвобождает 2 энергетических лезвия, которые вращаются вокруг него, нанося 140 (+0.6 общей магической силы) (+6 \* заряды "Сияния") единиц магического урона пораженным врагам и замедляя их на 30% в течение 2 сек.
 
 Каждое лезвие может нанести урон одной и той же цели только один раз.
 
@@ -257,9 +257,9 @@ A
 
 Перезарядка **10 Mana Cost: 80 с**
 
-Уранус совершает рывок в указанное место, нанося 80 (+0.2 общей магической силы) единиц магического урона врагам по пути и 160 (+0.8 общей магической силы) единиц магического урона врагам в этом месте и замедляя их на 25%. Также Уранус создает 300 (+2 общей магической силы) ед. щита на 4 сек.
+Уранус совершает рывок в указанную область, нанося 80 (+0.2 общей магической силы) единиц магического урона врагам по пути. Он наносит 160 (+0.8 общей магической силы) единиц магического урона врагам в этой области и замедляет их на 25%. Также Уранус создает 300 (+2 общей магической силы) ед. энергетического щита на 4 сек.
 
-Щит взрывается по истечении времени действия или при разрушении, нанося 300 (+1.5 общей магической силы) единиц магического урона врагам поблизости.
+Щит взрывается по истечении длительности действия или при разрушении, нанося 300 (+1.5 общей магической силы) единиц магического урона врагам поблизости.
 
 Ультимейт
 
@@ -267,9 +267,9 @@ A
 
 Перезарядка **42 Mana Cost: 100 с**
 
-Уранус высвобождает энергию, накопленную в его теле, снимая с себя эффекты замедления, восстанавливая 200 ОЗ и получая 60% скорости передвижения на 8 сек. (спадает со временем).
+Уранус высвобождает накопленную энергию, снимая с себя эффекты замедления и мгновенно восстанавливая 200 ОЗ. Он также получает 60% скорости передвижения на 8 сек. (спадает со временем).
 
-Уранус сразу получает 5 зарядов "Сияния", увеличивая получаемые щиты и регенерацию ОЗ на 20% на 8 сек.
+Уранус получает заряды "Сияния" (5) и увеличивает получаемые щиты и регенерацию ОЗ на 20% на 8 сек.
 
 ## Изменения Урануса в патчах
 
@@ -296,20 +296,20 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Уранус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,6%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,1%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,6%](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,4%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/dori.webp)Дори+2,1%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,0%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Урануса
 
@@ -331,7 +331,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Заск и Фовиус.
+За последние 30 дней Урануса чаще всего обыгрывают Дори, Аргус, Гатоткача, Инь и Заск.
 
 Как играть за Урануса?
 
@@ -339,7 +339,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Урануса сейчас?
 
-49,09% в Мифической славе за последние 7 дней и 49,62% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,15% в Мифической славе за последние 7 дней и 49,74% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,11 +347,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир A, 16-е место из 133 героев и 7-е среди танков. В турнирах за последний месяц Урануса берут или банят в 55,8% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 49,1%.
+Тир A, 16-е место из 134 героев и 7-е среди танков. В турнирах за последний месяц Урануса берут или банят в 55,7% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 49,1%.
 
 Какая сборка на Урануса лучшая?
 
-Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 58,92% матчей.
+Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Оракул» и «Господство льда» выигрывают 59,07% матчей.
 
 Когда последний раз меняли Урануса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,07% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 51,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,1%
+51,0%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№94**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№95**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -88,7 +88,7 @@ D
 
 ### Опыт · стандарт
 
-11 800 золота · патч 2.2.23
+11 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · против физического урона
 
-11 140 золота · патч 2.2.23
+11 140 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · стандарт
 
-11 090 золота · патч 2.2.23
+11 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -196,7 +196,7 @@ D
 
 ### Опыт · стандарт
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
@@ -345,16 +345,16 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кого контрит Бенедетта
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Бенедетта выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/alice.webp)Алиса+2,5%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+1,8%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,8%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,2%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,8%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Бенедетты
 
@@ -366,7 +366,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Когда тело страдает, дух расцветает.
 
-Женщина-воин, защищающая Бесплодные земли от вторжения демонов.
+Странник, прокладывающий клинком путь к надежде и достоинству.
 
 С возвращением Бездны наш край поразила напасть, и весь юг Земель Рассвета превратился в бесплодную пустошь. Хотя высокие горы Ранта сдерживают скверну Бездны, природа южного края продолжает увядать. Некогда процветающая земля теперь лишь безмолвное место, полное смерти, и люди называют её «Землями Отчаяния». Единственный путь, связывавший её с Монийской империей, разрушен, и запертые здесь беженцы и изгнанные скитальцы отрезаны от остального мира. Теперь они живут в страхе и отчаянии, преследуемые чудовищами, но всё ещё борются за выживание.
 
@@ -416,7 +416,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Бенедетты сейчас?
 
-51,07% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,02% в Мифической славе за последние 7 дней и 51,95% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,11 +424,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 94-е место из 133 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,4%) и выигрывает 51,1%.
+Тир D, 95-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,4%) и выигрывает 51,0%.
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 54,49% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 55,04% матчей.
 
 Когда последний раз меняли Бенедетту?
 

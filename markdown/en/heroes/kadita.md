@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.93% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.89% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-2.0%
+2.1%
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#74**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#17**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#17**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Kadita build
 
-Build 1pick-offBuild 2standardBuild 3early game
+Build 1pick-offBuild 2standardBuild 3early gameBuild 4burst
 
 ### Mid · pick-off
 
-12,040 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -125,7 +125,7 @@ Petrify
 
 ### Mid · standard
 
-11,650 gold · patch 2.2.23
+11,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -161,7 +161,7 @@ Petrify
 
 ### Mid · early game
 
-11,440 gold · patch 2.2.23
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -194,6 +194,36 @@ Assassin
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
+
+### Mid · burst
+
+11,440 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
 
 ## How to play Kadita
 
@@ -315,9 +345,9 @@ Adjusted the hero to align with Mage Attributes adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+2.0%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.9%](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.2%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Kadita skins
 
@@ -328,6 +358,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Kadita story
 
 > Beautiful and powerful mermaid queen
+
+A guardian of the sea, she ventured into the depths to save her homeland. She was reborn when the Trident of Tides and the ocean's power answered her call.
 
 The waters of the ancient Vonetis Sea are unforgiving and unpredictable, yet the islanders who navigate them do so without fear. Ask them why, and they will answer: because Kadita, the Ocean Goddess, watches over them. Despite the moments of doubt, suffering, and despair, this young protector still chose to wield the Trident of the Seas. Baptized by the tides and commanded by the waves, the legend of the "Ocean Goddess" flows with the currents, reaching every shore beneath the stars.
 
@@ -413,7 +445,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-50.93% at Mythical Glory over the last 7 days and 50.76% across all ranks over 30 days, as of 16 December 2026.
+50.89% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Kadita play?
 
@@ -421,11 +453,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #74 of 133 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.0%) and wins 50.9%.
+Tier D, #74 of 134 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.3% of matches (banned in 2.1%) and wins 50.9%.
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 57.20% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 57.39% of matches.
 
 When was Kadita last changed?
 

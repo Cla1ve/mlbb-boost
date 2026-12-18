@@ -50,12 +50,11 @@ Parts cost 1,720, assembly adds 190 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla57.0%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla56.9%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/gloo.webp)Gloo57.6%](https://boostmlbb.ru/en/heroes/gloo.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.9%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/akai.webp)Akai53.5%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/baxia.webp)Baxia55.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/balmond.webp)Balmond52.4%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia54.8%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.2%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
 ## Story
 
@@ -81,4 +80,4 @@ What does Cursed Helmet give?
 
 Which heroes build Cursed Helmet?
 
-It is in the popular ranked builds of 6 heroes, among them Carmilla, Gloo, Khufra, Akai, Baxia and Balmond.
+It is in the popular ranked builds of 5 heroes, among them Carmilla, Gloo, Khufra, Baxia and Balmond.

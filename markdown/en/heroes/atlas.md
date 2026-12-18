@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.30% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.32% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#8**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#5**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.7%**![](/images/ranks/Legend.webp)Legend
-3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Atlas build
 
-Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physical
+Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physicalBuild 4standard
 
 ### Roam · Encourage, durability
 
-11,650 gold · patch 2.2.23
+11,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Conceal, pick-off
 
-11,570 gold · patch 2.2.23
+11,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti physical
 
-11,460 gold · patch 2.2.23
+11,460 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -193,6 +193,42 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
+
+### Roam · standard
+
+10,950 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Atlas
 
@@ -240,7 +276,7 @@ Passive
 
 Atlas generates Frigid Breath around him for 4s each time he casts a skill. Enemies affected by Frigid Breath will have their Movement Speed gradually reduced over 2s, after which they'll be frozen for 0.5s.
 
-Atlas gains 20 (+0.005 Extra Max HP) extra Hybrid Defense when Frigid Breath is present.
+Atlas gains 20 (+0.007 Extra Max HP) extra Hybrid Defense when Frigid Breath is present.
 
 Skill 1
 
@@ -349,20 +385,20 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who counters Atlas
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Best teammates for Atlas
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+7.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+5.4%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+3.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/chip.webp)Chip+3.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+4.9%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+3.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/angela.webp)Angela+3.1%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Atlas skins
 
@@ -400,7 +436,7 @@ Now, Atlas has not only a hard armor, but also a plan. He will break the Injunct
 
 Who counters Atlas in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Eudora, Lolita and Estes.
+Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Eudora, Estes and Lolita.
 
 How do you play Atlas?
 
@@ -408,7 +444,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Stronge
 
 What is Atlas’s win rate right now?
 
-49.30% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 16 December 2026.
+49.32% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Atlas play?
 
@@ -416,11 +452,11 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 133 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 5.9%) and wins 49.3%.
+Tier S, #8 of 134 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 5.9%) and wins 49.3%.
 
 What is the best build for Atlas?
 
-A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.81% of matches.
+A full build: Rapid Boots, Dominance Ice, Chastise Pauldron, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Dominance Ice, Chastise Pauldron and Antique Cuirass first win 55.79% of matches.
 
 When was Atlas last changed?
 

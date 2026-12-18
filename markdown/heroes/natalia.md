@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 49,78% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 49,69% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,8%
+49,7%
 
 Выбор
 
@@ -25,12 +25,12 @@ D
 
 Баны
 
-1,4%
+1,5%
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -81,15 +81,15 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Наталью
 
-Сборка 1ловляСборка 2Острый ударСборка 3против лечения, вампиризм
+Сборка 1ловляСборка 2Острый ударСборка 3против лечения, вампиризмСборка 4вампиризм
 
 ### Лес · ловля
 
-12 270 золота · патч 2.2.23
+12 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -125,7 +125,7 @@ D
 
 ### Роум · Острый удар
 
-11 250 золота · патч 2.2.23
+11 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -155,7 +155,7 @@ D
 
 ### Лес · против лечения, вампиризм
 
-12 180 золота · патч 2.2.23
+12 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -177,6 +177,42 @@ D
 -   ![](/images/mlbb/talents/122.webp)
 
     Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · вампиризм
+
+12 150 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -239,9 +275,9 @@ D
 
 ### Инстинкт ассасина
 
-Если Наталья останется в кустах и ​​не получит урона в течение 1 сек., она войдет в состояние камуфляжа и получит 15% скорости передвижения. В этом состоянии следующая базовая атака Натальи переместит ее за спину цели, нанося 200 (+1.1 общей физической атаки) единиц физического урона и накладывая немоту на 0.25 сек.
+Если Наталья останется в кустах и не получит урона в течение 1 сек., она войдет в состояние камуфляжа и получит 15% скорости передвижения. В этом состоянии следующая базовая атака Натальи переместит ее за спину цели, нанося 200 (+1.1 общей физической атаки) единиц физического урона и накладывая немоту на 0.25 сек.
 
-Нанесение урона, получение урона и использование навыков немедленно прекращает состояние камуфляжа, но ее следующая базовая атака останется усиленной еще на 1 сек.
+Нанесение или получение урона, а также использование навыка немедленно прекращает состояние камуфляжа, но ее следующая базовая атака останется усиленной еще на 1 сек.
 
 Базовый критический урон Натальи снижен до 150%, но урон монстрам увеличен до 150%.
 
@@ -269,9 +305,9 @@ D
 
 Перезарядка **3 с**
 
-**Пассивный:** Наталья получает 15% шанса крита.
+**Пассивный:** Наталья получает дополнительно 15% шанса крита.
 
-**Активный:** Наталья мгновенно входит в состояние "Инстинкта ассасина". Она может накопить до 2 зарядов своего ультимейта, время накопления каждого составляет 30 сек. Убийства монстров снижают оставшееся время накопления на 50% от общего времени.
+**Активный:** Наталья входит в состояние "Инстинкта ассасина". Ее ультимейт может накопить до 2 зарядов, время накопления каждого составляет 30 сек. Убийства монстров снижают оставшееся время накопления на 50% от общего времени.
 
 ## Изменения Натальи в патчах
 
@@ -313,10 +349,10 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/khufra.webp)Хуфра+4,0%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/floryn.webp)Флорин+4,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/hylos.webp)Хилос+3,4%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Акай+3,4%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+3,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Хилос+3,6%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Акай+3,3%](https://boostmlbb.ru/heroes/akai.html)
 
 ## Скины Натальи
 
@@ -327,6 +363,8 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 ## История Натальи
 
 > Убийца, изгнанный из империи
+
+Элитная убийца, которая добровольно ушла в изгнание после того, как провал задания привел к гибели ее товарищей.
 
 Главная убийца Церкви Света. Однажды она допустила ошибку во время задания по устранению цели, и её товарищей постигла небывалая беда. Хотя с помощью Тигрила ей удалось спастись, позже её изгнали на границу Империи выполнять более опасные задания.
 
@@ -346,7 +384,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 
 Какой процент побед у Натальи сейчас?
 
-49,78% в Мифической славе за последние 7 дней и 51,22% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,69% в Мифической славе за последние 7 дней и 51,12% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -354,11 +392,11 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 114-е место из 133 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 1,4%) и выигрывает 49,8%.
+Тир D, 114-е место из 134 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,1% матчей (бан 1,5%) и выигрывает 49,7%.
 
 Какая сборка на Наталью лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Злобный рык» выигрывают 60,56% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Трезубец» выигрывают 56,28% матчей.
 
 Когда последний раз меняли Наталью?
 

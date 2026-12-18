@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mages
 
-32 heroes · Updated 16 December
+33 heroes · Updated 17 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 32 heroes, 8 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 33 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-49.9%
+49.8%
 
 Pick rate
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-50.2%
+50.3%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-7.7%
+7.6%
 
 [
 
@@ -209,7 +209,7 @@ S
 
 1.6%
 
-75.0%
+75.1%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 A
 
-49.9%
+49.8%
 
 0.2%
 
 0.4%
 
-68.5%
+68.8%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-50.2%
+50.3%
 
 0.8%
 
-7.7%
+7.6%
 
-57.1%
+57.5%
 
 4
 
@@ -245,13 +245,13 @@ A
 
 A
 
-47.8%
+47.7%
 
 0.7%
 
 0.5%
 
-57.2%
+57.5%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-50.7%
+50.8%
 
 1.6%
 
-30.5%
+30.4%
 
-35.5%
+35.2%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-48.1%
+48.0%
 
 1.3%
 
 2.6%
 
-36.2%
+35.9%
 
 7
 
@@ -289,11 +289,11 @@ A
 
 50.3%
 
-1.8%
+1.7%
 
 3.6%
 
-30.0%
+30.1%
 
 8
 
@@ -303,11 +303,11 @@ A
 
 47.7%
 
-0.6%
+0.5%
 
 0.2%
 
-34.3%
+34.2%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-53.3%
+53.2%
 
 1.3%
 
-6.2%
+6.3%
 
-27.6%
+27.7%
 
 10
 
@@ -329,7 +329,7 @@ B
 
 B
 
-43.7%
+43.6%
 
 0.2%
 
@@ -371,7 +371,7 @@ C
 
 B
 
-50.7%
+50.6%
 
 0.1%
 
@@ -387,9 +387,9 @@ C
 
 52.6%
 
-2.4%
+2.5%
 
-3.3%
+3.4%
 
 4.8%
 
@@ -427,7 +427,7 @@ C
 
 C
 
-50.7%
+50.6%
 
 0.7%
 
@@ -445,7 +445,7 @@ D
 
 0.9%
 
-2.0%
+2.1%
 
 0.8%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-48.5%
+48.6%
 
 1.0%
 
@@ -469,13 +469,13 @@ D
 
 D
 
-50.8%
+50.7%
 
 0.9%
 
 1.4%
 
-0.2%
+0.1%
 
 21
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49.0%
+49.1%
 
 0.6%
 
@@ -557,7 +557,7 @@ D
 
 0.4%
 
-0.1%
+0.2%
 
 0.0%
 
@@ -567,13 +567,13 @@ D
 
 D
 
-50.2%
+50.1%
 
 0.1%
 
 0.4%
 
-0.6%
+0.7%
 
 28
 
@@ -623,7 +623,7 @@ D
 
 D
 
-46.0%
+45.9%
 
 0.1%
 
@@ -633,13 +633,27 @@ D
 
 32
 
+[![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+
+D
+
+43.4%
+
+0.0%
+
+1.1%
+
+—
+
+33
+
 [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 D
 
 45.6%
 
-0.9%
+1.0%
 
 1.1%
 
@@ -647,14 +661,14 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand21 of 32](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Divine Glaive12 of 32](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon11 of 32](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer8 of 32](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 32](https://boostmlbb.ru/en/items/wishing-lantern.html)
--   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 32](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand21 of 33](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Divine Glaive11 of 33](https://boostmlbb.ru/en/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon10 of 33](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer9 of 33](https://boostmlbb.ru/en/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3111.webp)Genius Wand8 of 33](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [![](/images/mlbb/items/2112.webp)Wishing Lantern7 of 33](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 4. Mage on 17, Assassin on 9.
+The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 6. Mage on 16, Assassin on 11.
 
 ## Who to pick solo
 
@@ -664,25 +678,25 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 2.  [![](/images/heroes/zhask.webp)Zhask53.5%](https://boostmlbb.ru/en/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
 4.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
-5.  [![](/images/heroes/zetian.webp)Zetian51.9%](https://boostmlbb.ru/en/heroes/zetian.html)
-6.  [![](/images/heroes/bane.webp)Bane51.8%](https://boostmlbb.ru/en/heroes/bane.html)
+5.  [![](/images/heroes/lunox.webp)Lunox51.9%](https://boostmlbb.ru/en/heroes/lunox.html)
+6.  [![](/images/heroes/zetian.webp)Zetian51.8%](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Who beats mages
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/lolita.webp)Lolita14 of 32](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/gloo.webp)Gloo6 of 32](https://boostmlbb.ru/en/heroes/gloo.html)
-3.  [![](/images/heroes/odette.webp)Odette6 of 32](https://boostmlbb.ru/en/heroes/odette.html)
-4.  [![](/images/heroes/chip.webp)Chip5 of 32](https://boostmlbb.ru/en/heroes/chip.html)
-5.  [![](/images/heroes/fredrinn.webp)Fredrinn5 of 32](https://boostmlbb.ru/en/heroes/fredrinn.html)
-6.  [![](/images/heroes/alice.webp)Alice4 of 32](https://boostmlbb.ru/en/heroes/alice.html)
+1.  [![](/images/heroes/lolita.webp)Lolita15 of 33](https://boostmlbb.ru/en/heroes/lolita.html)
+2.  [![](/images/heroes/gloo.webp)Gloo6 of 33](https://boostmlbb.ru/en/heroes/gloo.html)
+3.  [![](/images/heroes/odette.webp)Odette6 of 33](https://boostmlbb.ru/en/heroes/odette.html)
+4.  [![](/images/heroes/alice.webp)Alice5 of 33](https://boostmlbb.ru/en/heroes/alice.html)
+5.  [![](/images/heroes/barats.webp)Barats4 of 33](https://boostmlbb.ru/en/heroes/barats.html)
+6.  [![](/images/heroes/chip.webp)Chip4 of 33](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Frequently asked questions
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.7% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 16 December 2026.
+Esmeralda: tier S, 46.7% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 17 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -690,12 +704,12 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (30.5%), Alice (7.7%) and Valir (6.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (30.4%), Alice (7.6%) and Valir (6.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-32 of 133 heroes as of 16 December 2026. The list has every hero with the Mage role.
+33 of 134 heroes as of 17 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 
-The most common builds most often include Glowing Wand (21 of 32), Divine Glaive (12 of 32) and Lightning Truncheon (11 of 32). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (21 of 33), Divine Glaive (11 of 33) and Lightning Truncheon (10 of 33). Every hero’s full build is on its page, in the Build tab.

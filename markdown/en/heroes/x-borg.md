@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.92% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## X.Borg build
 
-Build 1controlBuild 2durabilityBuild 3standard
+Build 1controlBuild 2durabilityBuild 3standardBuild 4sustain, damage
 
 ### EXP · control
 
-10,800 gold · patch 2.2.23
+10,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-11,220 gold · patch 2.2.23
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-10,550 gold · patch 2.2.23
+10,550 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -167,6 +167,42 @@ Flicker
 4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### EXP · sustain, damage
+
+10,560 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 
 #### Emblem and talents
 
@@ -249,7 +285,7 @@ Skill 1
 
 Cooldown **4 s**
 
-X.Borg sprays fire, dealing 25 (+0.6 Total Physical Attack) (+0.4 Total Magic Power) Physical Damage 7 times over 2s to enemies in front of him (75% damage to minions).
+X.Borg sprays fire, dealing 60 (+0.4 Total Physical Attack) (+0.4 Total Magic Power) Physical Damage 7 times over 2s to enemies in front of him (75% damage to minions).
 
 **Armorless State:** The attack area becomes narrower but longer, while the damage is reduced to 60%.
 
@@ -269,7 +305,7 @@ Ultimate
 
 Cooldown **30 s**
 
-X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 90 (+0.6 Extra Physical Attack) (+0.45 Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
+X.Borg charges in the target direction while spinning and spraying fire (cannot pick up Firaga Supplies during this time), dealing 40 (+0.4 Total Physical Attack) (+0.4 Total Magic Power) Physical Damage 12 times and slowing enemies hit by 25%. He stops upon touching an enemy hero and will slow them by an additional 40%.
 
 After 3s, his mecha suit detonates, dealing 300 (+ 15% target's Max HP) True Damage. If his armor is destroyed, it will immediately explode, but damage drops to 50%. The detonation destroys his armor, removes all control effects, and collects all nearby Firaga Supplies. Cannot be used in Armorless State.
 
@@ -305,16 +341,16 @@ New: Damage Dealt +4%
 
 ### Who X.Borg counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Best teammates for X.Borg
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/aldous.webp)Aldous+2.8%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/masha.webp)Masha+1.9%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/sun.webp)Sun+2.6%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.4%](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/cici.webp)Cici+1.9%](https://boostmlbb.ru/en/heroes/cici.html)
 
 ## X.Borg skins
 
@@ -326,7 +362,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Light me up and watch the world burn!
 
-An uncontrollable flame that's determined to take revenge against Eruditio.
+Clad in Firaga Armor, the Nightmare of Eruditio wields flames to exact revenge on the city.
 
 So you finally came out of hiding, Rooney. It's a shame that I had to burn down your precious lab to get you here.
 
@@ -388,7 +424,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-48.92% at Mythical Glory over the last 7 days and 49.80% across all ranks over 30 days, as of 16 December 2026.
+48.93% at Mythical Glory over the last 7 days and 49.82% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -396,11 +432,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #81 of 133 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 1.1%) and wins 48.9%.
+Tier D, #81 of 134 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 1.1%) and wins 48.9%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.42% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.47% of matches.
 
 When was X.Borg last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,76% побед, тир D."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,8%
+50,7%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№80**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№20**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№19**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Кагуру
 
-Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного урона
+Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного уронаСборка 4перезарядка
 
 ### Мид · взрывной урон
 
-12 190 золота · патч 2.2.23
+12 190 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · против лечения, вампиризм
 
-11 990 золота · патч 2.2.23
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 980 золота · патч 2.2.23
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -182,6 +182,42 @@ D
 -   ![](/images/mlbb/talents/621.webp)
 
     Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · перезарядка
+
+11 310 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -250,7 +286,7 @@ D
 
 Перезарядка **5 Mana Cost: 45 с**
 
-Кагура отправляет Зонтик Сэймэй в указанное место, нанося 365 (+1.05 общей магической силы) единиц магического урона врагам на пути и замедляя их на 60% на 0.5 сек. Зонтик возвращается к Кагуре, если она находится слишком далеко.
+Кагура отправляет Зонтик Сэймэй в указанное место, нанося 365 (+1.05 общей магической силы) единиц магического урона врагам на пути и замедляя их на 60% на 0.5 сек. Зонтик автоматически возвращается к Кагуре, если она отходит от него слишком далеко.
 
 Этот навык наносит 130% урона врагам, не являющимся героями.
 
@@ -321,17 +357,13 @@ D
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
-### Кого контрит Кагура
-
-[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
-
 ### С кем Кагура выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+12,1%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,2%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/granger.webp)Грейнджер+1,8%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+12,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,9%](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/harley.webp)Харли+1,8%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Кагуры
@@ -344,7 +376,7 @@ D
 
 > Хочешь, я тебе погадаю?
 
-Молодая душа, рожденная из глубоких желаний, хранящихся в зонтике Сэймэй. Наконец она пробудилась ото сна, подобно сияющему цветку вопреки ночной темноте.
+Юный дух зонта, который странствует по миру людей с Зонтиком Сэймэй в поисках простых радостей жизни.
 
 В Речной долине Кадиа есть таинственное ремесло мастера оммёдзи: искусство инь и ян позволяет повелевать духами и заглядывать в будущее. Великий Дракон даровал жителям Речной долины Кадиа особую силу управлять инь и ян, и один из его учеников стал самым первым мастером оммёдзи.
 
@@ -398,7 +430,7 @@ D
 
 Какой процент побед у Кагуры сейчас?
 
-50,76% в Мифической славе за последние 7 дней и 50,75% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,74% в Мифической славе за последние 7 дней и 50,81% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -406,11 +438,11 @@ D
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир D, 80-е место из 133 героев и 20-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 1,4%) и выигрывает 50,8%.
+Тир D, 80-е место из 134 героев и 20-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 1,4%) и выигрывает 50,7%.
 
 Какая сборка на Кагуру лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,76% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,54% матчей.
 
 Когда последний раз меняли Кагуру?
 

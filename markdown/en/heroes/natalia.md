@@ -1,6 +1,6 @@
 ---
 title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 49.78% win rate, tier D."
+description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 49.69% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.8%
+49.7%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-1.4%
+1.5%
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Natalia build
 
-Build 1pick-offBuild 2Dire HitBuild 3anti healing, sustain
+Build 1pick-offBuild 2Dire HitBuild 3anti healing, sustainBuild 4sustain
 
 ### Jungle · pick-off
 
-12,270 gold · patch 2.2.23
+12,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Roam · Dire Hit
 
-11,250 gold · patch 2.2.23
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -155,7 +155,7 @@ Assassin
 
 ### Jungle · anti healing, sustain
 
-12,180 gold · patch 2.2.23
+12,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -177,6 +177,42 @@ Assassin
 -   ![](/images/mlbb/talents/122.webp)
 
     Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · sustain
+
+12,150 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -239,11 +275,11 @@ Passive
 
 ### Assassin Instinct
 
-If Natalia stays in a bush without taking damage for 1s, she will enter Camouflage state and gain 15% Movement Speed. In this state, Natalia's next Basic Attack will teleport her behind her target and deal 200 (+1.1 Total Physical Attack) Physical Damage while silencing the target for 0.25s.
+If Natalia stays in a bush without taking damage for 1s, she enters the Camouflage state and gains 15% Movement Speed. While Camouflaged, her next Basic Attack teleports her behind the target, dealing 200 (+1.1 Total Physical Attack) Physical Damage and silencing them for 0.25s.
 
-Dealing damage, taking damage or using skills will immediately end the Camouflage state, but her next Basic Attack will remain enhanced for another 1s.
+Dealing or taking damage, or casting a skill immediately ends Camouflage, but her next Basic Attack remains enhanced for another 1s.
 
-Natalia's base Crit Damage is reduced to 150%, but her damage to Creeps is increased to 150%.
+Natalia's base Crit Damage is reduced to 150%, but her damage to creeps is increased to 150%.
 
 Skill 1
 
@@ -261,7 +297,7 @@ Skill 2
 
 Cooldown **12 s**
 
-Natalia releases a Smoke Bomb at her location, slowing enemies within by 25% while Natalia becomes immune to enemy Basic Attacks for 4s.
+Natalia releases a Smoke Bomb at her location, slowing enemies within by 25% while becoming immune to enemy Basic Attacks for 4s.
 
 Ultimate
 
@@ -269,9 +305,9 @@ Ultimate
 
 Cooldown **3 s**
 
-**Passive:** Natalia gains 15% Crit Chance.
+**Passive:** Natalia gains 15% extra Crit Chance.
 
-**Active:** Natalia immediately enters the Assassin Instinct state. She can store up to 2 Ultimate charges, and each charge has a recharge time of 30s. Killing creeps reduces the remaining recharge time by 50% of the full recharge time.
+**Active:** Natalia enters Assassin Instinct state. Her Ultimate can store up to 2 charges, each with a recharge time of 30s. Creep kills reduce the remaining recharge time by 50% of the full recharge time.
 
 ## Natalia patch history
 
@@ -313,10 +349,10 @@ Natalia has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/khufra.webp)Khufra+4.0%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/floryn.webp)Floryn+4.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/hylos.webp)Hylos+3.4%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Akai+3.4%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/khufra.webp)Khufra+3.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.6%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+3.3%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Natalia skins
 
@@ -327,6 +363,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Natalia story
 
 > Assassin exiled by the Moniyan Empire.
+
+An elite assassin who chose to exile herself after a failed mission led to the death of her companions.
 
 The chief assassin of the Church of Light. She once made a mistake during an assassination mission, making companion encounter unprecedented disaster. Although she was able to escape with the assistance of Tigreal, she was later exiled to the border to the Empire to perform more dangerous tasks.
 
@@ -346,7 +384,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-49.78% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 16 December 2026.
+49.69% at Mythical Glory over the last 7 days and 51.12% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Natalia play?
 
@@ -354,11 +392,11 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #114 of 133 heroes and #26 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 1.4%) and wins 49.8%.
+Tier D, #114 of 134 heroes and #26 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 1.5%) and wins 49.7%.
 
 What is the best build for Natalia?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Malefic Roar first win 60.56% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Sea Halberd first win 56.28% of matches.
 
 When was Natalia last changed?
 

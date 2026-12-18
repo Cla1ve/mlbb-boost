@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.25% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.24% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.3%
+53.2%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-6.2%
+6.3%
 
 Mythical Glory, 7 days
 
--   [**#28**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#7**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#28**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -40,11 +40,11 @@ Mythical Glory, 7 days
 ### Valir build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+2.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20100.webp)Flicker
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.1%**![](/images/ranks/Epic.webp)Epic
+1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -84,89 +84,15 @@ Mythical Glory, 7 days
 
 ## Valir build
 
-Build 1controlBuild 2durabilityBuild 3anti burst, utility
+### EXP · sustain, poke
 
-### Mid · control
-
-11,280 gold · patch 2.2.23
+10,570 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · durability
-
-11,100 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · anti burst, utility
-
-11,090 gold · patch 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -175,17 +101,17 @@ Flicker
 
 Common
 
--   ![](/images/mlbb/talents/611.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Inspire
+    Agility
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Festival of Blood
+    Tenacity
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Impure Rage
+    Brave Smite
 
 
 #### Battle spell
@@ -241,11 +167,9 @@ Passive
 
 ### Ashing
 
-Valir's skills apply a stack of Ablaze to enemies hit, dealing them Magic Damage equal to 1 (+0.002 Total Magic Power)% of their Max HP per second for 3s.
+Valir's skills apply Ablaze to enemies on hit. It deals 1 (+0.002 Total Magic Power)% of the target's Max HP as Magic Damage every second for 3s.
 
-At 3 stacks, the fire detonates, dealing Magic Damage equal to 5 (+0.01 Total Magic Power)% of the target's Max HP and stunning them for 1s.
-
-A target can only be stunned by Valir's skills once every 7s.
+At 3 stacks, Ablaze detonates, dealing 5 (+0.01 Total Magic Power)% of the target's Max HP as Magic Damage and stunning them for 1s (once per target every 7s).
 
 Skill 1
 
@@ -253,9 +177,9 @@ Skill 1
 
 Cooldown **1.5 Mana Cost: 45 s**
 
-Valir launches a fireball that explodes upon hitting the first target, dealing 235 (+0.8 Total Magic Power) Magic Damage and slowing them by 30% for 1s. The flame on the ground explodes after 1s, dealing 118 (+0.4 Total Magic Power) Magic Damage.
+Valir launches a fireball forward that explodes upon hitting the first target, dealing 235 (+0.8 Total Magic Power) Magic Damage and slowing them by 30% for 1s. The flame on the ground explodes again after 1s, dealing 118 (+0.4 Total Magic Power) Magic Damage.
 
-Valir recharges 1 fireball every 9s (up to 2 charges). Hitting an enemy hero or legend creep with this skill immediately restores 1 charge, while hitting a minion restores 4s of the recharge time.
+Valir recharges 1 fireball every 9s (up to 2 charges). Hitting an enemy hero or legend creep with this skill immediately restores 1 charge. Hitting a minion reduces skill recharge time by 4s.
 
 **Vengeance Flame:** Increases the cast range of Burst Fireball by 30%.
 
@@ -265,11 +189,11 @@ Skill 2
 
 Cooldown **13 Mana Cost: 75 s**
 
-Valir unleashes a torrent of flames in the target direction, dealing 200 (+0.6 Total Magic Power) Magic Damage and knocking them back to the end of its path.
+Valir unleashes a torrent of flames forward, knocking enemies back to the end of its path and dealing 200 (+0.6 Total Magic Power) Magic Damage.
 
-**Vengeance Flame:** The torrent forms a firewall at the end of its path that lasts 4s, dealing 100 (+0.3 Total Magic Power) Magic Damage to nearby enemies every 1s.
+**Vengeance Flame:** The torrent forms a firewall at the end of its path that lasts 4s. It deals 100 (+0.3 Total Magic Power) Magic Damage to nearby enemies every 1s.
 
-Enemies hit by the torrent or the firewall are slowed by 25% for 1s.
+Enemies hit by the torrent or firewall are slowed by 25% for 1s.
 
 Ultimate
 
@@ -277,7 +201,9 @@ Ultimate
 
 Cooldown **36 Mana Cost: 100 s**
 
-Valir removes all debuffs on himself and gains 40% Movement Speed that decays over 3s. Meanwhile, he conjures 4 Vengeance Flames that enhance Burst Fireball and Searing Torrent for 9s.
+Valir removes all debuffs on himself and gains 40% Movement Speed that decays over 3s.
+
+Meanwhile, he conjures 4 Vengeance Flames around himself to enhance Burst Fireball and Searing Torrent for 9s.
 
 ## Valir patch history
 
@@ -311,16 +237,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Valir counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Best teammates for Valir
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.5%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Valir skins
 
@@ -331,6 +257,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Valir story
 
 > Heir of Fire Throat, fire mage.
+
+The prince of Fire Throat Kingdom, caught between vengeance and redemption.
 
 In his hometown of Agelta, he showed an amazing talent for arcane energy manipulation when he first arrived at the Magic Academy, so he was valued by his mentor Gord. But Gord got very angry when he discovered that he had incorporated the spells of his hometown into the arcane, thinking that he had defiled the arcane. After a battle between the master and the disciple, Valir left the Magic Academy.
 
@@ -366,7 +294,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.25% at Mythical Glory over the last 7 days and 53.68% across all ranks over 30 days, as of 16 December 2026.
+53.24% at Mythical Glory over the last 7 days and 53.67% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Valir play?
 
@@ -374,11 +302,11 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #28 of 133 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.2%) and wins 53.3%.
+Tier B, #28 of 134 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.7% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.3%) and wins 53.2%.
 
 What is the best build for Valir?
 
-A full build: Magic Boots, Glowing Wand, Ice Queen Wand, Wishing Lantern, Divine Glaive and Lightning Truncheon, the Common emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.19% of matches.
+A full build: Magic Boots, Thunder Belt, Ice Queen Wand, Dominance Ice, Oracle and Immortality, the Common emblem with Agility, Tenacity and Brave Smite and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.17% of matches.
 
 When was Valir last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.33% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.29% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#41**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.5%**![](/images/ranks/Epic.webp)Epic
+1.  **45.3%**![](/images/ranks/Epic.webp)Epic
 2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Chou build
 
-Build 1burstBuild 2Encourage, durabilityBuild 3durability
+Build 1burstBuild 2Encourage, durabilityBuild 3durabilityBuild 4Damage
 
 ### EXP · burst
 
-12,120 gold · patch 2.2.23
+12,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,000 gold · patch 2.2.23
+11,000 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · durability
 
-11,390 gold · patch 2.2.23
+11,390 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -186,6 +186,42 @@ Fighter
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Damage
+
+12,080 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -240,7 +276,7 @@ Passive
 
 ### Only Fast
 
-After traveling 5 units, Chou deals 180% damage on his next Basic Attack (cannot Crit), briefly slows the target by 90%, and reduces their Physical Defense by 10 (+1 × hero level) for 3s (up to 2 stacks).
+After traveling 5 units, Chou deals 100 (+16 × hero level) (+1.2 Total Physical Attack) damage with his next Basic Attack (cannot Crit), briefly slows the target by 90%, and reduces their Physical Defense by 10 (+1 × hero level) for 3s (up to 2 stacks).
 
 Skill 1
 
@@ -248,7 +284,7 @@ Skill 1
 
 Cooldown **9.5 s**
 
-Chou strikes in the target direction, dealing 180 (+0.7 Total Physical Attack) Physical Damage to enemies hit. This skill can be cast 3 times before it goes on cooldown. On the 3rd cast, Chou also knocks enemies hit airborne.
+Chou strikes forward, dealing 165 (+0.7 Total Physical Attack) Physical Damage to enemies hit. This skill can be cast 3 times before going on cooldown. The 3rd cast also knocks enemies hit airborne.
 
 Hitting an enemy hero with the 3rd cast resets the cooldown of Shunpo.
 
@@ -266,9 +302,9 @@ Ultimate
 
 Cooldown **36 s**
 
-Chou strikes a roundhouse kick at the target enemy hero, dealing them 400 (+2 Extra Physical Attack) Physical Damage and knocking them back.
+Chou roundhouse kicks the target enemy hero, dealing 175 (+1.6 Total Physical Attack) Physical Damage and knocking them back.
 
-Cast the skill again to chase up the target, dealing a total of 480 (+2.4 Extra Physical Attack) Physical Damage.
+**Use Again:** Chou chases the target, dealing 215 (+2 Total Physical Attack) Physical Damage.
 
 ## Chou patch history
 
@@ -320,10 +356,10 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/minotaur.webp)Minotaur+1.8%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Minotaur+1.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.6%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/tigreal.webp)Tigreal+1.5%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Chou skins
 
@@ -334,6 +370,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Chou story
 
 > A talented fighter with a heart of chivalry
+
+A young martial artist who fights evil, stands up for what's right, and lives by the principles of kung fu.
 
 Chou is a gifted martial artist born in the slums. He learned the ancient oriental martial arts under the tutelage of a mysterious monk. He is agile and skilled in the use of the nunchaku.
 
@@ -355,19 +393,19 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.33% at Mythical Glory over the last 7 days and 44.79% across all ranks over 30 days, as of 16 December 2026.
+44.29% at Mythical Glory over the last 7 days and 44.79% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (63%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (67%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier B, #41 of 133 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.4% of matches (banned in 2.1%) and wins 44.3%.
+Tier B, #41 of 134 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.4% of matches (banned in 2.1%) and wins 44.3%.
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 48.49% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 48.56% of matches.
 
 When was Chou last changed?
 

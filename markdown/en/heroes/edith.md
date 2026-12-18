@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.24% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 52.28% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
+1.  **54.2%**![](/images/ranks/Epic.webp)Epic
+2.  **54.3%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Edith build
 
-Build 1standardBuild 2anti burstBuild 3Conceal, pick-offBuild 4standard
+Build 1standardBuild 2anti burstBuild 3Conceal, pick-offBuild 4Standard
 
 ### EXP · standard
 
-10,660 gold · patch 2.2.23
+10,660 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Inspire
 
 ### EXP · anti burst
 
-11,060 gold · patch 2.2.23
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Inspire
 
 ### Roam · Conceal, pick-off
 
-10,760 gold · patch 2.2.23
+10,760 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -194,41 +194,41 @@ Support
 
 Flicker
 
-### Jungle · standard
+### Standard
 
-10,720 gold · patch 2.2.23
+10,700 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-6.  [_6_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Support
+Tank
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Swift
+    Vitality
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Seasoned Hunter
+    Tenacity
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    War Cry
+    Concussive Blast
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Retribution
+Flicker
 
 ## How to play Edith
 
@@ -288,7 +288,7 @@ Skill 1
 
 Cooldown **8.5 s**
 
-After a 0.75s delay, Edith controls Phylax to launch an earth-shattering blow in a designated direction, dealing 225 (+0.1 Max HP) Physical Damage to enemies hit (deals 120% damage to minions) and knocking them airborne for 0.8s.
+After a 0.75s delay, Edith controls Phylax to launch an earth-shattering blow in a designated direction, dealing 210 (+0.1 Max HP) Physical Damage to enemies hit (deals 120% damage to minions) and knocking them airborne for 0.8s.
 
 This skill can only be interrupted by Suppression.
 
@@ -310,7 +310,7 @@ Cooldown **40 s**
 
 **Passive:** When inside Phylax, Edith accumulates Wrath by dealing skill damage to enemies and taking damage (calculated before damage reduction).
 
-**Active:** Edith ejects herself forward from Phylax, knocking back nearby enemies and taking flight for up to 8s (gaining 30 Movement Speed). During this time, she gains new skills and can perform ranged Basic Attacks, each dealing 35 (+0.75 Total Physical Attack) (+0.25 Total Magic Power) Magic Damage. She also gains 350 (+0.05 Max HP) - 350 (+0.2 Max HP) extra shield, 50% - 150% extra Attack Speed, and 5% - 20% Hybrid Lifesteal based on accumulated Wrath, and converts each point of Extra Physical Defense and Extra Magic Defense into 3.5 Magic Power.
+**Active:** Edith ejects herself forward from Phylax, knocking back nearby enemies and taking flight for up to 8s (gaining 30 Movement Speed). During this time, she gains new skills and can perform ranged Basic Attacks, each dealing 130 (+0.25 Total Magic Power) Magic Damage. She also gains 350 (+0.05 Max HP) - 350 (+0.2 Max HP) extra shield, 50% - 150% extra Attack Speed, and 5% - 20% Hybrid Lifesteal based on accumulated Wrath, and converts each point of Extra Physical Defense and Extra Magic Defense into 3.5 Magic Power.
 
 ## Edith patch history
 
@@ -366,10 +366,10 @@ Slightly increased the hero's mid-to-late game mobility.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/estes.webp)Estes+1.9%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Edith skins
 
@@ -381,7 +381,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I'm the Priestess of Primal Lightning, the hunter of all the evil gods!
 
-Forsaken Warden with sealed memories.
+A poor girl from a small fishing village, but in truth an ancient priestess of Primal Lightning with her memories sealed away.
 
 In the far distant past when the world was just created, the Ancient Ones built the Celestial Palace above the Sanctum Island in the Sea of Hope.
 
@@ -469,7 +469,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 53.03% across all ranks over 30 days, as of 16 December 2026.
+52.28% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Edith play?
 
@@ -477,11 +477,11 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier D, #125 of 133 heroes and #23 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 52.2%.
+Tier D, #125 of 134 heroes and #23 among tanks. In professional games over the last month Edith is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 52.3%.
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Radiant Armor and Feather of Heaven first win 59.30% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Radiant Armor and Feather of Heaven first win 59.28% of matches.
 
 When was Edith last changed?
 

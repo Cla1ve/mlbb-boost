@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,27% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,26% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№39**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№11**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ B
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Харли
 
@@ -89,7 +89,7 @@ B
 
 ### Мид · ловля
 
-12 040 золота · патч 2.2.23
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -125,7 +125,7 @@ B
 
 ### Лес · ловля
 
-11 030 золота · патч 2.2.23
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ B
 
 ### Лес · ранний темп
 
-11 740 золота · патч 2.2.23
+11 740 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -244,7 +244,7 @@ B
 
 Магическое мастерство Харли позволяет его базовым атакам и навыкам снижать Магическая защита врага на 2 и увеличивать его скорость атаки на 5% - 10% (зависит от уровня героя) на 3 сек. при попадании. Этот эффект суммируется до 10 р.
 
-Базовые атаки Харли наносят 60 (+0.5 общей физической атаки)(+0.6 общей магической силы) единиц магического урона.
+Базовые атаки Харли наносят 60 (+0.5 общей физической атаки) - (+0.6 общей магической силы) единиц магического урона.
 
 1-й навык
 
@@ -262,9 +262,9 @@ B
 
 Перезарядка **9 Mana Cost: 75 с**
 
-Харли перемещается в указанном направлении, оставляя волшебную шляпу на своем изначальном месте. Его скорость передвижения увеличивается на 60% на 2 сек., а затем в течение 4 сек. быстро уменьшается до нормы.
+Харли перемещается в указанном направлении, оставляя волшебную шляпу на своем изначальном месте. Его скорость передвижения увеличивается на 60% на 4 сек., а затем в течение 2 сек. быстро снижается до 15%.
 
-**Повторное использование:** возвращает к местонахождению шляпы.
+**Повторное использование:** Харли возвращается к местонахождению шляпы.
 
 Ультимейт
 
@@ -272,7 +272,9 @@ B
 
 Перезарядка **36 Mana Cost: 120 с**
 
-Харли бросает магическое огненное кольцо во вражеского героя, нанося 200 (+0.6 общей магической силы) единиц магического урона и накладывая эффект замедления на 40%, который ослабевает до 15% через 1.5 сек. Кольцо останется вокруг цели, и в это время Харли может ударить по кольцу, чтобы нанести цели урон. Кольцо взорвется через 4 сек., нанося магический урон в размере 200 (+0.5 общей магической силы) плюс 30% урона, полученного целью, пока кольцо было активным.
+Харли бросает магическое огненное кольцо во вражеского героя, нанося 200 (+0.6 общей магической силы) единиц магического урона и замедляя его на 40%. Через 1.5 сек. эффект ослабевает до 15%. Кольцо окружает цель, и навыки Харли могут попадать по нему, нанося цели урон.
+
+Через 4 сек. кольцо взрывается, нанося 200 (+0.5 общей магической силы) плюс 30% от урона, полученного целью за время действия кольца, в виде магического урона.
 
 ## Изменения Харли в патчах
 
@@ -314,7 +316,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 ### Кого контрит Харли
 
@@ -324,10 +326,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhask.webp)Заск+2,5%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,5%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/lylia.webp)Лилия+2,4%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Цзэтянь+2,2%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/zhask.webp)Заск+2,6%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Лилия+2,5%](https://boostmlbb.ru/heroes/lylia.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,2%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Ив+2,2%](https://boostmlbb.ru/heroes/yve.html)
 
 ## Скины Харли
 
@@ -417,7 +419,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Алиса, Джой, Валир, Мелисса и Горд.
+За последние 30 дней Харли чаще всего обыгрывают Алиса, Валир, Джой, Мелисса и Горд.
 
 Как играть за Харли?
 
@@ -425,7 +427,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,27% в Мифической славе за последние 7 дней и 48,30% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,26% в Мифической славе за последние 7 дней и 48,21% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -433,11 +435,11 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 39-е место из 133 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 1,0%) и выигрывает 48,3%.
+Тир B, 37-е место из 134 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 1,0%) и выигрывает 48,3%.
 
 Какая сборка на Харли лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Пронзающий небеса» и «Кираса грубой силы» выигрывают 45,02% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Палочка гения» и «Пылающий жезл» выигрывают 50,24% матчей.
 
 Когда последний раз меняли Харли?
 

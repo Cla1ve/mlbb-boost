@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.38% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.36% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Brody build
 
-Build 1standardBuild 2anti burstBuild 3burst
+Build 1standardBuild 2anti burstBuild 3burstBuild 4sustain, damage
 
 ### Gold · standard
 
-10,370 gold · patch 2.2.23
+10,370 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · anti burst
 
-10,850 gold · patch 2.2.23
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · burst
 
-10,710 gold · patch 2.2.23
+10,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -192,6 +192,42 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Gold · sustain, damage
+
+10,700 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
 
 ## How to play Brody
 
@@ -312,16 +348,16 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 ### Who counters Brody
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Brody
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+1.3%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Brody skins
 
@@ -405,7 +441,7 @@ Brody will fight on for his second homeland.
 
 Who counters Brody in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Helcurt.
+Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Joy.
 
 How do you play Brody?
 
@@ -413,7 +449,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.38% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 16 December 2026.
+50.36% at Mythical Glory over the last 7 days and 50.10% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Brody play?
 
@@ -421,11 +457,11 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #38 of 133 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 1.1%) and wins 50.4%.
+Tier B, #39 of 134 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 17.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 50.4%.
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.73% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.63% of matches.
 
 When was Brody last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,98% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,96% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,1%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№110**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№26**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ D
 ### Кто контрит Бэйна[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
@@ -89,7 +89,7 @@ D
 
 ### Лес · стандарт
 
-12 270 золота · патч 2.2.23
+12 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -125,7 +125,7 @@ D
 
 ### Опыт · стандарт
 
-11 340 золота · патч 2.2.23
+11 340 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -161,7 +161,7 @@ D
 
 ### Опыт · вампиризм
 
-11 720 золота · патч 2.2.23
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -197,7 +197,7 @@ D
 
 ### Лес · живучесть, вампиризм
 
-11 080 золота · патч 2.2.23
+11 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -283,7 +283,7 @@ D
 
 ### Укус акулы
 
-При каждом использовании навыка Бэйн наполняет оружие зарядом "Мощи прилива" (до 2 зарядов). Каждая из его последующих базовых атак расходует заряд, чтобы нанести (+0.95 общей физической атаки) (+4 (+0.4\*Уровень героя)% от Макс. ОЗ цели) единиц физического урона ближайшим врагам.
+Каждый раз, когда Бэйн использует навык, он наполняет свое оружие 1 зарядом "Мощи прилива" (до 2 зарядов). Его следующая базовая атака расходует заряды (1), чтобы нанести ближайшим врагам физический урон в размере (+0.95 общей физической атаки) + 4 (+0.4\*Уровень героя)% от Макс. ОЗ цели.
 
 1-й навык
 
@@ -315,7 +315,7 @@ D
 
 Бэйн отправляет стаю акул в указанном направлении, нанося 700 (+0.8 общей физической атаки) (+1.5 общей магической силы) единиц магического урона пораженным врагам, подбрасывая их на 0.6 сек. и замедляя на 75% (спадает за 3 сек.).
 
-Этот навык наносит 40% урона башням.
+Этот навык наносит башням только 40% от обычного урона.
 
 ## Изменения Бэйна в патчах
 
@@ -337,7 +337,7 @@ D
 
 ### Кто контрит Бэйна
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Бэйн
 
@@ -347,10 +347,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sora.webp)Сора+2,7%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/arlott.webp)Арлотт+2,7%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/uranus.webp)Уранус+2,1%](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+2,8%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/sora.webp)Сора+2,8%](https://boostmlbb.ru/heroes/sora.html)
 -   [![](/images/heroes/yu-zhong.webp)Чонг+2,1%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,1%](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Скины Бэйна
 
@@ -362,7 +362,7 @@ D
 
 > Цель захвачена.
 
-Жестокий капитан пиратов, заклятый враг Франко.
+Амбициозный и безжалостный пиратский капитан, который в битве не на жизнь, а на смерть слился с чудовищем из морских глубин и возродился в облике Ледяного короля.
 
 Превосходные украшения и меха жителей Северной долины не только породили их процветающую морскую торговлю, но и принесли множество незаконных сделок — например, с печально известными пиратами Северной долины. Долгое время пираты Замёрзшего моря и других морских краёв существовали отдельными бандами. Они делили между собой владения и держались правила невмешательства, грабя ради наживы лишь торговые суда, проходившие через их собственные воды. Это стало негласным законом пиратского сообщества.
 
@@ -398,7 +398,7 @@ D
 
 Кто контрит Бэйна в MLBB?
 
-За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Баксий, Одетта, Хуфра и Белерик.
+За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Одетта, Баксий, Хуфра и Белерик.
 
 Как играть за Бэйна?
 
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-51,98% в Мифической славе за последние 7 дней и 51,75% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,96% в Мифической славе за последние 7 дней и 51,79% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -414,11 +414,11 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 110-е место из 133 героев и 37-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,1%) и выигрывает 52,0%.
+Тир D, 110-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 52,0%.
 
 Какая сборка на Бэйна лучшая?
 
-Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 55,18% матчей.
+Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 55,13% матчей.
 
 Когда последний раз меняли Бэйна?
 

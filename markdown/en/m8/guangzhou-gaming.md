@@ -194,6 +194,14 @@ Final
 
 Prize
 
+2027-01-23
+
+M8 World Championship
+
+place 22
+
+$7,500
+
 2026-10-31
 
 MCT EA 2026 Ulaanbaatar
@@ -265,14 +273,6 @@ MLBB China Masters 2025 Season 1
 place 2
 
 2:3
-
-2025-08-17
-
-MLBB China Masters 2025: Closed Qualifier
-
-place 3
-
-4:3
 
 2025-05-04
 

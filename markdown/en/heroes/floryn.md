@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-16.9%
+17.0%
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.5%**![](/images/ranks/Legend.webp)Legend
+1.  **56.5%**![](/images/ranks/Epic.webp)Epic
+2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Floryn build
 
-Build 1FavorBuild 2anti healing, durabilityBuild 3late game, utility
+Build 1FavorBuild 2anti healing, durabilityBuild 3late game, utilityBuild 4utility
 
 ### Roam · Favor
 
-9,740 gold · patch 2.2.23
+9,740 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · anti healing, durability
 
-8,490 gold · patch 2.2.23
+8,490 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · late game, utility
 
-9,720 gold · patch 2.2.23
+9,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Lantern of Hope](https://boostmlbb.ru/en/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
@@ -192,6 +192,42 @@ Support
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
+
+### Roam · utility
+
+11,580 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Floryn
 
@@ -300,16 +336,16 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 ### Who Floryn counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Best teammates for Floryn
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+9.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/atlas.webp)Atlas+7.7%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kalea.webp)Kalea+7.2%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+7.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/chip.webp)Chip+9.7%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/atlas.webp)Atlas+7.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Kalea+7.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+6.8%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Floryn skins
 
@@ -321,7 +357,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Let's make the whole world green and lively!
 
-A kind-hearted girl who is determined to spread greenery throughout the world.
+An emissary of the Oasis, determined to spread greenery across the desert and bring hope to the world.
 
 Belerick stumbled upon the decline of Agelta Drylands during a meander of his many moons ago.
 
@@ -385,7 +421,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-54.37% at Mythical Glory over the last 7 days and 54.10% across all ranks over 30 days, as of 16 December 2026.
+54.37% at Mythical Glory over the last 7 days and 54.24% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Floryn play?
 
@@ -393,11 +429,11 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier C, #53 of 133 heroes and #8 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.6% of matches (banned in 16.9%) and wins 54.4%.
+Tier C, #52 of 134 heroes and #8 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.8% of matches (banned in 17.0%) and wins 54.4%.
 
 What is the best build for Floryn?
 
-A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 53.82% of matches.
+A full build: Lantern of Hope, Demon Boots, Flask of the Oasis, Fleeting Time, Holy Crystal and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Lantern of Hope, Flask of the Oasis and Fleeting Time first win 54.12% of matches.
 
 When was Floryn last changed?
 

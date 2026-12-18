@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,28% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,35% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,3%
+48,4%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Лейлу
 
-Сборка 1крит, урон издалекаСборка 2живучестьСборка 3против взрывного урона
+Сборка 1крит, урон издалекаСборка 2живучестьСборка 3против взрывного уронаСборка 4стандарт
 
 ### Золото · крит, урон издалека
 
-11 180 золота · патч 2.2.23
+11 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · живучесть
 
-11 120 золота · патч 2.2.23
+11 120 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · против взрывного урона
 
-11 040 золота · патч 2.2.23
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
@@ -192,6 +192,42 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
+
+### Золото · стандарт
+
+11 460 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/1007.webp)Быстрый арбалет](https://boostmlbb.ru/items/swift-crossbow.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Лейлу
 
@@ -269,7 +305,7 @@ D
 
 **Пассивный:** дальность "Пустотного снаряда" и базовых атак увеличивается на 0.6 ед. Дальность обзора Лейлы немного увеличивается каждый раз, когда этот навык улучшается.
 
-**Активный:** Лейла запускает заряд губительной энергии в указанном направлении, нанося 500 (+1.5 общей физической атаки) единиц физического урона врагам по прямой.
+**Активный:** Лейла запускает заряд "Губительной энергии" в указанном направлении, нанося 500 (+1.5 общей физической атаки) единиц физического урона врагам по прямой.
 
 ## Изменения Лейлы в патчах
 
@@ -311,15 +347,15 @@ D
 
 ### Кого контрит Лейла
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Лейла выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/roger.webp)Роджер+2,5%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,4%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+1,6%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,5%](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/franco.webp)Франко+1,4%](https://boostmlbb.ru/heroes/franco.html)
 
 ## Скины Лейлы
@@ -332,7 +368,7 @@ D
 
 > Готовы? Вперёд!
 
-Опора и надежда Рейнджеров Эрудитио, также известная как "Сияющая звезда".
+Звезда Рейнджеров Эрудитио с внушительной огневой мощью.
 
 «Лейла Грант, видный член Рейнджеров Эрудитио, днём ранее отважно защитила сердце технологий Эрудитио — Старлиевый реактор — во время жестокого нападения на город. Её поступок не только уберёг цивилизацию, но и доказал, что молодёжь города стойка и упорна, а любовь к общему дому и чувство причастности к нему — это жизненная сила, что течёт в жилах каждого жителя Эрудитио. Поэтому ей присвоено почётное звание „Сияющая звезда“».
 
@@ -386,7 +422,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,28% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,35% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -394,11 +430,11 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 83-е место из 133 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 0,6%) и выигрывает 48,3%.
+Тир D, 83-е место из 134 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 0,6%) и выигрывает 48,4%.
 
 Какая сборка на Лейлу лучшая?
 
-Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Губительный пулемет» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,46% матчей.
+Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Губительный пулемет» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,29% матчей.
 
 Когда последний раз меняли Лейлу?
 

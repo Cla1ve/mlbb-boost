@@ -102,31 +102,31 @@ Party
 
 110 ₽
 
-125 ₽
+120 ₽
 
 135 ₽
 
-220 ₽
+215 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
 185 ₽
 
-205 ₽
+200 ₽
 
-235 ₽
+230 ₽
 
-460 ₽
+455 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
-135 ₽
+130 ₽
 
 145 ₽
 
 165 ₽
 
-330 ₽
+325 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
@@ -136,7 +136,7 @@ Party
 
 180 ₽
 
-350 ₽
+345 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -195,6 +195,34 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+I
+
+Booster
+
+Izy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Epic.webp)Эпик II, 2⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+Класс 👍🏻 быстро и безопасно.буду заказывать еще🤩
+
+HeroОбсидия ,калеа
+
+Time3ч 1м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2418)
+
 B
 
 Booster
@@ -250,34 +278,6 @@ Time4ч 24м после оплаты
 14 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2398)
-
-B
-
-Booster
-
-boonis
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 99⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
-
-Сработано все на высшем уровне, я удовлетворен результатом, еще раз благодарю
-
-HeroСан
-
-Time1д 10ч 14м после оплаты
-
-14 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2396)
 
 ## What your hero costs
 

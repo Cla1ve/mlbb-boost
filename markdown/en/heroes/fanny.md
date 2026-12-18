@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.25% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-42.3%
+42.1%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.6%**![](/images/ranks/Epic.webp)Epic
-2.  **44.0%**![](/images/ranks/Legend.webp)Legend
+1.  **44.4%**![](/images/ranks/Epic.webp)Epic
+2.  **44.3%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -76,22 +76,22 @@ Mythical Glory, 7 days
 
 ### Best teammates for Fanny
 
+-   [![](/images/heroes/dori.webp)Dori+2.4%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/freya.webp)Freya+1.5%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Fanny build
 
-Build 1pick-offBuild 2durability, sustainBuild 3early game
+Build 1pick-offBuild 2durability, sustainBuild 3early gameBuild 4standard
 
 ### Jungle · pick-off
 
-11,820 gold · patch 2.2.23
+11,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -127,7 +127,7 @@ Retribution
 
 ### Jungle · durability, sustain
 
-11,320 gold · patch 2.2.23
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -163,7 +163,7 @@ Retribution
 
 ### Jungle · early game
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -189,6 +189,42 @@ Assassin
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+10,640 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
 
 
 #### Battle spell
@@ -242,7 +278,7 @@ Passive
 
 ### Air Superiority
 
-While flying, Fanny deals 10%-20% extra damage to enemies hit based on her flying speed and applies 1 stack of Prey Mark with each hit (up to 2 stacks).
+While flying, Fanny deals 10% - 20% extra damage to enemies hit based on her flying speed and applies 1 stack of Prey Mark with each hit (up to 2 stacks).
 
 Her subsequent skill hits on marked enemy heroes restore 8 energy per stack. Energy restoration is reduced when multiple enemy heroes are hit within a short period.
 
@@ -270,7 +306,7 @@ Ultimate
 
 Cooldown **35 Energy Cost: 12 s**
 
-Fanny leaps at the target enemy hero or Creep with her blades, dealing 400 (+2 Extra Physical Attack) Physical Damage. Each stack of Prey Mark on the target increases this damage by 30%.
+Fanny leaps at the target enemy hero or creep with her blades, dealing 400 (+2 Extra Physical Attack) Physical Damage. Each stack of Prey Mark on the target increases this damage by 30%.
 
 ## Fanny patch history
 
@@ -292,10 +328,10 @@ Fanny has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/dori.webp)Dori+2.4%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/freya.webp)Freya+1.5%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Fanny skins
 
@@ -307,7 +343,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Sir, what's your command?
 
-A blade dancer in the battlefield.
+A guardian soaring over the battlefield on wings of blades.
 
 Fanny Wertz is the youngest daughter of the Wertz family and the younger sister of Tigreal. Although the men of the Wertz family served in the army for generations and guarded the Moniyan Empire, the female members of the family were never allowed to join the army. From the perspective of the men in the family, their duty was to protect their country and family from threats, and women were to stay away from war.
 
@@ -341,7 +377,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.25% at Mythical Glory over the last 7 days and 42.77% across all ranks over 30 days, as of 16 December 2026.
+42.15% at Mythical Glory over the last 7 days and 42.82% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Fanny play?
 
@@ -349,8 +385,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #21 of 133 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 1.8%) and wins 42.3%.
+Tier A, #21 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 1.8%) and wins 42.1%.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Roar, Rose Gold Meteor, Sea Halberd and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.49% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Roar, Rose Gold Meteor, Sea Halberd and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.67% of matches.

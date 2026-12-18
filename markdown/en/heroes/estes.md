@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.59% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.62% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#33**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#9**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#9**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.4%**![](/images/ranks/Legend.webp)Legend
+1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Estes[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Estes build
 
-Build 1FavorBuild 2anti healing, sustainBuild 3standard
+Build 1FavorBuild 2anti healing, sustainBuild 3standardBuild 4durability, late game
 
 ### Roam · Favor
 
-10,700 gold · patch 2.2.23
+10,700 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Roam · anti healing, sustain
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Roam · standard
 
-11,810 gold · patch 2.2.23
+11,810 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -193,6 +193,42 @@ Support
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
+
+### Roam · durability, late game
+
+11,010 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Estes
 
@@ -270,7 +306,7 @@ Cooldown **55 Mana Cost: 140 s**
 
 Estes casts an enhanced Moonlight Immersion on himself and all nearby allied heroes, refreshing Moonlight Immersion on them and enhancing it for 8s.
 
-**Enhanced Moonlight Immersion:** Doubles the Instant Basic Healing and Hybrid Defense Increase, and heals the target for 1020 (+2.25 Total Magic Power) HP over time.
+**Enhanced Moonlight Immersion:** Doubles initial healing and Hybrid Defense bonus, and heals the target for 1020 (+2.25 Total Magic Power) HP over time.
 
 ## Estes patch history
 
@@ -318,7 +354,7 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 ### Who counters Estes
 
-[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Who Estes counters
 
@@ -328,9 +364,9 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+5.4%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+5.4%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+4.5%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.0%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Atlas+4.9%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+4.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/saber.webp)Saber+3.9%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Estes skins
@@ -342,6 +378,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Estes story
 
 > Elf King who rules the Moon Elves
+
+The king of the Moon Elves, awakened in their darkest hour.
 
 The Elf King who ruled the Moon Elves fell into a deep sleep after contracting a serious injury of the Second Plane War. When the Moon Elves were once again in imminent danger because of the awakening of the Abyss, he woke up early on a night of lightning and thunder.
 
@@ -357,7 +395,7 @@ However, the dominator of dark Abyss is thirsty for more believers and the dark 
 
 Who counters Estes in MLBB?
 
-Over the last 30 days the toughest opponents are Faramis, Cyclops, Alice, Cici and Masha.
+Over the last 30 days the toughest opponents are Faramis, Cyclops, Alice, Masha and Cici.
 
 How do you play Estes?
 
@@ -365,19 +403,19 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.59% at Mythical Glory over the last 7 days and 52.79% across all ranks over 30 days, as of 16 December 2026.
+52.62% at Mythical Glory over the last 7 days and 52.71% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Estes play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (62%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (67%) of the hero's picks over 60 days.
 
 Is Estes strong in the current meta?
 
-Tier B, #33 of 133 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.3% of them; at Mythical Glory over 7 days the hero is in the draft of 42.2% of matches (banned in 36.3%) and wins 52.6%.
+Tier B, #33 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 9.4% of them; at Mythical Glory over 7 days the hero is in the draft of 42.2% of matches (banned in 36.3%) and wins 52.6%.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Fleeting Time, Winter Crown and Chastise Pauldron, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.59% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Fleeting Time, Winter Crown and Chastise Pauldron, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.30% of matches.
 
 When was Estes last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.22% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#24**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Julian
 
--   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.5%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### More fighters on this lane
 
@@ -88,11 +88,11 @@ Mythical Glory, 7 days
 
 ## Julian build
 
-Build 1burstBuild 2standardBuild 3pick-offBuild 4sustain, damage
+Build 1burstBuild 2standardBuild 3pick-offBuild 4sustain
 
 ### EXP · burst
 
-11,780 gold · patch 2.2.23
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -122,7 +122,7 @@ Mage
 
 ### Jungle · standard
 
-11,620 gold · patch 2.2.23
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -158,7 +158,7 @@ Retribution
 
 ### Mid · pick-off
 
-11,070 gold · patch 2.2.23
+11,070 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -192,16 +192,16 @@ Mage
 
 Flicker
 
-### Jungle · sustain, damage
+### EXP · sustain
 
-10,650 gold · patch 2.2.23
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -209,24 +209,24 @@ Flicker
 
 Mage
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Swift
+    Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Lethal Ignition
+    Impure Rage
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20020.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Retribution
+Vengeance
 
 ## How to play Julian
 
@@ -326,10 +326,10 @@ Julian has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sora.webp)Sora+1.7%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+1.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.8%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.6%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.5%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.6%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Julian skins
 
@@ -341,7 +341,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I, am more than a weapon.
 
-A Raven assassin of the Church of Light, a young boy who's in search of his home…
+A young Raven assassin of the Church of Light, searching for a place to call home.
 
 Ten years ago, on a winter's night, a snowstorm struck the fortress of the Free Smith's Guild.
 
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.22% at Mythical Glory over the last 7 days and 49.74% across all ranks over 30 days, as of 16 December 2026.
+49.21% at Mythical Glory over the last 7 days and 49.69% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,8 +457,8 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #101 of 133 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.2%.
+Tier D, #100 of 134 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.2%.
 
 What is the best build for Julian?
 
-A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 52.10% of matches.
+A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 51.92% of matches.

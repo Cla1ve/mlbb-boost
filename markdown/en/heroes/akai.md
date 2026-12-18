@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.75% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.76% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Akai build
 
-Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, control
+Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, controlBuild 4standard
 
 ### Roam · Conceal, pick-off
 
-11,220 gold · patch 2.2.23
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,600 gold · patch 2.2.23
+11,600 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Jungle · durability, control
 
-11,430 gold · patch 2.2.23
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -178,6 +178,42 @@ Tank
 -   ![](/images/mlbb/talents/711.webp)
 
     Firmness
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+11,590 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -328,9 +364,9 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.8%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.7%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.3%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+2.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Akai skins
 
@@ -342,7 +378,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Now Akai enters the scene!
 
-The almighty panda hero of Stream Valley.
+A Panda who dreamed of being a hero and became his homeland's greatest champion.
 
 There were no heroes in Stream Valley, only chubby pandas.
 
@@ -446,7 +482,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.75% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 16 December 2026.
+49.76% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Akai play?
 
@@ -454,11 +490,11 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #115 of 133 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #115 of 134 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
 
 What is the best build for Akai?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Guardian Helmet and Dominance Ice first win 55.64% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 55.25% of matches.
 
 When was Akai last changed?
 

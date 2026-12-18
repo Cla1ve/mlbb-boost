@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.52% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 49.54% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#118**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#31**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#117**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -89,7 +89,7 @@ Build 1burstBuild 2sustainBuild 3durabilityBuild 4standard
 
 ### Jungle · burst
 
-12,160 gold · patch 2.2.23
+12,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · sustain
 
-12,470 gold · patch 2.2.23
+12,470 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### EXP · durability
 
-11,590 gold · patch 2.2.23
+11,590 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -197,14 +197,14 @@ Vengeance
 
 ### Jungle · standard
 
-12,100 gold · patch 2.2.23
+11,830 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 #### Emblem and talents
 
@@ -212,17 +212,17 @@ Vengeance
 
 Common
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Rupture
+    Agility
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/134.webp)
 
-    Quantum Charge
+    Temporal Reign
 
 
 #### Battle spell
@@ -343,10 +343,10 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/tigreal.webp)Tigreal+1.9%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.3%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.2%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+2.0%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/chip.webp)Chip+1.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+1.2%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alucard skins
 
@@ -358,7 +358,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Demons shall bathe in their blood. The light belongs to the righteous.
 
-Demon hunter who detests the darkness.
+A Demon Hunter burdened by the legacy of a so-called rebel, fighting from the shadows to protect others.
 
 The last great war is a glorious memory for the Moniyans. The powerful Light's Order, together with the Imperial Border Guards, wiped out the demonic strongholds at the Moniyan and Barren Lands pass, driving the fiends back to the hinterlands of the Forsaken Wastes. But for young Alucard, the war was nothing but a terrible memory of pain and misery. His father's second regiment suffered heavy losses due to a rash lone advance. Alucard's father disappeared in the battle, and was later declared dead by the Light's Order.
 
@@ -396,7 +396,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-49.52% at Mythical Glory over the last 7 days and 49.31% across all ranks over 30 days, as of 16 December 2026.
+49.54% at Mythical Glory over the last 7 days and 49.36% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Alucard play?
 
@@ -404,11 +404,11 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #118 of 133 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 49.5%.
+Tier D, #117 of 134 heroes and #40 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 49.5%.
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 61.38% of matches.
+A full build: Tough Boots, Hunter Strike, Endless Battle, Blade of Despair, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 61.06% of matches.
 
 When was Alucard last changed?
 

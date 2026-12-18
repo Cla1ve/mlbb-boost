@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,48% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,46% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№68**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
--   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Гвиневру
 
-Сборка 1взрывной урон, живучестьСборка 2ловляСборка 3живучесть, ловля
+Сборка 1взрывной урон, живучестьСборка 2ловляСборка 3живучесть, ловляСборка 4стандарт
 
 ### Опыт · взрывной урон, живучесть
 
-10 940 золота · патч 2.2.23
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -123,7 +123,7 @@ C
 
 ### Лес · ловля
 
-10 940 золота · патч 2.2.23
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -159,7 +159,7 @@ C
 
 ### Роум · живучесть, ловля
 
-11 240 золота · патч 2.2.23
+11 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -185,6 +185,42 @@ C
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Опыт · стандарт
+
+11 040 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -241,7 +277,7 @@ C
 
 Гвиневра наносит 25% дополнительного урона подброшенным врагам. Ее базовые атаки также наносят (+0.8 общей физической атаки) (+0.6 общей магической силы) единиц магического урона.
 
-Гвиневра получает заряды "Супермагии" каждый раз, когда наносит урон. При максимальном количестве зарядов ее следующая базовая атака становится направленной, нанося 80 (+1 общей физической атаки) (+0.9 общей магической силы) единиц магического урона и восстанавливая 80 (+8% от ее Потерянные ОЗ).
+Гвиневра получает заряды "Супермагии" каждый раз, когда наносит урон. При максимальном количестве зарядов ее следующая базовая атака становится направленной, нанося 80 (+1 общей физической атаки) (+0.9 общей магической силы) единиц магического урона и восстанавливая 40 (+3\*Уровень героя) (+8% от ее Потерянные ОЗ).
 
 Враги, пораженные навыками или усиленной базовой атакой Гвиневры, отмечаются на 5 сек. Враги с 3 метками будут подброшены при попадании навыком "Фиолетовый реквием".
 
@@ -251,7 +287,7 @@ C
 
 Перезарядка **4 с**
 
-Гвиневра выпускает энергетический шар в указанном направлении, нанося 300 (+1.25 общей магической силы) единиц магического урона и замедляя врагов на 25% на 1.2 сек.
+Гвиневра выпускает энергетический шар в указанном направлении, нанося 280 (+1.25 общей магической силы) единиц магического урона и замедляя врагов на 25% на 1.2 сек.
 
 Успешное попадание во врага сокращает перезарядку всех ее навыков на 1 сек.
 
@@ -295,7 +331,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Гвиневру
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Кого контрит Гвиневра
 
@@ -305,10 +341,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/dori.webp)Дори+2,4%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,9%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/bane.webp)Бэйн+1,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+1,9%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/lukas.webp)Лукас+1,7%](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/aulus.webp)Аулус+1,7%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/lukas.webp)Лукас+1,8%](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Скины Гвиневры
 
@@ -320,7 +356,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Аристократка с необычным нравом, которую обожает старший брат Ланселот.
 
-Девушка из семьи аристократов со странным характером, любимица старшего брата Ланселота.
+Одаренная юная дворянка из семьи, прославившейся искусством фехтования, одержима магией. Она сбежала из дома, чтобы избежать навязанного брака и обрести свободу.
 
 Младшая дочь одного из немногих знатных домов Земель Рассвета, дома Барокко, она с детства училась в Академии магии и обладает исключительным магическим талантом. Семья хотела выдать её замуж в другой, более знатный дом. Не желая становиться разменной монетой в политике, Гвиневра решила попросить помощи у старшего брата Ланселота.
 
@@ -336,7 +372,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Гвиневру в MLBB?
 
-За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Эсмеральда, Кэрри и Ангела.
+За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Эсмеральда, Кэрри и Тамуз.
 
 Как играть за Гвиневру?
 
@@ -344,7 +380,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Гвиневры сейчас?
 
-51,48% в Мифической славе за последние 7 дней и 51,20% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,46% в Мифической славе за последние 7 дней и 51,36% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -352,11 +388,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 68-е место из 133 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 1,9%) и выигрывает 51,5%.
+Тир C, 69-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 15,6% матчей (бан 1,9%) и выигрывает 51,5%.
 
 Какая сборка на Гвиневру лучшая?
 
-Полная сборка: «Магические ботинки», «Концентрированная энергия», «Зимняя корона», «Крылья королевы», «Кираса грубой силы» и «Божественный меч»; эмблема мага с талантами «Трепет», «Второе дыхание» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Концентрированная энергия», «Кираса грубой силы» и «Крылья королевы» выигрывают 56,24% матчей.
+Полная сборка: «Магические ботинки», «Концентрированная энергия», «Зимняя корона», «Крылья королевы», «Кираса грубой силы» и «Божественный меч»; эмблема мага с талантами «Трепет», «Второе дыхание» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Концентрированная энергия», «Кираса грубой силы» и «Крылья королевы» выигрывают 56,37% матчей.
 
 Когда последний раз меняли Гвиневру?
 

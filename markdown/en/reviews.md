@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1388 Reviews
+1395 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1388 published reviews with screenshots
+1395 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,165 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1388 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1395 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+V
+
+Booster
+
+valetace
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Epic.webp)Эпик II, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Все отлично, и очень быстро!
+
+Time11ч 4м после оплаты
+
+18 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2423)
+
+M
+
+Booster
+
+Mina
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Legend.webp)Легенда II, 0⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Все быстро, качественно с хорошим вр и оценками
+
+Time4ч 36м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2421)
+
+T
+
+Booster
+
+tomioka
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+Быстро и качественно, подняла вр и ммр на любимом Ксавьере. Не забыл про обещанную дополнительную звёздочку, ахуни бустер, советую
+
+Time1ч 30м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2420)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Epic.webp)Эпик II, 1⭐
+
+Target![](/images/ranks/Epic.webp)Эпик I, 1⭐
+
+TopTopTooop!
+
+Time2ч 7м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2419)
+
+I
+
+Booster
+
+Izy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Epic.webp)Эпик II, 2⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+Класс 👍🏻 быстро и безопасно.буду заказывать еще🤩
+
+HeroОбсидия ,калеа
+
+Time3ч 1м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2418)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Epic.webp)Эпик II, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+жесткий веном тащит на всём
+
+Time2ч 59м после оплаты
+
+17 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2417)
 
 M
 
@@ -1470,163 +1628,3 @@ Time6ч 3м после оплаты
 24 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2285)
-
-L
-
-Booster
-
-Legit
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 127⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 137⭐
-
-Довольно быстро и качественно 🤙
-
-HeroГрейнджер
-
-Time6ч 6м после оплаты
-
-24 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2284)
-
-Р
-
-Booster
-
-Ракунчик
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Legend.webp)Легенда II, 3⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Отличный бустер быстро бустанул аккаунт
-
-Time1ч 54м после оплаты
-
-23 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2282)
-
-L
-
-Booster
-
-Legit
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 37⭐
-
-быстро и четко, спасибо
-
-Time4ч 37м после оплаты
-
-23 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2280)
-
-C
-
-Booster
-
-Chenger
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 121⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 126⭐
-
-Топ беня 🫡🔥🦾
-
-HeroБенька
-
-Time2ч 49м после оплаты
-
-22 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2279)
-
-E
-
-Booster
-
-Elleana
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 326⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 342⭐
-
-Все круто, самый лучший бустер.
-
-Time7ч 5м после оплаты
-
-21 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2277)
-
-V
-
-Booster
-
-valetace
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Epic.webp)Эпик I, 2⭐
-
-Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
-
-Пушка бомба!
-
-Time8ч 47м после оплаты
-
-21 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2276)

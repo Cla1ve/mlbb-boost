@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,92% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,93% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Икс.Борга
 
-Сборка 1контрольСборка 2живучестьСборка 3стандарт
+Сборка 1контрольСборка 2живучестьСборка 3стандартСборка 4вампиризм, урон
 
 ### Опыт · контроль
 
-10 800 золота · патч 2.2.23
+10 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 220 золота · патч 2.2.23
+11 220 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · стандарт
 
-10 550 золота · патч 2.2.23
+10 550 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -167,6 +167,42 @@ D
 4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · вампиризм, урон
+
+10 560 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 
 #### Эмблема и таланты
 
@@ -249,7 +285,7 @@ D
 
 Перезарядка **4 с**
 
-Икс.Борг распространяет пламя, нанося врагам перед собой 25 (+0.6 общей физической атаки) (+0.4 общей магической силы) единиц физического урона 7 р. в течение 2 сек. (75% урона миньонам).
+Икс.Борг распространяет пламя, нанося врагам перед собой 60 (+0.4 общей физической атаки) (+0.4 общей магической силы) единиц физического урона 7 р. в течение 2 сек. (75% урона миньонам).
 
 **Состояние без доспехов:** область атаки становится узкой, но более длинной, а урон снижается до 60%.
 
@@ -269,7 +305,7 @@ D
 
 Перезарядка **30 с**
 
-Икс.Борг совершает рывок в указанном направлении, вращается и распыляет огонь (в это время он не может подбирать припасы Фирага), нанося 90 (+0.6 дополнительной физической атаки) (+0.45 общей магической силы) единиц физического урона 12 р. и замедляя пораженных врагов на 25%. При столкновении с вражеским героем он останавливается и дополнительно замедляет его на 40%.
+Икс.Борг совершает рывок в указанном направлении, вращается и распыляет огонь (в это время он не может подбирать припасы Фирага), нанося 40 (+0.4 общей физической атаки) (+0.4 общей магической силы) единиц физического урона 12 р. и замедляя пораженных врагов на 25%. При столкновении с вражеским героем он останавливается и дополнительно замедляет его на 40%.
 
 Через 3 сек. его меха-костюм взрывается, нанося 300 (+15% от Макс. ОЗ цели) единиц чистого урона. Если его доспехи будут уничтожены, они немедленно взорвутся, но урон снизится до 50%. Взрыв уничтожает его доспехи, снимает все эффекты контроля и собирает все припасы Фирага поблизости. Нельзя использовать в состоянии без доспехов.
 
@@ -305,16 +341,16 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кого контрит Икс.Борг
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ### С кем Икс.Борг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/aldous.webp)Алдос+2,8%](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/sun.webp)Сан+2,5%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/masha.webp)Маша+1,9%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/sun.webp)Сан+2,6%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,4%](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/cici.webp)Чичи+1,9%](https://boostmlbb.ru/heroes/cici.html)
 
 ## Скины Икс.Борга
 
@@ -326,7 +362,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 > Зажги меня и смотри, как горит мир!
 
-Неконтролируемое пламя, что намеревается отомстить Эрудитио.
+Облаченный в Доспехи Фирага, Кошмар Эрудитио обращает пламя против города, чтобы отомстить.
 
 Ну наконец-то ты вылез из укрытия, Руни. Жаль, что пришлось спалить твою драгоценную лабораторию, чтобы ты сюда пришёл.
 
@@ -388,7 +424,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Икс.Борга сейчас?
 
-48,92% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,93% в Мифической славе за последние 7 дней и 49,82% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -396,11 +432,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 81-е место из 133 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 1,1%) и выигрывает 48,9%.
+Тир D, 81-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 1,1%) и выигрывает 48,9%.
 
 Какая сборка на Икс.Борга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,42% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,47% матчей.
 
 Когда последний раз меняли Икс.Борга?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,48% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,5%
+45,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№129**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№34**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№129**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№35**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,17 +60,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **46,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **45,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бальмонда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Бальмонда
 
-Сборка 1вампиризмСборка 2живучестьСборка 3против лечения, живучесть
+Сборка 1вампиризмСборка 2живучестьСборка 3против лечения, живучестьСборка 4стандарт
 
 ### Опыт · вампиризм
 
-11 270 золота · патч 2.2.23
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · живучесть
 
-11 340 золота · патч 2.2.23
+11 340 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · против лечения, живучесть
 
-11 440 золота · патч 2.2.23
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,6 +193,42 @@ D
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
+
+### Лес · стандарт
+
+11 440 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Бальмонда
 
@@ -309,20 +345,20 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Бальмонд
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бальмонд выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sun.webp)Сан+2,3%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/angela.webp)Ангела+2,3%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби+1,6%](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар+1,6%](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,5%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Бальмонда
 
@@ -333,6 +369,8 @@ D
 ## История Бальмонда
 
 > Предводитель легиона орков
+
+Воин-орк, пробудивший в себе первозданную силу и твердо решивший вернуть своему народу былую славу.
 
 Наступит день, когда орки сбросят оковы.
 
@@ -386,7 +424,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Лукас, Бартс, Чип и Фредрин.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Чип и Фредрин.
 
 Как играть за Бальмонда?
 
@@ -394,7 +432,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,48% в Мифической славе за последние 7 дней и 46,44% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+45,58% в Мифической славе за последние 7 дней и 46,33% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -402,11 +440,11 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 129-е место из 133 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,2%) и выигрывает 45,5%.
+Тир D, 129-е место из 134 героев и 43-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,2%) и выигрывает 45,6%.
 
 Какая сборка на Бальмонда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 52,40% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 52,16% матчей.
 
 Когда последний раз меняли Бальмонда?
 

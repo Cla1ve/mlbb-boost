@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.64% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.59% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#60**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#60**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.0%**![](/images/ranks/Epic.webp)Epic
-2.  **46.5%**![](/images/ranks/Legend.webp)Legend
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+2.  **46.9%**![](/images/ranks/Legend.webp)Legend
 3.  **46.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -88,7 +88,7 @@ Build 1standardBuild 2burst, pick-offBuild 3durabilityBuild 4standard
 
 ### EXP · standard
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### EXP · burst, pick-off
 
-10,400 gold · patch 2.2.23
+10,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · durability
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -196,7 +196,7 @@ Petrify
 
 ### EXP · standard
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -307,7 +307,7 @@ Cooldown **24 s**
 
 **Passive:** Each level-up reduces Demon Gaze's interval by 1s.
 
-**Active:** Arlott cleaves forward, dealing 400 (+0.8 Total Physical Attack) Physical Damage to enemies in the area, knocking them back to the edge of the swing, and briefly revealing their location (can only be interrupted by Suppression).
+**Active:** Arlott cleaves forward, dealing 325 (+1 Total Physical Attack) Physical Damage to enemies in the area, knocking them back to the edge of the swing, and briefly revealing their location (can only be interrupted by Suppression).
 
 ## Arlott patch history
 
@@ -348,10 +348,10 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+3.7%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Bane+2.7%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/aulus.webp)Aulus+2.2%](https://boostmlbb.ru/en/heroes/aulus.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/chip.webp)Chip+3.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Bane+2.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/dori.webp)Dori+2.1%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/aulus.webp)Aulus+2.1%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Arlott skins
 
@@ -363,7 +363,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I will choose my own path.
 
-A demon human hybrid wielding two lances with a thirst for vengeance against both the Church and demons.
+A half-human, half-demon ranger wielding twin guns of light and darkness.
 
 This road was familiar to him.
 
@@ -451,7 +451,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-47.64% at Mythical Glory over the last 7 days and 47.48% across all ranks over 30 days, as of 16 December 2026.
+47.59% at Mythical Glory over the last 7 days and 47.56% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Arlott play?
 
@@ -459,11 +459,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #60 of 133 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.2%) and wins 47.6%.
+Tier C, #60 of 134 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.2%) and wins 47.6%.
 
 What is the best build for Arlott?
 
-A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.21% of matches.
+A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.20% of matches.
 
 When was Arlott last changed?
 

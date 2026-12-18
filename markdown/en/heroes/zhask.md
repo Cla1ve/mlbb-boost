@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.80% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 51.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#122**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#27**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#27**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.2%**![](/images/ranks/Epic.webp)Epic
-2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
 3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -88,7 +88,7 @@ Build 1standardBuild 2standardBuild 3anti burst, late game
 
 ### Mid · standard
 
-11,990 gold · patch 2.2.23
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · standard
 
-12,040 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst, late game
 
-10,980 gold · patch 2.2.23
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -251,7 +251,7 @@ Skill 1
 
 Cooldown **13 Mana Cost: 60 s**
 
-Zhask summons a Nightmaric Spawn that inherits 55% of his Max HP, Hybrid Defense, and Magic Power. It automatically fires Death Ray at nearby enemies, dealing 55 (+ 20%Magic Power) (+ 20% Extra Attack Speed) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
+Zhask summons a Nightmaric Spawn that inherits 55% of his Max HP, Hybrid Defense, and Magic Power. It automatically fires Death Ray at enemies, dealing 55 (+ 20% Extra Attack Speed) (+ 20% Magic Power) Magic Damage and slowing them by up to 30%. It disappears when Zhask moves too far away.
 
 Death Ray is considered a Basic Attack but cannot Crit.
 
@@ -263,7 +263,9 @@ Skill 2
 
 Cooldown **8 Mana Cost: 50 s**
 
-Zhask fires a penetrating psychic beam in the target direction, dealing 300 (+1 Total Magic Power) Magic Damage. Afterward, the Nightmaric Spawn attacks enemies hit by Mind Eater, dealing 120 (+0.8 Total Magic Power) Magic Damage and stunning them for 0.5s.
+Zhask fires a penetrating psychic beam in the target direction, dealing 300 (+1 Total Magic Power) Magic Damage to enemies in its path.
+
+Afterward, the Nightmaric Spawn attacks enemies hit by Mind Eater, dealing 120 (+0.8 Total Magic Power) Magic Damage and stunning them for 0.5s.
 
 **Fusion Enhanced:** Mind Eater damage is increased to 540 (+1.8 Total Magic Power).
 
@@ -287,9 +289,9 @@ Ultimate
 
 Cooldown **48 Mana Cost: 120 s**
 
-Zhask selects a target area to summon an enhanced Nightmaric Spawn and fuses with it. Nightmaric Spawn can inherit 100% of his attributes and get extra attributes. His skills are enhanced during the fusion period.
+Zhask selects a target area to summon an enhanced Nightmaric Spawn and fuses with it. The Nightmaric Spawn inherits 100% of his attributes with additional bonuses. His skills are enhanced during the fusion.
 
-**Use Again:** Zhask immediately gets off the Nightmaric Spawn and loses enhancement.
+**Use Again:** Zhask immediately leaves the Nightmaric Spawn and loses the skill enhancements.
 
 ## Zhask patch history
 
@@ -319,7 +321,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Zhask
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Zhask counters
 
@@ -329,10 +331,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/harley.webp)Harley+2.6%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/natalia.webp)Natalia+2.0%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/selena.webp)Selena+1.8%](https://boostmlbb.ru/en/heroes/selena.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.6%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Zhask skins
 
@@ -386,7 +388,7 @@ Zhask went to ground, waiting for the right opportunity. But the situation was a
 
 Who counters Zhask in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Lolita, Arlott, Kaja and Yin.
+Over the last 30 days the toughest opponents are Diggie, Lolita, Kaja, Arlott and Yin.
 
 How do you play Zhask?
 
@@ -394,7 +396,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-51.80% at Mythical Glory over the last 7 days and 52.61% across all ranks over 30 days, as of 16 December 2026.
+51.82% at Mythical Glory over the last 7 days and 52.57% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Zhask play?
 
@@ -402,11 +404,11 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #122 of 133 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 51.8%.
+Tier D, #122 of 134 heroes and #29 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.2%) and wins 51.8%.
 
 What is the best build for Zhask?
 
-A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Holy Crystal and Divine Glaive first win 58.24% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 57.56% of matches.
 
 When was Zhask last changed?
 

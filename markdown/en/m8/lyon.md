@@ -31,7 +31,7 @@ M8 matches
 
     RR
 
-    Canada
+    Rosevelt Zuniga · Canada
 
     Joined September 2026
 
@@ -187,6 +187,14 @@ Place
 Final
 
 Prize
+
+2027-01-23
+
+M8 World Championship
+
+place 20
+
+$7,500
 
 2026-11-14
 

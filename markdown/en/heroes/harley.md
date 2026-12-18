@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.27% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.26% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#39**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#9**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#11**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#37**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#11**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+1.  **47.1%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Harley build
 
@@ -89,7 +89,7 @@ Build 1pick-offBuild 2pick-offBuild 3early game
 
 ### Mid · pick-off
 
-12,040 gold · patch 2.2.23
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -125,7 +125,7 @@ Flameshot
 
 ### Jungle · pick-off
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · early game
 
-11,740 gold · patch 2.2.23
+11,740 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -244,7 +244,7 @@ Passive
 
 Harley's mastery of magic allows his Basic Attacks and skills to reduce the enemy's Magic Defense by 2 and increase his Attack Speed by 5% - 10% (scales with hero level) for 3s on hit. This effect stacks up to 10 times.
 
-Harley's Basic Attacks deal 60 (+0.5 Total Physical Attack)(+0.6 Total Magic Power) Magic Damage.
+Harley's Basic Attacks deal 60 (+0.5 Total Physical Attack) - (+0.6 Total Magic Power) Magic Damage.
 
 Skill 1
 
@@ -254,7 +254,7 @@ Cooldown **6 Mana Cost: 55 s**
 
 Harley throws 3 waves of cards, 3 cards per wave. Each card deals 120 (+0.25 Total Magic Power) Magic Damage to enemies.
 
-After the same target is hit 3 time(s), the damage will decay to 50% on subsequent hits.
+After 3 hits on the same target, subsequent damage is reduced to 50%.
 
 Skill 2
 
@@ -262,9 +262,9 @@ Skill 2
 
 Cooldown **9 Mana Cost: 75 s**
 
-Harley blinks in the designated direction, leaving a magic hat at his starting location. His Movement Speed increases by 60% for 2s, then rapidly decays to normal over 4s.
+Harley blinks in the target direction, leaving a magic hat at his starting location. He gains 60% Movement Speed for 4s, which rapidly decays to 15% over 2s.
 
-**Use Again:** Return to the hat's location.
+**Use Again:** Harley returns to the hat's location.
 
 Ultimate
 
@@ -272,7 +272,9 @@ Ultimate
 
 Cooldown **36 Mana Cost: 120 s**
 
-Harley casts a magic ring of fire at an enemy hero, dealing 200 (+0.6 Total Magic Power) Magic Damage and a 40% slow effect that decays to 15% after 1.5s. The ring will stay around the target, during which Harley can hit the ring to damage the target. The ring will explode after 4s, dealing Magic Damage equal to 200 (+0.5 Total Magic Power) plus 30% of the damage taken by the target while the ring was active.
+Harley casts a magic ring of fire on an enemy hero, dealing 200 (+0.6 Total Magic Power) Magic Damage and slowing them by 40%. The effect decays to 15% after 1.5s. The ring surrounds the target, and Harley's skills can hit it to damage the target.
+
+After 4s, the ring explodes, dealing 200 (+0.5 Total Magic Power) plus 30% of the damage the target took while the ring was active as Magic Damage.
 
 ## Harley patch history
 
@@ -314,7 +316,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 ### Who Harley counters
 
@@ -324,10 +326,10 @@ Enhanced his mobility and the controls of his Ultimate.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhask.webp)Zhask+2.5%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/lylia.webp)Lylia+2.4%](https://boostmlbb.ru/en/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Zetian+2.2%](https://boostmlbb.ru/en/heroes/zetian.html)
+-   [![](/images/heroes/zhask.webp)Zhask+2.6%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Lylia+2.5%](https://boostmlbb.ru/en/heroes/lylia.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.2%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/yve.webp)Yve+2.2%](https://boostmlbb.ru/en/heroes/yve.html)
 
 ## Harley skins
 
@@ -417,7 +419,7 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Joy, Valir, Melissa and Gord.
+Over the last 30 days the toughest opponents are Alice, Valir, Joy, Melissa and Gord.
 
 How do you play Harley?
 
@@ -425,7 +427,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.27% at Mythical Glory over the last 7 days and 48.30% across all ranks over 30 days, as of 16 December 2026.
+48.26% at Mythical Glory over the last 7 days and 48.21% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Harley play?
 
@@ -433,11 +435,11 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #39 of 133 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.0%) and wins 48.3%.
+Tier B, #37 of 134 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.0%) and wins 48.3%.
 
 What is the best build for Harley?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Sky Piercer and Brute Force Breastplate first win 45.02% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Concentrated Energy, Genius Wand and Glowing Wand first win 50.24% of matches.
 
 When was Harley last changed?
 

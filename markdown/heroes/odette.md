@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 50,81% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 50,80% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№25**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№24**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -88,7 +88,7 @@ D
 
 ### Мид · вампиризм, урон
 
-11 850 золота · патч 2.2.23
+11 850 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · живучесть
 
-11 090 золота · патч 2.2.23
+11 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · контроль
 
-10 980 золота · патч 2.2.23
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -268,9 +268,11 @@ D
 
 Перезарядка **50 Mana Cost: 160 с**
 
-Одетта исполняет танец, получая щит, равный 1200 (+1.5 общей магической силы), и нанося до 2000 (+7.5 общей магической силы) единиц магического урона ближайшим врагам в большой области в течение 5 сек. В это время ее скорость передвижения снижена на 40%, но она может свободно перемещаться.
+Одетта начинает колдовать, получая 1200 (+1.5 общей магической силы) ед. щита и нанося до 2000 (+7.5 общей магической силы) единиц магического урона ближайшим врагам в большой области в течение 5 сек. Во время заклинания она может свободно перемещаться, но ее скорость передвижения снижена на 40%.
 
-Используйте снова, чтобы отменить. Только эффекты контроля высокого уровня могут прервать этот навык.
+Это продолжительный навык.
+
+**Повторное использование:** отменяет ультимейт. Только эффекты контроля высокого уровня могут прервать этот навык.
 
 ## Изменения Одетты в патчах
 
@@ -313,7 +315,7 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Одетта
 
@@ -323,9 +325,9 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+8,7%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Чип+5,4%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Матильда+2,7%](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+9,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Чип+5,8%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+2,5%](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/kaja.webp)Кайя+2,0%](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Скины Одетты
@@ -382,7 +384,7 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Чип и Рафаэль.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Харит и Рафаэль.
 
 Как играть за Одетту?
 
@@ -390,7 +392,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-50,81% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,80% в Мифической славе за последние 7 дней и 49,95% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -398,11 +400,11 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 109-е место из 133 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,1%) и выигрывает 50,8%.
+Тир D, 109-е место из 134 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,1%) и выигрывает 50,8%.
 
 Какая сборка на Одетту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 52,23% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Божественный меч», «Зимняя корона», «Священный кристалл» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Зимняя корона» выигрывают 51,98% матчей.
 
 Когда последний раз меняли Одетту?
 

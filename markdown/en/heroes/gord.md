@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.86% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#22**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#98**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -88,7 +88,7 @@ Build 1durabilityBuild 2controlBuild 3anti burstBuild 4control
 
 ### Mid · durability
 
-10,490 gold · patch 2.2.23
+10,490 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · control
 
-10,530 gold · patch 2.2.23
+10,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,320 gold · patch 2.2.23
+10,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -196,7 +196,7 @@ Purify
 
 ### Mid · control
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -283,7 +283,7 @@ Skill 1
 
 Cooldown **8 Mana Cost: 80 s**
 
-Gord conjures a Mystic Orb that bounces in the target direction and explodes on the first enemy hit, dealing 225 (+0.65 Total Magic Power) Magic Damage to enemies in the area, while stunning them and revealing their locations for 1s.
+Gord conjures a Mystic Orb bouncing in the target direction. It explodes upon hitting the first enemy, dealing 225 (+0.65 Total Magic Power) Magic Damage to enemies in the area, revealing their positions, and stunning them for 1s.
 
 Skill 2
 
@@ -358,10 +358,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.3%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.1%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Gord skins
 
@@ -372,6 +372,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Gord story
 
 > Dean of the Icarus School of the Magic Academy
+
+A professor of the mystics who seeks the perfect synthesis of mystic energy and life itself.
 
 Gord has always been the living proof of excellence in the magic academy. He was born with the gift to manipulate the mystic powers which allowed him to master several sophisticated spells at an early age. But this is clearly a double-edged sword as Gord became increasingly arrogant over time. Once he stumbled across a forbidden book in the academy which recorded the method to forge the pure mystic existence out of human body using mystic powers.
 
@@ -393,7 +395,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-51.86% at Mythical Glory over the last 7 days and 52.24% across all ranks over 30 days, as of 16 December 2026.
+51.88% at Mythical Glory over the last 7 days and 52.21% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Gord play?
 
@@ -401,11 +403,11 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #99 of 133 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
+Tier D, #98 of 134 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Gord?
 
-A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Ice Queen Wand first win 55.98% of matches.
+A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Ice Queen Wand first win 55.86% of matches.
 
 When was Gord last changed?
 

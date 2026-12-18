@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-20.7%
+20.9%
 
 Mythical Glory, 7 days
 
--   [**#48**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#11**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+1.  **48.2%**![](/images/ranks/Epic.webp)Epic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,9 +71,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Saber build
 
-Build 1standardBuild 2Dire HitBuild 3standard
+Build 1standardBuild 2Dire HitBuild 3standardBuild 4sustain
 
 ### Jungle · standard
 
-11,260 gold · patch 2.2.23
+11,260 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Roam · Dire Hit
 
-11,250 gold · patch 2.2.23
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -155,7 +155,7 @@ Assassin
 
 ### Jungle · standard
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -181,6 +181,42 @@ Assassin
 -   ![](/images/mlbb/talents/134.webp)
 
     Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · sustain
+
+11,780 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -306,7 +342,7 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 ### Who counters Saber
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Saber counters
 
@@ -316,10 +352,10 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+8.8%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Marcel+4.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/diggie.webp)Diggie+9.1%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.1%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/estes.webp)Estes+3.9%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Saber skins
 
@@ -331,7 +367,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Kill! All! At! Once
 
-A swordsman in pursuit of invincibility, used by Laboratory 1718.
+A cyborg swordsman devoted to the way of the sword, searching for his identity and memories.
 
 Deep in the northern mountains of the Cadia Riverlands lies a quiet and peaceful village. This village is home to the legendary Tianyin Swordmaster Sect, and is also the place where Duan Meng spent his childhood perfecting his technique.
 
@@ -373,7 +409,7 @@ In the years that followed, Laboratory 1718 never gave up their pursuit of what 
 
 Who counters Saber in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Nolan, Lunox, Natalia and Valentina.
+Over the last 30 days the toughest opponents are Ling, Nolan, Natalia, Lunox and Yve.
 
 How do you play Saber?
 
@@ -381,7 +417,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.35% at Mythical Glory over the last 7 days and 51.62% across all ranks over 30 days, as of 16 December 2026.
+53.35% at Mythical Glory over the last 7 days and 51.49% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Saber play?
 
@@ -389,11 +425,11 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #48 of 133 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 30.4% of matches (banned in 20.7%) and wins 53.4%.
+Tier C, #48 of 134 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 30.6% of matches (banned in 20.9%) and wins 53.4%.
 
 What is the best build for Saber?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Endless Battle, Rose Gold Meteor and Brute Force Breastplate, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.93% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Endless Battle, Rose Gold Meteor and Brute Force Breastplate, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 60.01% of matches.
 
 When was Saber last changed?
 

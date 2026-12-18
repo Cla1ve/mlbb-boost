@@ -100,7 +100,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**4**изменения
 
     ](https://boostmlbb.ru/patches/test/2-2-34.html)
-6.  [**12**ноя**Патч 2.2.32**Усилена Иксия; ослаблены Пополь и Купа и Атлас![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/patches/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
+6.  [**12**ноя**Патч 2.2.32**Усилена Иксия; ослаблены Пополь и Купа и Атлас![](/images/heroes/ixia.webp)![](/images/heroes/natalia.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/atlas.webp)![](/images/heroes/dori.webp)![](/images/heroes/gatotkaca.webp)
 
     -   _▲_**1**бафф
     -   _▼_**2**нерфа

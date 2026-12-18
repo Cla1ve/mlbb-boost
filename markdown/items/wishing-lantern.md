@@ -46,15 +46,15 @@ Wishing Lantern
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена53,0%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Лилия53,1%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия52,0%](https://boostmlbb.ru/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Валир59,2%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/yve.webp)Ив53,9%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион54,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/kagura.webp)Кагура52,2%](https://boostmlbb.ru/heroes/kagura.html#build)
+-   [![](/images/heroes/yve.webp)Ив53,6%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион54,4%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура52,3%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/gord.webp)Горд55,5%](https://boostmlbb.ru/heroes/gord.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,7%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/odette.webp)Одетта54,1%](https://boostmlbb.ru/heroes/odette.html#build)
+-   [![](/images/heroes/odette.webp)Одетта53,8%](https://boostmlbb.ru/heroes/odette.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История

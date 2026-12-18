@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.08% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.09% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#26**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.6%**![](/images/ranks/Epic.webp)Epic
+1.  **55.2%**![](/images/ranks/Epic.webp)Epic
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
 3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Minotaur build
 
-Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physical
+Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physicalBuild 4late game, utility
 
 ### Roam · Favor, sustain
 
-10,710 gold · patch 2.2.23
+10,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-11,200 gold · patch 2.2.23
+11,200 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · Encourage, anti physical
 
-10,770 gold · patch 2.2.23
+10,770 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -177,6 +177,42 @@ Tank
 -   ![](/images/mlbb/talents/311.webp)
 
     Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
+### Roam · late game, utility
+
+10,490 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -242,7 +278,7 @@ Passive
 
 After casting a skill, Minotaur gains Motivation, recovering HP equal to 5 (+1 × hero level)% of damage taken from enemy heroes for 3s.
 
-**Enraged State:** Motivation HP recovery is increased to 200%.
+**Enraged State:** Increases Motivation's HP recovery to 200% of the damage taken.
 
 Skill 1
 
@@ -250,9 +286,9 @@ Skill 1
 
 Cooldown **12 s**
 
-Minotaur jumps to the target location, dealing 325 (+0.6 Total Physical Attack) Physical Damage to enemies in the area and briefly knocking them airborne. Enemies hit will also be slowed by 40% while Minotaur enhances his Basic Attacks to deal 25 (+0.05 Max HP) extra Physical Damage for 2s.
+Minotaur jumps to the target location, dealing 325 (+0.6 Total Physical Attack) Physical Damage to enemies in the area and briefly knocking them airborne. Enemies hit are slowed by 40% for 2s, while Minotaur's Basic Attacks deal 25 (+0.05 Max HP) extra Physical Damage for the same duration.
 
-**Enraged:** Increases the AOE range and the damage dealt by 25 (+0.05 Max HP) Physical Damage.
+**Enraged:** Increases the AOE range and its damage by 25 (+0.05 Max HP) Physical Damage.
 
 Skill 2
 
@@ -260,9 +296,9 @@ Skill 2
 
 Cooldown **10 s**
 
-Minotaur heals himself and the nearby ally with the lowest HP, recovering 220 (+0.6 Total Magic Power) HP for both. He also recovers an additional 8% of his lost HP.
+Minotaur heals himself and the nearby ally with the lowest HP, recovering 220 (+0.6 Total Magic Power) HP for both. He also recovers an additional 8% of his Lost HP.
 
-**Enraged:** Minotaur heals himself and all nearby allied heroes.
+**Enraged State:** Minotaur heals himself and all nearby allied heroes.
 
 Ultimate
 
@@ -270,9 +306,9 @@ Ultimate
 
 Cooldown **60 s**
 
-Minotaur enters Enraged state and smashes the ground 3 times. The first 2 hits deal 180 (+0.85 Total Physical Attack) Physical Damage to nearby enemies and slow them by 60%, while the final hit deals 200 (+0.85 Total Physical Attack) True Damage and knocks targets airborne for 0.8s. Minotaur is immune to control effects during this attack.
+Minotaur enters Enraged state and smashes the ground 3 times. The first 2 strikes deal 180 (+0.85 Total Physical Attack) Physical Damage to nearby enemies and slow them by 60% for 2s, while the final strike deals 200 (+0.85 Total Physical Attack) True Damage and knocks enemies hit airborne for 0.8s. Minotaur is immune to control effects while casting this skill.
 
-The Enraged state lasts 12s and enhances Minotaur's skills for the duration.
+The Enraged state lasts 12s and enhances Minotaur's skills.
 
 ## Minotaur patch history
 
@@ -322,10 +358,10 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+3.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.4%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/saber.webp)Saber+3.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/dori.webp)Dori+2.1%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/arlott.webp)Arlott+1.9%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/chou.webp)Chou+1.8%](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Minotaur skins
 
@@ -391,7 +427,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-54.08% at Mythical Glory over the last 7 days and 54.10% across all ranks over 30 days, as of 16 December 2026.
+54.09% at Mythical Glory over the last 7 days and 54.16% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -399,11 +435,11 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Minotaur strong in the current meta?
 
-Tier B, #26 of 133 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.7% of them; at Mythical Glory over 7 days the hero is in the draft of 22.0% of matches (banned in 10.3%) and wins 54.1%.
+Tier B, #26 of 134 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.9% of matches (banned in 10.3%) and wins 54.1%.
 
 What is the best build for Minotaur?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.52% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.41% of matches.
 
 When was Minotaur last changed?
 

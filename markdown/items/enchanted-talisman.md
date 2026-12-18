@@ -55,18 +55,19 @@ Enchanted Talisman
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,2%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/selena.webp)Селена53,0%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Лилия53,1%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/estes.webp)Эстес58,6%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,4%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/xavier.webp)Ксавьер60,4%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия52,0%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/valir.webp)Валир56,5%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/estes.webp)Эстес58,3%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер60,7%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион54,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/vexana.webp)Вексана49,7%](https://boostmlbb.ru/heroes/vexana.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп57,5%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда52,9%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис57,4%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион54,4%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп57,6%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис56,8%](https://boostmlbb.ru/heroes/faramis.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи48,9%](https://boostmlbb.ru/heroes/luo-yi.html#build)
+-   [![](/images/heroes/dori.webp)Дори50,1%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## Изменения в патчах
 
@@ -112,4 +113,4 @@ Enchanted Talisman
 
 Каким героям собирать предмет «Зачарованный талисман»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Эсмеральда, Селена, Лилия, Эстес, Рафаэль и Ксавьер.
+Предмет есть в популярных сборках 14 героев в рейтинге, среди них Эсмеральда, Селена, Лилия, Валир, Эстес и Рафаэль.

@@ -149,7 +149,7 @@ Discount **10%** on your first order!
 
 [
 
-1388 reviews Real clients
+1395 reviews Real clients
 
 5.0★★★★★](https://boostmlbb.ru/en/reviews.html)
 

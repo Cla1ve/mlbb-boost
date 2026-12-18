@@ -39,7 +39,7 @@ Each hero shows the latest test change. Select a hero to see the history. Change
 
 ### 2026
 
-1.  [**16**Dec**Patch S43 (Dec 16)_current_**New hero Dori, buffs for Ruby, Argus and Uranus and more, nerfs to Masha, Barats and Paquito and more![](/images/patches/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
+1.  [**16**Dec**Patch S43 (Dec 16)_current_**New hero Dori, buffs for Ruby, Argus and Uranus and more, nerfs to Masha, Barats and Paquito and more![](/images/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
 
     -   _✦_**1**new heroes
     -   _▲_**28**buffs

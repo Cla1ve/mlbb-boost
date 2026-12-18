@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#84**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#84**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Grock build
 
-Build 1EncourageBuild 2Dire Hit, durabilityBuild 3burst
+Build 1EncourageBuild 2Dire Hit, durabilityBuild 3burstBuild 4standard
 
 ### Roam · Encourage
 
-11,370 gold · patch 2.2.23
+11,370 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### Roam · Dire Hit, durability
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -155,7 +155,7 @@ Tank
 
 ### EXP · burst
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -182,6 +182,42 @@ Assassin
 
     Killing Spree
 
+
+### Roam · standard
+
+10,910 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Grock
 
@@ -232,9 +268,9 @@ Passive
 
 ### Bastion of Stone
 
-Grock gains a shield equal to 14% Max HP and empowers the next Basic Attack to deal 4 (+0.02 Total Physical Defense)% target's Max HP Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
+Grock gains a shield equal to 14% of his Max HP and empowers his next Basic Attack to deal 4 (+0.02 Total Physical Defense)% of the target's Max HP as Physical Damage (capped at 300 (+20 × hero level) against non-hero units). Cooldown: 18s - 12s (decreases with level). This cooldown is reduced by 200% when near terrain.
 
-Grock's skills cannot be interrupted, and he gains 30 (+6 × hero level)% extra Physical Defense while the shield is active.
+Grock's skills cannot be interrupted by any control effects, and he gains 30 (+6 × hero level) extra Physical Defense while the shield is active.
 
 Skill 1
 
@@ -242,7 +278,11 @@ Skill 1
 
 Cooldown **8 s**
 
-Grock strikes forward with massive force, dealing 240 (+1 Extra Physical Attack) Physical Damage. Enemies with obstacles behind them are knocked back into the obstacle, knocked airborne, and take 4 (+0.02 Total Physical Defense)% Max HP extra Physical Damage (capped at 300 (+20 × hero level) against non-hero units). If there are no obstacles behind, enemies are only knocked back slightly.
+Grock strikes forward with massive force, dealing 240 (+1 Extra Physical Attack) Physical Damage to enemies.
+
+Enemies with an obstacle behind them are knocked back into it, knocked airborne, and take 4 (+0.02 Total Physical Defense)% of the target's Max HP as Physical Damage (capped at 300 (+20 × hero level) against non-hero units).
+
+Without an obstacle behind them, enemies are only knocked back slightly.
 
 Skill 2
 
@@ -250,9 +290,9 @@ Skill 2
 
 Cooldown **14 s**
 
-After a brief delay, Grock summons a stone wall in the target area, dealing 100 (+0.6 Extra Physical Attack) Physical Damage and knocking enemies towards him.
+After a brief delay, Grock summons a stone wall in the target area, dealing 100 (+0.6 Extra Physical Attack) Physical Damage to enemies within and knocking them toward him.
 
-**Use Again:** Cancel the wall early.
+**Use Again:** Grock removes the wall early.
 
 Ultimate
 
@@ -260,7 +300,11 @@ Ultimate
 
 Cooldown **55 s**
 
-Grock charges forward and gains Control Immunity, dealing 100 (+0.5 Total Physical Attack) Physical Damage to enemies in his path. Upon hitting terrain, he immediately stops and triggers a massive explosion that knocks nearby enemies airborne for 1s and deals 650 (+3 Total Physical Attack) Physical Damage. If this skill doesn't hit terrain, 50% of its cooldown is refunded.
+Grock charges forward with Control Immunity, dealing 100 (+0.5 Total Physical Attack) Physical Damage to enemies in his path.
+
+Upon hitting terrain, he immediately stops and triggers a massive explosion, dealing 650 (+3 Total Physical Attack) Physical Damage to nearby enemies and knocking them airborne for 1s.
+
+If this skill does not hit terrain, 50% of its cooldown is refunded.
 
 ## Grock patch history
 
@@ -302,10 +346,10 @@ Grock boasted incredible durability and could gain Control Immunity from his Pas
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/saber.webp)Saber+2.2%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.7%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.4%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Grock skins
 
@@ -355,7 +399,7 @@ Level "Mighty Swing" first and take the ultimate whenever it is available. Stron
 
 What is Grock’s win rate right now?
 
-45.80% at Mythical Glory over the last 7 days and 46.82% across all ranks over 30 days, as of 16 December 2026.
+45.80% at Mythical Glory over the last 7 days and 46.82% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Grock play?
 
@@ -363,11 +407,11 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier D, #84 of 133 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.6%) and wins 45.8%.
+Tier D, #84 of 134 heroes and #15 among tanks. In professional games over the last month Grock is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.6%) and wins 45.8%.
 
 What is the best build for Grock?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.05% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Antique Cuirass, Athena's Shield and Guardian Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Radiant Armor and Chastise Pauldron first win 51.04% of matches.
 
 When was Grock last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кармилла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,28% побед, тир S."
+description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,26% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/carmilla.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-34,9%
+34,8%
 
 Мифическая слава, 7 дней
 
--   [**№7**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№7**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№4**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ S
 
 ## Сборка на Кармиллу
 
-Сборка 1Поощрение, живучестьСборка 2Поощрение, живучестьСборка 3против взрывного урона, взрывной урон
+Сборка 1Поощрение, живучестьСборка 2Поощрение, живучестьСборка 3против взрывного урона, взрывной уронСборка 4стандарт
 
 ### Роум · Поощрение, живучесть
 
-10 790 золота · патч 2.2.23
+10 790 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -124,7 +124,7 @@ S
 
 ### Роум · Поощрение, живучесть
 
-11 380 золота · патч 2.2.23
+11 380 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ S
 
 ### Роум · против взрывного урона, взрывной урон
 
-11 270 золота · патч 2.2.23
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -193,6 +193,42 @@ S
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
+
+### Роум · стандарт
+
+11 310 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+3.  [_3_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
 
 ## Как играть за Кармиллу
 
@@ -290,7 +326,7 @@ S
 
 ### Кто контрит Кармиллу
 
-[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кармилла
 
@@ -300,10 +336,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+7,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/diggie.webp)Дигги+6,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/chip.webp)Чип+5,1%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/estes.webp)Эстес+4,5%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Дигги+5,9%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,3%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/estes.webp)Эстес+4,3%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Кармиллы
 
@@ -315,7 +351,7 @@ S
 
 > Настоящая любовь подобна крови
 
-Девушка, ставшая демоном крови во имя любви.
+Невеста, которая погибла ради любви и возродилась демоном крови. Теперь она принимает вечную ночь вместе с возлюбленным.
 
 Кармилла родилась в доме Ансаак в замке Аберлин. Единственная дочь графа, она с рождения была любимицей всей семьи. Когда она выросла, знатное происхождение и пленительная красота сделали её одной из самых завидных невест замка Аберлин, а может быть, и всей Империи. Но знатность неизбежно обрекала её на трагедию: ей суждено было стать политическим орудием отца, графа Ансаака, который укреплял власть, выдавая дочь замуж в другой могущественный род.
 
@@ -345,7 +381,7 @@ S
 
 Кто контрит Кармиллу в MLBB?
 
-За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Джонсон, Глу и Хильда.
+За последние 30 дней Кармиллу чаще всего обыгрывают Чип, Пополь и Купа, Джонсон, Хильда и Глу.
 
 Как играть за Кармиллу?
 
@@ -353,19 +389,19 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,28% в Мифической славе за последние 7 дней и 52,76% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,26% в Мифической славе за последние 7 дней и 52,81% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 
-Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (29%) — доля от всех выходов героя за 60 дней.
+Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (33%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 7-е место из 133 героев и 2-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 66,3% игр; в Мифической славе за 7 дней герой попадает в драфт 50,3% матчей (бан 34,9%) и выигрывает 52,3%.
+Тир S, 7-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 66,3% игр; в Мифической славе за 7 дней герой попадает в драфт 50,1% матчей (бан 34,8%) и выигрывает 52,3%.
 
 Какая сборка на Кармиллу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Наплечник наказания», «Господство льда», «Древняя кираса», «Сияющая броня» и «Проклятый шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Проклятый шлем», «Господство льда» и «Древняя кираса» выигрывают 56,96% матчей.
+Полная сборка: «Сапоги-скороходы», «Наплечник наказания», «Господство льда», «Древняя кираса», «Сияющая броня» и «Проклятый шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Проклятый шлем», «Господство льда» и «Древняя кираса» выигрывают 56,91% матчей.
 
 Когда последний раз меняли Кармиллу?
 

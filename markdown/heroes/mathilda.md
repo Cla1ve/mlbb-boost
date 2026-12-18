@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,76% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,77% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№96**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
+1.  **47,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -88,7 +88,7 @@ D
 
 ### Роум · Благосклонность
 
-10 720 золота · патч 2.2.23
+10 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · против лечения, живучесть
 
-10 610 золота · патч 2.2.23
+10 610 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ D
 
 ### Роум · Острый удар, взрывной урон
 
-11 710 золота · патч 2.2.23
+11 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -190,7 +190,7 @@ D
 
 ### Роум · стандарт
 
-11 350 золота · патч 2.2.23
+11 350 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -280,7 +280,7 @@ D
 
 Матильда резонирует с силой своих предков в течение 4 сек., призывая огоньки по мере прохождения расстояния (макс. огоньков: 6).
 
-В конце действия навыка или при его повторном использовании огоньки устремятся к ближайшим врагам и атакуют их, каждый раз нанося 275 (+1.25 общей магической силы) единиц магического урона и ненадолго раскрывая их местоположение. Последующий урон, наносимый огоньками по одной и той же цели, уменьшается до 40%.
+В конце действия навыка или при его повторном использовании огоньки устремятся к ближайшим врагам и атакуют их, каждый раз нанося 365 (+1.25 общей магической силы) единиц магического урона и ненадолго раскрывая их местоположение. Последующий урон, наносимый огоньками по одной и той же цели, уменьшается до 30%.
 
 2-й навык
 
@@ -342,16 +342,16 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Матильда выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,4%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/chip.webp)Чип+4,3%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/odette.webp)Одетта+2,7%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+2,6%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,1%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/chip.webp)Чип+2,6%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/odette.webp)Одетта+2,5%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/dori.webp)Дори+2,4%](https://boostmlbb.ru/heroes/dori.html)
 
 ## Скины Матильды
 
@@ -363,7 +363,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 > Всегда в пути!
 
-Храбрая девушка, которая не боится превосходящих сил.
+Девушка из племени Западной пустыни, которая встала на защиту родной земли от могущественных сил, пожелавших ею завладеть. Она унаследовала таинственную силу священной горы: целый век эта сила никому не доставалась. Теперь она оседлала ветер и ищет справедливости.
 
 В огромной Западной пустыне, на бесплодной земле у подножия гор, жило древнее и простое племя. Из поколения в поколение его люди хранили обычаи предков, оберегали свои священные горы и жили трудной, но тихой жизнью. К этому племени принадлежали и Матильда с семьёй.
 
@@ -413,7 +413,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Какой процент побед у Матильды сейчас?
 
-44,76% в Мифической славе за последние 7 дней и 44,84% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+44,77% в Мифической славе за последние 7 дней и 45,03% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -421,11 +421,11 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 96-е место из 133 героев и 21-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,2%) и выигрывает 44,8%.
+Тир D, 103-е место из 134 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,7% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,2%) и выигрывает 44,8%.
 
 Какая сборка на Матильду лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 52,93% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 53,29% матчей.
 
 Когда последний раз меняли Матильду?
 

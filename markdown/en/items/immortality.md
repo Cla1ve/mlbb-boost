@@ -1,6 +1,6 @@
 ---
 title: "Immortality MLBB: 2,120 gold, recipe and effect | MLBB Boost"
-description: "Immortality in Mobile Legends: 2,120 gold, +850 HP, +15 Physical Defense. Builds from Ares Belt, Vitality Crystal and Leather Jerkin. Built by Gatotkaca and Chip."
+description: "Immortality in Mobile Legends: 2,120 gold, +850 HP, +15 Physical Defense. Builds from Ares Belt, Vitality Crystal and Leather Jerkin. Built by Chip."
 canonical: https://boostmlbb.ru/en/items/immortality.html
 language: en
 ---
@@ -43,8 +43,7 @@ Parts cost 1,220, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca51.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/chip.webp)Chip53.0%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/chip.webp)Chip52.9%](https://boostmlbb.ru/en/heroes/chip.html#build)
 
 ## Story
 
@@ -70,4 +69,4 @@ What does Immortality give?
 
 Which heroes build Immortality?
 
-It is in the popular ranked builds of 2 heroes, among them Gatotkaca and Chip.
+It is in the popular ranked builds of 1 hero, among them Chip.

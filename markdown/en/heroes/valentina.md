@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.70% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.59% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-43.7%
+43.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#31**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#10**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#8**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **42.3%**![](/images/ranks/Epic.webp)Epic
-2.  **42.3%**![](/images/ranks/Legend.webp)Legend
+1.  **44.8%**![](/images/ranks/Epic.webp)Epic
+2.  **43.3%**![](/images/ranks/Legend.webp)Legend
 3.  **41.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -88,7 +88,7 @@ Build 1standardBuild 2standardBuild 3control, late gameBuild 4standard
 
 ### Mid · standard
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · standard
 
-11,900 gold · patch 2.2.23
+11,900 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · control, late game
 
-11,960 gold · patch 2.2.23
+11,960 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -196,7 +196,7 @@ Purify
 
 ### EXP · standard
 
-10,980 gold · patch 2.2.23
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
@@ -347,16 +347,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Valentina counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Valentina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Yve+7.9%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/xavier.webp)Xavier+3.5%](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+10.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Yve+8.8%](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/granger.webp)Granger+2.9%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/xavier.webp)Xavier+2.7%](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Valentina skins
 
@@ -432,7 +432,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-43.70% at Mythical Glory over the last 7 days and 43.96% across all ranks over 30 days, as of 16 December 2026.
+43.59% at Mythical Glory over the last 7 days and 44.04% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Valentina play?
 
@@ -440,11 +440,11 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier B, #31 of 133 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.7%.
+Tier B, #31 of 134 heroes and #10 among mages. In professional games over the last month Valentina is picked or banned in 29.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.6%.
 
 What is the best build for Valentina?
 
-A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 48.48% of matches.
+A full build: Magic Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Blood Wings and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 51.30% of matches.
 
 When was Valentina last changed?
 

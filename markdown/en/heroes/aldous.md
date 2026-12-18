@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 52.53% win rate, tier D."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 52.54% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#107**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.4%**![](/images/ranks/Epic.webp)Epic
+1.  **52.9%**![](/images/ranks/Epic.webp)Epic
 2.  **53.5%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Aldous build
 
-Build 1standardBuild 2burst, pick-offBuild 3standardBuild 4standard
+Build 1standardBuild 2burst, pick-offBuild 3standardBuild 4burst, sustain
 
 ### EXP · standard
 
-10,970 gold · patch 2.2.23
+10,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · burst, pick-off
 
-12,250 gold · patch 2.2.23
+12,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-11,150 gold · patch 2.2.23
+11,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,41 +193,41 @@ Common
 
 Retribution
 
-### Roam · standard
+### EXP · burst, sustain
 
-9,990 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Support
+Assassin
 
--   ![](/images/mlbb/talents/611.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Inspire
+    Agility
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Weapons Master
+    Tenacity
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Killing Spree
+    Quantum Charge
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20040.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Sprint
+Flicker
 
 ## How to play Aldous
 
@@ -278,7 +278,7 @@ Passive
 
 ### Contract: Transform
 
-Every 8s, Aldous gains a shield equal to 350 (+ 3 per Soul Steal stack) for 3s on his next Basic Attack. He also gains 60% Movement Speed for 1s.
+Every 8s, Aldous gains a shield equal to 350 (+ 3 \* Soul Steal stacks) for 3s on his next Basic Attack. He also gains 60% Movement Speed for 1s.
 
 Skill 1
 
@@ -286,23 +286,25 @@ Skill 1
 
 Cooldown **4 Mana Cost: 45 s**
 
-Aldous enhances his next Basic Attack to deal 200 (+1 Total Physical Attack) (+ 3 per Soul Steal stack) Physical Damage.
+Aldous enhances his next Basic Attack to deal 200 (+1 Total Physical Attack) (+ 3 \* Soul Steal stacks) Physical Damage to the target. Its base damage is increased to 300% against minions and creeps.
 
-Killing a siege minion with this attack grants 12 Soul Steal stacks; killing any other non-hero unit grants 5 stacks. Hitting an enemy hero grants an extra 5 stack(s), while killing one grants 12 (up to 1000 stacks).
+Killing a siege minion or other non-hero unit with this attack grants 12 / 5 Soul Steal stacks, respectively. Hitting or killing an enemy hero grants an extra 5 / 12 Soul Steal stacks, respectively.
 
-This attack deals 300% extra Base Damage to minions and creeps. Aldous also gains 6 stack(s) when allied units eliminate a nearby enemy siege minion, and 2 stack(s) when they eliminate any other nearby non-hero unit.
+When a nearby allied unit kills an enemy siege minion or other non-hero unit, Aldous gains 6 / 2 Soul Steal stacks, respectively.
 
-Aldous gains 20% Movement Speed while moving toward enemy heroes during this skill.
+Soul Steal stacks are capped at 1000.
+
+While this skill is active, Aldous gains 20% Movement Speed when moving toward enemy heroes.
 
 Skill 2
 
 ### Contract: Explosion
 
-Cooldown **9.5 Mana Cost: 80 s**
+Cooldown **8 Mana Cost: 80 s**
 
 Aldous assumes a defensive stance, gaining 30% Damage Reduction for 2s or until canceled.
 
-He then deals 200 (+0.2 Total Physical Attack)-400 (+0.4 Total Physical Attack) Physical Damage to nearby enemies and stuns them for 0.5-1s (scales with defensive stance duration).
+He then deals 200 (+0.2 Total Physical Attack) - 400 (+0.4 Total Physical Attack) Physical Damage to nearby enemies and stuns them for 0.5-1s (scales with defensive stance duration).
 
 Ultimate
 
@@ -312,9 +314,9 @@ Cooldown **60 Mana Cost: 150 s**
 
 Aldous gains vision of all enemy heroes for 5s.
 
-**Use Again:** During this time, he dashes toward an enemy hero, dealing 250 (+ 8% target's Max HP) Physical Damage and knocking the target back for 1s.
+**Use Again:** Aldous locks onto one enemy hero and dashes toward them. On impact, he deals 250 (+ 8% target's Max HP) Physical Damage and knocks them back.
 
-Aldous can interrupt the target's Recall while dashing.
+The dash interrupts the target's Recall.
 
 ## Aldous patch history
 
@@ -377,9 +379,9 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/x-borg.webp)X.Borg+2.8%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/gloo.webp)Gloo+2.3%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/alice.webp)Alice+2.3%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.1%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+2.0%](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ## Aldous skins
@@ -391,6 +393,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Aldous story
 
 > Guardian of the Minoan Maze
+
+A lone guardian who devotes his life to honoring a promise and protecting the kingdom's labyrinth.
 
 A guard of the Minos Labyrinth, who kept his pledge even after the kingdoms fall. He has blocked off intruders who covered the kingdoms heritage for a century with an unusually huge arm.
 
@@ -414,7 +418,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-52.53% at Mythical Glory over the last 7 days and 53.38% across all ranks over 30 days, as of 16 December 2026.
+52.54% at Mythical Glory over the last 7 days and 53.32% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Aldous play?
 
@@ -422,11 +426,11 @@ Fighter, played in the EXP Lane.
 
 Is Aldous strong in the current meta?
 
-Tier D, #107 of 133 heroes and #35 among fighters. In professional games over the last month Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.4%) and wins 52.5%.
+Tier D, #107 of 134 heroes and #35 among fighters. In professional games over the last month Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.4%) and wins 52.5%.
 
 What is the best build for Aldous?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 58.58% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Endless Battle, Rose Gold Meteor and Malefic Roar, the Fighter emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 58.31% of matches.
 
 When was Aldous last changed?
 

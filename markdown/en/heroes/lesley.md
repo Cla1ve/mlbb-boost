@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.43% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.44% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-8.0%
+8.1%
 
 Mythical Glory, 7 days
 
--   [**#52**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.7%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+1.  **47.8%**![](/images/ranks/Epic.webp)Epic
+2.  **47.9%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,11 +80,11 @@ Mythical Glory, 7 days
 
 ## Lesley build
 
-Build 1burstBuild 2pokeBuild 3anti burst, durability
+Build 1burstBuild 2pokeBuild 3anti burst, durabilityBuild 4poke, damage
 
 ### Gold · burst
 
-12,620 gold · patch 2.2.23
+12,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -120,7 +120,7 @@ Flicker
 
 ### Gold · poke
 
-12,520 gold · patch 2.2.23
+12,520 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -156,7 +156,7 @@ Flicker
 
 ### Gold · anti burst, durability
 
-11,590 gold · patch 2.2.23
+11,590 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -189,6 +189,42 @@ Marksman
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
+
+### Roam · poke, damage
+
+12,070 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Lesley
 
@@ -238,11 +274,11 @@ Passive
 
 ### Lethal Shot
 
-If Lesley doesn't take damage for 5s, her next Basic Attack gains extra range and 50% Crit Chance and deals 100 (+1 Total Physical Attack) True Damage (20% extra damage against minions).
+If Lesley takes no damage for 5s, her next Basic Attack gains extra attack range and 50% crit chance. It deals 100 (+1 Total Physical Attack) True Damage (increased to 120% against minions).
 
-Each point of fixed Physical Penetration and each 1% Physical Penetration Lesley acquires is converted into 1% Crit Damage, but her base Crit Damage is reduced to 130%.
+For every point of fixed Physical Penetration and every 1% Physical Penetration she gains, Lesley gains 1% crit damage. Her base crit damage is reduced to 130%.
 
-Lesley's Basic Attack restores 5 points of energy and her Lethal Shot doubles the amount of energy restored. The Lethal Shot effect will activate immediately after Lesley uses a skill.
+Each Basic Attack restores 5 energy, doubled for Lethal Shot. Using a skill resets Lethal Shot's cooldown.
 
 Skill 1
 
@@ -250,9 +286,9 @@ Skill 1
 
 Cooldown **3.5 Energy Cost: 30 s**
 
-Lesley enters the Camouflage state, gaining double Energy Regen, 40% extra Movement Speed, and 85 extra Physical Attack.
+Lesley enters the Camouflage state for 3s, gaining double Energy Regen, 40% extra Movement Speed, and 85 extra Physical Attack.
 
-The state lasts 3s or until Lesley takes or deals damage. Enemies can detect Lesley's position through distortions of their surroundings.
+Camouflage ends when Lesley deals or takes damage. Enemies can spot her through distortions around her.
 
 Skill 2
 
@@ -272,9 +308,9 @@ Cooldown **40 s**
 
 **Passive:** Lesley's Crit Chance is increased by 10%.
 
-**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+0.8 Extra Physical Attack) (+ 5% of the target's lost HP) Physical Damage and restores 10 Energy on hit. Bullets can be blocked by other enemy heroes.
+**Active:** Lesley locks onto an enemy hero and fires 4 Fatal Bullets in succession. Each bullet deals 250 (+0.8 Extra Physical Attack) (+ 5% target's Lost HP) Physical Damage. Each hit restores 10 Energy to Lesley. Bullets can be blocked by other enemy heroes.
 
-If this skill is interrupted, each remaining bullet reduces this skill's cooldown by 10%.
+If this skill is interrupted, each remaining bullet reduces its cooldown by 10%.
 
 ## Lesley patch history
 
@@ -303,8 +339,8 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/roger.webp)Roger+2.1%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
 
@@ -317,6 +353,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Lesley story
 
 > Adopted daughter of House Vance, a clandestine sniper.
+
+A young sniper wielding her late father's gun to protect her adoptive younger brother and family from the shadows.
 
 After the death of her father, she was adopted by House Vance and became Harley's sister. Lesley regarded her younger brother as everything to her, and kept protecting Harley secretly.
 
@@ -340,7 +378,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.43% at Mythical Glory over the last 7 days and 48.40% across all ranks over 30 days, as of 16 December 2026.
+48.44% at Mythical Glory over the last 7 days and 48.37% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lesley play?
 
@@ -348,11 +386,11 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #52 of 133 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.0% of matches (banned in 8.0%) and wins 48.4%.
+Tier C, #53 of 134 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.1% of matches (banned in 8.1%) and wins 48.4%.
 
 What is the best build for Lesley?
 
-A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.92% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.97% of matches.
 
 When was Lesley last changed?
 

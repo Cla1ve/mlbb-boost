@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,62% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,63% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-66,7%
+66,6%
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ S
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ S
 
 ## Сборка на Обсидию
 
-Сборка 1стандартСборка 2живучестьСборка 3живучесть, вампиризм
+Сборка 1стандартСборка 2живучестьСборка 3живучесть, вампиризмСборка 4поздняя игра
 
 ### Золото · стандарт
 
-10 570 золота · патч 2.2.23
+10 570 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ S
 
 ### Золото · живучесть
 
-11 120 золота · патч 2.2.23
+11 120 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ S
 
 ### Золото · живучесть, вампиризм
 
-11 040 золота · патч 2.2.23
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -192,6 +192,42 @@ S
 ![](/images/mlbb/spells/20060.webp)
 
 Эгида
+
+### Золото · поздняя игра
+
+12 190 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Точно в цель
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Обсидию
 
@@ -230,8 +266,8 @@ S
 ### Приоритет прокачки
 
 1.  ![](/images/mlbb/skills/obsidia-3.webp)Охота костей
-2.  ![](/images/mlbb/skills/obsidia-2.webp)Призрачное слияние
-3.  ![](/images/mlbb/skills/obsidia-1.webp)Игла Бездны
+2.  ![](/images/mlbb/skills/obsidia-1.webp)Игла Бездны
+3.  ![](/images/mlbb/skills/obsidia-2.webp)Призрачное слияние
 
 ## Навыки
 
@@ -255,7 +291,7 @@ S
 
 Перезарядка **4.5 Mana Cost: 35 с**
 
-Обсидия запускает "Иглу Бездны", нанося 325 (+0.8 общей физической атаки) единиц физического урона пораженным врагам и активируя "До костей" на первом пораженном вражеском герое.
+Обсидия запускает "Иглу Бездны", нанося 275 (+0.7 общей физической атаки) единиц физического урона пораженным врагам и активируя "До костей" на первом пораженном вражеском герое.
 
 2-й навык
 
@@ -366,19 +402,19 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 ### Кто контрит Обсидию
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### Кого контрит Обсидия
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### С кем Обсидия выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+3,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,2%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Роджер+0,8%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Харит+3,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+0,9%](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/fanny.webp)Фанни+0,8%](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Скины Обсидии
@@ -449,15 +485,15 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Кто контрит Обсидию в MLBB?
 
-За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Алдос, Инь и Наталья.
+За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Инь, Алдос и Наталья.
 
 Как играть за Обсидию?
 
-В первую очередь качайте «Призрачное слияние», ульт берите, как только доступен. Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага обычными атаками и первым навыком, вторым меняйте позицию. Ищите момент зайти на цель с ультом и забрать её вместе с командой, а потом добивайте остальных за счёт подвижности.
+В первую очередь качайте «Игла Бездны», ульт берите, как только доступен. Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага обычными атаками и первым навыком, вторым меняйте позицию. Ищите момент зайти на цель с ультом и забрать её вместе с командой, а потом добивайте остальных за счёт подвижности.
 
 Какой процент побед у Обсидии сейчас?
 
-52,62% в Мифической славе за последние 7 дней и 52,84% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,63% в Мифической славе за последние 7 дней и 52,77% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -465,11 +501,11 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 11-е место из 133 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,1% игр; в Мифической славе за 7 дней герой попадает в драфт 87,9% матчей (бан 66,7%) и выигрывает 52,6%.
+Тир S, 11-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,2% игр; в Мифической славе за 7 дней герой попадает в драфт 87,7% матчей (бан 66,6%) и выигрывает 52,6%.
 
 Какая сборка на Обсидию лучшая?
 
-Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Пронзающий небеса»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 56,43% матчей.
+Полная сборка: «Сапоги воина», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Пронзающий небеса»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 56,41% матчей.
 
 Когда последний раз меняли Обсидию?
 

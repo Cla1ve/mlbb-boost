@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.53% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.58% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.5%
+48.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#19**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#18**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -88,7 +88,7 @@ Build 1controlBuild 2durability, controlBuild 3anti burst
 
 ### Mid · control
 
-12,240 gold · patch 2.2.23
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability, control
 
-11,100 gold · patch 2.2.23
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,870 gold · patch 2.2.23
+10,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -248,7 +248,9 @@ Skill 1
 
 Cooldown **14 Mana Cost: 80 s**
 
-Vexana unleashes a Deathly Grasp in the target direction, dealing 200 (+0.6 Total Magic Power) Magic Damage to enemies in its path. It stops upon hitting an enemy hero, Terrifying and knocking them back. After a short delay, it explodes, dealing 200 (+0.6 Total Magic Power) Magic Damage to nearby enemies and Terrifying them for 1s.
+Vexana unleashes Deathly Grasp in the target direction, dealing 200 (+0.6 Total Magic Power) Magic Damage to enemies in its path. It stops upon hitting an enemy hero, Terrifying and knocking them back.
+
+After a short delay, Deathly Grasp explodes, dealing 200 (+0.6 Total Magic Power) Magic Damage to the target and nearby enemies and Terrifying them for 1s.
 
 Skill 2
 
@@ -264,7 +266,9 @@ Ultimate
 
 Cooldown **60 Mana Cost: 120 s**
 
-Vexana summons an Eternal Guard at the target location, dealing 480 (+0.6 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s. The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+0.4 Total Magic Power) (+ 5% target's Max HP) Magic Damage and Splash Damage in a large area.
+Vexana summons an Eternal Guard at the target location, dealing 480 (+0.6 Total Magic Power) Magic Damage to enemies hit and knocking them airborne for 0.8s.
+
+The Eternal Guard then joins Vexana in battle for 15s. Its attacks deal 200 (+0.4 Total Magic Power) (+ 5% target's Max HP) Magic Damage and Splash Damage in a large area.
 
 ## Vexana patch history
 
@@ -295,10 +299,10 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.4%](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.3%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Vexana skins
 
@@ -310,7 +314,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Hope will find a way even when all is forlorn.
 
-The young duchess guarding Necrokeep.
+The gentle ruler of Necrokeep, keeping an eternal vigil alongside the dead.
 
 Princess Vexana Gaius had never set foot out of Lumina City, nor did she have any desire to do so. The Moniyan capital was warm, opulent, and bursting with life. A ghastly fortress in the southern hinterlands was the last place she intended to spend the rest of her life in.
 
@@ -408,7 +412,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-48.53% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 16 December 2026.
+48.58% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Vexana play?
 
@@ -416,11 +420,11 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #78 of 133 heroes and #19 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.4%) and wins 48.5%.
+Tier D, #78 of 134 heroes and #19 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.4%) and wins 48.6%.
 
 What is the best build for Vexana?
 
-A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.97% of matches.
+A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.83% of matches.
 
 When was Vexana last changed?
 

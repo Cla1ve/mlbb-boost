@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.62% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.63% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-66.7%
+66.6%
 
 Mythical Glory, 7 days
 
--   [**#11**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+1.  **52.1%**![](/images/ranks/Epic.webp)Epic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Obsidia build
 
-Build 1standardBuild 2durabilityBuild 3durability, sustain
+Build 1standardBuild 2durabilityBuild 3durability, sustainBuild 4late game
 
 ### Gold · standard
 
-10,570 gold · patch 2.2.23
+10,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · durability, sustain
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -192,6 +192,42 @@ Fighter
 ![](/images/mlbb/spells/20060.webp)
 
 Aegis
+
+### Gold · late game
+
+12,190 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Obsidia
 
@@ -230,8 +266,8 @@ Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and cl
 ### Level-up priority
 
 1.  ![](/images/mlbb/skills/obsidia-3.webp)Hunt of Bone
-2.  ![](/images/mlbb/skills/obsidia-2.webp)Phantom Shadowmeld
-3.  ![](/images/mlbb/skills/obsidia-1.webp)Abyssal Bone Needle
+2.  ![](/images/mlbb/skills/obsidia-1.webp)Abyssal Bone Needle
+3.  ![](/images/mlbb/skills/obsidia-2.webp)Phantom Shadowmeld
 
 ## Skills
 
@@ -255,7 +291,7 @@ Skill 1
 
 Cooldown **4.5 Mana Cost: 35 s**
 
-Obsidia launches an Abyssal Bone Needle, dealing 325 (+0.8 Total Physical Attack) Physical Damage to enemies hit and triggering Return to Bone on the first enemy hero struck.
+Obsidia launches an Abyssal Bone Needle, dealing 275 (+0.7 Total Physical Attack) Physical Damage to enemies hit and triggering Return to Bone on the first enemy hero struck.
 
 Skill 2
 
@@ -366,19 +402,19 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 ### Who counters Obsidia
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Obsidia counters
 
-[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Obsidia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+0.8%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+3.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+0.9%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/fanny.webp)Fanny+0.8%](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## Obsidia skins
@@ -449,15 +485,15 @@ With her hunt temporarily over, Obsidia stepped into the chasm's darkest depths.
 
 Who counters Obsidia in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Benedetta, Aldous, Yin and Natalia.
+Over the last 30 days the toughest opponents are Helcurt, Benedetta, Yin, Aldous and Natalia.
 
 How do you play Obsidia?
 
-Level "Phantom Shadowmeld" first and take the ultimate whenever it is available. Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
+Level "Abyssal Bone Needle" first and take the ultimate whenever it is available. Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
 
 What is Obsidia’s win rate right now?
 
-52.62% at Mythical Glory over the last 7 days and 52.84% across all ranks over 30 days, as of 16 December 2026.
+52.63% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -465,11 +501,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 133 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.1% of them; at Mythical Glory over 7 days the hero is in the draft of 87.9% of matches (banned in 66.7%) and wins 52.6%.
+Tier S, #11 of 134 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.2% of them; at Mythical Glory over 7 days the hero is in the draft of 87.7% of matches (banned in 66.6%) and wins 52.6%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.43% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.41% of matches.
 
 When was Obsidia last changed?
 

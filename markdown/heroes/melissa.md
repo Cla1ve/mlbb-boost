@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 51,96% побед, тир C."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,01% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,19 +59,19 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
--   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -87,7 +87,7 @@ C
 
 ### Золото · крит, урон издалека
 
-11 180 золота · патч 2.2.23
+11 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · урон
 
-11 100 золота · патч 2.2.23
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ C
 
 ### Золото · против взрывного урона
 
-11 400 золота · патч 2.2.23
+11 400 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
@@ -248,7 +248,7 @@ C
 
 ### Падаю!
 
-Перезарядка **5 Mana Cost: 30 с**
+Перезарядка **4 Mana Cost: 25 с**
 
 "Только взгляни, как я скольжу вперед и увеличиваю скорость атаки на 2.5 секунды... Ох, это было так скучно..."
 
@@ -260,7 +260,7 @@ C
 
 ### Слежу за тобой!
 
-Перезарядка **9 Mana Cost: 70 с**
+Перезарядка **7.5 Mana Cost: 70 с**
 
 "План такой: кинуть Грязнулю и удержать плохишей... И тут уж я займусь остальным!"
 
@@ -365,20 +365,20 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+2,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/dori.webp)Дори+3,2%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/harith.webp)Харит+2,5%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/chip.webp)Чип+1,8%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/fanny.webp)Фанни+1,2%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/joy.webp)Джой+1,2%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/lancelot.webp)Ланселот+1,5%](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Скины Мелиссы
 
@@ -390,7 +390,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 > Нужно что-нибудь подшить? Я помогу! Хи-хи!
 
-Девушка с проклятыми иглами, хозяйка лавки портного, которая решает проблемы своих клиентов.
+Девушка, наделенная магией проклятий, хозяйка лавки портного, которая решает проблемы своих клиентов.
 
 Когда-то на оживлённых улицах города Люмина, столицы Монийской империи, стояла неприметная маленькая портновская лавка. Её хозяйкой была изящная женщина с неизменной усталой улыбкой на лице, и у неё была смышлёная, чудаковатая дочь по имени Мелисса.
 
@@ -454,7 +454,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Маша.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Дори и Линг.
 
 Как играть за Мелиссу?
 
@@ -462,7 +462,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Какой процент побед у Мелиссы сейчас?
 
-51,96% в Мифической славе за последние 7 дней и 51,05% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,01% в Мифической славе за последние 7 дней и 51,23% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,11 +470,11 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 43-е место из 133 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,5%) и выигрывает 52,0%.
+Тир C, 44-е место из 134 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,5%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 54,29% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 54,52% матчей.
 
 Когда последний раз меняли Мелиссу?
 

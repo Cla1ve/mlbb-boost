@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,69% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,70% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№35**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№35**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,11 @@ B
 
 ## Сборка на Сору
 
-Сборка 1стандартСборка 2живучестьСборка 3живучесть
+Сборка 1стандартСборка 2живучестьСборка 3живучестьСборка 4стандарт
 
 ### Опыт · стандарт
 
-10 940 золота · патч 2.2.23
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
@@ -124,7 +124,7 @@ B
 
 ### Опыт · живучесть
 
-11 720 золота · патч 2.2.23
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
@@ -160,7 +160,7 @@ B
 
 ### Лес · живучесть
 
-11 170 золота · патч 2.2.23
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -193,6 +193,42 @@ B
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Роум · стандарт
+
+10 860 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Сору
 
@@ -259,7 +295,7 @@ B
 
 Перезарядка **5 с**
 
-Сора совершает два удара, нанося 140 (+0.5 общей физической атаки) единиц физического урона, а затем совершает выпад вперед, нанося 240 (+0.05 Макс. ОЗ) единиц физического урона. Он может совершить рывок после удара.
+Сора совершает два удара, нанося 130 (+0.5 общей физической атаки) единиц физического урона, а затем совершает выпад вперед, нанося 220 (+0.05 Макс. ОЗ) единиц физического урона. Он может совершить рывок после удара.
 
 2-й навык
 
@@ -275,7 +311,7 @@ B
 
 Перезарядка **32 с**
 
-Проведите влево, чтобы вознестись в "Гром" на 10 сек. Сора получает кратковременное увеличение скорости передвижения и становится неуловимым для прицела. Затем он призывает молнии, поражающие ближайших врагов 3 р., каждая из которых наносит 140 (+0.5 общей физической атаки) единиц физического урона.
+Проведите влево, чтобы вознестись в "Гром" на 10 сек. Сора получает кратковременное увеличение скорости передвижения и становится неуловимым для прицела. Затем он призывает молнии, поражающие ближайших врагов 3 р., каждая из которых наносит 120 (+0.5 общей физической атаки) единиц физического урона.
 
 Проведите вправо, чтобы вознестись в состояние "Ливень" на 10 сек. Сора получает иммунитет к контролю. После короткой задержки он притягивает ближайших врагов и наносит 250 (+0.08 Макс. ОЗ) единиц физического урона.
 
@@ -355,18 +391,14 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 [![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
-### Кого контрит Сора
-
-[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
-
 ### С кем Сора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+2,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,8%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/julian.webp)Джулиан+1,7%](https://boostmlbb.ru/heroes/julian.html)
--   [![](/images/heroes/estes.webp)Эстес+1,6%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,7%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/dori.webp)Дори+1,7%](https://boostmlbb.ru/heroes/dori.html)
 
 ## Скины Соры
 
@@ -448,7 +480,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Соры сейчас?
 
-49,69% в Мифической славе за последние 7 дней и 49,42% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,70% в Мифической славе за последние 7 дней и 49,48% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -456,11 +488,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Сору в текущей мете?
 
-Тир B, 35-е место из 133 героев и 11-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 19,3% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 3,6%) и выигрывает 49,7%.
+Тир B, 35-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 3,6%) и выигрывает 49,7%.
 
 Какая сборка на Сору лучшая?
 
-Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,32% матчей.
+Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,33% матчей.
 
 Когда последний раз меняли Сору?
 

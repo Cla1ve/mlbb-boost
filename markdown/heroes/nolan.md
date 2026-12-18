@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,52% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,47% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -29,8 +29,8 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№4**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№2**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№2**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,15 +80,15 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Нолана
 
-Сборка 1взрывной уронСборка 2ранний темпСборка 3против лечения, вампиризм
+Сборка 1взрывной уронСборка 2ранний темпСборка 3против лечения, вампиризмСборка 4стандарт
 
 ### Лес · взрывной урон
 
-12 080 золота · патч 2.2.23
+12 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ S
 
 ### Лес · ранний темп
 
-11 630 золота · патч 2.2.23
+11 630 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -160,7 +160,7 @@ S
 
 ### Лес · против лечения, вампиризм
 
-11 200 золота · патч 2.2.23
+11 200 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -186,6 +186,42 @@ S
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 890 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
 
 
 #### Заклинание
@@ -243,7 +279,7 @@ S
 
 ### Пространственный разлом
 
-Навыки Нолана будут оставлять разлом. Когда разлом соприкасается с другим разломом, они активируются и притягивают врагов к их центру и наносят 240 (+1.4 дополнительной физической атаки) единиц физического урона после небольшой задержки. Каждый раз, когда активация разлома попадает по врагу, Нолан получает 25 ед. энергии. Если враг поражен несколькими активациями разлома, урон после первого попадания будет снижен на 40%.
+Навыки Нолана будут оставлять разлом. Когда разлом соприкасается с другим разломом, они активируются и притягивают врагов к их центру и наносят 210 (+1.25 дополнительной физической атаки) единиц физического урона после небольшой задержки. Каждый раз, когда активация разлома попадает по врагу, Нолан получает 25 ед. энергии. Если враг поражен несколькими активациями разлома, урон после первого попадания будет снижен на 40%.
 
 **Космический прыжок:** если Нолан не наносит или не получает урон в течение 5 сек., он усиливает свою следующую базовую атаку, чтобы броситься к цели, нанося (+1.2 общей физической атаки) единиц физического урона и оставляя разлом. (Нолан все равно получает этот эффект, даже если наносит урон по миньонам или монстрам или получает урон от них.)
 
@@ -310,9 +346,9 @@ Nolan deals a little less damage in the early and mid game.
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/joy.webp)Джой+3,1%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,6%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+1,6%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,5%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Нолана
 
@@ -424,7 +460,7 @@ Nolan deals a little less damage in the early and mid game.
 
 Какой процент побед у Нолана сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 50,10% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,47% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -432,11 +468,11 @@ Nolan deals a little less damage in the early and mid game.
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 133 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 67,3% матчей (бан 47,9%) и выигрывает 50,5%.
+Тир S, 4-е место из 134 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,5% игр; в Мифической славе за 7 дней герой попадает в драфт 67,2% матчей (бан 47,9%) и выигрывает 50,5%.
 
 Какая сборка на Нолана лучшая?
 
-Полная сборка: «Магические ботинки», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,81% матчей.
+Полная сборка: «Магические ботинки», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Бесконечная битва»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Клинок семи морей» и «Злобный рык» выигрывают 52,67% матчей.
 
 Когда последний раз меняли Нолана?
 

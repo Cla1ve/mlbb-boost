@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 49,46% побед, тир D."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 49,49% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -25,13 +25,13 @@ D
 
 Баны
 
-9,2%
+9,3%
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№13**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№66**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,15 +80,15 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Карину
 
-Сборка 1взрывной уронСборка 2вампиризм, ранний темпСборка 3живучесть
+Сборка 1взрывной уронСборка 2вампиризм, ранний темпСборка 3живучестьСборка 4вампиризм
 
 ### Лес · взрывной урон
 
-12 080 золота · патч 2.2.23
+12 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · вампиризм, ранний темп
 
-11 610 золота · патч 2.2.23
+11 610 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть
 
-12 020 золота · патч 2.2.23
+12 020 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -182,6 +182,42 @@ D
 -   ![](/images/mlbb/talents/122.webp)
 
     Опытный охотник
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · вампиризм
+
+10 380 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -297,7 +333,7 @@ D
 
 ### Кто контрит Карину
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Карина
 
@@ -307,10 +343,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+2,2%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/chip.webp)Чип+1,6%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Чип+1,7%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,4%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар+1,2%](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар+1,3%](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/joy.webp)Джой+1,2%](https://boostmlbb.ru/heroes/joy.html)
 
 ## Скины Карины
 
@@ -322,7 +358,7 @@ D
 
 > С удовольствием.
 
-Убийца из племени темных эльфов, которая пытается спасти свою сестру Селену.
+Темная эльфийка, скитающаяся по Земле Отчаяния, чтобы освободить младшую сестру из-под власти Бездны.
 
 Карина едва сдерживала дрожь, глядя на стоящую перед ней Селену — женщину, которую теперь почти невозможно было узнать. Ярость, сожаление, отчаяние... В ней бушевала тысяча чувств. Но она знала: важно лишь то, что сейчас её младшая сестра стоит против неё. Она и представить не могла, что такое случится.
 
@@ -370,7 +406,7 @@ D
 
 Кто контрит Карину в MLBB?
 
-За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Хелкарт, Линг и Лолита.
+За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Линг, Хелкарт и Лолита.
 
 Как играть за Карину?
 
@@ -378,7 +414,7 @@ D
 
 Какой процент побед у Карины сейчас?
 
-49,46% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+49,49% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -386,11 +422,11 @@ D
 
 Стоит ли брать Карину в текущей мете?
 
-Тир D, 65-е место из 133 героев и 12-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,5% матчей (бан 9,2%) и выигрывает 49,5%.
+Тир D, 66-е место из 134 героев и 13-е среди убийц. В турнирах за последний месяц Карину берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,6% матчей (бан 9,3%) и выигрывает 49,5%.
 
 Какая сборка на Карину лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Божественный меч» и «Крылья королевы»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,41% матчей.
+Полная сборка: «Сапоги заклинателя», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Божественный меч» и «Крылья королевы»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 56,49% матчей.
 
 Когда последний раз меняли Карину?
 

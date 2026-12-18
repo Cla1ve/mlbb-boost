@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.84% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.87% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-50.8%
+50.9%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-57.3%
+57.2%
 
 Mythical Glory, 7 days
 
--   [**#13**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.2%**![](/images/ranks/Legend.webp)Legend
+1.  **54.3%**![](/images/ranks/Epic.webp)Epic
+2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Belerick build
 
-Build 1standardBuild 2anti basic attacksBuild 3Conceal
+Build 1standardBuild 2anti basic attacksBuild 3ConcealBuild 4standard
 
 ### Roam · standard
 
-11,620 gold · patch 2.2.23
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · anti basic attacks
 
-11,360 gold · patch 2.2.23
+11,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### Roam · Conceal
 
-11,400 gold · patch 2.2.23
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -193,6 +193,42 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Roam · standard
+
+11,390 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ## How to play Belerick
 
@@ -239,7 +275,7 @@ Passive
 
 ### Deadly Thorns
 
-Whenever Belerick takes 50 or more damage, he has a 25% chance to shoot the nearest enemy unit, dealing 55 (+5 × hero level) (+ 1.8% of his Max HP) Magic Damage (scales with level). This attack can be triggered once every 0.4s.
+Whenever Belerick takes more than 50 damage, he has a 25% chance to shoot the nearest enemy unit, dealing 55 (+5 × hero level) (+ 1.8% of his Max HP) Magic Damage (scales with level). This attack can be triggered once every 0.4s.
 
 His HP obtained from equipment and emblems is increased by 30%.
 
@@ -249,9 +285,11 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Belerick releases vines in a designated direction, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies along the path and slowing them by 25%. Ancient Seeds left by the vines will erupt into thorns after 0.8s, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies on the path and taunting them for 1.2s.
+Belerick releases vines in a designated direction, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies along the path and slowing them by 25% for 1s.
 
-Deals 80% extra damage against Minions.
+Ancient Seeds left by the vines will erupt into thorns after 0.8s, dealing 200 (+0.5 Total Magic Power) Magic Damage to enemies on the path and taunting them for 1.2s.
+
+This skill deals 180% damage against minions.
 
 Skill 2
 
@@ -261,9 +299,9 @@ Cooldown **14 Mana Cost: 60 s**
 
 Belerick gains 80% Movement Speed (decays over 2s) and enhances his next Basic Attack.
 
-The enhanced Basic Attack deals 300 (+0.6 Total Magic Power) Magic Damage and slows the target by 60% for 1.4s. Belerick also recovers HP equal to 240 + 10% of his Lost HP.
+The enhanced Basic Attack deals 300 (+0.6 Total Magic Power) Magic Damage to the target, slowing them by 60% for 1.4s. Belerick recovers 240 (+ 10% Lost HP) HP on hit.
 
-Each time Deadly Thorns is triggered, this skill's cooldown is reduced by 1s.
+Each trigger of Deadly Thorns reduces this skill's cooldown by 1s.
 
 Ultimate
 
@@ -271,7 +309,7 @@ Ultimate
 
 Cooldown **50 Mana Cost: 150 s**
 
-Belerick conjures spreading vines around him, dealing 100 (+0.3 Total Magic Power) Magic Damage to enemies in the area 4 times, taunting and slowing them for 1.5s.
+Belerick conjures spreading vines around him, taunting all enemies hit for 1.5s. While taunted, they lose 30% Movement Speed and take 100 (+0.3 Total Magic Power) Magic Damage 4 times.
 
 ## Belerick patch history
 
@@ -294,7 +332,7 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 
 ### Who counters Belerick
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Belerick counters
 
@@ -304,10 +342,10 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/helcurt.webp)Helcurt+2.8%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/natalia.webp)Natalia+2.8%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/zilong.webp)Zilong+2.7%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/zilong.webp)Zilong+2.4%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Belerick skins
 
@@ -318,6 +356,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Belerick story
 
 > Kind and fraternal elemental creatures
+
+A Nature Spirit created by the Ancient Ones, protecting all vulnerable life through repeated sacrifice and rebirth.
 
 Many a race has risen and fallen throughout the expansive history of the Land of Dawn. Belerick is one of the few who have borne witness to all this throughout the mists of time. When the world was first formed, the mysterious Ancient Ones aided the Forefathers as they created all things in this universe. Together they constructed the grand and massive Celestial Palace and the myriad elemental creatures, who would live as successors to their bloodlines.
 
@@ -349,7 +389,7 @@ Lunox and Belerick bade the Elves their farewell, and set off once more upon the
 
 Who counters Belerick in MLBB?
 
-Over the last 30 days the toughest opponents are Miya, Zhask, Silvanna, Johnson and Saber.
+Over the last 30 days the toughest opponents are Miya, Zhask, Johnson, Silvanna and Saber.
 
 How do you play Belerick?
 
@@ -357,19 +397,19 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.84% at Mythical Glory over the last 7 days and 52.09% across all ranks over 30 days, as of 16 December 2026.
+50.87% at Mythical Glory over the last 7 days and 52.12% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Belerick play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (39%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (41%) of the hero's picks over 60 days.
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 133 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 46.0% of them; at Mythical Glory over 7 days the hero is in the draft of 73.0% of matches (banned in 57.3%) and wins 50.8%.
+Tier S, #13 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 45.7% of them; at Mythical Glory over 7 days the hero is in the draft of 72.8% of matches (banned in 57.2%) and wins 50.9%.
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 58.32% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 58.07% of matches.
 
 When was Belerick last changed?
 

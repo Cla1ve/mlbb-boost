@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№66**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№14**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№68**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,18 +62,18 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ли Сун-Сина[Все контрпики](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
--   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,15 +81,15 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Ли Сун-Сина
 
-Сборка 1стандартСборка 2ловля, ранний темпСборка 3поздняя игра
+Сборка 1стандартСборка 2ловля, ранний темпСборка 3поздняя играСборка 4стандарт
 
 ### Лес · стандарт
 
-12 230 золота · патч 2.2.23
+12 230 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -125,7 +125,7 @@ C
 
 ### Лес · ловля, ранний темп
 
-10 720 золота · патч 2.2.23
+10 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ C
 
 ### Лес · поздняя игра
 
-11 360 золота · патч 2.2.23
+11 360 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -183,6 +183,42 @@ C
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+12 020 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -248,7 +284,7 @@ C
 
 Ли Сун-Син атакует длинным луком или мечом в зависимости от расстояния до цели.
 
-**Мастерство оружия:** после каждой смены оружия его следующие 2 базовые атаки получают дополнительную скорость атаки и наносят 70% и 55% критического урона соответственно. Он также повышает скорость передвижения на 15% на 1 сек.
+**Мастерство оружия:** после каждой смены оружия следующие 2 базовые атаки получают дополнительную скорость атаки и наносят 70% и 55% критического урона соответственно. Ли Сун-Син также повышает скорость передвижения на 15% на 1 сек.
 
 1-й навык
 
@@ -256,7 +292,7 @@ C
 
 Перезарядка **12 Mana Cost: 50 с**
 
-Ли Сун-Син совершает рывок вперед и бьет мечом, нанося 150 (+0.4 общей физической атаки) единиц физического урона и получая иммунитет к контролю на 0.4 сек.
+Ли Сун-Син совершает рывок вперед и бьет мечом, нанося врагам 150 (+0.4 общей физической атаки) единиц физического урона и получая иммунитет к контролю на 0.4 сек.
 
 Каждая активация "Мастерства оружия" сокращает перезарядку "Бесследного" на 1 сек.
 
@@ -266,7 +302,7 @@ C
 
 Перезарядка **11 Mana Cost: 60 с**
 
-**Касание:** Ли Сун-Син быстро бьет мечом, нанося 240 (+0.8 общей физической атаки) единиц физического урона.
+**Касание:** Ли Сун-Син быстро бьет мечом, нанося врагам 240 (+0.8 общей физической атаки) единиц физического урона.
 
 **Удерживание:** Ли Сун-Син выпускает вперед мощную стрелу, нанося цели 240 (+0.8 общей физической атаки) единиц физического урона (урон зависит от длительности удерживания, до 200%).
 
@@ -280,7 +316,7 @@ C
 
 Ли Сун-Син призывает черепаший корабль и раскрывает всю карту на 2 сек. Черепаший корабль существует до 10 сек., в течение которых он получает 70% мощного увеличения скорости передвижения (снижается до 20% в течение 2 сек.).
 
-**Повторное использование:** Ли Сун-Син приказывает черепашьему кораблю отправиться в указанную область, нанося 160 (+0.5 общей физической атаки) единиц физического урона врагам в центре и оглушая их на 0.8 сек. Затем он приказывает флоту выпустить 3 залпа пушечных выстрелов по расширенной области. Каждый залп наносит 160 (+0.5 общей физической атаки) единиц физического урона и замедляет врагов на 30%.
+**Повторное использование:** Ли Сун-Син приказывает черепашьему кораблю протаранить указанную область, нанося 160 (+0.5 общей физической атаки) единиц физического урона врагам в центре и оглушая их на 0.8 сек. Затем его флот выпускает 3 залпа пушечных выстрелов по расширенной области. Каждый залп наносит 160 (+0.5 общей физической атаки) единиц физического урона и замедляет врагов на 30% на 0.66 сек.
 
 Использование этого навыка немедленно активирует "Мастерство оружия".
 
@@ -324,16 +360,16 @@ C
 
 ### Кто контрит Ли Сун-Сина
 
-[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### С кем Ли Сун-Син выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/dori.webp)Дори+2,8%](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/floryn.webp)Флорин+2,5%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,3%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,1%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/odette.webp)Одетта+1,0%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/chip.webp)Чип+1,2%](https://boostmlbb.ru/heroes/chip.html)
 
 ## Скины Ли Сун-Сина
 
@@ -345,7 +381,7 @@ C
 
 > Меня называют героем, потому что я спас свою страну от гибели.
 
-Лидер флота Города Дракона.
+Генерал в драконьих доспехах, охраняющий прибрежные воды.
 
 Город Дракона лежит на северо-востоке Речной долины Кадиа и соединяет Замёрзшее море с Морем Надежды. Это единственный проход для всех кораблей, идущих из Северной долины в Речную долину Кадиа и дальше на юг. Выгодное положение позволило городу развить внешнюю торговлю и стать процветающей гаванью и шумным городом.
 
@@ -381,7 +417,7 @@ C
 
 Кто контрит Ли Сун-Сина в MLBB?
 
-За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Хуфра, Тамуз, Бенедетта, Мелисса и Руби.
+За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Дори, Хуфра, Тамуз, Бенедетта и Ванван.
 
 Как играть за Ли Сун-Сина?
 
@@ -389,7 +425,7 @@ C
 
 Какой процент побед у Ли Сун-Сина сейчас?
 
-48,34% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,34% в Мифической славе за последние 7 дней и 48,73% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Ли Сун-Сина?
 
@@ -397,11 +433,11 @@ C
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир C, 66-е место из 133 героев и 13-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,5% игр; в Мифической славе за 7 дней герой попадает в драфт 13,0% матчей (бан 1,5%) и выигрывает 48,3%.
+Тир C, 68-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,3% игр; в Мифической славе за 7 дней герой попадает в драфт 13,0% матчей (бан 1,5%) и выигрывает 48,3%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 
-Полная сборка: «Прочные сапоги», «Удар охотника», «Топор войны», «Бесконечная битва», «Злобный рык» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Бесконечная битва» выигрывают 53,92% матчей.
+Полная сборка: «Прочные сапоги», «Удар охотника», «Топор войны», «Бесконечная битва», «Злобный рык» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Бесконечная битва» выигрывают 54,31% матчей.
 
 Когда последний раз меняли Ли Сун-Сина?
 

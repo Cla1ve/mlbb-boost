@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,47% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 48,55% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Тамуза
 
-Сборка 1живучестьСборка 2стандартСборка 3стандартСборка 4вампиризм
+Сборка 1живучестьСборка 2стандартСборка 3стандартСборка 4взрывной урон, проникновение
 
 ### Лес · живучесть
 
-11 480 золота · патч 2.2.23
+11 480 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · стандарт
 
-11 100 золота · патч 2.2.23
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · стандарт
 
-11 050 золота · патч 2.2.23
+11 050 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,16 +194,16 @@ D
 
 Вспышка
 
-### Опыт · вампиризм
+### Опыт · взрывной урон, проникновение
 
-11 480 золота · патч 2.2.23
+12 730 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -219,9 +219,9 @@ D
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/134.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Временное правление
+    Ударная волна
 
 
 #### Заклинание
@@ -280,7 +280,7 @@ D
 
 ### Великий лорд лавы
 
-Базовые атаки Тамуза с вероятностью от 10% до 60% (в зависимости от "Ярости лавы") вызывают энергию лавы под целью, которая вырывается наружу после небольшой задержки, нанося 55 (+0.6 общей физической атаки)(+8\*Уровень героя) единиц чистого урона. Базовые атаки, не вызвавшие энергию лавы, увеличивают "Ярость лавы" Тамуза.
+Базовые атаки Тамуза с вероятностью от 10% до 60% (в зависимости от "Ярости лавы") вызывают энергию лавы под целью, которая вырывается наружу после небольшой задержки, нанося 60 (+0.5 общей физической атаки)(+10\*Уровень героя) единиц чистого урона. Базовые атаки, не вызвавшие энергию лавы, увеличивают "Ярость лавы" Тамуза.
 
 Пока у Тамуза нет кос, он получает 25% к скорости передвижения. После возвращения кос его следующая базовая атака замедляет цель на 30% и гарантированно вызывает энергию лавы.
 
@@ -288,7 +288,7 @@ D
 
 ### Горящие косы
 
-Тамуз бросает косы в указанном направлении. После прохождения определенного расстояния или попадания в первого вражеского героя они наносят 120 (+0.6 общей физической атаки) единиц физического урона. Затем косы замедляют ближайших врагов на 30% и наносят 45 (+0.2 дополнительной физической атаки) единиц физического урона кажд. 0.5 сек.
+Тамуз бросает косы в указанном направлении. После прохождения определенного расстояния или попадания в первого вражеского героя они наносят 120 (+0.6 общей физической атаки) единиц физического урона. Затем косы замедляют ближайших врагов на 30% и наносят 40 (+0.2 дополнительной физической атаки) единиц физического урона кажд. 0.5 сек.
 
 Через короткое время после отдаления от Тамуза или при достижении определенного расстояния косы возвращаются к нему, притягивая врагов на своем пути. Тамуз может двигаться к косам или использовать навык снова, чтобы вернуть их.
 
@@ -310,7 +310,7 @@ D
 
 Тамуз извергает лаву изнутри, нанося 300 (+0.8 общей физической атаки) единиц физического урона ближайшим врагам и создавая обжигающую зону вокруг себя. Обжигающая зона длится 9 сек. и наносит врагам в области 30 (+0.1 дополнительной физической атаки) единиц физического урона кажд. 0.5 сек.
 
-В это время Тамуз получает 800 (+0.5 доп. макс. ОЗ) Макс. ОЗ, мгновенно лечится на ту же величину и получает 60% к скорости атаки. Каждый раз, когда его базовые атаки или косы наносят урон, он восстанавливает 1.5% от макс. ОЗ.
+В это время Тамуз получает 800 (+0.5 доп. макс. ОЗ) Макс. ОЗ, мгновенно лечится на ту же величину и получает 50% к скорости атаки. Каждый раз, когда его базовые атаки или косы наносят урон, он восстанавливает 1.5% от макс. ОЗ.
 
 ## Изменения Тамуза в патчах
 
@@ -349,20 +349,20 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Тамуза
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Кого контрит Тамуз
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### С кем Тамуз выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,6%](https://boostmlbb.ru/heroes/lapu-lapu.html)
--   [![](/images/heroes/yu-zhong.webp)Чонг+2,4%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,9%](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,7%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/yu-zhong.webp)Чонг+2,3%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+2,2%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,7%](https://boostmlbb.ru/heroes/guinevere.html)
 
 ## Скины Тамуза
 
@@ -373,6 +373,8 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 ## История Тамуза
 
 > Верховный повелитель огненных демонов, жаждущий разжечь пламя Бездны через войну и жестокость
+
+Лорд огненных демонов Бездны, который защищает будущее своего народа, полагаясь на лаву и железный кулак.
 
 В самых глубоких недрах Бездны бурлит расплавленная магма — там рождаются грозные огненные демоны. Среди них был и Тамуз, ставший сильнейшим огненным демоном и их предводителем. Своей сокрушительной силой и пламенным нравом он железной рукой правит глубинами Бездны. Теперь, когда расползающаяся по Бездне скверна грозит стереть его народ с лица земли, Тамуз стремится стать богом и своими руками сокрушить судьбу. Ради этого он и его огненные демоны будут сжигать всё дотла, пока ничего не останется.
 
@@ -408,7 +410,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Тамуза в MLBB?
 
-За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Фарамис, Одетта и Сабер.
+За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Одетта, Сабер и Фарамис.
 
 Как играть за Тамуза?
 
@@ -416,7 +418,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Тамуза сейчас?
 
-48,47% в Мифической славе за последние 7 дней и 48,81% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,55% в Мифической славе за последние 7 дней и 48,80% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -424,11 +426,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир D, 82-е место из 133 героев и 25-е среди бойцов. В турнирах за последний месяц Тамуза берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,9% матчей (бан 0,5%) и выигрывает 48,5%.
+Тир D, 82-е место из 134 героев и 25-е среди бойцов. В турнирах за последний месяц Тамуза берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,9% матчей (бан 0,5%) и выигрывает 48,5%.
 
 Какая сборка на Тамуза лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,41% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,54% матчей.
 
 Когда последний раз меняли Тамуза?
 

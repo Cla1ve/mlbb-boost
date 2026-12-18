@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCC S8, 2-е место
 
+Матчи на M8
+
+1–0
+
 ## Состав Aurevia Team
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
@@ -104,7 +108,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/leon-esports-th.webp)[Leon Esports TH](https://boostmlbb.ru/m8/leon-esports-th.html)
 
-Bo1
+1:0
 
 18 декабря, 13:10
 
@@ -220,7 +224,7 @@ BadKot (линия опыта), Magistor (лес), Orb1t (лес), Bober (мид
 
 Когда Aurevia Team играет на M8?
 
-Следующий матч — 18 декабря в 10:10 по Москве против Leon Esports TH.
+Следующий матч — 18 декабря в 13:10 по Москве против DianFengYaoGuai.
 
 Как Aurevia Team попала на M8?
 

@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.36% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.37% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.2%**![](/images/ranks/Epic.webp)Epic
+1.  **56.0%**![](/images/ranks/Epic.webp)Epic
 2.  **56.5%**![](/images/ranks/Legend.webp)Legend
 3.  **57.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Argus build
 
-Build 1crit, pushBuild 2critBuild 3burst, controlBuild 4standard
+Build 1crit, pushBuild 2critBuild 3burst, controlBuild 4Teamfights
 
 ### EXP · crit, push
 
-11,120 gold · patch 2.2.23
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Petrify
 
 ### EXP · crit
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Petrify
 
 ### EXP · burst, control
 
-10,980 gold · patch 2.2.23
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -193,34 +193,34 @@ Fighter
 
 Flicker
 
-### EXP · standard
+### Teamfights
 
-12,750 gold · patch 2.2.23
+11,170 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-4.  [_4_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20012.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Marksman
+Fighter
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Fatal
+    Thrill
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Bargain Hunter
+    Tenacity
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    War Cry
+    Concussive Blast
 
 
 #### Battle spell
@@ -278,9 +278,9 @@ Passive
 
 ### Warmonger
 
-Malice Energy grants Argus an initial Crit Chance of 30%. Instead of dealing normal critical damage, Argus's Crits are converted into Demonic Slash, which ignores 30% of the target's Physical Defense, deals 90 (+0.25 Total Physical Attack) Physical Damage to the target, and recovers 140 HP.
+Malice Energy grants Argus an initial crit chance of 30%. His critical hits trigger an additional Demonic Slash instead of dealing normal crit damage. Each slash ignores 30% of the target's Physical Defense, deals 90 (+0.25 Total Physical Attack) Physical Damage to the target, and recovers 140 HP for Argus.
 
-Demonic Slash cannot Crit, but can still trigger Crit-related effects.
+Demonic Slash cannot crit, but benefits from effects triggered by critical hits.
 
 Skill 1
 
@@ -298,7 +298,7 @@ Skill 2
 
 Cooldown **8 s**
 
-After a short charge, Argus thrusts his Meteoric Sword in the target direction, dealing 120 (+1 Total Physical Attack) Physical Damage to the target.
+After a short charge, Argus thrusts his Meteoric Sword in the target direction, dealing 130 (+0.8 Total Physical Attack) Physical Damage to the target.
 
 If this hits an enemy hero, Argus stuns them for 0.3s and gains 30% Attack Speed for 3s. Meteoric Sword's damage also gains a 40% boost to Crit Chance and Crit Damage.
 
@@ -310,7 +310,7 @@ Ultimate
 
 Cooldown **45 s**
 
-Argus removes all control effects, gains Death Immunity for 4s, and deals 150 (+0.5 Total Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current Max HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
+Argus removes all control effects, gains Death Immunity for 4s, and deals 300 (+1.8 Extra Physical Attack) Physical Damage to nearby enemies. This damage increases as Argus's Current Max HP decreases, reaching 150% when it falls below 30%. When Death Immunity ends, Argus recovers HP equal to all damage dealt to enemy heroes during its duration.
 
 **Passive:** If Argus takes fatal damage while Eternal Evil is not on cooldown, he removes all control effects and automatically enters Death Immunity without triggering AOE Damage.
 
@@ -422,16 +422,16 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who Argus counters
 
-[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Argus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/chip.webp)Chip+2.1%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.6%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
 
@@ -509,7 +509,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.36% at Mythical Glory over the last 7 days and 57.20% across all ranks over 30 days, as of 16 December 2026.
+57.37% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Argus play?
 
@@ -517,11 +517,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #63 of 133 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.9%) and wins 57.4%.
+Tier C, #64 of 134 heroes and #20 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.9%) and wins 57.4%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe and Berserker's Fury first win 64.20% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe, Sea Halberd and Demon Hunter Sword first win 63.21% of matches.
 
 When was Argus last changed?
 

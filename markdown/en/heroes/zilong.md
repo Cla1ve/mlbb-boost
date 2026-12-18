@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#133**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#134**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#44**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#29**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.1%**![](/images/ranks/Epic.webp)Epic
-2.  **46.8%**![](/images/ranks/Legend.webp)Legend
+1.  **46.4%**![](/images/ranks/Epic.webp)Epic
+2.  **46.7%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+-   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Zilong build
 
-Build 1pick-offBuild 2crit, pushBuild 3durability
+Build 1pick-offBuild 2crit, pushBuild 3durabilityBuild 4sustain, damage
 
 ### EXP · pick-off
 
-10,680 gold · patch 2.2.23
+10,680 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ Inspire
 
 ### EXP · crit, push
 
-11,210 gold · patch 2.2.23
+11,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -160,7 +160,7 @@ Inspire
 
 ### EXP · durability
 
-11,150 gold · patch 2.2.23
+11,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -193,6 +193,42 @@ Assassin
 ![](/images/mlbb/spells/20030.webp)
 
 Inspire
+
+### EXP · sustain, damage
+
+12,490 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ## How to play Zilong
 
@@ -240,11 +276,11 @@ Passive
 
 ### Dragon Flurry
 
-After dealing damage 3 time(s) with Basic Attacks or skills, Zilong triggers Dragon Flurry on the next Basic Attack, hitting the target 3 time(s). Each hit deals 80 (+0.3 Total Physical Attack) Basic Attack Damage and heals himself for 50 (+0.2 Total Physical Attack) HP.
+After damaging enemies 3 times with Basic Attacks or skills, Zilong triggers Dragon Flurry with his next Basic Attack, striking the target 3 times. Each strike deals 70 (+0.2 Total Physical Attack) (+5 × hero level) Basic Attack Damage and recovers 50 (+0.15 Total Physical Attack) (+3 × hero level) HP.
 
-Zilong's Basic Attack deals 100 (+0.8 Total Physical Attack) Physical Damage.
+Zilong's Basic Attacks deal 100 (+0.6 Total Physical Attack) (+7 × hero level) Physical Damage.
 
-If the target's HP is below 50%, all damage dealt by Zilong's skills and Basic Attacks is increased by 30.
+Zilong deals 30 more damage with skills and Basic Attacks to targets below 50% HP.
 
 Skill 1
 
@@ -252,7 +288,7 @@ Skill 1
 
 Cooldown **12 Mana Cost: 80 s**
 
-Zilong flings the target enemy over his head, dealing 250 (+0.8 Total Physical Attack) Physical Damage.
+Zilong flings the target enemy over his head, dealing 250 (+0.6 Total Physical Attack) Physical Damage.
 
 Skill 2
 
@@ -260,7 +296,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 40 s**
 
-Zilong lunges at the target enemy, dealing 250 (+0.6 Total Physical Attack) Physical Damage and reducing their Physical Defense by 15 for 2s.
+Zilong lunges at the target enemy, dealing 250 (+0.8 Total Physical Attack) Physical Damage and reducing their Physical Defense by 15 for 2s.
 
 The cooldown of Spear Strike is reset each time Zilong kills an enemy.
 
@@ -270,9 +306,9 @@ Ultimate
 
 Cooldown **35 Mana Cost: 120 s**
 
-Zilong removes all slow effects on himself and gains 40% Movement Speed, 35% Attack Speed, and Slow Immunity for 7.5s.
+Zilong removes all slow effects and gains 40% Movement Speed, 35% Attack Speed, and Slow Immunity for 7.5s.
 
-During this time, Dragon Flurry triggers every 2 attacks (instead of the previous 3).
+During this time, Dragon Flurry triggers every 2 attacks instead of every 3 attacks.
 
 ## Zilong patch history
 
@@ -337,7 +373,7 @@ Improved Zilong's early and mid game combat ability.
 
 ### Who counters Zilong
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Who Zilong counters
 
@@ -347,10 +383,10 @@ Improved Zilong's early and mid game combat ability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gloo.webp)Gloo+3.0%](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.7%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Baxia+2.3%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/hilda.webp)Hilda+2.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Gloo+2.9%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.4%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/baxia.webp)Baxia+2.0%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Zilong skins
 
@@ -392,7 +428,7 @@ Driven mad by ambition, Yu Zhong was banished by the Great Dragon. However, he u
 
 Who counters Zilong in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Diggie, Cici, Fanny and Xavier.
+Over the last 30 days the toughest opponents are X.Borg, Diggie, Cici, Fanny and Karrie.
 
 How do you play Zilong?
 
@@ -400,7 +436,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.90% at Mythical Glory over the last 7 days and 46.24% across all ranks over 30 days, as of 16 December 2026.
+44.90% at Mythical Glory over the last 7 days and 46.14% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Zilong play?
 
@@ -408,11 +444,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 133 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.3%) and wins 44.9%.
+Tier D, #134 of 134 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.3%) and wins 44.9%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.32% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.18% of matches.
 
 When was Zilong last changed?
 

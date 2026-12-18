@@ -47,13 +47,12 @@ Blade of Despair
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/chou.webp)Чу54,6%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/lesley.webp)Лесли56,9%](https://boostmlbb.ru/heroes/lesley.html#build)
+-   [![](/images/heroes/chou.webp)Чу54,4%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/beatrix.webp)Беатрис55,4%](https://boostmlbb.ru/heroes/beatrix.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта58,3%](https://boostmlbb.ru/heroes/benedetta.html#build)
--   [![](/images/heroes/bane.webp)Бэйн55,2%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Алукард61,4%](https://boostmlbb.ru/heroes/alucard.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн55,1%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард61,1%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа56,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 
 ## История
 
@@ -79,4 +78,4 @@ Blade of Despair
 
 Каким героям собирать предмет «Клинок отчаяния»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Чу, Лесли, Беатрис, Бенедетта, Бэйн и Алукард.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Чу, Лесли, Беатрис, Бэйн, Алукард и Пополь и Купа.

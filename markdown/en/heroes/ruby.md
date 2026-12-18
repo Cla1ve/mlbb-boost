@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 48.96% win rate, tier D."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 48.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+48.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Ruby build
 
-Build 1sustain, controlBuild 2standardBuild 3durability, pick-off
+Build 1sustain, controlBuild 2standardBuild 3durability, pick-offBuild 4Standard
 
 ### EXP · sustain, control
 
-11,330 gold · patch 2.2.23
+11,330 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · standard
 
-11,430 gold · patch 2.2.23
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Vengeance
 
 ### Roam · durability, pick-off
 
-10,700 gold · patch 2.2.23
+10,700 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -185,6 +185,42 @@ Tank
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Standard
+
+11,590 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
 
 
 #### Battle spell
@@ -239,9 +275,9 @@ Passive
 
 ### Let's Dance!
 
-Ruby's skills have a 75% Spell Vamp Ratio (her Basic Attacks cannot trigger Lifesteal). For every 1% HP lost, her Spell Vamp Ratio increases by 1%, up to 150%.
+Ruby's skills have a 75% Spell Vamp Ratio, while her Basic Attacks cannot trigger Lifesteal. For every 1% Lost HP, her Spell Vamp Ratio increases by 1%, up to 150%.
 
-After each skill cast, Ruby can dash to another location and gain 8-25 Hybrid Defense (scales with level) for 4s (stacks up to 3 times).
+After casting a skill, Ruby can dash in the target direction, gaining 8-25 Hybrid Defense (scales with level) for 4s, up to 3 stacks.
 
 Skill 1
 
@@ -249,7 +285,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 25 s**
 
-Ruby swings her scythe, dealing 280 (+1.1 Total Physical Attack) Physical Damage to enemies hit. She then unleashes a shockwave in the same direction, dealing 140 (+0.55 Total Physical Attack) Physical Damage to enemies hit and slowing them by 40% for 1s.
+Ruby swings her scythe, dealing 250 (+1.2 Total Physical Attack) Physical Damage to enemies hit. She then unleashes a shockwave in the same direction, dealing 125 (+0.6 Total Physical Attack) Physical Damage to enemies hit and slowing them by 40% for 1s.
 
 Skill 2
 
@@ -257,13 +293,13 @@ Skill 2
 
 Cooldown **7 Mana Cost: 50 s**
 
-Ruby swings her scythe around herself twice, each swing dealing 60 (+0.55 Total Physical Attack) Physical Damage to nearby enemies, stunning them for 0.5s, and slowly pulling them toward her.
+Ruby swings her scythe in a circle 2 times. Each swing deals 85 (+0.35 Total Physical Attack) Physical Damage to nearby enemies, stuns them for 0.5s, and gradually pulls them toward her.
 
 Ultimate
 
 ### I'm Offended!
 
-Cooldown **40 Mana Cost: 80 s**
+Cooldown **36 Mana Cost: 80 s**
 
 Ruby sweeps her scythe in the target direction, dealing 600 (+2 Total Physical Attack) Physical Damage to enemies hit, pulling them toward her, and stunning them for 0.5s.
 
@@ -313,20 +349,16 @@ As a Fighter, Ruby's damage threat to enemies is too low. We want to increase he
 
 ### Who counters Ruby
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
-
-### Who Ruby counters
-
-[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Best teammates for Ruby
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/faramis.webp)Faramis+1.8%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Sun+1.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/dori.webp)Dori+1.6%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/estes.webp)Estes+1.4%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ruby skins
 
@@ -337,6 +369,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Ruby story
 
 > A girl who grew up with Roger's help
+
+A girl driven mad with rage after losing her family to a wolf pack's attack, now bent on revenge against the wolves.
 
 The village where Ruby lived was attacked by werewolves. At the time of crisis, Roger appeared to help them repel the werewolves. Roger taught Ruby how to fight and gave her a sickle so that she could protect herself and the village.
 
@@ -358,7 +392,7 @@ Ruby gradually regained consciousness after Pale Tusk left, but unfortunately, s
 
 Who counters Ruby in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Sun, Argus, Karina and Lunox.
+Over the last 30 days the toughest opponents are Gloo, Sun, Karina, Argus and Lunox.
 
 How do you play Ruby?
 
@@ -366,7 +400,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-48.96% at Mythical Glory over the last 7 days and 49.22% across all ranks over 30 days, as of 16 December 2026.
+48.94% at Mythical Glory over the last 7 days and 49.36% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Ruby play?
 
@@ -374,11 +408,11 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier D, #89 of 133 heroes and #29 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 49.0%.
+Tier D, #90 of 134 heroes and #30 among fighters. In professional games over the last month Ruby is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 48.9%.
 
 What is the best build for Ruby?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.66% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Brute Force Breastplate and Oracle, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 56.92% of matches.
 
 When was Ruby last changed?
 

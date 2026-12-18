@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,12% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,07% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№51**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№15**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,19 +59,19 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
--   [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -87,7 +87,7 @@ C
 
 ### Золото · стандарт
 
-11 910 золота · патч 2.2.23
+11 910 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · вампиризм, контроль
 
-11 940 золота · патч 2.2.23
+11 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -159,7 +159,7 @@ C
 
 ### Лес · стандарт
 
-11 940 золота · патч 2.2.23
+11 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -321,20 +321,20 @@ C
 
 ### Кто контрит Харита
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/beatrix.webp)Беатрис+5,8%](https://boostmlbb.ru/heroes/beatrix.html)
--   [![](/images/heroes/clint.webp)Клинт+4,7%](https://boostmlbb.ru/heroes/clint.html)
--   [![](/images/heroes/ixia.webp)Иксия+4,5%](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/granger.webp)Грейнджер+3,9%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис+5,5%](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/ixia.webp)Иксия+4,6%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/clint.webp)Клинт+4,5%](https://boostmlbb.ru/heroes/clint.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+4,2%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Харита
 
@@ -344,7 +344,7 @@ C
 
 ## История Харита
 
-Леонин, пришедший в Монийскую империю из Азрии.
+Этот юный гений из народа леонинов не захотел довольствоваться тихой жизнью и покинул мирный Зачарованный лес. Теперь он в одиночку запечатывает зло с помощью магии времени и пространства. Он твердо решил доказать всему миру, на что способен.
 
 Легенды гласят, что в Зачарованном лесу Земель Рассвета живёт древний народ эльфов. В историях этот похожий на кошек народ обычно изображают маленьким, ловким, игривым, независимым и очень умным. Но мало кто знает о давнем союзе эльфов-леонинов с лунными эльфами.
 
@@ -360,7 +360,7 @@ C
 
 Кто контрит Харита в MLBB?
 
-За последние 30 дней Харита чаще всего обыгрывают Лолита, Джонсон, Ив, Карина и Кагура.
+За последние 30 дней Харита чаще всего обыгрывают Лолита, Карина, Джонсон, Ив и Лапу-Лапу.
 
 Как играть за Харита?
 
@@ -368,7 +368,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-48,12% в Мифической славе за последние 7 дней и 47,80% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,07% в Мифической славе за последние 7 дней и 47,92% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -376,11 +376,11 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 51-е место из 133 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,1%.
+Тир C, 51-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,1%.
 
 Какая сборка на Харита лучшая?
 
-Полная сборка: «Магические ботинки», «Старлиумовая коса», «Райское перо», «Священный кристалл», «Божественный меч» и «Зачарованный талисман»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Месть». В рейтинге с ключевыми предметами «Старлиумовая коса», «Райское перо» и «Священный кристалл» выигрывают 54,93% матчей.
+Полная сборка: «Магические ботинки», «Старлиумовая коса», «Райское перо», «Священный кристалл», «Божественный меч» и «Зачарованный талисман»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Месть». В рейтинге с ключевыми предметами «Старлиумовая коса», «Райское перо» и «Священный кристалл» выигрывают 54,95% матчей.
 
 Когда последний раз меняли Харита?
 

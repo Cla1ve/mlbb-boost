@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,39% побед, тир C."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,41% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -25,12 +25,12 @@ C
 
 Баны
 
-13,7%
+13,5%
 
 Мифическая слава, 7 дней
 
--   [**№46**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№10**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ C
 
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Лукаса
 
-Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3стандарт
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3стандартСборка 4стандарт
 
 ### Опыт · вампиризм
 
-11 150 золота · патч 2.2.23
+11 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ C
 
 ### Опыт · против лечения, живучесть
 
-11 210 золота · патч 2.2.23
+11 210 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ C
 
 ### Лес · стандарт
 
-11 170 золота · патч 2.2.23
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,6 +193,42 @@ C
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
+
+### Опыт · стандарт
+
+10 950 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
 
 ## Как играть за Лукаса
 
@@ -258,7 +294,7 @@ C
 
 **Пассивный:** базовые атаки дают "Мощь" (до 2 зарядов), каждый заряд длится 4 сек. "Мощь" усиливает "Комбовспышку".
 
-Лукас расходует всю "Мощь" и высвобождает "Сокрушение", нанося 400 (+0.6 общей физической атаки) единиц физического урона и восстанавливая 8% от своих Макс. ОЗ при попадании в героя или миньона.
+Лукас расходует всю "Мощь" и высвобождает "Сокрушение", нанося 500 (+0.6 общей физической атаки) единиц физического урона и восстанавливая 8% от своих Макс. ОЗ при попадании в героя или миньона.
 
 **1 заряд:** Лукас ненадолго оглушает цель и вращает свои тонфы, нанося 95 (+0.25 общей физической атаки) единиц физического урона 3 раза и притягивая врага к себе.
 
@@ -356,7 +392,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Лукас
 
@@ -367,9 +403,9 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/chip.webp)Чип+4,0%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,9%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,7%](https://boostmlbb.ru/heroes/guinevere.html)
--   [![](/images/heroes/arlott.webp)Арлотт+1,6%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/dori.webp)Дори+1,9%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,9%](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Скины Лукаса
 
@@ -441,7 +477,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Арлотт, Маша и Хелкарт.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Дори, Арлотт и Хелкарт.
 
 Как играть за Лукаса?
 
@@ -449,7 +485,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Какой процент побед у Лукаса сейчас?
 
-51,39% в Мифической славе за последние 7 дней и 50,82% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+51,41% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -457,11 +493,11 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир C, 46-е место из 133 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 20,7% матчей (бан 13,7%) и выигрывает 51,4%.
+Тир C, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 20,5% матчей (бан 13,5%) и выигрывает 51,4%.
 
 Какая сборка на Лукаса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 54,75% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 55,00% матчей.
 
 Когда последний раз меняли Лукаса?
 

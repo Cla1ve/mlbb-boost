@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.12% win rate, tier C."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 49.17% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.1%
+49.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#70**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#70**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.9%**![](/images/ranks/Legend.webp)Legend
+1.  **52.1%**![](/images/ranks/Epic.webp)Epic
+2.  **53.8%**![](/images/ranks/Legend.webp)Legend
 3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Hilda build
 
-Build 1Dire HitBuild 2Conceal, pick-offBuild 3durability
+Build 1Dire HitBuild 2Conceal, pick-offBuild 3durabilityBuild 4standard
 
 ### Roam · Dire Hit
 
-11,010 gold · patch 2.2.23
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -125,7 +125,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-10,460 gold · patch 2.2.23
+10,460 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · durability
 
-10,870 gold · patch 2.2.23
+10,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -188,6 +188,42 @@ Fighter
 
     Brave Smite
 
+
+### Roam · standard
+
+10,470 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ## How to play Hilda
 
@@ -236,9 +272,9 @@ Passive
 
 ### Blessing of Wilderness
 
-Hilda recovers 2% HP per second while in the bush. Entering a bush enhances her next Basic Attack, which deals 110 (+1.3 Total Physical Attack)(+12 × hero level) Physical Damage to the target, reduces the target's Movement Speed by 40%, and deals 40 (+1 Total Physical Attack)(+10 × hero level) Physical Damage to enemies behind the target. After using the enhanced Basic Attack, this effect enters a 6s cooldown.
+Hilda recovers 2% Max HP per second while in a bush. Entering a bush enhances her next Basic Attack, which deals 110 (+1.3 Total Physical Attack)(+12 × hero level) Physical Damage to the target, reduces their Movement Speed by 40%, and deals 40 (+1 Total Physical Attack)(+10 × hero level) Physical Damage to enemies behind the target. After using the enhanced Basic Attack, this effect enters a 6s cooldown.
 
-Hilda's Basic Attack and skills apply a Wilderness Mark on hit, which lasts up to 4s and stacks up to 6 times. Each stack reduces the enemy hero's Hybrid Defense by 3%.
+Hilda's Basic Attack and skills apply 1 stack of Wilderness Mark on hit. The mark lasts 4s and stacks up to 6 times. Each stack reduces the enemy hero's Hybrid Defense by 3%.
 
 Skill 1
 
@@ -254,7 +290,7 @@ Skill 2
 
 Cooldown **7 s**
 
-Hilda locks onto an enemy target, dealing 200 (+0.9 Total Physical Attack) Physical Damage per hit. This skill can be cast up to 3 times. The 2nd attack deals extra damage to nearby enemies. The 3rd attack deals damage to the target and nearby enemies, knocking them back briefly.
+Hilda locks onto and strikes the target enemy, dealing 200 (+0.9 Total Physical Attack) Physical Damage. This skill can be cast up to 3 times. The 2nd cast deals extra damage to enemies around the target. The 3rd cast deals extra damage and knocks back the target and nearby enemies.
 
 Ultimate
 
@@ -330,10 +366,10 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/silvanna.webp)Silvanna+2.5%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zilong.webp)Zilong+2.2%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.4%](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/yin.webp)Yin+2.0%](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.9%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Hilda skins
 
@@ -345,7 +381,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > The real warrior is here.
 
-Inheritor of the Power of the Megalith.
+A warrior from the wastelands wielding the Power of Megalith. She seeks its true meaning—a heart as resilient and indomitable as the Megalith.
 
 Nestled between the tundras of the Northern Vale and the Moniyan Plain is a unique land with a massive and ancient stone formation for which it is named the Megalith Wasteland. The Megalith Wasteland must be passed if one is to reach the Northern Vale. It is also Hilda's homeland.
 
@@ -393,7 +429,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.12% at Mythical Glory over the last 7 days and 51.22% across all ranks over 30 days, as of 16 December 2026.
+49.17% at Mythical Glory over the last 7 days and 51.13% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Hilda play?
 
@@ -401,11 +437,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #70 of 133 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 6.3%) and wins 49.1%.
+Tier C, #70 of 134 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 6.3%) and wins 49.2%.
 
 What is the best build for Hilda?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 59.02% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 58.86% of matches.
 
 When was Hilda last changed?
 

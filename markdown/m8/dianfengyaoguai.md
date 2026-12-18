@@ -21,6 +21,10 @@ Wild Card с 17 декабря
 
 MCT East Asia, 2-е место
 
+Матчи на M8
+
+1–0
+
 Титулов
 
 1
@@ -112,7 +116,7 @@ Wild Card, группа B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/m8/tenacity.html)
 
-Bo1
+1:0
 
 18 декабря, 13:10
 
@@ -300,7 +304,7 @@ FishGod (линия опыта), ZERROO (линия опыта), zaoshui (лес
 
 Когда DianFengYaoGuai играет на M8?
 
-Следующий матч — 18 декабря в 11:10 по Москве против Tenacity.
+Следующий матч — 18 декабря в 13:10 по Москве против Aurevia Team.
 
 Как DianFengYaoGuai попала на M8?
 

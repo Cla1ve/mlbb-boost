@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,11% побед, тир D."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№90**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№20**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№21**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Фредрина
 
-Сборка 1живучестьСборка 2живучесть, вампиризмСборка 3живучесть
+Сборка 1живучестьСборка 2живучесть, вампиризмСборка 3живучестьСборка 4стандарт
 
 ### Лес · живучесть
 
-11 500 золота · патч 2.2.23
+11 500 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
@@ -125,7 +125,7 @@ D
 
 ### Лес · живучесть, вампиризм
 
-11 360 золота · патч 2.2.23
+11 360 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ D
 
 ### Опыт · живучесть
 
-10 630 золота · патч 2.2.23
+10 630 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,6 +194,42 @@ D
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
+
+### Лес · стандарт
+
+11 100 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Фредрина
 
@@ -281,9 +317,13 @@ D
 
 ### Ярость оценщика
 
-Фредрин бьет мечом в указанном направлении (этот навык можно прервать только подавлением), после небольшой задержки нанося 600 плюс 21% своей энергии кристалла в качестве физического урона врагам в веерообразной области. Враги в центре области получают 175% урона. Этот навык удваивает процент преобразования накопленной энергии кристалла в ОЗ, основанный на нанесенном вражеским героям уроне.
+Фредрин бьет мечом в указанном направлении и после небольшой задержки наносит врагам в веерообразной области физический урон в размере 600 плюс 21% от своей энергии кристалла. Урон по врагам в центре увеличивается до 175% (макс.: 4000).
 
-**Затраты комбо-очков на этот навык:** 3.
+При нанесении урона вражеским героям этот навык преобразует энергию кристалла в ОЗ с удвоенным коэффициентом.
+
+**Расход комбо-очков:** 3.
+
+Прервать навык можно только подавлением.
 
 ## Изменения Фредрина в патчах
 
@@ -315,16 +355,16 @@ Fredrinn is now listed as a Tank first.
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### С кем Фредрин выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/angela.webp)Ангела+3,1%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,0%](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+3,0%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/diggie.webp)Дигги+2,9%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/joy.webp)Джой+2,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+2,8%](https://boostmlbb.ru/heroes/joy.html)
 
 ## Скины Фредрина
 
@@ -446,7 +486,7 @@ Fredrinn is now listed as a Tank first.
 
 Какой процент побед у Фредрина сейчас?
 
-52,11% в Мифической славе за последние 7 дней и 51,70% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,07% в Мифической славе за последние 7 дней и 51,74% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 
@@ -454,11 +494,11 @@ Fredrinn is now listed as a Tank first.
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир D, 90-е место из 133 героев и 17-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,4%) и выигрывает 52,1%.
+Тир D, 88-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,4%) и выигрывает 52,1%.
 
 Какая сборка на Фредрина лучшая?
 
-Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 61,11% матчей.
+Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 61,15% матчей.
 
 Когда последний раз меняли Фредрина?
 

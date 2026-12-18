@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.03% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 50.01% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#37**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Clint build
 
-Build 1critBuild 2burst, penetrationBuild 3anti burstBuild 4crit
+Build 1critBuild 2burst, penetrationBuild 3anti burstBuild 4hybrid
 
 ### Gold · crit
 
-12,710 gold · patch 2.2.23
+12,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · burst, penetration
 
-11,630 gold · patch 2.2.23
+11,630 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · anti burst
 
-11,440 gold · patch 2.2.23
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -193,41 +193,41 @@ Marksman
 
 Purify
 
-### Gold · crit
+### Gold · hybrid
 
-11,720 gold · patch 2.2.23
+12,070 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-2.  [_2_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-6.  [_6_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20007.webp)
 
-Assassin
+Fighter
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Fatal
+    Rupture
 
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/132.webp)
 
-    Impure Rage
+    Quantum Charge
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Purify
+Flicker
 
 ## How to play Clint
 
@@ -296,7 +296,7 @@ Skill 2
 
 Cooldown **10 Mana Cost: 80 s**
 
-Clint shoots a trap net in the target direction, slightly jumping back while dealing 140 (+0.3 Total Physical Attack) (+1.5 Total Magic Power) Physical Damage to the first enemy hit and immobilizing them for 1.2s.
+Clint shoots a trap net in the target direction, dashing backward while dealing 140 (+0.3 Total Physical Attack) (+1.5 Total Magic Power) Physical Damage to the first enemy hit and immobilizing them for 1.2s.
 
 Successfully hitting an enemy reduces the cooldown of this skill by 40%.
 
@@ -306,9 +306,9 @@ Ultimate
 
 Cooldown **1.5 Mana Cost: 50 s**
 
-Clint launches a grenade in the target direction that explodes on the first enemy hit, dealing 280 (+1 Total Physical Attack) Physical Damage and slowing them by 50% for 0.5s.
+Clint launches a grenade in the target direction. It explodes upon hitting the first enemy, dealing 280 (+1 Total Physical Attack) Physical Damage and slowing them by 50% for 0.5s.
 
-Clint gains a grenade charge every 10s (up to 3).
+Clint gains 1 grenade charge every 10s (up to 3 charges).
 
 ## Clint patch history
 
@@ -347,10 +347,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+4.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.4%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/harith.webp)Harith+4.5%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+2.0%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/dori.webp)Dori+1.9%](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Clint skins
 
@@ -410,7 +410,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-50.03% at Mythical Glory over the last 7 days and 49.84% across all ranks over 30 days, as of 16 December 2026.
+50.01% at Mythical Glory over the last 7 days and 49.86% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Clint play?
 
@@ -418,11 +418,11 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #37 of 133 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.5%) and wins 50.0%.
+Tier B, #38 of 134 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Endless Battle, Sky Piercer and Malefic Gun first win 54.87% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Endless Battle, Sky Piercer and Malefic Gun first win 55.01% of matches.
 
 When was Clint last changed?
 

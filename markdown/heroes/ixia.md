@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№85**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,17 +59,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Иксию[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Иксию
 
-Сборка 1стандартСборка 2поздняя играСборка 3живучесть
+Сборка 1стандартСборка 2поздняя играСборка 3живучестьСборка 4стандарт
 
 ### Золото · стандарт
 
-10 620 золота · патч 2.2.23
+10 620 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · поздняя игра
 
-11 100 золота · патч 2.2.23
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · живучесть
 
-11 030 золота · патч 2.2.23
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -177,6 +177,42 @@ D
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Золото · стандарт
+
+11 160 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+4.  [_4_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -269,7 +305,9 @@ D
 
 Перезарядка **42 Mana Cost: 120 с**
 
-Иксия разбирает свое оружие на 6 малых орудий и входит в состояние "Огневого налета" на 4 сек. В этом состоянии базовые атаки и навыки Иксии могут поражать врагов в большой веерообразной области перед ней, но не за ее пределами. Базовые атаки Иксии могут поражать до 6 вражеских юнитов (в приоритете герои), а "Старлиумовое поглощение" будет действовать вместе с ее обычными базовыми атаками.
+Иксия разбирает свое оружие на 6 малых орудий и входит в состояние "Огневого налета" на 4 сек. В этом состоянии базовые атаки и навыки Иксии могут поражать врагов в большой веерообразной области перед ней, но не за ее пределами.
+
+Базовые атаки Иксии могут поражать до 6 вражеских юнитов (в приоритете герои), а "Старлиумовое поглощение" будет действовать вместе с ее обычными базовыми атаками.
 
 ## Изменения Иксии в патчах
 
@@ -323,7 +361,7 @@ In Mythical Honor matches:
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Иксия
 
@@ -333,10 +371,10 @@ In Mythical Honor matches:
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,6%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Баксий+3,7%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/estes.webp)Эстес+2,9%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,8%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/harith.webp)Харит+4,6%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/baxia.webp)Баксий+4,3%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,8%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Иксии
 
@@ -410,7 +448,7 @@ In Mythical Honor matches:
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Флорин, Лолита, Циклоп и Фредрин.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Фредрин.
 
 Как играть за Иксию?
 
@@ -418,7 +456,7 @@ In Mythical Honor matches:
 
 Какой процент побед у Иксии сейчас?
 
-50,52% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,52% в Мифической славе за последние 7 дней и 50,11% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -426,11 +464,11 @@ In Mythical Honor matches:
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 85-е место из 133 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,6%) и выигрывает 50,5%.
+Тир D, 85-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,6%) и выигрывает 50,5%.
 
 Какая сборка на Иксию лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Коса коррозии» выигрывают 53,74% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Коса коррозии» выигрывают 53,43% матчей.
 
 Когда последний раз меняли Иксию?
 

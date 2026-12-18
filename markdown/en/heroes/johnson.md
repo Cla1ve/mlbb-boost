@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.87% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#98**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.6%**![](/images/ranks/Epic.webp)Epic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
 2.  **52.1%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Johnson build
 
-Build 1standardBuild 2Dire Hit, pick-offBuild 3standard
+Build 1standardBuild 2Dire Hit, pick-offBuild 3standardBuild 4standard
 
 ### Roam · standard
 
-10,960 gold · patch 2.2.23
+10,960 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### Roam · Dire Hit, pick-off
 
-11,030 gold · patch 2.2.23
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · standard
 
-10,440 gold · patch 2.2.23
+10,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -193,6 +193,42 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### Roam · standard
+
+10,200 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
 
 ## How to play Johnson
 
@@ -239,7 +275,9 @@ Passive
 
 ### Electro Airbag
 
-When Johnson's HP drops below 30%, he gains a 300 (+7 Total Physical Defense) shield for 10s. Cooldown: 100s.
+When Johnson's HP drops below 30%, he gains a 300 (+7 Total Physical Defense) shield for 10s.
+
+**Cooldown:** 100s.
 
 Skill 1
 
@@ -247,7 +285,9 @@ Skill 1
 
 Cooldown **8 s**
 
-Johnson throws his wrench toward the target location, dealing 120 (+2.2 Total Physical Defense) Magic Damage to enemies in its path. Enemies around the landing point are stunned for 0.8s.
+Johnson throws his wrench toward the target location, dealing 120 (+2.2 Total Physical Defense) Magic Damage to enemies in its path.
+
+Enemies around the landing point are stunned for 0.8s.
 
 Skill 2
 
@@ -255,9 +295,9 @@ Skill 2
 
 Cooldown **10 s**
 
-Johnson raises his shield, continuously dealing 120 (+0.6 Total Magic Power) Magic Damage to enemies in a fan-shaped area in the target direction, reducing their Movement Speed and Magic Defense by 10% (stacks up to 3 times) for 2s.
+Johnson raises his shield, continuously dealing 120 (+0.6 Total Magic Power) Magic Damage to enemies in a fan-shaped area in the target direction. Each hit reduces their Movement Speed by 10% and Magic Defense by 10% for 2s (up to 3 stacks).
 
-While his shield is raised, Johnson can perform Basic Attacks and cast skills.
+While holding up his shield, Johnson can still use Basic Attacks and skills.
 
 Ultimate
 
@@ -269,7 +309,7 @@ Cooldown **36 s**
 
 **Active:** Johnson transforms into a car. Nearby allied heroes can use Hop In to ride with him (only 1 at a time). When the car hits an enemy hero, it explodes and deals 300 (+2.4 Total Physical Defense)–450 (+3.6 Total Physical Defense) Magic Damage to nearby enemies, stunning them for 0.5–1s (scales with driving time). It also creates an electrified zone at the location that continuously deals 60 (+0.2 Total Magic Power) Magic Damage and slows enemies within.
 
-Johnson's location is revealed to enemies for 3s when he casts this skill.
+Johnson's location is revealed to enemies for 5s when he casts this skill.
 
 ## Johnson patch history
 
@@ -297,20 +337,20 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who counters Johnson
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Best teammates for Johnson
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/silvanna.webp)Silvanna+1.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/change.webp)Chang'e+1.7%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/julian.webp)Julian+1.5%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.6%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Johnson skins
 
@@ -322,7 +362,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Come on, let's roll!
 
-A super cyborg who can transform into a car and lead his teammates into battle.
+A cyborg who floored the gas to leave his universe behind, only to find himself in Eruditio, a city in the Land of Dawn.
 
 Johnson was a legend on the world of Varis, a place where speed is everything. Here, the sport of auto racing was monopolized by the rich and elite until Johnson became the first commoner to shatter that mold. But just when he shocked the world by winning his first official race, he vanished without a trace.
 
@@ -382,7 +422,7 @@ The roar of his engine echoed throughout Eruditio.
 
 Who counters Johnson in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Valentina and Yin.
+Over the last 30 days the toughest opponents are Layla, Zilong, Saber, Yin and Franco.
 
 How do you play Johnson?
 
@@ -390,7 +430,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-47.87% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 16 December 2026.
+47.88% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Johnson play?
 
@@ -398,11 +438,11 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #98 of 133 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 1.0%) and wins 47.9%.
+Tier D, #97 of 134 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 1.0%) and wins 47.9%.
 
 What is the best build for Johnson?
 
-A full build: Magic Boots, Fleeting Time, Dominance Ice, Blade Armor, Athena's Shield and Immortality, the Tank emblem with Firmness, Tenacity and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.92% of matches.
+A full build: Magic Boots, Fleeting Time, Dominance Ice, Blade Armor, Athena's Shield and Immortality, the Tank emblem with Firmness, Tenacity and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.64% of matches.
 
 When was Johnson last changed?
 

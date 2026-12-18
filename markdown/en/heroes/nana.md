@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.58% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.63% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.9%
+1.0%
 
 Ban rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#132**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#32**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#30**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#133**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#31**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nana[All counters](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ Build 1burst, pick-offBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, pick-off
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flameshot
 
 ### Mid · control, cooldown
 
-12,060 gold · patch 2.2.23
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Mid · anti burst
 
-11,770 gold · patch 2.2.23
+11,770 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
@@ -324,9 +324,9 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.6%](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.5%](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.4%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Nana skins
@@ -339,7 +339,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Adventure's waiting for us!
 
-Little Leonin with no worries.
+A little Leonin carrying her best friend's blessing and powers, still learning to control her newfound abilities.
 
 After the Endless War, The Land of Dawn was covered scars, but the Moonlit Forest of Azrya was still bathed in the light of the Moon Goddess. In addition to the elves, there were various other strange creatures living in this dense forest with a most unrestrained bearing. There were very few disputes.
 
@@ -397,7 +397,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.58% at Mythical Glory over the last 7 days and 47.12% across all ranks over 30 days, as of 16 December 2026.
+45.63% at Mythical Glory over the last 7 days and 47.09% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,7 +405,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 133 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.1%) and wins 45.6%.
+Tier D, #133 of 134 heroes and #33 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 45.6%.
 
 What is the best build for Nana?
 

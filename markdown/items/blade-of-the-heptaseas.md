@@ -47,17 +47,17 @@ Blade of the Heptaseas
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/nolan.webp)Нолан52,8%](https://boostmlbb.ru/heroes/nolan.html#build)
--   [![](/images/heroes/fanny.webp)Фанни45,5%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Броуди55,7%](https://boostmlbb.ru/heroes/brody.html#build)
--   [![](/images/heroes/chou.webp)Чу48,5%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/dyrroth.webp)Дариус57,4%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/benedetta.webp)Бенедетта54,5%](https://boostmlbb.ru/heroes/benedetta.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт54,1%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/aldous.webp)Алдос58,6%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/yin.webp)Инь54,0%](https://boostmlbb.ru/heroes/yin.html#build)
--   [![](/images/heroes/natalia.webp)Наталья60,6%](https://boostmlbb.ru/heroes/natalia.html#build)
--   [![](/images/heroes/jawhead.webp)Кусака57,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/nolan.webp)Нолан52,7%](https://boostmlbb.ru/heroes/nolan.html#build)
+-   [![](/images/heroes/fanny.webp)Фанни45,7%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/brody.webp)Броуди55,6%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/chou.webp)Чу48,6%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/dyrroth.webp)Дариус57,2%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/benedetta.webp)Бенедетта55,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт54,0%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос58,3%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/yin.webp)Инь53,5%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,3%](https://boostmlbb.ru/heroes/natalia.html#build)
+-   [![](/images/heroes/jawhead.webp)Кусака57,3%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История
 

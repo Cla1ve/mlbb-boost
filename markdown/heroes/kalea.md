@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,74% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,71% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-14,5%
+14,6%
 
 Мифическая слава, 7 дней
 
--   [**№6**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№6**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№3**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ S
 
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ S
 
 ## Сборка на Калеа
 
-Сборка 1Поощрение, вампиризмСборка 2Маскировка, ловляСборка 3живучесть
+Сборка 1Поощрение, вампиризмСборка 2Маскировка, ловляСборка 3живучестьСборка 4живучесть, помощь команде
 
 ### Роум · Поощрение, вампиризм
 
-11 240 золота · патч 2.2.23
+11 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,7 +124,7 @@ S
 
 ### Роум · Маскировка, ловля
 
-10 860 золота · патч 2.2.23
+10 860 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ S
 
 ### Опыт · живучесть
 
-10 870 золота · патч 2.2.23
+10 870 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,6 +193,42 @@ S
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
+
+### Роум · живучесть, помощь команде
+
+10 660 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
 
 ## Как играть за Калеа
 
@@ -241,13 +277,13 @@ S
 
 ### Всплеск жизни
 
-Использовав навык, Калеа создает на земле водную область. Когда Калеа использует навык в этой области, она поглощает его, чтобы усилить 3 следующие базовые атаки различными эффектами, и получает 60% скорости передвижения на 1 сек.:
+Использовав навык, Калеа создает на земле водную область. Когда Калеа использует навык в этой области, она поглощает ее, чтобы усилить 3 следующие базовые атаки различными эффектами, и получает 60% скорости передвижения на 1 сек.:
 
 **Первая базовая атака:** Калеа совершает рывок к цели, нанося (+1 общей физической атаки) единиц физического урона.
 
-**Вторая базовая атака:** Калеа совершает серию атак, нанося 140 (+8\*Уровень героя) (+1 общей физической атаки) единиц физического урона и восстанавливая (+0.12 Макс. ОЗ) (+0.8 общей магической силы) ОЗ себе и ближайшему союзнику с наименьшими ОЗ.
+**Вторая базовая атака:** Калеа совершает серию атак, нанося 140 (+8\*Уровень героя) (+1 общей физической атаки) единиц физического урона и восстанавливая (+0.1 Макс. ОЗ)- (+0.13 Макс. ОЗ) (+0.8 общей магической силы) ОЗ (зависит от уровня героя) себе и ближайшему союзнику с наименьшими ОЗ.
 
-**Третья базовая атака:** Калеа бьет хвостом вокруг цели, нанося 120 (+12\*Уровень героя) (+1 общей физической атаки) единиц физического урона и создавая новую водную область. (Усиленные базовые атаки не зависят от скорости атаки.)
+**Третья базовая атака:** Калеа бьет хвостом вокруг цели, нанося 100 (+12\*Уровень героя) (+1 общей физической атаки) единиц физического урона и создавая новую водную область. (Усиленные базовые атаки не зависят от скорости атаки.)
 
 Эффекты контроля могут воздействовать на Калеа во время третьей усиленной базовой атаки, но не могут прервать ее.
 
@@ -257,7 +293,7 @@ S
 
 Перезарядка **3.5 с**
 
-Калеа бьет кулаком по земле, создавая волну, которая наносит 200 (+0.05 Макс. ОЗ) единиц физического урона ближайшим врагам и замедляет их на 40% на 1.5 сек.
+Калеа бьет кулаком по земле, создавая волну, которая наносит 150 (+0.05 Макс. ОЗ) единиц физического урона ближайшим врагам и замедляет их на 40% на 1.5 сек.
 
 2-й навык
 
@@ -342,7 +378,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Калеа
 
@@ -352,10 +388,10 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+9,6%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Флорин+7,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Марсель+5,8%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+5,4%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+9,8%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Флорин+7,1%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/marcel.webp)Марсель+5,5%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+5,1%](https://boostmlbb.ru/heroes/mathilda.html)
 
 ## Скины Калеа
 
@@ -423,7 +459,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Валентина, Хуфра и Матильда.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Хуфра, Валентина и Матильда.
 
 Как играть за Калеа?
 
@@ -431,7 +467,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Какой процент побед у Калеа сейчас?
 
-52,74% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+52,71% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -439,11 +475,11 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 6-е место из 133 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 79,6% игр; в Мифической славе за 7 дней герой попадает в драфт 22,7% матчей (бан 14,5%) и выигрывает 52,7%.
+Тир S, 6-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 79,8% игр; в Мифической славе за 7 дней герой попадает в драфт 22,8% матчей (бан 14,6%) и выигрывает 52,7%.
 
 Какая сборка на Калеа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Оракул», «Фляга Оазиса» и «Защитный шлем» выигрывают 55,49% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Оракул», «Фляга Оазиса» и «Защитный шлем» выигрывают 55,27% матчей.
 
 Когда последний раз меняли Калеа?
 

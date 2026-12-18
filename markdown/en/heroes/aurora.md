@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 49.03% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 49.09% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+49.1%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#23**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#22**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#22**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.6%**![](/images/ranks/Epic.webp)Epic
+1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1burstBuild 2anti burstBuild 3controlBuild 4standard
 
 ### Mid · burst
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · anti burst
 
-11,750 gold · patch 2.2.23
+11,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Mid · control
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -196,7 +196,7 @@ Flicker
 
 ### Mid · standard
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -274,7 +274,7 @@ Passive
 
 ### Pride of Ice
 
-Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible during this time and gradually recovering 30% Max HP. This effect has a 150s cooldown.
+Upon taking fatal damage, Aurora freezes herself for 1.5s, becoming invincible and gradually recovering 30% Max HP. Cooldown: 150s.
 
 Aurora's freeze effects can also affect Turrets.
 
@@ -284,7 +284,9 @@ Skill 1
 
 Cooldown **5 Mana Cost: 60 s**
 
-Aurora summons an icy meteorite to strike at the target location, dealing 400 (+0.9 Total Magic Power) Magic Damage and slowing targets hit by 40% for 1s. Afterward, 5 hailstones fall, each dealing 40 (+0.1 Total Magic Power) Magic Damage.
+Aurora summons an icy meteorite at the target location, dealing 400 (+0.9 Total Magic Power) Magic Damage to enemies in the area and slowing them by 40% for 1s.
+
+Afterward, 5 hailstones fall on the area, each dealing 40 (+0.1 Total Magic Power) Magic Damage to enemies hit.
 
 Skill 2
 
@@ -292,9 +294,9 @@ Skill 2
 
 Cooldown **10 Mana Cost: 75 s**
 
-Aurora blows Frosty Breeze in a fan-shaped area in the target direction, dealing 225 (+0.75 Total Magic Power) Magic Damage to enemies hit and creating a frozen area at the far end.
+Aurora unleashes Frosty Breeze in the target direction, dealing 225 (+0.75 Total Magic Power) Magic Damage to enemies in a fan-shaped area and creating a frozen area at its far end.
 
-The area deals a total of 225 (+0.75 Total Magic Power) Magic Damage to enemies within and freezes them for 1s (increases by 0.06s for every 100 Magic Power).
+The frozen area deals 225 (+0.75 Total Magic Power) Magic Damage to enemies within it and freezes them for 1s (increases by 0.06s for every 100 Magic Power).
 
 Ultimate
 
@@ -302,9 +304,9 @@ Ultimate
 
 Cooldown **50 Mana Cost: 140 s**
 
-Aurora creates a frost path in the target direction, dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies in the path and slowing them by 80% for 1.2s.
+Aurora creates a frost path in the target direction, dealing 100 (+0.4 Total Magic Power) Magic Damage to enemies in its path and slowing them by 80% for 1.2s.
 
-The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+1.5 Total Magic Power) Magic Damage to all enemies in the area and freezing them for 1s (increases by 0.2s for every 100 Magic Power).
+The frost path gradually expands into a glacier that shatters at maximum size, dealing 600 (+1.5 Total Magic Power) Magic Damage to enemies in the area and freezing them for 1s (increases by 0.2s for every 100 Magic Power).
 
 ## Aurora patch history
 
@@ -354,16 +356,16 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 ### Who counters Aurora
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Best teammates for Aurora
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.5%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.6%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.7%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hilda.webp)Hilda+0.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/roger.webp)Roger+0.9%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Aurora skins
 
@@ -509,7 +511,7 @@ She shall grant you snow, ice and warmth, in Her embrace, your essence shall res
 
 Who counters Aurora in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Eudora and Fredrinn.
+Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Fredrinn and Eudora.
 
 How do you play Aurora?
 
@@ -517,7 +519,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-49.03% at Mythical Glory over the last 7 days and 48.70% across all ranks over 30 days, as of 16 December 2026.
+49.09% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Aurora play?
 
@@ -525,11 +527,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #100 of 133 heroes and #23 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.8% of matches (banned in 0.2%) and wins 49.0%.
+Tier D, #99 of 134 heroes and #23 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.8% of matches (banned in 0.2%) and wins 49.1%.
 
 What is the best build for Aurora?
 
-A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.72% of matches.
+A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Wishing Lantern first win 53.68% of matches.
 
 When was Aurora last changed?
 

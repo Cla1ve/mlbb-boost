@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.45% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.5%
+51.4%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#79**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#18**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#79**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#17**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.4%**![](/images/ranks/Epic.webp)Epic
-2.  **54.2%**![](/images/ranks/Legend.webp)Legend
+1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ling[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Ling build
 
@@ -88,7 +88,7 @@ Build 1critBuild 2early gameBuild 3standardBuild 4crit
 
 ### Jungle · crit
 
-12,530 gold · patch 2.2.23
+12,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,970 gold · patch 2.2.23
+11,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · standard
 
-11,570 gold · patch 2.2.23
+11,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -196,7 +196,7 @@ Retribution
 
 ### Jungle · crit
 
-11,550 gold · patch 2.2.23
+11,550 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -347,8 +347,8 @@ Slightly improved the hero's early-to-mid game jungling clear speed and damage.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/joy.webp)Joy+1.4%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/odette.webp)Odette+1.2%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/dori.webp)Dori+1.9%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/odette.webp)Odette+1.3%](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/lesley.webp)Lesley+0.9%](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## Ling skins
@@ -361,7 +361,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Still swords run deep.
 
-A graceful, free-soaring Finch and the Oriental Fighter who inherited the Vermilion Bird's power.
+A boy who broke free of the Finch Sect and awakened as the Cyan Finch. Knowing his heart can never be caged, he takes to the skies, determined to live free.
 
 At the top of the mountains enshrouded by clouds, lies the entrance to the Hidden Land of the Dragon – the “Sky Arch”. Beside the Sky Arch stood many assassins in black. The cyan embroidery etched on their clothes identified them to being part of the most mysterious assassin faction of the Cadia Riverlands, the “Finch”. Legends say, it’s impossible to escape from claws of the “Finch”.
 
@@ -393,7 +393,7 @@ Level "Defiant Sword" first and take the ultimate whenever it is available. Stro
 
 What is Ling’s win rate right now?
 
-51.45% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 16 December 2026.
+51.40% at Mythical Glory over the last 7 days and 52.20% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Ling play?
 
@@ -401,11 +401,11 @@ Assassin, played in the jungle.
 
 Is Ling strong in the current meta?
 
-Tier D, #79 of 133 heroes and #17 among assassins. In professional games over the last month Ling is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.8%) and wins 51.5%.
+Tier D, #79 of 134 heroes and #17 among assassins. In professional games over the last month Ling is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.8%) and wins 51.4%.
 
 What is the best build for Ling?
 
-A full build: Tough Boots, Berserker's Fury, Haas's Claws, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Fatal, Seasoned Hunter and War Cry and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 57.50% of matches.
+A full build: Tough Boots, Berserker's Fury, Haas's Claws, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Fatal, Seasoned Hunter and War Cry and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 57.59% of matches.
 
 When was Ling last changed?
 

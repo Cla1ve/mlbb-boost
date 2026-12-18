@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.74% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.68% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#24**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#23**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.1%**![](/images/ranks/Epic.webp)Epic
+1.  **47.7%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -88,7 +88,7 @@ Build 1burstBuild 2sustainBuild 3anti burst
 
 ### Mid · burst
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · sustain
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,950 gold · patch 2.2.23
+10,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -241,7 +241,9 @@ Passive
 
 ### Spiritual Unity
 
-Every 5s to 8s (scales with Feathered Air Strike level), Verri enters the Hunting state. On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's Max HP (+ 1% per 200 Magic Power) and slows them by 60% for 1s.
+Verri enters the Hunting state every 8–5s (based on Feathered Air Strike's level).
+
+On Pharsa's next attack against an enemy hero, Verri deals extra Magic Damage equal to 8% of the target's Max HP (increased by 1% per 200 Magic Power). Verri also slows the target by 60% for 1s.
 
 Skill 1
 
@@ -249,11 +251,9 @@ Skill 1
 
 Cooldown **8 Mana Cost: 60 s**
 
-Pharsa unleashes a blast of magic at the target location, dealing 300 (+1.2 Total Magic Power) Magic Damage to enemies hit and marking them for 4s.
+Pharsa unleashes a blast of magic at the target location, dealing 300 (+1.2 Total Magic Power) Magic Damage to enemies within. She marks them for 4s, revealing their positions.
 
-When Pharsa hits a marked enemy with a Basic Attack or active skill, the mark is consumed, stunning them for 1s.
-
-Marked enemies will have their positions revealed.
+Pharsa's Basic Attacks or other active skills consume marks on hit, stunning marked targets for 1s.
 
 Skill 2
 
@@ -269,7 +269,7 @@ Skill 3
 
 Cooldown **36 Mana Cost: 120 s**
 
-**Passive:** Each level-up reduces Spiritual Unity's interval by 1s.
+**Passive:** Each time Pharsa levels up, Spiritual Unity's interval is reduced by 1s.
 
 **Active:** Pharsa takes flight for 8s and bombards the target area, dealing 530 (+1.6 Total Magic Power) Magic Damage to enemies within. This skill can be cast up to 4 times during the flight.
 
@@ -279,7 +279,7 @@ Ultimate
 
 Cooldown **23 s**
 
-Pharsa turns into mist and wraps around Verri, gaining 150% extra Movement Speed (decays over time) and the ability to fly over terrain for 5s.
+Pharsa turns into mist and wraps around Verri. She gains 150% extra Movement Speed (decays over time) and can fly over terrain for 5s.
 
 This state ends immediately when she is controlled or uses a Basic Attack or skill.
 
@@ -317,10 +317,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+4.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.6%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/roger.webp)Roger+1.3%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+4.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/roger.webp)Roger+1.1%](https://boostmlbb.ru/en/heroes/roger.html)
 
 ## Pharsa skins
 
@@ -331,6 +331,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Pharsa story
 
 > Crow Princess of Askati Forest
+
+A Crow princess whose powers awakened at a bloodstained wedding. Her lover, now a white crow, serves as her eyes as she seeks revenge.
 
 As princess of the Crow Clan of Askati Forest, she was born with mutated blood. The mutation could gain her amazing abilities if she is awakened. When Alice invaded Askati Forest, the awakened Pharsa drove Alice away and lost her eyesight. After that, her lover turned himself into a crow to replace her eyes.
 
@@ -354,7 +356,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.74% at Mythical Glory over the last 7 days and 47.05% across all ranks over 30 days, as of 16 December 2026.
+46.68% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -362,11 +364,11 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #102 of 133 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.7%.
+Tier D, #101 of 134 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.7%.
 
 What is the best build for Pharsa?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.75% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.78% of matches.
 
 When was Pharsa last changed?
 

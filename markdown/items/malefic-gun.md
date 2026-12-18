@@ -51,10 +51,10 @@ Malefic Gun
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/bruno.webp)Бруно61,6%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/clint.webp)Клинт54,9%](https://boostmlbb.ru/heroes/clint.html#build)
--   [![](/images/heroes/brody.webp)Броуди55,7%](https://boostmlbb.ru/heroes/brody.html#build)
--   [![](/images/heroes/lesley.webp)Лесли56,9%](https://boostmlbb.ru/heroes/lesley.html#build)
+-   [![](/images/heroes/bruno.webp)Бруно61,9%](https://boostmlbb.ru/heroes/bruno.html#build)
+-   [![](/images/heroes/clint.webp)Клинт55,0%](https://boostmlbb.ru/heroes/clint.html#build)
+-   [![](/images/heroes/brody.webp)Броуди55,6%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/beatrix.webp)Беатрис55,4%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия56,0%](https://boostmlbb.ru/heroes/ixia.html#build)
 

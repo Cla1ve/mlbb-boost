@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.78% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#128**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
+1.  **55.0%**![](/images/ranks/Epic.webp)Epic
 2.  **55.4%**![](/images/ranks/Legend.webp)Legend
 3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
 
@@ -88,7 +88,7 @@ Build 1Favor, utilityBuild 2Conceal, pick-offBuild 3anti basic attacks
 
 ### Roam · Favor, utility
 
-11,040 gold · patch 2.2.23
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-10,570 gold · patch 2.2.23
+10,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti basic attacks
 
-10,450 gold · patch 2.2.23
+10,450 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -240,7 +240,9 @@ Passive
 
 ### Noumenon Energy Core
 
-Every 6s to 3s (scales with Noumenon Blast level), the Noumenon Energy Core grants Lolita 20 (+0.025 Max HP) (+0.20 Total Magic Power) shield. When Lolita casts a skill, the Noumenon Energy Core grants Lolita and nearby allied heroes an extra shield. This shield can stack up to 3 times and lasts 30s.
+Every 6s to 3s (scales with Noumenon Blast level), the Noumenon Energy Core grants Lolita a 20 (+0.025 Max HP) (+0.20 Total Magic Power) shield for 30s (up to 3 stacks).
+
+When Lolita casts an active skill, the Noumenon Energy Core grants her and nearby allied heroes 1 shield stack(s).
 
 Skill 1
 
@@ -248,7 +250,9 @@ Skill 1
 
 Cooldown **10 Mana Cost: 70 s**
 
-Lolita dashes in the target direction. Her next Basic Attack within 4s will perform a short dash to the target, dealing 400 (+1 Total Physical Attack) Physical Damage and stunning them for 0.5s. This damage is doubled against Minions.
+Lolita dashes in the target direction. Her next Basic Attack within 4s causes her to dash toward the target, dealing 400 (+1 Total Physical Attack) Physical Damage and stunning them for 0.5s.
+
+This skill deals 200% damage to minions.
 
 Skill 2
 
@@ -256,9 +260,9 @@ Skill 2
 
 Cooldown **15 Mana Cost: 90 s**
 
-Lolita raises her shield and reflects all incoming ranged Basic Attacks and Projectiles in the direction of the shield for 3s. The shield will break after taking 1000 (+0.15 Max HP) damage.
+Lolita raises her shield, reflecting incoming ranged Basic Attacks and Projectiles in the direction of the shield for 3s. The shield breaks after absorbing 1000 (+0.15 Max HP) damage.
 
-The damage and effects from the Unique Passives of an attacker's equipment will not apply to the shield and will not be reflected. This skill can be interrupted by high level control effects.
+Damage and effects from the unique passives of attackers' equipment do not affect the shield and cannot be reflected. This skill can only be interrupted by high-level control effects.
 
 Ultimate
 
@@ -266,11 +270,11 @@ Ultimate
 
 Cooldown **55 Mana Cost: 100 s**
 
-**Passive:** Reduces the interval of Noumenon Energy Core by 1s each time this skill is upgraded.
+**Passive:** Each upgrade reduces the trigger interval of Noumenon Energy Core by 1s.
 
-**Active:** Lolita begins charging for 2s while slowing enemies in a fan-shaped area by 60%. When the charging is complete or is stopped, Lolita slams her hammer on the ground, dealing up to 600 (+1 Total Physical Attack) Physical Damage to enemies in the area and stunning them for up to 2s (damage and stun duration scale with charge time).
+**Active:** Lolita charges for up to 2s while slowing enemies in a fan-shaped area by 60%. When she finishes or stops charging, she slams her hammer into the ground, dealing up to 600 (+1 Total Physical Attack) Physical Damage to enemies in the area and stunning them for up to 2s (damage and stun duration scale with charge time).
 
-**Use Again:** Lolita immediately stops charging and slams her hammer on the ground.
+**Use Again:** Ends the charging early.
 
 ## Lolita patch history
 
@@ -306,15 +310,15 @@ To balance this, we've reduced the shield effect granted to allies.
 
 ### Who Lolita counters
 
-[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Best teammates for Lolita
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.6%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+2.2%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Saber+3.0%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+2.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+2.1%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Lolita skins
@@ -417,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.78% at Mythical Glory over the last 7 days and 53.89% across all ranks over 30 days, as of 16 December 2026.
+53.82% at Mythical Glory over the last 7 days and 53.94% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lolita play?
 
@@ -425,11 +429,11 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 133 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.8%.
+Tier D, #130 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.8%.
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Chastise Pauldron and Guardian Helmet first win 59.58% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.26% of matches.
 
 When was Lolita last changed?
 

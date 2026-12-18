@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,77% побед, тир C."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,76% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№58**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№14**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№58**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Новарию[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Новарию
 
-Сборка 1стандартСборка 2живучесть, контрольСборка 3стандартСборка 4стандарт
+Сборка 1стандартСборка 2живучесть, контрольСборка 3стандартСборка 4против лечения, помощь команде
 
 ### Мид · стандарт
 
-12 240 золота · патч 2.2.23
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ C
 
 ### Мид · живучесть, контроль
 
-11 990 золота · патч 2.2.23
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ C
 
 ### Роум · стандарт
 
-11 440 золота · патч 2.2.23
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -194,16 +194,16 @@ C
 
 Огненный выстрел
 
-### Мид · стандарт
+### Мид · против лечения, помощь команде
 
-11 540 золота · патч 2.2.23
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -215,9 +215,9 @@ C
 
     Разрыв
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Мастер оружий
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -226,9 +226,9 @@ C
 
 #### Заклинание
 
-![](/images/mlbb/spells/20040.webp)
+![](/images/mlbb/spells/20140.webp)
 
-Спринт
+Огненный выстрел
 
 ## Как играть за Новарию
 
@@ -354,10 +354,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,7%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,2%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,1%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,5%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,3%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/baxia.webp)Баксий+1,1%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,0%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Новарии
 
@@ -369,7 +369,7 @@ C
 
 > Звездочёты видят лишь прошлое. А я хочу изменить будущее.
 
-Молодая девушка, которая стремится восстановить Звездный атлас, чтобы разгадать тайны звезд.
+Юная астролог, умевшая заглядывать в будущее, переписала Звездный атлас, чтобы спасти мать. Она годами блуждала в нем, лишившись воспоминаний и ощущения собственного "я". Наконец разбитая "Смертная звезда" пробудила ее.
 
 Новария проснулась в ночной тишине. Она снова оказалась в бескрайней пустой тьме, паря среди обломков Звёздного атласа.
 
@@ -439,7 +439,7 @@ C
 
 Какой процент побед у Новарии сейчас?
 
-47,77% в Мифической славе за последние 7 дней и 48,68% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+47,76% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -447,11 +447,11 @@ C
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир C, 58-е место из 133 героев и 16-е среди магов. В турнирах за последний месяц Новарию берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,4%) и выигрывает 47,8%.
+Тир C, 58-е место из 134 героев и 16-е среди магов. В турнирах за последний месяц Новарию берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,4%) и выигрывает 47,8%.
 
 Какая сборка на Новарию лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Священный кристалл», «Пылающий жезл», «Фонарь желаний» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 54,81% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Священный кристалл», «Пылающий жезл», «Фонарь желаний» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Жезл молний» и «Священный кристалл» выигрывают 53,65% матчей.
 
 Когда последний раз меняли Новарию?
 

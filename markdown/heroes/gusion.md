@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,47% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-1,2%
+1,3%
 
 Баны
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№72**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№16**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№71**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№16**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,27 +72,27 @@ D
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Госсен выигрывает чаще
 
--   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Заск+1,2%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Лилия+1,2%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Цзэтянь+1,2%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,3%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,1%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ## Сборка на Госсена
 
-Сборка 1взрывной уронСборка 2взрывной уронСборка 3ранний темпСборка 4урон
+Сборка 1взрывной уронСборка 2взрывной уронСборка 3ранний темпСборка 4стандарт
 
 ### Лес · взрывной урон
 
-11 850 золота · патч 2.2.23
+11 850 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -128,7 +128,7 @@ D
 
 ### Мид · взрывной урон
 
-12 040 золота · патч 2.2.23
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -164,7 +164,7 @@ D
 
 ### Лес · ранний темп
 
-11 440 золота · патч 2.2.23
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -198,41 +198,41 @@ D
 
 Возмездие
 
-### Роум · урон
+### Лес · стандарт
 
-10 840 золота · патч 2.2.23
+12 040 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема поддержки
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/1211.webp)
 
     Фатальность
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Кровавое пиршество
+    Мастер-убийца
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Фокус-метка
+    Смертельное воспламенение
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)
+![](/images/mlbb/spells/20020.webp)
 
-Вдохновение
+Возмездие
 
 ## Как играть за Госсена
 
@@ -285,7 +285,9 @@ D
 
 ### Мастер кинжалов
 
-Каждое применение навыка добавляет руну к кинжалу Госсена (складывается до 4 раз). Каждый заряд усиливает следующую базовую атаку Госсена, чтобы наносить дополнительный урон, равный 3% от Макс. ОЗ цели, и восстанавливать 50 (+0.25 общей магической силы) ОЗ для себя.
+Каждое применение навыка добавляет руну к кинжалу Госсена (максимум зарядов: 4).
+
+Каждый заряд усиливает следующую базовую атаку Госсена: она наносит дополнительный урон, равный 3% от Макс. ОЗ цели. Эта атака также восстанавливает Госсену 50 (+0.25 общей магической силы) ОЗ за каждый заряд.
 
 1-й навык
 
@@ -295,7 +297,9 @@ D
 
 Госсен бросает кинжал в указанном направлении, нанося 200 (+0.5 общей магической силы) единиц магического урона первому пораженному врагу и отмечая его.
 
-**Повторное использование:** Госсен перемещается за спину отмеченного врага, нанося 200 (+1 общей магической силы) единиц магического урона. Этот навык нельзя прервать, пока Госсен движется за спину отмеченного врага.
+**Повторное использование:** Госсен перемещается за спину отмеченного врага, нанося 200 (+1 общей магической силы) единиц магического урона.
+
+Этот навык нельзя прервать, пока Госсен движется за спину отмеченного врага.
 
 2-й навык
 
@@ -303,7 +307,7 @@ D
 
 Перезарядка **9 Mana Cost: 60 с**
 
-Госсен бросает несколько кинжалов в указанном направлении, каждый из которых наносит пораженным врагам 100 (+0.4 общей магической силы) единиц магического урона и замедляет их на 6% на 2 сек. (при попадании нескольких кинжалов эффект замедления может складываться до 30%).
+Госсен бросает несколько кинжалов вперед, каждый из которых наносит пораженным врагам 100 (+0.4 общей магической силы) единиц магического урона и замедляет их на 6% на 2 сек. (при попадании нескольких кинжалов эффект замедления может складываться до 30%).
 
 **Повторное использование:** Госсен возвращает кинжалы, каждый из которых наносит 65 (+0.4 общей магической силы) единиц магического урона врагам на пути.
 
@@ -313,7 +317,7 @@ D
 
 Перезарядка **24 Mana Cost: 100 с**
 
-Госсен бросается в указанную область, сбрасывая перезарядку "Броска кинжала" и "Пытки кинжалами". Если "Пытка кинжалами" была использована до сброса перезарядки, Госсен сможет бросить еще пять кинжалов со следующей "Пыткой кинжалами" и вернуть в сумме десять кинжалов.
+Госсен бросается в указанную область, сбрасывая перезарядку "Броска кинжала" и "Пытки кинжалами". Если "Пытка кинжалами" была использована один раз до сброса перезарядки, Госсен сможет бросить дополнительные кинжалы (5) со следующей "Пыткой кинжалами" и затем вернуть кинжалы (в сумме 10).
 
 **Повторное использование:** Госсен совершает короткий рывок в указанном направлении.
 
@@ -327,7 +331,7 @@ D
 
 ### Кто контрит Госсена
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Госсен
 
@@ -337,10 +341,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Заск+1,2%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Лилия+1,2%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/zetian.webp)Цзэтянь+1,2%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,3%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,1%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Скины Госсена
 
@@ -352,7 +356,7 @@ D
 
 > Меня ничто не связывает — ни семья, ни судьба.
 
-Мятежный сын дома Пэксли.
+Этот одаренный юноша родился в семье магов, но предпочел сталь заклинаниям и отправился в путешествие с коротким мечом.
 
 Дом Пэксли правил замком Аберлин на юге Монийской империи. Поколение за поколением этот дом охранял здешние земли для Монийской империи, отражая вторжения Бездны.
 
@@ -406,7 +410,7 @@ D
 
 Кто контрит Госсена в MLBB?
 
-За последние 30 дней Госсена чаще всего обыгрывают Эймон, Ив, Валир, Икс.Борг и Наталья.
+За последние 30 дней Госсена чаще всего обыгрывают Эймон, Ив, Валир, Наталья и Икс.Борг.
 
 Как играть за Госсена?
 
@@ -414,7 +418,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-48,47% в Мифической славе за последние 7 дней и 48,66% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+48,45% в Мифической славе за последние 7 дней и 48,66% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -422,8 +426,8 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 72-е место из 133 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,5% матчей (бан 2,1%) и выигрывает 48,5%.
+Тир D, 71-е место из 134 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,1%) и выигрывает 48,5%.
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 54,68% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 55,00% матчей.

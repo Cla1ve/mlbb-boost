@@ -21,6 +21,10 @@ Qualified
 
 MTC Türkiye S8, place 2
 
+M8 matches
+
+1–0
+
 ## FUT Esports roster
 
 -   ![](/images/mlbb/filters/exp.webp)EXP Lane
@@ -96,7 +100,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/en/m8/tenacity.html)
 
-Bo1
+1:0
 
 December 18, 12:10
 
@@ -254,7 +258,7 @@ Ekşi (exp lane), Kazue (jungle), Saiki (mid), Rx (gold lane), Ranque (gold lane
 
 When does FUT Esports play at M8?
 
-Next: December 18 at 09:10 Moscow time against Tenacity.
+Next: December 18 at 12:10 Moscow time against Leon Esports TH.
 
 How did FUT Esports qualify for M8?
 

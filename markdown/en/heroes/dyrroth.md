@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.14% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.17% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-51.1%
+51.2%
 
 Pick rate
 
-1.1%
+1.2%
 
 Ban rate
 
@@ -29,7 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **47.6%**![](/images/ranks/Legend.webp)Legend
+1.  **47.3%**![](/images/ranks/Epic.webp)Epic
+2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Dyrroth build
 
-Build 1standardBuild 2pick-offBuild 3durability, sustain
+Build 1standardBuild 2pick-offBuild 3durability, sustainBuild 4durability
 
 ### Jungle · standard
 
-10,360 gold · patch 2.2.23
+10,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -123,7 +124,7 @@ Retribution
 
 ### EXP · pick-off
 
-11,020 gold · patch 2.2.23
+11,020 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -159,7 +160,7 @@ Petrify
 
 ### EXP · durability, sustain
 
-11,320 gold · patch 2.2.23
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -192,6 +193,42 @@ Fighter
 ![](/images/mlbb/spells/20070.webp)
 
 Petrify
+
+### EXP · durability
+
+10,750 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
 
 ## How to play Dyrroth
 
@@ -243,7 +280,7 @@ Passive
 
 When Dyrroth's Rage reaches 50%, he enhances Burst Strike and Spectre Step.
 
-After every 2 Basic Attacks, Dyrroth releases a Circle Strike, dealing (+1.5 Total Physical Attack)- (+1.8 Total Physical Attack) (scales with level) Physical Damage to enemies in the circle (enhanced damage does not apply to turrets), and recovering 7%-10% Max HP (scales with level, halved against minions or turrets). This strike does not trigger Attack Effect.
+After every 2 Basic Attacks, Dyrroth releases a Circle Strike, dealing 125 (+0.75 Total Physical Attack) - 475 (+0.75 Total Physical Attack) (scales with level) Physical Damage to enemies in the circle (enhanced damage does not apply to turrets), and recovering 5% - 12% Max HP (scales with level, halved against minions or turrets). This strike does not trigger Attack Effect.
 
 Each time he damages an enemy, the cooldown of Burst Strike and Spectre Step is reduced by 1s.
 
@@ -255,7 +292,7 @@ Skill 1
 
 Cooldown **6 s**
 
-Dyrroth releases a burst strike in a designated direction. Each burst deals 240 (+0.6 Total Physical Attack) Physical Damage to enemies and slows them by 25% for 1.5s. (The damage decays against the same target and decreases to only 75% on minions.)
+Dyrroth releases a burst strike in a designated direction. Each burst deals 200 (+0.7 Total Physical Attack) Physical Damage to enemies and slows them by 25% for 1.5s. (The damage decays against the same target and decreases to only 75% on minions.)
 
 **Abyss Enhanced:** Burst Strike has a longer range, deals 140% of the original damage, and its Slowing Effect is doubled.
 
@@ -331,7 +368,7 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who counters Dyrroth
 
-[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Who Dyrroth counters
 
@@ -341,10 +378,10 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/lolita.webp)Lolita+2.2%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.1%](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Ling+1.9%](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+1.7%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+1.6%](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ## Dyrroth skins
 
@@ -400,7 +437,7 @@ Before the dawn could break, Dyrroth opened his eyes and gazed towards the Empir
 
 Who counters Dyrroth in MLBB?
 
-Over the last 30 days the toughest opponents are Uranus, Esmeralda, Alice, Bruno and Valentina.
+Over the last 30 days the toughest opponents are Uranus, Esmeralda, Alice, Bruno and Moskov.
 
 How do you play Dyrroth?
 
@@ -408,7 +445,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.14% at Mythical Glory over the last 7 days and 49.51% across all ranks over 30 days, as of 16 December 2026.
+51.17% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -416,11 +453,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #57 of 133 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 1.1%) and wins 51.1%.
+Tier C, #57 of 134 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.8% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.1%) and wins 51.2%.
 
 What is the best build for Dyrroth?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Hunter Strike and Rose Gold Meteor first win 54.26% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.22% of matches.
 
 When was Dyrroth last changed?
 

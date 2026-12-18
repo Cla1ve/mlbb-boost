@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.11% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.07% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+1.  **51.7%**![](/images/ranks/Epic.webp)Epic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Fredrinn build
 
-Build 1durabilityBuild 2durability, sustainBuild 3durability
+Build 1durabilityBuild 2durability, sustainBuild 3durabilityBuild 4standard
 
 ### Jungle · durability
 
-11,500 gold · patch 2.2.23
+11,500 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · durability, sustain
 
-11,360 gold · patch 2.2.23
+11,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### EXP · durability
 
-10,630 gold · patch 2.2.23
+10,630 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,6 +194,42 @@ Fighter
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
+
+### Jungle · standard
+
+11,100 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
 
 ## How to play Fredrinn
 
@@ -281,9 +317,13 @@ Ultimate
 
 ### Appraiser's Wrath
 
-Fredrinn slams his sword in the target direction (this skill can only be interrupted by Suppression), dealing 600 plus 21% of his Crystal Energy as Physical Damage to enemies in a fan-shaped area after a short delay. Enemies in the center of the area take 175% damage. This skill doubles the conversion ratio based on damage dealt to enemy heroes from stored Crystal Energy to HP.
+Fredrinn slams his sword in the target direction, dealing 600 plus 21% of his Crystal Energy as Physical Damage to enemies in a fan-shaped area after a short delay. Damage to enemies in the center is increased to 175% (max: 4,000).
 
-This skill costs 3 Combo Points.
+This skill's damage against enemy heroes converts Crystal Energy into HP at double the rate.
+
+Costs 3 Combo Points.
+
+Can only be interrupted by Suppression.
 
 ## Fredrinn patch history
 
@@ -315,16 +355,16 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who Fredrinn counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Fredrinn
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.0%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/granger.webp)Granger+3.0%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/diggie.webp)Diggie+2.9%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/joy.webp)Joy+2.4%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+2.8%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Fredrinn skins
 
@@ -446,7 +486,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.11% at Mythical Glory over the last 7 days and 51.70% across all ranks over 30 days, as of 16 December 2026.
+52.07% at Mythical Glory over the last 7 days and 51.74% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -454,11 +494,11 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #90 of 133 heroes and #17 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 1.4%) and wins 52.1%.
+Tier D, #88 of 134 heroes and #17 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 1.4%) and wins 52.1%.
 
 What is the best build for Fredrinn?
 
-A full build: Tough Boots, Brute Force Breastplate, Oracle, Queen's Wings, Chastise Pauldron and Guardian Helmet, the Support emblem with Vitality, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 61.11% of matches.
+A full build: Tough Boots, Brute Force Breastplate, Oracle, Queen's Wings, Chastise Pauldron and Guardian Helmet, the Support emblem with Vitality, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 61.15% of matches.
 
 When was Fredrinn last changed?
 

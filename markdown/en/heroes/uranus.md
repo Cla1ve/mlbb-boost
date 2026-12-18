@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.09% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#16**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#16**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -58,19 +58,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.1%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Uranus[All counters](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -86,7 +86,7 @@ Build 1standardBuild 2sustainBuild 3anti physical, durability
 
 ### EXP · standard
 
-11,140 gold · patch 2.2.23
+11,140 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -122,7 +122,7 @@ Revitalize
 
 ### EXP · sustain
 
-10,390 gold · patch 2.2.23
+10,390 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -158,7 +158,7 @@ Revitalize
 
 ### EXP · anti physical, durability
 
-10,490 gold · patch 2.2.23
+10,490 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -237,9 +237,9 @@ Passive
 
 ### Radiance
 
-Each time Uranus takes damage, he gains a stack of Radiance. Each stack recovers 1.2-11.2 HP (increases with level) every 0.8s for 10s, up to 20 stacks.
+Each time Uranus is attacked, he gains 1 stack of Radiance, up to 20 stacks. Each stack lasts 10s and recovers 1.2-11.2 HP every 0.8s (increases with level).
 
-Uranus's Basic Attacks deal (+0.8 Total Physical Attack) (+ 4-8 × Radiance stacks) Magic Damage (increases with level).
+Uranus's Basic Attacks deal (+0.8 Total Physical Attack) Magic Damage, plus 4-8 Magic Damage per Radiance stack (increases with level).
 
 Skill 1
 
@@ -247,7 +247,7 @@ Skill 1
 
 Cooldown **4 Mana Cost: 60 s**
 
-Uranus releases 2 energy blades that orbit around him, dealing 155 (+0.3 Total Magic Power) (+6 × Radiance stacks) Magic Damage to enemies hit and slowing them by 30% for 2s.
+Uranus releases 2 energy blades that orbit around him, dealing 140 (+0.6 Total Magic Power) (+ 6 \* Radiance stacks) Magic Damage to enemies hit and slowing them by 30% for 2s.
 
 Each blade can only damage the same target once.
 
@@ -257,9 +257,9 @@ Skill 2
 
 Cooldown **10 Mana Cost: 80 s**
 
-Uranus charges to the target location, dealing 80 (+0.2 Total Magic Power) Magic Damage to enemies along the way, and 160 (+0.8 Total Magic Power) Magic Damage to enemies at the target location and slowing them by 25%. Uranus also generates a 300 (+2 Total Magic Power) shield for 4s.
+Uranus charges to the target area, dealing 80 (+0.2 Total Magic Power) Magic Damage to enemies along the way. He deals 160 (+0.8 Total Magic Power) Magic Damage to enemies in the area and slows them by 25%. Uranus also generates a 300 (+2 Total Magic Power) energy shield for 4s.
 
-The shield explodes at the end of its duration or when destroyed, dealing 300 (+1.5 Total Magic Power) Magic Damage to enemies nearby.
+The shield explodes at the end of its duration or when destroyed, dealing 300 (+1.5 Total Magic Power) Magic Damage to nearby enemies.
 
 Ultimate
 
@@ -267,9 +267,9 @@ Ultimate
 
 Cooldown **42 Mana Cost: 100 s**
 
-Uranus unleashes the energy stored within his body, removing slow effects on himself, recovering 200 HP, and gaining 60% Movement Speed for 8s (decays over time).
+Uranus unleashes stored energy, removing slow effects and immediately recovering 200 HP. He also gains 60% Movement Speed for 8s (decays over time).
 
-Uranus directly gains 5 stacks of Radiance, increasing shields received and HP Regen by 20% for 8s.
+Uranus gains 5 stacks of Radiance and increases shields received and HP Regen by 20% for 8s.
 
 ## Uranus patch history
 
@@ -296,20 +296,20 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Uranus
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Bane+2.1%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.6%](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/dori.webp)Dori+2.1%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Uranus skins
 
@@ -331,7 +331,7 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Gatotkaca, Yin, Zhask and Phoveus.
+Over the last 30 days the toughest opponents are Dori, Argus, Gatotkaca, Yin and Zhask.
 
 How do you play Uranus?
 
@@ -339,7 +339,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-49.09% at Mythical Glory over the last 7 days and 49.62% across all ranks over 30 days, as of 16 December 2026.
+49.15% at Mythical Glory over the last 7 days and 49.74% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,11 +347,11 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier A, #16 of 133 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.8% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 49.1%.
+Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 49.1%.
 
 What is the best build for Uranus?
 
-A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Oracle and Dominance Ice first win 58.92% of matches.
+A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Oracle and Dominance Ice first win 59.07% of matches.
 
 When was Uranus last changed?
 

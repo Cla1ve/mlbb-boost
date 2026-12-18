@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.85% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.76% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.9%
+49.8%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#14**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#2**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#1**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#1**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
--   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1controlBuild 2durability, damageBuild 3anti burst, utility
 
 ### Mid · control
 
-11,590 gold · patch 2.2.23
+11,590 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability, damage
 
-12,090 gold · patch 2.2.23
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ Sprint
 
 ### Mid · anti burst, utility
 
-10,750 gold · patch 2.2.23
+10,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -240,9 +240,11 @@ Passive
 
 ### Crimson Butterflies
 
-Every time Zhuxin channels Lantern Flare, she converts the Mana spent into up to 15 Crimson Butterflies to follow her Spirit Lantern. After Zhuxin stops channeling Lantern Flare, the Crimson Butterflies will gradually disappear, each restoring 5% of her Max Mana.
+Each time Zhuxin hits a target while channeling Lantern Flare, the Mana spent is converted into Crimson Butterflies that follow her Spirit Lantern (up to 15).
 
-Zhuxin has a naturally high base Max Mana, but it doesn't scale with her level.
+When she stops channeling Lantern Flare, the Crimson Butterflies gradually disappear, each restoring 5% of her Max Mana.
+
+Zhuxin has high base Max Mana, but it does not increase with level.
 
 Skill 1
 
@@ -337,7 +339,7 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who counters Zhuxin
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Who Zhuxin counters
 
@@ -347,10 +349,10 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/yve.webp)Yve+12.2%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/kagura.webp)Kagura+12.1%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/valentina.webp)Valentina+11.9%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/odette.webp)Odette+8.7%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kagura.webp)Kagura+12.0%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/yve.webp)Yve+11.5%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Valentina+10.5%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/odette.webp)Odette+9.0%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Zhuxin skins
 
@@ -426,7 +428,7 @@ Her existence was undoubtedly worthy of such a wish.
 
 Who counters Zhuxin in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Leomord.
+Over the last 30 days the toughest opponents are Lolita, Khufra, Gloo, Obsidia and Sun.
 
 How do you play Zhuxin?
 
@@ -434,7 +436,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Even
 
 What is Zhuxin’s win rate right now?
 
-49.85% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 16 December 2026.
+49.76% at Mythical Glory over the last 7 days and 49.52% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -442,11 +444,11 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 133 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 49.9%.
+Tier A, #14 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 68.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 49.8%.
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.01% of matches.
+A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.27% of matches.
 
 When was Zhuxin last changed?
 

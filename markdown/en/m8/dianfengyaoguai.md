@@ -21,6 +21,10 @@ Qualified
 
 MCT East Asia, place 2
 
+M8 matches
+
+1–0
+
 Titles
 
 1
@@ -112,7 +116,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/tenacity.webp)[Tenacity](https://boostmlbb.ru/en/m8/tenacity.html)
 
-Bo1
+1:0
 
 December 18, 13:10
 
@@ -300,7 +304,7 @@ FishGod (exp lane), ZERROO (exp lane), zaoshui (jungle), Yione (mid), Loong (gol
 
 When does DianFengYaoGuai play at M8?
 
-Next: December 18 at 11:10 Moscow time against Tenacity.
+Next: December 18 at 13:10 Moscow time against Aurevia Team.
 
 How did DianFengYaoGuai qualify for M8?
 

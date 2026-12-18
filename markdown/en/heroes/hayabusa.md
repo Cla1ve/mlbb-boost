@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.94% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#69**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#15**among junglersof 35](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **47.7%**![](/images/ranks/Legend.webp)Legend
-3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+2.  **47.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hayabusa[All counters](https://boostmlbb.ru/#draft)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Hayabusa build
 
-Build 1pick-offBuild 2early gameBuild 3standard
+Build 1pick-offBuild 2early gameBuild 3standardBuild 4Standard
 
 ### Jungle · pick-off
 
-11,950 gold · patch 2.2.23
+11,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,400 gold · patch 2.2.23
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · standard
 
-11,270 gold · patch 2.2.23
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -186,6 +186,42 @@ Assassin
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Standard
+
+11,330 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
 
 
 #### Battle spell
@@ -245,7 +281,9 @@ Passive
 
 ### Ninjutsu: Trace of Shadow
 
-Hayabusa's attacks apply a stack of Shadow Mark on hit (up to 4 stacks). Each stack lasts 6s and increases Hayabusa's damage to the enemy by 5%.
+Hayabusa's attacks apply 1 stack of Shadow Mark on hit (up to 4 stacks).
+
+Each stack lasts 6s and increases Hayabusa's damage to the enemy by 5%.
 
 Skill 1
 
@@ -255,7 +293,7 @@ Cooldown **4 Energy Cost: 30 s**
 
 **Passive:** Hayabusa permanently gains 3% Spell Vamp.
 
-**Active:** Hayabusa throws three returning shurikens in the target direction, each dealing 220 (+0.75 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 35% for 2s. Subsequent hits on the same enemy deal 70% less damage (only 50% less to creeps). He also restores 10 Energy when hitting non-minion enemies.
+**Active:** Hayabusa throws 3 returning shurikens in the target direction, each dealing 220 (+0.75 Extra Physical Attack) Physical Damage to enemies hit and slowing them by 35% for 2s. Subsequent hits on the same enemy deal 70% less damage (only 50% less to creeps). He also restores 10 Energy when hitting non-minion enemies.
 
 Skill 2
 
@@ -263,9 +301,9 @@ Skill 2
 
 Cooldown **16 Energy Cost: 25 s**
 
-Hayabusa dashes in the target direction and releases four phantoms that travel in separate directions. The phantoms will remain at the end of their paths or attach themselves to the first enemy hero hit, dealing 130 (+0.3 Extra Physical Attack) Physical Damage and slowing them by 40% for 2s. Hayabusa will immediately stop if he hits an enemy hero during the dash.
+Hayabusa dashes in the target direction and releases 4 phantoms that travel in separate directions. Each phantom remains at the end of its path or attaches to the first enemy hero it hits, dealing 130 (+0.3 Extra Physical Attack) Physical Damage and slowing them by 40% for 2s. Hayabusa stops upon hitting an enemy hero during the dash.
 
-**Use Again:** Hayabusa teleports to a phantom's location and reduces the cooldown of Ninjutsu: Phantom Shuriken by 1s. If the phantom is attached to an enemy hero, he also deals 130 (+0.3 Extra Physical Attack) Physical Damage to the enemy.
+**Use Again:** Hayabusa teleports to a phantom's location, reducing Ninjutsu: Phantom Shuriken's cooldown by 1s. If the phantom is attached to an enemy hero, he deals 130 (+0.3 Extra Physical Attack) Physical Damage to that enemy.
 
 Ultimate
 
@@ -273,9 +311,9 @@ Ultimate
 
 Cooldown **40 s**
 
-Hayabusa blends into the shadows and launches 6 single-target attacks on enemies in the area, each dealing 130 (+0.3 Extra Physical Attack) Physical Damage.
+Hayabusa blends into the shadows and launches 6 single-target attacks at enemies in the area, each dealing 130 (+0.3 Extra Physical Attack) Physical Damage.
 
-The attacks prioritize enemies with Shadow Mark and each will consume a mark to deal 90 (+0.4 Extra Physical Attack) extra Physical Damage. Shadow Kill does not apply Shadow Mark.
+The attacks prioritize enemies with Shadow Mark. Each attack consumes 1 mark from its target to deal 90 (+0.4 Extra Physical Attack) extra Physical Damage. Shadow Kill does not apply additional Shadow Mark or benefit from Shadow Mark's damage bonus.
 
 ## Hayabusa patch history
 
@@ -344,10 +382,10 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+1.9%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.1%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda+0.8%](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/joy.webp)Joy+1.2%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/edith.webp)Edith+1.0%](https://boostmlbb.ru/en/heroes/edith.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.0%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+0.8%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Hayabusa skins
 
@@ -417,7 +455,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-47.94% at Mythical Glory over the last 7 days and 48.07% across all ranks over 30 days, as of 16 December 2026.
+47.96% at Mythical Glory over the last 7 days and 48.07% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -425,11 +463,11 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #69 of 133 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.7%) and wins 47.9%.
+Tier C, #63 of 134 heroes and #12 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.7%) and wins 48.0%.
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.25% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.23% of matches.
 
 When was Hayabusa last changed?
 

@@ -39,7 +39,7 @@ language: ru
 
 ### 2026
 
-1.  [**16**дек**Патч S43 (Dec 16)_сейчас в игре_**Новый герой Дори; усилены Руби, Аргус и Уранус и другие; ослаблены Маша, Бартс и Пакито и другие![](/images/patches/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
+1.  [**16**дек**Патч S43 (Dec 16)_сейчас в игре_**Новый герой Дори; усилены Руби, Аргус и Уранус и другие; ослаблены Маша, Бартс и Пакито и другие![](/images/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
 
     -   _✦_**1**новый герой
     -   _▲_**28**баффов

@@ -21,6 +21,10 @@ Qualified
 
 MCT SEA, place 5
 
+M8 matches
+
+0–2
+
 ## Tenacity roster
 
 -   ![](/images/mlbb/filters/exp.webp)EXP Lane
@@ -96,7 +100,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
 
-Bo1
+0:1
 
 December 18, 11:10
 
@@ -104,7 +108,7 @@ Wild Card, group B
 
 ![](/images/esports/teams/dianfengyaoguai.webp)[DianFengYaoGuai](https://boostmlbb.ru/en/m8/dianfengyaoguai.html)
 
-Bo1
+0:1
 
 December 18, 14:10
 
@@ -224,7 +228,7 @@ Songjinwoo (exp lane), Water (jungle), Lordguyz (mid), Genolrez (gold lane), Gun
 
 When does Tenacity play at M8?
 
-Next: December 18 at 09:10 Moscow time against FUT Esports.
+Next: December 18 at 14:10 Moscow time against Leon Esports TH.
 
 How did Tenacity qualify for M8?
 

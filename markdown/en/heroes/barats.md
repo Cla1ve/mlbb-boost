@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#19**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+1.  **50.6%**![](/images/ranks/Epic.webp)Epic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Barats build
 
-Build 1durabilityBuild 2anti healing, durabilityBuild 3Conceal
+Build 1durabilityBuild 2anti healing, durabilityBuild 3ConcealBuild 4early game
 
 ### Jungle · durability
 
-11,330 gold · patch 2.2.23
+11,330 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · anti healing, durability
 
-11,320 gold · patch 2.2.23
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Roam · Conceal
 
-11,080 gold · patch 2.2.23
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -193,6 +193,42 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
+
+### EXP · early game
+
+11,740 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
 
 ## How to play Barats
 
@@ -248,7 +284,7 @@ Skill 1
 
 Cooldown **7 Mana Cost: 25 s**
 
-Detona spits contaminated oil in the target direction, dealing 60 (+0.07 Max HP) Physical Damage to enemies in a fan-shaped area. Barats then ignites the oil with a firecracker, dealing 120 (+1.8 Total Physical Attack) Physical Damage to enemies in the area (only 50% damage to Creeps).
+Detona spits contaminated oil in the target direction, dealing 60 (+0.07 Max HP) Physical Damage to enemies in a fan-shaped area. Barats then ignites the oil with a firecracker, dealing 120 (+1.5 Total Physical Attack) Physical Damage to enemies in the area (only 50% damage to Creeps).
 
 The area of effect of So-Called Teamwork increases with the number of Big Guy stacks.
 
@@ -316,10 +352,10 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/estes.webp)Estes+2.2%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+2.0%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/angela.webp)Angela+1.5%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Barats skins
 
@@ -331,7 +367,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > I might not be a learned man but I do know my trades.
 
-Adventurer riding a dragon lizard.
+A rascal from Polita who roams the desert astride the dragon lizard Detona. Sly and greedy as he is, he still values friendship and loyalty.
 
 The Politans who live between Agelta and Moniyan are very similar to mankind. They are small creatures yet extraordinarily smart. These dwarfs built their homeland in a low mountain basin. They are obsessed with money and riches. Barats was born in such a Politan village, and he was born a naughty boy. Everyone in the village is annoyed by this trouble maker. And such a childish personality didn't change after Barats grew up. He had the same lust for money as his kind, but Barats hated learning and working. He would spend his entire day dreaming that he could miraculously get rich overnight.
 
@@ -383,7 +419,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.08% at Mythical Glory over the last 7 days and 51.79% across all ranks over 30 days, as of 16 December 2026.
+52.08% at Mythical Glory over the last 7 days and 51.75% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Barats play?
 
@@ -391,11 +427,11 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 133 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 2.1%) and wins 52.1%.
+Tier A, #19 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.6% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 2.1%) and wins 52.1%.
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 59.76% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 59.50% of matches.
 
 When was Barats last changed?
 

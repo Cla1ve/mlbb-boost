@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.76% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.8%
+50.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#80**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#20**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#19**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#19**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
+1.  **51.7%**![](/images/ranks/Epic.webp)Epic
+2.  **51.6%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Kagura build
 
-Build 1burstBuild 2anti healing, sustainBuild 3anti burst
+Build 1burstBuild 2anti healing, sustainBuild 3anti burstBuild 4cooldown
 
 ### Mid · burst
 
-12,190 gold · patch 2.2.23
+12,190 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -124,7 +124,7 @@ Flameshot
 
 ### Mid · anti healing, sustain
 
-11,990 gold · patch 2.2.23
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Mid · anti burst
 
-10,980 gold · patch 2.2.23
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -182,6 +182,42 @@ Assassin
 -   ![](/images/mlbb/talents/621.webp)
 
     Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20140.webp)
+
+Flameshot
+
+### Mid · cooldown
+
+11,310 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -250,7 +286,7 @@ Skill 1
 
 Cooldown **5 Mana Cost: 45 s**
 
-Kagura sends the Seimei Umbrella to the target location, dealing 365 (+1.05 Total Magic Power) Magic Damage to enemies in its path and slowing them by 60% for 0.5s. The Umbrella will automatically return to Kagura when she's too far away.
+Kagura sends the Seimei Umbrella to the target location, dealing 365 (+1.05 Total Magic Power) Magic Damage to enemies in its path and slowing them by 60% for 0.5s. The Umbrella automatically returns to Kagura when she moves too far away from it.
 
 This skill deals 130% damage to non-hero enemies.
 
@@ -260,7 +296,7 @@ Skill 2
 
 Cooldown **12 Mana Cost: 55 s**
 
-Kagura removes all debuffs on her and leaps in the target direction, while leaving the Seimei Umbrella behind.
+Kagura removes all debuffs and leaps in the target direction, leaving the Seimei Umbrella behind.
 
 Ultimate
 
@@ -321,17 +357,13 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
-### Who Kagura counters
-
-[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
-
 ### Best teammates for Kagura
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+12.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/granger.webp)Granger+1.8%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+12.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/granger.webp)Granger+1.9%](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Kagura skins
@@ -344,7 +376,7 @@ Win rate gain with this hero on the team, 30 days.
 
 > Urana tte age you ka!
 
-A young spirit born of the deep longings stored within the Seimei Umbrella, she has finally stepped out of her dream, like a radiant bloom, in defiance of the dark night.
+A young umbrella spirit who wanders the human world with the Seimei Umbrella, searching for life's simple joys.
 
 Upon the Cadia Riverlands, there exists a mysterious profession called Onmyouji Master that uses the yin yang arts to control spirits and see into the future. The Great Dragon bestowed this special power to channel yin and yang on people of the Cadia Riverlands, and one of his own disciples became the first-ever Onmyouji Master.
 
@@ -398,7 +430,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-50.76% at Mythical Glory over the last 7 days and 50.75% across all ranks over 30 days, as of 16 December 2026.
+50.74% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Kagura play?
 
@@ -406,11 +438,11 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #80 of 133 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.4%) and wins 50.8%.
+Tier D, #80 of 134 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.4%) and wins 50.7%.
 
 What is the best build for Kagura?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.76% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.54% of matches.
 
 When was Kagura last changed?
 

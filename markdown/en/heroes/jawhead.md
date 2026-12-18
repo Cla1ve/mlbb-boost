@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.27% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.25% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#124**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#41**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#33**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.4%**![](/images/ranks/Epic.webp)Epic
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -68,9 +68,9 @@ Mythical Glory, 7 days
 
 ### Who counters Jawhead[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -88,7 +88,7 @@ Build 1Encourage, pick-offBuild 2burst, durabilityBuild 3pick-off
 
 ### Roam · Encourage, pick-off
 
-11,620 gold · patch 2.2.23
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · burst, durability
 
-11,780 gold · patch 2.2.23
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Jungle · pick-off
 
-11,870 gold · patch 2.2.23
+11,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -241,7 +241,9 @@ Passive
 
 ### Mecha Suppression
 
-Each time Jawhead deals damage to an enemy hero or a Creep, he inflicts a stack of Mecha Suppression on them for 3s (up to 6 stacks). Each stack of Mecha Suppression increases all damage dealt to the target by 2% (limited to 50% for Creeps).
+Each time Jawhead deals damage to an enemy hero or a creep, he applies a stack of Mecha Suppression for 3s (up to 6 stacks).
+
+Each stack increases all damage dealt to the target by 2% (reduced to 50% against creeps).
 
 Skill 1
 
@@ -249,7 +251,9 @@ Skill 1
 
 Cooldown **5 Mana Cost: 60 s**
 
-Jawhead launches up to 12 missiles at random nearby enemies over 5s, each missile dealing 135 (+0.3 Total Physical Attack) Physical Damage to the enemy hit.
+Jawhead launches up to 12 missiles at random nearby enemies over 5s.
+
+Each missile deals 115 (+0.5 Total Physical Attack) Physical Damage to the enemy hit.
 
 Skill 2
 
@@ -259,7 +263,7 @@ Cooldown **15 Mana Cost: 80 s**
 
 Jawhead gains 30% Movement Speed and a 500 (+1.0 Total Physical Attack) shield for 5s.
 
-**Use Again:** Jawhead flings the nearest unit (prioritizes heroes) to the target location, dealing 300 (+0.8 Total Physical Attack) Physical Damage to enemies in the area and stunning them for 0.5s. Can be used on allied heroes and they will not take damage.
+**Use Again:** Jawhead flings the nearest unit (prioritizes heroes) to the target location. This deals 300 (+0.8 Total Physical Attack) Physical Damage to the target and enemies around it, stunning them for 0.5s. Can be used on allied heroes, who will not take damage.
 
 Ultimate
 
@@ -267,7 +271,9 @@ Ultimate
 
 Cooldown **35 Mana Cost: 120 s**
 
-Jawhead charges into the target enemy hero, dealing 350 (+1.5 Total Physical Attack) Physical Damage and briefly stunning them. Enemies around the target are knocked back and dealt the same amount of damage. Jawhead is immune to control effects during the charge.
+Jawhead charges into the target enemy hero, dealing 350 (+1.5 Total Physical Attack) Physical Damage and stunning them for 0.2s. Enemies around the target are knocked back and dealt the same amount of damage.
+
+Jawhead is immune to control effects during the charge
 
 ## Jawhead patch history
 
@@ -289,7 +295,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who counters Jawhead
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Who Jawhead counters
 
@@ -300,9 +306,9 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/rafaela.webp)Rafaela+2.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/sun.webp)Sun+2.0%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/estes.webp)Estes+1.9%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Lolita+1.8%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/change.webp)Chang'e+1.8%](https://boostmlbb.ru/en/heroes/change.html)
 
 ## Jawhead skins
 
@@ -313,6 +319,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Jawhead story
 
 > Intelligent robot used to protect little Ailee
+
+A little girl and her robot companion set out together on a journey to find her family.
 
 This intelligent robot developed by Henry and his wife is armed with weapons and strong defensive capabilities, and can also act as a housekeeper. It is responsible for protecting the couple's daughter little Ailee after their disappearance.
 
@@ -328,7 +336,7 @@ After ordering their Prototype One to destroy all of the experiment's data, the 
 
 Who counters Jawhead in MLBB?
 
-Over the last 30 days the toughest opponents are Nolan, Arlott, Saber, Granger and Helcurt.
+Over the last 30 days the toughest opponents are Saber, Arlott, Nolan, Granger and Helcurt.
 
 How do you play Jawhead?
 
@@ -336,7 +344,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-47.27% at Mythical Glory over the last 7 days and 47.94% across all ranks over 30 days, as of 16 December 2026.
+47.25% at Mythical Glory over the last 7 days and 48.00% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -344,11 +352,11 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #124 of 133 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 47.3%.
+Tier D, #124 of 134 heroes and #41 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 47.3%.
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.95% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.31% of matches.
 
 When was Jawhead last changed?
 

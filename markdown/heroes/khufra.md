@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,50% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,48% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -25,11 +25,11 @@ C
 
 Баны
 
-5,0%
+5,1%
 
 Мифическая слава, 7 дней
 
--   [**№67**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
+-   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№18**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **57,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Хуфру
 
-Сборка 1МаскировкаСборка 2Поощрение, живучестьСборка 3против физического урона
+Сборка 1МаскировкаСборка 2Поощрение, живучестьСборка 3против физического уронаСборка 4стандарт
 
 ### Роум · Маскировка
 
-10 680 золота · патч 2.2.23
+10 680 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -124,7 +124,7 @@ C
 
 ### Роум · Поощрение, живучесть
 
-11 060 золота · патч 2.2.23
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -160,7 +160,7 @@ C
 
 ### Роум · против физического урона
 
-10 730 золота · патч 2.2.23
+10 730 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -193,6 +193,42 @@ C
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
+
+### Золото · стандарт
+
+12 110 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Хуфру
 
@@ -307,10 +343,10 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/natalia.webp)Наталья+4,0%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Калеа+3,0%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,7%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,9%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,7%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,5%](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Скины Хуфры
 
@@ -322,7 +358,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 > Запечатанный древний тиран
 
-Запечатанный древний тиран.
+Безжалостный завоеватель, некогда правивший Западными просторами, вернулся. Им движут любовь и ненависть, и он клянется вернуть все, что потерял.
 
 Правитель древнего города Тивакан был яростным, хладнокровным и алчным. Чтобы заполучить помощь астрологов, он безумно добивался астролога Эсмеральды. Поначалу Эсмеральда была им очарована, но затем прозрела и запечатала его. Теперь он вот-вот проснётся и продолжит битву судеб с потомками астрологов.
 
@@ -350,7 +386,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Какой процент побед у Хуфры сейчас?
 
-55,50% в Мифической славе за последние 7 дней и 55,18% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+55,48% в Мифической славе за последние 7 дней и 55,28% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -358,11 +394,11 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 67-е место из 133 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 5,0%) и выигрывает 55,5%.
+Тир C, 67-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,9% матчей (бан 5,1%) и выигрывает 55,5%.
 
 Какая сборка на Хуфру лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,93% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,92% матчей.
 
 Когда последний раз меняли Хуфру?
 

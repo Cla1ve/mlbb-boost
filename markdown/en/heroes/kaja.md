@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.97% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.93% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.0%
+49.9%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-24.7%
+24.5%
 
 Mythical Glory, 7 days
 
--   [**#54**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
+-   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.6%**![](/images/ranks/Epic.webp)Epic
+1.  **50.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Kaja build
 
-Build 1standardBuild 2Encourage, durabilityBuild 3standard
+Build 1standardBuild 2Encourage, durabilityBuild 3standardBuild 4standard
 
 ### Roam · standard
 
-11,150 gold · patch 2.2.23
+11,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-10,950 gold · patch 2.2.23
+10,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · standard
 
-10,820 gold · patch 2.2.23
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -185,6 +185,42 @@ Support
 -   ![](/images/mlbb/talents/132.webp)
 
     Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Roam · standard
+
+10,920 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
 #### Battle spell
@@ -238,7 +274,7 @@ Passive
 
 ### Wings of Lightning
 
-Kaja's skill damage applies the Paralysis effect to enemy units, briefly slowing heroes or summoned units and reducing their damage by 8% for 5s.
+Kaja's skill damage applies Paralysis to heroes and summoned units. This briefly slows them and reduces their damage output by 8% for 5s.
 
 Skill 1
 
@@ -248,7 +284,7 @@ Cooldown **5.5 s**
 
 Kaja summons a ring of Primal Lightning that expands and returns to him.
 
-Enemies hit take 160 (+0.7 Total Magic Power) Magic Damage and recover 78 (+0.45 Total Magic Power) HP to Kaja. Healing from subsequent hits is reduced to 33%.
+Enemies hit take 160 (+0.7 Total Magic Power) Magic Damage, and Kaja recovers 78 (+0.45 Total Magic Power) HP after each hit. Healing from subsequent hits is reduced to 33%.
 
 Skill 2
 
@@ -258,9 +294,9 @@ Cooldown **14 s**
 
 Kaja dashes to the target area, gaining Control Immunity during the dash. On arrival, he deals 250 (+1.2 Total Magic Power) Magic Damage, knocking back and stunning nearby enemies for 0.5s, then enters the Soaring state.
 
-The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+0.25 Total Magic Power) (+ 2% target's Max HP) Magic Damage to surrounding enemies. Each Basic Attack hit extends the Soaring state by 0.2s.
+The Soaring state lasts 6.6s. During this time, he ignores obstacles and gains 15% Movement Speed, but his turn radius is restricted. He can use Basic Attacks while moving, dealing 100 (+0.25 Total Magic Power) (+ 2% target's Max HP) Magic Damage to surrounding enemies.
 
-Upon entering the Soaring state, the cooldown of Soaring Wings is reduced to 4s (unaffected by Cooldown Reduction). Hitting an enemy with Soaring Wings extends the Soaring state by 2.6s.
+Upon entering the Soaring state, the cooldown of Soaring Wings is reduced to 4s (unaffected by Cooldown Reduction). Hitting a hero or creep extends the Soaring state by 2.6s.
 
 Ultimate
 
@@ -343,9 +379,9 @@ In this revamp design for Kaja, we've optimized the following points based on pl
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/kalea.webp)Kalea+4.5%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/faramis.webp)Faramis+2.7%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/faramis.webp)Faramis+3.1%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/angela.webp)Angela+3.0%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.9%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Kaja skins
 
@@ -425,7 +461,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 16 December 2026.
+49.93% at Mythical Glory over the last 7 days and 49.70% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Kaja play?
 
@@ -433,11 +469,11 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #54 of 133 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 32.7% of matches (banned in 24.7%) and wins 50.0%.
+Tier C, #54 of 134 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 32.5% of matches (banned in 24.5%) and wins 49.9%.
 
 What is the best build for Kaja?
 
-A full build: Rapid Boots, Fleeting Time, Dominance Ice, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 55.93% of matches.
+A full build: Rapid Boots, Fleeting Time, Dominance Ice, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Fleeting Time and Dominance Ice first win 56.08% of matches.
 
 When was Kaja last changed?
 

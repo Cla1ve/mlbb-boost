@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.99% win rate, tier C."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.96% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 133](https://boostmlbb.ru/en/heroes/)
--   [**#12**among magesof 32](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#11**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.2%**![](/images/ranks/Epic.webp)Epic
-2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
 3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Lunox build
 
-Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldown
+Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldownBuild 4early game, late game
 
 ### Mid · penetration
 
-11,440 gold · patch 2.2.23
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability, sustain
 
-10,350 gold · patch 2.2.23
+10,350 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Jungle · sustain, cooldown
 
-11,780 gold · patch 2.2.23
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -193,6 +193,42 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
+
+### Mid · early game, late game
+
+11,520 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Lunox
 
@@ -253,7 +289,7 @@ Skill 1
 
 Cooldown **2 Mana Cost: 30 s**
 
-Lunox summons a rain of starlight upon nearby enemies, dealing 200 (+1.1 Total Magic Power) Magic Damage. The starlight then returns to Lunox, each recovering 75 (+0.3 Total Magic Power) HP to her (doubled when hitting enemy heroes).
+Lunox summons a rain of starlight upon nearby enemies, dealing 200 (+1.1 Total Magic Power) Magic Damage. The starlight then returns to Lunox, each recovering 75 (+0.3 Total Magic Power) HP for her (doubled when hitting enemy heroes).
 
 This skill shares a cooldown with Chaos Assault. It grants Power of Order and ends the Power of Chaos state.
 
@@ -263,9 +299,9 @@ Skill 2
 
 Cooldown **2 Mana Cost: 30 s**
 
-Lunox unleashes Chaos Energy at a target enemy, dealing 250 (+1.2 Total Magic Power) (+ 3.5% target's Max HP) Magic Damage (+ 2.1% against creeps).
+Lunox unleashes Chaos Energy at a target enemy, dealing 250 (+1.2 Total Magic Power) (+ 3.5% target's Max HP) Magic Damage (+ 2.1% against creeps). This skill shares its cooldown with Starlight Pulse.
 
-This skill shares its cooldown with Starlight Pulse. Using it grants Power of Chaos and ends the Power of Order state.
+Using it grants Power of Chaos and ends the Power of Order state.
 
 Skill 3
 
@@ -283,9 +319,9 @@ Cooldown **30 Mana Cost: 120 s**
 
 Lunox is twisted by the powers of Chaos and Order.
 
-When Power of Order is dominant, she can cast Brilliance to become invincible and deal continuous damage to nearby enemies.
+When Power of Order is dominant, Lunox can use Brilliance to become invincible while dealing continuous Magic Damage to nearby enemies.
 
-When Power of Chaos is dominant, she can cast Darkening to blink in a target direction and greatly reduce the cooldown of Chaos Assault for a brief period.
+When Power of Chaos is dominant, Lunox can use Darkening to dash in a target direction, dealing Magic Damage to enemies in her path, and remove the cooldown of Chaos Assault for a brief period.
 
 ## Lunox patch history
 
@@ -337,10 +373,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.9%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+5.4%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+4.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Valentina+2.5%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/valentina.webp)Valentina+2.4%](https://boostmlbb.ru/en/heroes/valentina.html)
+-   [![](/images/heroes/dori.webp)Dori+2.4%](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Lunox skins
 
@@ -351,6 +387,8 @@ Win rate gain with this hero on the team, 30 days.
 ## Lunox story
 
 > Miraculous creatures born in Twilight Orb
+
+A mysterious girl awakened from fragments of the Twilight Orb. With wings of light and darkness, she maintains the balance of the world.
 
 Lunox was born with magical powers, and her dreamworld reflects and changes the real world. With this power, she uses her dreamworld to temporarily maintain the balance of energy between order and chaos. But as the power of order and the power of chaos rushed into her dreams, Lunox fell into a long sleep and turned into one of the "Twilight Orbs."
 
@@ -374,7 +412,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.99% at Mythical Glory over the last 7 days and 51.98% across all ranks over 30 days, as of 16 December 2026.
+51.96% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 17 December 2026.
 
 What role and lane does Lunox play?
 
@@ -382,11 +420,11 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #44 of 133 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.2%) and wins 52.0%.
+Tier C, #43 of 134 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.2%) and wins 52.0%.
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.71% of matches.
+A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 56.10% of matches.
 
 When was Lunox last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,12% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,14% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№62**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 35](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Леоморда
 
-Сборка 1стандартСборка 2против лечения, живучестьСборка 3живучесть
+Сборка 1стандартСборка 2против лечения, живучестьСборка 3живучестьСборка 4крит
 
 ### Лес · стандарт
 
-11 530 золота · патч 2.2.23
+11 530 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ C
 
 ### Лес · против лечения, живучесть
 
-11 520 золота · патч 2.2.23
+11 520 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ C
 
 ### Опыт · живучесть
 
-12 290 золота · патч 2.2.23
+12 290 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,6 +193,42 @@ C
 ![](/images/mlbb/spells/20040.webp)
 
 Спринт
+
+### Лес · крит
+
+11 560 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
 
 ## Как играть за Леоморда
 
@@ -325,19 +361,19 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Леоморд выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,9%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Ангела+1,2%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/joy.webp)Джой+3,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,1%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/dyrroth.webp)Дариус+1,0%](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ## Скины Леоморда
@@ -350,7 +386,7 @@ C
 
 > Доблесть и благородство в мёртвом теле.
 
-Присягнувший на верность рыцарь, поклявшийся охранять Некрокип до последнего вздоха.
+Верный рыцарь убил дорогого ему лорда тем самым клинком, что служил символом его клятвы. Теперь он вечно стоит на страже Некрокипа.
 
 На скалах гор Лантис высились исполинские шпили Риджбурга, глядевшие на почерневшие равнины Бездны. Тлен подполз почти к самым окраинам города, но не дальше. Тысячи лет укреплённые башни несли стражу у самого порога Бездны, оберегая Монийскую империю от её порчи.
 
@@ -430,7 +466,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Эйдора и Роджер.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Роджер и Эйдора.
 
 Как играть за Леоморда?
 
@@ -438,7 +474,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+50,14% в Мифической славе за последние 7 дней и 50,11% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -446,7 +482,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 62-е место из 133 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 50,1%.
+Тир C, 61-е место из 134 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 50,1%.
 
 Какая сборка на Леоморда лучшая?
 

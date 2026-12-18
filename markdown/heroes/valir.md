@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,25% побед, тир B."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,24% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -25,13 +25,13 @@ B
 
 Баны
 
-6,2%
+6,3%
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 133](https://boostmlbb.ru/heroes/)
--   [**№9**среди маговиз 32](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№7**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -40,11 +40,11 @@ B
 ### Сборка на Валира[Все сборки](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20001.webp)Обычная эмблема![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -60,7 +60,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -84,89 +84,15 @@ B
 
 ## Сборка на Валира
 
-Сборка 1контрольСборка 2живучестьСборка 3против взрывного урона, помощь команде
+### Опыт · вампиризм, урон издалека
 
-### Мид · контроль
-
-11 280 золота · патч 2.2.23
+10 570 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Мид · живучесть
-
-11 100 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Мид · против взрывного урона, помощь команде
-
-11 090 золота · патч 2.2.23
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
@@ -175,17 +101,17 @@ B
 
 Обычная эмблема
 
--   ![](/images/mlbb/talents/611.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Вдохновение
+    Ловкость
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Кровавое пиршество
+    Стойкость
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/731.webp)
 
-    Нечестивая ярость
+    Отвага
 
 
 #### Заклинание
@@ -241,11 +167,9 @@ B
 
 ### Испепеление
 
-Навыки Валира накладывают заряд "Поджога" на пораженных врагов, нанося магический урон в размере 1 (+0.002 общей магической силы)% от их Макс. ОЗ каждую секунду в течение 3 сек.
+При попадании навыки Валира накладывают на врагов "Поджог". Он наносит магический урон в размере 1 (+0.002 общей магической силы)% от Макс. ОЗ цели каждую секунду в течение 3 сек.
 
-При 3 зарядах происходит взрыв, который наносит магический урон в размере 5 (+0.01 общей магической силы)% от Макс. ОЗ цели и оглушает ее на 1 сек.
-
-Цель может быть оглушена навыками Валира только один раз кажд. 7 сек.
+Когда число зарядов достигает 3, "Поджог" взрывается, нанося магический урон в размере 5 (+0.01 общей магической силы)% от Макс. ОЗ цели и оглушая ее на 1 сек. (не чаще одного раза в 7 сек. для каждой цели).
 
 1-й навык
 
@@ -253,9 +177,9 @@ B
 
 Перезарядка **1.5 Mana Cost: 45 с**
 
-Валир запускает огненный шар, который взрывается при попадании в первую цель, нанося 235 (+0.8 общей магической силы) единиц магического урона и замедляя ее на 30% на 1 сек. Пламя, горящее на земле, взрывается через 1 сек., нанося 118 (+0.4 общей магической силы) единиц магического урона.
+Валир запускает вперед огненный шар, который взрывается при попадании в первую цель, нанося 235 (+0.8 общей магической силы) единиц магического урона и замедляя ее на 30% на 1 сек. Пламя, горящее на земле, взрывается снова через 1 сек., нанося 118 (+0.4 общей магической силы) единиц магического урона.
 
-Валир накапливает 1 огненный шар кажд. 9 сек. (до 2). Попадание этим навыком во вражеского героя или легендарного монстра немедленно восстанавливает 1 заряд, а попадание в миньона восстанавливает 4 сек. времени накопления.
+Валир накапливает 1 огненный шар кажд. 9 сек. (до 2). Попадание этим навыком во вражеского героя или легендарного монстра немедленно восстанавливает 1 заряд. Попадание в миньона сокращает время накопления навыка на 4 сек.
 
 **Пламя отмщения:** увеличивает дальность применения "Взрывного огненного шара" на 30%.
 
@@ -265,11 +189,11 @@ B
 
 Перезарядка **13 Mana Cost: 75 с**
 
-Валир выпускает поток пламени в указанном направлении, нанося 200 (+0.6 общей магической силы) единиц магического урона и отталкивая врагов к концу пути.
+Валир выпускает вперед поток пламени, который отбрасывает врагов к концу своей траектории и наносит 200 (+0.6 общей магической силы) единиц магического урона.
 
-**Пламя отмщения:** поток образует стену пламени в конце пути, которая длится 4 сек., нанося 100 (+0.3 общей магической силы) единиц магического урона ближайшим врагам каждую 1 сек.
+**Пламя отмщения:** поток создает в конце своей траектории огненную стену на 4 сек. Она наносит 100 (+0.3 общей магической силы) единиц магического урона врагам поблизости раз в 1 сек.
 
-Враги, пораженные потоком или стеной пламени, замедляются на 25% на 1 сек.
+Враги, пораженные потоком или огненной стеной, замедляются на 25% на 1 сек.
 
 Ультимейт
 
@@ -277,7 +201,9 @@ B
 
 Перезарядка **36 Mana Cost: 100 с**
 
-Валир снимает с себя все дебаффы и получает 40% скорости передвижения, которая снижается в течение 3 сек. В то же время он создает "Пламени отмщения" (4), которые усиливают "Взрывной огненный шар" и "Жгучий поток" на 9 сек.
+Валир снимает с себя все дебаффы и получает 40% скорости передвижения, которая снижается в течение 3 сек.
+
+В то же время он создает вокруг себя "Пламя отмщения" (4), чтобы усилить "Взрывной огненный шар" и "Жгучий поток" на 9 сек.
 
 ## Изменения Валира в патчах
 
@@ -311,16 +237,16 @@ B
 
 ### Кого контрит Валир
 
-[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Валир выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/hanzo.webp)Ханзо+1,5%](https://boostmlbb.ru/heroes/hanzo.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,5%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,5%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо+1,4%](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/aldous.webp)Алдос+1,2%](https://boostmlbb.ru/heroes/aldous.html)
 
 ## Скины Валира
 
@@ -331,6 +257,8 @@ B
 ## История Валира
 
 > Наследник Огненной глотки, маг огня
+
+Принц королевства Огненная глотка, который разрывается между жаждой мести и стремлением к искуплению.
 
 Выходец из Агельты, он ещё при поступлении в Академию магии проявил поразительный талант к управлению тайной энергией, и его высоко ценил наставник Горд. Но Горд пришёл в ярость, узнав, что ученик вплёл в тайную магию заклинания своей родины, и решил, что тот осквернил тайное искусство. После битвы учителя и ученика Валир покинул Академию магии.
 
@@ -366,7 +294,7 @@ B
 
 Какой процент побед у Валира сейчас?
 
-53,25% в Мифической славе за последние 7 дней и 53,68% на всех рангах за 30 дней, данные на 16 декабря 2026 года.
+53,24% в Мифической славе за последние 7 дней и 53,67% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -374,11 +302,11 @@ B
 
 Стоит ли брать Валира в текущей мете?
 
-Тир B, 28-е место из 133 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,2%) и выигрывает 53,3%.
+Тир B, 28-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,7% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,3%) и выигрывает 53,2%.
 
 Какая сборка на Валира лучшая?
 
-Полная сборка: «Магические ботинки», «Пылающий жезл», «Жезл снежной королевы», «Фонарь желаний», «Божественный меч» и «Жезл молний»; обычная эмблема с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл снежной королевы» и «Фонарь желаний» выигрывают 59,19% матчей.
+Полная сборка: «Магические ботинки», «Штормовой пояс», «Жезл снежной королевы», «Господство льда», «Оракул» и «Бессмертие»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл снежной королевы» и «Фонарь желаний» выигрывают 59,17% матчей.
 
 Когда последний раз меняли Валира?
 
