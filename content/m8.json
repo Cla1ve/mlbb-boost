@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:05:35Z",
+ "updated": "2026-12-19T17:34:35Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -1126,7 +1126,7 @@
            "barats"
           ]
          ],
-         "vod": ""
+         "vod": "https://www.youtube.com/watch?v=Rh21U0YiKxg&t=2s"
         },
         {
          "w": 1,
@@ -1163,7 +1163,7 @@
            "harith"
           ]
          ],
-         "vod": ""
+         "vod": "https://www.youtube.com/watch?v=yFiOShszyRg&t=4s"
         },
         {
          "w": 1,
@@ -1200,7 +1200,7 @@
            "bruno"
           ]
          ],
-         "vod": ""
+         "vod": "https://www.youtube.com/watch?v=NhpDxiyjD-o&t=2s"
         }
        ]
       },
@@ -1209,14 +1209,17 @@
        "bo": 5,
        "a": "fut esports",
        "b": "titan esports club ar",
-       "score": null,
-       "winner": 0,
+       "score": [
+        3,
+        2
+       ],
+       "winner": 1,
        "at": "2026-12-19T19:25:00+07:00",
        "day": "2026-12-19",
        "games": [
         {
-         "w": 0,
-         "len": "",
+         "w": 1,
+         "len": "18:45",
          "picks": [
           [
            "sora",
@@ -1249,7 +1252,155 @@
            "barats"
           ]
          ],
-         "vod": ""
+         "vod": "https://www.youtube.com/watch?v=6fwaDe2ey4U&t=3s"
+        },
+        {
+         "w": 1,
+         "len": "11:31",
+         "picks": [
+          [
+           "lukas",
+           "ling",
+           "xavier",
+           "bruno",
+           "edith"
+          ],
+          [
+           "sora",
+           "aulus",
+           "pharsa",
+           "clint",
+           "marcel"
+          ]
+         ],
+         "bans": [
+          [
+           "kalea",
+           "freya",
+           "carmilla",
+           "valentina",
+           "lylia"
+          ],
+          [
+           "selena",
+           "hirara",
+           "belerick",
+           "harley",
+           "alice"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=P0nlQyDKzsA&t=3s"
+        },
+        {
+         "w": 2,
+         "len": "11:03",
+         "picks": [
+          [
+           "phoveus",
+           "ling",
+           "zhuxin",
+           "kimmy",
+           "marcel"
+          ],
+          [
+           "lukas",
+           "aulus",
+           "valentina",
+           "brody",
+           "ruby"
+          ]
+         ],
+         "bans": [
+          [
+           "kalea",
+           "freya",
+           "carmilla",
+           "mathilda",
+           "belerick"
+          ],
+          [
+           "selena",
+           "hirara",
+           "xavier",
+           "claude",
+           "alice"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=8nv3s4hHFAQ&t=2s"
+        },
+        {
+         "w": 2,
+         "len": "27:12",
+         "picks": [
+          [
+           "uranus",
+           "aulus",
+           "pharsa",
+           "bruno",
+           "tigreal"
+          ],
+          [
+           "sora",
+           "hirara",
+           "xavier",
+           "harith",
+           "masha"
+          ]
+         ],
+         "bans": [
+          [
+           "carmilla",
+           "lukas",
+           "phoveus",
+           "gatotkaca",
+           "belerick"
+          ],
+          [
+           "kalea",
+           "selena",
+           "freya",
+           "valentina",
+           "atlas"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=44GP107khm4&t=6s"
+        },
+        {
+         "w": 1,
+         "len": "11:26",
+         "picks": [
+          [
+           "uranus",
+           "hirara",
+           "xavier",
+           "claude",
+           "khufra"
+          ],
+          [
+           "sora",
+           "aulus",
+           "valentina",
+           "bruno",
+           "badang"
+          ]
+         ],
+         "bans": [
+          [
+           "carmilla",
+           "lukas",
+           "masha",
+           "belerick",
+           "harith"
+          ],
+          [
+           "kalea",
+           "selena",
+           "freya",
+           "marcel",
+           "minotaur"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=Bhb6h0H61vI"
         }
        ]
       }
@@ -1262,7 +1413,7 @@
        "id": "M8WILDCARD-R2M1",
        "bo": 5,
        "a": "saigon phantom",
-       "b": "",
+       "b": "fut esports",
        "score": null,
        "winner": 0,
        "at": "2026-12-20T15:15:00+07:00",

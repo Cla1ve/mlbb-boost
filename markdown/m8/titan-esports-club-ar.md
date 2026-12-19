@@ -23,7 +23,7 @@ MPL MENA S10, 2-е место
 
 Матчи на M8
 
-2–2
+2–3
 
 ## Состав Titan Esports Club AR
 
@@ -35,7 +35,7 @@ MPL MENA S10, 2-е место
 
     В команде с август 2026
 
-    [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 2")[![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 1")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 1")
+    [![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 3")[![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 2")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -45,7 +45,7 @@ MPL MENA S10, 2-е место
 
     В команде с август 2026
 
-    [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 2")[![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")
+    [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 5")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 3")[![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -87,7 +87,7 @@ MPL MENA S10, 2-е место
 
     В команде с август 2026
 
-    [![Маша](/images/heroes/masha.webp)](https://boostmlbb.ru/heroes/masha.html "Маша: 2")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")
+    [![Маша](/images/heroes/masha.webp)](https://boostmlbb.ru/heroes/masha.html "Маша: 3")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")
 
 
 ## Матчи на M8
@@ -138,15 +138,15 @@ Wild Card, полуфинал
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo5
+2:3
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Titan Esports Club AR
 
-5 игр на M8, сколько раз брали
+9 игр на M8, сколько раз брали
 
-[![](/images/heroes/xavier.webp)**Ксавьер**3 · 67% побед](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Аулус**2 · 50% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/harith.webp)**Харит**2 · 50% побед](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/hirara.webp)**Хирара**2 · 50% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/masha.webp)**Маша**2 · 50% побед](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/uranus.webp)**Уранус**2 · 0% побед](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/aulus.webp)**Аулус**5 · 40% побед](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/xavier.webp)**Ксавьер**4 · 75% побед](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/harith.webp)**Харит**3 · 67% побед](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/hirara.webp)**Хирара**3 · 67% побед](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/masha.webp)**Маша**3 · 67% побед](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/sora.webp)**Сора**3 · 33% побед](https://boostmlbb.ru/heroes/sora.html)
 
 Линия
 
@@ -158,31 +158,31 @@ Bo5
 
 Alpho
 
-[![](/images/heroes/uranus.webp)Уранус2](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/freya.webp)Фрейя1](https://boostmlbb.ru/heroes/freya.html "Фрейя")[![](/images/heroes/barats.webp)Бартс1](https://boostmlbb.ru/heroes/barats.html "Бартс")[![](/images/heroes/lukas.webp)Лукас1](https://boostmlbb.ru/heroes/lukas.html "Лукас")
+[![](/images/heroes/sora.webp)Сора3](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/uranus.webp)Уранус2](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/lukas.webp)Лукас2](https://boostmlbb.ru/heroes/lukas.html "Лукас")[![](/images/heroes/freya.webp)Фрейя1](https://boostmlbb.ru/heroes/freya.html "Фрейя")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Throwboy
 
-[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/hirara.webp)Хирара2](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/lancelot.webp)Ланселот1](https://boostmlbb.ru/heroes/lancelot.html "Ланселот")
+[![](/images/heroes/aulus.webp)Аулус5](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/hirara.webp)Хирара3](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/lancelot.webp)Ланселот1](https://boostmlbb.ru/heroes/lancelot.html "Ланселот")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Sanz, Quanok
 
-[![](/images/heroes/xavier.webp)Ксавьер3](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/selena.webp)Селена1](https://boostmlbb.ru/heroes/selena.html "Селена")
+[![](/images/heroes/xavier.webp)Ксавьер4](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")[![](/images/heroes/valentina.webp)Валентина2](https://boostmlbb.ru/heroes/valentina.html "Валентина")[![](/images/heroes/valir.webp)Валир1](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/selena.webp)Селена1](https://boostmlbb.ru/heroes/selena.html "Селена")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 Venox, Carvi
 
-[![](/images/heroes/harith.webp)Харит2](https://boostmlbb.ru/heroes/harith.html "Харит")[![](/images/heroes/bruno.webp)Бруно1](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/karrie.webp)Кэрри1](https://boostmlbb.ru/heroes/karrie.html "Кэрри")[![](/images/heroes/beatrix.webp)Беатрис1](https://boostmlbb.ru/heroes/beatrix.html "Беатрис")
+[![](/images/heroes/harith.webp)Харит3](https://boostmlbb.ru/heroes/harith.html "Харит")[![](/images/heroes/bruno.webp)Бруно2](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/karrie.webp)Кэрри1](https://boostmlbb.ru/heroes/karrie.html "Кэрри")[![](/images/heroes/beatrix.webp)Беатрис1](https://boostmlbb.ru/heroes/beatrix.html "Беатрис")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 boro
 
-[![](/images/heroes/masha.webp)Маша2](https://boostmlbb.ru/heroes/masha.html "Маша")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/carmilla.webp)Кармилла1](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")
+[![](/images/heroes/masha.webp)Маша3](https://boostmlbb.ru/heroes/masha.html "Маша")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/carmilla.webp)Кармилла1](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")
 
 ## Достижения
 
@@ -222,7 +222,7 @@ Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид)
 
 Когда Titan Esports Club AR играет на M8?
 
-Следующий матч — 19 декабря в 15:25 по Москве против FUT Esports.
+Команда завершила выступление на M8 со счётом матчей 2–3.
 
 Как Titan Esports Club AR попала на M8?
 
@@ -230,4 +230,4 @@ Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид)
 
 Каких героев чаще берёт Titan Esports Club AR?
 
-Ксавьер (3), Аулус (2), Харит (2), Хирара (2), Маша (2).
+Аулус (5), Ксавьер (4), Харит (3), Хирара (3), Маша (3).

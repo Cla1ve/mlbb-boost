@@ -125,11 +125,11 @@ language: ru
 
 19 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**3**![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH**0**
 
-19 дек, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR
+19 дек, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports**3**![](/images/esports/teams/titan-esports-club-ar.webp)Titan Esports Club AR**2**
 
 #### Финал Wild CardBo5
 
-20 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon PhantomНе определена
+20 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/fut-esports.webp)FUT Esports
 
 -   3 победы: плей-офф
 -   3 поражения: вылет
@@ -275,9 +275,9 @@ vs
 
 ## Мета M8: кого берут и банят
 
-Доля из 24 сыгранных игр, где героя взяли или забанили.
+Доля из 28 сыгранных игр, где героя взяли или забанили.
 
-[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/marcel.webp)**Марсель**100%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/aulus.webp)**Аулус**96%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**79%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Уранус**75%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/belerick.webp)**Белерик**71%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**71%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/melissa.webp)**Мелисса**67%](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/atlas.webp)**Атлас**67%](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/xavier.webp)**Ксавьер**67%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Бруно**63%](https://boostmlbb.ru/heroes/bruno.html)
+[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**96%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Аулус**96%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**82%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Белерик**75%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**75%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/uranus.webp)**Уранус**71%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/xavier.webp)**Ксавьер**71%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Бруно**64%](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Лукас**64%](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Атлас**61%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Частые вопросы
 

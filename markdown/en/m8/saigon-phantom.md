@@ -152,6 +152,14 @@ Wild Card, semifinal
 
 3:0
 
+December 20, 11:15
+
+Wild Card final
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
+
+Bo5
+
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Saigon Phantom heroes
@@ -292,7 +300,7 @@ Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (
 
 When does Saigon Phantom play at M8?
 
-Next: December 20 at 11:15 Moscow time.
+Next: December 20 at 11:15 Moscow time against FUT Esports.
 
 How did Saigon Phantom qualify for M8?
 
