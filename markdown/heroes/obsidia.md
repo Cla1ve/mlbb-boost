@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,63% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,65% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-66,6%
+66,5%
 
 Мифическая слава, 7 дней
 
@@ -59,9 +59,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -406,7 +406,7 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 ### Кого контрит Обсидия
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Обсидия выигрывает чаще
 
@@ -493,7 +493,7 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Какой процент побед у Обсидии сейчас?
 
-52,63% в Мифической славе за последние 7 дней и 52,77% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,65% в Мифической славе за последние 7 дней и 52,69% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -501,7 +501,7 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 11-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,2% игр; в Мифической славе за 7 дней герой попадает в драфт 87,7% матчей (бан 66,6%) и выигрывает 52,6%.
+Тир S, 11-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,2% игр; в Мифической славе за 7 дней герой попадает в драфт 87,5% матчей (бан 66,5%) и выигрывает 52,6%.
 
 Какая сборка на Обсидию лучшая?
 

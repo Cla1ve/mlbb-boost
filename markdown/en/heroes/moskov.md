@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.78% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.74% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.8%
+50.7%
 
 Pick rate
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.7%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -335,7 +335,7 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 ### Who counters Moskov
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Who Moskov counters
 
@@ -420,7 +420,7 @@ Go! Embrace the darkness and silence this desert for eternity.
 
 Who counters Moskov in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Joy, Fanny, Beatrix and Wanwan.
+Over the last 30 days the toughest opponents are Gloo, Joy, Fanny, Wanwan and Beatrix.
 
 How do you play Moskov?
 
@@ -428,7 +428,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-50.78% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 17 December 2026.
+50.74% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Moskov play?
 
@@ -436,7 +436,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #56 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.2%) and wins 50.8%.
+Tier C, #56 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 0.2%) and wins 50.7%.
 
 What is the best build for Moskov?
 

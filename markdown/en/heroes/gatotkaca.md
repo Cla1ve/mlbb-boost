@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.04% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 44.01% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **46.6%**![](/images/ranks/Legend.webp)Legend
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **45.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
@@ -348,7 +348,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-44.04% at Mythical Glory over the last 7 days and 45.48% across all ranks over 30 days, as of 17 December 2026.
+44.01% at Mythical Glory over the last 7 days and 45.41% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Gatotkaca play?
 

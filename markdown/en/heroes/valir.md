@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.24% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.25% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.2%
+53.3%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.9%**![](/images/ranks/Legend.webp)Legend
+2.  **53.8%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -233,11 +233,11 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Valir
 
-[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ### Who Valir counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Best teammates for Valir
 
@@ -286,7 +286,7 @@ Valir's flame, Vale's wind, and Gord's arcane power aggravated the volcano, whic
 
 Who counters Valir in MLBB?
 
-Over the last 30 days the toughest opponents are Fredrinn, Alice, Balmond, Leomord and Thamuz.
+Over the last 30 days the toughest opponents are Fredrinn, Alice, Leomord, Balmond and Thamuz.
 
 How do you play Valir?
 
@@ -294,7 +294,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.24% at Mythical Glory over the last 7 days and 53.67% across all ranks over 30 days, as of 17 December 2026.
+53.25% at Mythical Glory over the last 7 days and 53.65% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Valir play?
 
@@ -302,7 +302,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #28 of 134 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.7% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.3%) and wins 53.2%.
+Tier B, #28 of 134 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 27.7% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.3%) and wins 53.3%.
 
 What is the best build for Valir?
 

@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.71% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.70% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
@@ -467,7 +467,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.71% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 17 December 2026.
+52.70% at Mythical Glory over the last 7 days and 51.44% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kalea play?
 

@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,47% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,46% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -60,8 +60,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -339,7 +339,7 @@ Nolan deals a little less damage in the early and mid game.
 
 ### Кого контрит Нолан
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### С кем Нолан выигрывает чаще
 
@@ -460,7 +460,7 @@ Nolan deals a little less damage in the early and mid game.
 
 Какой процент побед у Нолана сейчас?
 
-50,47% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,46% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -468,7 +468,7 @@ Nolan deals a little less damage in the early and mid game.
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 134 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,5% игр; в Мифической славе за 7 дней герой попадает в драфт 67,2% матчей (бан 47,9%) и выигрывает 50,5%.
+Тир S, 4-е место из 134 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,5% игр; в Мифической славе за 7 дней герой попадает в драфт 67,1% матчей (бан 47,9%) и выигрывает 50,5%.
 
 Какая сборка на Нолана лучшая?
 

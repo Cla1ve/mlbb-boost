@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,26% побед, тир D."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -425,7 +425,7 @@ Natan fights better when no minion wave is around.
 
 Какой процент побед у Натана сейчас?
 
-51,26% в Мифической славе за последние 7 дней и 51,62% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+51,27% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Натана?
 

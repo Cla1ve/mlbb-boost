@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,59% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,57% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ C
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -338,7 +338,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Арлотта
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ### Кого контрит Арлотт
 
@@ -443,7 +443,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Арлотта в MLBB?
 
-За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Чжусинь, Натан и Кимми.
+За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Натан, Чжусинь и Кимми.
 
 Как играть за Арлотта?
 
@@ -451,7 +451,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Арлотта сейчас?
 
-47,59% в Мифической славе за последние 7 дней и 47,56% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+47,57% в Мифической славе за последние 7 дней и 47,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 

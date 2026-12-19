@@ -1,6 +1,6 @@
 ---
 title: "Эдит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,28% побед, тир D."
+description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,26% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -469,7 +469,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Эдит сейчас?
 
-52,28% в Мифической славе за последние 7 дней и 53,05% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,26% в Мифической славе за последние 7 дней и 53,08% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Эдит?
 

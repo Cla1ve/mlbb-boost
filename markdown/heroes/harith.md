@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,07% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 48,03% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,1%
+48,0%
 
 Выбор
 
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -69,8 +69,8 @@ C
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -321,11 +321,11 @@ C
 
 ### Кто контрит Харита
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
@@ -360,7 +360,7 @@ C
 
 Кто контрит Харита в MLBB?
 
-За последние 30 дней Харита чаще всего обыгрывают Лолита, Карина, Джонсон, Ив и Лапу-Лапу.
+За последние 30 дней Харита чаще всего обыгрывают Лолита, Карина, Ив, Джонсон и Лапу-Лапу.
 
 Как играть за Харита?
 
@@ -368,7 +368,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-48,07% в Мифической славе за последние 7 дней и 47,92% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+48,03% в Мифической славе за последние 7 дней и 48,03% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -376,7 +376,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 51-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,1%.
+Тир C, 51-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Харита берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,0%.
 
 Какая сборка на Харита лучшая?
 

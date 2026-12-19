@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.1%
+1.2%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.3%**![](/images/ranks/Epic.webp)Epic
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -445,7 +445,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-51.17% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 17 December 2026.
+51.17% at Mythical Glory over the last 7 days and 49.29% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -453,7 +453,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #57 of 134 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.8% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.1%) and wins 51.2%.
+Tier C, #57 of 134 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.8% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.2%) and wins 51.2%.
 
 What is the best build for Dyrroth?
 

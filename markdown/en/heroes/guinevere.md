@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.46% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.45% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -380,7 +380,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.46% at Mythical Glory over the last 7 days and 51.36% across all ranks over 30 days, as of 17 December 2026.
+51.45% at Mythical Glory over the last 7 days and 51.51% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Guinevere play?
 

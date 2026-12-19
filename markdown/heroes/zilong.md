@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,90% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,9%
+44,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№134**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№133**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№44**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№29**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,17 +60,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Зилонга[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
@@ -373,11 +373,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Зилонга
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Зилонг
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Зилонг выигрывает чаще
 
@@ -428,7 +428,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Зилонга в MLBB?
 
-За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Дигги, Чичи, Фанни и Кэрри.
+За последние 30 дней Зилонга чаще всего обыгрывают Икс.Борг, Чичи, Дигги, Фанни и Кэрри.
 
 Как играть за Зилонга?
 
@@ -436,7 +436,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Зилонга сейчас?
 
-44,90% в Мифической славе за последние 7 дней и 46,14% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+44,84% в Мифической славе за последние 7 дней и 46,10% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -444,7 +444,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 134-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,3%) и выигрывает 44,9%.
+Тир D, 133-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,3%) и выигрывает 44,8%.
 
 Какая сборка на Зилонга лучшая?
 

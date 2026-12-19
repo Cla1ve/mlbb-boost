@@ -81,53 +81,53 @@ language: ru
 
 ![](/images/ranks/Epic.webp)Эпик
 
+95 ₽
+
 100 ₽
-
-105 ₽
-
-125 ₽
-
-195 ₽
-
-![](/images/ranks/Legend.webp)Легенда
-
-110 ₽
 
 120 ₽
 
-135 ₽
+190 ₽
 
-215 ₽
+![](/images/ranks/Legend.webp)Легенда
+
+105 ₽
+
+120 ₽
+
+130 ₽
+
+210 ₽
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-185 ₽
+180 ₽
 
 200 ₽
 
 230 ₽
 
-455 ₽
+450 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
 130 ₽
 
-145 ₽
+140 ₽
 
-165 ₽
+160 ₽
 
 325 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
-145 ₽
+140 ₽
 
-160 ₽
+155 ₽
 
-180 ₽
+175 ₽
 
-345 ₽
+335 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 

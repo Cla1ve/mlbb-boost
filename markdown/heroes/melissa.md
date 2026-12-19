@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,01% побед, тир C."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,03% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-0,5%
+0,4%
 
 Мифическая слава, 7 дней
 
@@ -59,9 +59,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,7 +70,7 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -365,11 +365,11 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
@@ -454,7 +454,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Дори и Линг.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Матильда и Линг.
 
 Как играть за Мелиссу?
 
@@ -462,7 +462,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Какой процент побед у Мелиссы сейчас?
 
-52,01% в Мифической славе за последние 7 дней и 51,23% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,03% в Мифической славе за последние 7 дней и 51,40% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,7 +470,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 44-е место из 134 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,5%) и выигрывает 52,0%.
+Тир C, 44-е место из 134 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,4%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 

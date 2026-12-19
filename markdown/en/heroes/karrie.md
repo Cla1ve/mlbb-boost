@@ -1,6 +1,6 @@
 ---
 title: "Karrie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.73% win rate, tier D."
+description: "Karrie in Mobile Legends: ranked build, skill combos, how to play and who counters Karrie. Marksman, 49.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karrie.html
 language: en
 ---
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -355,11 +355,11 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Karrie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ### Who Karrie counters
 
-[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 ### Best teammates for Karrie
 
@@ -392,7 +392,7 @@ Alaghat is a mysterious technique empire. There lives a strange humanoid race - 
 
 Who counters Karrie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Esmeralda, Baxia, Balmond and Uranus.
+Over the last 30 days the toughest opponents are Alice, Esmeralda, Baxia, Uranus and Balmond.
 
 How do you play Karrie?
 
@@ -400,7 +400,7 @@ Level "Phantom Step" first and take the ultimate whenever it is available. Stron
 
 What is Karrie’s win rate right now?
 
-49.73% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 17 December 2026.
+49.74% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Karrie play?
 

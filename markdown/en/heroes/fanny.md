@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.15% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 42.08% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.4%**![](/images/ranks/Epic.webp)Epic
-2.  **44.3%**![](/images/ranks/Legend.webp)Legend
+1.  **44.2%**![](/images/ranks/Epic.webp)Epic
+2.  **44.5%**![](/images/ranks/Legend.webp)Legend
 3.  **41.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 -   [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
@@ -318,11 +318,11 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who counters Fanny
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ### Who Fanny counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Best teammates for Fanny
 
@@ -369,7 +369,7 @@ Travelers on the Land of Dawn, if you see a person flying by in the mountains an
 
 Who counters Fanny in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Yve, Granger, Clint and Kimmy.
+Over the last 30 days the toughest opponents are Gloo, Granger, Yve, Clint and Kimmy.
 
 How do you play Fanny?
 
@@ -377,7 +377,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-42.15% at Mythical Glory over the last 7 days and 42.82% across all ranks over 30 days, as of 17 December 2026.
+42.08% at Mythical Glory over the last 7 days and 42.89% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Fanny play?
 
@@ -385,7 +385,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #21 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 1.8%) and wins 42.1%.
+Tier A, #21 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 43.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 1.8%) and wins 42.1%.
 
 What is the best build for Fanny?
 

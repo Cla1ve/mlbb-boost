@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,48% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,50% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **57,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **57,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -337,7 +337,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 ### Кого контрит Хуфра
 
-[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### С кем Хуфра выигрывает чаще
 
@@ -386,7 +386,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Какой процент побед у Хуфры сейчас?
 
-55,48% в Мифической славе за последние 7 дней и 55,28% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+55,50% в Мифической славе за последние 7 дней и 55,37% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 

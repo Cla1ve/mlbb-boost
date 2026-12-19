@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,88% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ D
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
@@ -337,11 +337,11 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Джонсон выигрывает чаще
 
@@ -422,7 +422,7 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Зилонг, Сабер, Инь и Франко.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Сабер, Зилонг, Инь и Франко.
 
 Как играть за Джонсона?
 
@@ -430,7 +430,7 @@ D
 
 Какой процент побед у Джонсона сейчас?
 
-47,88% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+47,87% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 

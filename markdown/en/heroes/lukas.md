@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.41% win rate, tier C."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.47% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.4%
+51.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-13.5%
+13.3%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -392,7 +392,7 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 ### Who counters Lukas
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Who Lukas counters
 
@@ -477,7 +477,7 @@ In front of the emblem of the sun and sword was a golden-horned beast with its h
 
 Who counters Lukas in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Natalia, Dori, Arlott and Helcurt.
+Over the last 30 days the toughest opponents are Ling, Natalia, Dori, Helcurt and Arlott.
 
 How do you play Lukas?
 
@@ -485,7 +485,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.41% at Mythical Glory over the last 7 days and 50.99% across all ranks over 30 days, as of 17 December 2026.
+51.47% at Mythical Glory over the last 7 days and 51.12% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lukas play?
 
@@ -493,7 +493,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier C, #47 of 134 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 20.5% of matches (banned in 13.5%) and wins 51.4%.
+Tier C, #47 of 134 heroes and #15 among fighters. In professional games over the last month Lukas is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 20.3% of matches (banned in 13.3%) and wins 51.5%.
 
 What is the best build for Lukas?
 

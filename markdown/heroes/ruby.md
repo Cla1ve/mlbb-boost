@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,94% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 48,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -59,16 +59,16 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Руби[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
@@ -349,7 +349,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Руби
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### С кем Руби выигрывает чаще
 
@@ -392,7 +392,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Руби в MLBB?
 
-За последние 30 дней Руби чаще всего обыгрывают Глу, Сан, Карина, Аргус и Люнокс.
+За последние 30 дней Руби чаще всего обыгрывают Сан, Глу, Карина, Аргус и Люнокс.
 
 Как играть за Руби?
 
@@ -400,7 +400,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Руби сейчас?
 
-48,94% в Мифической славе за последние 7 дней и 49,36% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+48,92% в Мифической славе за последние 7 дней и 49,48% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Руби?
 

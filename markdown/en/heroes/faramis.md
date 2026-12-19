@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.06% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.08% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
@@ -437,7 +437,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-50.06% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 17 December 2026.
+50.08% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Faramis play?
 

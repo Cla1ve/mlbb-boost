@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.48% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.50% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **57.3%**![](/images/ranks/Epic.webp)Epic
-2.  **55.1%**![](/images/ranks/Legend.webp)Legend
+1.  **57.2%**![](/images/ranks/Epic.webp)Epic
+2.  **55.8%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -337,7 +337,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who Khufra counters
 
-[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Best teammates for Khufra
 
@@ -386,7 +386,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Even
 
 What is Khufra’s win rate right now?
 
-55.48% at Mythical Glory over the last 7 days and 55.28% across all ranks over 30 days, as of 17 December 2026.
+55.50% at Mythical Glory over the last 7 days and 55.37% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Khufra play?
 

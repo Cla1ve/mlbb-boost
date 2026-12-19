@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.21% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Julian
@@ -316,7 +316,7 @@ Julian has not changed on the live server since November 4, 2025.
 
 ### Who counters Julian
 
-[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Who Julian counters
 
@@ -441,7 +441,7 @@ He finally found himself and learned to smile genuinely again.
 
 Who counters Julian in MLBB?
 
-Over the last 30 days the toughest opponents are Faramis, Esmeralda, Alice, Phoveus and Diggie.
+Over the last 30 days the toughest opponents are Faramis, Esmeralda, Phoveus, Alice and Diggie.
 
 How do you play Julian?
 
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.21% at Mythical Glory over the last 7 days and 49.69% across all ranks over 30 days, as of 17 December 2026.
+49.16% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,7 +457,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #100 of 134 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.3%) and wins 49.2%.
+Tier D, #100 of 134 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.4%) and wins 49.2%.
 
 What is the best build for Julian?
 

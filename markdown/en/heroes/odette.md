@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.80% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.78% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -315,7 +315,7 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who counters Odette
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Odette counters
 
@@ -384,7 +384,7 @@ She would follow the traces Lancelot left behind and search for the love of her 
 
 Who counters Odette in MLBB?
 
-Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Harith and Rafaela.
+Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafaela and Harith.
 
 How do you play Odette?
 
@@ -392,7 +392,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-50.80% at Mythical Glory over the last 7 days and 49.95% across all ranks over 30 days, as of 17 December 2026.
+50.78% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Odette play?
 

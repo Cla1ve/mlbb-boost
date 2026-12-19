@@ -61,8 +61,8 @@ Lightning Truncheon
 -   [![](/images/heroes/pharsa.webp)Фаша51,8%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис57,7%](https://boostmlbb.ru/heroes/faramis.html#build)
 -   [![](/images/heroes/change.webp)Чан'Э56,3%](https://boostmlbb.ru/heroes/change.html#build)
--   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,3%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## История
 

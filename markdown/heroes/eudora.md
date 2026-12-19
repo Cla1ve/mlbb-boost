@@ -1,6 +1,6 @@
 ---
 title: "Эйдора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 50,75% побед, тир A."
+description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 50,76% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/eudora.html
 language: ru
 ---
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -394,7 +394,7 @@ A
 
 ### Кого контрит Эйдора
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Эйдора выигрывает чаще
 
@@ -463,7 +463,7 @@ A
 
 Какой процент побед у Эйдоры сейчас?
 
-50,75% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,76% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Эйдоры?
 

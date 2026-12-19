@@ -81,8 +81,8 @@ Glowing Wand
 -   [![](/images/heroes/zhask.webp)Заск57,6%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/change.webp)Чан'Э55,9%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи48,9%](https://boostmlbb.ru/heroes/luo-yi.html#build)
--   [![](/images/heroes/dori.webp)Дори50,1%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Дори50,1%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## Изменения в патчах
 

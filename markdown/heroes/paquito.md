@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,11% побед, тир S."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,12% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -61,8 +61,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -73,7 +73,7 @@ S
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -386,7 +386,7 @@ Paquito gains more from skill levels, but his early Physical bonus drops because
 
 ### Кто контрит Пакито
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### Кого контрит Пакито
 
@@ -449,7 +449,7 @@ Paquito gains more from skill levels, but his early Physical bonus drops because
 
 Кто контрит Пакито в MLBB?
 
-За последние 30 дней Пакито чаще всего обыгрывают Наталья, Икс.Борг, Карина, Бенедетта и Хелкарт.
+За последние 30 дней Пакито чаще всего обыгрывают Наталья, Икс.Борг, Карина, Бенедетта и Ванван.
 
 Как играть за Пакито?
 
@@ -457,7 +457,7 @@ Paquito gains more from skill levels, but his early Physical bonus drops because
 
 Какой процент побед у Пакито сейчас?
 
-50,11% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,12% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 

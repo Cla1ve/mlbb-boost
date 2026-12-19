@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,20% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,25% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,2%
+48,3%
 
 Выбор
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -341,7 +341,7 @@ D
 
 ### Кого контрит Альфа
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### С кем Альфа выигрывает чаще
 
@@ -432,7 +432,7 @@ D
 
 Какой процент побед у Альфы сейчас?
 
-48,20% в Мифической славе за последние 7 дней и 48,71% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+48,25% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир D, 77-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,3%) и выигрывает 48,2%.
+Тир D, 77-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,3%) и выигрывает 48,3%.
 
 Какая сборка на Альфу лучшая?
 

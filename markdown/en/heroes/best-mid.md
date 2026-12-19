@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB mid laners
 
-31 heroes · Updated 17 December
+31 heroes · Updated 19 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -259,7 +259,7 @@ A
 
 A
 
-50.3%
+50.4%
 
 1.7%
 
@@ -287,7 +287,7 @@ A
 
 B
 
-53.2%
+53.3%
 
 1.3%
 
@@ -347,7 +347,7 @@ C
 
 0.9%
 
-2.2%
+2.3%
 
 13.8%
 
@@ -357,7 +357,7 @@ C
 
 B
 
-50.6%
+50.5%
 
 0.1%
 
@@ -373,7 +373,7 @@ C
 
 52.6%
 
-2.5%
+2.4%
 
 3.4%
 
@@ -385,7 +385,7 @@ C
 
 C
 
-47.8%
+47.7%
 
 1.2%
 
@@ -413,7 +413,7 @@ C
 
 D
 
-48.5%
+48.4%
 
 1.3%
 
@@ -427,7 +427,7 @@ D
 
 D
 
-50.9%
+50.8%
 
 0.9%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-50.7%
+50.8%
 
 0.9%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-51.8%
+51.9%
 
 0.3%
 
@@ -605,20 +605,6 @@ D
 
 30
 
-[![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
-
-D
-
-43.4%
-
-0.0%
-
-1.1%
-
-—
-
-31
-
 [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 D
@@ -630,6 +616,20 @@ D
 1.1%
 
 0.0%
+
+31
+
+[![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+
+D
+
+17.4%
+
+0.0%
+
+0.0%
+
+—
 
 ## What they build most
 
@@ -647,11 +647,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 21 a
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/rafaela.webp)Rafaela54.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
-2.  [![](/images/heroes/valir.webp)Valir54.1%](https://boostmlbb.ru/en/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Zhask53.5%](https://boostmlbb.ru/en/heroes/zhask.html)
-4.  [![](/images/heroes/gord.webp)Gord52.6%](https://boostmlbb.ru/en/heroes/gord.html)
-5.  [![](/images/heroes/cyclops.webp)Cyclops52.4%](https://boostmlbb.ru/en/heroes/cyclops.html)
-6.  [![](/images/heroes/lunox.webp)Lunox51.9%](https://boostmlbb.ru/en/heroes/lunox.html)
+2.  [![](/images/heroes/valir.webp)Valir54.0%](https://boostmlbb.ru/en/heroes/valir.html)
+3.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+4.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
+5.  [![](/images/heroes/cyclops.webp)Cyclops52.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+6.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mid laners
 
@@ -668,7 +668,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 17 December 2026.
+Zhuxin: tier A, 49.8% win rate, banned in 0.4% of Mythical Glory games over 7 days. Kimmy and Eudora follow. Data as of 19 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -680,7 +680,7 @@ Estes (36.3%), Eudora (30.4%) and Rafaela (7.2%). That is the share of Mythical 
 
 How many mid laners are there in Mobile Legends?
 
-31 of 134 heroes as of 17 December 2026. The list has every hero that plays the mid lane, according to the game.
+31 of 134 heroes as of 19 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 

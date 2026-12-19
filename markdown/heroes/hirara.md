@@ -1,6 +1,6 @@
 ---
 title: "Хирара MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 50,01% побед, тир S."
+description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 50,04% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/hirara.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-82,7%
+82,6%
 
 Мифическая слава, 7 дней
 
@@ -60,19 +60,19 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хирару[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -319,7 +319,7 @@ S
 
 ### Кто контрит Хирару
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### С кем Хирара выигрывает чаще
 
@@ -386,7 +386,7 @@ S
 
 Кто контрит Хирару в MLBB?
 
-За последние 30 дней Хирару чаще всего обыгрывают Карина, Ханзо, Инь, Икс.Борг и Сан.
+За последние 30 дней Хирару чаще всего обыгрывают Карина, Инь, Ханзо, Сан и Альфа.
 
 Как играть за Хирару?
 
@@ -394,7 +394,7 @@ S
 
 Какой процент побед у Хирары сейчас?
 
-50,01% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,04% в Мифической славе за последние 7 дней и 50,51% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хирары?
 
@@ -402,7 +402,7 @@ S
 
 Стоит ли брать Хирару в текущей мете?
 
-Тир S, 3-е место из 134 героев и 1-е среди убийц. В турнирах за последний месяц Хирару берут или банят в 71,1% игр; в Мифической славе за 7 дней герой попадает в драфт 90,3% матчей (бан 82,7%) и выигрывает 50,0%.
+Тир S, 3-е место из 134 героев и 1-е среди убийц. В турнирах за последний месяц Хирару берут или банят в 71,1% игр; в Мифической славе за 7 дней герой попадает в драфт 90,2% матчей (бан 82,6%) и выигрывает 50,0%.
 
 Какая сборка на Хирару лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.11% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.12% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -386,7 +386,7 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 ### Who counters Paquito
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Who Paquito counters
 
@@ -449,7 +449,7 @@ He'd rely on his two fists. With them, he'd fight for the hopes and dreams of al
 
 Who counters Paquito in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Karina, Benedetta and Helcurt.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Karina, Benedetta and Wanwan.
 
 How do you play Paquito?
 
@@ -457,7 +457,7 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 17 December 2026.
+50.12% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Paquito play?
 

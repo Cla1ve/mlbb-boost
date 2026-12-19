@@ -1,6 +1,6 @@
 ---
 title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 51,02% побед, тир D."
+description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 51,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,0%
+51,1%
 
 Выбор
 
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -297,7 +297,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Сильвану
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Сильвана
 
@@ -346,7 +346,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Сильвану в MLBB?
 
-За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Валентина, Ангела и Сан.
+За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Валентина, Ангела и Рафаэль.
 
 Как играть за Сильвану?
 
@@ -354,7 +354,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Сильваны сейчас?
 
-51,02% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+51,06% в Мифической славе за последние 7 дней и 51,68% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Сильваны?
 
@@ -362,7 +362,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Сильвану в текущей мете?
 
-Тир D, 92-е место из 134 героев и 31-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,0%) и выигрывает 51,0%.
+Тир D, 92-е место из 134 героев и 31-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,0%) и выигрывает 51,1%.
 
 Какая сборка на Сильвану лучшая?
 

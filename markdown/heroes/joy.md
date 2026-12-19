@@ -1,6 +1,6 @@
 ---
 title: "Джой MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,14% побед, тир D."
+description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 50,11% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/joy.html
 language: ru
 ---
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -324,7 +324,7 @@ D
 
 ### Кого контрит Джой
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Джой выигрывает чаще
 
@@ -433,7 +433,7 @@ D
 
 Какой процент побед у Джой сейчас?
 
-50,14% в Мифической славе за последние 7 дней и 49,70% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,11% в Мифической славе за последние 7 дней и 49,82% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Джой?
 

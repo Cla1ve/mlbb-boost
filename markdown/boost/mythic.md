@@ -33,7 +33,7 @@ language: ru
 
 **около 6 ч**медиана на заказ в Мифике
 
-**1 395**отзывов в Telegram
+**1 401**отзывов в Telegram
 
 **130 ₽**за звезду Мифика
 
@@ -55,33 +55,33 @@ language: ru
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-185 ₽
+180 ₽
 
 200 ₽
 
 230 ₽
 
-455 ₽
+450 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
 130 ₽
 
-145 ₽
+140 ₽
 
-165 ₽
+160 ₽
 
 325 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
-145 ₽
+140 ₽
 
-160 ₽
+155 ₽
 
-180 ₽
+175 ₽
 
-345 ₽
+335 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -109,7 +109,7 @@ language: ru
 
 Цены по обычному бусту, время — медиана выполненных заказов на таком отрезке.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 1 950 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 625 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 8 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 2 625 ₽**](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 1 950 ₽**](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 3 500 ₽**](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 8 000 ₽**](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 8 750 ₽**](https://boostmlbb.ru/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Какой формат выбрать
 
@@ -140,11 +140,11 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
-V
+K
 
 Бустер
 
-valetace
+Koldunishkawkwk
 
 Проверенный бустер
 
@@ -152,19 +152,49 @@ valetace
 
 Оценка клиента
 
-На роли
+На герое
 
 Старт![](/images/ranks/Epic.webp)Эпик II, 1⭐
 
 Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
-Все отлично, и очень быстро!
+Лучший бустер, с эпика до мифа меньше чем за 12 часов, без поражений 80% мвп. Рекомендую!
 
-Срок11ч 4м после оплаты
+Геройкерри
+
+Срок11ч 5м после оплаты
+
+19 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2429)
+
+W
+
+Бустер
+
+Whoopty
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Все прошло отлично 👍🏻
+
+ГеройСан
+
+Срок11ч 6м после оплаты
 
 18 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2423)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2426)
 
 M
 
@@ -191,32 +221,6 @@ Mina
 17 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2421)
-
-K
-
-Бустер
-
-Kris
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-В пати
-
-Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 39⭐
-
-Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
-
-Блин одна из самых приятных дуо 🔥, и в том, что в роли наставничества получилось у бустера побыть, так ещё и отыграли без поражений все звёзды 🥰, успели закрыть сезон, в общем закрыли гештальт. Советую только этого бустера, не пожалеете 😁
-
-Срок5ч 24м после оплаты
-
-16 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2412)
 
 ## Посчитайте свой путь
 

@@ -62,8 +62,8 @@ Genius Wand
 -   [![](/images/heroes/vale.webp)Вэйл55,4%](https://boostmlbb.ru/heroes/vale.html#build)
 -   [![](/images/heroes/zhask.webp)Заск59,2%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи49,3%](https://boostmlbb.ru/heroes/luo-yi.html#build)
--   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Нана52,3%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## История
 

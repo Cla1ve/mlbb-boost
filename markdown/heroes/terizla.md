@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 50,12% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 50,14% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -390,7 +390,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Тэризлы сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 50,72% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,14% в Мифической славе за последние 7 дней и 50,76% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 

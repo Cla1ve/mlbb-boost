@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.51% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.53% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -59,19 +59,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -357,7 +357,7 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 ### Who counters Angela
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Who Angela counters
 
@@ -398,7 +398,7 @@ Angela followed Dr. Baker's tutelage, studying hard to understand the world, and
 
 Who counters Angela in MLBB?
 
-Over the last 30 days the toughest opponents are Marcel, Alice, Balmond, Faramis and X.Borg.
+Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, X.Borg and Faramis.
 
 How do you play Angela?
 
@@ -406,7 +406,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.51% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 17 December 2026.
+49.53% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Angela play?
 
@@ -414,7 +414,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 30.9% of matches (banned in 11.6%) and wins 49.5%.
+Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 11.6%) and wins 49.5%.
 
 What is the best build for Angela?
 

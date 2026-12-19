@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.83% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.6%**![](/images/ranks/Epic.webp)Epic
-2.  **44.6%**![](/images/ranks/Legend.webp)Legend
+1.  **48.0%**![](/images/ranks/Epic.webp)Epic
+2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -300,7 +300,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Who counters Lancelot
 
-[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Best teammates for Lancelot
 
@@ -377,7 +377,7 @@ As brutal wars were waged throughout the Land of Dawn, the Blade of Roses was ab
 
 Who counters Lancelot in MLBB?
 
-Over the last 30 days the toughest opponents are Dori, Atlas, Yin, Alpha and Johnson.
+Over the last 30 days the toughest opponents are Dori, Atlas, Yin, Alpha and Eudora.
 
 How do you play Lancelot?
 
@@ -385,7 +385,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-41.83% at Mythical Glory over the last 7 days and 43.19% across all ranks over 30 days, as of 17 December 2026.
+41.79% at Mythical Glory over the last 7 days and 43.63% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lancelot play?
 

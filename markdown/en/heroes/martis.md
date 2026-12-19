@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.80% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.8%**![](/images/ranks/Epic.webp)Epic
-2.  **46.5%**![](/images/ranks/Legend.webp)Legend
+1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+2.  **46.4%**![](/images/ranks/Legend.webp)Legend
 3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -321,7 +321,7 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who counters Martis
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 ### Who Martis counters
 
@@ -358,7 +358,7 @@ No one knows how many years passed before Martis reached the final secret world,
 
 Who counters Martis in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Harith.
+Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Sora.
 
 How do you play Martis?
 
@@ -366,7 +366,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.80% at Mythical Glory over the last 7 days and 47.21% across all ranks over 30 days, as of 17 December 2026.
+47.84% at Mythical Glory over the last 7 days and 47.17% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Martis play?
 
@@ -374,7 +374,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #112 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.4% of matches (banned in 0.2%) and wins 47.8%.
+Tier D, #112 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.8%.
 
 What is the best build for Martis?
 

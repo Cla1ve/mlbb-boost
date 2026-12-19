@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.74% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.7%
+50.8%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
+1.  **51.9%**![](/images/ranks/Epic.webp)Epic
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -355,7 +355,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Kagura
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Kagura
 
@@ -422,7 +422,7 @@ As Hayabusa's name left her mouth, the young girl that needed the big brother's 
 
 Who counters Kagura in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Hanzo and Valir.
+Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Valir and Hanzo.
 
 How do you play Kagura?
 
@@ -430,7 +430,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-50.74% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 17 December 2026.
+50.75% at Mythical Glory over the last 7 days and 50.88% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kagura play?
 
@@ -438,7 +438,7 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #80 of 134 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.4%) and wins 50.7%.
+Tier D, #80 of 134 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.4%) and wins 50.8%.
 
 What is the best build for Kagura?
 

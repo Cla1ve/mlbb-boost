@@ -60,8 +60,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/vale.webp)Vale55.4%](https://boostmlbb.ru/en/heroes/vale.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask59.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.3%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
--   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Nana52.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
 
 ## Story
 

@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.96% win rate, tier C."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.97% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.2%
+2.3%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.2%**![](/images/ranks/Epic.webp)Epic
-2.  **52.3%**![](/images/ranks/Legend.webp)Legend
-3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
+1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+2.  **52.6%**![](/images/ranks/Legend.webp)Legend
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -412,7 +412,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.96% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 17 December 2026.
+51.97% at Mythical Glory over the last 7 days and 52.09% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lunox play?
 
@@ -420,7 +420,7 @@ Mage, played in the Mid Lane.
 
 Is Lunox strong in the current meta?
 
-Tier C, #43 of 134 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 2.2%) and wins 52.0%.
+Tier C, #43 of 134 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.2% of matches (banned in 2.3%) and wins 52.0%.
 
 What is the best build for Lunox?
 

@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-31.1%
+30.9%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.3%**![](/images/ranks/Epic.webp)Epic
-2.  **54.0%**![](/images/ranks/Legend.webp)Legend
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
+2.  **53.4%**![](/images/ranks/Legend.webp)Legend
 3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
--   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -324,7 +324,7 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who counters Gloo
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
 ### Who Gloo counters
 
@@ -407,7 +407,7 @@ When the fates of all the peoples become interlinked together, where will the ge
 
 Who counters Gloo in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Nana and Vale.
+Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Nana and Yin.
 
 How do you play Gloo?
 
@@ -415,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Stronge
 
 What is Gloo’s win rate right now?
 
-50.78% at Mythical Glory over the last 7 days and 51.74% across all ranks over 30 days, as of 17 December 2026.
+50.78% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #29 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 38.0% of matches (banned in 31.1%) and wins 50.8%.
+Tier B, #29 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 37.7% of matches (banned in 30.9%) and wins 50.8%.
 
 What is the best build for Gloo?
 

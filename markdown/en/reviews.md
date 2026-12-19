@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1395 Reviews
+1401 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1395 published reviews with screenshots
+1401 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,141 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1395 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1401 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+K
+
+Booster
+
+Koldunishkawkwk
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Epic.webp)Эпик II, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Лучший бустер, с эпика до мифа меньше чем за 12 часов, без поражений 80% мвп. Рекомендую!
+
+Heroкерри
+
+Time11ч 5м после оплаты
+
+19 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2429)
+
+R
+
+Booster
+
+RasEgo
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+все быстро четко
+
+Time2ч 22м после оплаты
+
+19 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2428)
+
+W
+
+Booster
+
+Whoopty
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Все прошло отлично 👍🏻
+
+HeroСан
+
+Time11ч 6м после оплаты
+
+18 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2426)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 6⭐
+
+спасибо просто огромное, все супер
+
+Time1ч 18м после оплаты
+
+18 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2425)
+
+E
+
+Booster
+
+Elleana
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+просто киса такая зая милая очень помогла мне еще 1000% обращусь к ней
+
+Time1ч 37м после оплаты
+
+18 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2424)
 
 V
 
@@ -1492,139 +1626,3 @@ Time5ч 2м после оплаты
 25 November 2026
 
 [Open review](https://t.me/Cla1ve_boost/2297)
-
-V
-
-Booster
-
-VlapTzy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 115⭐
-
-влапзи могнул
-
-Time3ч 22м после оплаты
-
-25 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2296)
-
-M
-
-Booster
-
-Mitsu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 135⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 141⭐
-
-Супер, топовая селенка, специалист высшего уровня, знает свое дело на сто из ста
-
-HeroСелена
-
-Time2ч 22м после оплаты
-
-25 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2295)
-
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 57⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 63⭐
-
-Спасибо большое за буст. 100% побед, быстро и качественно
-
-Time1ч 55м после оплаты
-
-24 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2291)
-
-K
-
-Booster
-
-Kris
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 44⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 51⭐
-
-Гууууд, быстрее вышло чем думал даже
-
-HeroЛилия
-
-Time2ч 40м после оплаты
-
-24 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2287)
-
-Y
-
-Booster
-
-Yandigo
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 106⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 111⭐
-
-Спасибо, всё чётко.
-
-HeroФредрин
-
-Time6ч 3м после оплаты
-
-24 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2285)

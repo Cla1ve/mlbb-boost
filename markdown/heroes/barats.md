@@ -1,6 +1,6 @@
 ---
 title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 52,08% побед, тир A."
+description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 52,12% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,1%
+2,0%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -346,7 +346,7 @@ Barats gains more from skill levels like the other EXP Lane heroes, but his Phys
 
 ### Кого контрит Бартс
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бартс выигрывает чаще
 
@@ -419,7 +419,7 @@ Barats gains more from skill levels like the other EXP Lane heroes, but his Phys
 
 Какой процент побед у Бартса сейчас?
 
-52,08% в Мифической славе за последние 7 дней и 51,75% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,12% в Мифической славе за последние 7 дней и 51,72% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -427,7 +427,7 @@ Barats gains more from skill levels like the other EXP Lane heroes, but his Phys
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 19-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 42,6% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 2,1%) и выигрывает 52,1%.
+Тир A, 19-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 42,6% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 2,0%) и выигрывает 52,1%.
 
 Какая сборка на Бартса лучшая?
 

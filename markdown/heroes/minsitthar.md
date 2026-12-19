@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,32% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,33% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -439,7 +439,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Минситтара сейчас?
 
-52,32% в Мифической славе за последние 7 дней и 52,67% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,33% в Мифической славе за последние 7 дней и 52,70% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 

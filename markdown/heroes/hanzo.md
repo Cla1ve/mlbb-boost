@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,27% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 49,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,3%
+49,2%
 
 Выбор
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
@@ -385,7 +385,7 @@ D
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
@@ -464,7 +464,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-49,27% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+49,22% в Мифической славе за последние 7 дней и 49,77% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -472,7 +472,7 @@ D
 
 Стоит ли брать Ханзо в текущей мете?
 
-Тир D, 96-е место из 134 героев и 21-е среди убийц. В турнирах за последний месяц Ханзо берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 3,2%) и выигрывает 49,3%.
+Тир D, 96-е место из 134 героев и 21-е среди убийц. В турнирах за последний месяц Ханзо берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 3,2%) и выигрывает 49,2%.
 
 Какая сборка на Ханзо лучшая?
 

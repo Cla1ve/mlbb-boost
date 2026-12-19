@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,51% побед, тир C."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,53% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -59,19 +59,19 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ангелу[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -357,7 +357,7 @@ When Angela attaches to an ally with her Ultimate, her own minimap portrait now 
 
 ### Кто контрит Ангелу
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### Кого контрит Ангела
 
@@ -398,7 +398,7 @@ When Angela attaches to an ally with her Ultimate, her own minimap portrait now 
 
 Кто контрит Ангелу в MLBB?
 
-За последние 30 дней Ангелу чаще всего обыгрывают Марсель, Алиса, Бальмонд, Фарамис и Икс.Борг.
+За последние 30 дней Ангелу чаще всего обыгрывают Алиса, Марсель, Бальмонд, Икс.Борг и Фарамис.
 
 Как играть за Ангелу?
 
@@ -406,7 +406,7 @@ When Angela attaches to an ally with her Ultimate, her own minimap portrait now 
 
 Какой процент побед у Ангелы сейчас?
 
-49,51% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+49,53% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -414,7 +414,7 @@ When Angela attaches to an ally with her Ultimate, her own minimap portrait now 
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 49-е место из 134 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 30,9% матчей (бан 11,6%) и выигрывает 49,5%.
+Тир C, 49-е место из 134 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 31,0% матчей (бан 11,6%) и выигрывает 49,5%.
 
 Какая сборка на Ангелу лучшая?
 

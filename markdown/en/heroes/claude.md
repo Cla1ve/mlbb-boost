@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.2%**![](/images/ranks/Legend.webp)Legend
+1.  **49.9%**![](/images/ranks/Epic.webp)Epic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -394,7 +394,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-47.99% at Mythical Glory over the last 7 days and 48.47% across all ranks over 30 days, as of 17 December 2026.
+47.99% at Mythical Glory over the last 7 days and 48.48% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Claude play?
 
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 0.2%) and wins 48.0%.
+Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Claude?
 

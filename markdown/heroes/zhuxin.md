@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,76% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,77% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -61,10 +61,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -436,7 +436,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-49,76% в Мифической славе за последние 7 дней и 49,52% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+49,77% в Мифической славе за последние 7 дней и 49,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 

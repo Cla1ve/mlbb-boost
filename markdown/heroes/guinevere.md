@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,46% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,45% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -380,7 +380,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Гвиневры сейчас?
 
-51,46% в Мифической славе за последние 7 дней и 51,36% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+51,45% в Мифической славе за последние 7 дней и 51,51% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 

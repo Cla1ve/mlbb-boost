@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,41% побед, тир C."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,47% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,4%
+51,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-13,5%
+13,3%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -392,7 +392,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### Кого контрит Лукас
 
@@ -477,7 +477,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Дори, Арлотт и Хелкарт.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Дори, Хелкарт и Арлотт.
 
 Как играть за Лукаса?
 
@@ -485,7 +485,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Какой процент побед у Лукаса сейчас?
 
-51,41% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+51,47% в Мифической славе за последние 7 дней и 51,12% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -493,7 +493,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир C, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 20,5% матчей (бан 13,5%) и выигрывает 51,4%.
+Тир C, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 20,3% матчей (бан 13,3%) и выигрывает 51,5%.
 
 Какая сборка на Лукаса лучшая?
 

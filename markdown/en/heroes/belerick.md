@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.87% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.88% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.3%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+2.  **54.3%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -397,7 +397,7 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-50.87% at Mythical Glory over the last 7 days and 52.12% across all ranks over 30 days, as of 17 December 2026.
+50.88% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Belerick play?
 
@@ -405,7 +405,7 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 45.7% of them; at Mythical Glory over 7 days the hero is in the draft of 72.8% of matches (banned in 57.2%) and wins 50.9%.
+Tier S, #13 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 45.7% of them; at Mythical Glory over 7 days the hero is in the draft of 72.7% of matches (banned in 57.2%) and wins 50.9%.
 
 What is the best build for Belerick?
 

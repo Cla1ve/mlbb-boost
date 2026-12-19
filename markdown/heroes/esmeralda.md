@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,69% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,71% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -21,7 +21,7 @@ S
 
 Выбор
 
-0,9%
+0,8%
 
 Баны
 
@@ -60,8 +60,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -348,7 +348,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Эсмеральду
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Эсмеральда
 
@@ -387,7 +387,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Эсмеральду в MLBB?
 
-За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Кусака, Алдос и Марсель.
+За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Кусака, Алдос и Фовиус.
 
 Как играть за Эсмеральду?
 
@@ -395,7 +395,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,69% в Мифической славе за последние 7 дней и 47,27% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+46,71% в Мифической славе за последние 7 дней и 47,32% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -403,7 +403,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир S, 9-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 1,6%) и выигрывает 46,7%.
+Тир S, 9-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 75,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,1% матчей (бан 1,6%) и выигрывает 46,7%.
 
 Какая сборка на Эсмеральду лучшая?
 

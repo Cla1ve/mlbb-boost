@@ -59,8 +59,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/pharsa.webp)Pharsa51.8%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis57.7%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/change.webp)Chang'e56.3%](https://boostmlbb.ru/en/heroes/change.html#build)
--   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Nana52.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
 
 ## Story
 

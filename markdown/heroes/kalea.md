@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,71% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,70% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -61,10 +61,10 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -467,7 +467,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Какой процент побед у Калеа сейчас?
 
-52,71% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,70% в Мифической славе за последние 7 дней и 51,44% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 

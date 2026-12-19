@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,63% побед, тир D."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 45,65% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№133**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№33**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№31**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№130**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -314,7 +314,7 @@ D
 
 ### Кто контрит Нану
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ### Кого контрит Нана
 
@@ -389,7 +389,7 @@ D
 
 Кто контрит Нану в MLBB?
 
-За последние 30 дней Нану чаще всего обыгрывают Одетта, Лолита, Сабер, Дариус и Фрейя.
+За последние 30 дней Нану чаще всего обыгрывают Одетта, Лолита, Сабер, Фрейя и Дариус.
 
 Как играть за Нану?
 
@@ -397,7 +397,7 @@ D
 
 Какой процент побед у Наны сейчас?
 
-45,63% в Мифической славе за последние 7 дней и 47,09% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+45,65% в Мифической славе за последние 7 дней и 47,07% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Наны?
 
@@ -405,7 +405,7 @@ D
 
 Стоит ли брать Нану в текущей мете?
 
-Тир D, 133-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,1%) и выигрывает 45,6%.
+Тир D, 130-е место из 134 героев и 32-е среди магов. В турнирах за последний месяц Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 1,1%) и выигрывает 45,6%.
 
 Какая сборка на Нану лучшая?
 

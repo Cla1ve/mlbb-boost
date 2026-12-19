@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 17 декабря
+23 героя · Обновлено 19 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,6% побед и бан в 66,6% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
+Среди стрелков сейчас лидируют Обсидия, Кимми и Бруно. Обсидия: 52,6% побед и бан в 66,5% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-66,6%
+66,5%
 
 [
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-1,4%
+1,5%
 
 [
 
@@ -207,7 +207,7 @@ S
 
 2,1%
 
-66,6%
+66,5%
 
 45,2%
 
@@ -235,7 +235,7 @@ A
 
 1,2%
 
-1,4%
+1,5%
 
 39,0%
 
@@ -291,7 +291,7 @@ C
 
 0,3%
 
-0,5%
+0,4%
 
 18,1%
 
@@ -329,7 +329,7 @@ C
 
 C
 
-50,8%
+50,7%
 
 1,0%
 
@@ -347,7 +347,7 @@ C
 
 1,4%
 
-1,7%
+1,8%
 
 3,8%
 
@@ -399,7 +399,7 @@ D
 
 D
 
-50,1%
+50,0%
 
 0,8%
 
@@ -417,7 +417,7 @@ D
 
 0,9%
 
-0,6%
+0,7%
 
 —
 
@@ -469,7 +469,7 @@ D
 
 D
 
-46,3%
+46,2%
 
 0,2%
 
@@ -534,12 +534,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/hanabi.webp)Ханаби54,3%](https://boostmlbb.ru/heroes/hanabi.html)
-2.  [![](/images/heroes/edith.webp)Эдит54,2%](https://boostmlbb.ru/heroes/edith.html)
-3.  [![](/images/heroes/bruno.webp)Бруно52,8%](https://boostmlbb.ru/heroes/bruno.html)
+1.  [![](/images/heroes/hanabi.webp)Ханаби54,2%](https://boostmlbb.ru/heroes/hanabi.html)
+2.  [![](/images/heroes/edith.webp)Эдит54,1%](https://boostmlbb.ru/heroes/edith.html)
+3.  [![](/images/heroes/bruno.webp)Бруно53,5%](https://boostmlbb.ru/heroes/bruno.html)
 4.  [![](/images/heroes/irithel.webp)Иритель52,6%](https://boostmlbb.ru/heroes/irithel.html)
 5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-6.  [![](/images/heroes/natan.webp)Натан50,8%](https://boostmlbb.ru/heroes/natan.html)
+6.  [![](/images/heroes/natan.webp)Натан51,2%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
 
@@ -556,7 +556,7 @@ D
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир S, 52,6% побед, бан в 66,6% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 17 декабря 2026 года.
+Обсидия: тир S, 52,6% побед, бан в 66,5% матчей Мифической славы за 7 дней. Следом идут Кимми и Бруно. Данные на 19 декабря 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -564,11 +564,11 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (66,6%), Лесли (8,1%) и Ханаби (2,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (66,5%), Лесли (8,1%) и Ханаби (2,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 134 героев на 17 декабря 2026 года. В списке все герои роли «Стрелок».
+23 из 134 героев на 19 декабря 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 

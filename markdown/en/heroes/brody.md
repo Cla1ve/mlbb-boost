@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -449,7 +449,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.36% at Mythical Glory over the last 7 days and 50.10% across all ranks over 30 days, as of 17 December 2026.
+50.36% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Brody play?
 

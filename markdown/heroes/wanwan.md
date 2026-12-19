@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,28% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,3%
+46,2%
 
 Выбор
 
@@ -59,10 +59,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ванван[Все контрпики](https://boostmlbb.ru/#draft)
@@ -305,7 +305,7 @@ Wanwan deals more damage in the mid-to-late game.
 
 ### Кого контрит Ванван
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Ванван выигрывает чаще
 
@@ -350,7 +350,7 @@ Wanwan deals more damage in the mid-to-late game.
 
 Какой процент побед у Ванван сейчас?
 
-46,28% в Мифической славе за последние 7 дней и 47,55% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+46,22% в Мифической славе за последние 7 дней и 47,87% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,7 +358,7 @@ Wanwan deals more damage in the mid-to-late game.
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 113-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 46,3%.
+Тир D, 113-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 46,2%.
 
 Какая сборка на Ванван лучшая?
 

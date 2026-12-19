@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.69% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.71% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 -   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -348,7 +348,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who counters Esmeralda
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Esmeralda counters
 
@@ -387,7 +387,7 @@ After becoming the successor of the astrologers, Esmeralda guards the Starmoon C
 
 Who counters Esmeralda in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Aldous and Marcel.
+Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Aldous and Phoveus.
 
 How do you play Esmeralda?
 
@@ -395,7 +395,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.69% at Mythical Glory over the last 7 days and 47.27% across all ranks over 30 days, as of 17 December 2026.
+46.71% at Mythical Glory over the last 7 days and 47.32% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -403,7 +403,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.6%) and wins 46.7%.
+Tier S, #9 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.6%) and wins 46.7%.
 
 What is the best build for Esmeralda?
 

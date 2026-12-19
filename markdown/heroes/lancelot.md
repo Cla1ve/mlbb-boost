@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,83% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -300,7 +300,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### С кем Ланселот выигрывает чаще
 
@@ -377,7 +377,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Дори, Атлас, Инь, Альфа и Джонсон.
+За последние 30 дней Ланселота чаще всего обыгрывают Дори, Атлас, Инь, Альфа и Эйдора.
 
 Как играть за Ланселота?
 
@@ -385,7 +385,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Какой процент побед у Ланселота сейчас?
 
-41,83% в Мифической славе за последние 7 дней и 43,19% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+41,79% в Мифической славе за последние 7 дней и 43,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 

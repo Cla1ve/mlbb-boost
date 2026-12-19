@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.02% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 50.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.0%
+50.9%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **53.5%**![](/images/ranks/Legend.webp)Legend
+1.  **53.4%**![](/images/ranks/Epic.webp)Epic
+2.  **53.1%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-51.02% at Mythical Glory over the last 7 days and 51.95% across all ranks over 30 days, as of 17 December 2026.
+50.94% at Mythical Glory over the last 7 days and 51.99% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #95 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.4%) and wins 51.0%.
+Tier D, #95 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.4%) and wins 50.9%.
 
 What is the best build for Benedetta?
 

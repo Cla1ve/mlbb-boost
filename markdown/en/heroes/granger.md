@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.7%**![](/images/ranks/Epic.webp)Epic
-2.  **42.3%**![](/images/ranks/Legend.webp)Legend
+1.  **43.5%**![](/images/ranks/Epic.webp)Epic
+2.  **43.1%**![](/images/ranks/Legend.webp)Legend
 3.  **40.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **41.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -424,7 +424,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.22% at Mythical Glory over the last 7 days and 43.07% across all ranks over 30 days, as of 17 December 2026.
+44.22% at Mythical Glory over the last 7 days and 43.16% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Granger play?
 
@@ -432,7 +432,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #65 of 134 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 16.4% of matches (banned in 1.4%) and wins 44.2%.
+Tier D, #65 of 134 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 1.4%) and wins 44.2%.
 
 What is the best build for Granger?
 

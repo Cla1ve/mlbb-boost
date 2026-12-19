@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,78% побед, тир C."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 50,74% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,8%
+50,7%
 
 Выбор
 
@@ -59,9 +59,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -335,7 +335,7 @@ C
 
 ### Кто контрит Москова
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Кого контрит Москов
 
@@ -420,7 +420,7 @@ C
 
 Кто контрит Москова в MLBB?
 
-За последние 30 дней Москова чаще всего обыгрывают Глу, Джой, Фанни, Беатрис и Ванван.
+За последние 30 дней Москова чаще всего обыгрывают Глу, Джой, Фанни, Ванван и Беатрис.
 
 Как играть за Москова?
 
@@ -428,7 +428,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-50,78% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,74% в Мифической славе за последние 7 дней и 50,25% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -436,7 +436,7 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 56-е место из 134 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,7% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 0,2%) и выигрывает 50,8%.
+Тир C, 56-е место из 134 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,7% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 0,2%) и выигрывает 50,7%.
 
 Какая сборка на Москова лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Эстес MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 52,62% побед, тир B."
+description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 52,65% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/estes.html
 language: ru
 ---
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -354,7 +354,7 @@ B
 
 ### Кто контрит Эстеса
 
-[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Кого контрит Эстес
 
@@ -395,7 +395,7 @@ B
 
 Кто контрит Эстеса в MLBB?
 
-За последние 30 дней Эстеса чаще всего обыгрывают Фарамис, Циклоп, Алиса, Маша и Чичи.
+За последние 30 дней Эстеса чаще всего обыгрывают Фарамис, Циклоп, Алиса, Чичи и Маша.
 
 Как играть за Эстеса?
 
@@ -403,7 +403,7 @@ B
 
 Какой процент побед у Эстеса сейчас?
 
-52,62% в Мифической славе за последние 7 дней и 52,71% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+52,65% в Мифической славе за последние 7 дней и 52,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Эстеса?
 

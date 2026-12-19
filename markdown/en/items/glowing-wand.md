@@ -79,8 +79,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/zhask.webp)Zhask57.6%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/change.webp)Chang'e55.9%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi48.9%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
--   [![](/images/heroes/dori.webp)Dori50.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Dori50.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
 
 ## Patch changes
 

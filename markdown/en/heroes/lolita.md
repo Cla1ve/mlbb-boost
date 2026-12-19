@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.82% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.91% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.8%
+53.9%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.0%**![](/images/ranks/Epic.webp)Epic
-2.  **55.4%**![](/images/ranks/Legend.webp)Legend
+1.  **55.1%**![](/images/ranks/Epic.webp)Epic
+2.  **55.3%**![](/images/ranks/Legend.webp)Legend
 3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.82% at Mythical Glory over the last 7 days and 53.94% across all ranks over 30 days, as of 17 December 2026.
+53.91% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,7 +429,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #130 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.8%.
+Tier D, #129 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.9%.
 
 What is the best build for Lolita?
 

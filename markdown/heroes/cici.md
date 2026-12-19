@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,14% побед, тир A."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,11% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -59,9 +59,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -500,7 +500,7 @@ Cici’s laning was too strong, so her early game gets weaker and her late game 
 
 Какой процент побед у Чичи сейчас?
 
-48,14% в Мифической славе за последние 7 дней и 48,79% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+48,11% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 

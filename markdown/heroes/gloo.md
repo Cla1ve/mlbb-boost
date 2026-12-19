@@ -25,7 +25,7 @@ B
 
 Баны
 
-31,1%
+30,9%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ B
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -324,7 +324,7 @@ B
 
 ### Кто контрит Глу
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Глу
 
@@ -407,7 +407,7 @@ B
 
 Кто контрит Глу в MLBB?
 
-За последние 30 дней Глу чаще всего обыгрывают Эймон, Джонсон, Кусака, Нана и Вэйл.
+За последние 30 дней Глу чаще всего обыгрывают Эймон, Джонсон, Кусака, Нана и Инь.
 
 Как играть за Глу?
 
@@ -415,7 +415,7 @@ B
 
 Какой процент побед у Глу сейчас?
 
-50,78% в Мифической славе за последние 7 дней и 51,74% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+50,78% в Мифической славе за последние 7 дней и 51,77% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -423,7 +423,7 @@ B
 
 Стоит ли брать Глу в текущей мете?
 
-Тир B, 29-е место из 134 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 38,0% матчей (бан 31,1%) и выигрывает 50,8%.
+Тир B, 29-е место из 134 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 37,7% матчей (бан 30,9%) и выигрывает 50,8%.
 
 Какая сборка на Глу лучшая?
 

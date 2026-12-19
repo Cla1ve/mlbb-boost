@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,93% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,91% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -59,10 +59,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Икс.Борга[Все контрпики](https://boostmlbb.ru/#draft)
@@ -424,7 +424,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Какой процент побед у Икс.Борга сейчас?
 
-48,93% в Мифической славе за последние 7 дней и 49,82% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+48,91% в Мифической славе за последние 7 дней и 49,85% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 

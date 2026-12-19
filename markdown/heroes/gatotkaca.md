@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,04% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,01% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -61,10 +61,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **44,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -348,7 +348,7 @@ Once his Ultimate starts, the camera now stays on the landing area instead of re
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,04% в Мифической славе за последние 7 дней и 45,48% на всех рангах за 30 дней, данные на 17 декабря 2026 года.
+44,01% в Мифической славе за последние 7 дней и 45,41% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
