@@ -23,7 +23,7 @@ MSL Thailand S2, champion
 
 M8 matches
 
-2–2
+2–3
 
 Titles
 
@@ -55,7 +55,7 @@ Titles
 
     Joined July 2026
 
-    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Fredrinn](/images/heroes/fredrinn.webp)](https://boostmlbb.ru/en/heroes/fredrinn.html "Fredrinn: 1")[![Harley](/images/heroes/harley.webp)](https://boostmlbb.ru/en/heroes/harley.html "Harley: 1")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 3")[![Harley](/images/heroes/harley.webp)](https://boostmlbb.ru/en/heroes/harley.html "Harley: 2")[![Fredrinn](/images/heroes/fredrinn.webp)](https://boostmlbb.ru/en/heroes/fredrinn.html "Fredrinn: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -91,7 +91,7 @@ Titles
 
     Joined July 2026
 
-    [![Marcel](/images/heroes/marcel.webp)](https://boostmlbb.ru/en/heroes/marcel.html "Marcel: 2")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 2")
+    [![Marcel](/images/heroes/marcel.webp)](https://boostmlbb.ru/en/heroes/marcel.html "Marcel: 2")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 2")[![Badang](/images/heroes/badang.webp)](https://boostmlbb.ru/en/heroes/badang.html "Badang: 1")
 
 
 ## M8 matches
@@ -142,15 +142,15 @@ Wild Card, semifinal
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo5
+0:3
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Leon Esports TH heroes
 
-4 games at M8, times picked
+7 games at M8, times picked
 
-[![](/images/heroes/brody.webp)**Brody**3 · 67% wins](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/uranus.webp)**Uranus**3 · 33% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 100% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/kalea.webp)**Kalea**2 · 100% wins](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/eudora.webp)**Eudora**2 · 0% wins](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/marcel.webp)**Marcel**2 · 0% wins](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/uranus.webp)**Uranus**5 · 20% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/brody.webp)**Brody**4 · 50% wins](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/aulus.webp)**Aulus**3 · 67% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/kalea.webp)**Kalea**2 · 100% wins](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/eudora.webp)**Eudora**2 · 0% wins](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/marcel.webp)**Marcel**2 · 0% wins](https://boostmlbb.ru/en/heroes/marcel.html)
 
 Lane
 
@@ -162,31 +162,31 @@ Most picked
 
 Jvckkk, Kairo
 
-[![](/images/heroes/uranus.webp)Uranus3](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")
+[![](/images/heroes/uranus.webp)Uranus5](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Xerross
 
-[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/fredrinn.webp)Fredrinn1](https://boostmlbb.ru/en/heroes/fredrinn.html "Fredrinn")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")
+[![](/images/heroes/aulus.webp)Aulus3](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/harley.webp)Harley2](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/fredrinn.webp)Fredrinn1](https://boostmlbb.ru/en/heroes/fredrinn.html "Fredrinn")[![](/images/heroes/baxia.webp)Baxia1](https://boostmlbb.ru/en/heroes/baxia.html "Baxia")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Karnnz
 
-[![](/images/heroes/eudora.webp)Eudora2](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/kimmy.webp)Kimmy1](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")
+[![](/images/heroes/eudora.webp)Eudora2](https://boostmlbb.ru/en/heroes/eudora.html "Eudora")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")[![](/images/heroes/kimmy.webp)Kimmy1](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")[![](/images/heroes/novaria.webp)Novaria1](https://boostmlbb.ru/en/heroes/novaria.html "Novaria")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Lrizz, SuperManes
 
-[![](/images/heroes/brody.webp)Brody3](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")
+[![](/images/heroes/brody.webp)Brody4](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/claude.webp)Claude1](https://boostmlbb.ru/en/heroes/claude.html "Claude")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Sylvie
 
-[![](/images/heroes/marcel.webp)Marcel2](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/kalea.webp)Kalea2](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
+[![](/images/heroes/marcel.webp)Marcel2](https://boostmlbb.ru/en/heroes/marcel.html "Marcel")[![](/images/heroes/kalea.webp)Kalea2](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")[![](/images/heroes/badang.webp)Badang1](https://boostmlbb.ru/en/heroes/badang.html "Badang")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")
 
 ## Achievements
 
@@ -242,7 +242,7 @@ Jvckkk (exp lane), Kairo (exp lane), Xerross (jungle), Karnnz (mid), Lrizz (gold
 
 When does Leon Esports TH play at M8?
 
-Next: December 19 at 11:15 Moscow time against Saigon Phantom.
+The team has finished its M8 run with 2–3 in matches.
 
 How did Leon Esports TH qualify for M8?
 
@@ -254,4 +254,4 @@ MSL Thailand Season 2 (2026), MLBB Super League Thailand Season 2 - Open Qualifi
 
 Which heroes does Leon Esports TH pick most?
 
-Brody (3), Uranus (3), Aulus (2), Kalea (2), Eudora (2).
+Uranus (5), Brody (4), Aulus (3), Kalea (2), Eudora (2).

@@ -45,7 +45,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 2")[![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 1")[![Harley](/images/heroes/harley.webp)](https://boostmlbb.ru/en/heroes/harley.html "Harley: 1")
+    [![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 2")[![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Harley](/images/heroes/harley.webp)](https://boostmlbb.ru/en/heroes/harley.html "Harley: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -55,7 +55,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 2")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 1")[![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 1")
+    [![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 2")[![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 2")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -81,7 +81,7 @@ M8 matches
 
     Joined September 2025
 
-    [![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 2")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 1")
+    [![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 3")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")[![Kalea](/images/heroes/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html "Kalea: 1")
 
 
 ## M8 matches
@@ -138,9 +138,9 @@ Bo5
 
 ## FUT Esports heroes
 
-4 games at M8, times picked
+5 games at M8, times picked
 
-[![](/images/heroes/bruno.webp)**Bruno**3 · 67% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/hirara.webp)**Hirara**2 · 100% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/xavier.webp)**Xavier**2 · 100% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/belerick.webp)**Belerick**2 · 50% wins](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/uranus.webp)**Uranus**1 · 100% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/selena.webp)**Selena**1 · 100% wins](https://boostmlbb.ru/en/heroes/selena.html)
+[![](/images/heroes/bruno.webp)**Bruno**3 · 67% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/belerick.webp)**Belerick**3 · 33% wins](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/hirara.webp)**Hirara**2 · 100% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/xavier.webp)**Xavier**2 · 100% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 50% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/valir.webp)**Valir**2 · 0% wins](https://boostmlbb.ru/en/heroes/valir.html)
 
 Lane
 
@@ -158,25 +158,25 @@ Ekşi
 
 Kazue
 
-[![](/images/heroes/hirara.webp)Hirara2](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/aulus.webp)Aulus1](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")
+[![](/images/heroes/hirara.webp)Hirara2](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Saiki
 
-[![](/images/heroes/xavier.webp)Xavier2](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
+[![](/images/heroes/xavier.webp)Xavier2](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir2](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Rx, Ranque
 
-[![](/images/heroes/bruno.webp)Bruno3](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/brody.webp)Brody1](https://boostmlbb.ru/en/heroes/brody.html "Brody")
+[![](/images/heroes/bruno.webp)Bruno3](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/brody.webp)Brody1](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Blotzfet
 
-[![](/images/heroes/belerick.webp)Belerick2](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
+[![](/images/heroes/belerick.webp)Belerick3](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
 
 ## Achievements
 
@@ -274,4 +274,4 @@ MTC Türkiye S8, place 2.
 
 Which heroes does FUT Esports pick most?
 
-Bruno (3), Hirara (2), Xavier (2), Belerick (2), Uranus (1).
+Bruno (3), Belerick (3), Hirara (2), Xavier (2), Aulus (2).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:51:15Z",
+ "updated": "2026-12-19T13:05:35Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -1083,10 +1083,126 @@
        "bo": 5,
        "a": "saigon phantom",
        "b": "leon esports th",
-       "score": null,
-       "winner": 0,
+       "score": [
+        3,
+        0
+       ],
+       "winner": 1,
        "at": "2026-12-19T15:15:00+07:00",
-       "day": "2026-12-19"
+       "day": "2026-12-19",
+       "games": [
+        {
+         "w": 1,
+         "len": "16:38",
+         "picks": [
+          [
+           "lukas",
+           "hirara",
+           "xavier",
+           "claude",
+           "belerick"
+          ],
+          [
+           "uranus",
+           "aulus",
+           "novaria",
+           "bruno",
+           "badang"
+          ]
+         ],
+         "bans": [
+          [
+           "marcel",
+           "brody",
+           "phoveus",
+           "lylia",
+           "valentina"
+          ],
+          [
+           "atlas",
+           "kalea",
+           "freya",
+           "esmeralda",
+           "barats"
+          ]
+         ],
+         "vod": ""
+        },
+        {
+         "w": 1,
+         "len": "28:11",
+         "picks": [
+          [
+           "sora",
+           "aulus",
+           "lylia",
+           "claude",
+           "carmilla"
+          ],
+          [
+           "uranus",
+           "harley",
+           "valentina",
+           "brody",
+           "minotaur"
+          ]
+         ],
+         "bans": [
+          [
+           "marcel",
+           "freya",
+           "kalea",
+           "lukas",
+           "fredrinn"
+          ],
+          [
+           "xavier",
+           "hirara",
+           "belerick",
+           "clint",
+           "harith"
+          ]
+         ],
+         "vod": ""
+        },
+        {
+         "w": 1,
+         "len": "11:40",
+         "picks": [
+          [
+           "phoveus",
+           "harley",
+           "valir",
+           "melissa",
+           "belerick"
+          ],
+          [
+           "freya",
+           "baxia",
+           "xavier",
+           "claude",
+           "gloo"
+          ]
+         ],
+         "bans": [
+          [
+           "marcel",
+           "kalea",
+           "brody",
+           "mathilda",
+           "clint"
+          ],
+          [
+           "aulus",
+           "hirara",
+           "valentina",
+           "fanny",
+           "bruno"
+          ]
+         ],
+         "vod": ""
+        }
+       ]
       },
       {
        "id": "M8WILDCARD-R1M2",
@@ -1096,7 +1212,46 @@
        "score": null,
        "winner": 0,
        "at": "2026-12-19T19:25:00+07:00",
-       "day": "2026-12-19"
+       "day": "2026-12-19",
+       "games": [
+        {
+         "w": 0,
+         "len": "",
+         "picks": [
+          [
+           "sora",
+           "aulus",
+           "valir",
+           "clint",
+           "belerick"
+          ],
+          [
+           "uranus",
+           "hirara",
+           "selena",
+           "harith",
+           "masha"
+          ]
+         ],
+         "bans": [
+          [
+           "carmilla",
+           "lukas",
+           "phoveus",
+           "melissa",
+           "bruno"
+          ],
+          [
+           "kalea",
+           "marcel",
+           "freya",
+           "ruby",
+           "barats"
+          ]
+         ],
+         "vod": ""
+        }
+       ]
       }
      ]
     },
@@ -1106,7 +1261,7 @@
       {
        "id": "M8WILDCARD-R2M1",
        "bo": 5,
-       "a": "",
+       "a": "saigon phantom",
        "b": "",
        "score": null,
        "winner": 0,

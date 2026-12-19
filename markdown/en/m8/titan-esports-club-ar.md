@@ -35,7 +35,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 1")[![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 1")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 1")
+    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 2")[![Freya](/images/heroes/freya.webp)](https://boostmlbb.ru/en/heroes/freya.html "Freya: 1")[![Barats](/images/heroes/barats.webp)](https://boostmlbb.ru/en/heroes/barats.html "Barats: 1")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -45,7 +45,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Lancelot](/images/heroes/lancelot.webp)](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 2")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 2")[![Lancelot](/images/heroes/lancelot.webp)](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -87,7 +87,7 @@ M8 matches
 
     Joined August 2026
 
-    [![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")[![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")[![Carmilla](/images/heroes/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla: 1")
+    [![Masha](/images/heroes/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html "Masha: 2")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")[![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")
 
 
 ## M8 matches
@@ -144,9 +144,9 @@ Bo5
 
 ## Titan Esports Club AR heroes
 
-4 games at M8, times picked
+5 games at M8, times picked
 
-[![](/images/heroes/xavier.webp)**Xavier**3 · 67% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 50% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/freya.webp)**Freya**1 · 100% wins](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/harith.webp)**Harith**1 · 100% wins](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/atlas.webp)**Atlas**1 · 100% wins](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/lukas.webp)**Lukas**1 · 100% wins](https://boostmlbb.ru/en/heroes/lukas.html)
+[![](/images/heroes/xavier.webp)**Xavier**3 · 67% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Aulus**2 · 50% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/harith.webp)**Harith**2 · 50% wins](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/hirara.webp)**Hirara**2 · 50% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/masha.webp)**Masha**2 · 50% wins](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/uranus.webp)**Uranus**2 · 0% wins](https://boostmlbb.ru/en/heroes/uranus.html)
 
 Lane
 
@@ -158,31 +158,31 @@ Most picked
 
 Alpho
 
-[![](/images/heroes/uranus.webp)Uranus1](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/barats.webp)Barats1](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/lukas.webp)Lukas1](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")
+[![](/images/heroes/uranus.webp)Uranus2](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/freya.webp)Freya1](https://boostmlbb.ru/en/heroes/freya.html "Freya")[![](/images/heroes/barats.webp)Barats1](https://boostmlbb.ru/en/heroes/barats.html "Barats")[![](/images/heroes/lukas.webp)Lukas1](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Throwboy
 
-[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/lancelot.webp)Lancelot1](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot")[![](/images/heroes/hirara.webp)Hirara1](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")
+[![](/images/heroes/aulus.webp)Aulus2](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/hirara.webp)Hirara2](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/lancelot.webp)Lancelot1](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Sanz, Quanok
 
-[![](/images/heroes/xavier.webp)Xavier3](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")
+[![](/images/heroes/xavier.webp)Xavier3](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir1](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Venox, Carvi
 
-[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/harith.webp)Harith1](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/karrie.webp)Karrie1](https://boostmlbb.ru/en/heroes/karrie.html "Karrie")[![](/images/heroes/beatrix.webp)Beatrix1](https://boostmlbb.ru/en/heroes/beatrix.html "Beatrix")
+[![](/images/heroes/harith.webp)Harith2](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/bruno.webp)Bruno1](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/karrie.webp)Karrie1](https://boostmlbb.ru/en/heroes/karrie.html "Karrie")[![](/images/heroes/beatrix.webp)Beatrix1](https://boostmlbb.ru/en/heroes/beatrix.html "Beatrix")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 boro
 
-[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")[![](/images/heroes/masha.webp)Masha1](https://boostmlbb.ru/en/heroes/masha.html "Masha")
+[![](/images/heroes/masha.webp)Masha2](https://boostmlbb.ru/en/heroes/masha.html "Masha")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/carmilla.webp)Carmilla1](https://boostmlbb.ru/en/heroes/carmilla.html "Carmilla")
 
 ## Achievements
 
@@ -230,4 +230,4 @@ MPL MENA S10, place 2.
 
 Which heroes does Titan Esports Club AR pick most?
 
-Xavier (3), Aulus (2), Freya (1), Harith (1), Atlas (1).
+Xavier (3), Aulus (2), Harith (2), Hirara (2), Masha (2).
