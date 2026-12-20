@@ -34,7 +34,8 @@ function checkOffers(document, pathname) {
   const url = new URL(banner.querySelector('a').getAttribute('href'), origin);
   assert.equal(url.pathname, pathname.startsWith('/en/') ? '/en/order.html' : '/order.html');
   if (route === '/m8/') {
-    assert.equal(banner.parentElement.previousElementSibling?.id, 'm8-live');
+    assert.equal(banner.parentElement.id, 'm8-live');
+    assert.equal(banner.nextElementSibling?.id, 'm8-stages');
     assert.equal(url.searchParams.get('to'), 'immortal');
     assert.equal(url.searchParams.get('ts'), '100');
   } else if (route === '/heroes/') assert(banner.previousElementSibling?.matches('.tier-method'));

@@ -159,14 +159,14 @@ function placeOffers(document, file, guide, lang) {
   // Keep the entire interactive section together. Move the original link, preserving its calculator settings.
   const banner = article.querySelector('aside.bo');
   if (!banner) return;
-  const anchor = file === 'm8/index.html' ? article.querySelector('#m8-live')
+  const anchor = file === 'm8/index.html' ? article.querySelector('#m8-stages')
     : file === 'heroes/index.html' ? article.querySelector('details.tier-method')
     : ['patches/index.html', 'patches/test/index.html'].includes(file) ? article.querySelector('#archive')
     : null;
   if (anchor) {
-    if (anchor.id === 'archive') anchor.before(banner);
+    if (anchor.id === 'm8-stages' || anchor.id === 'archive') anchor.before(banner);
     else anchor.after(banner);
-    banner.dataset.offerPosition = anchor.id === 'archive' ? 'before-archive' : anchor.id ? 'after-schedule' : 'after-tier-list';
+    banner.dataset.offerPosition = anchor.id === 'archive' ? 'before-archive' : anchor.id === 'm8-stages' ? 'before-schedule' : 'after-tier-list';
     contained(banner);
   }
 }
