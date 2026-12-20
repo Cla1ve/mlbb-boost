@@ -23,7 +23,7 @@ MTC Türkiye S8, place 2
 
 M8 matches
 
-4–1
+5–1
 
 ## FUT Esports roster
 
@@ -35,7 +35,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 3")[![Lukas](/images/heroes/lukas.webp)](https://boostmlbb.ru/en/heroes/lukas.html "Lukas: 3")[![Phoveus](/images/heroes/phoveus.webp)](https://boostmlbb.ru/en/heroes/phoveus.html "Phoveus: 2")
+    [![Uranus](/images/heroes/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html "Uranus: 4")[![Lukas](/images/heroes/lukas.webp)](https://boostmlbb.ru/en/heroes/lukas.html "Lukas: 3")[![Phoveus](/images/heroes/phoveus.webp)](https://boostmlbb.ru/en/heroes/phoveus.html "Phoveus: 2")
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
@@ -45,7 +45,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 4")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 3")[![Ling](/images/heroes/ling.webp)](https://boostmlbb.ru/en/heroes/ling.html "Ling: 2")
+    [![Aulus](/images/heroes/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html "Aulus: 5")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 4")[![Ling](/images/heroes/ling.webp)](https://boostmlbb.ru/en/heroes/ling.html "Ling: 2")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
@@ -55,7 +55,7 @@ M8 matches
 
     Joined March 2026
 
-    [![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 5")[![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 2")[![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 1")
+    [![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 6")[![Valir](/images/heroes/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html "Valir: 2")[![Pharsa](/images/heroes/pharsa.webp)](https://boostmlbb.ru/en/heroes/pharsa.html "Pharsa: 2")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -81,7 +81,7 @@ M8 matches
 
     Joined September 2025
 
-    [![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 3")[![Edith](/images/heroes/edith.webp)](https://boostmlbb.ru/en/heroes/edith.html "Edith: 2")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")
+    [![Belerick](/images/heroes/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html "Belerick: 3")[![Edith](/images/heroes/edith.webp)](https://boostmlbb.ru/en/heroes/edith.html "Edith: 3")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")
 
 
 ## M8 matches
@@ -140,15 +140,21 @@ Wild Card final
 
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
-Bo5
+3:0
+
+Swiss, round 1
+
+![](/images/esports/teams/selangor-red-giants.webp)[Selangor Red Giants](https://boostmlbb.ru/en/m8/selangor-red-giants.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## FUT Esports heroes
 
-10 games at M8, times picked
+12 games at M8, times picked
 
-[![](/images/heroes/bruno.webp)**Bruno**6 · 50% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/xavier.webp)**Xavier**5 · 80% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/aulus.webp)**Aulus**4 · 50% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**3 · 100% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Uranus**3 · 67% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/lukas.webp)**Lukas**3 · 67% wins](https://boostmlbb.ru/en/heroes/lukas.html)
+[![](/images/heroes/xavier.webp)**Xavier**6 · 100% wins](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Bruno**6 · 67% wins](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/aulus.webp)**Aulus**5 · 80% wins](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**4 · 100% wins](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/uranus.webp)**Uranus**4 · 75% wins](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/lukas.webp)**Lukas**3 · 100% wins](https://boostmlbb.ru/en/heroes/lukas.html)
 
 Lane
 
@@ -160,31 +166,31 @@ Most picked
 
 Ekşi
 
-[![](/images/heroes/uranus.webp)Uranus3](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/lukas.webp)Lukas3](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")[![](/images/heroes/phoveus.webp)Phoveus2](https://boostmlbb.ru/en/heroes/phoveus.html "Phoveus")[![](/images/heroes/ruby.webp)Ruby1](https://boostmlbb.ru/en/heroes/ruby.html "Ruby")
+[![](/images/heroes/uranus.webp)Uranus4](https://boostmlbb.ru/en/heroes/uranus.html "Uranus")[![](/images/heroes/lukas.webp)Lukas3](https://boostmlbb.ru/en/heroes/lukas.html "Lukas")[![](/images/heroes/phoveus.webp)Phoveus2](https://boostmlbb.ru/en/heroes/phoveus.html "Phoveus")[![](/images/heroes/ruby.webp)Ruby1](https://boostmlbb.ru/en/heroes/ruby.html "Ruby")
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
 Kazue
 
-[![](/images/heroes/aulus.webp)Aulus4](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/hirara.webp)Hirara3](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/ling.webp)Ling2](https://boostmlbb.ru/en/heroes/ling.html "Ling")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")
+[![](/images/heroes/aulus.webp)Aulus5](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/hirara.webp)Hirara4](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/ling.webp)Ling2](https://boostmlbb.ru/en/heroes/ling.html "Ling")[![](/images/heroes/harley.webp)Harley1](https://boostmlbb.ru/en/heroes/harley.html "Harley")
 
 ![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Saiki
 
-[![](/images/heroes/xavier.webp)Xavier5](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir2](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")[![](/images/heroes/zhuxin.webp)Zhuxin1](https://boostmlbb.ru/en/heroes/zhuxin.html "Zhuxin")
+[![](/images/heroes/xavier.webp)Xavier6](https://boostmlbb.ru/en/heroes/xavier.html "Xavier")[![](/images/heroes/valir.webp)Valir2](https://boostmlbb.ru/en/heroes/valir.html "Valir")[![](/images/heroes/pharsa.webp)Pharsa2](https://boostmlbb.ru/en/heroes/pharsa.html "Pharsa")[![](/images/heroes/selena.webp)Selena1](https://boostmlbb.ru/en/heroes/selena.html "Selena")
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Rx, Ranque
 
-[![](/images/heroes/bruno.webp)Bruno6](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/brody.webp)Brody1](https://boostmlbb.ru/en/heroes/brody.html "Brody")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/kimmy.webp)Kimmy1](https://boostmlbb.ru/en/heroes/kimmy.html "Kimmy")
+[![](/images/heroes/bruno.webp)Bruno6](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/clint.webp)Clint2](https://boostmlbb.ru/en/heroes/clint.html "Clint")[![](/images/heroes/claude.webp)Claude2](https://boostmlbb.ru/en/heroes/claude.html "Claude")[![](/images/heroes/brody.webp)Brody1](https://boostmlbb.ru/en/heroes/brody.html "Brody")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
 Blotzfet
 
-[![](/images/heroes/belerick.webp)Belerick3](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/edith.webp)Edith2](https://boostmlbb.ru/en/heroes/edith.html "Edith")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
+[![](/images/heroes/belerick.webp)Belerick3](https://boostmlbb.ru/en/heroes/belerick.html "Belerick")[![](/images/heroes/edith.webp)Edith3](https://boostmlbb.ru/en/heroes/edith.html "Edith")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/kalea.webp)Kalea1](https://boostmlbb.ru/en/heroes/kalea.html "Kalea")
 
 ## Achievements
 
@@ -274,7 +280,7 @@ Ekşi (exp lane), Kazue (jungle), Saiki (mid), Rx (gold lane), Ranque (gold lane
 
 When does FUT Esports play at M8?
 
-Next: December 20 at 11:15 Moscow time against Saigon Phantom.
+From the Wild Card in Bangkok, starting December 17, 2026.
 
 How did FUT Esports qualify for M8?
 
@@ -282,4 +288,4 @@ MTC Türkiye S8, place 2.
 
 Which heroes does FUT Esports pick most?
 
-Bruno (6), Xavier (5), Aulus (4), Hirara (3), Uranus (3).
+Xavier (6), Bruno (6), Aulus (5), Hirara (4), Uranus (4).

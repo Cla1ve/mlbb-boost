@@ -23,7 +23,7 @@ MCT SEA, 4-е место
 
 Матчи на M8
 
-3–2
+3–3
 
 Титулов
 
@@ -55,7 +55,7 @@ MCT SEA, 4-е место
 
     В команде с сентябрь 2025
 
-    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 2")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 2")
+    [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 3")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 3")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 2")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -65,7 +65,7 @@ MCT SEA, 4-е место
 
     В команде с сентябрь 2026
 
-    [![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 2")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 2")[![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 2")
+    [![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 3")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 2")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 2")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -99,7 +99,7 @@ MCT SEA, 4-е место
 
     В команде с апрель 2026
 
-    [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 3")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
+    [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 4")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
 
 
 ## Матчи на M8
@@ -158,15 +158,15 @@ Wild Card, полуфинал
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
-Bo5
+0:3
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Saigon Phantom
 
-8 игр на M8, сколько раз брали
+10 игр на M8, сколько раз брали
 
-[![](/images/heroes/claude.webp)**Клауд**4 · 75% побед](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/melissa.webp)**Мелисса**4 · 50% побед](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/sora.webp)**Сора**3 · 100% побед](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/carmilla.webp)**Кармилла**3 · 67% побед](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/belerick.webp)**Белерик**3 · 67% побед](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/lylia.webp)**Лилия**2 · 100% побед](https://boostmlbb.ru/heroes/lylia.html)
+[![](/images/heroes/claude.webp)**Клауд**4 · 75% побед](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/melissa.webp)**Мелисса**4 · 50% побед](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/belerick.webp)**Белерик**4 · 50% побед](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/sora.webp)**Сора**3 · 100% побед](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/carmilla.webp)**Кармилла**3 · 67% побед](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/aulus.webp)**Аулус**3 · 67% побед](https://boostmlbb.ru/heroes/aulus.html)
 
 Линия
 
@@ -178,31 +178,31 @@ Bo5
 
 Meow, HHN
 
-[![](/images/heroes/sora.webp)Сора3](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/phoveus.webp)Фовиус2](https://boostmlbb.ru/heroes/phoveus.html "Фовиус")[![](/images/heroes/uranus.webp)Уранус1](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/alice.webp)Алиса1](https://boostmlbb.ru/heroes/alice.html "Алиса")
+[![](/images/heroes/sora.webp)Сора3](https://boostmlbb.ru/heroes/sora.html "Сора")[![](/images/heroes/phoveus.webp)Фовиус3](https://boostmlbb.ru/heroes/phoveus.html "Фовиус")[![](/images/heroes/uranus.webp)Уранус1](https://boostmlbb.ru/heroes/uranus.html "Уранус")[![](/images/heroes/alice.webp)Алиса1](https://boostmlbb.ru/heroes/alice.html "Алиса")
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
 Jowga
 
-[![](/images/heroes/hirara.webp)Хирара2](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус2](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/harley.webp)Харли2](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
+[![](/images/heroes/hirara.webp)Хирара3](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус3](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/harley.webp)Харли2](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
 
 ![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Hehehehehehe
 
-[![](/images/heroes/lylia.webp)Лилия2](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/zhuxin.webp)Чжусинь2](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/valir.webp)Валир2](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/selena.webp)Селена1](https://boostmlbb.ru/heroes/selena.html "Селена")
+[![](/images/heroes/valir.webp)Валир3](https://boostmlbb.ru/heroes/valir.html "Валир")[![](/images/heroes/lylia.webp)Лилия2](https://boostmlbb.ru/heroes/lylia.html "Лилия")[![](/images/heroes/zhuxin.webp)Чжусинь2](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь")[![](/images/heroes/xavier.webp)Ксавьер2](https://boostmlbb.ru/heroes/xavier.html "Ксавьер")
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
 HoàngTĐ, Daylight, Rai
 
-[![](/images/heroes/melissa.webp)Мелисса4](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/claude.webp)Клауд4](https://boostmlbb.ru/heroes/claude.html "Клауд")
+[![](/images/heroes/melissa.webp)Мелисса4](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/claude.webp)Клауд4](https://boostmlbb.ru/heroes/claude.html "Клауд")[![](/images/heroes/bruno.webp)Бруно1](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/harith.webp)Харит1](https://boostmlbb.ru/heroes/harith.html "Харит")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
 GNART
 
-[![](/images/heroes/carmilla.webp)Кармилла3](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/belerick.webp)Белерик3](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/gatotkaca.webp)Гатоткача1](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")
+[![](/images/heroes/belerick.webp)Белерик4](https://boostmlbb.ru/heroes/belerick.html "Белерик")[![](/images/heroes/carmilla.webp)Кармилла3](https://boostmlbb.ru/heroes/carmilla.html "Кармилла")[![](/images/heroes/kalea.webp)Калеа1](https://boostmlbb.ru/heroes/kalea.html "Калеа")[![](/images/heroes/gatotkaca.webp)Гатоткача1](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")
 
 ## Достижения
 
@@ -300,7 +300,7 @@ Meow (линия опыта), HHN (линия опыта), Jowga (лес), Heheh
 
 Когда Saigon Phantom играет на M8?
 
-Следующий матч — 20 декабря в 11:15 по Москве против FUT Esports.
+Команда завершила выступление на M8 со счётом матчей 3–3.
 
 Как Saigon Phantom попала на M8?
 
@@ -312,4 +312,4 @@ Vietnam MLBB Championship Fall 2026 (2026), Vietnam MLBB Championship Spring 202
 
 Каких героев чаще берёт Saigon Phantom?
 
-Клауд (4), Мелисса (4), Сора (3), Кармилла (3), Белерик (3).
+Клауд (4), Мелисса (4), Белерик (4), Сора (3), Кармилла (3).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:37:41Z",
+ "updated": "2026-12-20T15:11:52Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -1414,14 +1414,17 @@
        "bo": 5,
        "a": "saigon phantom",
        "b": "fut esports",
-       "score": null,
-       "winner": 0,
+       "score": [
+        0,
+        3
+       ],
+       "winner": 2,
        "at": "2026-12-20T15:15:00+07:00",
        "day": "2026-12-20",
        "games": [
         {
-         "w": 0,
-         "len": "",
+         "w": 2,
+         "len": "11:00",
          "picks": [
           [
            "phoveus",
@@ -1454,7 +1457,81 @@
            "sora"
           ]
          ],
-         "vod": ""
+         "vod": "https://www.youtube.com/watch?v=if5b0Y5RrOQ"
+        },
+        {
+         "w": 2,
+         "len": "14:55",
+         "picks": [
+          [
+           "phoveus",
+           "hirara",
+           "xavier",
+           "bruno",
+           "badang"
+          ],
+          [
+           "freya",
+           "aulus",
+           "pharsa",
+           "clint",
+           "edith"
+          ]
+         ],
+         "bans": [
+          [
+           "selena",
+           "kalea",
+           "marcel",
+           "belerick",
+           "atlas"
+          ],
+          [
+           "carmilla",
+           "lukas",
+           "lylia",
+           "hilda",
+           "mathilda"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=2MauAms_7cw"
+        },
+        {
+         "w": 2,
+         "len": "13:23",
+         "picks": [
+          [
+           "esmeralda",
+           "aulus",
+           "valir",
+           "harith",
+           "belerick"
+          ],
+          [
+           "uranus",
+           "hirara",
+           "xavier",
+           "claude",
+           "badang"
+          ]
+         ],
+         "bans": [
+          [
+           "marcel",
+           "selena",
+           "lukas",
+           "edith",
+           "khufra"
+          ],
+          [
+           "kalea",
+           "freya",
+           "lylia",
+           "sora",
+           "ruby"
+          ]
+         ],
+         "vod": "https://www.youtube.com/watch?v=98fh7ynue8Q"
         }
        ]
       }
@@ -1471,6 +1548,7 @@
    "bigetron by vitality",
    "dreammax e-sports",
    "falcon esports",
+   "fut esports",
    "natus vincere",
    "selangor red giants",
    "team falcons",
@@ -1489,81 +1567,81 @@
      {
       "id": "M8SWISSRD1-M1",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "bigetron by vitality",
+      "b": "team rey",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T13:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M2",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "fut esports",
+      "b": "selangor red giants",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T14:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M3",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "falcon esports",
+      "b": "vigor apex",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T15:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M4",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "team spirit",
+      "b": "aurora gaming ph",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T16:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M5",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "the mongolz",
+      "b": "team falcons ph",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T17:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M6",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "dreammax e-sports",
+      "b": "natus vincere",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T18:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M7",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "aurora gaming",
+      "b": "aurevia team",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T19:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      },
      {
       "id": "M8SWISSRD1-M8",
       "bo": 1,
-      "a": "",
-      "b": "",
+      "a": "team falcons",
+      "b": "team yandex",
       "score": null,
       "winner": 0,
-      "at": "2027-01-03T20:00:00+03:00",
+      "at": null,
       "day": "2027-01-03"
      }
     ]

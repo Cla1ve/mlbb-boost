@@ -130,7 +130,7 @@ Dec 19, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports**3**![](/
 
 #### Wild Card finalBo5
 
-Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/fut-esports.webp)FUT Esports
+Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**3**
 
 -   3 wins: playoffs
 -   3 losses: out
@@ -139,7 +139,7 @@ Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](
 
 0–0
 
-Jan 3, 13:00Bo1TBDTBD Jan 3, 14:00Bo1TBDTBD Jan 3, 15:00Bo1TBDTBD Jan 3, 16:00Bo1TBDTBD Jan 3, 17:00Bo1TBDTBD Jan 3, 18:00Bo1TBDTBD Jan 3, 19:00Bo1TBDTBD Jan 3, 20:00Bo1TBDTBD
+Time TBABo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Time TBABo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Time TBABo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Time TBABo1![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Time TBABo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Time TBABo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Time TBABo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ Time TBABo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
 
 #### Round 2Bo1
 
@@ -180,6 +180,112 @@ Jan 8, 14:30Bo3TBDTBD Jan 8, 16:30Bo3TBDTBD Jan 8, 18:30Bo3TBDTBD
 2–2
 
 Jan 10, 14:30Bo3TBDTBD Jan 10, 16:30Bo3TBDTBD Jan 10, 18:30Bo3TBDTBD
+
+### Standings
+
+Swiss
+
+#
+
+Team
+
+W–L
+
+1
+
+![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_
+
+0–0
+
+2
+
+![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming
+
+0–0
+
+3
+
+![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH
+
+0–0
+
+4
+
+![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality
+
+0–0
+
+5
+
+![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports
+
+0–0
+
+6
+
+![](/images/esports/teams/falcon-esports.webp)Falcon Esports
+
+0–0
+
+7
+
+![](/images/esports/teams/fut-esports.webp)FUT Esports
+
+0–0
+
+8
+
+![](/images/esports/teams/natus-vincere.webp)Natus Vincere
+
+0–0
+
+9
+
+![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants
+
+0–0
+
+10
+
+![](/images/esports/teams/team-falcons.webp)Team Falcons
+
+0–0
+
+11
+
+![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH
+
+0–0
+
+12
+
+![](/images/esports/teams/team-rey.webp)Team Rey
+
+0–0
+
+13
+
+![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_
+
+0–0
+
+14
+
+![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
+
+0–0
+
+15
+
+![](/images/esports/teams/the-mongolz.webp)The MongolZ
+
+0–0
+
+16
+
+![](/images/esports/teams/vigor-apex.webp)Vigor Apex
+
+0–0
 
 Eight teams, double elimination: one loss sends a team to the lower bracket, two losses end its run. The first round is best of three, the rest best of five.
 
@@ -276,9 +382,9 @@ Match details
 
 ## M8 meta: most picked and banned
 
-Share of 29 games played in which the hero was picked or banned.
+Share of 31 games played in which the hero was picked or banned.
 
-[![](/images/heroes/kalea.webp)**Kalea**100%](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/freya.webp)**Freya**100%](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**97%](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Aulus**97%](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**83%](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Belerick**76%](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Carmilla**72%](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/xavier.webp)**Xavier**72%](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/uranus.webp)**Uranus**69%](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/bruno.webp)**Bruno**66%](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Lukas**66%](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Atlas**59%](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/kalea.webp)**Kalea**100%](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/freya.webp)**Freya**100%](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**97%](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Aulus**97%](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**84%](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Belerick**77%](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/xavier.webp)**Xavier**74%](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/carmilla.webp)**Carmilla**71%](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/uranus.webp)**Uranus**68%](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/lukas.webp)**Lukas**68%](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/bruno.webp)**Bruno**65%](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/atlas.webp)**Atlas**58%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Frequently asked questions
 

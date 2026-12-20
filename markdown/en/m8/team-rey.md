@@ -86,7 +86,19 @@ Titles
 
 ## M8 matches
 
-The team starts in the Swiss stage in Istanbul on January 3. A draw sets the first round, the matches will appear here.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+Swiss, round 1
+
+![](/images/esports/teams/bigetron-by-vitality.webp)[Bigetron by Vitality](https://boostmlbb.ru/en/m8/bigetron-by-vitality.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 

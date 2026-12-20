@@ -134,6 +134,12 @@ Wild Card, group B
 
 1:0
 
+Swiss, round 1
+
+![](/images/esports/teams/aurora-gaming.webp)[Aurora Gaming](https://boostmlbb.ru/en/m8/aurora-gaming.html)
+
+Bo1
+
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Aurevia Team heroes
@@ -224,7 +230,7 @@ BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka 
 
 When does Aurevia Team play at M8?
 
-The team has finished its M8 run with 3–1 in matches.
+From the Wild Card in Bangkok, starting December 17, 2026.
 
 How did Aurevia Team qualify for M8?
 

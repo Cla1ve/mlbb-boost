@@ -86,7 +86,19 @@ MPL Malaysia S18, чемпион
 
 ## Матчи на M8
 
-Команда начинает со Swiss-стадии в Стамбуле 3 января. Пары первого раунда определит жеребьёвка — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+Swiss, раунд 1
+
+![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 

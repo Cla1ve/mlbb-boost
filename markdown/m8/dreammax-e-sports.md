@@ -86,7 +86,19 @@ MCT Americas, чемпион
 
 ## Матчи на M8
 
-Команда начинает со Swiss-стадии в Стамбуле 3 января. Пары первого раунда определит жеребьёвка — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+Swiss, раунд 1
+
+![](/images/esports/teams/natus-vincere.webp)[Natus Vincere](https://boostmlbb.ru/m8/natus-vincere.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 

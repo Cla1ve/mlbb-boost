@@ -134,6 +134,12 @@ Wild Card, группа B
 
 1:0
 
+Swiss, раунд 1
+
+![](/images/esports/teams/aurora-gaming.webp)[Aurora Gaming](https://boostmlbb.ru/m8/aurora-gaming.html)
+
+Bo1
+
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 
 ## Герои Aurevia Team
@@ -224,7 +230,7 @@ BadKot (линия опыта), Magistor (лес), Orb1t (лес), Bober (мид
 
 Когда Aurevia Team играет на M8?
 
-Команда завершила выступление на M8 со счётом матчей 3–1.
+С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
 
 Как Aurevia Team попала на M8?
 

@@ -80,7 +80,19 @@ MCC S8, чемпион
 
 ## Матчи на M8
 
-Команда начинает со Swiss-стадии в Стамбуле 3 января. Пары первого раунда определит жеребьёвка — матчи появятся здесь сами.
+Когда (МСК)
+
+Стадия
+
+Соперник
+
+Счёт
+
+Swiss, раунд 1
+
+![](/images/esports/teams/aurora-gaming-ph.webp)[Aurora Gaming PH](https://boostmlbb.ru/m8/aurora-gaming-ph.html)
+
+Bo1
 
 [Вся сетка и расписание M8](https://boostmlbb.ru/m8/#m8-stages)
 

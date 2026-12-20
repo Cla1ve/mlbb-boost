@@ -82,7 +82,19 @@ MPL Indonesia S18, place 2
 
 ## M8 matches
 
-The team starts in the Swiss stage in Istanbul on January 3. A draw sets the first round, the matches will appear here.
+When (Moscow)
+
+Stage
+
+Opponent
+
+Score
+
+Swiss, round 1
+
+![](/images/esports/teams/dreammax-e-sports.webp)[DreamMax e-Sports](https://boostmlbb.ru/en/m8/dreammax-e-sports.html)
+
+Bo1
 
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 

@@ -129,7 +129,7 @@ language: ru
 
 #### Финал Wild CardBo5
 
-20 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom![](/images/esports/teams/fut-esports.webp)FUT Esports
+20 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**3**
 
 -   3 победы: плей-офф
 -   3 поражения: вылет
@@ -138,7 +138,7 @@ language: ru
 
 0–0
 
-3 янв, 13:00Bo1Не определенаНе определена 3 янв, 14:00Bo1Не определенаНе определена 3 янв, 15:00Bo1Не определенаНе определена 3 янв, 16:00Bo1Не определенаНе определена 3 янв, 17:00Bo1Не определенаНе определена 3 янв, 18:00Bo1Не определенаНе определена 3 янв, 19:00Bo1Не определенаНе определена 3 янв, 20:00Bo1Не определенаНе определена
+Время уточняетсяBo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Время уточняетсяBo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Время уточняетсяBo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Время уточняетсяBo1![](/images/esports/teams/team-spirit.webp)Team Spirit_СНГ_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Время уточняетсяBo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Время уточняетсяBo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Время уточняетсяBo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_ Время уточняетсяBo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_
 
 #### Раунд 2Bo1
 
@@ -179,6 +179,112 @@ language: ru
 2–2
 
 10 янв, 14:30Bo3Не определенаНе определена 10 янв, 16:30Bo3Не определенаНе определена 10 янв, 18:30Bo3Не определенаНе определена
+
+### Положение команд
+
+Swiss
+
+#
+
+Команда
+
+В–П
+
+1
+
+![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_
+
+0–0
+
+2
+
+![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming
+
+0–0
+
+3
+
+![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH
+
+0–0
+
+4
+
+![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality
+
+0–0
+
+5
+
+![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports
+
+0–0
+
+6
+
+![](/images/esports/teams/falcon-esports.webp)Falcon Esports
+
+0–0
+
+7
+
+![](/images/esports/teams/fut-esports.webp)FUT Esports
+
+0–0
+
+8
+
+![](/images/esports/teams/natus-vincere.webp)Natus Vincere
+
+0–0
+
+9
+
+![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants
+
+0–0
+
+10
+
+![](/images/esports/teams/team-falcons.webp)Team Falcons
+
+0–0
+
+11
+
+![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH
+
+0–0
+
+12
+
+![](/images/esports/teams/team-rey.webp)Team Rey
+
+0–0
+
+13
+
+![](/images/esports/teams/team-spirit.webp)Team Spirit_СНГ_
+
+0–0
+
+14
+
+![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_
+
+0–0
+
+15
+
+![](/images/esports/teams/the-mongolz.webp)The MongolZ
+
+0–0
+
+16
+
+![](/images/esports/teams/vigor-apex.webp)Vigor Apex
+
+0–0
 
 8 команд, двойное выбывание: после первого поражения команда уходит в нижнюю сетку, после второго покидает турнир. Первый раунд до двух побед, дальше до трёх.
 
@@ -275,9 +381,9 @@ vs
 
 ## Мета M8: кого берут и банят
 
-Доля из 29 сыгранных игр, где героя взяли или забанили.
+Доля из 31 сыгранных игр, где героя взяли или забанили.
 
-[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**97%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Аулус**97%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**83%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Белерик**76%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**72%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/xavier.webp)**Ксавьер**72%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/uranus.webp)**Уранус**69%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/bruno.webp)**Бруно**66%](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Лукас**66%](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Атлас**59%](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**97%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Аулус**97%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**84%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Белерик**77%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/xavier.webp)**Ксавьер**74%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/carmilla.webp)**Кармилла**71%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/uranus.webp)**Уранус**68%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/lukas.webp)**Лукас**68%](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/bruno.webp)**Бруно**65%](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/atlas.webp)**Атлас**58%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Частые вопросы
 

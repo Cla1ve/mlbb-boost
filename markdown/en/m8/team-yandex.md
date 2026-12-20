@@ -138,6 +138,12 @@ Wild Card, group A
 
 1:0
 
+Swiss, round 1
+
+![](/images/esports/teams/team-falcons.webp)[Team Falcons](https://boostmlbb.ru/en/m8/team-falcons.html)
+
+Bo1
+
 [Full M8 bracket and schedule](https://boostmlbb.ru/en/m8/#m8-stages)
 
 ## Team Yandex heroes
@@ -262,7 +268,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-The team has finished its M8 run with 4–0 in matches.
+From the Wild Card in Bangkok, starting December 17, 2026.
 
 How did Team Yandex qualify for M8?
 
