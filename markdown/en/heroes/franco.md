@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.46% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.41% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.5%
+42.4%
 
 Pick rate
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.0%**![](/images/ranks/Epic.webp)Epic
+1.  **43.9%**![](/images/ranks/Epic.webp)Epic
 2.  **43.2%**![](/images/ranks/Legend.webp)Legend
-3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **41.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **43.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **41.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -217,14 +217,14 @@ Use 1st Skill to hook the enemy into a bad position. Follow up with 2nd Skill to
 
 ### When strongest
 
-Stronger late: 45.8% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 46.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **40.3**10–12 min
-2.  **42.1**12–14 min
-3.  **42.1**14–16 min
-4.  **43.5**16–18 min
-5.  **44.1**18–20 min
-6.  **45.8**20+ min
+1.  **41.3**10–12 min
+2.  **42.8**12–14 min
+3.  **42.7**14–16 min
+4.  **43.9**16–18 min
+5.  **44.6**18–20 min
+6.  **46.0**20+ min
 
 ### Level-up priority
 
@@ -369,11 +369,11 @@ Over the last 30 days the toughest opponents are Diggie, Angela, Fanny, Floryn a
 
 How do you play Franco?
 
-Level "Iron Hook" first and take the ultimate whenever it is available. Stronger late: 45.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Flicker to reach key targets for his Ultimate. Follow up with 1st Skill to extend the CC, then 2nd Skill to deal damage and slow.
+Level "Iron Hook" first and take the ultimate whenever it is available. Stronger late: 46.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Flicker to reach key targets for his Ultimate. Follow up with 1st Skill to extend the CC, then 2nd Skill to deal damage and slow.
 
 What is Franco’s win rate right now?
 
-42.46% at Mythical Glory over the last 7 days and 42.68% across all ranks over 30 days, as of 19 December 2026.
+42.41% at Mythical Glory over the last 7 days and 42.73% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,7 +381,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #132 of 134 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 2.7%) and wins 42.5%.
+Tier D, #132 of 134 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.2% of matches (banned in 2.7%) and wins 42.4%.
 
 What is the best build for Franco?
 

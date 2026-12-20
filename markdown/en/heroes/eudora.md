@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.76% win rate, tier A."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 50.80% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -60,16 +60,16 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Eudora build
 
@@ -253,14 +253,14 @@ During the laning phase, start with Eudora's 2nd Skill to stun the enemy hero an
 
 ### When strongest
 
-Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.3**10–12 min
+1.  **51.2**10–12 min
 2.  **51.2**12–14 min
 3.  **51.0**14–16 min
-4.  **50.1**16–18 min
-5.  **49.3**18–20 min
-6.  **49.4**20+ min
+4.  **50.2**16–18 min
+5.  **49.4**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -390,11 +390,11 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 ### Who counters Eudora
 
-[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Who Eudora counters
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
 
 ### Best teammates for Eudora
 
@@ -455,15 +455,15 @@ Eudora cut her long hair, which she had been growing for many years, and raised 
 
 Who counters Eudora in MLBB?
 
-Over the last 30 days the toughest opponents are Floryn, Natalia, Helcurt, Irithel and Zilong.
+Over the last 30 days the toughest opponents are Natalia, Floryn, Helcurt, Irithel and Zilong.
 
 How do you play Eudora?
 
-Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 51.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
+Level "Forked Lightning" first and take the ultimate whenever it is available. Stronger early: 51.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Eudora's 1st Skill to apply Superconductor to enemy heroes, then cast 2nd Skill on the right target for an AOE stun, and follow up with her Ultimate for a massive burst to the stunned heroes. Finally, use her 1st Skill again to finish off the enemy.
 
 What is Eudora’s win rate right now?
 
-50.76% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 19 December 2026.
+50.80% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Eudora play?
 
@@ -471,7 +471,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier A, #18 of 134 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 35.2% of them; at Mythical Glory over 7 days the hero is in the draft of 46.4% of matches (banned in 30.4%) and wins 50.8%.
+Tier A, #18 of 134 heroes and #5 among mages. In professional games over the last month Eudora is picked or banned in 33.1% of them; at Mythical Glory over 7 days the hero is in the draft of 46.4% of matches (banned in 30.4%) and wins 50.8%.
 
 What is the best build for Eudora?
 

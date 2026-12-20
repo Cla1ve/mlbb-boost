@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.36% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 49.45% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.4%
+49.5%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -251,14 +251,14 @@ In the laning phase, use Atlas's 2nd Skill to eject and then get close to the en
 
 ### When strongest
 
-Stronger early: 50.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.7**10–12 min
-2.  **50.5**12–14 min
-3.  **50.3**14–16 min
-4.  **49.6**16–18 min
-5.  **49.3**18–20 min
-6.  **49.5**20+ min
+1.  **51.4**10–12 min
+2.  **50.9**12–14 min
+3.  **50.7**14–16 min
+4.  **49.8**16–18 min
+5.  **49.4**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -389,7 +389,7 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Atlas
 
@@ -440,11 +440,11 @@ Over the last 30 days the toughest opponents are Layla, Popol and Kupa, Eudora, 
 
 How do you play Atlas?
 
-Level "Annihilate" first and take the ultimate whenever it is available. Stronger early: 50.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
+Level "Annihilate" first and take the ultimate whenever it is available. Stronger early: 51.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
 
 What is Atlas’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 19 December 2026.
+49.45% at Mythical Glory over the last 7 days and 50.36% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Atlas play?
 
@@ -452,7 +452,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #8 of 134 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 77.8% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 5.8%) and wins 49.4%.
+Tier S, #8 of 134 heroes and #3 among tanks. In professional games over the last month Atlas is picked or banned in 76.5% of them; at Mythical Glory over 7 days the hero is in the draft of 13.8% of matches (banned in 5.8%) and wins 49.5%.
 
 What is the best build for Atlas?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
+2.  **49.3%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Yu Zhong[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Yu Zhong build
 
@@ -255,14 +255,14 @@ In the laning phase, use Yu Zhong's 2nd Skill to slow the enemy and leap on them
 
 ### When strongest
 
-Even through the game, from 48.1% to 50.1%. Pick fights by your items rather than the clock.
+Even through the game, from 48.9% to 50.5%. Pick fights by your items rather than the clock.
 
-1.  **48.1**10–12 min
-2.  **49.5**12–14 min
-3.  **50.1**14–16 min
-4.  **49.6**16–18 min
-5.  **48.9**18–20 min
-6.  **48.7**20+ min
+1.  **49.0**10–12 min
+2.  **50.0**12–14 min
+3.  **50.5**14–16 min
+4.  **49.9**16–18 min
+5.  **49.2**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -349,7 +349,7 @@ Slightly reduced his dominance in the early to mid game.
 
 ### Who counters Yu Zhong
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Best teammates for Yu Zhong
 
@@ -410,15 +410,15 @@ Luo Yi stares madly at the black dragon flying in the sky. She knows that her lo
 
 Who counters Yu Zhong in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Minsitthar, Silvanna, Popol and Kupa and Atlas.
+Over the last 30 days the toughest opponents are Gloo, Silvanna, Minsitthar, Popol and Kupa and Atlas.
 
 How do you play Yu Zhong?
 
-Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 48.1% to 50.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
+Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 48.9% to 50.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
 
 What is Yu Zhong’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 48.96% across all ranks over 30 days, as of 19 December 2026.
+48.69% at Mythical Glory over the last 7 days and 49.04% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -426,7 +426,7 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier B, #36 of 134 heroes and #12 among fighters. In professional games over the last month Yu Zhong is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.7%.
+Tier B, #43 of 134 heroes and #14 among fighters. In professional games over the last month Yu Zhong is picked or banned in 17.9% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.4%) and wins 48.7%.
 
 What is the best build for Yu Zhong?
 

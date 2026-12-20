@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -253,14 +253,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,2**10–12 мин
-2.  **46,9**12–14 мин
-3.  **49,4**14–16 мин
-4.  **50,7**16–18 мин
-5.  **51,3**18–20 мин
-6.  **51,0**20+ мин
+1.  **44,0**10–12 мин
+2.  **47,5**12–14 мин
+3.  **49,9**14–16 мин
+4.  **51,0**16–18 мин
+5.  **51,4**18–20 мин
+6.  **51,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -342,7 +342,7 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Хилос
 
@@ -381,15 +381,15 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Нана, Инь, Джонсон и Вэйл.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Нана, Вэйл, Джонсон и Инь.
 
 Как играть за Хилоса?
 
-В первую очередь качайте «Карающий круг», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом проложите дорогу к врагам, первым навыком влетите и оглушите, а вторым и атаками наносите урон.
+В первую очередь качайте «Карающий круг», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом проложите дорогу к врагам, первым навыком влетите и оглушите, а вторым и атаками наносите урон.
 
 Какой процент побед у Хилоса сейчас?
 
-47,70% в Мифической славе за последние 7 дней и 48,74% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,70% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -397,7 +397,7 @@ D
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 73-е место из 134 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 47,7%.
+Тир D, 69-е место из 134 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,2% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 47,7%.
 
 Какая сборка на Хилоса лучшая?
 

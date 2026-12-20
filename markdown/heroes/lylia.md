@@ -1,6 +1,6 @@
 ---
 title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,71% побед, тир A."
+description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,72% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-0,2%
+0,3%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Лилию
 
@@ -217,14 +217,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 52,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **51,9**10–12 мин
-2.  **48,8**12–14 мин
-3.  **47,5**14–16 мин
-4.  **48,0**16–18 мин
+1.  **52,0**10–12 мин
+2.  **49,0**12–14 мин
+3.  **47,6**14–16 мин
+4.  **48,1**16–18 мин
 5.  **48,2**18–20 мин
-6.  **48,4**20+ мин
+6.  **48,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -320,10 +320,6 @@ A
 
 [![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
-### Кого контрит Лилия
-
-[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
 ### С кем Лилия выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -373,11 +369,11 @@ A
 
 Как играть за Лилию?
 
-В первую очередь качайте «Теневая энергия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Несколькими вторыми навыками покройте большую площадь энергией тени и первым устройте цепную реакцию. Спамьте второй и взрывайте. В опасности ультом вернитесь и восстановитесь.
+В первую очередь качайте «Теневая энергия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Несколькими вторыми навыками покройте большую площадь энергией тени и первым устройте цепную реакцию. Спамьте второй и взрывайте. В опасности ультом вернитесь и восстановитесь.
 
 Какой процент побед у Лилии сейчас?
 
-47,71% в Мифической славе за последние 7 дней и 48,73% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,72% в Мифической славе за последние 7 дней и 48,74% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -385,7 +381,7 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 25-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,2%) и выигрывает 47,7%.
+Тир A, 25-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 35,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,3%) и выигрывает 47,7%.
 
 Какая сборка на Лилию лучшая?
 

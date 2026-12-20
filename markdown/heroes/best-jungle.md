@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди лесников сейчас лидируют Хирара, Нолан и Аулус. Хирара: 50,0% побед и бан в 82,6% матчей Мифической славы за 7 дней. В списке 36 героев, из них 7 в тире S или A.
+Среди лесников сейчас лидируют Хирара, Нолан и Аулус. Хирара: 50,1% побед и бан в 82,6% матчей Мифической славы за 7 дней. В списке 36 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-50,0%
+50,1%
 
 Выбор
 
@@ -135,7 +135,7 @@ S
 
 Победы
 
-54,0%
+54,1%
 
 Выбор
 
@@ -203,13 +203,13 @@ S
 
 S
 
-50,0%
+50,1%
 
 0,8%
 
 82,6%
 
-71,1%
+71,4%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 47,9%
 
-76,5%
+72,3%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-54,0%
+54,1%
 
 0,5%
 
 6,0%
 
-73,0%
+75,3%
 
 4
 
@@ -249,9 +249,9 @@ S
 
 1,3%
 
-7,9%
+8,0%
 
-67,4%
+62,6%
 
 5
 
@@ -263,9 +263,9 @@ A
 
 0,8%
 
-7,6%
+7,7%
 
-57,5%
+56,6%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-42,1%
+41,9%
 
 0,8%
 
 1,8%
 
-43,0%
+45,9%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 4,8%
 
-28,4%
+28,9%
 
 8
 
@@ -301,11 +301,11 @@ A
 
 B
 
-52,3%
+52,4%
 
 1,5%
 
-61,4%
+61,3%
 
 0,1%
 
@@ -321,21 +321,21 @@ B
 
 1,0%
 
-18,4%
+17,8%
 
 10
 
 [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
-C
+B
 
 51,5%
 
 0,7%
 
-13,3%
+13,1%
 
-7,9%
+16,7%
 
 11
 
@@ -343,13 +343,13 @@ C
 
 C
 
-53,3%
+53,2%
 
 1,0%
 
-21,1%
+21,4%
 
-3,4%
+3,3%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 1,2%
 
-6,8%
+6,6%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 0,2%
 
-4,2%
+3,8%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 0,7%
 
-3,8%
+3,7%
 
 15
 
@@ -403,25 +403,11 @@ D
 
 0,9%
 
-9,4%
+9,6%
 
 0,1%
 
 16
-
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
-
-C
-
-48,3%
-
-1,1%
-
-1,5%
-
-3,3%
-
-17
 
 [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
@@ -434,6 +420,20 @@ D
 2,1%
 
 0,1%
+
+17
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+
+C
+
+48,4%
+
+1,1%
+
+1,5%
+
+3,1%
 
 18
 
@@ -455,13 +455,13 @@ D
 
 D
 
-51,4%
+51,3%
 
 0,9%
 
 0,8%
 
-0,3%
+0,2%
 
 20
 
@@ -475,7 +475,7 @@ D
 
 0,6%
 
-1,2%
+1,1%
 
 21
 
@@ -483,13 +483,13 @@ D
 
 D
 
-52,1%
+52,2%
 
 0,7%
 
 1,4%
 
-0,2%
+0,1%
 
 22
 
@@ -497,7 +497,7 @@ D
 
 D
 
-49,2%
+49,3%
 
 0,6%
 
@@ -506,6 +506,20 @@ D
 —
 
 23
+
+[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+
+D
+
+49,2%
+
+0,4%
+
+3,2%
+
+0,0%
+
+24
 
 [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
@@ -518,20 +532,6 @@ D
 0,8%
 
 0,8%
-
-24
-
-[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
-
-D
-
-49,2%
-
-0,4%
-
-3,2%
-
-0,1%
 
 25
 
@@ -567,13 +567,13 @@ D
 
 D
 
-51,9%
+52,0%
 
 0,4%
 
 0,2%
 
-0,0%
+0,1%
 
 28
 
@@ -591,20 +591,6 @@ D
 
 29
 
-[![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
-
-D
-
-47,8%
-
-0,4%
-
-0,2%
-
-—
-
-30
-
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 D
@@ -617,13 +603,27 @@ D
 
 —
 
+30
+
+[![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+
+D
+
+47,9%
+
+0,4%
+
+0,2%
+
+—
+
 31
 
 [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 D
 
-45,2%
+45,0%
 
 0,1%
 
@@ -632,20 +632,6 @@ D
 1,0%
 
 32
-
-[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
-
-D
-
-49,6%
-
-0,3%
-
-0,1%
-
-0,0%
-
-33
 
 [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
@@ -656,6 +642,20 @@ D
 0,3%
 
 0,4%
+
+—
+
+33
+
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+D
+
+49,5%
+
+0,3%
+
+0,1%
 
 —
 
@@ -685,7 +685,7 @@ D
 
 0,2%
 
-0,3%
+0,2%
 
 36
 
@@ -693,13 +693,13 @@ D
 
 D
 
-41,8%
+41,7%
 
 0,5%
 
 0,2%
 
-0,2%
+0,3%
 
 ## Что собирают чаще всего
 
@@ -716,12 +716,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/ling.webp)Линг53,3%](https://boostmlbb.ru/heroes/ling.html)
-2.  [![](/images/heroes/natalia.webp)Наталья52,3%](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-4.  [![](/images/heroes/aulus.webp)Аулус52,0%](https://boostmlbb.ru/heroes/aulus.html)
-5.  [![](/images/heroes/bane.webp)Бэйн51,8%](https://boostmlbb.ru/heroes/bane.html)
-6.  [![](/images/heroes/fredrinn.webp)Фредрин50,7%](https://boostmlbb.ru/heroes/fredrinn.html)
+1.  [![](/images/heroes/ling.webp)Линг53,2%](https://boostmlbb.ru/heroes/ling.html)
+2.  [![](/images/heroes/aulus.webp)Аулус52,2%](https://boostmlbb.ru/heroes/aulus.html)
+3.  [![](/images/heroes/natalia.webp)Наталья52,2%](https://boostmlbb.ru/heroes/natalia.html)
+4.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+5.  [![](/images/heroes/bane.webp)Бэйн51,9%](https://boostmlbb.ru/heroes/bane.html)
+6.  [![](/images/heroes/fredrinn.webp)Фредрин51,0%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Кто обыгрывает лесников
 
@@ -738,7 +738,7 @@ D
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 50,0% побед, бан в 82,6% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 19 декабря 2026 года.
+Хирара: тир S, 50,1% побед, бан в 82,6% матчей Мифической славы за 7 дней. Следом идут Нолан и Аулус. Данные на 19 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -746,7 +746,7 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (82,6%), Сан (61,4%) и Нолан (47,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (82,6%), Сан (61,3%) и Нолан (47,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 

@@ -276,9 +276,9 @@ Match details
 
 ## M8 meta: most picked and banned
 
-Share of 28 games played in which the hero was picked or banned.
+Share of 29 games played in which the hero was picked or banned.
 
-[![](/images/heroes/kalea.webp)**Kalea**100%](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/freya.webp)**Freya**100%](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**96%](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Aulus**96%](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**82%](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Belerick**75%](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Carmilla**75%](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/uranus.webp)**Uranus**71%](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/xavier.webp)**Xavier**71%](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Bruno**64%](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Lukas**64%](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Atlas**61%](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/kalea.webp)**Kalea**100%](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/freya.webp)**Freya**100%](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/marcel.webp)**Marcel**97%](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Aulus**97%](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Hirara**83%](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Belerick**76%](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Carmilla**72%](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/xavier.webp)**Xavier**72%](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/uranus.webp)**Uranus**69%](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/bruno.webp)**Bruno**66%](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Lukas**66%](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Atlas**59%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Frequently asked questions
 

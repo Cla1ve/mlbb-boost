@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.17% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 51.21% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+1.  **47.1%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Dyrroth build
 
@@ -255,14 +255,14 @@ In the laning phase, Dyrroth can use his 2nd Skill to close in on the enemy and 
 
 ### When strongest
 
-Stronger early: 54.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.2**10–12 min
-2.  **51.7**12–14 min
-3.  **50.7**14–16 min
-4.  **49.4**16–18 min
-5.  **48.6**18–20 min
-6.  **48.5**20+ min
+1.  **53.0**10–12 min
+2.  **50.9**12–14 min
+3.  **50.1**14–16 min
+4.  **49.1**16–18 min
+5.  **48.3**18–20 min
+6.  **48.4**20+ min
 
 ### Level-up priority
 
@@ -372,7 +372,7 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 ### Who Dyrroth counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Best teammates for Dyrroth
 
@@ -441,11 +441,11 @@ Over the last 30 days the toughest opponents are Uranus, Esmeralda, Alice, Bruno
 
 How do you play Dyrroth?
 
-Level "Burst Strike" first and take the ultimate whenever it is available. Stronger early: 54.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Dyrroth should use his 2nd Skill to close the gap with the enemy, then use his Basic Attacks and 1st Skill to deal damage, and finish off the low HP heroes with his Ultimate.
+Level "Burst Strike" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Dyrroth should use his 2nd Skill to close the gap with the enemy, then use his Basic Attacks and 1st Skill to deal damage, and finish off the low HP heroes with his Ultimate.
 
 What is Dyrroth’s win rate right now?
 
-51.17% at Mythical Glory over the last 7 days and 49.29% across all ranks over 30 days, as of 19 December 2026.
+51.21% at Mythical Glory over the last 7 days and 49.18% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -453,7 +453,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #57 of 134 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.8% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.2%) and wins 51.2%.
+Tier C, #56 of 134 heroes and #17 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 1.2%) and wins 51.2%.
 
 What is the best build for Dyrroth?
 

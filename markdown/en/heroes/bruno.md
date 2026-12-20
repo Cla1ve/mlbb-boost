@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.10% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.11% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -21,15 +21,15 @@ Win rate
 
 Pick rate
 
-1.2%
+1.3%
 
 Ban rate
 
-1.5%
+1.6%
 
 Mythical Glory, 7 days
 
--   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.9%**![](/images/ranks/Epic.webp)Epic
+2.  **55.7%**![](/images/ranks/Legend.webp)Legend
+3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Bruno build
 
@@ -219,14 +219,14 @@ In the laning phase, use Bruno's 1st Skill to get a Powerball, and start attacki
 
 ### When strongest
 
-Even through the game, from 53.4% to 55.5%. Pick fights by your items rather than the clock.
+Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.5**10–12 min
-2.  **54.6**12–14 min
-3.  **55.5**14–16 min
-4.  **55.3**16–18 min
-5.  **55.0**18–20 min
-6.  **53.4**20+ min
+1.  **56.0**10–12 min
+2.  **55.5**12–14 min
+3.  **55.9**14–16 min
+4.  **55.4**16–18 min
+5.  **54.9**18–20 min
+6.  **53.3**20+ min
 
 ### Level-up priority
 
@@ -300,7 +300,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Bruno
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Who Bruno counters
 
@@ -399,15 +399,15 @@ Bruno is no longer traveling these days, but he has never strayed from the path 
 
 Who counters Bruno in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Ling, Joy, Fanny and Obsidia.
+Over the last 30 days the toughest opponents are Wanwan, Ling, Joy, Fanny and Benedetta.
 
 How do you play Bruno?
 
-Level "Volley Shot" first and take the ultimate whenever it is available. Even through the game, from 53.4% to 55.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
+Level "Volley Shot" first and take the ultimate whenever it is available. Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
 
 What is Bruno’s win rate right now?
 
-55.10% at Mythical Glory over the last 7 days and 54.57% across all ranks over 30 days, as of 19 December 2026.
+55.11% at Mythical Glory over the last 7 days and 54.69% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,7 +415,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #20 of 134 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 39.0% of them; at Mythical Glory over 7 days the hero is in the draft of 13.9% of matches (banned in 1.5%) and wins 55.1%.
+Tier A, #19 of 134 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 41.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.2% of matches (banned in 1.6%) and wins 55.1%.
 
 What is the best build for Bruno?
 

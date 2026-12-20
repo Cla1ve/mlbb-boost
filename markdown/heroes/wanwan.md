@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,22% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 46,14% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,2%
+46,1%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Ванван
 
@@ -216,14 +216,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 52,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **41,4**10–12 мин
-2.  **45,2**12–14 мин
-3.  **47,6**14–16 мин
-4.  **49,6**16–18 мин
-5.  **50,7**18–20 мин
-6.  **51,7**20+ мин
+1.  **44,9**10–12 мин
+2.  **47,5**12–14 мин
+3.  **48,8**14–16 мин
+4.  **50,5**16–18 мин
+5.  **51,3**18–20 мин
+6.  **52,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -346,11 +346,11 @@ Wanwan deals more damage in the mid-to-late game.
 
 Как играть за Ванван?
 
-В первую очередь качайте «Путь ласточки», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке прыгайте пассивкой от обычных атак и меняйте позицию, первым попадайте как можно чаще. Когда все слабые точки пробиты, добивайте ультом.
+В первую очередь качайте «Путь ласточки», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 52,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке прыгайте пассивкой от обычных атак и меняйте позицию, первым попадайте как можно чаще. Когда все слабые точки пробиты, добивайте ультом.
 
 Какой процент побед у Ванван сейчас?
 
-46,22% в Мифической славе за последние 7 дней и 47,87% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+46,14% в Мифической славе за последние 7 дней и 48,12% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,7 +358,7 @@ Wanwan deals more damage in the mid-to-late game.
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 113-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 46,2%.
+Тир D, 113-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 46,1%.
 
 Какая сборка на Ванван лучшая?
 

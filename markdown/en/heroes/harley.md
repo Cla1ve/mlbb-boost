@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.21% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.18% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#37**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#11**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#12**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#8**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.9%**![](/images/ranks/Legend.webp)Legend
+2.  **47.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harley[All counters](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Harley build
 
@@ -219,14 +219,14 @@ In the laning phase, first use Harley's 2nd Skill to get a good angle to cast hi
 
 ### When strongest
 
-Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **31.8**10–12 min
-2.  **39.0**12–14 min
+1.  **31.9**10–12 min
+2.  **39.1**12–14 min
 3.  **43.2**14–16 min
 4.  **46.3**16–18 min
-5.  **47.4**18–20 min
-6.  **49.0**20+ min
+5.  **47.3**18–20 min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -423,11 +423,11 @@ Over the last 30 days the toughest opponents are Alice, Valir, Melissa, Joy and 
 
 How do you play Harley?
 
-Level "Poker Trick" first and take the ultimate whenever it is available. Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Harley's 2nd Skill to find a good position to land his Ultimate. Then cast his Ultimate at the target, and follow up with his 1st Skill before moving back to safety with his 2nd Skill.
+Level "Poker Trick" first and take the ultimate whenever it is available. Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Harley's 2nd Skill to find a good position to land his Ultimate. Then cast his Ultimate at the target, and follow up with his 1st Skill before moving back to safety with his 2nd Skill.
 
 What is Harley’s win rate right now?
 
-48.21% at Mythical Glory over the last 7 days and 48.13% across all ranks over 30 days, as of 19 December 2026.
+48.18% at Mythical Glory over the last 7 days and 48.06% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Harley play?
 
@@ -435,7 +435,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #37 of 134 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 18.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.0%) and wins 48.2%.
+Tier B, #37 of 134 heroes and #8 among assassins. In professional games over the last month Harley is picked or banned in 17.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.0%) and wins 48.2%.
 
 What is the best build for Harley?
 

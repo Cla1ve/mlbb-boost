@@ -49,15 +49,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hirara.webp)Hirara56.8%](https://boostmlbb.ru/en/heroes/hirara.html#build)
 -   [![](/images/heroes/freya.webp)Freya60.2%](https://boostmlbb.ru/en/heroes/freya.html#build)
 -   [![](/images/heroes/aulus.webp)Aulus52.6%](https://boostmlbb.ru/en/heroes/aulus.html#build)
--   [![](/images/heroes/barats.webp)Barats59.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny45.7%](https://boostmlbb.ru/en/heroes/fanny.html#build)
+-   [![](/images/heroes/barats.webp)Barats59.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou53.3%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/cici.webp)Cici57.5%](https://boostmlbb.ru/en/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Sora53.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong56.9%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus57.7%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/chou.webp)Chou54.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas55.0%](https://boostmlbb.ru/en/heroes/lukas.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus57.7%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong56.9%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/chou.webp)Chou54.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Saber60.0%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth54.3%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/leomord.webp)Leomord56.3%](https://boostmlbb.ru/en/heroes/leomord.html#build)
@@ -106,4 +106,4 @@ What does War Axe give?
 
 Which heroes build War Axe?
 
-It is in the popular ranked builds of 29 heroes, among them Hirara, Freya, Aulus, Barats, Fanny and Suyou.
+It is in the popular ranked builds of 29 heroes, among them Hirara, Freya, Aulus, Fanny, Barats and Suyou.

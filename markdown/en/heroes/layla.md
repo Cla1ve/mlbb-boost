@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.36% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 48.34% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.4%
+48.3%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Layla[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Layla build
 
@@ -252,14 +252,14 @@ In the laning phase, first use Layla's 2nd Skill to apply Magic Mark on the enem
 
 ### When strongest
 
-Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.1**10–12 min
-2.  **49.2**12–14 min
-3.  **51.5**14–16 min
-4.  **51.7**16–18 min
-5.  **51.7**18–20 min
-6.  **50.3**20+ min
+1.  **43.3**10–12 min
+2.  **48.8**12–14 min
+3.  **51.2**14–16 min
+4.  **51.5**16–18 min
+5.  **51.6**18–20 min
+6.  **50.2**20+ min
 
 ### Level-up priority
 
@@ -418,11 +418,11 @@ Over the last 30 days the toughest opponents are Diggie, Bruno, Rafaela, Faramis
 
 How do you play Layla?
 
-Level "Malefic Bomb" first and take the ultimate whenever it is available. Stronger late: 51.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first use Layla's 1st Skill to increase the range of her 2nd Skill. With the extra range, she can easily apply marks to enemies. Use her Ultimate to detonate them all for a hefty bit of damage, and finish off with Basic Attacks.
+Level "Malefic Bomb" first and take the ultimate whenever it is available. Stronger late: 51.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first use Layla's 1st Skill to increase the range of her 2nd Skill. With the extra range, she can easily apply marks to enemies. Use her Ultimate to detonate them all for a hefty bit of damage, and finish off with Basic Attacks.
 
 What is Layla’s win rate right now?
 
-48.36% at Mythical Glory over the last 7 days and 49.23% across all ranks over 30 days, as of 19 December 2026.
+48.34% at Mythical Glory over the last 7 days and 49.16% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Layla play?
 
@@ -430,7 +430,7 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #83 of 134 heroes and #16 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 0.7%) and wins 48.4%.
+Tier D, #80 of 134 heroes and #15 among marksmen. In professional games over the last month Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.7%) and wins 48.3%.
 
 What is the best build for Layla?
 

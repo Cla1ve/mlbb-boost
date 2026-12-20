@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,65% побед, тир S."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,66% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-52,6%
+52,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ S
 
 Баны
 
-66,5%
+66,4%
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ S
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Обсидию
 
@@ -254,11 +254,11 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 14–16 минутах выигрывает 53,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,0**10–12 мин
-2.  **54,1**12–14 мин
-3.  **54,0**14–16 мин
+1.  **52,1**10–12 мин
+2.  **53,8**12–14 мин
+3.  **53,9**14–16 мин
 4.  **52,8**16–18 мин
 5.  **51,5**18–20 мин
 6.  **51,5**20+ мин
@@ -406,7 +406,7 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 ### Кого контрит Обсидия
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Обсидия выигрывает чаще
 
@@ -489,11 +489,11 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Как играть за Обсидию?
 
-В первую очередь качайте «Игла Бездны», ульт берите, как только доступен. Сильнее в начале: на 12–14 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага обычными атаками и первым навыком, вторым меняйте позицию. Ищите момент зайти на цель с ультом и забрать её вместе с командой, а потом добивайте остальных за счёт подвижности.
+В первую очередь качайте «Игла Бездны», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 53,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага обычными атаками и первым навыком, вторым меняйте позицию. Ищите момент зайти на цель с ультом и забрать её вместе с командой, а потом добивайте остальных за счёт подвижности.
 
 Какой процент побед у Обсидии сейчас?
 
-52,65% в Мифической славе за последние 7 дней и 52,69% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,66% в Мифической славе за последние 7 дней и 52,62% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -501,7 +501,7 @@ Obsidia is meant to peak late, but her early game was a bit too strong. Lower ba
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир S, 11-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 45,2% игр; в Мифической славе за 7 дней герой попадает в драфт 87,5% матчей (бан 66,5%) и выигрывает 52,6%.
+Тир S, 12-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 43,6% игр; в Мифической славе за 7 дней герой попадает в драфт 87,4% матчей (бан 66,4%) и выигрывает 52,7%.
 
 Какая сборка на Обсидию лучшая?
 

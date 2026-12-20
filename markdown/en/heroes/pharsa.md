@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.67% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.64% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.7%
+46.6%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.4%**![](/images/ranks/Epic.webp)Epic
+1.  **47.3%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -218,14 +218,14 @@ Pharsa should start with her 1st Skill to mark the enemy, follow up with her 2nd
 
 ### When strongest
 
-Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
 1.  **44.8**10–12 min
 2.  **46.4**12–14 min
-3.  **47.8**14–16 min
+3.  **47.7**14–16 min
 4.  **47.9**16–18 min
-5.  **47.9**18–20 min
-6.  **48.9**20+ min
+5.  **47.8**18–20 min
+6.  **49.0**20+ min
 
 ### Level-up priority
 
@@ -311,7 +311,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Pharsa
 
@@ -348,15 +348,15 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Yve, Melissa, Hanabi and Dyrroth.
+Over the last 30 days the toughest opponents are Lolita, Yve, Melissa, Hanabi and Diggie.
 
 How do you play Pharsa?
 
-Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 48.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
+Level "Feathered Air Strike" first and take the ultimate whenever it is available. Stronger late: 49.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Pharsa can use her 4th Skill to get into an advantageous position to initiate a teamfight, followed by a damage combo with her 1st and 3rd skills and use her 2nd Skill when she wants to deal extra damage.
 
 What is Pharsa’s win rate right now?
 
-46.67% at Mythical Glory over the last 7 days and 47.03% across all ranks over 30 days, as of 19 December 2026.
+46.64% at Mythical Glory over the last 7 days and 47.03% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -364,7 +364,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #101 of 134 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.7%.
+Tier D, #101 of 134 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.6%.
 
 What is the best build for Pharsa?
 

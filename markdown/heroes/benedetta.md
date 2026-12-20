@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,94% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,86% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№95**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№94**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Бенедетту
 
@@ -254,12 +254,12 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,0**10–12 мин
-2.  **53,6**12–14 мин
-3.  **51,1**14–16 мин
-4.  **50,5**16–18 мин
+1.  **56,6**10–12 мин
+2.  **53,3**12–14 мин
+3.  **50,9**14–16 мин
+4.  **50,4**16–18 мин
 5.  **50,6**18–20 мин
 6.  **51,2**20+ мин
 
@@ -345,7 +345,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кого контрит Бенедетта
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Бенедетта выигрывает чаще
 
@@ -412,11 +412,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Как играть за Бенедетту?
 
-В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
+В первую очередь качайте «Призрачный удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите рывком-ударом, ультуйте туда, где враги кучно, добавьте первый навык для урона, а вторым блокируйте вражеский контроль.
 
 Какой процент побед у Бенедетты сейчас?
 
-50,94% в Мифической славе за последние 7 дней и 51,99% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,86% в Мифической славе за последние 7 дней и 52,02% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,7 +424,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 95-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,9%.
+Тир D, 94-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,9%.
 
 Какая сборка на Бенедетту лучшая?
 

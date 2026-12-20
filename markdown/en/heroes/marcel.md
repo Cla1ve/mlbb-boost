@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.80% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.82% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-66.4%
+66.3%
 
 Mythical Glory, 7 days
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **59.1%**![](/images/ranks/Epic.webp)Epic
-2.  **57.4%**![](/images/ranks/Legend.webp)Legend
+1.  **59.0%**![](/images/ranks/Epic.webp)Epic
+2.  **58.1%**![](/images/ranks/Legend.webp)Legend
 3.  **57.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -219,14 +219,14 @@ During the laning phase, use Marcel's 2nd Skill to run up to the enemy and cast 
 
 ### When strongest
 
-Stronger early: 61.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 62.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **61.2**10–12 min
-2.  **58.9**12–14 min
-3.  **57.2**14–16 min
-4.  **55.6**16–18 min
-5.  **54.0**18–20 min
-6.  **52.2**20+ min
+1.  **62.7**10–12 min
+2.  **59.8**12–14 min
+3.  **57.8**14–16 min
+4.  **55.9**16–18 min
+5.  **54.2**18–20 min
+6.  **52.4**20+ min
 
 ### Level-up priority
 
@@ -369,7 +369,7 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Marcel counters
 
@@ -478,15 +478,15 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Popol and Kupa.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Chip.
 
 How do you play Marcel?
 
-Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 61.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
+Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 62.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
 
 What is Marcel’s win rate right now?
 
-56.80% at Mythical Glory over the last 7 days and 57.23% across all ranks over 30 days, as of 19 December 2026.
+56.82% at Mythical Glory over the last 7 days and 57.34% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Marcel play?
 
@@ -494,7 +494,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 134 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 69.6% of matches (banned in 66.4%) and wins 56.8%.
+Tier S, #2 of 134 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.3% of them; at Mythical Glory over 7 days the hero is in the draft of 69.5% of matches (banned in 66.3%) and wins 56.8%.
 
 What is the best build for Marcel?
 

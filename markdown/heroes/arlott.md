@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,57% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,54% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,6%
+47,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,9 +60,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,4%**![](/images/ranks/Mythic.webp)Мифик
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Арлотта
 
@@ -254,14 +254,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 12–14 минутах выигрывает 49,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 49,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,7**10–12 мин
-2.  **49,3**12–14 мин
-3.  **48,7**14–16 мин
-4.  **47,9**16–18 мин
+1.  **49,5**10–12 мин
+2.  **49,5**12–14 мин
+3.  **49,0**14–16 мин
+4.  **48,0**16–18 мин
 5.  **47,1**18–20 мин
-6.  **46,8**20+ мин
+6.  **46,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -342,7 +342,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
@@ -447,11 +447,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Как играть за Арлотта?
 
-В первую очередь качайте «Отмщение», ульт берите, как только доступен. Сильнее в начале: на 12–14 минутах выигрывает 49,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке ударьте помеченного вторым, затем ультом по команде дайте контроль и метки. Вторым прыгайте от цели к цели, а когда метки кончатся, первым пометьте снова.
+В первую очередь качайте «Отмщение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 49,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке ударьте помеченного вторым, затем ультом по команде дайте контроль и метки. Вторым прыгайте от цели к цели, а когда метки кончатся, первым пометьте снова.
 
 Какой процент побед у Арлотта сейчас?
 
-47,57% в Мифической славе за последние 7 дней и 47,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,54% в Мифической славе за последние 7 дней и 47,71% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -459,7 +459,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 60-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,2%) и выигрывает 47,6%.
+Тир C, 59-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,2%) и выигрывает 47,5%.
 
 Какая сборка на Арлотта лучшая?
 

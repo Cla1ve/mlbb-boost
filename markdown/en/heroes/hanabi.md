@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.73% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.74% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.9%**![](/images/ranks/Epic.webp)Epic
-2.  **54.2%**![](/images/ranks/Legend.webp)Legend
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+2.  **53.8%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Hanabi build
 
@@ -254,13 +254,13 @@ In the laning phase, use Hanabi's 2nd Skill to poke the enemy and mark them, and
 
 ### When strongest
 
-Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.2**10–12 min
-2.  **55.3**12–14 min
-3.  **54.3**14–16 min
-4.  **52.6**16–18 min
-5.  **50.9**18–20 min
+1.  **56.8**10–12 min
+2.  **54.6**12–14 min
+3.  **53.9**14–16 min
+4.  **52.4**16–18 min
+5.  **50.8**18–20 min
 6.  **48.2**20+ min
 
 ### Level-up priority
@@ -432,11 +432,11 @@ Over the last 30 days the toughest opponents are Saber, Kalea, Popol and Kupa, M
 
 How do you play Hanabi?
 
-Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
+Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
 
 What is Hanabi’s win rate right now?
 
-51.73% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 19 December 2026.
+51.74% at Mythical Glory over the last 7 days and 52.79% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -444,7 +444,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #50 of 134 heroes and #8 among marksmen. In professional games over the last month Hanabi is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.3% of matches (banned in 2.0%) and wins 51.7%.
+Tier C, #55 of 134 heroes and #9 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.5% of them; at Mythical Glory over 7 days the hero is in the draft of 19.4% of matches (banned in 2.0%) and wins 51.7%.
 
 What is the best build for Hanabi?
 

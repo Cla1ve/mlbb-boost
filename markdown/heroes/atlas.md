@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 49,36% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 49,45% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-49,4%
+49,5%
 
 Выбор
 
@@ -61,7 +61,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -251,14 +251,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 50,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 51,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **50,7**10–12 мин
-2.  **50,5**12–14 мин
-3.  **50,3**14–16 мин
-4.  **49,6**16–18 мин
-5.  **49,3**18–20 мин
-6.  **49,5**20+ мин
+1.  **51,4**10–12 мин
+2.  **50,9**12–14 мин
+3.  **50,7**14–16 мин
+4.  **49,8**16–18 мин
+5.  **49,4**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -389,7 +389,7 @@ S
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### С кем Атлас выигрывает чаще
 
@@ -440,11 +440,11 @@ S
 
 Как играть за Атласа?
 
-В первую очередь качайте «Истребление», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 50,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и включите ульт, когда в радиусе несколько врагов. Во время зарядки прицельтесь и отпустите, чтобы швырнуть их к своей команде, затем добивайте первым.
+В первую очередь качайте «Истребление», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и включите ульт, когда в радиусе несколько врагов. Во время зарядки прицельтесь и отпустите, чтобы швырнуть их к своей команде, затем добивайте первым.
 
 Какой процент побед у Атласа сейчас?
 
-49,36% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,45% в Мифической славе за последние 7 дней и 50,36% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -452,7 +452,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 8-е место из 134 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 77,8% игр; в Мифической славе за 7 дней герой попадает в драфт 13,9% матчей (бан 5,8%) и выигрывает 49,4%.
+Тир S, 8-е место из 134 героев и 3-е среди танков. В турнирах за последний месяц Атласа берут или банят в 76,5% игр; в Мифической славе за 7 дней герой попадает в драфт 13,8% матчей (бан 5,8%) и выигрывает 49,5%.
 
 Какая сборка на Атласа лучшая?
 

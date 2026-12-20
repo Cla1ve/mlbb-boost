@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.23% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.20% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.0%
+1.1%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **45.2%**![](/images/ranks/Epic.webp)Epic
 2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chou[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Chou build
 
@@ -253,14 +253,14 @@ In the laning phase, use Chou's 2nd Skill to get close to the enemy and follow u
 
 ### When strongest
 
-Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.7**10–12 min
+1.  **42.6**10–12 min
 2.  **44.4**12–14 min
-3.  **45.2**14–16 min
-4.  **46.8**16–18 min
-5.  **47.8**18–20 min
-6.  **49.7**20+ min
+3.  **45.3**14–16 min
+4.  **46.7**16–18 min
+5.  **47.7**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -389,11 +389,11 @@ Over the last 30 days the toughest opponents are X.Borg, Fanny, Beatrix, Ixia an
 
 How do you play Chou?
 
-Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
+Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Chou's 2nd and 1st Skill to get next to a key target, then use his Ultimate to knock them out of position and secure the kill with his team.
 
 What is Chou’s win rate right now?
 
-44.23% at Mythical Glory over the last 7 days and 44.80% across all ranks over 30 days, as of 19 December 2026.
+44.20% at Mythical Glory over the last 7 days and 44.81% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Chou play?
 
@@ -401,7 +401,7 @@ Fighter, played in the EXP Lane or on roam. In professional games the hero also 
 
 Is Chou strong in the current meta?
 
-Tier B, #41 of 134 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 16.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 2.1%) and wins 44.2%.
+Tier B, #44 of 134 heroes and #15 among fighters. In professional games over the last month Chou is picked or banned in 16.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 2.1%) and wins 44.2%.
 
 What is the best build for Chou?
 

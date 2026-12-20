@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,81% побед, тир D."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 44,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -247,14 +247,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **40,0**10–12 мин
-2.  **43,0**12–14 мин
-3.  **44,9**14–16 мин
-4.  **47,1**16–18 мин
-5.  **48,4**18–20 мин
-6.  **49,9**20+ мин
+1.  **42,0**10–12 мин
+2.  **44,2**12–14 мин
+3.  **45,8**14–16 мин
+4.  **47,7**16–18 мин
+5.  **48,6**18–20 мин
+6.  **50,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -342,7 +342,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Матильда выигрывает чаще
 
@@ -409,11 +409,11 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Как играть за Матильду?
 
-В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
+В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
 
 Какой процент побед у Матильды сейчас?
 
-44,81% в Мифической славе за последние 7 дней и 45,21% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+44,84% в Мифической славе за последние 7 дней и 45,38% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -421,7 +421,7 @@ Mathilda deals more damage in early- and mid-game team fights.
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир D, 103-е место из 134 героев и 24-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,7% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 1,3%) и выигрывает 44,8%.
+Тир D, 93-е место из 134 героев и 19-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 1,3%) и выигрывает 44,8%.
 
 Какая сборка на Матильду лучшая?
 

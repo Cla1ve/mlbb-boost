@@ -56,15 +56,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lesley.webp)Lesley52.2%](https://boostmlbb.ru/en/heroes/lesley.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott53.2%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.2%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/granger.webp)Granger40.3%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/beatrix.webp)Beatrix55.4%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia53.4%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta54.8%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.3%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Yin53.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/martis.webp)Martis49.7%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/martis.webp)Martis49.7%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead50.8%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/granger.webp)Granger40.3%](https://boostmlbb.ru/en/heroes/granger.html#build)
 
 ## Story
 
@@ -90,4 +90,4 @@ What does Sea Halberd give?
 
 Which heroes build Sea Halberd?
 
-It is in the popular ranked builds of 14 heroes, among them Paquito, Sun, Lesley, Arlott, Argus and Granger.
+It is in the popular ranked builds of 14 heroes, among them Paquito, Sun, Lesley, Arlott, Argus and Beatrix.

@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Иксию
 
@@ -252,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,5**10–12 мин
-2.  **52,0**12–14 мин
-3.  **49,6**14–16 мин
-4.  **47,7**16–18 мин
-5.  **47,2**18–20 мин
-6.  **47,1**20+ мин
+1.  **56,7**10–12 мин
+2.  **51,6**12–14 мин
+3.  **49,3**14–16 мин
+4.  **47,5**16–18 мин
+5.  **47,0**18–20 мин
+6.  **46,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -452,11 +452,11 @@ In Mythical Honor matches:
 
 Как играть за Иксию?
 
-В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
+В первую очередь качайте «Двойной луч», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Выберите безопасное место и накройте ультом как можно больше врагов. Не переставая жмите атаку и контролируйте вторым и первым навыками.
 
 Какой процент побед у Иксии сейчас?
 
-50,55% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,55% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -464,7 +464,7 @@ In Mythical Honor matches:
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 85-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,6%) и выигрывает 50,5%.
+Тир D, 83-е место из 134 героев и 16-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,6%) и выигрывает 50,5%.
 
 Какая сборка на Иксию лучшая?
 

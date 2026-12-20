@@ -196,6 +196,16 @@ Final
 
 Prize
 
+2026-12-19
+
+M8 World Championship
+
+place 18
+
+2:3
+
+$9,000
+
 2026-10-23
 
 MPL MENA Season 10

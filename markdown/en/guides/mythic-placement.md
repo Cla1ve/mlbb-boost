@@ -72,11 +72,11 @@ Party
 
 180 ₽
 
-200 ₽
+195 ₽
 
-230 ₽
+225 ₽
 
-450 ₽
+445 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -108,19 +108,47 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 21⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Все прошло отлично 👍🏻
+Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело
 
 HeroСан
 
-Time11ч 6м после оплаты
+Time14ч 21м после оплаты
 
-18 December 2026
+19 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2426)
+[Open review](https://t.me/Cla1ve_boost/2435)
+
+М
+
+Booster
+
+Мутант990
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда V, 2⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Быстро, четко, советую У ребят сильная фулка, сделают быстро
+
+HeroБенечка
+
+Time12ч 6м после оплаты
+
+19 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2430)
 
 M
 
@@ -148,32 +176,6 @@ Time4ч 36м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2421)
 
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 6⭐
-
-спасибо просто огромное, все супер
-
-Time1ч 18м после оплаты
-
-18 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2425)
-
 ## Price your placement
 
 Enter the matches played and your goal — the calculator shows the price.
@@ -192,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 180 ₽ for an account boost and 450 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 180 ₽ for an account boost and 445 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

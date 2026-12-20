@@ -57,12 +57,12 @@ Malefic Roar
 -   [![](/images/heroes/dyrroth.webp)Дариус57,2%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,2%](https://boostmlbb.ru/heroes/arlott.html#build)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,2%](https://boostmlbb.ru/heroes/hayabusa.html#build)
--   [![](/images/heroes/granger.webp)Грейнджер47,3%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта55,0%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,3%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/yin.webp)Инь53,5%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья60,0%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,3%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/granger.webp)Грейнджер47,3%](https://boostmlbb.ru/heroes/granger.html#build)
 
 ## История
 

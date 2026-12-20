@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,37% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,34% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,4%
+51,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№19**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Линга
 
@@ -257,10 +257,10 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 56,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,1**10–12 мин
-2.  **50,4**12–14 мин
-3.  **52,9**14–16 мин
-4.  **55,2**16–18 мин
+1.  **45,2**10–12 мин
+2.  **50,9**12–14 мин
+3.  **53,2**14–16 мин
+4.  **55,3**16–18 мин
 5.  **56,2**18–20 мин
 6.  **56,4**20+ мин
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,37% в Мифической славе за последние 7 дней и 52,26% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,34% в Мифической славе за последние 7 дней и 52,33% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -401,7 +401,7 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 79-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,8%) и выигрывает 51,4%.
+Тир D, 78-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,8%) и выигрывает 51,3%.
 
 Какая сборка на Линга лучшая?
 

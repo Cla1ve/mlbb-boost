@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.75% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.80% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-3.6%
+3.7%
 
 Mythical Glory, 7 days
 
--   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Sora build
 
@@ -260,14 +260,14 @@ When the opponent is focused on clearing Minions, poke them with Sora's 1st Skil
 
 ### When strongest
 
-Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.4**10–12 min
-2.  **51.5**12–14 min
-3.  **49.7**14–16 min
-4.  **47.4**16–18 min
-5.  **46.4**18–20 min
-6.  **46.5**20+ min
+1.  **54.9**10–12 min
+2.  **51.9**12–14 min
+3.  **50.0**14–16 min
+4.  **47.6**16–18 min
+5.  **46.7**18–20 min
+6.  **46.6**20+ min
 
 ### Level-up priority
 
@@ -480,11 +480,11 @@ Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Rafaela,
 
 How do you play Sora?
 
-Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
+Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
 
 What is Sora’s win rate right now?
 
-49.75% at Mythical Glory over the last 7 days and 49.53% across all ranks over 30 days, as of 19 December 2026.
+49.80% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Sora play?
 
@@ -492,7 +492,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #35 of 134 heroes and #11 among fighters. In professional games over the last month Sora is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.6%) and wins 49.8%.
+Tier B, #34 of 134 heroes and #10 among fighters. In professional games over the last month Sora is picked or banned in 21.9% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.7%) and wins 49.8%.
 
 What is the best build for Sora?
 

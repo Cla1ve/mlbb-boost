@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.84% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 50.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#17**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -247,10 +247,10 @@ In the laning phase, use Kadita's 1st Skill to constantly harass enemies, and lo
 
 ### When strongest
 
-Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.8**10–12 min
-2.  **51.9**12–14 min
+1.  **52.9**10–12 min
+2.  **52.0**12–14 min
 3.  **51.4**14–16 min
 4.  **50.7**16–18 min
 5.  **49.9**18–20 min
@@ -441,11 +441,11 @@ Over the last 30 days the toughest opponents are Lolita, Ixia, Johnson, Silvanna
 
 How do you play Kadita?
 
-Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 52.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
+Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, target the enemy's backline with Kadita's 1st Skill, and use her 2nd Skill when passing through enemies to knock them airborne. Follow up with her Ultimate for massive damage and avoid all incoming damage while being untargetable.
 
 What is Kadita’s win rate right now?
 
-50.84% at Mythical Glory over the last 7 days and 50.84% across all ranks over 30 days, as of 19 December 2026.
+50.83% at Mythical Glory over the last 7 days and 50.87% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kadita play?
 
@@ -453,7 +453,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #74 of 134 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.3% of matches (banned in 2.1%) and wins 50.8%.
+Tier D, #73 of 134 heroes and #16 among assassins. In professional games over the last month Kadita is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 11.2% of matches (banned in 2.1%) and wins 50.8%.
 
 What is the best build for Kadita?
 

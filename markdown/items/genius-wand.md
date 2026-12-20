@@ -1,6 +1,6 @@
 ---
 title: "Палочка гения в MLBB: цена 2000, сборка и эффект | MLBB Boost"
-description: "Палочка гения (Genius Wand) в Mobile Legends: 2 000 золота, +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Собирают Эйдора, Харли и Люнокс."
+description: "Палочка гения (Genius Wand) в Mobile Legends: 2 000 золота, +10 магическое проникновение, +75 магическая сила, +5% скорость передвижения. Собирают Эйдора, Люнокс и Харли."
 canonical: https://boostmlbb.ru/items/genius-wand.html
 language: ru
 ---
@@ -47,8 +47,8 @@ Genius Wand
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/eudora.webp)Эйдора56,5%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Харли50,2%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс54,9%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/harley.webp)Харли50,2%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер53,3%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра53,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,0%](https://boostmlbb.ru/heroes/gusion.html#build)
@@ -89,4 +89,4 @@ Genius Wand
 
 Каким героям собирать предмет «Палочка гения»?
 
-Предмет есть в популярных сборках 18 героев в рейтинге, среди них Эйдора, Харли, Люнокс, Ксавьер, Гвиневра и Госсен.
+Предмет есть в популярных сборках 18 героев в рейтинге, среди них Эйдора, Люнокс, Харли, Ксавьер, Гвиневра и Госсен.

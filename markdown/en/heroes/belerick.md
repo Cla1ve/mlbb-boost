@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.88% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 50.91% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-57.2%
+57.1%
 
 Mythical Glory, 7 days
 
--   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.3%**![](/images/ranks/Legend.webp)Legend
+1.  **53.9%**![](/images/ranks/Epic.webp)Epic
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
 3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -252,14 +252,14 @@ In teamfights, charge into the enemy formation with Belerick's 2nd Skill and tau
 
 ### When strongest
 
-Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.4**10–12 min
-2.  **52.7**12–14 min
-3.  **52.5**14–16 min
-4.  **51.9**16–18 min
-5.  **51.8**18–20 min
-6.  **51.0**20+ min
+1.  **53.1**10–12 min
+2.  **52.6**12–14 min
+3.  **52.6**14–16 min
+4.  **52.1**16–18 min
+5.  **51.9**18–20 min
+6.  **51.1**20+ min
 
 ### Level-up priority
 
@@ -393,19 +393,19 @@ Over the last 30 days the toughest opponents are Miya, Zhask, Johnson, Silvanna 
 
 How do you play Belerick?
 
-Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
+Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 53.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
 
 What is Belerick’s win rate right now?
 
-50.88% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 19 December 2026.
+50.91% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Belerick play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (41%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (38%) of the hero's picks over 60 days.
 
 Is Belerick strong in the current meta?
 
-Tier S, #13 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 45.7% of them; at Mythical Glory over 7 days the hero is in the draft of 72.7% of matches (banned in 57.2%) and wins 50.9%.
+Tier S, #11 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 48.3% of them; at Mythical Glory over 7 days the hero is in the draft of 72.6% of matches (banned in 57.1%) and wins 50.9%.
 
 What is the best build for Belerick?
 

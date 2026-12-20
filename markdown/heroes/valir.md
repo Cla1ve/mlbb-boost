@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,25% побед, тир B."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 53,23% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ B
 
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Валира
 
@@ -144,12 +144,12 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,1**10–12 мин
-2.  **55,2**12–14 мин
+1.  **57,8**10–12 мин
+2.  **55,0**12–14 мин
 3.  **53,5**14–16 мин
-4.  **52,5**16–18 мин
+4.  **52,4**16–18 мин
 5.  **52,2**18–20 мин
 6.  **51,7**20+ мин
 
@@ -233,7 +233,7 @@ B
 
 ### Кто контрит Валира
 
-[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Кого контрит Валир
 
@@ -286,15 +286,15 @@ B
 
 Кто контрит Валира в MLBB?
 
-За последние 30 дней Валира чаще всего обыгрывают Фредрин, Алиса, Леоморд, Бальмонд и Тамуз.
+За последние 30 дней Валира чаще всего обыгрывают Фредрин, Алиса, Бальмонд, Леоморд и Тамуз.
 
 Как играть за Валира?
 
-В первую очередь качайте «Взрывной огненный шар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите ульт, чтобы усилить навыки, и жгите врага первым. Если он идёт вплотную, оттолкните вторым и снова ударьте первым с большим уроном.
+В первую очередь качайте «Взрывной огненный шар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите ульт, чтобы усилить навыки, и жгите врага первым. Если он идёт вплотную, оттолкните вторым и снова ударьте первым с большим уроном.
 
 Какой процент побед у Валира сейчас?
 
-53,25% в Мифической славе за последние 7 дней и 53,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+53,23% в Мифической славе за последние 7 дней и 53,64% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -302,7 +302,7 @@ B
 
 Стоит ли брать Валира в текущей мете?
 
-Тир B, 28-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 27,7% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,3%) и выигрывает 53,3%.
+Тир B, 26-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валира берут или банят в 29,2% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 6,3%) и выигрывает 53,2%.
 
 Какая сборка на Валира лучшая?
 

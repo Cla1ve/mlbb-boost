@@ -1,6 +1,6 @@
 ---
 title: "Хирара MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 50,04% побед, тир S."
+description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 50,07% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/hirara.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-50,0%
+50,1%
 
 Выбор
 
@@ -61,7 +61,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ S
 
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Хирару
 
@@ -253,14 +253,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,1**10–12 мин
-2.  **51,0**12–14 мин
-3.  **49,9**14–16 мин
-4.  **49,2**16–18 мин
-5.  **49,0**18–20 мин
-6.  **49,1**20+ мин
+1.  **54,3**10–12 мин
+2.  **52,3**12–14 мин
+3.  **50,9**14–16 мин
+4.  **49,9**16–18 мин
+5.  **49,4**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -319,7 +319,7 @@ S
 
 ### Кто контрит Хирару
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### С кем Хирара выигрывает чаще
 
@@ -386,15 +386,15 @@ S
 
 Кто контрит Хирару в MLBB?
 
-За последние 30 дней Хирару чаще всего обыгрывают Карина, Инь, Ханзо, Сан и Альфа.
+За последние 30 дней Хирару чаще всего обыгрывают Карина, Инь, Сан, Ханзо и Альфа.
 
 Как играть за Хирару?
 
-В первую очередь качайте «Мэйсэн‑э», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке дождитесь, пока дальние цели останутся без прикрытия, и влетайте первым навыком. Связка 1 + 2 даёт урон и контроль, связка 2 + 1 добивает и выводит из строя врага. В конце добавьте второй.
+В первую очередь качайте «Мэйсэн‑э», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке дождитесь, пока дальние цели останутся без прикрытия, и влетайте первым навыком. Связка 1 + 2 даёт урон и контроль, связка 2 + 1 добивает и выводит из строя врага. В конце добавьте второй.
 
 Какой процент побед у Хирары сейчас?
 
-50,04% в Мифической славе за последние 7 дней и 50,51% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,07% в Мифической славе за последние 7 дней и 50,67% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хирары?
 
@@ -402,7 +402,7 @@ S
 
 Стоит ли брать Хирару в текущей мете?
 
-Тир S, 3-е место из 134 героев и 1-е среди убийц. В турнирах за последний месяц Хирару берут или банят в 71,1% игр; в Мифической славе за 7 дней герой попадает в драфт 90,2% матчей (бан 82,6%) и выигрывает 50,0%.
+Тир S, 3-е место из 134 героев и 1-е среди убийц. В турнирах за последний месяц Хирару берут или банят в 71,4% игр; в Мифической славе за 7 дней герой попадает в драфт 90,2% матчей (бан 82,6%) и выигрывает 50,1%.
 
 Какая сборка на Хирару лучшая?
 

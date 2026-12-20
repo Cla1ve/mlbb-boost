@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.24% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 49.27% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.2%
+49.3%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#28**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#26**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -215,14 +215,14 @@ In the laning phase, use Vale's 2nd Skill to knock the opponent airborne, then f
 
 ### When strongest
 
-Stronger late: 52.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.3**10–12 min
-2.  **49.5**12–14 min
-3.  **51.0**14–16 min
-4.  **52.0**16–18 min
-5.  **52.4**18–20 min
-6.  **52.2**20+ min
+1.  **46.0**10–12 min
+2.  **49.2**12–14 min
+3.  **50.8**14–16 min
+4.  **51.8**16–18 min
+5.  **52.2**18–20 min
+6.  **52.1**20+ min
 
 ### Level-up priority
 
@@ -299,7 +299,7 @@ To align with the adjustments to Mage attributes and Mana Costs, we've increased
 
 ### Who counters Vale
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Who Vale counters
 
@@ -340,15 +340,15 @@ As time went on, the day of The pact was coming soon. Vale's magical abilities t
 
 Who counters Vale in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Floryn.
+Over the last 30 days the toughest opponents are Odette, Estes, Melissa, Rafaela and Silvanna.
 
 How do you play Vale?
 
-Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.4% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
+Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
 
 What is Vale’s win rate right now?
 
-49.24% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 19 December 2026.
+49.27% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Vale play?
 
@@ -356,7 +356,7 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier D, #121 of 134 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.2%.
+Tier D, #120 of 134 heroes and #28 among mages. In professional games over the last month Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 49.3%.
 
 What is the best build for Vale?
 

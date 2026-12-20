@@ -49,14 +49,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/paquito.webp)Paquito55.7%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou53.3%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/cici.webp)Cici57.5%](https://boostmlbb.ru/en/heroes/cici.html#build)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong56.9%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
--   [![](/images/heroes/clint.webp)Clint51.7%](https://boostmlbb.ru/en/heroes/clint.html#build)
--   [![](/images/heroes/chou.webp)Chou48.6%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas55.0%](https://boostmlbb.ru/en/heroes/lukas.html#build)
+-   [![](/images/heroes/clint.webp)Clint51.7%](https://boostmlbb.ru/en/heroes/clint.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong56.9%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/chou.webp)Chou48.6%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Saber60.0%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.2%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa51.2%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
--   [![](/images/heroes/granger.webp)Granger47.3%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin54.3%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu54.7%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby57.3%](https://boostmlbb.ru/en/heroes/ruby.html#build)
@@ -66,6 +65,7 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/martis.webp)Martis53.6%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/alucard.webp)Alucard59.7%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead57.3%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/granger.webp)Granger47.3%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot48.0%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
 ## Story
@@ -92,4 +92,4 @@ What does Hunter Strike give?
 
 Which heroes build Hunter Strike?
 
-It is in the popular ranked builds of 23 heroes, among them Hirara, Nolan, Paquito, Suyou, Cici and Yu Zhong.
+It is in the popular ranked builds of 23 heroes, among them Hirara, Nolan, Paquito, Suyou, Cici and Lukas.

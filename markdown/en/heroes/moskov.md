@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.74% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 50.72% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.1%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.2%**![](/images/ranks/Epic.webp)Epic
+2.  **48.8%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Moskov build
 
@@ -252,14 +252,14 @@ In the laning phase, use Moskov's 1st Skill to blink to a position to stun the t
 
 ### When strongest
 
-Stronger late: 52.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.1**10–12 min
-2.  **49.9**12–14 min
+1.  **46.4**10–12 min
+2.  **50.1**12–14 min
 3.  **51.4**14–16 min
-4.  **52.7**16–18 min
-5.  **52.7**18–20 min
-6.  **51.9**20+ min
+4.  **52.6**16–18 min
+5.  **52.5**18–20 min
+6.  **51.8**20+ min
 
 ### Level-up priority
 
@@ -424,11 +424,11 @@ Over the last 30 days the toughest opponents are Gloo, Joy, Fanny, Wanwan and Be
 
 How do you play Moskov?
 
-Level "Abyss Walker" first and take the ultimate whenever it is available. Stronger late: 52.7% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Moskov's Ultimate to slow a target, then activate it again to blink behind them and use his 2nd Skill to knock them into a stun before finishing them off with Basic Attacks.
+Level "Abyss Walker" first and take the ultimate whenever it is available. Stronger late: 52.6% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Moskov's Ultimate to slow a target, then activate it again to blink behind them and use his 2nd Skill to knock them into a stun before finishing them off with Basic Attacks.
 
 What is Moskov’s win rate right now?
 
-50.74% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 19 December 2026.
+50.72% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Moskov play?
 
@@ -436,7 +436,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #56 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 0.2%) and wins 50.7%.
+Tier C, #58 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 7.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.2%) and wins 50.7%.
 
 What is the best build for Moskov?
 

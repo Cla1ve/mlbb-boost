@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -62,7 +62,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Наталью
 
@@ -252,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 56,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,7**10–12 мин
-2.  **52,1**12–14 мин
-3.  **54,7**14–16 мин
-4.  **56,3**16–18 мин
-5.  **56,8**18–20 мин
-6.  **56,4**20+ мин
+1.  **47,6**10–12 мин
+2.  **51,9**12–14 мин
+3.  **54,5**14–16 мин
+4.  **55,9**16–18 мин
+5.  **56,6**18–20 мин
+6.  **56,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -380,11 +380,11 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 
 Как играть за Наталью?
 
-В первую очередь качайте «Удар когтями», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подкрадитесь за счёт пассивки и усиленной атаки, вторым навыком повысьте живучесть, затем первый, ульт и обычная атака на добивание.
+В первую очередь качайте «Удар когтями», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подкрадитесь за счёт пассивки и усиленной атаки, вторым навыком повысьте живучесть, затем первый, ульт и обычная атака на добивание.
 
 Какой процент побед у Натальи сейчас?
 
-49,62% в Мифической славе за последние 7 дней и 51,04% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,62% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -392,7 +392,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 114-е место из 134 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,5%) и выигрывает 49,6%.
+Тир D, 111-е место из 134 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,5%) и выигрывает 49,6%.
 
 Какая сборка на Наталью лучшая?
 

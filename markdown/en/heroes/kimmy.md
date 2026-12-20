@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 47.71% win rate, tier A."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 47.68% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Kimmy build
 
@@ -218,14 +218,14 @@ In the laning phase, Build up Starlium before engaging. Use her 1st Skill to qui
 
 ### When strongest
 
-Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.4**10–12 min
-2.  **48.8**12–14 min
+1.  **55.8**10–12 min
+2.  **48.4**12–14 min
 3.  **44.7**14–16 min
-4.  **42.5**16–18 min
-5.  **42.6**18–20 min
-6.  **44.9**20+ min
+4.  **42.6**16–18 min
+5.  **42.8**18–20 min
+6.  **45.1**20+ min
 
 ### Level-up priority
 
@@ -300,7 +300,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who Kimmy counters
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ### Best teammates for Kimmy
 
@@ -363,11 +363,11 @@ Over the last 30 days the toughest opponents are Sun, Atlas, Hylos, Yin and Alic
 
 How do you play Kimmy?
 
-Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
+Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 55.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
 
 What is Kimmy’s win rate right now?
 
-47.71% at Mythical Glory over the last 7 days and 47.88% across all ranks over 30 days, as of 19 December 2026.
+47.68% at Mythical Glory over the last 7 days and 47.88% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -375,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #17 of 134 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 57.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.5%) and wins 47.7%.
+Tier A, #17 of 134 heroes and #4 among mages. In professional games over the last month Kimmy is picked or banned in 56.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.5%) and wins 47.7%.
 
 What is the best build for Kimmy?
 

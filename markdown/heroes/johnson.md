@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,87% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 47,86% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -252,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,0**10–12 мин
-2.  **49,1**12–14 мин
-3.  **51,5**14–16 мин
-4.  **51,9**16–18 мин
-5.  **51,5**18–20 мин
-6.  **50,5**20+ мин
+1.  **45,0**10–12 мин
+2.  **48,4**12–14 мин
+3.  **51,0**14–16 мин
+4.  **51,5**16–18 мин
+5.  **51,2**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -337,11 +337,11 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Джонсон выигрывает чаще
 
@@ -422,15 +422,15 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Сабер, Зилонг, Инь и Франко.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Сабер, Зилонг, Франко и Инь.
 
 Как играть за Джонсона?
 
-В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
+В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
 
 Какой процент побед у Джонсона сейчас?
 
-47,87% в Мифической славе за последние 7 дней и 49,83% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,86% в Мифической славе за последние 7 дней и 49,77% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -438,7 +438,7 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 97-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 1,0%) и выигрывает 47,9%.
+Тир D, 96-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 1,0%) и выигрывает 47,9%.
 
 Какая сборка на Джонсона лучшая?
 

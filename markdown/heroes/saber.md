@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,30% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 53,22% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-21,1%
+21,4%
 
 Мифическая слава, 7 дней
 
@@ -61,8 +61,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ C
 
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Сабера
 
@@ -247,14 +247,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 60,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 59,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **60,3**10–12 мин
-2.  **56,0**12–14 мин
-3.  **53,6**14–16 мин
-4.  **52,2**16–18 мин
-5.  **51,4**18–20 мин
-6.  **50,8**20+ мин
+1.  **59,2**10–12 мин
+2.  **55,2**12–14 мин
+3.  **52,9**14–16 мин
+4.  **51,8**16–18 мин
+5.  **51,1**18–20 мин
+6.  **50,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -342,7 +342,7 @@ C
 
 ### Кто контрит Сабера
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Сабер
 
@@ -409,15 +409,15 @@ C
 
 Кто контрит Сабера в MLBB?
 
-За последние 30 дней Сабера чаще всего обыгрывают Линг, Нолан, Люнокс, Наталья и Ив.
+За последние 30 дней Сабера чаще всего обыгрывают Линг, Нолан, Наталья, Люнокс и Ив.
 
 Как играть за Сабера?
 
-В первую очередь качайте «Летающие мечи», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 60,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком ослабляйте врага, вторым сближайтесь и добивайте ультом.
+В первую очередь качайте «Летающие мечи», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком ослабляйте врага, вторым сближайтесь и добивайте ультом.
 
 Какой процент побед у Сабера сейчас?
 
-53,30% в Мифической славе за последние 7 дней и 51,39% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+53,22% в Мифической славе за последние 7 дней и 51,29% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -425,7 +425,7 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 48-е место из 134 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 30,9% матчей (бан 21,1%) и выигрывает 53,3%.
+Тир C, 48-е место из 134 героев и 9-е среди убийц. В турнирах за последний месяц Сабера берут или банят в 3,3% игр; в Мифической славе за 7 дней герой попадает в драфт 31,3% матчей (бан 21,4%) и выигрывает 53,2%.
 
 Какая сборка на Сабера лучшая?
 

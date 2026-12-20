@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.78% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 50.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#108**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#24**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -217,14 +217,14 @@ In the laning phase, use Odette's 1st Skill to harass the opponent, and immobili
 
 ### When strongest
 
-Even through the game, from 49.6% to 51.2%. Pick fights by your items rather than the clock.
+Even through the game, from 49.0% to 50.8%. Pick fights by your items rather than the clock.
 
-1.  **49.6**10–12 min
-2.  **50.3**12–14 min
-3.  **51.2**14–16 min
-4.  **50.4**16–18 min
-5.  **50.2**18–20 min
-6.  **49.8**20+ min
+1.  **49.0**10–12 min
+2.  **49.9**12–14 min
+3.  **50.8**14–16 min
+4.  **50.1**16–18 min
+5.  **50.0**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -315,11 +315,11 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who counters Odette
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Odette counters
 
-[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Best teammates for Odette
 
@@ -384,15 +384,15 @@ She would follow the traces Lancelot left behind and search for the love of her 
 
 Who counters Odette in MLBB?
 
-Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafaela and Harith.
+Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Rafaela and Chip.
 
 How do you play Odette?
 
-Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 49.6% to 51.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
+Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 49.0% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
 
 What is Odette’s win rate right now?
 
-50.78% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 19 December 2026.
+50.75% at Mythical Glory over the last 7 days and 49.83% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Odette play?
 
@@ -400,7 +400,7 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #109 of 134 heroes and #25 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.1%) and wins 50.8%.
+Tier D, #108 of 134 heroes and #25 among mages. In professional games over the last month Odette is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.1%) and wins 50.8%.
 
 What is the best build for Odette?
 

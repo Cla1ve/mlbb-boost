@@ -1,6 +1,6 @@
 ---
 title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 17.39% win rate, tier D."
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 58.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/dori.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-17.4%
+58.8%
 
 Pick rate
 
@@ -33,7 +33,7 @@ Mythical Glory, 7 days
 -   [**#33**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#31**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
-[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Story](https://boostmlbb.ru/#lore)
+[Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Story](https://boostmlbb.ru/#lore)
 
 ## Overview
 
@@ -49,11 +49,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.5%**![](/images/ranks/Epic.webp)Epic
-2.  **46.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **17.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **44.0%**![](/images/ranks/Epic.webp)Epic
+2.  **47.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **58.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
+-   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -197,6 +197,48 @@ Mage
     Lethal Ignition
 
 
+## How to play Dori
+
+### Dori combos
+
+#### Teamfight
+
+1.  ![Starlit Parade](/images/mlbb/skills/dori-3.webp)Ult
+2.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+3.  ![Timid Courage](/images/mlbb/skills/dori-1.webp)1
+4.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+5.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+6.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+
+In mid-to-late game teamfights, use Dori's long-range CC to support allies and weave in her 2nd Skill whenever it's ready to keep up the pressure.
+
+#### Jungle
+
+1.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+2.  ![Starlit Parade](/images/mlbb/skills/dori-3.webp)Ult
+3.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+4.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+5.  ![Banner Twirl](/images/mlbb/skills/dori-2.webp)2
+
+When laning, use Dori's 2nd Skill to clear waves, poke enemies, and apply Merry Mark, while looking for opportunities to land a stun with her 3rd Skill.
+
+### When strongest
+
+Stronger late: 48.8% after minute 20. Do not take risks early, farm and fight together with your team.
+
+1.  **42.7**10–12 min
+2.  **44.4**12–14 min
+3.  **45.7**14–16 min
+4.  **46.7**16–18 min
+5.  **47.8**18–20 min
+6.  **48.8**20+ min
+
+### Level-up priority
+
+1.  ![](/images/mlbb/skills/dori-2.webp)Banner Twirl
+2.  ![](/images/mlbb/skills/dori-3.webp)Starlit Parade
+3.  ![](/images/mlbb/skills/dori-1.webp)Timid Courage
+
 ## Skills
 
 ![](/images/mlbb/skills/dori-0.webp)Passive**Merry Mark**![](/images/mlbb/skills/dori-1.webp)Skill 1**Timid Courage**![](/images/mlbb/skills/dori-2.webp)Skill 2**Banner Twirl**![](/images/mlbb/skills/dori-3.webp)Ultimate**Starlit Parade**
@@ -261,11 +303,11 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 ### Who counters Dori
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Who Dori counters
 
-[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Dori
 
@@ -286,11 +328,15 @@ The stage manager who waves her banner to protect her troupe and the smiles on e
 
 Who counters Dori in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Natalia, Lolita, Sun and Nolan.
+Over the last 30 days the toughest opponents are Masha, Natalia, Lolita, Sun and Obsidia.
+
+How do you play Dori?
+
+Level "Banner Twirl" first and take the ultimate whenever it is available. Stronger late: 48.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In mid-to-late game teamfights, use Dori's long-range CC to support allies and weave in her 2nd Skill whenever it's ready to keep up the pressure.
 
 What is Dori’s win rate right now?
 
-17.39% at Mythical Glory over the last 7 days and 44.44% across all ranks over 30 days, as of 19 December 2026.
+58.82% at Mythical Glory over the last 7 days and 45.24% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Dori play?
 
@@ -298,7 +344,7 @@ Mage, played in the Mid Lane.
 
 Is Dori strong in the current meta?
 
-Tier D, #134 of 134 heroes and #33 among mages. In professional games over the last month Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.0% of matches (banned in 0.0%) and wins 17.4%.
+Tier D, #134 of 134 heroes and #33 among mages. In professional games over the last month Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.0% of matches (banned in 0.0%) and wins 58.8%.
 
 What is the best build for Dori?
 

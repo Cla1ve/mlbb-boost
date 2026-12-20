@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.47% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.46% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-58.3%
+58.1%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **54.6%**![](/images/ranks/Legend.webp)Legend
-3.  **57.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **57.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **58.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -258,14 +258,14 @@ In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enh
 
 ### When strongest
 
-Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock.
+Even through the game, from 56.1% to 58.1%. Pick fights by your items rather than the clock.
 
-1.  **55.9**10–12 min
-2.  **57.6**12–14 min
-3.  **58.2**14–16 min
-4.  **58.7**16–18 min
-5.  **58.5**18–20 min
-6.  **56.4**20+ min
+1.  **56.3**10–12 min
+2.  **57.3**12–14 min
+3.  **57.7**14–16 min
+4.  **58.1**16–18 min
+5.  **58.0**18–20 min
+6.  **56.1**20+ min
 
 ### Level-up priority
 
@@ -420,11 +420,11 @@ Over the last 30 days the toughest opponents are Lesley, Aamon, Eudora, Cici and
 
 How do you play Masha?
 
-Level "Feral Swipe" first and take the ultimate whenever it is available. Even through the game, from 55.9% to 58.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
+Level "Feral Swipe" first and take the ultimate whenever it is available. Even through the game, from 56.1% to 58.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
 
 What is Masha’s win rate right now?
 
-59.47% at Mythical Glory over the last 7 days and 58.50% across all ranks over 30 days, as of 19 December 2026.
+59.46% at Mythical Glory over the last 7 days and 58.42% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Masha play?
 
@@ -432,7 +432,7 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #1 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 98.9% of them; at Mythical Glory over 7 days the hero is in the draft of 64.3% of matches (banned in 58.3%) and wins 59.5%.
+Tier S, #1 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 91.9% of them; at Mythical Glory over 7 days the hero is in the draft of 64.0% of matches (banned in 58.1%) and wins 59.5%.
 
 What is the best build for Masha?
 

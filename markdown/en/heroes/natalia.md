@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#30**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
 3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Natalia build
 
@@ -252,14 +252,14 @@ When ganking, hide in a bush to activate Natalia's Passive, then approach the en
 
 ### When strongest
 
-Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 56.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.7**10–12 min
-2.  **52.1**12–14 min
-3.  **54.7**14–16 min
-4.  **56.3**16–18 min
-5.  **56.8**18–20 min
-6.  **56.4**20+ min
+1.  **47.6**10–12 min
+2.  **51.9**12–14 min
+3.  **54.5**14–16 min
+4.  **55.9**16–18 min
+5.  **56.6**18–20 min
+6.  **56.2**20+ min
 
 ### Level-up priority
 
@@ -380,11 +380,11 @@ Over the last 30 days the toughest opponents are Ling, Hanzo, Xavier, Minsitthar
 
 How do you play Natalia?
 
-Level "Claw Dash" first and take the ultimate whenever it is available. Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Natalia's Passive and enhanced Basic Attacks to approach enemies, then use her 2nd Skill to improve her survivability. Follow up with her 1st Skill then Ultimate and end with a Basic Attack to finish off the enemy.
+Level "Claw Dash" first and take the ultimate whenever it is available. Stronger late: 56.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Natalia's Passive and enhanced Basic Attacks to approach enemies, then use her 2nd Skill to improve her survivability. Follow up with her 1st Skill then Ultimate and end with a Basic Attack to finish off the enemy.
 
 What is Natalia’s win rate right now?
 
-49.62% at Mythical Glory over the last 7 days and 51.04% across all ranks over 30 days, as of 19 December 2026.
+49.62% at Mythical Glory over the last 7 days and 50.99% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Natalia play?
 
@@ -392,7 +392,7 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #114 of 134 heroes and #26 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 1.5%) and wins 49.6%.
+Tier D, #111 of 134 heroes and #26 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 1.5%) and wins 49.6%.
 
 What is the best build for Natalia?
 

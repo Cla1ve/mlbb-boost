@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-34.7%
+34.5%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.4%**![](/images/ranks/Epic.webp)Epic
-2.  **53.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.5%**![](/images/ranks/Epic.webp)Epic
+2.  **53.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -251,13 +251,13 @@ In teamfights, use Carmilla's Ultimate to engage and slow enemies, then use her 
 
 ### When strongest
 
-Stronger early: 55.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.1**10–12 min
-2.  **54.0**12–14 min
-3.  **52.9**14–16 min
-4.  **51.6**16–18 min
-5.  **50.4**18–20 min
+1.  **55.3**10–12 min
+2.  **54.3**12–14 min
+3.  **53.2**14–16 min
+4.  **51.8**16–18 min
+5.  **50.6**18–20 min
 6.  **49.6**20+ min
 
 ### Level-up priority
@@ -385,19 +385,19 @@ Over the last 30 days the toughest opponents are Chip, Popol and Kupa, Johnson, 
 
 How do you play Carmilla?
 
-Level "Crimson Flower" first and take the ultimate whenever it is available. Stronger early: 55.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Carmilla's Ultimate to engage and slow enemies, then use her 2nd Skill to get close and CC a target, and follow up with her 1st Skill for continuous AOE damage.
+Level "Crimson Flower" first and take the ultimate whenever it is available. Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Carmilla's Ultimate to engage and slow enemies, then use her 2nd Skill to get close and CC a target, and follow up with her 1st Skill for continuous AOE damage.
 
 What is Carmilla’s win rate right now?
 
-52.27% at Mythical Glory over the last 7 days and 52.84% across all ranks over 30 days, as of 19 December 2026.
+52.27% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Carmilla play?
 
-Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (33%) of the hero's picks over 60 days.
+Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 134 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 50.0% of matches (banned in 34.7%) and wins 52.3%.
+Tier S, #7 of 134 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 65.6% of them; at Mythical Glory over 7 days the hero is in the draft of 49.7% of matches (banned in 34.5%) and wins 52.3%.
 
 What is the best build for Carmilla?
 

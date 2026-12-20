@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.79% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 41.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.8%
+41.7%
 
 Pick rate
 
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.2%**![](/images/ranks/Legend.webp)Legend
-3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
+2.  **45.7%**![](/images/ranks/Legend.webp)Legend
+3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Lancelot build
 
@@ -216,14 +216,14 @@ In the laning phase, clear Minions by repeatedly using Lancelot's 1st Skill than
 
 ### When strongest
 
-Stronger late: 48.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **35.1**10–12 min
-2.  **39.6**12–14 min
-3.  **42.1**14–16 min
-4.  **45.1**16–18 min
-5.  **47.2**18–20 min
-6.  **48.7**20+ min
+1.  **40.2**10–12 min
+2.  **42.9**12–14 min
+3.  **44.3**14–16 min
+4.  **46.5**16–18 min
+5.  **48.1**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -300,7 +300,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Who counters Lancelot
 
-[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Best teammates for Lancelot
 
@@ -377,15 +377,15 @@ As brutal wars were waged throughout the Land of Dawn, the Blade of Roses was ab
 
 Who counters Lancelot in MLBB?
 
-Over the last 30 days the toughest opponents are Dori, Atlas, Yin, Alpha and Eudora.
+Over the last 30 days the toughest opponents are Dori, Yin, Atlas, Alpha and Eudora.
 
 How do you play Lancelot?
 
-Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 48.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
+Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
 
 What is Lancelot’s win rate right now?
 
-41.79% at Mythical Glory over the last 7 days and 43.63% across all ranks over 30 days, as of 19 December 2026.
+41.74% at Mythical Glory over the last 7 days and 44.00% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -393,7 +393,7 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier D, #131 of 134 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.2%) and wins 41.8%.
+Tier D, #131 of 134 heroes and #28 among assassins. In professional games over the last month Lancelot is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.2%) and wins 41.7%.
 
 What is the best build for Lancelot?
 

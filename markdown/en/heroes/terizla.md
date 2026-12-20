@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 50.14% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 50.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.1%
+50.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#108**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#106**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.4%**![](/images/ranks/Legend.webp)Legend
+1.  **51.8%**![](/images/ranks/Epic.webp)Epic
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -215,12 +215,12 @@ In the laning phase, Terizla can use his 1st Skill to slow the enemy, then his 2
 
 ### When strongest
 
-Stronger early: 55.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.7**10–12 min
-2.  **53.6**12–14 min
-3.  **51.7**14–16 min
-4.  **48.9**16–18 min
+1.  **56.5**10–12 min
+2.  **54.0**12–14 min
+3.  **51.9**14–16 min
+4.  **49.0**16–18 min
 5.  **47.8**18–20 min
 6.  **47.1**20+ min
 
@@ -386,11 +386,11 @@ Over the last 30 days the toughest opponents are Argus, Phoveus, Lolita, Tigreal
 
 How do you play Terizla?
 
-Level "Execution Strike" first and take the ultimate whenever it is available. Stronger early: 55.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Terizla can open with his Ultimate and his 1st Skill to control the enemy team, then use his 2nd Skill to repeatedly hit the targets pulled by the Scaffold.
+Level "Execution Strike" first and take the ultimate whenever it is available. Stronger early: 56.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Terizla can open with his Ultimate and his 1st Skill to control the enemy team, then use his 2nd Skill to repeatedly hit the targets pulled by the Scaffold.
 
 What is Terizla’s win rate right now?
 
-50.14% at Mythical Glory over the last 7 days and 50.76% across all ranks over 30 days, as of 19 December 2026.
+50.16% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Terizla play?
 
@@ -398,7 +398,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Terizla strong in the current meta?
 
-Tier D, #108 of 134 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 50.1%.
+Tier D, #106 of 134 heroes and #19 among tanks. In professional games over the last month Terizla is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 50.2%.
 
 What is the best build for Terizla?
 

@@ -57,8 +57,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lylia.webp)Lylia52.0%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/valir.webp)Valir56.5%](https://boostmlbb.ru/en/heroes/valir.html#build)
 -   [![](/images/heroes/estes.webp)Estes58.3%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela61.3%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier60.7%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela61.3%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.7%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/cecilion.webp)Cecilion54.4%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.6%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
@@ -111,4 +111,4 @@ What does Enchanted Talisman give?
 
 Which heroes build Enchanted Talisman?
 
-It is in the popular ranked builds of 14 heroes, among them Esmeralda, Selena, Lylia, Valir, Estes and Rafaela.
+It is in the popular ranked builds of 14 heroes, among them Esmeralda, Selena, Lylia, Valir, Estes and Xavier.

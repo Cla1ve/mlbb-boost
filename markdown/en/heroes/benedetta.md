@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 50.94% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 50.86% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#95**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#94**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **53.1%**![](/images/ranks/Legend.webp)Legend
+2.  **52.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Benedetta build
 
@@ -254,12 +254,12 @@ In the laning phase, gather Sword Intent by holding Benedetta's Basic Attack but
 
 ### When strongest
 
-Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.0**10–12 min
-2.  **53.6**12–14 min
-3.  **51.1**14–16 min
-4.  **50.5**16–18 min
+1.  **56.6**10–12 min
+2.  **53.3**12–14 min
+3.  **50.9**14–16 min
+4.  **50.4**16–18 min
 5.  **50.6**18–20 min
 6.  **51.2**20+ min
 
@@ -345,7 +345,7 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 ### Who Benedetta counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Best teammates for Benedetta
 
@@ -412,11 +412,11 @@ Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Atlas 
 
 How do you play Benedetta?
 
-Level "Phantom Slash" first and take the ultimate whenever it is available. Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Swordout Slash to get close to the enemy, then use Benedetta's Ultimate where the enemy is clustered, and follow up with her 1st Skill for additional damage and 2nd Skill to block incoming CC.
+Level "Phantom Slash" first and take the ultimate whenever it is available. Stronger early: 56.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Swordout Slash to get close to the enemy, then use Benedetta's Ultimate where the enemy is clustered, and follow up with her 1st Skill for additional damage and 2nd Skill to block incoming CC.
 
 What is Benedetta’s win rate right now?
 
-50.94% at Mythical Glory over the last 7 days and 51.99% across all ranks over 30 days, as of 19 December 2026.
+50.86% at Mythical Glory over the last 7 days and 52.02% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #95 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.4%) and wins 50.9%.
+Tier D, #94 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.4%) and wins 50.9%.
 
 What is the best build for Benedetta?
 

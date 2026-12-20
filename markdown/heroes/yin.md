@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,9 +71,9 @@ D
 
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Иня
 
@@ -258,11 +258,11 @@ D
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,5**10–12 мин
-2.  **49,4**12–14 мин
-3.  **49,1**14–16 мин
-4.  **49,9**16–18 мин
-5.  **50,4**18–20 мин
+1.  **48,2**10–12 мин
+2.  **48,4**12–14 мин
+3.  **48,6**14–16 мин
+4.  **49,5**16–18 мин
+5.  **50,2**18–20 мин
 6.  **51,3**20+ мин
 
 ### Приоритет прокачки
@@ -339,11 +339,11 @@ D
 
 ### Кто контрит Иня
 
-[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Инь выигрывает чаще
 
@@ -446,7 +446,7 @@ D
 
 Кто контрит Иня в MLBB?
 
-За последние 30 дней Иня чаще всего обыгрывают Минситтар, Дигги, Флорин, Иксия и Эстес.
+За последние 30 дней Иня чаще всего обыгрывают Минситтар, Дигги, Иксия, Эстес и Флорин.
 
 Как играть за Иня?
 
@@ -454,7 +454,7 @@ D
 
 Какой процент побед у Иня сейчас?
 
-49,71% в Мифической славе за последние 7 дней и 49,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,71% в Мифической славе за последние 7 дней и 49,50% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -462,7 +462,7 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 111-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,7%) и выигрывает 49,7%.
+Тир D, 110-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Иня лучшая?
 

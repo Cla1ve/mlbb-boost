@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,77% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 49,80% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -60,9 +60,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ A
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Чжусинь
 
@@ -217,14 +217,14 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,6% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 12–14 минутах выигрывает 50,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **47,6**10–12 мин
-2.  **49,9**12–14 мин
-3.  **50,0**14–16 мин
-4.  **49,5**16–18 мин
-5.  **48,2**18–20 мин
-6.  **47,7**20+ мин
+1.  **48,7**10–12 мин
+2.  **50,8**12–14 мин
+3.  **50,6**14–16 мин
+4.  **49,8**16–18 мин
+5.  **48,5**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -339,7 +339,7 @@ A
 
 ### Кто контрит Чжусинь
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Кого контрит Чжусинь
 
@@ -428,15 +428,15 @@ A
 
 Кто контрит Чжусинь в MLBB?
 
-За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Глу, Обсидия и Сан.
+За последние 30 дней Чжусинь чаще всего обыгрывают Лолита, Хуфра, Обсидия, Глу и Сан.
 
 Как играть за Чжусинь?
 
-В первую очередь качайте «Сияние фонаря», ульт берите, как только доступен. Сила ровная всю игру, от 47,6% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом прыгните на позицию, первым замедлите команду врага и вторым копите заряды с дистанции. Захватите как можно больше и швырните их из позиции, собрав в кучу.
+В первую очередь качайте «Сияние фонаря», ульт берите, как только доступен. Сильнее в начале: на 12–14 минутах выигрывает 50,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке ультом прыгните на позицию, первым замедлите команду врага и вторым копите заряды с дистанции. Захватите как можно больше и швырните их из позиции, собрав в кучу.
 
 Какой процент побед у Чжусинь сейчас?
 
-49,77% в Мифической славе за последние 7 дней и 49,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,80% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -444,7 +444,7 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 14-е место из 134 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,4%) и выигрывает 49,8%.
+Тир A, 14-е место из 134 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 68,9% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,4%) и выигрывает 49,8%.
 
 Какая сборка на Чжусинь лучшая?
 

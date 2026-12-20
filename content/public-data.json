@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T08:04:05.664Z",
+  "checkedAt": "2026-12-20T08:21:06.636Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -108,13 +108,13 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 210,
+          "price": 205,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 120,
+          "price": 115,
           "unit": "star"
         },
         {
@@ -133,19 +133,19 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 230,
+          "price": 225,
           "unit": "win"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 450,
+          "price": 445,
           "unit": "win"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 200,
+          "price": 195,
           "unit": "win"
         },
         {
@@ -170,7 +170,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 325,
+          "price": 320,
           "unit": "star"
         },
         {
@@ -182,7 +182,7 @@
         {
           "type": "standard",
           "type_name": "Стандарт",
-          "price": 130,
+          "price": 125,
           "unit": "star"
         }
       ],
@@ -201,7 +201,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 335,
+          "price": 330,
           "unit": "star"
         },
         {
@@ -315,11 +315,50 @@
     }
   ],
   "reviewStats": {
-    "count": 1401,
+    "count": 1405,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2478,
+      "rating": 5,
+      "text": "Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело",
+      "messageLink": "https://t.me/Cla1ve_boost/2435",
+      "boostType": "hero",
+      "rankFrom": "Мифик, 21⭐",
+      "rankTo": "Мифическая честь, 40⭐",
+      "hero": "Сан",
+      "duration": "14ч 21м после оплаты",
+      "booster": "Whoopty",
+      "published": "2026-12-19"
+    },
+    {
+      "id": 2475,
+      "rating": 5,
+      "text": "Все четко быстро очень",
+      "messageLink": "https://t.me/Cla1ve_boost/2431",
+      "boostType": "standard",
+      "rankFrom": "Мифик, 10⭐",
+      "rankTo": "Мифическая честь, 25⭐",
+      "hero": null,
+      "duration": "18ч 22м после оплаты",
+      "booster": "RRebySSSA",
+      "published": "2026-12-19"
+    },
+    {
+      "id": 2474,
+      "rating": 5,
+      "text": "Быстро, четко, советую\nУ ребят сильная фулка, сделают быстро",
+      "messageLink": "https://t.me/Cla1ve_boost/2430",
+      "boostType": "hero",
+      "rankFrom": "Легенда V, 2⭐",
+      "rankTo": "Мифик, 0⭐",
+      "hero": "Бенечка",
+      "duration": "12ч 6м после оплаты",
+      "booster": "Мутант990",
+      "published": "2026-12-19"
+    },
     {
       "id": 2473,
       "rating": 5,
@@ -1060,45 +1099,6 @@
       "duration": "6ч 19м после оплаты",
       "booster": "Kris",
       "published": "2026-11-26"
-    },
-    {
-      "id": 2370,
-      "rating": 5,
-      "text": "Спасибо за буст",
-      "messageLink": "https://t.me/Cla1ve_boost/2300",
-      "boostType": "hero",
-      "rankFrom": "Мифическая честь, 26⭐",
-      "rankTo": "Мифическая честь, 45⭐",
-      "hero": "Обсидия",
-      "duration": "12ч 33м после оплаты",
-      "booster": "VenomSkie.",
-      "published": "2026-11-26"
-    },
-    {
-      "id": 2369,
-      "rating": 5,
-      "text": "Все быстро и четко",
-      "messageLink": "https://t.me/Cla1ve_boost/2299",
-      "boostType": "party",
-      "rankFrom": "Мифический бессмертный, 508⭐",
-      "rankTo": "Мифический бессмертный, 513⭐",
-      "hero": null,
-      "duration": "1ч 45м после оплаты",
-      "booster": "Chenger",
-      "published": "2026-11-25"
-    },
-    {
-      "id": 2367,
-      "rating": 5,
-      "text": "Лучшая, быстро и качественно, спасибо ещё раз)",
-      "messageLink": "https://t.me/Cla1ve_boost/2297",
-      "boostType": "hero",
-      "rankFrom": "Мифический бессмертный, 110⭐",
-      "rankTo": "Мифический бессмертный, 120⭐",
-      "hero": "Обсидия",
-      "duration": "5ч 2м после оплаты",
-      "booster": "Kris",
-      "published": "2026-11-25"
     }
   ]
 }

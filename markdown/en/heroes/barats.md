@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.12% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.16% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.1%
+52.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.6%**![](/images/ranks/Epic.webp)Epic
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -253,14 +253,14 @@ In the laning phase, spam Barats' low Mana cost 1st Skill to build Big Guy stack
 
 ### When strongest
 
-Stronger early: 60.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.7**10–12 min
-2.  **54.9**12–14 min
-3.  **51.2**14–16 min
+1.  **60.3**10–12 min
+2.  **54.6**12–14 min
+3.  **50.9**14–16 min
 4.  **48.2**16–18 min
-5.  **47.3**18–20 min
-6.  **47.3**20+ min
+5.  **47.2**18–20 min
+6.  **47.2**20+ min
 
 ### Level-up priority
 
@@ -415,11 +415,11 @@ Over the last 30 days the toughest opponents are Argus, Silvanna, Phoveus, Aluca
 
 How do you play Barats?
 
-Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 60.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
+Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
 
 What is Barats’s win rate right now?
 
-52.12% at Mythical Glory over the last 7 days and 51.72% across all ranks over 30 days, as of 19 December 2026.
+52.16% at Mythical Glory over the last 7 days and 51.69% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Barats play?
 
@@ -427,7 +427,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #19 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 42.6% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 2.0%) and wins 52.1%.
+Tier A, #21 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 38.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 2.0%) and wins 52.2%.
 
 What is the best build for Barats?
 

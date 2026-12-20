@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.22% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 49.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#96**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#95**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 ## Hanzo build
 
@@ -253,14 +253,14 @@ When ganking, Hanzo can use his 2nd Skill to close the distance, then stack his 
 
 ### When strongest
 
-Even through the game, from 47.1% to 51.6%. Pick fights by your items rather than the clock.
+Even through the game, from 47.1% to 51.5%. Pick fights by your items rather than the clock.
 
 1.  **47.1**10–12 min
-2.  **51.3**12–14 min
-3.  **51.5**14–16 min
-4.  **51.6**16–18 min
+2.  **51.1**12–14 min
+3.  **51.3**14–16 min
+4.  **51.5**16–18 min
 5.  **50.6**18–20 min
-6.  **49.4**20+ min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -460,11 +460,11 @@ Over the last 30 days the toughest opponents are Diggie, Ixia, Franco, Balmond a
 
 How do you play Hanzo?
 
-Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is available. Even through the game, from 47.1% to 51.6%. Pick fights by your items rather than the clock. Teamfight combo: Hanzo should activate his Ultimate from a safe position and engage as Hanekage. Use his 2nd Skill to dash in and knock enemies Airborne, then use his Black Mist and Basic Attacks to quickly stack his Passive and use his 1st Skill for maximum damage.
+Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is available. Even through the game, from 47.1% to 51.5%. Pick fights by your items rather than the clock. Teamfight combo: Hanzo should activate his Ultimate from a safe position and engage as Hanekage. Use his 2nd Skill to dash in and knock enemies Airborne, then use his Black Mist and Basic Attacks to quickly stack his Passive and use his 1st Skill for maximum damage.
 
 What is Hanzo’s win rate right now?
 
-49.22% at Mythical Glory over the last 7 days and 49.77% across all ranks over 30 days, as of 19 December 2026.
+49.19% at Mythical Glory over the last 7 days and 49.75% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -472,7 +472,7 @@ Assassin, played in the jungle.
 
 Is Hanzo strong in the current meta?
 
-Tier D, #96 of 134 heroes and #21 among assassins. In professional games over the last month Hanzo is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 3.2%) and wins 49.2%.
+Tier D, #95 of 134 heroes and #21 among assassins. In professional games over the last month Hanzo is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 3.2%) and wins 49.2%.
 
 What is the best build for Hanzo?
 

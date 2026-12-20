@@ -47,10 +47,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/alice.webp)Alice56.8%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/kimmy.webp)Kimmy54.6%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca54.4%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/harley.webp)Harley50.2%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/karina.webp)Karina62.4%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca54.4%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere56.4%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.4%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.6%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Silvanna57.0%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
 -   [![](/images/heroes/joy.webp)Joy52.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
@@ -91,4 +91,4 @@ What does Concentrated Energy give?
 
 Which heroes build Concentrated Energy?
 
-It is in the popular ranked builds of 11 heroes, among them Alice, Kimmy, Gatotkaca, Harley, Karina and Guinevere.
+It is in the popular ranked builds of 11 heroes, among them Alice, Kimmy, Harley, Gatotkaca, Guinevere and Karina.

@@ -21,7 +21,7 @@ let lastDataStatusMode = 'fallback';
 let lastDataStatusTimestamp = null;
 let lastRenderedPrices = null;
 
-// Последний проверенный fallback с API на 2026-12-19.
+// Последний проверенный fallback с API на 2026-12-20.
 // Он нужен для первого визита, если API временно недоступен и localStorage ещё пуст.
 const LAST_KNOWN_PRICES = [
   {
@@ -130,13 +130,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 210,
+        "price": 205,
         "unit": "star"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 120,
+        "price": 115,
         "unit": "star"
       },
       {
@@ -155,19 +155,19 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 230,
+        "price": 225,
         "unit": "win"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 450,
+        "price": 445,
         "unit": "win"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 200,
+        "price": 195,
         "unit": "win"
       },
       {
@@ -192,7 +192,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 325,
+        "price": 320,
         "unit": "star"
       },
       {
@@ -204,7 +204,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 130,
+        "price": 125,
         "unit": "star"
       }
     ],
@@ -223,7 +223,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 335,
+        "price": 330,
         "unit": "star"
       },
       {

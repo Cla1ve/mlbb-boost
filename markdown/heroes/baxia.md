@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,17% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 45,05% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,2%
+45,0%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№115**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№31**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **46,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,1%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,9 +70,9 @@ D
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -254,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,1% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,7% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,1**10–12 мин
-2.  **46,1**12–14 мин
+1.  **47,8**10–12 мин
+2.  **46,7**12–14 мин
 3.  **47,8**14–16 мин
-4.  **47,6**16–18 мин
+4.  **47,2**16–18 мин
 5.  **47,3**18–20 мин
-6.  **47,2**20+ мин
+6.  **47,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -328,7 +328,7 @@ D
 
 ### Кто контрит Баксия
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Баксий
 
@@ -369,15 +369,15 @@ D
 
 Кто контрит Баксия в MLBB?
 
-За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Сабер, Чип, Алиса и Аргус.
+За последние 30 дней Баксия чаще всего обыгрывают Обсидия, Алиса, Сабер, Чип и Аргус.
 
 Как играть за Баксия?
 
-В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,1% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
+В первую очередь качайте «Щит духов», ульт берите, как только доступен. Сила ровная всю игру, от 46,7% до 47,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке включите первый навык, ультом ускорьтесь, врежьтесь во врага и бейте вторым и атаками.
 
 Какой процент побед у Баксия сейчас?
 
-45,17% в Мифической славе за последние 7 дней и 45,97% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+45,05% в Мифической славе за последние 7 дней и 45,97% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -385,7 +385,7 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 116-е место из 134 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 45,2%.
+Тир D, 115-е место из 134 героев и 21-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 45,0%.
 
 Какая сборка на Баксия лучшая?
 

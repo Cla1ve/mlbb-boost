@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.84% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.8%
+47.9%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#112**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#30**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **46.7%**![](/images/ranks/Epic.webp)Epic
 2.  **46.4%**![](/images/ranks/Legend.webp)Legend
-3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Martis[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Martis build
 
@@ -245,14 +245,14 @@ In the laning phase, initiate with Martis' 1st Skill to gather enemies and slow 
 
 ### When strongest
 
-Even through the game, from 47.6% to 49.1%. Pick fights by your items rather than the clock.
+Even through the game, from 47.5% to 48.5%. Pick fights by your items rather than the clock.
 
-1.  **49.1**10–12 min
-2.  **48.4**12–14 min
-3.  **48.3**14–16 min
-4.  **47.7**16–18 min
-5.  **47.6**18–20 min
-6.  **47.6**20+ min
+1.  **48.5**10–12 min
+2.  **48.0**12–14 min
+3.  **48.2**14–16 min
+4.  **47.6**16–18 min
+5.  **47.5**18–20 min
+6.  **47.7**20+ min
 
 ### Level-up priority
 
@@ -362,11 +362,11 @@ Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and
 
 How do you play Martis?
 
-Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.6% to 49.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
+Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.5% to 48.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
 
 What is Martis’s win rate right now?
 
-47.84% at Mythical Glory over the last 7 days and 47.17% across all ranks over 30 days, as of 19 December 2026.
+47.88% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Martis play?
 
@@ -374,7 +374,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #112 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.8%.
+Tier D, #112 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.9%.
 
 What is the best build for Martis?
 

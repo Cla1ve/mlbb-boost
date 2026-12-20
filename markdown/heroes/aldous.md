@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,53% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 52,46% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -68,10 +68,10 @@ D
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Алдоса
 
@@ -255,14 +255,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 59,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 59,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,4**10–12 мин
-2.  **50,5**12–14 мин
-3.  **54,0**14–16 мин
-4.  **58,1**16–18 мин
-5.  **59,6**18–20 мин
-6.  **59,3**20+ мин
+1.  **44,1**10–12 мин
+2.  **50,2**12–14 мин
+3.  **53,8**14–16 мин
+4.  **57,8**16–18 мин
+5.  **59,2**18–20 мин
+6.  **59,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,7 +369,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Алдос
 
@@ -410,15 +410,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Хелкарт, Ханзо, Гатоткача и Ксавьер.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Хелкарт, Гатоткача и Икс.Борг.
 
 Как играть за Алдоса?
 
-В первую очередь качайте «Контракт: кража души », ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 59,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом откройте обзор на врагов и повторным нажатием прыгните на самую уязвимую цель. Затем связкой первого и второго навыка ударьте усиленной атакой.
+В первую очередь качайте «Контракт: кража души », ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 59,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом откройте обзор на врагов и повторным нажатием прыгните на самую уязвимую цель. Затем связкой первого и второго навыка ударьте усиленной атакой.
 
 Какой процент побед у Алдоса сейчас?
 
-52,53% в Мифической славе за последние 7 дней и 53,27% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,46% в Мифической славе за последние 7 дней и 53,21% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -426,7 +426,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Алдоса в текущей мете?
 
-Тир D, 107-е место из 134 героев и 35-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,4%) и выигрывает 52,5%.
+Тир D, 105-е место из 134 героев и 35-е среди бойцов. В турнирах за последний месяц Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,4%) и выигрывает 52,5%.
 
 Какая сборка на Алдоса лучшая?
 

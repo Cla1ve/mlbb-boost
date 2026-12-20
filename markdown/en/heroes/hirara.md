@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 50.04% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 50.07% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-50.0%
+50.1%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Hirara build
 
@@ -253,14 +253,14 @@ In teamfights, wait for the enemy backline to become isolated and use Hirara's 1
 
 ### When strongest
 
-Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.1**10–12 min
-2.  **51.0**12–14 min
-3.  **49.9**14–16 min
-4.  **49.2**16–18 min
-5.  **49.0**18–20 min
-6.  **49.1**20+ min
+1.  **54.3**10–12 min
+2.  **52.3**12–14 min
+3.  **50.9**14–16 min
+4.  **49.9**16–18 min
+5.  **49.4**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -319,7 +319,7 @@ Hirara could use her invincibility skill too frequently, making her difficult to
 
 ### Who counters Hirara
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Best teammates for Hirara
 
@@ -386,15 +386,15 @@ Ah, it was everything Hirara had dreamed of. She unfurled her fans, adorned hers
 
 Who counters Hirara in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Yin, Hanzo, Sun and Alpha.
+Over the last 30 days the toughest opponents are Karina, Yin, Sun, Hanzo and Alpha.
 
 How do you play Hirara?
 
-Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
+Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
 
 What is Hirara’s win rate right now?
 
-50.04% at Mythical Glory over the last 7 days and 50.51% across all ranks over 30 days, as of 19 December 2026.
+50.07% at Mythical Glory over the last 7 days and 50.67% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Hirara play?
 
@@ -402,7 +402,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #3 of 134 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.1% of them; at Mythical Glory over 7 days the hero is in the draft of 90.2% of matches (banned in 82.6%) and wins 50.0%.
+Tier S, #3 of 134 heroes and #1 among assassins. In professional games over the last month Hirara is picked or banned in 71.4% of them; at Mythical Glory over 7 days the hero is in the draft of 90.2% of matches (banned in 82.6%) and wins 50.1%.
 
 What is the best build for Hirara?
 

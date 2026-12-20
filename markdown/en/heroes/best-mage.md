@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.7% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 33 heroes, 8 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 46.8% of Mythical Glory games over 7 days and is banned in 1.6% of them. The list has 33 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-46.7%
+46.8%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-7.6%
+7.7%
 
 [
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-46.7%
+46.8%
 
 0.8%
 
 1.6%
 
-75.1%
+74.0%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0.4%
 
-68.8%
+68.9%
 
 3
 
@@ -235,9 +235,9 @@ A
 
 0.8%
 
-7.6%
+7.7%
 
-57.5%
+56.6%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 0.5%
 
-57.5%
+56.0%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 30.4%
 
-35.2%
+33.1%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-48.0%
+47.9%
 
 1.3%
 
 2.6%
 
-35.9%
+35.7%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 3.6%
 
-30.1%
+29.7%
 
 8
 
@@ -305,9 +305,9 @@ A
 
 0.5%
 
-0.2%
+0.3%
 
-34.2%
+35.6%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-53.3%
+53.2%
 
 1.3%
 
 6.3%
 
-27.7%
+29.2%
 
 10
 
@@ -335,9 +335,23 @@ B
 
 0.1%
 
-29.9%
+31.2%
 
 11
+
+[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+
+B
+
+52.0%
+
+0.9%
+
+2.3%
+
+21.6%
+
+12
 
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -349,23 +363,23 @@ B
 
 1.0%
 
-18.4%
-
-12
-
-[![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
-
-C
-
-52.0%
-
-0.9%
-
-2.3%
-
-13.8%
+17.8%
 
 13
+
+[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+
+B
+
+52.6%
+
+2.4%
+
+3.5%
+
+10.6%
+
+14
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
@@ -377,21 +391,7 @@ B
 
 0.0%
 
-10.3%
-
-14
-
-[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
-
-C
-
-52.6%
-
-2.4%
-
-3.4%
-
-4.8%
+13.0%
 
 15
 
@@ -405,7 +405,7 @@ C
 
 0.1%
 
-11.8%
+11.4%
 
 16
 
@@ -417,9 +417,9 @@ C
 
 1.2%
 
-2.4%
+2.5%
 
-5.2%
+5.5%
 
 17
 
@@ -427,13 +427,13 @@ C
 
 C
 
-50.6%
+50.7%
 
 0.7%
 
 0.2%
 
-5.9%
+5.8%
 
 18
 
@@ -447,7 +447,7 @@ D
 
 2.1%
 
-0.8%
+0.7%
 
 19
 
@@ -503,7 +503,7 @@ D
 
 0.2%
 
-0.6%
+0.5%
 
 23
 
@@ -525,13 +525,13 @@ D
 
 D
 
-46.7%
+46.6%
 
 0.2%
 
 0.1%
 
-1.3%
+1.2%
 
 25
 
@@ -553,13 +553,13 @@ D
 
 D
 
-51.9%
+52.0%
 
 0.4%
 
 0.2%
 
-0.0%
+0.1%
 
 27
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50.1%
+50.0%
 
 0.1%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-49.2%
+49.3%
 
 0.3%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-45.9%
+45.7%
 
 0.1%
 
@@ -637,13 +637,13 @@ D
 
 D
 
-45.6%
+45.7%
 
 1.0%
 
-1.1%
+1.2%
 
-0.0%
+—
 
 33
 
@@ -651,7 +651,7 @@ D
 
 D
 
-17.4%
+58.8%
 
 0.0%
 
@@ -674,12 +674,12 @@ The three core items of every hero’s most common build. Spell: Flicker on 22 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/valir.webp)Valir54.0%](https://boostmlbb.ru/en/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+1.  [![](/images/heroes/valir.webp)Valir53.9%](https://boostmlbb.ru/en/heroes/valir.html)
+2.  [![](/images/heroes/zhask.webp)Zhask53.3%](https://boostmlbb.ru/en/heroes/zhask.html)
 3.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
-4.  [![](/images/heroes/cyclops.webp)Cyclops52.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
-5.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
-6.  [![](/images/heroes/bane.webp)Bane51.8%](https://boostmlbb.ru/en/heroes/bane.html)
+4.  [![](/images/heroes/cyclops.webp)Cyclops52.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+5.  [![](/images/heroes/lunox.webp)Lunox52.1%](https://boostmlbb.ru/en/heroes/lunox.html)
+6.  [![](/images/heroes/bane.webp)Bane51.9%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Who beats mages
 
@@ -690,13 +690,13 @@ How many heroes of this list it beats, by official counters.
 3.  [![](/images/heroes/odette.webp)Odette6 of 33](https://boostmlbb.ru/en/heroes/odette.html)
 4.  [![](/images/heroes/alice.webp)Alice5 of 33](https://boostmlbb.ru/en/heroes/alice.html)
 5.  [![](/images/heroes/barats.webp)Barats5 of 33](https://boostmlbb.ru/en/heroes/barats.html)
-6.  [![](/images/heroes/phoveus.webp)Phoveus5 of 33](https://boostmlbb.ru/en/heroes/phoveus.html)
+6.  [![](/images/heroes/chip.webp)Chip5 of 33](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Frequently asked questions
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 46.7% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 19 December 2026.
+Esmeralda: tier S, 46.8% win rate, banned in 1.6% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 19 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -704,7 +704,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mages get banned most?
 
-Eudora (30.4%), Alice (7.6%) and Valir (6.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Eudora (30.4%), Alice (7.7%) and Valir (6.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 

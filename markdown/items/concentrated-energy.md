@@ -1,6 +1,6 @@
 ---
 title: "Концентрированная энергия в MLBB: цена 2020, сборка и эффект"
-description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: 2 020 золота, +20% гибридный вампиризм, +75 магическая сила, +400 ОЗ. Собирают Алиса, Кимми и Гатоткача."
+description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: 2 020 золота, +20% гибридный вампиризм, +75 магическая сила, +400 ОЗ. Собирают Алиса, Кимми и Харли."
 canonical: https://boostmlbb.ru/items/concentrated-energy.html
 language: ru
 ---
@@ -49,10 +49,10 @@ Concentrated Energy
 
 -   [![](/images/heroes/alice.webp)Алиса56,8%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/kimmy.webp)Кимми54,6%](https://boostmlbb.ru/heroes/kimmy.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача54,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/harley.webp)Харли50,2%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/karina.webp)Карина62,4%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача54,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра56,4%](https://boostmlbb.ru/heroes/guinevere.html#build)
+-   [![](/images/heroes/karina.webp)Карина62,4%](https://boostmlbb.ru/heroes/karina.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,6%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/silvanna.webp)Сильвана57,0%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/joy.webp)Джой52,6%](https://boostmlbb.ru/heroes/joy.html#build)
@@ -93,4 +93,4 @@ Concentrated Energy
 
 Каким героям собирать предмет «Концентрированная энергия»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Кимми, Гатоткача, Харли, Карина и Гвиневра.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Кимми, Харли, Гатоткача, Гвиневра и Карина.

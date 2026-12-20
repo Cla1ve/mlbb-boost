@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,65% побед, тир C."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,67% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,6%
+50,7%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№62**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ C
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -252,14 +252,14 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 50,0% до 51,6%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,0% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,6**10–12 мин
+1.  **51,5**10–12 мин
 2.  **50,1**12–14 мин
 3.  **50,0**14–16 мин
-4.  **50,6**16–18 мин
-5.  **51,3**18–20 мин
-6.  **50,9**20+ мин
+4.  **50,5**16–18 мин
+5.  **51,1**18–20 мин
+6.  **50,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -360,7 +360,7 @@ C
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Сесилион выигрывает чаще
 
@@ -415,15 +415,15 @@ C
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Грок, Фовиус и Фредрин.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фовиус, Заск и Грок.
 
 Как играть за Сесилиона?
 
-В первую очередь качайте «Пир летучих мышей», ульт берите, как только доступен. Сила ровная всю игру, от 50,0% до 51,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом с замедлением и бейте первым навыком. В нужный момент стяните врагов вторым и спамьте первый.
+В первую очередь качайте «Пир летучих мышей», ульт берите, как только доступен. Сила ровная всю игру, от 50,0% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом с замедлением и бейте первым навыком. В нужный момент стяните врагов вторым и спамьте первый.
 
 Какой процент побед у Сесилиона сейчас?
 
-50,65% в Мифической славе за последние 7 дней и 50,47% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,67% в Мифической славе за последние 7 дней и 50,45% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 
@@ -431,7 +431,7 @@ C
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир C, 62-е место из 134 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,2%) и выигрывает 50,6%.
+Тир C, 61-е место из 134 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,2%) и выигрывает 50,7%.
 
 Какая сборка на Сесилиона лучшая?
 

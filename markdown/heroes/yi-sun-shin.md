@@ -1,6 +1,6 @@
 ---
 title: "Ли Сун-Син MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,34% побед, тир C."
+description: "Ли Сун-Син, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ли Сун-Сина. Убийца и стрелок, 48,38% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yi-sun-shin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,3%
+48,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№68**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,16 +62,16 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ли Сун-Сина[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
@@ -259,14 +259,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 51,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **51,7**10–12 мин
-2.  **48,6**12–14 мин
-3.  **47,6**14–16 мин
-4.  **47,5**16–18 мин
-5.  **47,7**18–20 мин
-6.  **48,5**20+ мин
+1.  **53,0**10–12 мин
+2.  **49,4**12–14 мин
+3.  **48,1**14–16 мин
+4.  **47,9**16–18 мин
+5.  **48,0**18–20 мин
+6.  **48,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -360,7 +360,7 @@ C
 
 ### Кто контрит Ли Сун-Сина
 
-[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### С кем Ли Сун-Син выигрывает чаще
 
@@ -417,15 +417,15 @@ C
 
 Кто контрит Ли Сун-Сина в MLBB?
 
-За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Хуфра, Тамуз, Ванван, Мелисса и Бенедетта.
+За последние 30 дней Ли Сун-Сина чаще всего обыгрывают Тамуз, Ванван, Хуфра, Мелисса и Бенедетта.
 
 Как играть за Ли Сун-Сина?
 
-В первую очередь качайте «Бесследный», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с ульта, усиленным первым запустите корабль-черепаху, чтобы оглушить. Стреляйте издалека, первым подойдите и ударьте 2 усиленными атаками, вторым добавьте взмах и добейте ещё 2 усиленными.
+В первую очередь качайте «Бесследный», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с ульта, усиленным первым запустите корабль-черепаху, чтобы оглушить. Стреляйте издалека, первым подойдите и ударьте 2 усиленными атаками, вторым добавьте взмах и добейте ещё 2 усиленными.
 
 Какой процент побед у Ли Сун-Сина сейчас?
 
-48,34% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,38% в Мифической славе за последние 7 дней и 48,97% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ли Сун-Сина?
 
@@ -433,7 +433,7 @@ C
 
 Стоит ли брать Ли Сун-Сина в текущей мете?
 
-Тир C, 68-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,3% игр; в Мифической славе за 7 дней герой попадает в драфт 13,0% матчей (бан 1,5%) и выигрывает 48,3%.
+Тир C, 72-е место из 134 героев и 15-е среди убийц. В турнирах за последний месяц Ли Сун-Сина берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,9% матчей (бан 1,5%) и выигрывает 48,4%.
 
 Какая сборка на Ли Сун-Сина лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 48.25% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 48.27% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#77**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#74**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.6%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
 3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Alpha build
 
@@ -253,14 +253,14 @@ In the laning phase, slow the enemy with Alpha's 1st Skill, then hit them with h
 
 ### When strongest
 
-Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **43.2**10–12 min
-2.  **46.0**12–14 min
-3.  **47.9**14–16 min
-4.  **48.5**16–18 min
-5.  **49.3**18–20 min
-6.  **49.6**20+ min
+1.  **42.4**10–12 min
+2.  **45.4**12–14 min
+3.  **47.5**14–16 min
+4.  **48.2**16–18 min
+5.  **48.8**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -428,11 +428,11 @@ Over the last 30 days the toughest opponents are Phoveus, Saber, Odette, Fredrin
 
 How do you play Alpha?
 
-Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
+Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
 
 What is Alpha’s win rate right now?
 
-48.25% at Mythical Glory over the last 7 days and 48.60% across all ranks over 30 days, as of 19 December 2026.
+48.27% at Mythical Glory over the last 7 days and 48.51% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Alpha play?
 
@@ -440,7 +440,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #77 of 134 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.3%) and wins 48.3%.
+Tier D, #74 of 134 heroes and #23 among fighters. In professional games over the last month Alpha is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 0.3%) and wins 48.3%.
 
 What is the best build for Alpha?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
+1.  **49.6%**![](/images/ranks/Epic.webp)Epic
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Clint build
 
@@ -255,13 +255,13 @@ In the laning phase, Clint should use his 1st Skill followed by an enhanced Basi
 
 ### When strongest
 
-Stronger early: 58.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.8**10–12 min
+1.  **58.7**10–12 min
 2.  **52.6**12–14 min
 3.  **48.0**14–16 min
-4.  **46.1**16–18 min
-5.  **46.1**18–20 min
+4.  **46.2**16–18 min
+5.  **46.4**18–20 min
 6.  **47.3**20+ min
 
 ### Level-up priority
@@ -406,11 +406,11 @@ Over the last 30 days the toughest opponents are Lolita, Karina, Baxia, Lunox an
 
 How do you play Clint?
 
-Level "Quick Draw" first and take the ultimate whenever it is available. Stronger early: 58.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Clint's Ultimate and enhanced Basic Attacks to whittle down enemies from a distance. Once the enemy is weakened from the constant bombardment, use Clint's 1st Skill, Basic Attack, 2nd Skill, and Basic Attack combo to finish them off.
+Level "Quick Draw" first and take the ultimate whenever it is available. Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Clint's Ultimate and enhanced Basic Attacks to whittle down enemies from a distance. Once the enemy is weakened from the constant bombardment, use Clint's 1st Skill, Basic Attack, 2nd Skill, and Basic Attack combo to finish them off.
 
 What is Clint’s win rate right now?
 
-50.02% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 19 December 2026.
+50.02% at Mythical Glory over the last 7 days and 49.91% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Clint play?
 
@@ -418,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #38 of 134 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 18.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.5%) and wins 50.0%.
+Tier B, #39 of 134 heroes and #6 among marksmen. In professional games over the last month Clint is picked or banned in 18.3% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Clint?
 

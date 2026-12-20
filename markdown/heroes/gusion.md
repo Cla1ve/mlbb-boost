@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,44% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,42% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -70,8 +70,8 @@ D
 ### Кто контрит Госсена[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
@@ -262,14 +262,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 50,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **41,4**10–12 мин
-2.  **45,7**12–14 мин
-3.  **48,2**14–16 мин
-4.  **50,0**16–18 мин
+1.  **42,0**10–12 мин
+2.  **46,0**12–14 мин
+3.  **48,3**14–16 мин
+4.  **50,1**16–18 мин
 5.  **50,5**18–20 мин
-6.  **50,6**20+ мин
+6.  **50,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -331,7 +331,7 @@ D
 
 ### Кто контрит Госсена
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Госсен
 
@@ -410,15 +410,15 @@ D
 
 Кто контрит Госсена в MLBB?
 
-За последние 30 дней Госсена чаще всего обыгрывают Эймон, Ив, Валир, Наталья и Икс.Борг.
+За последние 30 дней Госсена чаще всего обыгрывают Эймон, Валир, Ив, Наталья и Икс.Борг.
 
 Как играть за Госсена?
 
-В первую очередь качайте «Пытка кинжалами», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым нанесите урон и ультом обновите его. Связка второго и первого даёт ещё урон. Зайдя за спину первым, сразу верните вторым все 10 кинжалов для огромного урона, добейте слабых и уходите ультом.
+В первую очередь качайте «Пытка кинжалами», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым нанесите урон и ультом обновите его. Связка второго и первого даёт ещё урон. Зайдя за спину первым, сразу верните вторым все 10 кинжалов для огромного урона, добейте слабых и уходите ультом.
 
 Какой процент побед у Госсена сейчас?
 
-48,44% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,42% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,7 +426,7 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 71-е место из 134 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,1%) и выигрывает 48,4%.
+Тир D, 70-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,7% матчей (бан 2,1%) и выигрывает 48,4%.
 
 Какая сборка на Госсена лучшая?
 

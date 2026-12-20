@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,71% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,68% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -61,11 +61,11 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **48,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Кимми
 
@@ -218,14 +218,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 55,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,4**10–12 мин
-2.  **48,8**12–14 мин
+1.  **55,8**10–12 мин
+2.  **48,4**12–14 мин
 3.  **44,7**14–16 мин
-4.  **42,5**16–18 мин
-5.  **42,6**18–20 мин
-6.  **44,9**20+ мин
+4.  **42,6**16–18 мин
+5.  **42,8**18–20 мин
+6.  **45,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -300,7 +300,7 @@ A
 
 ### Кого контрит Кимми
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 
 ### С кем Кимми выигрывает чаще
 
@@ -363,11 +363,11 @@ A
 
 Как играть за Кимми?
 
-В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
+В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
 
 Какой процент побед у Кимми сейчас?
 
-47,71% в Мифической славе за последние 7 дней и 47,88% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,68% в Мифической славе за последние 7 дней и 47,88% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -375,7 +375,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 57,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,5%) и выигрывает 47,7%.
+Тир A, 17-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 56,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,5%) и выигрывает 47,7%.
 
 Какая сборка на Кимми лучшая?
 

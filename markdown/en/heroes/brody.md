@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.36% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.38% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#45**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Brody build
 
@@ -255,14 +255,14 @@ Brody can regularly use his 1st Skill and Basic Attacks to clear lanes and poke 
 
 ### When strongest
 
-Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.7**10–12 min
-2.  **54.1**12–14 min
-3.  **49.7**14–16 min
-4.  **46.2**16–18 min
-5.  **44.0**18–20 min
-6.  **44.2**20+ min
+1.  **59.2**10–12 min
+2.  **54.4**12–14 min
+3.  **49.8**14–16 min
+4.  **46.3**16–18 min
+5.  **44.1**18–20 min
+6.  **44.3**20+ min
 
 ### Level-up priority
 
@@ -445,11 +445,11 @@ Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Nata
 
 How do you play Brody?
 
-Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
+Level "Abyss Impact" first and take the ultimate whenever it is available. Stronger early: 59.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Brody should prioritize using his 1st Skill and Basic Attack, to apply Abyss Marks on enemy heroes outside of the battle area. He can then use his Ultimate and Basic Attack to deal heavy damage and his 2nd Skill and Basic Attack to chase down enemies on the run.
 
 What is Brody’s win rate right now?
 
-50.36% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 19 December 2026.
+50.38% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Brody play?
 
@@ -457,7 +457,7 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #39 of 134 heroes and #6 among marksmen. In professional games over the last month Brody is picked or banned in 17.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 50.4%.
+Tier B, #45 of 134 heroes and #7 among marksmen. In professional games over the last month Brody is picked or banned in 16.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 50.4%.
 
 What is the best build for Brody?
 

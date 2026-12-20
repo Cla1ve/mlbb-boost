@@ -51,15 +51,15 @@ War Axe
 -   [![](/images/heroes/hirara.webp)Хирара56,8%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/freya.webp)Фрейя60,2%](https://boostmlbb.ru/heroes/freya.html#build)
 -   [![](/images/heroes/aulus.webp)Аулус52,6%](https://boostmlbb.ru/heroes/aulus.html#build)
--   [![](/images/heroes/barats.webp)Бартс59,5%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни45,7%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/barats.webp)Бартс59,5%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,3%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/cici.webp)Чичи57,5%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Сора53,3%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/yu-zhong.webp)Чонг56,9%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус57,7%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/chou.webp)Чу54,2%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас55,0%](https://boostmlbb.ru/heroes/lukas.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус57,7%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Чонг56,9%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/chou.webp)Чу54,2%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Сабер60,0%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус54,3%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,3%](https://boostmlbb.ru/heroes/leomord.html#build)
@@ -108,4 +108,4 @@ War Axe
 
 Каким героям собирать предмет «Топор войны»?
 
-Предмет есть в популярных сборках 29 героев в рейтинге, среди них Хирара, Фрейя, Аулус, Бартс, Фанни и Су Ё.
+Предмет есть в популярных сборках 29 героев в рейтинге, среди них Хирара, Фрейя, Аулус, Фанни, Бартс и Су Ё.

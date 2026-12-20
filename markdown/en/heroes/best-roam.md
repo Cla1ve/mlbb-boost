@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 58.3% of them. The list has 35 heroes, 6 of them in tier S or A.
+Masha, Marcel and Kalea lead the roamers right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 58.1% of them. The list has 35 heroes, 6 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-58.3%
+58.1%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-66.4%
+66.3%
 
 [
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-14.6%
+14.7%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0.6%
 
-58.3%
+58.1%
 
-98.9%
+91.9%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 0.3%
 
-66.4%
+66.3%
 
-86.1%
+86.3%
 
 3
 
@@ -235,9 +235,9 @@ S
 
 0.8%
 
-14.6%
+14.7%
 
-79.8%
+81.0%
 
 4
 
@@ -249,9 +249,9 @@ S
 
 1.5%
 
-34.7%
+34.5%
 
-66.3%
+65.6%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 S
 
-49.4%
+49.5%
 
 0.8%
 
 5.8%
 
-77.8%
+76.5%
 
 6
 
@@ -277,9 +277,9 @@ S
 
 1.6%
 
-57.2%
+57.1%
 
-45.7%
+48.3%
 
 7
 
@@ -289,11 +289,11 @@ B
 
 54.1%
 
-1.2%
+1.1%
 
 10.3%
 
-26.6%
+25.1%
 
 8
 
@@ -305,9 +305,9 @@ B
 
 0.7%
 
-30.9%
+30.8%
 
-25.9%
+23.7%
 
 9
 
@@ -315,13 +315,13 @@ B
 
 B
 
-52.6%
+52.7%
 
 0.6%
 
-36.3%
+36.4%
 
-9.4%
+8.9%
 
 10
 
@@ -335,7 +335,7 @@ B
 
 0.1%
 
-23.6%
+22.6%
 
 11
 
@@ -345,11 +345,11 @@ B
 
 44.2%
 
-1.0%
+1.1%
 
 2.1%
 
-16.0%
+16.2%
 
 12
 
@@ -363,7 +363,7 @@ B
 
 7.2%
 
-14.5%
+13.0%
 
 13
 
@@ -371,13 +371,13 @@ B
 
 C
 
-53.3%
+53.2%
 
 1.0%
 
-21.1%
+21.4%
 
-3.4%
+3.3%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 11.6%
 
-3.1%
+2.8%
 
 15
 
@@ -409,20 +409,6 @@ C
 
 16
 
-[![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
-
-C
-
-50.0%
-
-0.8%
-
-24.2%
-
-0.7%
-
-17
-
 [![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 C
@@ -433,7 +419,21 @@ C
 
 5.6%
 
-4.8%
+5.4%
+
+17
+
+[![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+
+C
+
+49.9%
+
+0.8%
+
+24.1%
+
+0.6%
 
 18
 
@@ -445,9 +445,9 @@ C
 
 0.6%
 
-5.1%
+5.2%
 
-2.6%
+2.5%
 
 19
 
@@ -459,25 +459,11 @@ C
 
 0.5%
 
-6.4%
+6.5%
 
-1.6%
+1.5%
 
 20
-
-[![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
-
-D
-
-56.0%
-
-0.3%
-
-6.3%
-
-0.8%
-
-21
 
 [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
@@ -489,23 +475,23 @@ D
 
 0.1%
 
-4.7%
+4.2%
 
-22
+21
 
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 D
 
-45.8%
+56.0%
 
 0.3%
 
+6.3%
+
 0.6%
 
-2.2%
-
-23
+22
 
 [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
@@ -515,11 +501,39 @@ D
 
 1.8%
 
-6.4%
+6.5%
 
 0.2%
 
+23
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+D
+
+45.7%
+
+0.3%
+
+0.6%
+
+2.0%
+
 24
+
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+
+D
+
+44.8%
+
+0.3%
+
+1.3%
+
+3.2%
+
+25
 
 [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -533,7 +547,7 @@ D
 
 —
 
-25
+26
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -547,33 +561,19 @@ D
 
 —
 
-26
-
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
-
-D
-
-44.8%
-
-0.3%
-
-1.3%
-
-3.7%
-
 27
 
 [![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 D
 
-49.5%
+49.6%
 
 0.1%
 
 0.1%
 
-1.4%
+1.5%
 
 28
 
@@ -609,7 +609,7 @@ D
 
 D
 
-45.2%
+45.0%
 
 0.1%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-50.1%
+50.0%
 
 0.1%
 
@@ -679,7 +679,7 @@ D
 
 D
 
-42.5%
+42.4%
 
 0.9%
 
@@ -702,12 +702,12 @@ The three core items of every hero’s most common build. Spell: Flicker on 16 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/khufra.webp)Khufra55.2%](https://boostmlbb.ru/en/heroes/khufra.html)
+1.  [![](/images/heroes/khufra.webp)Khufra55.5%](https://boostmlbb.ru/en/heroes/khufra.html)
 2.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
-3.  [![](/images/heroes/floryn.webp)Floryn54.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+3.  [![](/images/heroes/floryn.webp)Floryn54.9%](https://boostmlbb.ru/en/heroes/floryn.html)
 4.  [![](/images/heroes/rafaela.webp)Rafaela54.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
-5.  [![](/images/heroes/hilda.webp)Hilda53.4%](https://boostmlbb.ru/en/heroes/hilda.html)
-6.  [![](/images/heroes/atlas.webp)Atlas52.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+5.  [![](/images/heroes/hilda.webp)Hilda53.1%](https://boostmlbb.ru/en/heroes/hilda.html)
+6.  [![](/images/heroes/atlas.webp)Atlas52.2%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Who beats roamers
 
@@ -717,14 +717,14 @@ How many heroes of this list it beats, by official counters.
 2.  [![](/images/heroes/alice.webp)Alice6 of 35](https://boostmlbb.ru/en/heroes/alice.html)
 3.  [![](/images/heroes/saber.webp)Saber6 of 35](https://boostmlbb.ru/en/heroes/saber.html)
 4.  [![](/images/heroes/yin.webp)Yin6 of 35](https://boostmlbb.ru/en/heroes/yin.html)
-5.  [![](/images/heroes/helcurt.webp)Helcurt5 of 35](https://boostmlbb.ru/en/heroes/helcurt.html)
+5.  [![](/images/heroes/zilong.webp)Zilong6 of 35](https://boostmlbb.ru/en/heroes/zilong.html)
 6.  [![](/images/heroes/valir.webp)Valir5 of 35](https://boostmlbb.ru/en/heroes/valir.html)
 
 ## Frequently asked questions
 
 Who is the best roamer in MLBB right now?
 
-Masha: tier S, 59.5% win rate, banned in 58.3% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 19 December 2026.
+Masha: tier S, 59.5% win rate, banned in 58.1% of Mythical Glory games over 7 days. Marcel and Kalea follow. Data as of 19 December 2026.
 
 Which of the roamers should a beginner pick?
 
@@ -732,7 +732,7 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which roamers get banned most?
 
-Marcel (66.4%), Masha (58.3%) and Belerick (57.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Marcel (66.3%), Masha (58.1%) and Belerick (57.1%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many roamers are there in Mobile Legends?
 

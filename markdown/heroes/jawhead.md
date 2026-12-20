@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,22% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,18% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№121**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№41**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№33**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кусаку[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Кусаку
 
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,6% до 50,3%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,9% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,7**10–12 мин
-2.  **49,4**12–14 мин
-3.  **50,3**14–16 мин
-4.  **49,6**16–18 мин
-5.  **48,9**18–20 мин
-6.  **48,6**20+ мин
+1.  **49,6**10–12 мин
+2.  **50,0**12–14 мин
+3.  **50,7**14–16 мин
+4.  **50,0**16–18 мин
+5.  **49,1**18–20 мин
+6.  **48,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +295,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Кусаку
 
-[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Кусака
 
@@ -336,15 +336,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Кусаку в MLBB?
 
-За последние 30 дней Кусаку чаще всего обыгрывают Арлотт, Сабер, Нолан, Грейнджер и Хелкарт.
+За последние 30 дней Кусаку чаще всего обыгрывают Сабер, Арлотт, Нолан, Грейнджер и Зилонг.
 
 Как играть за Кусаку?
 
-В первую очередь качайте «Умные ракеты», ульт берите, как только доступен. Сила ровная всю игру, от 48,6% до 50,3%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке вторым наберите скорость, включите первый и сразу ультом летите в цель. Вторым швырните врага к своим.
+В первую очередь качайте «Умные ракеты», ульт берите, как только доступен. Сила ровная всю игру, от 48,9% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке вторым наберите скорость, включите первый и сразу ультом летите в цель. Вторым швырните врага к своим.
 
 Какой процент побед у Кусаки сейчас?
 
-47,22% в Мифической славе за последние 7 дней и 48,07% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,18% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -352,7 +352,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 122-е место из 134 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 47,2%.
+Тир D, 121-е место из 134 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 47,2%.
 
 Какая сборка на Кусаку лучшая?
 

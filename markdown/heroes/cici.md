@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,11% побед, тир A."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Чичи
 
-A
+B
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/gold.webp)Линия золотав турнирах
 
@@ -21,7 +21,7 @@ A
 
 Выбор
 
-0,6%
+0,5%
 
 Баны
 
@@ -29,7 +29,7 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Чичи
 
@@ -245,14 +245,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,0**10–12 мин
-2.  **48,8**12–14 мин
-3.  **49,3**14–16 мин
+1.  **47,5**10–12 мин
+2.  **48,6**12–14 мин
+3.  **49,2**14–16 мин
 4.  **49,3**16–18 мин
-5.  **49,6**18–20 мин
-6.  **49,9**20+ мин
+5.  **49,7**18–20 мин
+6.  **50,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -496,11 +496,11 @@ Cici’s laning was too strong, so her early game gets weaker and her late game 
 
 Как играть за Чичи?
 
-В первую очередь качайте «Нападение Йо-йо», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке найдите двух врагов рядом, бросьте ульт в одного, вторым навыком запрыгните и в прыжке включите первый.
+В первую очередь качайте «Нападение Йо-йо», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке найдите двух врагов рядом, бросьте ульт в одного, вторым навыком запрыгните и в прыжке включите первый.
 
 Какой процент побед у Чичи сейчас?
 
-48,11% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,08% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
@@ -508,7 +508,7 @@ Cici’s laning was too strong, so her early game gets weaker and her late game 
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир A, 27-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,6% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,7%) и выигрывает 48,1%.
+Тир B, 28-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 31,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 0,7%) и выигрывает 48,1%.
 
 Какая сборка на Чичи лучшая?
 

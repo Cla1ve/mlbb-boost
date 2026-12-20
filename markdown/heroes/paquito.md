@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,12% побед, тир S."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,11% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -25,11 +25,11 @@ S
 
 Баны
 
-7,9%
+8,0%
 
 Мифическая слава, 7 дней
 
--   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№4**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -62,7 +62,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Пакито
 
@@ -255,14 +255,14 @@ S
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 49,2% до 50,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,7**10–12 мин
+1.  **50,5**10–12 мин
 2.  **50,0**12–14 мин
-3.  **49,3**14–16 мин
+3.  **49,4**14–16 мин
 4.  **49,4**16–18 мин
 5.  **49,2**18–20 мин
-6.  **49,4**20+ мин
+6.  **49,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -453,11 +453,11 @@ Paquito gains more from skill levels, but his early Physical bonus drops because
 
 Как играть за Пакито?
 
-В первую очередь качайте «Внезапный удар», ульт берите, как только доступен. Сила ровная всю игру, от 49,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке подойдите вторым навыком, ударьте первым и ультом отбросьте врага, перейдя в стойку чемпиона. Закончите усиленным вторым.
+В первую очередь качайте «Внезапный удар», ульт берите, как только доступен. Сила ровная всю игру, от 49,2% до 50,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке подойдите вторым навыком, ударьте первым и ультом отбросьте врага, перейдя в стойку чемпиона. Закончите усиленным вторым.
 
 Какой процент побед у Пакито сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,11% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 
@@ -465,7 +465,7 @@ Paquito gains more from skill levels, but his early Physical bonus drops because
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир S, 12-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 67,4% игр; в Мифической славе за 7 дней герой попадает в драфт 20,5% матчей (бан 7,9%) и выигрывает 50,1%.
+Тир S, 13-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 62,6% игр; в Мифической славе за 7 дней герой попадает в драфт 20,6% матчей (бан 8,0%) и выигрывает 50,1%.
 
 Какая сборка на Пакито лучшая?
 

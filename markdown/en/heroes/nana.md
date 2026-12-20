@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.65% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.66% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.6%
+45.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.1%
+1.2%
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#32**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#30**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+1.  **48.1%**![](/images/ranks/Epic.webp)Epic
+2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -215,14 +215,14 @@ In the laning phase, Nana can use her 2nd Skill to harass enemy heroes and her 1
 
 ### When strongest
 
-Even through the game, from 46.7% to 48.3%. Pick fights by your items rather than the clock.
+Even through the game, from 46.4% to 48.2%. Pick fights by your items rather than the clock.
 
-1.  **46.7**10–12 min
-2.  **47.3**12–14 min
-3.  **47.2**14–16 min
-4.  **47.2**16–18 min
+1.  **46.4**10–12 min
+2.  **47.1**12–14 min
+3.  **47.1**14–16 min
+4.  **47.1**16–18 min
 5.  **47.4**18–20 min
-6.  **48.3**20+ min
+6.  **48.2**20+ min
 
 ### Level-up priority
 
@@ -393,11 +393,11 @@ Over the last 30 days the toughest opponents are Odette, Lolita, Saber, Freya an
 
 How do you play Nana?
 
-Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 48.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
+Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.4% to 48.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
 
 What is Nana’s win rate right now?
 
-45.65% at Mythical Glory over the last 7 days and 47.07% across all ranks over 30 days, as of 19 December 2026.
+45.66% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,7 +405,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #130 of 134 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.8% of matches (banned in 1.1%) and wins 45.6%.
+Tier D, #129 of 134 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 1.2%) and wins 45.7%.
 
 What is the best build for Nana?
 

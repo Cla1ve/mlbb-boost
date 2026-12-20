@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.70% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.71% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.6%
+14.7%
 
 Mythical Glory, 7 days
 
@@ -61,18 +61,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -254,14 +254,14 @@ In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first pa
 
 ### When strongest
 
-Stronger early: 54.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.7**10–12 min
-2.  **51.0**12–14 min
-3.  **49.4**14–16 min
-4.  **49.1**16–18 min
-5.  **49.1**18–20 min
-6.  **49.4**20+ min
+1.  **54.6**10–12 min
+2.  **51.2**12–14 min
+3.  **49.7**14–16 min
+4.  **49.4**16–18 min
+5.  **49.5**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -378,7 +378,7 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who counters Kalea
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Kalea counters
 
@@ -459,15 +459,15 @@ With the turbulent waves behind her, the shore came into sight. A child hugging 
 
 Who counters Kalea in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Yve, Khufra, Valentina and Mathilda.
+Over the last 30 days the toughest opponents are Yve, Fanny, Khufra, Mathilda and Valentina.
 
 How do you play Kalea?
 
-Level "Tidal Strike" first and take the ultimate whenever it is available. Stronger early: 54.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first part of her 2nd Skill to dash into an obstacle near the target, then dive down to CC them, and follow up with her Ultimate to slam them into your team. Use her 1st Skill to trigger her Passive, and unload her enhanced Basic Attacks on the target.
+Level "Tidal Strike" first and take the ultimate whenever it is available. Stronger early: 54.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first part of her 2nd Skill to dash into an obstacle near the target, then dive down to CC them, and follow up with her Ultimate to slam them into your team. Use her 1st Skill to trigger her Passive, and unload her enhanced Basic Attacks on the target.
 
 What is Kalea’s win rate right now?
 
-52.70% at Mythical Glory over the last 7 days and 51.44% across all ranks over 30 days, as of 19 December 2026.
+52.71% at Mythical Glory over the last 7 days and 51.46% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,7 +475,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 79.8% of them; at Mythical Glory over 7 days the hero is in the draft of 22.8% of matches (banned in 14.6%) and wins 52.7%.
+Tier S, #6 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 81.0% of them; at Mythical Glory over 7 days the hero is in the draft of 23.0% of matches (banned in 14.7%) and wins 52.7%.
 
 What is the best build for Kalea?
 

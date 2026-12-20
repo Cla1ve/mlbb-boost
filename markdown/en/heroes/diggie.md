@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.96% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#72**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#20**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,18 +59,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.0%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+1.  **53.8%**![](/images/ranks/Epic.webp)Epic
+2.  **55.9%**![](/images/ranks/Legend.webp)Legend
+3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -214,11 +214,11 @@ In the laning phase, use Diggie's 2nd Skill to confine the enemy to their locati
 
 ### When strongest
 
-Stronger early: 59.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 60.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **59.7**10–12 min
-2.  **56.5**12–14 min
-3.  **54.4**14–16 min
+1.  **60.8**10–12 min
+2.  **57.1**12–14 min
+3.  **54.7**14–16 min
 4.  **52.6**16–18 min
 5.  **52.3**18–20 min
 6.  **50.3**20+ min
@@ -296,7 +296,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who counters Diggie
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Who Diggie counters
 
@@ -333,15 +333,15 @@ Through, the use of his "Time Nest," Diggie can control the flow of time. He is 
 
 Who counters Diggie in MLBB?
 
-Over the last 30 days the toughest opponents are Zhuxin, Alice, Obsidia, Guinevere and Valir.
+Over the last 30 days the toughest opponents are Alice, Zhuxin, Guinevere, Obsidia and Valir.
 
 How do you play Diggie?
 
-Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 59.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
+Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 60.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
 
 What is Diggie’s win rate right now?
 
-55.96% at Mythical Glory over the last 7 days and 55.17% across all ranks over 30 days, as of 19 December 2026.
+55.95% at Mythical Glory over the last 7 days and 55.23% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,7 +349,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #72 of 134 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 6.3%) and wins 56.0%.
+Tier D, #71 of 134 heroes and #10 among supports. In professional games over the last month Diggie is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 6.3%) and wins 56.0%.
 
 What is the best build for Diggie?
 

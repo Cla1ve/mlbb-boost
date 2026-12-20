@@ -1,6 +1,6 @@
 ---
 title: "Дори MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 17,39% побед, тир D."
+description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 58,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/dori.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-17,4%
+58,8%
 
 Выбор
 
@@ -33,7 +33,7 @@ D
 -   [**№33**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№31**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
-[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[История](https://boostmlbb.ru/#lore)
+[Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[История](https://boostmlbb.ru/#lore)
 
 ## Обзор
 
@@ -49,11 +49,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **43,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **17,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **44,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **58,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дори[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -61,7 +61,7 @@ D
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -197,6 +197,44 @@ D
     Смертельное воспламенение
 
 
+## Как играть за Дори
+
+### Комбо Дори
+
+#### В драке
+
+1.  ![Звездный парад](/images/mlbb/skills/dori-3.webp)Ульт
+2.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+3.  ![Робкая смелость](/images/mlbb/skills/dori-1.webp)1
+4.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+5.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+6.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+
+#### В лесу
+
+1.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+2.  ![Звездный парад](/images/mlbb/skills/dori-3.webp)Ульт
+3.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+4.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+5.  ![Вращение флагом](/images/mlbb/skills/dori-2.webp)2
+
+### Когда сильнее всего
+
+Сильнее в долгой игре: после 20-й минуты выигрывает 48,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+
+1.  **42,7**10–12 мин
+2.  **44,4**12–14 мин
+3.  **45,7**14–16 мин
+4.  **46,7**16–18 мин
+5.  **47,8**18–20 мин
+6.  **48,8**20+ мин
+
+### Приоритет прокачки
+
+1.  ![](/images/mlbb/skills/dori-2.webp)Вращение флагом
+2.  ![](/images/mlbb/skills/dori-3.webp)Звездный парад
+3.  ![](/images/mlbb/skills/dori-1.webp)Робкая смелость
+
 ## Навыки
 
 ![](/images/mlbb/skills/dori-0.webp)Пассивный**Веселая метка**![](/images/mlbb/skills/dori-1.webp)1-й навык**Робкая смелость**![](/images/mlbb/skills/dori-2.webp)2-й навык**Вращение флагом**![](/images/mlbb/skills/dori-3.webp)Ультимейт**Звездный парад**
@@ -261,11 +299,11 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 ### Кто контрит Дори
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Кого контрит Дори
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Дори выигрывает чаще
 
@@ -286,11 +324,15 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 Кто контрит Дори в MLBB?
 
-За последние 30 дней Дори чаще всего обыгрывают Маша, Наталья, Лолита, Сан и Нолан.
+За последние 30 дней Дори чаще всего обыгрывают Маша, Наталья, Лолита, Сан и Обсидия.
+
+Как играть за Дори?
+
+В первую очередь качайте «Вращение флагом», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 Какой процент побед у Дори сейчас?
 
-17,39% в Мифической славе за последние 7 дней и 44,44% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+58,82% в Мифической славе за последние 7 дней и 45,24% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Дори?
 
@@ -298,7 +340,7 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 Стоит ли брать Дори в текущей мете?
 
-Тир D, 134-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,0% матчей (бан 0,0%) и выигрывает 17,4%.
+Тир D, 134-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,0% матчей (бан 0,0%) и выигрывает 58,8%.
 
 Какая сборка на Дори лучшая?
 

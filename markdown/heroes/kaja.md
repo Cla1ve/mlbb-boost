@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,95% побед, тир C."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,93% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,0%
+49,9%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-24,2%
+24,1%
 
 Мифическая слава, 7 дней
 
 -   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кайю[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -251,14 +251,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,0**10–12 мин
-2.  **51,0**12–14 мин
-3.  **48,7**14–16 мин
-4.  **48,2**16–18 мин
-5.  **48,1**18–20 мин
-6.  **48,3**20+ мин
+1.  **53,5**10–12 мин
+2.  **51,4**12–14 мин
+3.  **49,0**14–16 мин
+4.  **48,5**16–18 мин
+5.  **48,3**18–20 мин
+6.  **48,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -368,7 +368,7 @@ C
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Кайя
 
@@ -455,15 +455,15 @@ C
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Баксий и Альфа.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Альфа и Баксий.
 
 Как играть за Кайю?
 
-В первую очередь качайте «Кольцо порядка», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Чтобы начать драку, взлетите вторым навыком и смените позицию за счёт рельефа. Первым замедлите и снизьте урон врагов, сразу ультуйте и дайте команде добить.
+В первую очередь качайте «Кольцо порядка», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Чтобы начать драку, взлетите вторым навыком и смените позицию за счёт рельефа. Первым замедлите и снизьте урон врагов, сразу ультуйте и дайте команде добить.
 
 Какой процент побед у Кайи сейчас?
 
-49,95% в Мифической славе за последние 7 дней и 49,75% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,93% в Мифической славе за последние 7 дней и 49,80% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -471,7 +471,7 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 54-е место из 134 героев и 9-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 32,1% матчей (бан 24,2%) и выигрывает 50,0%.
+Тир C, 54-е место из 134 героев и 9-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 32,0% матчей (бан 24,1%) и выигрывает 49,9%.
 
 Какая сборка на Кайю лучшая?
 

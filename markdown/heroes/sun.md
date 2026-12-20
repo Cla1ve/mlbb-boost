@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,34% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,36% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,3%
+52,4%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-61,4%
+61,3%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Сана
 
@@ -254,14 +254,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 56,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,9**10–12 мин
-2.  **50,6**12–14 мин
-3.  **51,9**14–16 мин
-4.  **55,6**16–18 мин
-5.  **56,8**18–20 мин
-6.  **55,9**20+ мин
+1.  **47,1**10–12 мин
+2.  **49,9**12–14 мин
+3.  **51,4**14–16 мин
+4.  **55,2**16–18 мин
+5.  **56,3**18–20 мин
+6.  **55,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -496,11 +496,11 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 Как играть за Сана?
 
-В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
+В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
 
 Какой процент побед у Сана сейчас?
 
-52,34% в Мифической славе за последние 7 дней и 53,71% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,36% в Мифической славе за последние 7 дней и 53,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -508,7 +508,7 @@ Part of the EXP Lane update. Moonton also evens out Tank Roam Sun against standa
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 32-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,4% матчей (бан 61,4%) и выигрывает 52,3%.
+Тир B, 32-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,3% матчей (бан 61,3%) и выигрывает 52,4%.
 
 Какая сборка на Сана лучшая?
 

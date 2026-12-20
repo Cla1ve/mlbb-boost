@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№39**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Клинта
 
@@ -255,13 +255,13 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,8**10–12 мин
+1.  **58,7**10–12 мин
 2.  **52,6**12–14 мин
 3.  **48,0**14–16 мин
-4.  **46,1**16–18 мин
-5.  **46,1**18–20 мин
+4.  **46,2**16–18 мин
+5.  **46,4**18–20 мин
 6.  **47,3**20+ мин
 
 ### Приоритет прокачки
@@ -406,11 +406,11 @@ B
 
 Как играть за Клинта?
 
-В первую очередь качайте «Быстрый выигрыш», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке изматывайте издалека ультом и усиленными атаками, а ослабленного добейте связкой: первый навык, атака, второй навык, атака.
+В первую очередь качайте «Быстрый выигрыш», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке изматывайте издалека ультом и усиленными атаками, а ослабленного добейте связкой: первый навык, атака, второй навык, атака.
 
 Какой процент побед у Клинта сейчас?
 
-50,02% в Мифической славе за последние 7 дней и 49,88% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,02% в Мифической славе за последние 7 дней и 49,91% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -418,7 +418,7 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 38-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,5%) и выигрывает 50,0%.
+Тир B, 39-е место из 134 героев и 6-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 18,3% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,5%) и выигрывает 50,0%.
 
 Какая сборка на Клинта лучшая?
 

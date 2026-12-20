@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,50% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,52% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-5,1%
+5,2%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **57,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **56,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -252,13 +252,13 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 54,2% до 55,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 14–16 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,0**10–12 мин
-2.  **55,4**12–14 мин
-3.  **55,9**14–16 мин
-4.  **55,8**16–18 мин
-5.  **55,3**18–20 мин
+1.  **56,2**10–12 мин
+2.  **56,2**12–14 мин
+3.  **56,4**14–16 мин
+4.  **56,0**16–18 мин
+5.  **55,4**18–20 мин
 6.  **54,2**20+ мин
 
 ### Приоритет прокачки
@@ -333,7 +333,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 ### Кто контрит Хуфру
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Хуфра
 
@@ -378,15 +378,15 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Кто контрит Хуфру в MLBB?
 
-За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Ванван, Пакито и Наталья.
+За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Ванван, Пакито и Джонсон.
 
 Как играть за Хуфру?
 
-В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сила ровная всю игру, от 54,2% до 55,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
+В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
 
 Какой процент побед у Хуфры сейчас?
 
-55,50% в Мифической славе за последние 7 дней и 55,37% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+55,52% в Мифической славе за последние 7 дней и 55,44% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -394,7 +394,7 @@ His enhanced Basic Attack is now used up as soon as he attacks, not when the dam
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 67-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,9% матчей (бан 5,1%) и выигрывает 55,5%.
+Тир C, 67-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 5,2%) и выигрывает 55,5%.
 
 Какая сборка на Хуфру лучшая?
 

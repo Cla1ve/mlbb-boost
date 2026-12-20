@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.03% win rate, tier C."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.02% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Melissa
 
-C
+B
 
 ![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
+1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
--   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -217,14 +217,14 @@ Link the enemy with her 2nd Skill and use Basic Attacks to deal extra damage. Ch
 
 ### When strongest
 
-Stronger late: 54.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
-2.  **50.3**12–14 min
-3.  **52.6**14–16 min
-4.  **53.7**16–18 min
-5.  **54.0**18–20 min
-6.  **52.7**20+ min
+1.  **49.9**10–12 min
+2.  **51.7**12–14 min
+3.  **53.6**14–16 min
+4.  **54.4**16–18 min
+5.  **54.4**18–20 min
+6.  **52.8**20+ min
 
 ### Level-up priority
 
@@ -365,7 +365,7 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who counters Melissa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Who Melissa counters
 
@@ -454,15 +454,15 @@ If you also find yourself in trouble in the Lumina City, just go to Melissa's Ta
 
 Who counters Melissa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Mathilda and Ling.
+Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Ling and Mathilda.
 
 How do you play Melissa?
 
-Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
+Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
 
 What is Melissa’s win rate right now?
 
-52.03% at Mythical Glory over the last 7 days and 51.40% across all ranks over 30 days, as of 19 December 2026.
+52.02% at Mythical Glory over the last 7 days and 51.57% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,7 +470,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier C, #44 of 134 heroes and #7 among marksmen. In professional games over the last month Melissa is picked or banned in 18.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.4%) and wins 52.0%.
+Tier B, #36 of 134 heroes and #5 among marksmen. In professional games over the last month Melissa is picked or banned in 21.8% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.4%) and wins 52.0%.
 
 What is the best build for Melissa?
 

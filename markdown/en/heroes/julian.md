@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.16% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -32,7 +32,7 @@ Mythical Glory, 7 days
 -   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,7 +84,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Julian build
 
@@ -251,14 +251,14 @@ In the laning phase, Julian can use his 2nd Skill to close in on the enemy, and 
 
 ### When strongest
 
-Even through the game, from 47.2% to 50.7%. Pick fights by your items rather than the clock.
+Even through the game, from 46.9% to 49.9%. Pick fights by your items rather than the clock.
 
-1.  **50.7**10–12 min
-2.  **48.5**12–14 min
-3.  **47.2**14–16 min
-4.  **48.4**16–18 min
-5.  **49.1**18–20 min
-6.  **49.8**20+ min
+1.  **49.9**10–12 min
+2.  **48.1**12–14 min
+3.  **46.9**14–16 min
+4.  **48.2**16–18 min
+5.  **48.9**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -445,11 +445,11 @@ Over the last 30 days the toughest opponents are Faramis, Esmeralda, Phoveus, Al
 
 How do you play Julian?
 
-Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 47.2% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
+Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 46.9% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
 
 What is Julian’s win rate right now?
 
-49.16% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 19 December 2026.
+49.17% at Mythical Glory over the last 7 days and 49.60% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Julian play?
 

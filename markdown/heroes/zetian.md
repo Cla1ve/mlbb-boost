@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,37% побед, тир A."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,41% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Цзэтянь
 
@@ -253,14 +253,14 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,7% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,3% до 52,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,7**10–12 мин
-2.  **51,0**12–14 мин
-3.  **51,8**14–16 мин
-4.  **51,3**16–18 мин
-5.  **50,8**18–20 мин
-6.  **50,3**20+ мин
+1.  **50,3**10–12 мин
+2.  **51,4**12–14 мин
+3.  **52,1**14–16 мин
+4.  **51,6**16–18 мин
+5.  **50,9**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -441,11 +441,11 @@ A
 
 Как играть за Цзэтянь?
 
-В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 49,7% до 51,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
+В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 50,3% до 52,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
 
 Какой процент побед у Цзэтянь сейчас?
 
-50,37% в Мифической славе за последние 7 дней и 50,81% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,41% в Мифической славе за последние 7 дней и 50,84% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 
@@ -453,7 +453,7 @@ A
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир A, 24-е место из 134 героев и 7-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 30,1% игр; в Мифической славе за 7 дней герой попадает в драфт 21,0% матчей (бан 3,6%) и выигрывает 50,4%.
+Тир A, 24-е место из 134 героев и 7-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 29,7% игр; в Мифической славе за 7 дней герой попадает в драфт 21,0% матчей (бан 3,6%) и выигрывает 50,4%.
 
 Какая сборка на Цзэтянь лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Chang'e MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.20% win rate, tier D."
+description: "Chang'e in Mobile Legends: ranked build, skill combos, how to play and who counters Chang'e. Mage, 46.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/change.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#123**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#28**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -253,14 +253,14 @@ In the laning phase, get the buff from Chang'e's 2nd Skill first, then mark the 
 
 ### When strongest
 
-Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.7**10–12 min
-2.  **46.4**12–14 min
+1.  **45.2**10–12 min
+2.  **46.2**12–14 min
 3.  **47.0**14–16 min
-4.  **49.9**16–18 min
-5.  **51.4**18–20 min
-6.  **51.7**20+ min
+4.  **50.0**16–18 min
+5.  **51.3**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -403,11 +403,11 @@ Over the last 30 days the toughest opponents are Diggie, Gatotkaca, Martis, X.Bo
 
 How do you play Chang'e?
 
-Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
+Level "Starmoon Shockwave" first and take the ultimate whenever it is available. Stronger late: 51.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, get the shield from Chang'e's 2nd Skill, then use her 1st Skill to poke enemies, and follow up with her Ultimate if the 1st Skill was on target. Chang'e needs to move around during her Ultimate to keep herself safe and make sure the meteors can hit the target.
 
 What is Chang'e’s win rate right now?
 
-46.20% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 19 December 2026.
+46.21% at Mythical Glory over the last 7 days and 48.07% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Chang'e play?
 
@@ -415,7 +415,7 @@ Mage, played in the Mid Lane.
 
 Is Chang'e strong in the current meta?
 
-Tier D, #124 of 134 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.2%.
+Tier D, #123 of 134 heroes and #30 among mages. In professional games over the last month Chang'e is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 46.2%.
 
 What is the best build for Chang'e?
 

@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,70% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,71% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-14,6%
+14,7%
 
 Мифическая слава, 7 дней
 
@@ -61,18 +61,18 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -254,14 +254,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,7**10–12 мин
-2.  **51,0**12–14 мин
-3.  **49,4**14–16 мин
-4.  **49,1**16–18 мин
-5.  **49,1**18–20 мин
-6.  **49,4**20+ мин
+1.  **54,6**10–12 мин
+2.  **51,2**12–14 мин
+3.  **49,7**14–16 мин
+4.  **49,4**16–18 мин
+5.  **49,5**18–20 мин
+6.  **49,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -378,7 +378,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Калеа
 
@@ -459,15 +459,15 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Хуфра, Валентина и Матильда.
+За последние 30 дней Калеа чаще всего обыгрывают Ив, Фанни, Хуфра, Матильда и Валентина.
 
 Как играть за Калеа?
 
-В первую очередь качайте «Удар прилива», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке охотьтесь на магов и стрелков. Первой частью второго навыка рваните в препятствие рядом с целью, нырните вниз с контролем и ультом швырните её к своим. Первым включите пассивку и бейте усиленными атаками.
+В первую очередь качайте «Удар прилива», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке охотьтесь на магов и стрелков. Первой частью второго навыка рваните в препятствие рядом с целью, нырните вниз с контролем и ультом швырните её к своим. Первым включите пассивку и бейте усиленными атаками.
 
 Какой процент побед у Калеа сейчас?
 
-52,70% в Мифической славе за последние 7 дней и 51,44% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,71% в Мифической славе за последние 7 дней и 51,46% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -475,7 +475,7 @@ Kalea was a little too strong, so her early fights get weaker.
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 6-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 79,8% игр; в Мифической славе за 7 дней герой попадает в драфт 22,8% матчей (бан 14,6%) и выигрывает 52,7%.
+Тир S, 6-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 81,0% игр; в Мифической славе за 7 дней герой попадает в драфт 23,0% матчей (бан 14,7%) и выигрывает 52,7%.
 
 Какая сборка на Калеа лучшая?
 

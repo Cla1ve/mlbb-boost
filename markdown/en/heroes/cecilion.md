@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.65% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.67% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.6%
+50.7%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
--   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -252,14 +252,14 @@ In the laning phase, use Cecilion's 2nd Skill to pull enemies together, then rep
 
 ### When strongest
 
-Even through the game, from 50.0% to 51.6%. Pick fights by your items rather than the clock.
+Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock.
 
-1.  **51.6**10–12 min
+1.  **51.5**10–12 min
 2.  **50.1**12–14 min
 3.  **50.0**14–16 min
-4.  **50.6**16–18 min
-5.  **51.3**18–20 min
-6.  **50.9**20+ min
+4.  **50.5**16–18 min
+5.  **51.1**18–20 min
+6.  **50.7**20+ min
 
 ### Level-up priority
 
@@ -360,7 +360,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Best teammates for Cecilion
 
@@ -415,15 +415,15 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Grock, Phoveus and Fredrinn.
+Over the last 30 days the toughest opponents are Lolita, Barats, Phoveus, Zhask and Grock.
 
 How do you play Cecilion?
 
-Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
+Level "Bats Feast" first and take the ultimate whenever it is available. Even through the game, from 50.0% to 51.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Cecilion's Ultimate to slow the enemy, then hit them with his 1st Skill. When the time is right, pull the enemies together using his 2nd Skill and spam his 1st Skill for damage.
 
 What is Cecilion’s win rate right now?
 
-50.65% at Mythical Glory over the last 7 days and 50.47% across all ranks over 30 days, as of 19 December 2026.
+50.67% at Mythical Glory over the last 7 days and 50.45% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -431,7 +431,7 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #62 of 134 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.2%) and wins 50.6%.
+Tier C, #61 of 134 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.2%) and wins 50.7%.
 
 What is the best build for Cecilion?
 

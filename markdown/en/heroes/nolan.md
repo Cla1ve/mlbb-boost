@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.46% win rate, tier S."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 50.47% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#4**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#2**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+1.  **47.8%**![](/images/ranks/Epic.webp)Epic
+2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nolan[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Nolan build
 
@@ -256,13 +256,13 @@ In the laning phase, use Nolan's 2nd Skill and enhanced Basic Attack to catch th
 
 ### When strongest
 
-Stronger early: 55.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.4**10–12 min
-2.  **51.4**12–14 min
-3.  **49.0**14–16 min
-4.  **48.2**16–18 min
-5.  **47.6**18–20 min
+1.  **53.6**10–12 min
+2.  **50.3**12–14 min
+3.  **48.4**14–16 min
+4.  **47.8**16–18 min
+5.  **47.4**18–20 min
 6.  **48.8**20+ min
 
 ### Level-up priority
@@ -339,7 +339,7 @@ Slightly increased Nolan's sustainability.
 
 ### Who Nolan counters
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Nolan
 
@@ -456,11 +456,11 @@ Over the last 30 days the toughest opponents are Estes, Floryn, X.Borg, Baxia an
 
 How do you play Nolan?
 
-Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 55.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
+Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
 
 What is Nolan’s win rate right now?
 
-50.46% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 19 December 2026.
+50.47% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Nolan play?
 
@@ -468,7 +468,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier S, #4 of 134 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 76.5% of them; at Mythical Glory over 7 days the hero is in the draft of 67.1% of matches (banned in 47.9%) and wins 50.5%.
+Tier S, #5 of 134 heroes and #2 among assassins. In professional games over the last month Nolan is picked or banned in 72.3% of them; at Mythical Glory over 7 days the hero is in the draft of 66.9% of matches (banned in 47.9%) and wins 50.5%.
 
 What is the best build for Nolan?
 

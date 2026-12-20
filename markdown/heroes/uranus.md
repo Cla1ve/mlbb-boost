@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,21% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,27% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,2%
+49,3%
 
 Выбор
 
@@ -61,15 +61,15 @@ A
 1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -214,14 +214,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,4**10–12 мин
-2.  **52,0**12–14 мин
-3.  **50,4**14–16 мин
-4.  **48,4**16–18 мин
-5.  **47,3**18–20 мин
-6.  **46,7**20+ мин
+1.  **54,9**10–12 мин
+2.  **52,9**12–14 мин
+3.  **50,9**14–16 мин
+4.  **48,8**16–18 мин
+5.  **47,6**18–20 мин
+6.  **46,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,11 +296,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Уранус выигрывает чаще
 
@@ -331,15 +331,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Дори, Инь и Заск.
+За последние 30 дней Урануса чаще всего обыгрывают Аргус, Гатоткача, Инь, Дори и Заск.
 
 Как играть за Урануса?
 
-В первую очередь качайте «Ионный предел», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Входите в бой вторым навыком, ультом выживайте под атаками и постоянно жмите первый.
+В первую очередь качайте «Ионный предел», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Входите в бой вторым навыком, ультом выживайте под атаками и постоянно жмите первый.
 
 Какой процент побед у Урануса сейчас?
 
-49,21% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,27% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,7 +347,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир A, 16-е место из 134 героев и 7-е среди танков. В турнирах за последний месяц Урануса берут или банят в 55,7% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 49,2%.
+Тир A, 16-е место из 134 героев и 7-е среди танков. В турнирах за последний месяц Урануса берут или банят в 56,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,2%) и выигрывает 49,3%.
 
 Какая сборка на Урануса лучшая?
 

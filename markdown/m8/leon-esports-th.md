@@ -200,6 +200,16 @@ Sylvie
 
 Призовые
 
+2026-12-19
+
+M8 World Championship
+
+18-е место
+
+0:3
+
+$9,000
+
 2026-11-12
 
 GG Gaming Festival 2026 - Men

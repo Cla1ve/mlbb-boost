@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.43% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.42% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.2%**![](/images/ranks/Epic.webp)Epic
-2.  **52.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.1%**![](/images/ranks/Epic.webp)Epic
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -251,14 +251,14 @@ Cyclops can use his 2nd Skill to close in on enemy heroes then hit them with bot
 
 ### When strongest
 
-Stronger late: 54.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 54.5% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.3**10–12 min
-2.  **49.4**12–14 min
-3.  **52.1**14–16 min
-4.  **53.8**16–18 min
-5.  **54.6**18–20 min
-6.  **53.3**20+ min
+1.  **47.0**10–12 min
+2.  **49.9**12–14 min
+3.  **52.5**14–16 min
+4.  **53.9**16–18 min
+5.  **54.5**18–20 min
+6.  **53.2**20+ min
 
 ### Level-up priority
 
@@ -371,11 +371,11 @@ Over the last 30 days the toughest opponents are Natalia, Wanwan, Marcel, Mathil
 
 How do you play Cyclops?
 
-Level "Planets Attack" first and take the ultimate whenever it is available. Stronger late: 54.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Cyclops should control the target enemy with his Ultimate, close in with his 2nd Skill, then finish off the target with his 1st Skill.
+Level "Planets Attack" first and take the ultimate whenever it is available. Stronger late: 54.5% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Cyclops should control the target enemy with his Ultimate, close in with his 2nd Skill, then finish off the target with his 1st Skill.
 
 What is Cyclops’s win rate right now?
 
-51.43% at Mythical Glory over the last 7 days and 51.78% across all ranks over 30 days, as of 19 December 2026.
+51.42% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -383,7 +383,7 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #91 of 134 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 51.4%.
+Tier D, #90 of 134 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 51.4%.
 
 What is the best build for Cyclops?
 

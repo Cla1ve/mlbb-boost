@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:34:35Z",
+ "updated": "2026-12-20T08:37:41Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -1417,7 +1417,46 @@
        "score": null,
        "winner": 0,
        "at": "2026-12-20T15:15:00+07:00",
-       "day": "2026-12-20"
+       "day": "2026-12-20",
+       "games": [
+        {
+         "w": 0,
+         "len": "",
+         "picks": [
+          [
+           "phoveus",
+           "harley",
+           "zhuxin",
+           "claude",
+           "belerick"
+          ],
+          [
+           "lukas",
+           "aulus",
+           "xavier",
+           "bruno",
+           "edith"
+          ]
+         ],
+         "bans": [
+          [
+           "selena",
+           "hirara",
+           "marcel",
+           "badang",
+           "mathilda"
+          ],
+          [
+           "kalea",
+           "freya",
+           "lylia",
+           "valentina",
+           "sora"
+          ]
+         ],
+         "vod": ""
+        }
+       ]
       }
      ]
     }

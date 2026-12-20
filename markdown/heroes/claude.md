@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 47,99% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 48,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -59,8 +59,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -68,8 +68,8 @@ B
 ### Кто контрит Клауда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Клауда
 
@@ -216,14 +216,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,8**10–12 мин
-2.  **48,7**12–14 мин
-3.  **49,5**14–16 мин
-4.  **50,1**16–18 мин
-5.  **49,1**18–20 мин
-6.  **49,2**20+ мин
+1.  **45,3**10–12 мин
+2.  **48,9**12–14 мин
+3.  **49,6**14–16 мин
+4.  **50,0**16–18 мин
+5.  **49,0**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -319,7 +319,7 @@ B
 
 ### Кто контрит Клауда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Клауд
 
@@ -386,15 +386,15 @@ B
 
 Кто контрит Клауда в MLBB?
 
-За последние 30 дней Клауда чаще всего обыгрывают Лолита, Чан'Э, Иксия, Бальмонд и Лапу-Лапу.
+За последние 30 дней Клауда чаще всего обыгрывают Лолита, Иксия, Чан'Э, Бальмонд и Лапу-Лапу.
 
 Как играть за Клауда?
 
-В первую очередь качайте «Искусство воровства», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым накопите усиление, ловите момент подойти вторым и добивайте ультом.
+В первую очередь качайте «Искусство воровства», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым накопите усиление, ловите момент подойти вторым и добивайте ультом.
 
 Какой процент побед у Клауда сейчас?
 
-47,99% в Мифической славе за последние 7 дней и 48,48% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,02% в Мифической славе за последние 7 дней и 48,50% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -402,7 +402,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 30-е место из 134 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 27,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,2% матчей (бан 0,2%) и выигрывает 48,0%.
+Тир B, 30-е место из 134 героев и 4-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 28,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,2% матчей (бан 0,2%) и выигрывает 48,0%.
 
 Какая сборка на Клауда лучшая?
 

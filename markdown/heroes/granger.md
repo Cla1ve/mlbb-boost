@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№130**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№23**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **43,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **40,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **43,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **43,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **41,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **41,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Грейнджера
 
@@ -253,14 +253,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 48,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 48,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,2**10–12 мин
-2.  **43,9**12–14 мин
-3.  **41,1**14–16 мин
-4.  **40,7**16–18 мин
-5.  **40,8**18–20 мин
-6.  **43,7**20+ мин
+1.  **48,9**10–12 мин
+2.  **44,4**12–14 мин
+3.  **41,5**14–16 мин
+4.  **41,0**16–18 мин
+5.  **41,1**18–20 мин
+6.  **43,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -331,7 +331,7 @@ D
 
 ### Кто контрит Грейнджера
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Кого контрит Грейнджер
 
@@ -416,15 +416,15 @@ D
 
 Кто контрит Грейнджера в MLBB?
 
-За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Люнокс и Натан.
+За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Натан и Люнокс.
 
 Как играть за Грейнджера?
 
-В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 48,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
+В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 48,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
 
 Какой процент побед у Грейнджера сейчас?
 
-44,22% в Мифической славе за последние 7 дней и 43,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+44,22% в Мифической славе за последние 7 дней и 43,23% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -432,7 +432,7 @@ D
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир D, 65-е место из 134 героев и 12-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 16,5% матчей (бан 1,4%) и выигрывает 44,2%.
+Тир D, 130-е место из 134 героев и 23-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 16,5% матчей (бан 1,4%) и выигрывает 44,2%.
 
 Какая сборка на Грейнджера лучшая?
 

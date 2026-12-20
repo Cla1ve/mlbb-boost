@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,03% побед, тир C."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 52,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Мелисса
 
-C
+B
 
 ![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -217,14 +217,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 54,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 54,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,6**10–12 мин
-2.  **50,3**12–14 мин
-3.  **52,6**14–16 мин
-4.  **53,7**16–18 мин
-5.  **54,0**18–20 мин
-6.  **52,7**20+ мин
+1.  **49,9**10–12 мин
+2.  **51,7**12–14 мин
+3.  **53,6**14–16 мин
+4.  **54,4**16–18 мин
+5.  **54,4**18–20 мин
+6.  **52,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -365,7 +365,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Мелисса
 
@@ -454,15 +454,15 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Матильда и Линг.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Матильда.
 
 Как играть за Мелиссу?
 
-В первую очередь качайте «Падаю!», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Свяжите врагов вторым навыком, чтобы урон был выше. Первым держите их связанными, ультом не подпускайте близко.
+В первую очередь качайте «Падаю!», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 54,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Свяжите врагов вторым навыком, чтобы урон был выше. Первым держите их связанными, ультом не подпускайте близко.
 
 Какой процент побед у Мелиссы сейчас?
 
-52,03% в Мифической славе за последние 7 дней и 51,40% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,02% в Мифической славе за последние 7 дней и 51,57% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,7 +470,7 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир C, 44-е место из 134 героев и 7-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 18,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,4%) и выигрывает 52,0%.
+Тир B, 36-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 21,8% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,4%) и выигрывает 52,0%.
 
 Какая сборка на Мелиссу лучшая?
 

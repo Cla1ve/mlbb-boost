@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,72% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,75% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,7%
+48,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Фовиуса
 
@@ -253,14 +253,14 @@ B
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 45,8% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,5% до 51,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **45,8**10–12 мин
-2.  **49,3**12–14 мин
-3.  **50,8**14–16 мин
-4.  **49,7**16–18 мин
-5.  **48,9**18–20 мин
-6.  **48,1**20+ мин
+1.  **47,5**10–12 мин
+2.  **50,7**12–14 мин
+3.  **51,7**14–16 мин
+4.  **50,4**16–18 мин
+5.  **49,4**18–20 мин
+6.  **48,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -355,7 +355,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Фовиуса
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Кого контрит Фовиус
 
@@ -442,15 +442,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Фовиуса в MLBB?
 
-За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Валентина и Дори.
+За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Валентина и Бенедетта.
 
 Как играть за Фовиуса?
 
-В первую очередь качайте «Демонический натиск», ульт берите, как только доступен. Сила ровная всю игру, от 45,8% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке усиленной атакой влетите, отбросьте и пометьте, сразу ультуйте. Затем первый, второй и снова ульт. Усиленным первым пометьте ещё раз и ультуйте.
+В первую очередь качайте «Демонический натиск», ульт берите, как только доступен. Сила ровная всю игру, от 47,5% до 51,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке усиленной атакой влетите, отбросьте и пометьте, сразу ультуйте. Затем первый, второй и снова ульт. Усиленным первым пометьте ещё раз и ультуйте.
 
 Какой процент побед у Фовиуса сейчас?
 
-48,72% в Мифической славе за последние 7 дней и 48,79% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,75% в Мифической славе за последние 7 дней и 48,92% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -458,7 +458,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 40-е место из 134 героев и 13-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 18,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,6%) и выигрывает 48,7%.
+Тир B, 41-е место из 134 героев и 13-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,6%) и выигрывает 48,8%.
 
 Какая сборка на Фовиуса лучшая?
 

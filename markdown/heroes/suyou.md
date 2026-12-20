@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№23**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,9 +71,9 @@ A
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -257,14 +257,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 52,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,4**10–12 мин
-2.  **50,2**12–14 мин
-3.  **49,1**14–16 мин
-4.  **48,5**16–18 мин
-5.  **48,4**18–20 мин
-6.  **49,0**20+ мин
+1.  **53,4**10–12 мин
+2.  **50,8**12–14 мин
+3.  **49,5**14–16 мин
+4.  **48,8**16–18 мин
+5.  **48,6**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -348,7 +348,7 @@ A
 
 ### Кто контрит Су Ё
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Су Ё выигрывает чаще
 
@@ -409,15 +409,15 @@ A
 
 Кто контрит Су Ё в MLBB?
 
-За последние 30 дней Су Ё чаще всего обыгрывают Наталья, Сан, Икс.Борг, Лапу-Лапу и Инь.
+За последние 30 дней Су Ё чаще всего обыгрывают Наталья, Сан, Инь, Лапу-Лапу и Икс.Борг.
 
 Как играть за Су Ё?
 
-В первую очередь качайте «Рассечение души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Перед дракой тревожьте удержанием третьего, затем удержанием первого врывайтесь в тыл с контролем и удержанием второго наносите большой урон. Коротким нажатием третьего держите дистанцию, а после перезарядки добейте короткими первым и вторым.
+В первую очередь качайте «Рассечение души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Перед дракой тревожьте удержанием третьего, затем удержанием первого врывайтесь в тыл с контролем и удержанием второго наносите большой урон. Коротким нажатием третьего держите дистанцию, а после перезарядки добейте короткими первым и вторым.
 
 Какой процент побед у Су Ё сейчас?
 
-49,10% в Мифической славе за последние 7 дней и 49,53% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,10% в Мифической славе за последние 7 дней и 49,62% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Су Ё?
 
@@ -425,7 +425,7 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 23-е место из 134 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,0% матчей (бан 4,8%) и выигрывает 49,1%.
+Тир A, 22-е место из 134 героев и 7-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 28,9% игр; в Мифической славе за 7 дней герой попадает в драфт 26,8% матчей (бан 4,8%) и выигрывает 49,1%.
 
 Какая сборка на Су Ё лучшая?
 

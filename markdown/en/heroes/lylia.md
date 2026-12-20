@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.71% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.72% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.3%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Lylia build
 
@@ -217,14 +217,14 @@ Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, t
 
 ### When strongest
 
-Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.9**10–12 min
-2.  **48.8**12–14 min
-3.  **47.5**14–16 min
-4.  **48.0**16–18 min
+1.  **52.0**10–12 min
+2.  **49.0**12–14 min
+3.  **47.6**14–16 min
+4.  **48.1**16–18 min
 5.  **48.2**18–20 min
-6.  **48.4**20+ min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -320,10 +320,6 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 [![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
-### Who Lylia counters
-
-[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
-
 ### Best teammates for Lylia
 
 Win rate gain with this hero on the team, 30 days.
@@ -373,11 +369,11 @@ Over the last 30 days the toughest opponents are Johnson, Alpha, Hanabi, Gatotka
 
 How do you play Lylia?
 
-Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 51.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
+Level "Shadow Energy" first and take the ultimate whenever it is available. Stronger early: 52.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Lylia's 2nd Skill multiple times to cover a large area with Shadow Energy, then detonate a chain reaction with her 1st Skill. Continue to spam Lylia's 2nd Skill and detonate with Gloom to quickly set off multiple explosions at once. When in danger, use Lylia's Ultimate to return to safety and recover.
 
 What is Lylia’s win rate right now?
 
-47.71% at Mythical Glory over the last 7 days and 48.73% across all ranks over 30 days, as of 19 December 2026.
+47.72% at Mythical Glory over the last 7 days and 48.74% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lylia play?
 
@@ -385,7 +381,7 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #25 of 134 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.6% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #25 of 134 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.3%) and wins 47.7%.
 
 What is the best build for Lylia?
 

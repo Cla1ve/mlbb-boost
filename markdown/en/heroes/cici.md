@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.11% win rate, tier A."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.08% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Cici
 
-A
+B
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/gold.webp)Gold Lanepro
 
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+2.  **49.3%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Cici build
 
@@ -245,14 +245,14 @@ In the laning phase, use Cici's Basic Attacks to stack some Delight before using
 
 ### When strongest
 
-Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **48.0**10–12 min
-2.  **48.8**12–14 min
-3.  **49.3**14–16 min
+1.  **47.5**10–12 min
+2.  **48.6**12–14 min
+3.  **49.2**14–16 min
 4.  **49.3**16–18 min
-5.  **49.6**18–20 min
-6.  **49.9**20+ min
+5.  **49.7**18–20 min
+6.  **50.0**20+ min
 
 ### Level-up priority
 
@@ -496,11 +496,11 @@ Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Hylos a
 
 How do you play Cici?
 
-Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
+Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
 
 What is Cici’s win rate right now?
 
-48.11% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 19 December 2026.
+48.08% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Cici play?
 
@@ -508,7 +508,7 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier A, #27 of 134 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.6% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.7%) and wins 48.1%.
+Tier B, #28 of 134 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 31.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.7%) and wins 48.1%.
 
 What is the best build for Cici?
 

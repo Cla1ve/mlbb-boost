@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.78% win rate, tier B."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.81% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-30.9%
+30.8%
 
 Mythical Glory, 7 days
 
--   [**#29**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.2%**![](/images/ranks/Epic.webp)Epic
-2.  **53.4%**![](/images/ranks/Legend.webp)Legend
+1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+2.  **52.8%**![](/images/ranks/Legend.webp)Legend
 3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -220,14 +220,14 @@ In the laning phase, Gloo should use his 1st Skill to attack the target enemy an
 
 ### When strongest
 
-Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Even through the game, from 49.5% to 52.4%. Pick fights by your items rather than the clock.
 
-1.  **48.7**10–12 min
-2.  **50.9**12–14 min
-3.  **52.2**14–16 min
+1.  **49.5**10–12 min
+2.  **51.4**12–14 min
+3.  **52.4**14–16 min
 4.  **51.9**16–18 min
-5.  **51.5**18–20 min
-6.  **51.0**20+ min
+5.  **51.7**18–20 min
+6.  **51.2**20+ min
 
 ### Level-up priority
 
@@ -411,11 +411,11 @@ Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Nana a
 
 How do you play Gloo?
 
-Level "Slam, Slam" first and take the ultimate whenever it is available. Stronger late: 51.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gloo can use his 1st + 2nd skill combo to close in on the enemy and immobilize them. Then his 1st Skill and Ultimate to add more Sticky stacks to enemy heroes, and attach himself with his Ultimate to the enemy hero with max Sticky stacks. Once ready, Gloo can use the combo to deal damage and move the host out of position. Finally, he can use the refreshed 1st Skill and his Basic Attacks to finish off the host.
+Level "Slam, Slam" first and take the ultimate whenever it is available. Even through the game, from 49.5% to 52.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Gloo can use his 1st + 2nd skill combo to close in on the enemy and immobilize them. Then his 1st Skill and Ultimate to add more Sticky stacks to enemy heroes, and attach himself with his Ultimate to the enemy hero with max Sticky stacks. Once ready, Gloo can use the combo to deal damage and move the host out of position. Finally, he can use the refreshed 1st Skill and his Basic Attacks to finish off the host.
 
 What is Gloo’s win rate right now?
 
-50.78% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 19 December 2026.
+50.81% at Mythical Glory over the last 7 days and 51.79% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #29 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 37.7% of matches (banned in 30.9%) and wins 50.8%.
+Tier B, #31 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 37.6% of matches (banned in 30.8%) and wins 50.8%.
 
 What is the best build for Gloo?
 

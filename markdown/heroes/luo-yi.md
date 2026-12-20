@@ -1,6 +1,6 @@
 ---
 title: "Ло Йи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 45,88% побед, тир D."
+description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 45,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/luo-yi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,9%
+45,7%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№127**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№126**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№31**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,18 +61,18 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ло Йи[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,4% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,5% до 47,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **46,5**10–12 мин
-2.  **46,4**12–14 мин
-3.  **46,8**14–16 мин
-4.  **46,9**16–18 мин
-5.  **47,3**18–20 мин
-6.  **48,0**20+ мин
+1.  **46,7**10–12 мин
+2.  **46,5**12–14 мин
+3.  **46,7**14–16 мин
+4.  **46,8**16–18 мин
+5.  **47,4**18–20 мин
+6.  **47,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Ло Йи
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Ло Йи
 
@@ -378,15 +378,15 @@ D
 
 Кто контрит Ло Йи в MLBB?
 
-За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Баксий, Пополь и Купа, Чип и Уранус.
+За последние 30 дней Ло Йи чаще всего обыгрывают Эстес, Пополь и Купа, Баксий, Уранус и Фредрин.
 
 Как играть за Ло Йи?
 
-В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сила ровная всю игру, от 46,4% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
+В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сила ровная всю игру, от 46,5% до 47,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
 
 Какой процент побед у Ло Йи сейчас?
 
-45,88% в Мифической славе за последние 7 дней и 46,78% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+45,74% в Мифической славе за последние 7 дней и 46,80% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ло Йи?
 
@@ -394,7 +394,7 @@ D
 
 Стоит ли брать Ло Йи в текущей мете?
 
-Тир D, 127-е место из 134 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 45,9%.
+Тир D, 126-е место из 134 героев и 31-е среди магов. В турнирах за последний месяц Ло Йи берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 45,7%.
 
 Какая сборка на Ло Йи лучшая?
 

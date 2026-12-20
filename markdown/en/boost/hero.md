@@ -102,31 +102,31 @@ Party
 
 105 ₽
 
-120 ₽
+115 ₽
 
 130 ₽
 
-210 ₽
+205 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
 180 ₽
 
-200 ₽
+195 ₽
 
-230 ₽
+225 ₽
 
-450 ₽
+445 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
-130 ₽
+125 ₽
 
 140 ₽
 
 160 ₽
 
-325 ₽
+320 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
@@ -136,7 +136,7 @@ Party
 
 175 ₽
 
-335 ₽
+330 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -195,6 +195,62 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+W
+
+Booster
+
+Whoopty
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 21⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело
+
+HeroСан
+
+Time14ч 21м после оплаты
+
+19 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2435)
+
+М
+
+Booster
+
+Мутант990
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда V, 2⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Быстро, четко, советую У ребят сильная фулка, сделают быстро
+
+HeroБенечка
+
+Time12ч 6м после оплаты
+
+19 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2430)
+
 K
 
 Booster
@@ -222,62 +278,6 @@ Time11ч 5м после оплаты
 19 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2429)
-
-W
-
-Booster
-
-Whoopty
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Все прошло отлично 👍🏻
-
-HeroСан
-
-Time11ч 6м после оплаты
-
-18 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2426)
-
-B
-
-Booster
-
-boonis
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
-
-Отлично сработано, я доволен результатом
-
-HeroСан
-
-Time15ч 42м после оплаты
-
-15 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2405)
 
 ## What your hero costs
 

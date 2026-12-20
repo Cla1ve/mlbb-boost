@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 47.99% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 48.02% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Claude build
 
@@ -216,14 +216,14 @@ In the laning phase, Claude can use his 1st Skill to poke the enemy, and use his
 
 ### When strongest
 
-Stronger late: 50.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.8**10–12 min
-2.  **48.7**12–14 min
-3.  **49.5**14–16 min
-4.  **50.1**16–18 min
-5.  **49.1**18–20 min
-6.  **49.2**20+ min
+1.  **45.3**10–12 min
+2.  **48.9**12–14 min
+3.  **49.6**14–16 min
+4.  **50.0**16–18 min
+5.  **49.0**18–20 min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -319,7 +319,7 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 ### Who counters Claude
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Claude counters
 
@@ -386,15 +386,15 @@ With this 'gift' from Dr. Rooney, Claude and Dexter made tracks for Los Pecados.
 
 Who counters Claude in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Chang'e, Ixia, Balmond and Lapu-Lapu.
+Over the last 30 days the toughest opponents are Lolita, Ixia, Chang'e, Balmond and Lapu-Lapu.
 
 How do you play Claude?
 
-Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
+Level "Art of Thievery" first and take the ultimate whenever it is available. Stronger late: 50.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Claude should use his 1st Skill to stack up his buff first, and look for the best opportunities to get close to enemies with his 2nd Skill, and then use his Ultimate to finish them off.
 
 What is Claude’s win rate right now?
 
-47.99% at Mythical Glory over the last 7 days and 48.48% across all ranks over 30 days, as of 19 December 2026.
+48.02% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Claude play?
 
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.2%) and wins 48.0%.
+Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Claude is picked or banned in 28.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Claude?
 

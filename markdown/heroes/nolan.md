@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,46% побед, тир S."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 50,47% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№2**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Нолана
 
@@ -256,13 +256,13 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 55,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,4**10–12 мин
-2.  **51,4**12–14 мин
-3.  **49,0**14–16 мин
-4.  **48,2**16–18 мин
-5.  **47,6**18–20 мин
+1.  **53,6**10–12 мин
+2.  **50,3**12–14 мин
+3.  **48,4**14–16 мин
+4.  **47,8**16–18 мин
+5.  **47,4**18–20 мин
 6.  **48,8**20+ мин
 
 ### Приоритет прокачки
@@ -339,7 +339,7 @@ Nolan deals a little less damage in the early and mid game.
 
 ### Кого контрит Нолан
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Нолан выигрывает чаще
 
@@ -456,11 +456,11 @@ Nolan deals a little less damage in the early and mid game.
 
 Как играть за Нолана?
 
-В первую очередь качайте «Расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и усиленной атакой, первым активируйте разлом. Вторым пролетите сквозь врага и ультом взорвите все разломы, уходя в безопасность.
+В первую очередь качайте «Расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и усиленной атакой, первым активируйте разлом. Вторым пролетите сквозь врага и ультом взорвите все разломы, уходя в безопасность.
 
 Какой процент побед у Нолана сейчас?
 
-50,46% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,47% в Мифической славе за последние 7 дней и 49,79% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -468,7 +468,7 @@ Nolan deals a little less damage in the early and mid game.
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир S, 4-е место из 134 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 76,5% игр; в Мифической славе за 7 дней герой попадает в драфт 67,1% матчей (бан 47,9%) и выигрывает 50,5%.
+Тир S, 5-е место из 134 героев и 2-е среди убийц. В турнирах за последний месяц Нолана берут или банят в 72,3% игр; в Мифической славе за 7 дней герой попадает в драфт 66,9% матчей (бан 47,9%) и выигрывает 50,5%.
 
 Какая сборка на Нолана лучшая?
 

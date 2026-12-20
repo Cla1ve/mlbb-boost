@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,79% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-41,8%
+41,7%
 
 Выбор
 
@@ -60,17 +60,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **43,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ланселота[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Ланселота
 
@@ -216,14 +216,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **35,1**10–12 мин
-2.  **39,6**12–14 мин
-3.  **42,1**14–16 мин
-4.  **45,1**16–18 мин
-5.  **47,2**18–20 мин
-6.  **48,7**20+ мин
+1.  **40,2**10–12 мин
+2.  **42,9**12–14 мин
+3.  **44,3**14–16 мин
+4.  **46,5**16–18 мин
+5.  **48,1**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -300,7 +300,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### С кем Ланселот выигрывает чаще
 
@@ -377,15 +377,15 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Дори, Атлас, Инь, Альфа и Эйдора.
+За последние 30 дней Ланселота чаще всего обыгрывают Дори, Инь, Атлас, Альфа и Эйдора.
 
 Как играть за Ланселота?
 
-В первую очередь качайте «Шипованная роза», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым оттолкнитесь от ближних врагов в тыл, вторым нанесите урон по тылу, ультом пролетите сквозь цель и перекройте отход.
+В первую очередь качайте «Шипованная роза», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым оттолкнитесь от ближних врагов в тыл, вторым нанесите урон по тылу, ультом пролетите сквозь цель и перекройте отход.
 
 Какой процент побед у Ланселота сейчас?
 
-41,79% в Мифической славе за последние 7 дней и 43,63% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+41,74% в Мифической славе за последние 7 дней и 44,00% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -393,7 +393,7 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир D, 131-е место из 134 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,2%) и выигрывает 41,8%.
+Тир D, 131-е место из 134 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,5% матчей (бан 0,2%) и выигрывает 41,7%.
 
 Какая сборка на Ланселота лучшая?
 

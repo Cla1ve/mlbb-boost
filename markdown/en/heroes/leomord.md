@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.11% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.12% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -255,14 +255,14 @@ Poke and zone out enemies with his 1st Skill while clearing minions. When the en
 
 ### When strongest
 
-Stronger early: 51.0% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **50.4**10–12 min
-2.  **50.8**12–14 min
+1.  **51.0**10–12 min
+2.  **51.0**12–14 min
 3.  **51.0**14–16 min
 4.  **50.0**16–18 min
 5.  **49.7**18–20 min
-6.  **49.0**20+ min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -470,11 +470,11 @@ Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Roger 
 
 How do you play Leomord?
 
-Level "Momentum" first and take the ultimate whenever it is available. Stronger early: 51.0% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
+Level "Momentum" first and take the ultimate whenever it is available. Stronger early: 51.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Leomord can cast his Ultimate, then his 1st and 2nd Skills while Barbiel is moving towards him. After mounting, Leomord can use his mounted 1st Skill, 2nd Skill, and Basic Attacks to continue dishing out damage.
 
 What is Leomord’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 19 December 2026.
+50.12% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Leomord play?
 
@@ -482,7 +482,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #61 of 134 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #62 of 134 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
 
 What is the best build for Leomord?
 

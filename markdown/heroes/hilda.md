@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 49,19% побед, тир C."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 49,23% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -25,11 +25,11 @@ C
 
 Баны
 
-6,4%
+6,5%
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№68**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
@@ -61,8 +61,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ C
 ### Кто контрит Хильду[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
@@ -249,13 +249,13 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,2**10–12 мин
-2.  **49,2**12–14 мин
-3.  **51,5**14–16 мин
-4.  **51,7**16–18 мин
-5.  **51,5**18–20 мин
+1.  **44,9**10–12 мин
+2.  **49,0**12–14 мин
+3.  **51,6**14–16 мин
+4.  **51,5**16–18 мин
+5.  **51,3**18–20 мин
 6.  **51,1**20+ мин
 
 ### Приоритет прокачки
@@ -356,11 +356,11 @@ C
 
 ### Кто контрит Хильду
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Кого контрит Хильда
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Хильда выигрывает чаще
 
@@ -421,15 +421,15 @@ C
 
 Кто контрит Хильду в MLBB?
 
-За последние 30 дней Хильду чаще всего обыгрывают Грейнджер, Инь, Хелкарт, Харли и Сабер.
+За последние 30 дней Хильду чаще всего обыгрывают Грейнджер, Хелкарт, Инь, Харли и Сабер.
 
 Как играть за Хильду?
 
-В первую очередь качайте «Искусство охоты», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на дальние цели, вторым навыком нанесите урон и первым догоните.
+В первую очередь качайте «Искусство охоты», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на дальние цели, вторым навыком нанесите урон и первым догоните.
 
 Какой процент побед у Хильды сейчас?
 
-49,19% в Мифической славе за последние 7 дней и 51,04% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,23% в Мифической славе за последние 7 дней и 50,95% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -437,7 +437,7 @@ C
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир C, 70-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 6,4%) и выигрывает 49,2%.
+Тир C, 68-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 6,5%) и выигрывает 49,2%.
 
 Какая сборка на Хильду лучшая?
 

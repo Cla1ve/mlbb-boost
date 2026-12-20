@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.71% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.75% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-46.7%
+46.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -256,14 +256,14 @@ In the laning phase, use Esmeralda's 1st Skill to approach the enemy and hit the
 
 ### When strongest
 
-Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 50.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.8**10–12 min
-2.  **48.5**12–14 min
-3.  **47.8**14–16 min
-4.  **46.9**16–18 min
-5.  **46.5**18–20 min
-6.  **46.8**20+ min
+1.  **50.1**10–12 min
+2.  **48.8**12–14 min
+3.  **48.0**14–16 min
+4.  **47.0**16–18 min
+5.  **46.7**18–20 min
+6.  **47.0**20+ min
 
 ### Level-up priority
 
@@ -391,11 +391,11 @@ Over the last 30 days the toughest opponents are Lolita, Mathilda, Jawhead, Aldo
 
 How do you play Esmeralda?
 
-Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 49.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
+Level "Stardust Dance" first and take the ultimate whenever it is available. Stronger early: 50.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, enter the fight using Esmeralda's Ultimate, then use her 1st Skill to gain Movement Speed and steal the shields of nearby enemies, before finishing them off with her 2nd Skill and Basic Attacks.
 
 What is Esmeralda’s win rate right now?
 
-46.71% at Mythical Glory over the last 7 days and 47.32% across all ranks over 30 days, as of 19 December 2026.
+46.75% at Mythical Glory over the last 7 days and 47.38% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -403,7 +403,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #9 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 75.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.6%) and wins 46.7%.
+Tier S, #10 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 74.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.6%) and wins 46.8%.
 
 What is the best build for Esmeralda?
 

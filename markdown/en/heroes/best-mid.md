@@ -209,7 +209,7 @@ A
 
 0.4%
 
-68.8%
+68.9%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0.5%
 
-57.5%
+56.0%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 30.4%
 
-35.2%
+33.1%
 
 4
 
@@ -245,13 +245,13 @@ A
 
 A
 
-48.0%
+47.9%
 
 1.3%
 
 2.6%
 
-35.9%
+35.7%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 3.6%
 
-30.1%
+29.7%
 
 6
 
@@ -277,9 +277,9 @@ A
 
 0.5%
 
-0.2%
+0.3%
 
-34.2%
+35.6%
 
 7
 
@@ -287,13 +287,13 @@ A
 
 B
 
-53.3%
+53.2%
 
 1.3%
 
 6.3%
 
-27.7%
+29.2%
 
 8
 
@@ -307,41 +307,13 @@ B
 
 0.1%
 
-29.9%
+31.2%
 
 9
 
-[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
-
-B
-
-52.6%
-
-0.6%
-
-36.3%
-
-9.4%
-
-10
-
-[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
-
-B
-
-53.5%
-
-0.7%
-
-7.2%
-
-14.5%
-
-11
-
 [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
-C
+B
 
 52.0%
 
@@ -349,7 +321,35 @@ C
 
 2.3%
 
-13.8%
+21.6%
+
+10
+
+[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+
+B
+
+52.7%
+
+0.6%
+
+36.4%
+
+8.9%
+
+11
+
+[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+
+B
+
+52.6%
+
+2.4%
+
+3.5%
+
+10.6%
 
 12
 
@@ -363,21 +363,21 @@ B
 
 0.0%
 
-10.3%
+13.0%
 
 13
 
-[![](/images/heroes/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
 
-C
+B
 
-52.6%
+53.5%
 
-2.4%
+0.7%
 
-3.4%
+7.2%
 
-4.8%
+13.0%
 
 14
 
@@ -389,9 +389,9 @@ C
 
 1.2%
 
-2.4%
+2.5%
 
-5.2%
+5.5%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 C
 
-50.6%
+50.7%
 
 0.7%
 
 0.2%
 
-5.9%
+5.8%
 
 16
 
@@ -433,7 +433,7 @@ D
 
 2.1%
 
-0.8%
+0.7%
 
 18
 
@@ -489,7 +489,7 @@ D
 
 0.2%
 
-0.6%
+0.5%
 
 22
 
@@ -511,13 +511,13 @@ D
 
 D
 
-46.7%
+46.6%
 
 0.2%
 
 0.1%
 
-1.3%
+1.2%
 
 24
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50.1%
+50.0%
 
 0.1%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49.2%
+49.3%
 
 0.3%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45.9%
+45.7%
 
 0.1%
 
@@ -609,13 +609,13 @@ D
 
 D
 
-45.6%
+45.7%
 
 1.0%
 
-1.1%
+1.2%
 
-0.0%
+—
 
 31
 
@@ -623,7 +623,7 @@ D
 
 D
 
-17.4%
+58.8%
 
 0.0%
 
@@ -647,11 +647,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 21 a
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/rafaela.webp)Rafaela54.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
-2.  [![](/images/heroes/valir.webp)Valir54.0%](https://boostmlbb.ru/en/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Zhask53.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+2.  [![](/images/heroes/valir.webp)Valir53.9%](https://boostmlbb.ru/en/heroes/valir.html)
+3.  [![](/images/heroes/zhask.webp)Zhask53.3%](https://boostmlbb.ru/en/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Gord52.5%](https://boostmlbb.ru/en/heroes/gord.html)
-5.  [![](/images/heroes/cyclops.webp)Cyclops52.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
-6.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
+5.  [![](/images/heroes/cyclops.webp)Cyclops52.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+6.  [![](/images/heroes/lunox.webp)Lunox52.1%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mid laners
 
@@ -676,7 +676,7 @@ Zetian, Vexana and Vale are the easiest to play: their difficulty on the in-game
 
 Which mid laners get banned most?
 
-Estes (36.3%), Eudora (30.4%) and Rafaela (7.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (36.4%), Eudora (30.4%) and Rafaela (7.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 

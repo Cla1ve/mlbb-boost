@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:31:47Z",
+ "updated": "2026-12-20T08:25:53Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -6516,6 +6516,14 @@
    ],
    "achievements": [
     {
+     "date": "2027-01-23",
+     "place": "22nd - 23rd",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "",
+     "prize": "$7,500"
+    },
+    {
      "date": "2026-12-12",
      "place": "5th",
      "tier": "A",
@@ -6679,6 +6687,14 @@
     }
    ],
    "achievements": [
+    {
+     "date": "2026-12-19",
+     "place": "18th - 19th",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "0:3",
+     "prize": "$9,000"
+    },
     {
      "date": "2026-11-12",
      "place": "5th - 7th",
@@ -9610,6 +9626,14 @@
     }
    ],
    "achievements": [
+    {
+     "date": "2026-12-19",
+     "place": "18th - 19th",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "2:3",
+     "prize": "$9,000"
+    },
     {
      "date": "2026-10-23",
      "place": "2nd",

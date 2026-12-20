@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,27% побед, тир D."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 51,26% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Натана
 
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 59,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 61,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,9**10–12 мин
-2.  **52,6**12–14 мин
-3.  **48,5**14–16 мин
-4.  **47,1**16–18 мин
-5.  **46,9**18–20 мин
-6.  **48,6**20+ мин
+1.  **61,8**10–12 мин
+2.  **54,3**12–14 мин
+3.  **50,1**14–16 мин
+4.  **48,3**16–18 мин
+5.  **47,8**18–20 мин
+6.  **49,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -421,11 +421,11 @@ Natan fights better when no minion wave is around.
 
 Как играть за Натана?
 
-В первую очередь качайте «Суперпозиция», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке ультом создайте двойника, затем вторым и первым навыком отбросьте и ударьте врагов и закончите градом атак. Ульт годится и для погони, и для отхода.
+В первую очередь качайте «Суперпозиция», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 61,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке ультом создайте двойника, затем вторым и первым навыком отбросьте и ударьте врагов и закончите градом атак. Ульт годится и для погони, и для отхода.
 
 Какой процент побед у Натана сейчас?
 
-51,27% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,26% в Мифической славе за последние 7 дней и 52,10% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -433,7 +433,7 @@ Natan fights better when no minion wave is around.
 
 Стоит ли брать Натана в текущей мете?
 
-Тир D, 106-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,1%) и выигрывает 51,3%.
+Тир D, 107-е место из 134 героев и 18-е среди стрелков. В турнирах за последний месяц Натана берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,1%) и выигрывает 51,3%.
 
 Какая сборка на Натана лучшая?
 

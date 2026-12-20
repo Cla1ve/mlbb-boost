@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 55,96% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 55,95% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№71**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,18 +59,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
+1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -214,11 +214,11 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 59,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 60,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **59,7**10–12 мин
-2.  **56,5**12–14 мин
-3.  **54,4**14–16 мин
+1.  **60,8**10–12 мин
+2.  **57,1**12–14 мин
+3.  **54,7**14–16 мин
 4.  **52,6**16–18 мин
 5.  **52,3**18–20 мин
 6.  **50,3**20+ мин
@@ -296,7 +296,7 @@ D
 
 ### Кто контрит Дигги
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 ### Кого контрит Дигги
 
@@ -333,15 +333,15 @@ D
 
 Кто контрит Дигги в MLBB?
 
-За последние 30 дней Дигги чаще всего обыгрывают Чжусинь, Алиса, Обсидия, Гвиневра и Валир.
+За последние 30 дней Дигги чаще всего обыгрывают Алиса, Чжусинь, Гвиневра, Обсидия и Валир.
 
 Как играть за Дигги?
 
-В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
+В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 60,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
 
 Какой процент побед у Дигги сейчас?
 
-55,96% в Мифической славе за последние 7 дней и 55,17% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+55,95% в Мифической славе за последние 7 дней и 55,23% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ D
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир D, 72-е место из 134 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 6,3%) и выигрывает 56,0%.
+Тир D, 71-е место из 134 героев и 10-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 9,0% матчей (бан 6,3%) и выигрывает 56,0%.
 
 Какая сборка на Дигги лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.07% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.10% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Badang build
 
@@ -254,11 +254,11 @@ In the laning phase, use Badang's 1st Skill to whittle down the enemy's HP. Use 
 
 ### When strongest
 
-Even through the game, from 48.2% to 50.1%. Pick fights by your items rather than the clock.
+Even through the game, from 48.3% to 50.0%. Pick fights by your items rather than the clock.
 
-1.  **48.2**10–12 min
+1.  **48.3**10–12 min
 2.  **49.6**12–14 min
-3.  **50.1**14–16 min
+3.  **50.0**14–16 min
 4.  **49.9**16–18 min
 5.  **49.6**18–20 min
 6.  **49.4**20+ min
@@ -394,11 +394,11 @@ Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa an
 
 How do you play Badang?
 
-Level "Fist Wind" first and take the ultimate whenever it is available. Even through the game, from 48.2% to 50.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Badang's 2nd Skill when the enemy is grouped up to trap multiple targets in the barrier, and unleash his Ultimate to repeatedly knock them into it for massive damage. Then use his 1st Skill and Basic Attacks to continue the onslaught.
+Level "Fist Wind" first and take the ultimate whenever it is available. Even through the game, from 48.3% to 50.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Badang's 2nd Skill when the enemy is grouped up to trap multiple targets in the barrier, and unleash his Ultimate to repeatedly knock them into it for massive damage. Then use his 1st Skill and Basic Attacks to continue the onslaught.
 
 What is Badang’s win rate right now?
 
-50.07% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 19 December 2026.
+50.10% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Badang play?
 
@@ -406,7 +406,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #55 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.8% of matches (banned in 5.6%) and wins 50.1%.
+Tier C, #53 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 5.4% of them; at Mythical Glory over 7 days the hero is in the draft of 19.8% of matches (banned in 5.6%) and wins 50.1%.
 
 What is the best build for Badang?
 

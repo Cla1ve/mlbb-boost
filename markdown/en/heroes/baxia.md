@@ -1,6 +1,6 @@
 ---
 title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.17% win rate, tier D."
+description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 45.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.2%
+45.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#116**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#31**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#30**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.5%**![](/images/ranks/Epic.webp)Epic
+1.  **46.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **46.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.1%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+-   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -254,14 +254,14 @@ In the laning phase, roll into the enemy with Baxia's 1st Skill and follow up wi
 
 ### When strongest
 
-Even through the game, from 46.1% to 47.8%. Pick fights by your items rather than the clock.
+Even through the game, from 46.7% to 47.8%. Pick fights by your items rather than the clock.
 
-1.  **47.1**10–12 min
-2.  **46.1**12–14 min
+1.  **47.8**10–12 min
+2.  **46.7**12–14 min
 3.  **47.8**14–16 min
-4.  **47.6**16–18 min
+4.  **47.2**16–18 min
 5.  **47.3**18–20 min
-6.  **47.2**20+ min
+6.  **47.3**20+ min
 
 ### Level-up priority
 
@@ -328,7 +328,7 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who counters Baxia
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Baxia counters
 
@@ -369,15 +369,15 @@ Now Black Dragon has assigned his best assassins to kill the Great Dragon. Baxia
 
 Who counters Baxia in MLBB?
 
-Over the last 30 days the toughest opponents are Obsidia, Saber, Chip, Alice and Argus.
+Over the last 30 days the toughest opponents are Obsidia, Alice, Saber, Chip and Argus.
 
 How do you play Baxia?
 
-Level "Shield of Spirit" first and take the ultimate whenever it is available. Even through the game, from 46.1% to 47.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first activate Baxia's 1st Skill, then use his Ultimate to speed up. After running into an enemy, use his 2nd Skill followed by Basic Attacks to deal damage.
+Level "Shield of Spirit" first and take the ultimate whenever it is available. Even through the game, from 46.7% to 47.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first activate Baxia's 1st Skill, then use his Ultimate to speed up. After running into an enemy, use his 2nd Skill followed by Basic Attacks to deal damage.
 
 What is Baxia’s win rate right now?
 
-45.17% at Mythical Glory over the last 7 days and 45.97% across all ranks over 30 days, as of 19 December 2026.
+45.05% at Mythical Glory over the last 7 days and 45.97% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Baxia play?
 
@@ -385,7 +385,7 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #116 of 134 heroes and #21 among tanks. In professional games over the last month Baxia is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.1%) and wins 45.2%.
+Tier D, #115 of 134 heroes and #21 among tanks. In professional games over the last month Baxia is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.1%) and wins 45.0%.
 
 What is the best build for Baxia?
 

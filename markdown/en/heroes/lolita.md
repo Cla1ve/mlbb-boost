@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.91% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.90% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#128**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.1%**![](/images/ranks/Epic.webp)Epic
-2.  **55.3%**![](/images/ranks/Legend.webp)Legend
+1.  **55.4%**![](/images/ranks/Epic.webp)Epic
+2.  **55.2%**![](/images/ranks/Legend.webp)Legend
 3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **55.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
@@ -217,14 +217,14 @@ In the laning phase, use Lolita's 1st Skill and enhanced Basic Attack to stun th
 
 ### When strongest
 
-Stronger early: 54.7% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.4**10–12 min
-2.  **54.3**12–14 min
-3.  **54.7**14–16 min
-4.  **54.2**16–18 min
-5.  **53.7**18–20 min
-6.  **52.1**20+ min
+1.  **55.5**10–12 min
+2.  **55.2**12–14 min
+3.  **55.5**14–16 min
+4.  **54.8**16–18 min
+5.  **54.1**18–20 min
+6.  **52.3**20+ min
 
 ### Level-up priority
 
@@ -417,11 +417,11 @@ Over the last 30 days the toughest opponents are Cyclops, Edith, Chang'e, Bane a
 
 How do you play Lolita?
 
-Level "Power Charge" first and take the ultimate whenever it is available. Stronger early: 54.7% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lolita's 2nd Skill to reflect ranged attacks, followed by her 1st Skill to charge into enemies' midst, then use her enhanced Basic Attack to stun the target and deal damage. Follow up with her Ultimate for more damage and CC, and finish off the enemy with your team.
+Level "Power Charge" first and take the ultimate whenever it is available. Stronger early: 55.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Lolita's 2nd Skill to reflect ranged attacks, followed by her 1st Skill to charge into enemies' midst, then use her enhanced Basic Attack to stun the target and deal damage. Follow up with her Ultimate for more damage and CC, and finish off the enemy with your team.
 
 What is Lolita’s win rate right now?
 
-53.91% at Mythical Glory over the last 7 days and 54.01% across all ranks over 30 days, as of 19 December 2026.
+53.90% at Mythical Glory over the last 7 days and 54.09% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,7 +429,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #129 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.9%.
+Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.9%.
 
 What is the best build for Lolita?
 

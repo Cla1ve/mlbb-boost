@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.58% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 48.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#77**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+1.  **49.5%**![](/images/ranks/Epic.webp)Epic
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -215,14 +215,14 @@ Terrify enemy with 1st Skill and follow up with 2nd Skill for guaranteed damage.
 
 ### When strongest
 
-Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.4**10–12 min
-2.  **51.0**12–14 min
-3.  **49.2**14–16 min
+1.  **53.7**10–12 min
+2.  **50.7**12–14 min
+3.  **49.1**14–16 min
 4.  **47.8**16–18 min
 5.  **47.3**18–20 min
-6.  **47.2**20+ min
+6.  **47.3**20+ min
 
 ### Level-up priority
 
@@ -408,11 +408,11 @@ Over the last 30 days the toughest opponents are Gloo, Zhask, Odette, Chip and F
 
 How do you play Vexana?
 
-Level "Cursed Blast" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Initiate teamfights with CC or follow up after other CC. Use her Ultimate when enemies are gathered, follow up with 2nd and 1st Skill combo for CC and damage.
+Level "Cursed Blast" first and take the ultimate whenever it is available. Stronger early: 53.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Initiate teamfights with CC or follow up after other CC. Use her Ultimate when enemies are gathered, follow up with 2nd and 1st Skill combo for CC and damage.
 
 What is Vexana’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 19 December 2026.
+48.62% at Mythical Glory over the last 7 days and 49.16% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Vexana play?
 
@@ -420,7 +420,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #78 of 134 heroes and #19 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.4%) and wins 48.6%.
+Tier D, #77 of 134 heroes and #19 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.4%) and wins 48.6%.
 
 What is the best build for Vexana?
 

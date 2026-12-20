@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.91% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 48.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.9%
+49.0%
 
 Pick rate
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+1.  **51.1%**![](/images/ranks/Epic.webp)Epic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
 3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## X.Borg build
 
@@ -250,14 +250,14 @@ In the laning phase, cast X.Borg's 1st Skill then use his 2nd Skill to pull enem
 
 ### When strongest
 
-Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.1**10–12 min
-2.  **50.4**12–14 min
-3.  **49.5**14–16 min
-4.  **48.5**16–18 min
-5.  **48.5**18–20 min
-6.  **48.5**20+ min
+1.  **52.6**10–12 min
+2.  **50.7**12–14 min
+3.  **49.7**14–16 min
+4.  **48.7**16–18 min
+5.  **48.6**18–20 min
+6.  **48.6**20+ min
 
 ### Level-up priority
 
@@ -420,11 +420,11 @@ Over the last 30 days the toughest opponents are Baxia, Barats, Terizla, Phoveus
 
 How do you play X.Borg?
 
-Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
+Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
 
 What is X.Borg’s win rate right now?
 
-48.91% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 19 December 2026.
+48.95% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -432,7 +432,7 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #81 of 134 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 1.1%) and wins 48.9%.
+Tier D, #81 of 134 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 1.1%) and wins 49.0%.
 
 What is the best build for X.Borg?
 

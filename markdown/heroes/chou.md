@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,23% побед, тир B."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,20% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -21,7 +21,7 @@ B
 
 Выбор
 
-1,0%
+1,1%
 
 Баны
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ B
 1.  **45,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **45,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **44,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Чу
 
@@ -253,14 +253,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,7**10–12 мин
+1.  **42,6**10–12 мин
 2.  **44,4**12–14 мин
-3.  **45,2**14–16 мин
-4.  **46,8**16–18 мин
-5.  **47,8**18–20 мин
-6.  **49,7**20+ мин
+3.  **45,3**14–16 мин
+4.  **46,7**16–18 мин
+5.  **47,7**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -389,11 +389,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Как играть за Чу?
 
-В первую очередь качайте «Джит Кун-До», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым и первым подберитесь к важной цели и ультом выбейте её из позиции под добивание команды.
+В первую очередь качайте «Джит Кун-До», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым и первым подберитесь к важной цели и ультом выбейте её из позиции под добивание команды.
 
 Какой процент побед у Чу сейчас?
 
-44,23% в Мифической славе за последние 7 дней и 44,80% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+44,20% в Мифической славе за последние 7 дней и 44,81% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чу?
 
@@ -401,7 +401,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 41-е место из 134 героев и 14-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 16,0% игр; в Мифической славе за 7 дней герой попадает в драфт 12,5% матчей (бан 2,1%) и выигрывает 44,2%.
+Тир B, 44-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 16,2% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 2,1%) и выигрывает 44,2%.
 
 Какая сборка на Чу лучшая?
 

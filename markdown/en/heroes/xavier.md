@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.60% win rate, tier C."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.59% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Xavier
 
-C
+B
 
 ![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-3.4%
+3.5%
 
 Mythical Glory, 7 days
 
--   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
@@ -218,14 +218,14 @@ In the laning phase, Xavier possesses great poke with his 1st Skill and can util
 
 ### When strongest
 
-Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.0**10–12 min
-2.  **53.1**12–14 min
-3.  **51.2**14–16 min
-4.  **50.5**16–18 min
+1.  **57.5**10–12 min
+2.  **53.4**12–14 min
+3.  **51.4**14–16 min
+4.  **50.7**16–18 min
 5.  **51.3**18–20 min
-6.  **50.6**20+ min
+6.  **50.5**20+ min
 
 ### Level-up priority
 
@@ -348,7 +348,7 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 ### Who Xavier counters
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Xavier
 
@@ -427,11 +427,11 @@ Over the last 30 days the toughest opponents are Belerick, Atlas, Uranus, Barats
 
 How do you play Xavier?
 
-Level "Infinite Extension" first and take the ultimate whenever it is available. Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Cast Xavier's Ultimate to enter or refresh Transcendence, then try to hit as many enemies as possible with his 2nd Skill, and follow up with his 1st Skill to create a forbidden field to immobilize enemies. Continue casting his 1st Skill to extend Transcendence's duration while going for kills.
+Level "Infinite Extension" first and take the ultimate whenever it is available. Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Cast Xavier's Ultimate to enter or refresh Transcendence, then try to hit as many enemies as possible with his 2nd Skill, and follow up with his 1st Skill to create a forbidden field to immobilize enemies. Continue casting his 1st Skill to extend Transcendence's duration while going for kills.
 
 What is Xavier’s win rate right now?
 
-52.60% at Mythical Glory over the last 7 days and 52.41% across all ranks over 30 days, as of 19 December 2026.
+52.59% at Mythical Glory over the last 7 days and 52.46% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,7 +439,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier C, #46 of 134 heroes and #14 among mages. In professional games over the last month Xavier is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 27.7% of matches (banned in 3.4%) and wins 52.6%.
+Tier B, #42 of 134 heroes and #13 among mages. In professional games over the last month Xavier is picked or banned in 10.6% of them; at Mythical Glory over 7 days the hero is in the draft of 27.8% of matches (banned in 3.5%) and wins 52.6%.
 
 What is the best build for Xavier?
 

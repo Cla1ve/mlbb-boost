@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/nolan.webp)Nolan52.7%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny45.7%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/brody.webp)Brody55.6%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/chou.webp)Chou48.6%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/brody.webp)Brody55.6%](https://boostmlbb.ru/en/heroes/brody.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.2%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta55.0%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt54.0%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
@@ -81,4 +81,4 @@ What does Blade of the Heptaseas give?
 
 Which heroes build Blade of the Heptaseas?
 
-It is in the popular ranked builds of 11 heroes, among them Nolan, Fanny, Brody, Chou, Dyrroth and Benedetta.
+It is in the popular ranked builds of 11 heroes, among them Nolan, Fanny, Chou, Brody, Dyrroth and Benedetta.

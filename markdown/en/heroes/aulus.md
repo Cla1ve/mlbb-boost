@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 54.01% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 54.07% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-54.0%
+54.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#10**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -60,19 +60,19 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.7%**![](/images/ranks/Legend.webp)Legend
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
--   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Aulus build
 
@@ -259,14 +259,14 @@ When ganking in the early game, use Aulus's 1st Skill for Movement Speed and Con
 
 ### When strongest
 
-Stronger late: 49.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.3**10–12 min
-2.  **46.4**12–14 min
+1.  **44.4**10–12 min
+2.  **46.2**12–14 min
 3.  **47.9**14–16 min
-4.  **49.2**16–18 min
-5.  **49.9**18–20 min
-6.  **49.7**20+ min
+4.  **49.1**16–18 min
+5.  **49.7**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -437,7 +437,7 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 
 ### Who counters Aulus
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 ### Best teammates for Aulus
 
@@ -500,15 +500,15 @@ On the road, Brody asked for my name. I thumped my chest and answered with a roa
 
 Who counters Aulus in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Minsitthar, Tigreal, Natalia and Eudora.
+Over the last 30 days the toughest opponents are Gloo, Minsitthar, Ruby, Natalia and Tigreal.
 
 How do you play Aulus?
 
-Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 49.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
+Level "The Power of Axe" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Aulus's 1st Skill to gain Movement Speed and Control Immunity to quickly enter the fray. Use his 2nd Skill's second cast to get onto key targets, then activate his Ultimate and stay on them for continuous damage. Finally, use his enhanced Basic Attacks to clean up the battlefield.
 
 What is Aulus’s win rate right now?
 
-54.01% at Mythical Glory over the last 7 days and 53.08% across all ranks over 30 days, as of 19 December 2026.
+54.07% at Mythical Glory over the last 7 days and 53.11% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Aulus play?
 
@@ -516,7 +516,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #10 of 134 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 73.0% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 6.0%) and wins 54.0%.
+Tier S, #9 of 134 heroes and #4 among fighters. In professional games over the last month Aulus is picked or banned in 75.3% of them; at Mythical Glory over 7 days the hero is in the draft of 11.2% of matches (banned in 6.0%) and wins 54.1%.
 
 What is the best build for Aulus?
 

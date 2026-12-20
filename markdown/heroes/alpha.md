@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,25% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 48,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№74**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Альфу
 
@@ -253,14 +253,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **43,2**10–12 мин
-2.  **46,0**12–14 мин
-3.  **47,9**14–16 мин
-4.  **48,5**16–18 мин
-5.  **49,3**18–20 мин
-6.  **49,6**20+ мин
+1.  **42,4**10–12 мин
+2.  **45,4**12–14 мин
+3.  **47,5**14–16 мин
+4.  **48,2**16–18 мин
+5.  **48,8**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -428,11 +428,11 @@ D
 
 Как играть за Альфу?
 
-В первую очередь качайте «Поворотный импульс», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на ключевую цель, вторым ударьте, первым замедлите и добивайте атаками.
+В первую очередь качайте «Поворотный импульс», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на ключевую цель, вторым ударьте, первым замедлите и добивайте атаками.
 
 Какой процент побед у Альфы сейчас?
 
-48,25% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,27% в Мифической славе за последние 7 дней и 48,51% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир D, 77-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,3%) и выигрывает 48,3%.
+Тир D, 74-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Альфу берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,3%) и выигрывает 48,3%.
 
 Какая сборка на Альфу лучшая?
 

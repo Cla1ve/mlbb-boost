@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.21% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 49.27% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.2%
+49.3%
 
 Pick rate
 
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
 3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Uranus[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -214,14 +214,14 @@ Uranus can use his 1st Skill to poke the enemy, then use the 2nd Skill - 1st Ski
 
 ### When strongest
 
-Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.4**10–12 min
-2.  **52.0**12–14 min
-3.  **50.4**14–16 min
-4.  **48.4**16–18 min
-5.  **47.3**18–20 min
-6.  **46.7**20+ min
+1.  **54.9**10–12 min
+2.  **52.9**12–14 min
+3.  **50.9**14–16 min
+4.  **48.8**16–18 min
+5.  **47.6**18–20 min
+6.  **46.8**20+ min
 
 ### Level-up priority
 
@@ -296,11 +296,11 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Uranus
 
@@ -331,15 +331,15 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Gatotkaca, Dori, Yin and Zhask.
+Over the last 30 days the toughest opponents are Argus, Gatotkaca, Yin, Dori and Zhask.
 
 How do you play Uranus?
 
-Level "Ionic Edge" first and take the ultimate whenever it is available. Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Uranus should use his 2nd Skill to enter the fight, then his Ultimate to survive under enemy attacks while spamming his 1st Skill for sustained damage.
+Level "Ionic Edge" first and take the ultimate whenever it is available. Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Uranus should use his 2nd Skill to enter the fight, then his Ultimate to survive under enemy attacks while spamming his 1st Skill for sustained damage.
 
 What is Uranus’s win rate right now?
 
-49.21% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 19 December 2026.
+49.27% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,7 +347,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 55.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 49.2%.
+Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Uranus is picked or banned in 56.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 49.3%.
 
 What is the best build for Uranus?
 

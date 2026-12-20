@@ -275,9 +275,9 @@ vs
 
 ## Мета M8: кого берут и банят
 
-Доля из 28 сыгранных игр, где героя взяли или забанили.
+Доля из 29 сыгранных игр, где героя взяли или забанили.
 
-[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**96%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Аулус**96%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**82%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Белерик**75%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**75%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/uranus.webp)**Уранус**71%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/xavier.webp)**Ксавьер**71%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/bruno.webp)**Бруно**64%](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Лукас**64%](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Атлас**61%](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/kalea.webp)**Калеа**100%](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/freya.webp)**Фрейя**100%](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/marcel.webp)**Марсель**97%](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/aulus.webp)**Аулус**97%](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/hirara.webp)**Хирара**83%](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/belerick.webp)**Белерик**76%](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/carmilla.webp)**Кармилла**72%](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/xavier.webp)**Ксавьер**72%](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/uranus.webp)**Уранус**69%](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/bruno.webp)**Бруно**66%](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/lukas.webp)**Лукас**66%](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/atlas.webp)**Атлас**59%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Частые вопросы
 

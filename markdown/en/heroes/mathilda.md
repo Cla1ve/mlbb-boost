@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.81% win rate, tier D."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 44.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#26**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.8%**![](/images/ranks/Epic.webp)Epic
-2.  **47.1%**![](/images/ranks/Legend.webp)Legend
-3.  **45.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **47.2%**![](/images/ranks/Legend.webp)Legend
+3.  **45.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -247,14 +247,14 @@ In the laning phase, use Mathilda's 1st Skill in advance and keep moving to gath
 
 ### When strongest
 
-Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **40.0**10–12 min
-2.  **43.0**12–14 min
-3.  **44.9**14–16 min
-4.  **47.1**16–18 min
-5.  **48.4**18–20 min
-6.  **49.9**20+ min
+1.  **42.0**10–12 min
+2.  **44.2**12–14 min
+3.  **45.8**14–16 min
+4.  **47.7**16–18 min
+5.  **48.6**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -342,7 +342,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Mathilda
 
@@ -409,11 +409,11 @@ Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedet
 
 How do you play Mathilda?
 
-Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
+Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
 
 What is Mathilda’s win rate right now?
 
-44.81% at Mythical Glory over the last 7 days and 45.21% across all ranks over 30 days, as of 19 December 2026.
+44.84% at Mythical Glory over the last 7 days and 45.38% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -421,7 +421,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier D, #103 of 134 heroes and #24 among assassins. In professional games over the last month Mathilda is picked or banned in 3.7% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 1.3%) and wins 44.8%.
+Tier D, #93 of 134 heroes and #19 among assassins. In professional games over the last month Mathilda is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 1.3%) and wins 44.8%.
 
 What is the best build for Mathilda?
 

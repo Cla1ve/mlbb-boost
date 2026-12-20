@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,11% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,10% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№118**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№31**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -62,17 +62,17 @@ D
 
 1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -219,14 +219,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,0% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,5% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,0**10–12 мин
-2.  **48,2**12–14 мин
+1.  **47,5**10–12 мин
+2.  **48,6**12–14 мин
 3.  **48,0**14–16 мин
-4.  **47,9**16–18 мин
+4.  **48,0**16–18 мин
 5.  **48,0**18–20 мин
-6.  **49,2**20+ мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,11 +299,11 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### С кем Чип выигрывает чаще
 
@@ -374,15 +374,15 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Лолита, Матильда и Валентина.
+За последние 30 дней Чипа чаще всего обыгрывают Селена, Хелкарт, Лолита, Валентина и Матильда.
 
 Как играть за Чипа?
 
-В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сила ровная всю игру, от 47,0% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
+В первую очередь качайте «Легкий путь», ульт берите, как только доступен. Сила ровная всю игру, от 47,5% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Заранее разгонитесь вторым, ударьте атакой и ультом откройте главный портал. Первым и ещё одной атакой оглушите, пока портал замедляет, и продолжайте, пока союзники перемещаются.
 
 Какой процент побед у Чипа сейчас?
 
-48,11% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,10% в Мифической славе за последние 7 дней и 47,98% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -390,7 +390,7 @@ D
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир D, 119-е место из 134 героев и 22-е среди танков. В турнирах за последний месяц Чипа берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,2%) и выигрывает 48,1%.
+Тир D, 118-е место из 134 героев и 22-е среди танков. В турнирах за последний месяц Чипа берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,2%) и выигрывает 48,1%.
 
 Какая сборка на Чипа лучшая?
 

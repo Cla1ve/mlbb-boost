@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.10% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.14% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.2%
+1.1%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.5%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+1.  **55.6%**![](/images/ranks/Epic.webp)Epic
+2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -253,13 +253,13 @@ In the laning phase, use Minotaur's 1st Skill to knock the enemy airborne and re
 
 ### When strongest
 
-Stronger early: 56.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.2**10–12 min
-2.  **54.7**12–14 min
-3.  **54.7**14–16 min
-4.  **53.6**16–18 min
-5.  **52.9**18–20 min
+1.  **57.0**10–12 min
+2.  **55.3**12–14 min
+3.  **55.1**14–16 min
+4.  **53.7**16–18 min
+5.  **53.0**18–20 min
 6.  **51.0**20+ min
 
 ### Level-up priority
@@ -348,7 +348,7 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 ### Who counters Minotaur
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Minotaur counters
 
@@ -419,15 +419,15 @@ In the boundless sands, a set of hoof-prints extended into the horizon...
 
 Who counters Minotaur in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Cyclops, Silvanna, Khufra and Johnson.
+Over the last 30 days the toughest opponents are Lolita, Cyclops, Silvanna, Khufra and Odette.
 
 How do you play Minotaur?
 
-Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 56.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
+Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
 
 What is Minotaur’s win rate right now?
 
-54.10% at Mythical Glory over the last 7 days and 54.22% across all ranks over 30 days, as of 19 December 2026.
+54.14% at Mythical Glory over the last 7 days and 54.29% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -435,7 +435,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Minotaur strong in the current meta?
 
-Tier B, #26 of 134 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 26.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.9% of matches (banned in 10.3%) and wins 54.1%.
+Tier B, #27 of 134 heroes and #9 among tanks. In professional games over the last month Minotaur is picked or banned in 25.1% of them; at Mythical Glory over 7 days the hero is in the draft of 21.8% of matches (banned in 10.3%) and wins 54.1%.
 
 What is the best build for Minotaur?
 

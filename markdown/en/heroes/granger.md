@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.5%**![](/images/ranks/Epic.webp)Epic
-2.  **43.1%**![](/images/ranks/Legend.webp)Legend
-3.  **40.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **43.2%**![](/images/ranks/Epic.webp)Epic
+2.  **43.6%**![](/images/ranks/Legend.webp)Legend
+3.  **41.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **41.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Granger build
 
@@ -253,14 +253,14 @@ In teamfights, use Granger's Ultimate to poke from a safe distance and continue 
 
 ### When strongest
 
-Stronger early: 48.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 48.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **48.2**10–12 min
-2.  **43.9**12–14 min
-3.  **41.1**14–16 min
-4.  **40.7**16–18 min
-5.  **40.8**18–20 min
-6.  **43.7**20+ min
+1.  **48.9**10–12 min
+2.  **44.4**12–14 min
+3.  **41.5**14–16 min
+4.  **41.0**16–18 min
+5.  **41.1**18–20 min
+6.  **43.9**20+ min
 
 ### Level-up priority
 
@@ -331,7 +331,7 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 ### Who counters Granger
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ### Who Granger counters
 
@@ -416,15 +416,15 @@ As the "Ave Maria" reached its finale, the demon hunter's death sonata was about
 
 Who counters Granger in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Diggie, Beatrix, Lunox and Natan.
+Over the last 30 days the toughest opponents are Karina, Diggie, Beatrix, Natan and Lunox.
 
 How do you play Granger?
 
-Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 48.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
+Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 48.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
 
 What is Granger’s win rate right now?
 
-44.22% at Mythical Glory over the last 7 days and 43.16% across all ranks over 30 days, as of 19 December 2026.
+44.22% at Mythical Glory over the last 7 days and 43.23% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Granger play?
 
@@ -432,7 +432,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #65 of 134 heroes and #12 among marksmen. In professional games over the last month Granger is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 1.4%) and wins 44.2%.
+Tier D, #130 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 1.4%) and wins 44.2%.
 
 What is the best build for Granger?
 

@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.65% win rate, tier S."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 52.66% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.6%
+52.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-66.5%
+66.4%
 
 Mythical Glory, 7 days
 
--   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Obsidia build
 
@@ -254,11 +254,11 @@ During the laning phase, use Obsidia's 1st Skill often on enemy Minions and hero
 
 ### When strongest
 
-Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
-2.  **54.1**12–14 min
-3.  **54.0**14–16 min
+1.  **52.1**10–12 min
+2.  **53.8**12–14 min
+3.  **53.9**14–16 min
 4.  **52.8**16–18 min
 5.  **51.5**18–20 min
 6.  **51.5**20+ min
@@ -406,7 +406,7 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 ### Who Obsidia counters
 
-[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Obsidia
 
@@ -489,11 +489,11 @@ Over the last 30 days the toughest opponents are Helcurt, Benedetta, Yin, Aldous
 
 How do you play Obsidia?
 
-Level "Abyssal Bone Needle" first and take the ultimate whenever it is available. Stronger early: 54.1% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
+Level "Abyssal Bone Needle" first and take the ultimate whenever it is available. Stronger early: 53.9% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: During teamfights, use Obsidia's Basic Attacks and 1st Skill to poke the enemy, and her 2nd Skill to reposition herself. Look for opportunities to close in on a target with her Ultimate and pick them off with your team. Finally, use her mobility and powerful Basic Attacks to clean up the remaining enemies.
 
 What is Obsidia’s win rate right now?
 
-52.65% at Mythical Glory over the last 7 days and 52.69% across all ranks over 30 days, as of 19 December 2026.
+52.66% at Mythical Glory over the last 7 days and 52.62% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -501,7 +501,7 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier S, #11 of 134 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 45.2% of them; at Mythical Glory over 7 days the hero is in the draft of 87.5% of matches (banned in 66.5%) and wins 52.6%.
+Tier S, #12 of 134 heroes and #1 among marksmen. In professional games over the last month Obsidia is picked or banned in 43.6% of them; at Mythical Glory over 7 days the hero is in the draft of 87.4% of matches (banned in 66.4%) and wins 52.7%.
 
 What is the best build for Obsidia?
 

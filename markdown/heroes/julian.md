@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,16% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,17% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -32,7 +32,7 @@ D
 -   [**№100**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№25**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,7 +84,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Джулиана
 
@@ -251,14 +251,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,9% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,7**10–12 мин
-2.  **48,5**12–14 мин
-3.  **47,2**14–16 мин
-4.  **48,4**16–18 мин
-5.  **49,1**18–20 мин
-6.  **49,8**20+ мин
+1.  **49,9**10–12 мин
+2.  **48,1**12–14 мин
+3.  **46,9**14–16 мин
+4.  **48,2**16–18 мин
+5.  **48,9**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -445,11 +445,11 @@ D
 
 Как играть за Джулиана?
 
-В первую очередь качайте «Коса», ульт берите, как только доступен. Сила ровная всю игру, от 47,2% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке замедлите первым навыком, вторым влетите в строй, затем усиленным третьим дайте контроль по площади.
+В первую очередь качайте «Коса», ульт берите, как только доступен. Сила ровная всю игру, от 46,9% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке замедлите первым навыком, вторым влетите в строй, затем усиленным третьим дайте контроль по площади.
 
 Какой процент побед у Джулиана сейчас?
 
-49,16% в Мифической славе за последние 7 дней и 49,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,17% в Мифической славе за последние 7 дней и 49,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 

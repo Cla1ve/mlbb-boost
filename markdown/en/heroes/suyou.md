@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#23**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,9 +71,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -257,14 +257,14 @@ Hold-casting Skill 1 in the Bush allows Suyou to attack unexpectedly and control
 
 ### When strongest
 
-Stronger early: 52.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.4**10–12 min
-2.  **50.2**12–14 min
-3.  **49.1**14–16 min
-4.  **48.5**16–18 min
-5.  **48.4**18–20 min
-6.  **49.0**20+ min
+1.  **53.4**10–12 min
+2.  **50.8**12–14 min
+3.  **49.5**14–16 min
+4.  **48.8**16–18 min
+5.  **48.6**18–20 min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -348,7 +348,7 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 ### Who counters Suyou
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Suyou
 
@@ -409,15 +409,15 @@ The world always assumes that those who take on great responsibilities must carr
 
 Who counters Suyou in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Sun, X.Borg, Lapu-Lapu and Yin.
+Over the last 30 days the toughest opponents are Natalia, Sun, Yin, Lapu-Lapu and X.Borg.
 
 How do you play Suyou?
 
-Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 52.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
+Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
 
 What is Suyou’s win rate right now?
 
-49.10% at Mythical Glory over the last 7 days and 49.53% across all ranks over 30 days, as of 19 December 2026.
+49.10% at Mythical Glory over the last 7 days and 49.62% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Suyou play?
 
@@ -425,7 +425,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #23 of 134 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 27.0% of matches (banned in 4.8%) and wins 49.1%.
+Tier A, #22 of 134 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 28.9% of them; at Mythical Glory over 7 days the hero is in the draft of 26.8% of matches (banned in 4.8%) and wins 49.1%.
 
 What is the best build for Suyou?
 

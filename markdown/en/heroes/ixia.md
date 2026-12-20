@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Ixia build
 
@@ -252,14 +252,14 @@ Ixia can pull enemies to the center line with her 2nd Skill and follow up with h
 
 ### When strongest
 
-Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.5**10–12 min
-2.  **52.0**12–14 min
-3.  **49.6**14–16 min
-4.  **47.7**16–18 min
-5.  **47.2**18–20 min
-6.  **47.1**20+ min
+1.  **56.7**10–12 min
+2.  **51.6**12–14 min
+3.  **49.3**14–16 min
+4.  **47.5**16–18 min
+5.  **47.0**18–20 min
+6.  **46.8**20+ min
 
 ### Level-up priority
 
@@ -452,11 +452,11 @@ Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops 
 
 How do you play Ixia?
 
-Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
+Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
 
 What is Ixia’s win rate right now?
 
-50.55% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 19 December 2026.
+50.55% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Ixia play?
 
@@ -464,7 +464,7 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #85 of 134 heroes and #17 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
+Tier D, #83 of 134 heroes and #16 among marksmen. In professional games over the last month Ixia is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
 
 What is the best build for Ixia?
 

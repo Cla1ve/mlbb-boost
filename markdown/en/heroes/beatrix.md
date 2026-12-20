@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.03% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 50.01% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#76**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Beatrix build
 
@@ -256,14 +256,14 @@ In the laning phase, we recommend using Renner as Beatrix's primary weapon and W
 
 ### When strongest
 
-Even through the game, from 49.0% to 52.5%. Pick fights by your items rather than the clock.
+Even through the game, from 49.3% to 52.6%. Pick fights by your items rather than the clock.
 
-1.  **52.5**10–12 min
-2.  **49.8**12–14 min
-3.  **49.0**14–16 min
-4.  **49.5**16–18 min
+1.  **52.6**10–12 min
+2.  **50.1**12–14 min
+3.  **49.3**14–16 min
+4.  **49.6**16–18 min
 5.  **50.1**18–20 min
-6.  **50.6**20+ min
+6.  **50.5**20+ min
 
 ### Level-up priority
 
@@ -421,11 +421,11 @@ Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick 
 
 How do you play Beatrix?
 
-Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.0% to 52.5%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
+Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.3% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
 
 What is Beatrix’s win rate right now?
 
-50.03% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 19 December 2026.
+50.01% at Mythical Glory over the last 7 days and 50.24% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -433,7 +433,7 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier D, #76 of 134 heroes and #15 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.5%) and wins 50.0%.
+Tier D, #76 of 134 heroes and #14 among marksmen. In professional games over the last month Beatrix is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 0.5%) and wins 50.0%.
 
 What is the best build for Beatrix?
 

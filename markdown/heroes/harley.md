@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,21% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,18% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -31,7 +31,7 @@ B
 
 -   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,10 +62,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харли[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Харли
 
@@ -219,14 +219,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 49,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **31,8**10–12 мин
-2.  **39,0**12–14 мин
+1.  **31,9**10–12 мин
+2.  **39,1**12–14 мин
 3.  **43,2**14–16 мин
 4.  **46,3**16–18 мин
-5.  **47,4**18–20 мин
-6.  **49,0**20+ мин
+5.  **47,3**18–20 мин
+6.  **49,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -423,11 +423,11 @@ B
 
 Как играть за Харли?
 
-В первую очередь качайте «Покер-трюк», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком займите позицию, ультуйте в цель, добавьте первый и вторым вернитесь в безопасность.
+В первую очередь качайте «Покер-трюк», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком займите позицию, ультуйте в цель, добавьте первый и вторым вернитесь в безопасность.
 
 Какой процент побед у Харли сейчас?
 
-48,21% в Мифической славе за последние 7 дней и 48,13% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,18% в Мифической славе за последние 7 дней и 48,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -435,7 +435,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 37-е место из 134 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 18,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,0%) и выигрывает 48,2%.
+Тир B, 37-е место из 134 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 17,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,0%) и выигрывает 48,2%.
 
 Какая сборка на Харли лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,22% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,26% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,2%
+49,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Эймона
 
@@ -255,14 +255,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,6% до 50,4%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,3**10–12 мин
-2.  **48,7**12–14 мин
-3.  **48,6**14–16 мин
+1.  **48,8**10–12 мин
+2.  **48,5**12–14 мин
+3.  **48,5**14–16 мин
 4.  **49,1**16–18 мин
-5.  **49,7**18–20 мин
-6.  **50,4**20+ мин
+5.  **49,6**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -395,11 +395,11 @@ D
 
 Как играть за Эймона?
 
-В первую очередь качайте «Осколки души», ульт берите, как только доступен. Сила ровная всю игру, от 48,6% до 50,4%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Вторым навыком уйдите в маскировку и зайдите с фланга. Бейте первым и атаками, ультом убирайте дальние цели.
+В первую очередь качайте «Осколки души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Вторым навыком уйдите в маскировку и зайдите с фланга. Бейте первым и атаками, ультом убирайте дальние цели.
 
 Какой процент побед у Эймона сейчас?
 
-49,22% в Мифической славе за последние 7 дней и 49,13% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,26% в Мифической славе за последние 7 дней и 49,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -407,7 +407,7 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 93-е место из 134 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,5%) и выигрывает 49,2%.
+Тир D, 92-е место из 134 героев и 18-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,5%) и выигрывает 49,3%.
 
 Какая сборка на Эймона лучшая?
 

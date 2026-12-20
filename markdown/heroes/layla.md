@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,36% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,34% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,4%
+48,3%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лейлу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Лейлу
 
@@ -252,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,1**10–12 мин
-2.  **49,2**12–14 мин
-3.  **51,5**14–16 мин
-4.  **51,7**16–18 мин
-5.  **51,7**18–20 мин
-6.  **50,3**20+ мин
+1.  **43,3**10–12 мин
+2.  **48,8**12–14 мин
+3.  **51,2**14–16 мин
+4.  **51,5**16–18 мин
+5.  **51,6**18–20 мин
+6.  **50,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -418,11 +418,11 @@ D
 
 Как играть за Лейлу?
 
-В первую очередь качайте «Губительная бомба», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым увеличьте дальность второго навыка, легко ставьте метки, затем ультом взорвите их все и добивайте атаками.
+В первую очередь качайте «Губительная бомба», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке сначала первым увеличьте дальность второго навыка, легко ставьте метки, затем ультом взорвите их все и добивайте атаками.
 
 Какой процент побед у Лейлы сейчас?
 
-48,36% в Мифической славе за последние 7 дней и 49,23% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,34% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -430,7 +430,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 83-е место из 134 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,8% матчей (бан 0,7%) и выигрывает 48,4%.
+Тир D, 80-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,7%) и выигрывает 48,3%.
 
 Какая сборка на Лейлу лучшая?
 

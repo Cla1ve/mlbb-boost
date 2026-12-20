@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,36% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 50,38% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№39**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Броуди
 
@@ -255,14 +255,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 59,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,7**10–12 мин
-2.  **54,1**12–14 мин
-3.  **49,7**14–16 мин
-4.  **46,2**16–18 мин
-5.  **44,0**18–20 мин
-6.  **44,2**20+ мин
+1.  **59,2**10–12 мин
+2.  **54,4**12–14 мин
+3.  **49,8**14–16 мин
+4.  **46,3**16–18 мин
+5.  **44,1**18–20 мин
+6.  **44,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -445,11 +445,11 @@ B
 
 Как играть за Броуди?
 
-В первую очередь качайте «Влияние Бездны», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком и атакой накладывайте метки бездны на героев вне замеса. Ультом с атакой нанесите большой урон, вторым с атакой догоняйте беглецов.
+В первую очередь качайте «Влияние Бездны», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком и атакой накладывайте метки бездны на героев вне замеса. Ультом с атакой нанесите большой урон, вторым с атакой догоняйте беглецов.
 
 Какой процент побед у Броуди сейчас?
 
-50,36% в Мифической славе за последние 7 дней и 50,14% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,38% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -457,7 +457,7 @@ B
 
 Стоит ли брать Броуди в текущей мете?
 
-Тир B, 39-е место из 134 героев и 6-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 17,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,1%) и выигрывает 50,4%.
+Тир B, 45-е место из 134 героев и 7-е среди стрелков. В турнирах за последний месяц Броуди берут или банят в 16,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,1%) и выигрывает 50,4%.
 
 Какая сборка на Броуди лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,74% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,7%
+49,8%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,11 +59,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Кэрри
 
@@ -254,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 52,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 52,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 1.  **44,4**10–12 мин
 2.  **48,3**12–14 мин
-3.  **51,0**14–16 мин
-4.  **52,5**16–18 мин
-5.  **52,2**18–20 мин
-6.  **51,8**20+ мин
+3.  **50,9**14–16 мин
+4.  **52,3**16–18 мин
+5.  **51,9**18–20 мин
+6.  **51,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -359,7 +359,7 @@ D
 
 ### Кого контрит Кэрри
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 
 ### С кем Кэрри выигрывает чаще
 
@@ -396,11 +396,11 @@ D
 
 Как играть за Кэрри?
 
-В первую очередь качайте «Фантомный шаг», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 52,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Ультом накладывайте дополнительные метки атаками и первым навыком замедляйте, вторым догоняйте и добивайте.
+В первую очередь качайте «Фантомный шаг», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 52,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Ультом накладывайте дополнительные метки атаками и первым навыком замедляйте, вторым догоняйте и добивайте.
 
 Какой процент побед у Кэрри сейчас?
 
-49,74% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,79% в Мифической славе за последние 7 дней и 49,37% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -408,7 +408,7 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 75-е место из 134 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,8%) и выигрывает 49,7%.
+Тир D, 75-е место из 134 героев и 13-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,8%) и выигрывает 49,8%.
 
 Какая сборка на Кэрри лучшая?
 

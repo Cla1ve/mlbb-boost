@@ -49,14 +49,14 @@ Brute Force Breastplate
 -   [![](/images/heroes/aulus.webp)Аулус52,6%](https://boostmlbb.ru/heroes/aulus.html#build)
 -   [![](/images/heroes/alice.webp)Алиса52,9%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/barats.webp)Бартс59,5%](https://boostmlbb.ru/heroes/barats.html#build)
--   [![](/images/heroes/cici.webp)Чичи57,5%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/valir.webp)Валир61,0%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/cici.webp)Чичи57,5%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Сора53,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/harley.webp)Харли44,0%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/chou.webp)Чу54,2%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Сабер58,0%](https://boostmlbb.ru/heroes/saber.html#build)
--   [![](/images/heroes/kaja.webp)Кайя54,3%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/badang.webp)Баданг54,4%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя54,3%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,3%](https://boostmlbb.ru/heroes/leomord.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра56,4%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг54,5%](https://boostmlbb.ru/heroes/x-borg.html#build)
@@ -88,4 +88,4 @@ Brute Force Breastplate
 
 Каким героям собирать предмет «Кираса грубой силы»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Аулус, Алиса, Бартс, Чичи, Валир и Сора.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Аулус, Алиса, Бартс, Валир, Чичи и Сора.

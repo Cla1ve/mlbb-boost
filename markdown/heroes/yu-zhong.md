@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -68,8 +68,8 @@ B
 ### Кто контрит Чонга[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
@@ -79,7 +79,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Чонга
 
@@ -255,14 +255,14 @@ B
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,1% до 50,1%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,9% до 50,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,1**10–12 мин
-2.  **49,5**12–14 мин
-3.  **50,1**14–16 мин
-4.  **49,6**16–18 мин
-5.  **48,9**18–20 мин
-6.  **48,7**20+ мин
+1.  **49,0**10–12 мин
+2.  **50,0**12–14 мин
+3.  **50,5**14–16 мин
+4.  **49,9**16–18 мин
+5.  **49,2**18–20 мин
+6.  **48,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -349,7 +349,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Чонга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### С кем Чонг выигрывает чаще
 
@@ -410,15 +410,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Чонга в MLBB?
 
-За последние 30 дней Чонга чаще всего обыгрывают Глу, Минситтар, Сильвана, Пополь и Купа и Атлас.
+За последние 30 дней Чонга чаще всего обыгрывают Глу, Сильвана, Минситтар, Пополь и Купа и Атлас.
 
 Как играть за Чонга?
 
-В первую очередь качайте «Хвост дракона», ульт берите, как только доступен. Сила ровная всю игру, от 48,1% до 50,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Начните ультом, влетите в строй и расталкивайте врагов. Когда дальние цели открылись, нажмите ульт ещё раз, обернитесь драконом и бейте: второй, третий, первый навыки и усиленная атака от второго.
+В первую очередь качайте «Хвост дракона», ульт берите, как только доступен. Сила ровная всю игру, от 48,9% до 50,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Начните ультом, влетите в строй и расталкивайте врагов. Когда дальние цели открылись, нажмите ульт ещё раз, обернитесь драконом и бейте: второй, третий, первый навыки и усиленная атака от второго.
 
 Какой процент побед у Чонга сейчас?
 
-48,69% в Мифической славе за последние 7 дней и 48,96% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,69% в Мифической славе за последние 7 дней и 49,04% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -426,7 +426,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир B, 36-е место из 134 героев и 12-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
+Тир B, 43-е место из 134 героев и 14-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 17,9% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
 
 Какая сборка на Чонга лучшая?
 

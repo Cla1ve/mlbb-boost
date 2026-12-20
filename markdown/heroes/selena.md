@@ -1,6 +1,6 @@
 ---
 title: "Селена MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 47,96% побед, тир A."
+description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 47,89% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/selena.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,0%
+47,9%
 
 Выбор
 
@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№23**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№6**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№4**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,9 +71,9 @@ A
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -255,14 +255,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сила ровная всю игру, от 47,1% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **46,2**10–12 мин
-2.  **48,9**12–14 мин
-3.  **49,3**14–16 мин
-4.  **49,3**16–18 мин
-5.  **48,6**18–20 мин
-6.  **49,2**20+ мин
+1.  **47,1**10–12 мин
+2.  **49,3**12–14 мин
+3.  **49,7**14–16 мин
+4.  **49,6**16–18 мин
+5.  **48,8**18–20 мин
+6.  **49,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -338,7 +338,7 @@ A
 
 ### Кто контрит Селену
 
-[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Селена
 
@@ -377,15 +377,15 @@ A
 
 Кто контрит Селену в MLBB?
 
-За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Хелкарт, Ив и Икс.Борг.
+За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Икс.Борг, Ив и Хелкарт.
 
 Как играть за Селену?
 
-В первую очередь качайте «Ловушка Бездны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В форме эльфа связкой первого и второго навыков поймайте врага издалека. Ультом перейдите в форму бездны, связкой второго и первого подскочите и добейте, вторым уйдите.
+В первую очередь качайте «Ловушка Бездны», ульт берите, как только доступен. Сила ровная всю игру, от 47,1% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В форме эльфа связкой первого и второго навыков поймайте врага издалека. Ультом перейдите в форму бездны, связкой второго и первого подскочите и добейте, вторым уйдите.
 
 Какой процент побед у Селены сейчас?
 
-47,96% в Мифической славе за последние 7 дней и 48,79% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,89% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Селены?
 
@@ -393,7 +393,7 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 22-е место из 134 героев и 5-е среди убийц. В турнирах за последний месяц Селену берут или банят в 35,9% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 2,6%) и выигрывает 48,0%.
+Тир A, 23-е место из 134 героев и 6-е среди убийц. В турнирах за последний месяц Селену берут или банят в 35,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,8% матчей (бан 2,6%) и выигрывает 47,9%.
 
 Какая сборка на Селену лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 49.13% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 49.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aurora[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -251,14 +251,14 @@ In the laning phase, use Aurora's 2nd Skill to freeze the enemy, then follow up 
 
 ### When strongest
 
-Even through the game, from 48.2% to 49.7%. Pick fights by your items rather than the clock.
+Even through the game, from 48.5% to 49.7%. Pick fights by your items rather than the clock.
 
 1.  **49.7**10–12 min
-2.  **49.1**12–14 min
-3.  **48.8**14–16 min
-4.  **48.5**16–18 min
-5.  **48.2**18–20 min
-6.  **48.7**20+ min
+2.  **49.2**12–14 min
+3.  **49.0**14–16 min
+4.  **48.7**16–18 min
+5.  **48.5**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -356,7 +356,7 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 ### Who counters Aurora
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Aurora
 
@@ -511,15 +511,15 @@ She shall grant you snow, ice and warmth, in Her embrace, your essence shall res
 
 Who counters Aurora in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Fredrinn and Eudora.
+Over the last 30 days the toughest opponents are Lolita, Odette, Saber, Fredrinn and Chip.
 
 How do you play Aurora?
 
-Level "Hailstone Blast" first and take the ultimate whenever it is available. Even through the game, from 48.2% to 49.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first cast Aurora's Ultimate when the enemy is grouped, then use her 2nd Skill immediately to freeze them inside the Ultimate's AOE, and finish with her 1st Skill on the CC'ed targets for maximum damage.
+Level "Hailstone Blast" first and take the ultimate whenever it is available. Even through the game, from 48.5% to 49.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, first cast Aurora's Ultimate when the enemy is grouped, then use her 2nd Skill immediately to freeze them inside the Ultimate's AOE, and finish with her 1st Skill on the CC'ed targets for maximum damage.
 
 What is Aurora’s win rate right now?
 
-49.13% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 19 December 2026.
+49.12% at Mythical Glory over the last 7 days and 48.64% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Aurora play?
 

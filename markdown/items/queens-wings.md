@@ -56,14 +56,14 @@ Queen's Wings
 -   [![](/images/heroes/hirara.webp)Хирара53,1%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/barats.webp)Бартс59,5%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,3%](https://boostmlbb.ru/heroes/suyou.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача54,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/yu-zhong.webp)Чонг56,9%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус57,7%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас55,0%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/karina.webp)Карина62,4%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача54,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус57,7%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Чонг56,9%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра56,4%](https://boostmlbb.ru/heroes/guinevere.html#build)
+-   [![](/images/heroes/karina.webp)Карина62,4%](https://boostmlbb.ru/heroes/karina.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа54,6%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/thamuz.webp)Тамуз57,4%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу54,7%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
@@ -105,4 +105,4 @@ Queen's Wings
 
 Каким героям собирать предмет «Крылья королевы»?
 
-Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Су Ё, Гатоткача, Сора и Чонг.
+Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Су Ё, Сора, Лукас и Гатоткача.

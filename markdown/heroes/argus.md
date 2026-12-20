@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,36% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,34% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-57,4%
+57,3%
 
 Выбор
 
@@ -30,7 +30,7 @@ C
 Мифическая слава, 7 дней
 
 -   [**№64**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,16 +59,16 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **56,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **56,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **57,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **57,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аргуса[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
@@ -79,7 +79,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Аргуса
 
@@ -255,14 +255,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 61,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 61,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **52,0**10–12 мин
-2.  **55,7**12–14 мин
-3.  **57,8**14–16 мин
-4.  **60,5**16–18 мин
-5.  **61,9**18–20 мин
-6.  **60,5**20+ мин
+1.  **52,3**10–12 мин
+2.  **55,9**12–14 мин
+3.  **57,9**14–16 мин
+4.  **60,4**16–18 мин
+5.  **61,7**18–20 мин
+6.  **60,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -418,7 +418,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Кто контрит Аргуса
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Кого контрит Аргус
 
@@ -503,15 +503,15 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Кто контрит Аргуса в MLBB?
 
-За последние 30 дней Аргуса чаще всего обыгрывают Люнокс, Кэрри, Хелкарт, Сабер и Гвиневра.
+За последние 30 дней Аргуса чаще всего обыгрывают Кэрри, Люнокс, Хелкарт, Сабер и Гвиневра.
 
 Как играть за Аргуса?
 
-В первую очередь качайте «Стремительный меч», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 61,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подтянитесь первым навыком к строю врагов и повторным нажатием прыгните им в тыл. Замедлите вторым и бейте обычными атаками, а когда здоровье цели упадёт, включите ульт и продолжайте атаковать.
+В первую очередь качайте «Стремительный меч», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 61,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подтянитесь первым навыком к строю врагов и повторным нажатием прыгните им в тыл. Замедлите вторым и бейте обычными атаками, а когда здоровье цели упадёт, включите ульт и продолжайте атаковать.
 
 Какой процент побед у Аргуса сейчас?
 
-57,36% в Мифической славе за последние 7 дней и 57,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+57,34% в Мифической славе за последние 7 дней и 57,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -519,7 +519,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 64-е место из 134 героев и 20-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,0% матчей (бан 0,9%) и выигрывает 57,4%.
+Тир C, 64-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,9%) и выигрывает 57,3%.
 
 Какая сборка на Аргуса лучшая?
 

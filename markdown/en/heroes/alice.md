@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.27% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 50.29% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-7.6%
+7.7%
 
 Mythical Glory, 7 days
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+1.  **50.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -255,13 +255,13 @@ Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them
 
 ### When strongest
 
-Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
 1.  **47.6**10–12 min
-2.  **48.5**12–14 min
-3.  **49.4**14–16 min
-4.  **49.2**16–18 min
-5.  **49.6**18–20 min
+2.  **48.6**12–14 min
+3.  **49.6**14–16 min
+4.  **49.4**16–18 min
+5.  **49.8**18–20 min
 6.  **49.7**20+ min
 
 ### Level-up priority
@@ -418,11 +418,11 @@ Over the last 30 days the toughest opponents are Gloo, Chip, Tigreal, Phoveus an
 
 How do you play Alice?
 
-Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 49.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
+Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 49.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
 
 What is Alice’s win rate right now?
 
-50.27% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 19 December 2026.
+50.29% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Alice play?
 
@@ -430,7 +430,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #15 of 134 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 57.5% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 7.6%) and wins 50.3%.
+Tier A, #15 of 134 heroes and #6 among tanks. In professional games over the last month Alice is picked or banned in 56.6% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 7.7%) and wins 50.3%.
 
 What is the best build for Alice?
 

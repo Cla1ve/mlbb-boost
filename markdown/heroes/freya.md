@@ -1,6 +1,6 @@
 ---
 title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 53,25% побед, тир S."
+description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 53,24% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-53,3%
+53,2%
 
 Выбор
 
@@ -25,11 +25,11 @@ S
 
 Баны
 
-19,6%
+19,7%
 
 Мифическая слава, 7 дней
 
--   [**№5**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,18 +59,18 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **48,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Фрейю
 
@@ -256,13 +256,13 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,8**10–12 мин
-2.  **52,9**12–14 мин
-3.  **50,0**14–16 мин
-4.  **49,4**16–18 мин
-5.  **48,6**18–20 мин
+1.  **58,4**10–12 мин
+2.  **52,7**12–14 мин
+3.  **49,9**14–16 мин
+4.  **49,3**16–18 мин
+5.  **48,7**18–20 мин
 6.  **49,4**20+ мин
 
 ### Приоритет прокачки
@@ -407,7 +407,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 ### Кто контрит Фрейю
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Фрейя
 
@@ -464,15 +464,15 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Кто контрит Фрейю в MLBB?
 
-За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Лолита, Линг и Харит.
+За последние 30 дней Фрейю чаще всего обыгрывают Маша, Ив, Линг, Лолита и Харит.
 
 Как играть за Фрейю?
 
-В первую очередь качайте «Натиск валькирии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом ворвитесь в тыл и бейте по площади. Первым дайте контроль и щит, чередуйте второй и атаки по площади.
+В первую очередь качайте «Натиск валькирии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом ворвитесь в тыл и бейте по площади. Первым дайте контроль и щит, чередуйте второй и атаки по площади.
 
 Какой процент побед у Фрейи сейчас?
 
-53,25% в Мифической славе за последние 7 дней и 51,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+53,24% в Мифической славе за последние 7 дней и 51,03% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
@@ -480,7 +480,7 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 5-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,1% игр; в Мифической славе за 7 дней герой попадает в драфт 33,3% матчей (бан 19,6%) и выигрывает 53,3%.
+Тир S, 4-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 90,7% игр; в Мифической славе за 7 дней герой попадает в драфт 33,4% матчей (бан 19,7%) и выигрывает 53,2%.
 
 Какая сборка на Фрейю лучшая?
 

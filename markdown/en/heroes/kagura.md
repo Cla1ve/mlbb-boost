@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.75% win rate, tier D."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 50.77% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#79**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#19**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.9%**![](/images/ranks/Epic.webp)Epic
+1.  **52.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kagura[All counters](https://boostmlbb.ru/#draft)
 
@@ -255,14 +255,14 @@ Kagura can use her 1st Skill to poke the enemy with her Umbrella, then her 2nd S
 
 ### When strongest
 
-Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
-2.  **51.1**12–14 min
-3.  **50.1**14–16 min
-4.  **49.8**16–18 min
-5.  **49.8**18–20 min
-6.  **50.2**20+ min
+1.  **53.5**10–12 min
+2.  **51.6**12–14 min
+3.  **50.3**14–16 min
+4.  **50.0**16–18 min
+5.  **50.1**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -426,11 +426,11 @@ Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Valir
 
 How do you play Kagura?
 
-Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
+Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
 
 What is Kagura’s win rate right now?
 
-50.75% at Mythical Glory over the last 7 days and 50.88% across all ranks over 30 days, as of 19 December 2026.
+50.77% at Mythical Glory over the last 7 days and 50.94% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Kagura play?
 
@@ -438,7 +438,7 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier D, #80 of 134 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 1.4%) and wins 50.8%.
+Tier D, #79 of 134 heroes and #20 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 1.4%) and wins 50.8%.
 
 What is the best build for Kagura?
 

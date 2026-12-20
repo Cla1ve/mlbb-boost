@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.73% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.69% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-2.4%
+2.5%
 
 Mythical Glory, 7 days
 
--   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+1.  **49.7%**![](/images/ranks/Epic.webp)Epic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
--   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -253,14 +253,14 @@ In the laning phase, initiate by using Novaria's 2nd Skill to gain extra Movemen
 
 ### When strongest
 
-Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **46.8**10–12 min
-2.  **47.7**12–14 min
-3.  **48.0**14–16 min
+1.  **47.0**10–12 min
+2.  **47.8**12–14 min
+3.  **48.1**14–16 min
 4.  **49.4**16–18 min
 5.  **50.6**18–20 min
-6.  **51.4**20+ min
+6.  **51.2**20+ min
 
 ### Level-up priority
 
@@ -348,7 +348,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Novaria
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Best teammates for Novaria
 
@@ -431,15 +431,15 @@ Novaria shook off the star fragments and walked towards the dawn.
 
 Who counters Novaria in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Valir, Luo Yi, Bane and Hanabi.
+Over the last 30 days the toughest opponents are Diggie, Valir, Luo Yi, Hanabi and Bane.
 
 How do you play Novaria?
 
-Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
+Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
 
 What is Novaria’s win rate right now?
 
-47.73% at Mythical Glory over the last 7 days and 48.71% across all ranks over 30 days, as of 19 December 2026.
+47.69% at Mythical Glory over the last 7 days and 48.74% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Novaria play?
 
@@ -447,7 +447,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #58 of 134 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 14.7% of matches (banned in 2.4%) and wins 47.7%.
+Tier C, #57 of 134 heroes and #16 among mages. In professional games over the last month Novaria is picked or banned in 5.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 2.5%) and wins 47.7%.
 
 What is the best build for Novaria?
 

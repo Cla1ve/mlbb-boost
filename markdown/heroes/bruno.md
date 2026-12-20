@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,10% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,11% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -21,15 +21,15 @@ A
 
 Выбор
 
-1,2%
+1,3%
 
 Баны
 
-1,5%
+1,6%
 
 Мифическая слава, 7 дней
 
--   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№3**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **55,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **55,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ A
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Бруно
 
@@ -219,14 +219,14 @@ A
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 53,4% до 55,5%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 10–12 минутах выигрывает 56,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,5**10–12 мин
-2.  **54,6**12–14 мин
-3.  **55,5**14–16 мин
-4.  **55,3**16–18 мин
-5.  **55,0**18–20 мин
-6.  **53,4**20+ мин
+1.  **56,0**10–12 мин
+2.  **55,5**12–14 мин
+3.  **55,9**14–16 мин
+4.  **55,4**16–18 мин
+5.  **54,9**18–20 мин
+6.  **53,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -300,7 +300,7 @@ A
 
 ### Кто контрит Бруно
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Кого контрит Бруно
 
@@ -399,15 +399,15 @@ A
 
 Кто контрит Бруно в MLBB?
 
-За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Джой, Фанни и Обсидия.
+За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Джой, Фанни и Бенедетта.
 
 Как играть за Бруно?
 
-В первую очередь качайте «Удар в полете», ульт берите, как только доступен. Сила ровная всю игру, от 53,4% до 55,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните с первого навыка, чтобы получить мяч, и наносите как можно больше урона. Ультуйте, когда враги стоят кучно, затем обычными атаками и вторым навыком добейте цель или выйдите из опасности.
+В первую очередь качайте «Удар в полете», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с первого навыка, чтобы получить мяч, и наносите как можно больше урона. Ультуйте, когда враги стоят кучно, затем обычными атаками и вторым навыком добейте цель или выйдите из опасности.
 
 Какой процент побед у Бруно сейчас?
 
-55,10% в Мифической славе за последние 7 дней и 54,57% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+55,11% в Мифической славе за последние 7 дней и 54,69% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -415,7 +415,7 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 20-е место из 134 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 39,0% игр; в Мифической славе за 7 дней герой попадает в драфт 13,9% матчей (бан 1,5%) и выигрывает 55,1%.
+Тир A, 19-е место из 134 героев и 3-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 41,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,2% матчей (бан 1,6%) и выигрывает 55,1%.
 
 Какая сборка на Бруно лучшая?
 

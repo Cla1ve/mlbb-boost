@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,47% побед, тир C."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,52% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Лукас
 
-C
+B
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-13,3%
+13,1%
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Лукаса
 
@@ -257,14 +257,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 52,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,5**10–12 мин
-2.  **48,6**12–14 мин
-3.  **50,7**14–16 мин
-4.  **51,7**16–18 мин
-5.  **51,9**18–20 мин
-6.  **50,8**20+ мин
+1.  **47,1**10–12 мин
+2.  **50,1**12–14 мин
+3.  **51,7**14–16 мин
+4.  **52,3**16–18 мин
+5.  **52,2**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -392,7 +392,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Лукас
 
@@ -477,15 +477,15 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Дори, Хелкарт и Арлотт.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Дори, Хелкарт и Зилонг.
 
 Как играть за Лукаса?
 
-В первую очередь качайте «Комбовспышка», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 51,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В форме священного зверя: второй навык, усиленная атака, обычная атака, 2 заряда ярости. Первым дайте урон и контроль и закончите ударной волной по площади.
+В первую очередь качайте «Комбовспышка», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 52,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В форме священного зверя: второй навык, усиленная атака, обычная атака, 2 заряда ярости. Первым дайте урон и контроль и закончите ударной волной по площади.
 
 Какой процент побед у Лукаса сейчас?
 
-51,47% в Мифической славе за последние 7 дней и 51,12% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,52% в Мифической славе за последние 7 дней и 51,23% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -493,7 +493,7 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир C, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 20,3% матчей (бан 13,3%) и выигрывает 51,5%.
+Тир B, 38-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 16,7% игр; в Мифической славе за 7 дней герой попадает в драфт 20,1% матчей (бан 13,1%) и выигрывает 51,5%.
 
 Какая сборка на Лукаса лучшая?
 

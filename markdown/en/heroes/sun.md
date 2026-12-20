@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.34% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.36% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.3%
+52.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-61.4%
+61.3%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.6%**![](/images/ranks/Epic.webp)Epic
-2.  **55.1%**![](/images/ranks/Legend.webp)Legend
+1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+2.  **54.4%**![](/images/ranks/Legend.webp)Legend
 3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Sun build
 
@@ -254,14 +254,14 @@ Use Sun's 1st Skill to chip away at enemies, and close the distance once they're
 
 ### When strongest
 
-Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 56.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.9**10–12 min
-2.  **50.6**12–14 min
-3.  **51.9**14–16 min
-4.  **55.6**16–18 min
-5.  **56.8**18–20 min
-6.  **55.9**20+ min
+1.  **47.1**10–12 min
+2.  **49.9**12–14 min
+3.  **51.4**14–16 min
+4.  **55.2**16–18 min
+5.  **56.3**18–20 min
+6.  **55.5**20+ min
 
 ### Level-up priority
 
@@ -496,11 +496,11 @@ Over the last 30 days the toughest opponents are Jawhead, Harley, Saber, Layla a
 
 How do you play Sun?
 
-Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
+Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
 
 What is Sun’s win rate right now?
 
-52.34% at Mythical Glory over the last 7 days and 53.71% across all ranks over 30 days, as of 19 December 2026.
+52.36% at Mythical Glory over the last 7 days and 53.60% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Sun play?
 
@@ -508,7 +508,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 134 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.4% of matches (banned in 61.4%) and wins 52.3%.
+Tier B, #32 of 134 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.3% of matches (banned in 61.3%) and wins 52.4%.
 
 What is the best build for Sun?
 

@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,14% побед, тир D."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,1%
+52,2%
 
 Выбор
 
@@ -31,7 +31,7 @@ D
 
 -   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№21**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№28**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -258,14 +258,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 53,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 52,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,9**10–12 мин
-2.  **52,5**12–14 мин
-3.  **54,9**14–16 мин
-4.  **53,0**16–18 мин
-5.  **53,0**18–20 мин
-6.  **51,8**20+ мин
+1.  **48,6**10–12 мин
+2.  **52,6**12–14 мин
+3.  **54,8**14–16 мин
+4.  **52,8**16–18 мин
+5.  **52,9**18–20 мин
+6.  **51,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -355,7 +355,7 @@ Fredrinn is now listed as a Tank first.
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фредрин выигрывает чаще
 
@@ -482,11 +482,11 @@ Fredrinn is now listed as a Tank first.
 
 Как играть за Фредрина?
 
-В первую очередь качайте «Пронзающий удар», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 53,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком подойдите и подбросьте, первым и первой фазой ульта дайте контроль и сбросьте перезарядку. Чередуйте усиленные атаки, первый и второй навыки, а после подброса добейте второй фазой ульта.
+В первую очередь качайте «Пронзающий удар», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 52,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке вторым навыком подойдите и подбросьте, первым и первой фазой ульта дайте контроль и сбросьте перезарядку. Чередуйте усиленные атаки, первый и второй навыки, а после подброса добейте второй фазой ульта.
 
 Какой процент побед у Фредрина сейчас?
 
-52,14% в Мифической славе за последние 7 дней и 51,78% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,16% в Мифической славе за последние 7 дней и 51,80% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 
@@ -494,7 +494,7 @@ Fredrinn is now listed as a Tank first.
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир D, 88-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 1,4%) и выигрывает 52,1%.
+Тир D, 88-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Фредрина берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,4%) и выигрывает 52,2%.
 
 Какая сборка на Фредрина лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,17% побед, тир C."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 51,21% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№12**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -60,7 +60,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Дариуса
 
@@ -255,14 +255,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,2**10–12 мин
-2.  **51,7**12–14 мин
-3.  **50,7**14–16 мин
-4.  **49,4**16–18 мин
-5.  **48,6**18–20 мин
-6.  **48,5**20+ мин
+1.  **53,0**10–12 мин
+2.  **50,9**12–14 мин
+3.  **50,1**14–16 мин
+4.  **49,1**16–18 мин
+5.  **48,3**18–20 мин
+6.  **48,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -372,7 +372,7 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 ### Кого контрит Дариус
 
-[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 ### С кем Дариус выигрывает чаще
 
@@ -441,11 +441,11 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Как играть за Дариуса?
 
-В первую очередь качайте «Взрывной удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сократите дистанцию вторым навыком, бейте атаками и первым, а ультом добивайте.
+В первую очередь качайте «Взрывной удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сократите дистанцию вторым навыком, бейте атаками и первым, а ультом добивайте.
 
 Какой процент побед у Дариуса сейчас?
 
-51,17% в Мифической славе за последние 7 дней и 49,29% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,21% в Мифической славе за последние 7 дней и 49,18% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Дариуса?
 
@@ -453,7 +453,7 @@ Dyrroth’s laning was too strong, so his early game gets weaker and his late ga
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир C, 57-е место из 134 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,8% игр; в Мифической славе за 7 дней герой попадает в драфт 12,8% матчей (бан 1,2%) и выигрывает 51,2%.
+Тир C, 56-е место из 134 героев и 17-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 6,6% игр; в Мифической славе за 7 дней герой попадает в драфт 12,8% матчей (бан 1,2%) и выигрывает 51,2%.
 
 Какая сборка на Дариуса лучшая?
 

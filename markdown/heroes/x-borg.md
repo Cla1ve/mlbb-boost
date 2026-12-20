@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,91% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 48,95% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,9%
+49,0%
 
 Выбор
 
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Икс.Борга
 
@@ -250,14 +250,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 52,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,1**10–12 мин
-2.  **50,4**12–14 мин
-3.  **49,5**14–16 мин
-4.  **48,5**16–18 мин
-5.  **48,5**18–20 мин
-6.  **48,5**20+ мин
+1.  **52,6**10–12 мин
+2.  **50,7**12–14 мин
+3.  **49,7**14–16 мин
+4.  **48,7**16–18 мин
+5.  **48,6**18–20 мин
+6.  **48,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -420,11 +420,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Как играть за Икс.Борга?
 
-В первую очередь качайте «Огненные ракеты», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите первый навык, ультуйте, когда враги кучно, и вторым притяните их к себе.
+В первую очередь качайте «Огненные ракеты», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите первый навык, ультуйте, когда враги кучно, и вторым притяните их к себе.
 
 Какой процент побед у Икс.Борга сейчас?
 
-48,91% в Мифической славе за последние 7 дней и 49,85% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,95% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -432,7 +432,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 81-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 1,1%) и выигрывает 48,9%.
+Тир D, 81-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 1,1%) и выигрывает 49,0%.
 
 Какая сборка на Икс.Борга лучшая?
 

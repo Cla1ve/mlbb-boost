@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,84% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,8%
+47,9%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№30**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,9 +62,9 @@ D
 
 1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
 ## Сборка на Мартиса
 
@@ -245,14 +245,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,6% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,5% до 48,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,1**10–12 мин
-2.  **48,4**12–14 мин
-3.  **48,3**14–16 мин
-4.  **47,7**16–18 мин
-5.  **47,6**18–20 мин
-6.  **47,6**20+ мин
+1.  **48,5**10–12 мин
+2.  **48,0**12–14 мин
+3.  **48,2**14–16 мин
+4.  **47,6**16–18 мин
+5.  **47,5**18–20 мин
+6.  **47,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -362,11 +362,11 @@ D
 
 Как играть за Мартиса?
 
-В первую очередь качайте «Аура Асуры», ульт берите, как только доступен. Сила ровная всю игру, от 47,6% до 49,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым соберите и замедлите врагов, вторым ударьте и подбросьте, добивайте атаками. Слабых казните ультом и повторяйте ульт на следующих.
+В первую очередь качайте «Аура Асуры», ульт берите, как только доступен. Сила ровная всю игру, от 47,5% до 48,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым соберите и замедлите врагов, вторым ударьте и подбросьте, добивайте атаками. Слабых казните ультом и повторяйте ульт на следующих.
 
 Какой процент побед у Мартиса сейчас?
 
-47,84% в Мифической славе за последние 7 дней и 47,17% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 47,14% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -374,7 +374,7 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 112-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 47,8%.
+Тир D, 112-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 47,9%.
 
 Какая сборка на Мартиса лучшая?
 

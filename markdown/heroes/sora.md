@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,75% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,80% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -25,12 +25,12 @@ B
 
 Баны
 
-3,6%
+3,7%
 
 Мифическая слава, 7 дней
 
--   [**№35**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Сору
 
@@ -260,14 +260,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,4**10–12 мин
-2.  **51,5**12–14 мин
-3.  **49,7**14–16 мин
-4.  **47,4**16–18 мин
-5.  **46,4**18–20 мин
-6.  **46,5**20+ мин
+1.  **54,9**10–12 мин
+2.  **51,9**12–14 мин
+3.  **50,0**14–16 мин
+4.  **47,6**16–18 мин
+5.  **46,7**18–20 мин
+6.  **46,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -480,11 +480,11 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Как играть за Сору?
 
-В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
+В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
 
 Какой процент побед у Соры сейчас?
 
-49,75% в Мифической славе за последние 7 дней и 49,53% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,80% в Мифической славе за последние 7 дней и 49,58% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -492,7 +492,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Стоит ли брать Сору в текущей мете?
 
-Тир B, 35-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 19,4% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 3,6%) и выигрывает 49,8%.
+Тир B, 34-е место из 134 героев и 10-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 21,9% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 3,7%) и выигрывает 49,8%.
 
 Какая сборка на Сору лучшая?
 

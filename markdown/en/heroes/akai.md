@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.79% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.77% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.4%**![](/images/ranks/Epic.webp)Epic
-2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+1.  **50.3%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -252,13 +252,13 @@ In the laning phase, Akai should use his 1st Skill to knock back the enemy, and 
 
 ### When strongest
 
-Even through the game, from 49.6% to 50.8%. Pick fights by your items rather than the clock.
+Even through the game, from 49.5% to 50.8%. Pick fights by your items rather than the clock.
 
-1.  **49.8**10–12 min
-2.  **49.6**12–14 min
-3.  **50.2**14–16 min
+1.  **49.6**10–12 min
+2.  **49.5**12–14 min
+3.  **50.0**14–16 min
 4.  **50.0**16–18 min
-5.  **50.2**18–20 min
+5.  **50.4**18–20 min
 6.  **50.8**20+ min
 
 ### Level-up priority
@@ -478,11 +478,11 @@ Over the last 30 days the toughest opponents are Granger, Harith, Alucard, Silva
 
 How do you play Akai?
 
-Level "Body Slam" first and take the ultimate whenever it is available. Even through the game, from 49.6% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
+Level "Body Slam" first and take the ultimate whenever it is available. Even through the game, from 49.5% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
 
 What is Akai’s win rate right now?
 
-49.79% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 19 December 2026.
+49.77% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Akai play?
 
@@ -490,7 +490,7 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #115 of 134 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #114 of 134 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
 
 What is the best build for Akai?
 

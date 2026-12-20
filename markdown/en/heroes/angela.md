@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.53% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.55% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -252,14 +252,14 @@ In the laning phase, use Angela's 1st Skill to constantly poke the enemy. When t
 
 ### When strongest
 
-Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.6**10–12 min
-2.  **50.7**12–14 min
-3.  **51.7**14–16 min
-4.  **50.8**16–18 min
-5.  **50.2**18–20 min
-6.  **49.5**20+ min
+1.  **45.6**10–12 min
+2.  **51.2**12–14 min
+3.  **51.9**14–16 min
+4.  **50.9**16–18 min
+5.  **50.3**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -402,11 +402,11 @@ Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, X.Borg 
 
 How do you play Angela?
 
-Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.8% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
+Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
 
 What is Angela’s win rate right now?
 
-49.53% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 19 December 2026.
+49.55% at Mythical Glory over the last 7 days and 49.92% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Angela play?
 
@@ -414,7 +414,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 11.6%) and wins 49.5%.
+Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 11.6%) and wins 49.5%.
 
 What is the best build for Angela?
 

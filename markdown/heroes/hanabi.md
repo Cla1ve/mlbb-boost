@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,73% побед, тир C."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 51,74% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,11 +59,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханаби[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Ханаби
 
@@ -254,13 +254,13 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,2**10–12 мин
-2.  **55,3**12–14 мин
-3.  **54,3**14–16 мин
-4.  **52,6**16–18 мин
-5.  **50,9**18–20 мин
+1.  **56,8**10–12 мин
+2.  **54,6**12–14 мин
+3.  **53,9**14–16 мин
+4.  **52,4**16–18 мин
+5.  **50,8**18–20 мин
 6.  **48,2**20+ мин
 
 ### Приоритет прокачки
@@ -432,11 +432,11 @@ C
 
 Как играть за Ханаби?
 
-В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
+В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
 
 Какой процент побед у Ханаби сейчас?
 
-51,73% в Мифической славе за последние 7 дней и 52,86% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,74% в Мифической славе за последние 7 дней и 52,79% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -444,7 +444,7 @@ C
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир C, 50-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,3% матчей (бан 2,0%) и выигрывает 51,7%.
+Тир C, 55-е место из 134 героев и 9-е среди стрелков. В турнирах за последний месяц Ханаби берут или банят в 4,5% игр; в Мифической славе за 7 дней герой попадает в драфт 19,4% матчей (бан 2,0%) и выигрывает 51,7%.
 
 Какая сборка на Ханаби лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.08% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 50.00% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.1%
+50.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#119**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#25**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Faramis[All counters](https://boostmlbb.ru/#draft)
 
@@ -254,14 +254,14 @@ In the laning phase, use Faramis' 1st Skill to get close to the enemy and hit th
 
 ### When strongest
 
-Even through the game, from 50.9% to 52.7%. Pick fights by your items rather than the clock.
+Even through the game, from 51.2% to 52.6%. Pick fights by your items rather than the clock.
 
-1.  **50.9**10–12 min
-2.  **51.6**12–14 min
+1.  **51.2**10–12 min
+2.  **51.8**12–14 min
 3.  **51.5**14–16 min
 4.  **51.5**16–18 min
-5.  **52.0**18–20 min
-6.  **52.7**20+ min
+5.  **51.9**18–20 min
+6.  **52.6**20+ min
 
 ### Level-up priority
 
@@ -433,11 +433,11 @@ Over the last 30 days the toughest opponents are Gloo, Wanwan, Sun, Ling and Chi
 
 How do you play Faramis?
 
-Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 50.9% to 52.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
+Level "Ghost Bursters" first and take the ultimate whenever it is available. Even through the game, from 51.2% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Faramis' Ultimate to protect his allies, then get close to the enemy and apply Nether Marks with his 1st Skill. Activate the 1st Skill again to pull them over and follow up with his 2nd Skill for additional damage.
 
 What is Faramis’s win rate right now?
 
-50.08% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 19 December 2026.
+50.00% at Mythical Glory over the last 7 days and 50.21% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Faramis play?
 
@@ -445,7 +445,7 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #120 of 134 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.1%.
+Tier D, #119 of 134 heroes and #27 among mages. In professional games over the last month Faramis is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.4%) and wins 50.0%.
 
 What is the best build for Faramis?
 

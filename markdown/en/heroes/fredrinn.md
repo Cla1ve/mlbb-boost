@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.14% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.1%
+52.2%
 
 Pick rate
 
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.6%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -258,14 +258,14 @@ In the laning phase, Fredrinn can dash to the enemy hero with his 2nd Skill, and
 
 ### When strongest
 
-Stronger late: 53.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.9**10–12 min
-2.  **52.5**12–14 min
-3.  **54.9**14–16 min
-4.  **53.0**16–18 min
-5.  **53.0**18–20 min
-6.  **51.8**20+ min
+1.  **48.6**10–12 min
+2.  **52.6**12–14 min
+3.  **54.8**14–16 min
+4.  **52.8**16–18 min
+5.  **52.9**18–20 min
+6.  **51.6**20+ min
 
 ### Level-up priority
 
@@ -355,7 +355,7 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who Fredrinn counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Fredrinn
 
@@ -482,11 +482,11 @@ Over the last 30 days the toughest opponents are Gloo, Alucard, Esmeralda, Joy a
 
 How do you play Fredrinn?
 
-Level "Piercing Strike" first and take the ultimate whenever it is available. Stronger late: 53.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
+Level "Piercing Strike" first and take the ultimate whenever it is available. Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
 
 What is Fredrinn’s win rate right now?
 
-52.14% at Mythical Glory over the last 7 days and 51.78% across all ranks over 30 days, as of 19 December 2026.
+52.16% at Mythical Glory over the last 7 days and 51.80% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -494,7 +494,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #88 of 134 heroes and #17 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.0% of matches (banned in 1.4%) and wins 52.1%.
+Tier D, #88 of 134 heroes and #17 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 1.4%) and wins 52.2%.
 
 What is the best build for Fredrinn?
 

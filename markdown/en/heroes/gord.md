@@ -252,14 +252,14 @@ Gord should look to stun the enemy heroes with his 1st Skill, then follow up wit
 
 ### When strongest
 
-Stronger early: 54.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.2**10–12 min
-2.  **53.4**12–14 min
-3.  **52.7**14–16 min
-4.  **52.5**16–18 min
-5.  **51.8**18–20 min
-6.  **50.5**20+ min
+1.  **53.9**10–12 min
+2.  **53.3**12–14 min
+3.  **52.6**14–16 min
+4.  **52.4**16–18 min
+5.  **51.7**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -391,11 +391,11 @@ Over the last 30 days the toughest opponents are Barats, Fredrinn, Lolita, Phove
 
 How do you play Gord?
 
-Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 54.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
+Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 53.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
 
 What is Gord’s win rate right now?
 
-51.89% at Mythical Glory over the last 7 days and 52.17% across all ranks over 30 days, as of 19 December 2026.
+51.89% at Mythical Glory over the last 7 days and 52.15% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Gord play?
 
@@ -403,7 +403,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #98 of 134 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
+Tier D, #98 of 134 heroes and #22 among mages. In professional games over the last month Gord is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Gord?
 

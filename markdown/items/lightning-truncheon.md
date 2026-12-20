@@ -50,8 +50,8 @@ Lightning Truncheon
 -   [![](/images/heroes/selena.webp)Селена55,8%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,7%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина51,3%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/yve.webp)Ив53,0%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер53,3%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/yve.webp)Ив53,0%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/novaria.webp)Новария53,6%](https://boostmlbb.ru/heroes/novaria.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,0%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита57,4%](https://boostmlbb.ru/heroes/kadita.html#build)
@@ -88,4 +88,4 @@ Lightning Truncheon
 
 Каким героям собирать предмет «Жезл молний»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Эйдора, Селена, Цзэтянь, Валентина, Ив и Ксавьер.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Эйдора, Селена, Цзэтянь, Валентина, Ксавьер и Ив.

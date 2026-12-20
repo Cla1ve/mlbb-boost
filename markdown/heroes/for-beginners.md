@@ -27,11 +27,11 @@ S
 
 Победы, Эпик
 
-59,1%
+59,0%
 
 Победы, Легенда
 
-57,4%
+58,1%
 
 Сложность
 
@@ -85,7 +85,7 @@ C
 
 Победы, Легенда
 
-55,5%
+55,9%
 
 Сложность
 
@@ -135,11 +135,11 @@ B
 
 Победы, Эпик
 
-55,5%
+55,6%
 
 Победы, Легенда
 
-54,8%
+54,9%
 
 Сложность
 
@@ -185,43 +185,43 @@ B
 
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
-1.  [![](/images/heroes/minotaur.webp)Минотавр55,2%](https://boostmlbb.ru/heroes/minotaur.html)
-2.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
-3.  [![](/images/heroes/belerick.webp)Белерик54,2%](https://boostmlbb.ru/heroes/belerick.html)
-4.  [![](/images/heroes/carmilla.webp)Кармилла53,8%](https://boostmlbb.ru/heroes/carmilla.html)
+1.  [![](/images/heroes/minotaur.webp)Минотавр55,3%](https://boostmlbb.ru/heroes/minotaur.html)
+2.  [![](/images/heroes/masha.webp)Маша54,7%](https://boostmlbb.ru/heroes/masha.html)
+3.  [![](/images/heroes/belerick.webp)Белерик53,8%](https://boostmlbb.ru/heroes/belerick.html)
+4.  [![](/images/heroes/carmilla.webp)Кармилла53,7%](https://boostmlbb.ru/heroes/carmilla.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
-1.  [![](/images/heroes/masha.webp)Маша54,6%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Маша54,7%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/minsitthar.webp)Минситтар53,6%](https://boostmlbb.ru/heroes/minsitthar.html)
-3.  [![](/images/heroes/hilda.webp)Хильда52,4%](https://boostmlbb.ru/heroes/hilda.html)
-4.  [![](/images/heroes/silvanna.webp)Сильвана52,2%](https://boostmlbb.ru/heroes/silvanna.html)
+3.  [![](/images/heroes/aulus.webp)Аулус52,3%](https://boostmlbb.ru/heroes/aulus.html)
+4.  [![](/images/heroes/lukas.webp)Лукас52,2%](https://boostmlbb.ru/heroes/lukas.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
 
-1.  [![](/images/heroes/alucard.webp)Алукард49,4%](https://boostmlbb.ru/heroes/alucard.html)
-2.  [![](/images/heroes/saber.webp)Сабер49,1%](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/alucard.webp)Алукард49,5%](https://boostmlbb.ru/heroes/alucard.html)
+2.  [![](/images/heroes/saber.webp)Сабер49,2%](https://boostmlbb.ru/heroes/saber.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Простые маги
 
-1.  [![](/images/heroes/valir.webp)Валир53,8%](https://boostmlbb.ru/heroes/valir.html)
-2.  [![](/images/heroes/gord.webp)Горд52,2%](https://boostmlbb.ru/heroes/gord.html)
-3.  [![](/images/heroes/zetian.webp)Цзэтянь51,7%](https://boostmlbb.ru/heroes/zetian.html)
-4.  [![](/images/heroes/vale.webp)Вэйл50,7%](https://boostmlbb.ru/heroes/vale.html)
+1.  [![](/images/heroes/valir.webp)Валир53,7%](https://boostmlbb.ru/heroes/valir.html)
+2.  [![](/images/heroes/gord.webp)Горд52,1%](https://boostmlbb.ru/heroes/gord.html)
+3.  [![](/images/heroes/zetian.webp)Цзэтянь51,6%](https://boostmlbb.ru/heroes/zetian.html)
+4.  [![](/images/heroes/vale.webp)Вэйл50,6%](https://boostmlbb.ru/heroes/vale.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Простые стрелки
 
-1.  [![](/images/heroes/hanabi.webp)Ханаби53,5%](https://boostmlbb.ru/heroes/hanabi.html)
-2.  [![](/images/heroes/natan.webp)Натан53,2%](https://boostmlbb.ru/heroes/natan.html)
-3.  [![](/images/heroes/irithel.webp)Иритель51,9%](https://boostmlbb.ru/heroes/irithel.html)
-4.  [![](/images/heroes/obsidia.webp)Обсидия51,8%](https://boostmlbb.ru/heroes/obsidia.html)
+1.  [![](/images/heroes/natan.webp)Натан53,6%](https://boostmlbb.ru/heroes/natan.html)
+2.  [![](/images/heroes/hanabi.webp)Ханаби53,3%](https://boostmlbb.ru/heroes/hanabi.html)
+3.  [![](/images/heroes/irithel.webp)Иритель52,1%](https://boostmlbb.ru/heroes/irithel.html)
+4.  [![](/images/heroes/obsidia.webp)Обсидия51,7%](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### ![](/images/mlbb/filters/support.webp)Простые герои поддержки
 
-1.  [![](/images/heroes/marcel.webp)Марсель58,2%](https://boostmlbb.ru/heroes/marcel.html)
-2.  [![](/images/heroes/floryn.webp)Флорин56,0%](https://boostmlbb.ru/heroes/floryn.html)
-3.  [![](/images/heroes/minotaur.webp)Минотавр55,2%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/diggie.webp)Дигги54,4%](https://boostmlbb.ru/heroes/diggie.html)
+1.  [![](/images/heroes/marcel.webp)Марсель58,6%](https://boostmlbb.ru/heroes/marcel.html)
+2.  [![](/images/heroes/floryn.webp)Флорин56,2%](https://boostmlbb.ru/heroes/floryn.html)
+3.  [![](/images/heroes/minotaur.webp)Минотавр55,3%](https://boostmlbb.ru/heroes/minotaur.html)
+4.  [![](/images/heroes/diggie.webp)Дигги54,8%](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Простые и сильные герои
 
@@ -245,9 +245,9 @@ B
 
 30
 
-59,1%
+59,0%
 
-57,4%
+58,1%
 
 0,3%
 
@@ -259,7 +259,7 @@ B
 
 56,6%
 
-55,5%
+55,9%
 
 1,0%
 
@@ -269,23 +269,11 @@ B
 
 30
 
-55,5%
+55,6%
 
-54,8%
+54,9%
 
-1,0%
-
-[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
-
-танк, боец
-
-30
-
-54,7%
-
-54,6%
-
-0,4%
+0,9%
 
 [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
@@ -293,11 +281,23 @@ B
 
 30
 
-54,0%
+53,8%
+
+55,9%
+
+0,2%
+
+[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+
+танк, боец
+
+30
 
 54,8%
 
-0,2%
+54,6%
+
+0,4%
 
 [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
@@ -305,9 +305,9 @@ B
 
 10
 
-54,0%
+53,9%
 
-54,3%
+53,7%
 
 1,6%
 
@@ -317,9 +317,9 @@ B
 
 10
 
-54,4%
+54,5%
 
-53,3%
+53,0%
 
 1,3%
 
@@ -331,7 +331,7 @@ B
 
 53,8%
 
-53,8%
+53,7%
 
 1,3%
 
@@ -343,21 +343,9 @@ B
 
 54,0%
 
-53,2%
+53,1%
 
 0,6%
-
-[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
-
-стрелок
-
-10
-
-52,9%
-
-54,2%
-
-2,4%
 
 [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
@@ -365,11 +353,23 @@ B
 
 30
 
-54,9%
+55,0%
 
-51,6%
+52,1%
 
 0,4%
+
+[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+
+стрелок
+
+10
+
+52,8%
+
+53,8%
+
+2,4%
 
 [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
@@ -377,23 +377,35 @@ B
 
 30
 
+52,1%
+
+52,8%
+
+0,6%
+
+[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
+
+боец
+
+20
+
+52,4%
+
 52,2%
 
-53,1%
+0,5%
 
-0,6%
+[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 
-[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+боец
 
-танк, боец
+30
 
-10
+52,8%
 
-51,4%
+51,6%
 
-53,4%
-
-0,6%
+0,7%
 
 [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -413,23 +425,11 @@ B
 
 30
 
-52,0%
+52,1%
 
-52,3%
+52,1%
 
 1,0%
-
-[![](/images/heroes/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)
-
-боец
-
-20
-
-52,3%
-
-51,7%
-
-0,5%
 
 [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
@@ -437,23 +437,23 @@ B
 
 30
 
-52,0%
+52,1%
 
-51,9%
+52,0%
 
 0,5%
 
-[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
-боец
+танк, боец
 
-30
+10
 
-52,7%
+51,2%
 
-51,1%
+52,8%
 
-0,7%
+0,6%
 
 [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
@@ -461,9 +461,9 @@ B
 
 30
 
-52,4%
+52,5%
 
-51,3%
+50,9%
 
 2,0%
 
@@ -485,11 +485,11 @@ B
 
 10
 
-52,1%
+52,3%
 
-51,2%
+50,9%
 
-1,6%
+1,5%
 
 [![](/images/heroes/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
@@ -497,9 +497,9 @@ B
 
 20
 
-51,7%
+51,8%
 
-51,4%
+51,2%
 
 0,3%
 
@@ -509,7 +509,7 @@ B
 
 30
 
-51,0%
+50,9%
 
 50,7%
 
@@ -521,9 +521,9 @@ B
 
 10
 
-50,5%
+50,4%
 
-51,0%
+50,8%
 
 0,5%
 
@@ -533,9 +533,9 @@ B
 
 30
 
-50,4%
+50,3%
 
-51,0%
+50,8%
 
 0,3%
 
@@ -545,9 +545,9 @@ B
 
 20
 
-49,9%
-
 50,0%
+
+49,9%
 
 1,7%
 
@@ -563,27 +563,15 @@ B
 
 1,4%
 
-[![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
-
-стрелок
-
-20
-
-49,3%
-
-50,0%
-
-1,5%
-
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
 маг
 
 10
 
-49,6%
+49,5%
 
-49,6%
+49,5%
 
 1,4%
 
@@ -595,9 +583,21 @@ B
 
 49,7%
 
-49,2%
+49,3%
 
 0,4%
+
+[![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+
+стрелок
+
+20
+
+49,1%
+
+49,8%
+
+1,5%
 
 [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
@@ -611,6 +611,18 @@ B
 
 0,8%
 
+[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+
+убийца
+
+30
+
+48,4%
+
+50,0%
+
+1,1%
+
 [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 боец
@@ -619,21 +631,9 @@ B
 
 48,8%
 
-49,5%
+49,3%
 
 0,6%
-
-[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
-
-убийца
-
-30
-
-48,3%
-
-49,9%
-
-1,1%
 
 ## Какие роли проще
 

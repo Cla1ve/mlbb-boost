@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.50% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.52% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-5.1%
+5.2%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **57.2%**![](/images/ranks/Epic.webp)Epic
-2.  **55.8%**![](/images/ranks/Legend.webp)Legend
+1.  **56.8%**![](/images/ranks/Epic.webp)Epic
+2.  **56.3%**![](/images/ranks/Legend.webp)Legend
 3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -252,13 +252,13 @@ In the laning phase, Khufra uses his 1st Skill to aim while charging before laun
 
 ### When strongest
 
-Even through the game, from 54.2% to 55.9%. Pick fights by your items rather than the clock.
+Stronger early: 56.4% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.0**10–12 min
-2.  **55.4**12–14 min
-3.  **55.9**14–16 min
-4.  **55.8**16–18 min
-5.  **55.3**18–20 min
+1.  **56.2**10–12 min
+2.  **56.2**12–14 min
+3.  **56.4**14–16 min
+4.  **56.0**16–18 min
+5.  **55.4**18–20 min
 6.  **54.2**20+ min
 
 ### Level-up priority
@@ -333,7 +333,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who counters Khufra
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Khufra counters
 
@@ -378,15 +378,15 @@ However, hundreds of years later, a cataclysmic event occurred in the Western De
 
 Who counters Khufra in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Paquito and Natalia.
+Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Paquito and Johnson.
 
 How do you play Khufra?
 
-Level "Bouncing Ball" first and take the ultimate whenever it is available. Even through the game, from 54.2% to 55.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Khufra should open with his 1st Skill, then his Ultimate for area control, follow up with his 2nd Skill to prevent the enemy from escaping with their dash or blink skills.
+Level "Bouncing Ball" first and take the ultimate whenever it is available. Stronger early: 56.4% at 14–16 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Khufra should open with his 1st Skill, then his Ultimate for area control, follow up with his 2nd Skill to prevent the enemy from escaping with their dash or blink skills.
 
 What is Khufra’s win rate right now?
 
-55.50% at Mythical Glory over the last 7 days and 55.37% across all ranks over 30 days, as of 19 December 2026.
+55.52% at Mythical Glory over the last 7 days and 55.44% across all ranks over 30 days, as of 19 December 2026.
 
 What role and lane does Khufra play?
 
@@ -394,7 +394,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #67 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.9% of matches (banned in 5.1%) and wins 55.5%.
+Tier C, #67 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 5.2%) and wins 55.5%.
 
 What is the best build for Khufra?
 

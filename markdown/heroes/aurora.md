@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,13% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,12% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -62,8 +62,8 @@ D
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аврору[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -251,14 +251,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,2% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,5% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
 1.  **49,7**10–12 мин
-2.  **49,1**12–14 мин
-3.  **48,8**14–16 мин
-4.  **48,5**16–18 мин
-5.  **48,2**18–20 мин
-6.  **48,7**20+ мин
+2.  **49,2**12–14 мин
+3.  **49,0**14–16 мин
+4.  **48,7**16–18 мин
+5.  **48,5**18–20 мин
+6.  **48,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -356,7 +356,7 @@ D
 
 ### Кто контрит Аврору
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Аврора выигрывает чаще
 
@@ -511,15 +511,15 @@ D
 
 Кто контрит Аврору в MLBB?
 
-За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Фредрин и Эйдора.
+За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Фредрин и Чип.
 
 Как играть за Аврору?
 
-В первую очередь качайте «Смертоносный град», ульт берите, как только доступен. Сила ровная всю игру, от 48,2% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультуйте по кучке, сразу вторым заморозьте их в зоне ульта и добейте первым.
+В первую очередь качайте «Смертоносный град», ульт берите, как только доступен. Сила ровная всю игру, от 48,5% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультуйте по кучке, сразу вторым заморозьте их в зоне ульта и добейте первым.
 
 Какой процент побед у Авроры сейчас?
 
-49,13% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,12% в Мифической славе за последние 7 дней и 48,64% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
