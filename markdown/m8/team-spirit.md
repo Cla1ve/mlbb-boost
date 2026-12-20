@@ -33,7 +33,7 @@ MCC S8, чемпион
 
     Mathaios Panagiotis Chatzilakos · Германия
 
-    В команде с март 2024
+    В команде с марта 2024
 
     [![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 19")[![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 9")[![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 3")
 
@@ -43,7 +43,7 @@ MCC S8, чемпион
 
     Zaur Magomadov · Россия
 
-    В команде с февраль 2026
+    В команде с февраля 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 12")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 11")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 7")
 
@@ -53,7 +53,7 @@ MCC S8, чемпион
 
     Kemiran Kochkarov · Россия
 
-    В команде с март 2024
+    В команде с марта 2024
 
     [![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 10")[![Новария](/images/heroes/novaria.webp)](https://boostmlbb.ru/heroes/novaria.html "Новария: 8")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 7")
 
@@ -63,7 +63,7 @@ MCC S8, чемпион
 
     Anton Igorevich Pak · Россия
 
-    В команде с март 2024
+    В команде с марта 2024
 
     [![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 7")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 6")[![Обсидия](/images/heroes/obsidia.webp)](https://boostmlbb.ru/heroes/obsidia.html "Обсидия: 6")
 
@@ -73,7 +73,7 @@ MCC S8, чемпион
 
     Stanislav Reshniak · Россия
 
-    В команде с март 2024
+    В команде с марта 2024
 
     [![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 12")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 6")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 5")
 
@@ -87,6 +87,8 @@ MCC S8, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -260,7 +262,7 @@ Kid Bomba (линия опыта), zaur egoist (лес), Sunset Lover (мид), 
 
 Когда Team Spirit играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Aurora Gaming PH — 3 января, время уточняется.
 
 Как Team Spirit попала на M8?
 

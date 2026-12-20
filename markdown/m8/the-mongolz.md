@@ -33,7 +33,7 @@ MCT East Asia, чемпион
 
     Erkhembayar Batkhuu · Монголия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 7")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 6")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 3")
 
@@ -43,7 +43,7 @@ MCT East Asia, чемпион
 
     Bagabandi Tegshjargal · Монголия
 
-    В команде с январь 2026
+    В команде с января 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 8")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 5")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 3")
 
@@ -53,7 +53,7 @@ MCT East Asia, чемпион
 
     Lkhagvasuren Otgonbayar · Монголия
 
-    В команде с январь 2024
+    В команде с января 2024
 
     [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 8")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 6")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 3")
 
@@ -63,7 +63,7 @@ MCT East Asia, чемпион
 
     Монголия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -71,7 +71,7 @@ MCT East Asia, чемпион
 
     Erdenebileg Erdensuren · Монголия
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -79,7 +79,7 @@ MCT East Asia, чемпион
 
     Enkhbat Munkhharaa · Монголия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 6")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 5")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 4")
 
@@ -89,7 +89,7 @@ MCT East Asia, чемпион
 
     Монголия
 
-    В команде с июнь 2026
+    В команде с июня 2026
 
 
 ## Матчи на M8
@@ -101,6 +101,8 @@ MCT East Asia, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -272,7 +274,7 @@ Bankai (линия опыта), Zxaura (лес), Mayki (мид), Garou (лини
 
 Когда The MongolZ играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Team Falcons PH — 3 января, время уточняется.
 
 Как The MongolZ попала на M8?
 

@@ -94,6 +94,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/aurevia-team.webp)[Aurevia Team](https://boostmlbb.ru/en/m8/aurevia-team.html)
@@ -262,7 +264,7 @@ Lunar (exp lane), Tienzy (jungle), Rosa (mid), Sigibum (gold lane), Pagu (roam),
 
 When does Aurora Gaming play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Aurevia Team on January 3, time TBA.
 
 How did Aurora Gaming qualify for M8?
 

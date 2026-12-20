@@ -94,6 +94,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/natus-vincere.webp)[Natus Vincere](https://boostmlbb.ru/en/m8/natus-vincere.html)
@@ -268,7 +270,7 @@ Who plays for DreamMax e-Sports in MLBB?
 
 When does DreamMax e-Sports play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Natus Vincere on January 3, time TBA.
 
 How did DreamMax e-Sports qualify for M8?
 

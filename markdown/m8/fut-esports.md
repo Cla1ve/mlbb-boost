@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Swiss-стадия с 3 января
 
 Путь на M8
 
@@ -33,7 +33,7 @@ MTC Türkiye S8, 2-е место
 
     Egemen Önem · Турция
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 4")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 3")[![Фовиус](/images/heroes/phoveus.webp)](https://boostmlbb.ru/heroes/phoveus.html "Фовиус: 2")
 
@@ -43,7 +43,7 @@ MTC Türkiye S8, 2-е место
 
     Mehmed Akif Öztürk · Турция
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 5")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 4")[![Линг](/images/heroes/ling.webp)](https://boostmlbb.ru/heroes/ling.html "Линг: 2")
 
@@ -53,7 +53,7 @@ MTC Türkiye S8, 2-е место
 
     Mustafa Ege Akın · Германия
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 6")[![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 2")[![Фаша](/images/heroes/pharsa.webp)](https://boostmlbb.ru/heroes/pharsa.html "Фаша: 2")
 
@@ -63,7 +63,7 @@ MTC Türkiye S8, 2-е место
 
     Necdet Efe Arslan · Турция
 
-    В команде с март 2026
+    В команде с марта 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -71,7 +71,7 @@ MTC Türkiye S8, 2-е место
 
     Ebubekir Erten · Турция
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -79,7 +79,7 @@ MTC Türkiye S8, 2-е место
 
     Görkem Altin · Турция
 
-    В команде с сентябрь 2025
+    В команде с сентября 2025
 
     [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 3")[![Эдит](/images/heroes/edith.webp)](https://boostmlbb.ru/heroes/edith.html "Эдит: 3")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")
 
@@ -141,6 +141,8 @@ Wild Card, полуфинал
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/m8/saigon-phantom.html)
 
 3:0
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -280,7 +282,7 @@ Ekşi (линия опыта), Kazue (лес), Saiki (мид), Rx (линия з
 
 Когда FUT Esports играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч против Selangor Red Giants — 3 января, время уточняется.
 
 Как FUT Esports попала на M8?
 

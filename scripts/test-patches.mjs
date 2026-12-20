@@ -6,6 +6,37 @@ import { fileURLToPath } from 'node:url';
 import { parseBody, ruValue, ruLabel } from './patch-text.mjs';
 import { patchModel } from './patch-model.mjs';
 
+import { ruVersionLabels } from './patch-pages.mjs';
+assert.equal(ruVersionLabels('S43 (Dec 16)'), 'S43 (16 декабря)');
+assert.equal(ruVersionLabels('S43 (Dec 16) от 16 декабря 2026'), 'S43 от 16 декабря 2026');
+assert.equal(ruVersionLabels('2.2.23 (Dec 2)'), '2.2.23 (2 декабря)');
+
+import { translateMissing } from './patch-translator/local.mjs';
+import { validTranslation } from './patch-translator/quality.mjs';
+assert(validTranslation('Cooldown: 9.5s >> 8s', 'Перезарядка: 9,5 с → 8 с'));
+assert(!validTranslation('Damage: 10%', 'Урон: 20%'));
+assert(!validTranslation('Damage: 10%', 'Урон: 10'));
+assert(!validTranslation('Damage: 10%', 'Damage: 10%'));
+
+assert(validTranslation('Starts on 12/24', 'Старт 24 декабря'));
+assert(validTranslation('Starts on 12/24', 'Старт 24.12'));
+assert(validTranslation('12/16 and 12/16', '16.12 и 16.12'));
+assert(!validTranslation('Starts on 12/24', 'Старт 25 декабря'));
+assert(!validTranslation('Bounties', 'бounties за убийства'));
+
+// A bad answer must not enter the dictionary. Retry only the rejected values with numbers protected.
+let calls = 0;
+const translated = await translateMissing(['Damage: 10%', 'Cooldown: 9.5s >> 8s'], [], async (url, options) => {
+  const request = JSON.parse(options.body);
+  const input = JSON.parse(request.messages[1].content);
+  const retry = ++calls === 2;
+  if (retry) assert.deepEqual(input, { t0: 'Cooldown: [V0] [V1] [V2]' });
+  const result = retry ? { t0: 'Перезарядка: [V0] [V1] [V2]' } : { t0: 'Урон: 10%', t1: 'Перезарядка: 7 с' };
+  return Response.json({ choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(result) } }] });
+});
+assert.deepEqual(translated, { 'Damage: 10%': 'Урон: 10%', 'Cooldown: 9.5s >> 8s': 'Перезарядка: 9,5 с >> 8 с' });
+assert.equal(calls, 2);
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
 
@@ -34,6 +65,7 @@ const model = patchModel(root, { heroes: read('content/heroes.json').heroes, aca
 assert(model.live.length >= 10 && model.current, 'live patches are loaded');
 assert.equal(model.current.server, 'live');
 for (const patch of model.published) {
+  assert.deepEqual(model.missing(patch), [], patch.id + ': incomplete Russian translation');
   for (const change of patch.heroChanges) assert(change.hero.slug && change.hero.ru, `${patch.id}: hero change without a hero`);
   // A version label such as "2.2.23 (Dec 2)" must not leak spaces or brackets into the page address.
   assert(/^\/patches\/(test\/)?[a-z0-9-]+\.html$/.test(patch.url), `${patch.id}: odd page address ${patch.url}`);

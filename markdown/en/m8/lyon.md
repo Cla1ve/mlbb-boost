@@ -15,7 +15,7 @@ North America · Mexico
 
 At M8
 
-Wild Card from December 17
+Eliminated
 
 Qualified
 

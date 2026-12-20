@@ -100,6 +100,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/team-yandex.webp)[Team Yandex](https://boostmlbb.ru/en/m8/team-yandex.html)
@@ -274,7 +276,7 @@ MuMu (exp lane), Xeno (jungle), Cuffin (mid), Saano (gold lane), Koba (gold lane
 
 When does Team Falcons play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Team Yandex on January 3, time TBA.
 
 How did Team Falcons qualify for M8?
 

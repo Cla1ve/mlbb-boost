@@ -76,7 +76,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффНавыки Ланселота с рывком перезаряжаются быстрее, а в середине матча он наносит больше урона.](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)
 
 ### Другие убийцы этой линии
 
@@ -273,13 +273,13 @@ D
 
 ## Изменения Ланселота в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#lancelot)16 декабря 2026_▲_Бафф
 
-Lancelot’s dash skills come back faster and his mid-game damage goes up.
+Навыки Ланселота с рывком перезаряжаются быстрее, а в середине матча он наносит больше урона.
 
 #### ![](/images/mlbb/skills/lancelot-0.webp)Пассивный · Порез души_▼_
 
--   Бонус уронаIncreases all damage→Increases skill and basic attack damage only
+-   Бонус уронаУвеличивает весь наносимый урон→Увеличивает только урон от навыков и базовых атак
 
 #### ![](/images/mlbb/skills/lancelot-1.webp)1-й навык · Прокол_▲_
 
@@ -401,4 +401,4 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 Когда последний раз меняли Ланселота?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Ланселота усилили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и ультимейт.
+В патче S43 от 16 декабря 2026 года Ланселота усилили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и ультимейт.

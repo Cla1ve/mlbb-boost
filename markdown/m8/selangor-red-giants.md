@@ -33,7 +33,7 @@ MPL Malaysia S18, чемпион
 
     Mark Genzon Sojero Rusiana · Филиппины
 
-    В команде с январь 2024
+    В команде с января 2024
 
     [![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 10")[![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 9")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 6")
 
@@ -43,7 +43,7 @@ MPL Malaysia S18, чемпион
 
     Muhammad Haqqullah Bin Ahmad Shahrul Zaman · Малайзия
 
-    В команде с январь 2023
+    В команде с января 2023
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -51,7 +51,7 @@ MPL Malaysia S18, чемпион
 
     Muhammad Danish Fitri Bin Razman · Малайзия
 
-    В команде с март 2026
+    В команде с марта 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -59,7 +59,7 @@ MPL Malaysia S18, чемпион
 
     Hazziq Danish Bin Mohamad Rizwan · Малайзия
 
-    В команде с январь 2024
+    В команде с января 2024
 
     [![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 10")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 7")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 6")
 
@@ -69,7 +69,7 @@ MPL Malaysia S18, чемпион
 
     John Vincent Banal · Филиппины
 
-    В команде с январь 2024
+    В команде с января 2024
 
     [![Москов](/images/heroes/moskov.webp)](https://boostmlbb.ru/heroes/moskov.html "Москов: 10")[![Обсидия](/images/heroes/obsidia.webp)](https://boostmlbb.ru/heroes/obsidia.html "Обсидия: 7")[![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 6")
 
@@ -79,7 +79,7 @@ MPL Malaysia S18, чемпион
 
     Muhammad Qayyum Ariffin Bin Mohd Suhairi · Малайзия
 
-    В команде с ноябрь 2023
+    В команде с ноября 2023
 
     [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 8")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 7")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 5")
 
@@ -93,6 +93,8 @@ MPL Malaysia S18, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -272,7 +274,7 @@ Kramm (линия опыта), Sekys (лес), Unii (лес), Stormie (мид), 
 
 Когда Selangor Red Giants играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против FUT Esports — 3 января, время уточняется.
 
 Как Selangor Red Giants попала на M8?
 

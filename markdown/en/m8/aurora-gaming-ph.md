@@ -96,6 +96,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/team-spirit.webp)[Team Spirit](https://boostmlbb.ru/en/m8/team-spirit.html)
@@ -272,7 +274,7 @@ Nathzz (exp lane), Koyl (jungle), Yue (mid), Domeng (gold lane), Light (roam).
 
 When does Aurora Gaming PH play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Team Spirit on January 3, time TBA.
 
 How did Aurora Gaming PH qualify for M8?
 

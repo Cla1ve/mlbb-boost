@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -37,7 +37,7 @@ MSL Thailand S2, чемпион
 
     Anousak Aphayasane · Лаос
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -45,7 +45,7 @@ MSL Thailand S2, чемпион
 
     Purichavas Khiawprasoet · Таиланд
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -53,7 +53,7 @@ MSL Thailand S2, чемпион
 
     Jakkraphan Khanti · Таиланд
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 3")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 2")[![Фредрин](/images/heroes/fredrinn.webp)](https://boostmlbb.ru/heroes/fredrinn.html "Фредрин: 1")
 
@@ -63,7 +63,7 @@ MSL Thailand S2, чемпион
 
     Tassapong Supatarporn · Таиланд
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 2")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 1")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 1")
 
@@ -73,7 +73,7 @@ MSL Thailand S2, чемпион
 
     Anousith Apayasan · Лаос
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -81,7 +81,7 @@ MSL Thailand S2, чемпион
 
     Puttipong Tongplod · Таиланд
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -89,7 +89,7 @@ MSL Thailand S2, чемпион
 
     Jakkapop Khanti · Таиланд
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 2")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 2")[![Баданг](/images/heroes/badang.webp)](https://boostmlbb.ru/heroes/badang.html "Баданг: 1")
 

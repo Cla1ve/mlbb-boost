@@ -75,7 +75,7 @@ B
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#melissa)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффМелиссе всё ещё не хватало силы на линии. Теперь бонус ранга «Мифическая честь» действует на всех рангах. Кроме того, Мелиссу немного усилили на линии.](https://boostmlbb.ru/patches/s43-dec-16.html#melissa)
 
 ### Другие стрелки этой линии
 
@@ -282,9 +282,9 @@ B
 
 ## Изменения Мелиссы в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#melissa)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#melissa)16 декабря 2026_▲_Бафф
 
-Melissa’s laning still needed help. The bonus she had only in Mythical Honor now applies at every rank, and her lane strength goes up a little.
+Мелиссе всё ещё не хватало силы на линии. Теперь бонус ранга «Мифическая честь» действует на всех рангах. Кроме того, Мелиссу немного усилили на линии.
 
 #### ![](/images/mlbb/skills/melissa-1.webp)1-й навык · Падаю!_▲_
 
@@ -478,4 +478,4 @@ Melissa’s laning still needed help. The bonus she had only in Mythical Honor n
 
 Когда последний раз меняли Мелиссу?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Мелиссу усилили. Изменения затронули 1-й навык и 2-й навык.
+В патче S43 от 16 декабря 2026 года Мелиссу усилили. Изменения затронули 1-й навык и 2-й навык.

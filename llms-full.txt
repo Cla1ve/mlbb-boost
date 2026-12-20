@@ -4079,7 +4079,7 @@ Source: https://boostmlbb.ru/en/patches/
 
 Live server S43 (Dec 16) · test server 2.2.42
 
- [![](/images/skins/art/masha/wild-oats-fist.webp) Live server · current**S43 (Dec 16)**December 16, 2026New hero Dori, buffs for Ruby, Argus and Uranus and more, nerfs to Masha, Barats and Paquito and more
+ [![](/images/skins/art/masha/wild-oats-fist.webp) Live server · current**S43 (Dec 16)**December 16, 2026New hero Dori, buffs for Ruby, Argus, Uranus and more, nerfs to Masha, Barats, Paquito and more
 
 -   _✦_**1**new heroes
 -   _▲_**28**buffs
@@ -4109,7 +4109,7 @@ Each hero shows the latest test change. Select a hero to see the history. Change
 
 ### 2026
 
-1.  [**16**Dec**Patch S43 (Dec 16)_current_**New hero Dori, buffs for Ruby, Argus and Uranus and more, nerfs to Masha, Barats and Paquito and more![](/images/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
+1.  [**16**Dec**Patch S43 (Dec 16)_current_**New hero Dori, buffs for Ruby, Argus, Uranus and more, nerfs to Masha, Barats, Paquito and more![](/images/heroes/dori.webp)![](/images/heroes/masha.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/uranus.webp)![](/images/heroes/freya.webp)**+37**
 
     -   _✦_**1**new heroes
     -   _▲_**28**buffs
@@ -4117,12 +4117,12 @@ Each hero shows the latest test change. Select a hero to see the history. Change
     -   _◆_**7**adjusted
 
     ](https://boostmlbb.ru/en/patches/s43-dec-16.html)
-2.  [**2**Dec**Patch 2.2.23 (Dec 2)**Buffs for Freya, Joy and Franco and more![](/images/heroes/freya.webp)![](/images/heroes/joy.webp)![](/images/heroes/franco.webp)![](/images/heroes/mathilda.webp)![](/images/heroes/popol-and-kupa.webp)
+2.  [**2**Dec**Patch 2.2.23 (Dec 2)**Buffs for Freya, Joy, Franco and more![](/images/heroes/freya.webp)![](/images/heroes/joy.webp)![](/images/heroes/franco.webp)![](/images/heroes/mathilda.webp)![](/images/heroes/popol-and-kupa.webp)
 
     -   _▲_**5**buffs
 
     ](https://boostmlbb.ru/en/patches/2-2-23-dec-2.html)
-3.  [**11**Nov**Patch 2.2.23**Revamp of Popol and Kupa, buffs for Aldous, Freya and Kaja and more, nerfs to Atlas, Gloo and Masha![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/aldous.webp)![](/images/heroes/atlas.webp)![](/images/heroes/freya.webp)![](/images/heroes/gloo.webp)![](/images/heroes/kagura.webp)**+8**
+3.  [**11**Nov**Patch 2.2.23**Revamp of Popol and Kupa, buffs for Aldous, Freya, Kaja and more, nerfs to Atlas, Gloo and Masha![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/aldous.webp)![](/images/heroes/atlas.webp)![](/images/heroes/freya.webp)![](/images/heroes/gloo.webp)![](/images/heroes/kagura.webp)**+8**
 
     -   _✦_**1**revamped
     -   _▲_**6**buffs
@@ -4130,13 +4130,13 @@ Each hero shows the latest test change. Select a hero to see the history. Change
     -   _◆_**4**adjusted
 
     ](https://boostmlbb.ru/en/patches/2-2-23.html)
-4.  [**14**Oct**Patch 2.2.16a**Buffs for Kalea, nerfs to Aulus, Hirara and Eudora and more![](/images/heroes/aulus.webp)![](/images/heroes/hirara.webp)![](/images/heroes/eudora.webp)![](/images/heroes/rafaela.webp)![](/images/heroes/kalea.webp)
+4.  [**14**Oct**Patch 2.2.16a**Buffs for Kalea, nerfs to Aulus, Hirara, Eudora and more![](/images/heroes/aulus.webp)![](/images/heroes/hirara.webp)![](/images/heroes/eudora.webp)![](/images/heroes/rafaela.webp)![](/images/heroes/kalea.webp)
 
     -   _▲_**1**buffs
     -   _▼_**4**nerfs
 
     ](https://boostmlbb.ru/en/patches/2-2-16a.html)
-5.  [**16**Sep**Patch 2.2.16**Buffs for Aldous, Alpha and Argus and more, nerfs to Classic Zilong, Hanabi and Melissa and more![](/images/heroes/aldous.webp)![](/images/heroes/alpha.webp)![](/images/heroes/argus.webp)![](/images/heroes/aulus.webp)![](/images/heroes/cici.webp)![](/images/heroes/akai.webp)**+18**
+5.  [**16**Sep**Patch 2.2.16**Buffs for Aldous, Alpha, Argus and more, nerfs to Classic Zilong, Hanabi, Melissa and more![](/images/heroes/aldous.webp)![](/images/heroes/alpha.webp)![](/images/heroes/argus.webp)![](/images/heroes/aulus.webp)![](/images/heroes/cici.webp)![](/images/heroes/akai.webp)**+18**
 
     -   _▲_**13**buffs
     -   _▼_**6**nerfs
@@ -4158,40 +4158,40 @@ Each hero shows the latest test change. Select a hero to see the history. Change
     -   _◆_**1**adjusted
 
     ](https://boostmlbb.ru/en/patches/2-1-95.html)
-8.  [**2**Jul**Patch 2.1.90**Buffs for Esmeralda, Nolan and Aulus and more, nerfs to Baxia, Fredrinn and Akai and more![](/images/heroes/baxia.webp)![](/images/heroes/fredrinn.webp)![](/images/heroes/akai.webp)![](/images/heroes/esmeralda.webp)![](/images/heroes/nolan.webp)![](/images/heroes/aulus.webp)**+5**
+8.  [**2**Jul**Patch 2.1.90**Buffs for Esmeralda, Nolan, Aulus and more, nerfs to Baxia, Fredrinn, Akai and more![](/images/heroes/baxia.webp)![](/images/heroes/fredrinn.webp)![](/images/heroes/akai.webp)![](/images/heroes/esmeralda.webp)![](/images/heroes/nolan.webp)![](/images/heroes/aulus.webp)**+5**
 
     -   _▲_**7**buffs
     -   _▼_**4**nerfs
 
     ](https://boostmlbb.ru/en/patches/2-1-90.html)
-9.  [**17**Jun**Patch 2.1.88**Buffs for Saber, Ruby and Argus and more, nerfs to Hilda, Kalea and Freya and more![](/images/heroes/saber.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/marcel.webp)![](/images/heroes/hanzo.webp)![](/images/heroes/yin.webp)**+46**
+9.  [**17**Jun**Patch 2.1.88**Buffs for Saber, Ruby, Argus and more, nerfs to Hilda, Kalea, Freya and more![](/images/heroes/saber.webp)![](/images/heroes/ruby.webp)![](/images/heroes/argus.webp)![](/images/heroes/marcel.webp)![](/images/heroes/hanzo.webp)![](/images/heroes/yin.webp)**+46**
 
     -   _▲_**33**buffs
     -   _▼_**14**nerfs
     -   _◆_**5**adjusted
 
     ](https://boostmlbb.ru/en/patches/2-1-88.html)
-10.  [**14**May**Patch 2.1.67a**Buffs for Belerick, Aulus and Paquito and more, nerfs to Harley![](/images/heroes/belerick.webp)![](/images/heroes/aulus.webp)![](/images/heroes/paquito.webp)![](/images/heroes/chou.webp)![](/images/heroes/harley.webp)
+10.  [**14**May**Patch 2.1.67a**Buffs for Belerick, Aulus, Paquito and more, nerfs to Harley![](/images/heroes/belerick.webp)![](/images/heroes/aulus.webp)![](/images/heroes/paquito.webp)![](/images/heroes/chou.webp)![](/images/heroes/harley.webp)
 
      -   _▲_**4**buffs
      -   _▼_**1**nerfs
 
      ](https://boostmlbb.ru/en/patches/2-1-67a.html)
-11.  [**22**Apr**Patch 2.1.67**Buffs for Dyrroth, Harith and Melissa and more, nerfs to Hanabi, Karrie and Claude and more![](/images/heroes/aulus.webp)![](/images/heroes/marcel.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/harith.webp)![](/images/heroes/melissa.webp)![](/images/heroes/brody.webp)**+22**
+11.  [**22**Apr**Patch 2.1.67**Buffs for Dyrroth, Harith, Melissa and more, nerfs to Hanabi, Karrie, Claude and more![](/images/heroes/aulus.webp)![](/images/heroes/marcel.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/harith.webp)![](/images/heroes/melissa.webp)![](/images/heroes/brody.webp)**+22**
 
      -   _▲_**6**buffs
      -   _▼_**5**nerfs
      -   _◆_**17**adjusted
 
      ](https://boostmlbb.ru/en/patches/2-1-67.html)
-12.  [**11**Mar**Patch 2.1.61**Buffs for Aurora, Eudora and Gord and more, nerfs to Freya, Gloo and Ixia and more![](/images/heroes/marcel.webp)![](/images/heroes/aurora.webp)![](/images/heroes/cecilion.webp)![](/images/heroes/change.webp)![](/images/heroes/claude.webp)![](/images/heroes/cyclops.webp)**+31**
+12.  [**11**Mar**Patch 2.1.61**Buffs for Aurora, Eudora, Gord and more, nerfs to Freya, Gloo, Ixia and more![](/images/heroes/marcel.webp)![](/images/heroes/aurora.webp)![](/images/heroes/cecilion.webp)![](/images/heroes/change.webp)![](/images/heroes/claude.webp)![](/images/heroes/cyclops.webp)**+31**
 
      -   _▲_**13**buffs
      -   _▼_**6**nerfs
      -   _◆_**18**adjusted
 
      ](https://boostmlbb.ru/en/patches/2-1-61.html)
-13.  [**28**Jan**Patch 2.1.47**Buffs for Floryn, Hanzo and Lukas and more, nerfs to Aamon, Leomord and Sora and more![](/images/heroes/eudora.webp)![](/images/heroes/aamon.webp)![](/images/heroes/floryn.webp)![](/images/heroes/hanzo.webp)![](/images/heroes/leomord.webp)![](/images/heroes/lukas.webp)**+4**
+13.  [**28**Jan**Patch 2.1.47**Buffs for Floryn, Hanzo, Lukas and more, nerfs to Aamon, Leomord, Sora and more![](/images/heroes/eudora.webp)![](/images/heroes/aamon.webp)![](/images/heroes/floryn.webp)![](/images/heroes/hanzo.webp)![](/images/heroes/leomord.webp)![](/images/heroes/lukas.webp)**+4**
 
      -   _▲_**5**buffs
      -   _▼_**4**nerfs
@@ -4201,7 +4201,7 @@ Each hero shows the latest test change. Select a hero to see the history. Change
 
 ### 2025
 
-1.  [**25**Dec**Patch 2.1.40**New hero Sora, buffs for Freya, Leomord and Rafaela and more, nerfs to Hayabusa, Grock and Gatotkaca and more![](/images/heroes/sora.webp)![](/images/heroes/freya.webp)![](/images/heroes/zhuxin.webp)![](/images/heroes/leomord.webp)![](/images/heroes/angela.webp)![](/images/heroes/rafaela.webp)**+20**
+1.  [**25**Dec**Patch 2.1.40**New hero Sora, buffs for Freya, Leomord, Rafaela and more, nerfs to Hayabusa, Grock, Gatotkaca and more![](/images/heroes/sora.webp)![](/images/heroes/freya.webp)![](/images/heroes/zhuxin.webp)![](/images/heroes/leomord.webp)![](/images/heroes/angela.webp)![](/images/heroes/rafaela.webp)**+20**
 
     -   _✦_**1**new heroes
     -   _▲_**17**buffs
@@ -4209,7 +4209,7 @@ Each hero shows the latest test change. Select a hero to see the history. Change
     -   _◆_**3**adjusted
 
     ](https://boostmlbb.ru/en/patches/2-1-40.html)
-2.  [**4**Nov**Patch 2.1.30**Buffs for Hilda, Xavier and Minotaur and more, nerfs to Alucard, Yi Sun-shin and Arlott and more![](/images/heroes/freya.webp)![](/images/heroes/hilda.webp)![](/images/heroes/xavier.webp)![](/images/heroes/minotaur.webp)![](/images/heroes/atlas.webp)![](/images/heroes/benedetta.webp)**+15**
+2.  [**4**Nov**Patch 2.1.30**Buffs for Hilda, Xavier, Minotaur and more, nerfs to Alucard, Yi Sun-shin, Arlott and more![](/images/heroes/freya.webp)![](/images/heroes/hilda.webp)![](/images/heroes/xavier.webp)![](/images/heroes/minotaur.webp)![](/images/heroes/atlas.webp)![](/images/heroes/benedetta.webp)**+15**
 
     -   _▲_**11**buffs
     -   _▼_**7**nerfs
@@ -4316,20 +4316,20 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**1**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-42.html)
-2.  [**11**Dec**Patch 2.2.40**New hero Noctis, nerfs to Natan, Wanwan and Kalea and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/natan.webp)![](/images/heroes/wanwan.webp)![](/images/heroes/kalea.webp)![](/images/heroes/sun.webp)![](/images/heroes/masha.webp)
+2.  [**11**Dec**Patch 2.2.40**New hero Noctis, nerfs to Natan, Wanwan, Kalea and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/natan.webp)![](/images/heroes/wanwan.webp)![](/images/heroes/kalea.webp)![](/images/heroes/sun.webp)![](/images/heroes/masha.webp)
 
     -   _✦_**1**new heroes
     -   _▼_**5**nerfs
 
     ](https://boostmlbb.ru/en/patches/test/2-2-40.html)
-3.  [**4**Dec**Patch 2.2.38**Buffs for Masha, Lukas and X.Borg and more, nerfs to Barats, Obsidia and Kalea![](/images/heroes/natalia.webp)![](/images/heroes/masha.webp)![](/images/heroes/argus.webp)![](/images/heroes/barats.webp)![](/images/heroes/lukas.webp)![](/images/heroes/x-borg.webp)**+9**
+3.  [**4**Dec**Patch 2.2.38**Buffs for Masha, Lukas, X.Borg and more, nerfs to Barats, Obsidia and Kalea![](/images/heroes/natalia.webp)![](/images/heroes/masha.webp)![](/images/heroes/argus.webp)![](/images/heroes/barats.webp)![](/images/heroes/lukas.webp)![](/images/heroes/x-borg.webp)**+9**
 
     -   _▲_**9**buffs
     -   _▼_**3**nerfs
     -   _◆_**3**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-38.html)
-4.  [**26**Nov**Patch 2.2.36**New hero Noctis, buffs for Lancelot, Benedetta and Popol and Kupa and more, nerfs to Edith, Esmeralda and Ruby and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+20**
+4.  [**26**Nov**Patch 2.2.36**New hero Noctis, buffs for Lancelot, Benedetta, Popol and Kupa and more, nerfs to Edith, Esmeralda, Ruby and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+20**
 
     -   _✦_**1**new heroes
     -   _▲_**8**buffs
@@ -4337,7 +4337,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**7**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-36.html)
-5.  [**19**Nov**Patch 2.2.34**Buffs for X.Borg, Silvanna and Yu Zhong and more, nerfs to Ixia, Paquito and Cici![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
+5.  [**19**Nov**Patch 2.2.34**Buffs for X.Borg, Silvanna, Yu Zhong and more, nerfs to Ixia, Paquito and Cici![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
 
     -   _▲_**22**buffs
     -   _▼_**3**nerfs
@@ -4372,7 +4372,7 @@ Source: https://boostmlbb.ru/en/m8/
 
 Bangkok and Istanbul · December 17 – January 23 · $1,000,000 · 23 teams
 
-Starts December 17
+Swiss stage — January 3
 
 Bangkok and Istanbul, $1,000,000 prize pool
 
@@ -4389,7 +4389,9 @@ Bangkok and Istanbul, $1,000,000 prize pool
 
 ## M8 schedule, bracket and results
 
-1**Wild Card**December 17–202**Swiss stage**January 3–103**Playoffs**January 14–194**Grand final**January 23
+1**Wild Card**December 17–20_Finished_2**Swiss stage**January 3–103**Playoffs**January 14–194**Grand final**January 23
+
+Qualified for the Swiss stage via the Wild Card Aurevia Team, Team Yandex, FUT Esports.
 
 -   1st: straight to the Swiss stage
 -   2nd–3rd: Wild Card playoffs
@@ -4423,13 +4425,13 @@ W–L
 
 4
 
-![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+![](/images/esports/teams/lyon.webp)LYON
 
 1–3
 
 5
 
-![](/images/esports/teams/lyon.webp)LYON
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
 
 1–3
 
@@ -4455,13 +4457,13 @@ W–L
 
 3
 
-![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
+![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
 
 2–2
 
 4
 
-![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
+![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
 
 2–2
 
@@ -4495,6 +4497,8 @@ Dec 19, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports**3**![](/
 
 Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**3**
 
+Qualified for the Swiss stage via the Wild Card Aurevia Team, Team Yandex, FUT Esports.
+
 -   3 wins: playoffs
 -   3 losses: out
 
@@ -4502,7 +4506,7 @@ Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0*
 
 0–0
 
-Time TBABo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Time TBABo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Time TBABo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Time TBABo1![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Time TBABo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Time TBABo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Time TBABo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ Time TBABo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
+Jan 3 · Time TBABo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Jan 3 · Time TBABo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Jan 3 · Time TBABo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Jan 3 · Time TBABo1![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Jan 3 · Time TBABo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Jan 3 · Time TBABo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Jan 3 · Time TBABo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ Jan 3 · Time TBABo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
 
 #### Round 2Bo1
 
@@ -4739,9 +4743,11 @@ Match details
 -   ![](/images/esports/teams/fut-esports.webp)**[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)**MTC Türkiye S8, place 2
 -   ![](/images/esports/teams/titan-esports-club-ar.webp)**[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)**MPL MENA S10, place 2
 
+[Liquipedia](https://liquipedia.net/mobilelegends/M8_World_Championship) ([CC BY-SA](https://liquipedia.net/mobilelegends/Liquipedia:Copyrights))
+
 ## CIS teams at M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championSwiss stage from January 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Swiss stage from January 3BadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Swiss stage from January 3Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
 
 ## M8 meta: most picked and banned
 
@@ -4753,7 +4759,7 @@ Share of 31 games played in which the hero was picked or banned.
 
 When is M8 MLBB?
 
-The Wild Card runs December 17–20, 2026 in Bangkok; the Swiss stage, playoffs and the grand final are in Istanbul, January 3–23, 2027.
+Bangkok hosted the Wild Card on December 17–20, 2026. Istanbul hosts the Swiss stage on January 3–10, 2027, playoffs on January 14–19 and the grand final on January 23.
 
 How many teams play at M8?
 
@@ -4765,7 +4771,7 @@ $1,000,000.
 
 Which CIS teams play at M8?
 
-Team Spirit (MCC S8 champion) starts in the Swiss stage, Aurevia Team and Team Yandex in the Wild Card.
+Team Spirit qualified directly for the Swiss stage. Team Yandex and Aurevia Team won their Wild Card groups and joined Team Spirit.
 
 ---
 

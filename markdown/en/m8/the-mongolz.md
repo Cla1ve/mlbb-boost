@@ -102,6 +102,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/team-falcons-ph.webp)[Team Falcons PH](https://boostmlbb.ru/en/m8/team-falcons-ph.html)
@@ -272,7 +274,7 @@ Bankai (exp lane), Zxaura (jungle), Mayki (mid), Garou (gold lane), Kei (gold la
 
 When does The MongolZ play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Team Falcons PH on January 3, time TBA.
 
 How did The MongolZ qualify for M8?
 

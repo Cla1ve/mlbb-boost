@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -33,7 +33,7 @@ MCT SEA, 5-е место
 
     Watchakon Soisangwan · Таиланд
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")[![Арлотт](/images/heroes/arlott.webp)](https://boostmlbb.ru/heroes/arlott.html "Арлотт: 1")
 
@@ -43,7 +43,7 @@ MCT SEA, 5-е место
 
     Sitthidet Inthanouvong · Лаос
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")
 
@@ -53,7 +53,7 @@ MCT SEA, 5-е место
 
     Theetat Hongsopa · Таиланд
 
-    В команде с май 2026
+    В команде с мая 2026
 
     [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 1")
 
@@ -63,7 +63,7 @@ MCT SEA, 5-е место
 
     Таиланд
 
-    В команде с март 2026
+    В команде с марта 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -71,7 +71,7 @@ MCT SEA, 5-е место
 
     Gunanek Jantain · Таиланд
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -79,7 +79,7 @@ MCT SEA, 5-е место
 
     Sengathit Phounsavat · Лаос
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 1")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")
 

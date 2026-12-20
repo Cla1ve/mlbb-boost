@@ -33,7 +33,7 @@ MCT Americas, чемпион
 
     Бразилия
 
-    В команде с февраль 2026
+    В команде с февраля 2026
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -41,7 +41,7 @@ MCT Americas, чемпион
 
     Nicolas Sanches Vieira · Бразилия
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -49,7 +49,7 @@ MCT Americas, чемпион
 
     Lucas Felipe De Oliveira Godoy · Бразилия
 
-    В команде с май 2026
+    В команде с мая 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 6")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 5")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 5")
 
@@ -59,7 +59,7 @@ MCT Americas, чемпион
 
     Camila Cardozo · Уругвай
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
     [![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 5")[![Фаша](/images/heroes/pharsa.webp)](https://boostmlbb.ru/heroes/pharsa.html "Фаша: 5")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 4")
 
@@ -69,7 +69,7 @@ MCT Americas, чемпион
 
     Gustavo Da Costa Lima · Бразилия
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 6")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 5")[![Обсидия](/images/heroes/obsidia.webp)](https://boostmlbb.ru/heroes/obsidia.html "Обсидия: 5")
 
@@ -79,7 +79,7 @@ MCT Americas, чемпион
 
     Israel Moreira · Бразилия
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 4")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 4")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 3")
 
@@ -93,6 +93,8 @@ MCT Americas, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -268,7 +270,7 @@ $7,000
 
 Когда DreamMax e-Sports играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Natus Vincere — 3 января, время уточняется.
 
 Как DreamMax e-Sports попала на M8?
 

@@ -65,7 +65,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_✦_Новинка](https://boostmlbb.ru/patches/s43-dec-16.html#dori)
+[**Патч S43 (16 декабря)**16 декабря 2026_✦_НовинкаДори, Пастушка улыбок, — маг и дух природы. Она весёлая распорядительница сцены в труппе «Причудливые чудеса». Взмахом флага Дори создаёт магические кольца разного размера.](https://boostmlbb.ru/patches/s43-dec-16.html#dori)
 
 ### Другие маги этой линии
 
@@ -273,25 +273,25 @@ D
 
 ## Изменения Дори в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#dori)16 декабря 2026_✦_Новинка
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#dori)16 декабря 2026_✦_Новинка
 
-Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captain of the Whimsical Wonders troupe. She swings a banner to cast magic rings of different sizes.
+Дори, Пастушка улыбок, — маг и дух природы. Она весёлая распорядительница сцены в труппе «Причудливые чудеса». Взмахом флага Дори создаёт магические кольца разного размера.
 
 #### ![](/images/mlbb/skills/dori-0.webp)Пассивный · Веселая метка
 
--   Her skills mark enemies. Hitting a marked enemy with another skill deals extra damage, and every skill cast gives her Movement Speed.
+-   Навыки Дори помечают врагов. Если другой навык попадает по отмеченному врагу, тот получает дополнительный урон. Каждое применение навыка повышает скорость передвижения Дори.
 
 #### ![](/images/mlbb/skills/dori-1.webp)1-й навык · Робкая смелость
 
--   Damages nearby enemies, knocks them back and gives Dori a shield.
+-   Дори наносит урон ближайшим врагам, отбрасывает их и получает щит.
 
 #### ![](/images/mlbb/skills/dori-2.webp)2-й навык · Вращение флагом
 
--   Damages and slows enemies inside a ring.
+-   Дори наносит урон врагам внутри кольца и замедляет их.
 
 #### ![](/images/mlbb/skills/dori-3.webp)3-й навык · Звездный парад
 
--   Damages and stuns enemies inside a larger ring.
+-   Дори наносит урон врагам внутри кольца большего размера и оглушает их.
 
 [Все патчи MLBB](https://boostmlbb.ru/patches/)
 
@@ -348,4 +348,4 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 Когда последний раз меняли Дори?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Дори добавили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и 3-й навык.
+В патче S43 от 16 декабря 2026 года Дори добавили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и 3-й навык.

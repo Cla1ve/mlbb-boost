@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -37,7 +37,7 @@ MCT East Asia, 2-е место
 
     Wang Weijie · Китай
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -45,7 +45,7 @@ MCT East Asia, 2-е место
 
     Китай
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -53,7 +53,7 @@ MCT East Asia, 2-е место
 
     Chen Yiming · Китай
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 1")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 1")
 
@@ -63,7 +63,7 @@ MCT East Asia, 2-е место
 
     Lin Haifeng · Китай
 
-    В команде с октябрь 2025
+    В команде с октября 2025
 
 -   ![](/images/mlbb/filters/mid.webp)Мид (временно)
 
@@ -71,7 +71,7 @@ MCT East Asia, 2-е место
 
     Li Bonian · Китай
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -79,7 +79,7 @@ MCT East Asia, 2-е место
 
     Tang Zelong · Китай
 
-    В команде с февраль 2024
+    В команде с февраля 2024
 
     [![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 3")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 1")
 
@@ -89,7 +89,7 @@ MCT East Asia, 2-е место
 
     Liu Chenjian · Китай
 
-    В команде с май 2025
+    В команде с мая 2025
 
 -   ![](/images/mlbb/filters/roam.webp)Роум (временно)
 
@@ -97,7 +97,7 @@ MCT East Asia, 2-е место
 
     You Yang · Китай
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 
 ## Матчи на M8

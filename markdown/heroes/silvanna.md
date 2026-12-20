@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффПосле обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)
 
 ### Другие бойцы этой линии
 
@@ -279,9 +279,9 @@ D
 
 ## Изменения Сильваны в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#silvanna)16 декабря 2026_▲_Бафф
 
-Part of the EXP Lane update: this hero’s skills gain more from each skill level.
+После обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.
 
 #### ![](/images/mlbb/skills/silvanna-2.webp)2-й навык · Спиральное удушение_▲_
 
@@ -370,4 +370,4 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Когда последний раз меняли Сильвану?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Сильвану усилили. Изменения затронули 2-й навык и ультимейт.
+В патче S43 от 16 декабря 2026 года Сильвану усилили. Изменения затронули 2-й навык и ультимейт.

@@ -72,20 +72,20 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**1**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-42.html)
-2.  [**11**Dec**Patch 2.2.40**New hero Noctis, nerfs to Natan, Wanwan and Kalea and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/natan.webp)![](/images/heroes/wanwan.webp)![](/images/heroes/kalea.webp)![](/images/heroes/sun.webp)![](/images/heroes/masha.webp)
+2.  [**11**Dec**Patch 2.2.40**New hero Noctis, nerfs to Natan, Wanwan, Kalea and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/natan.webp)![](/images/heroes/wanwan.webp)![](/images/heroes/kalea.webp)![](/images/heroes/sun.webp)![](/images/heroes/masha.webp)
 
     -   _✦_**1**new heroes
     -   _▼_**5**nerfs
 
     ](https://boostmlbb.ru/en/patches/test/2-2-40.html)
-3.  [**4**Dec**Patch 2.2.38**Buffs for Masha, Lukas and X.Borg and more, nerfs to Barats, Obsidia and Kalea![](/images/heroes/natalia.webp)![](/images/heroes/masha.webp)![](/images/heroes/argus.webp)![](/images/heroes/barats.webp)![](/images/heroes/lukas.webp)![](/images/heroes/x-borg.webp)**+9**
+3.  [**4**Dec**Patch 2.2.38**Buffs for Masha, Lukas, X.Borg and more, nerfs to Barats, Obsidia and Kalea![](/images/heroes/natalia.webp)![](/images/heroes/masha.webp)![](/images/heroes/argus.webp)![](/images/heroes/barats.webp)![](/images/heroes/lukas.webp)![](/images/heroes/x-borg.webp)**+9**
 
     -   _▲_**9**buffs
     -   _▼_**3**nerfs
     -   _◆_**3**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-38.html)
-4.  [**26**Nov**Patch 2.2.36**New hero Noctis, buffs for Lancelot, Benedetta and Popol and Kupa and more, nerfs to Edith, Esmeralda and Ruby and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+20**
+4.  [**26**Nov**Patch 2.2.36**New hero Noctis, buffs for Lancelot, Benedetta, Popol and Kupa and more, nerfs to Edith, Esmeralda, Ruby and more![](/images/patches/heroes/noctis.webp)![](/images/heroes/lancelot.webp)![](/images/heroes/benedetta.webp)![](/images/heroes/popol-and-kupa.webp)![](/images/heroes/sun.webp)![](/images/heroes/freya.webp)**+20**
 
     -   _✦_**1**new heroes
     -   _▲_**8**buffs
@@ -93,7 +93,7 @@ The revamped Natalia was too strong early after her last change. Her Passive hit
     -   _◆_**7**adjusted
 
     ](https://boostmlbb.ru/en/patches/test/2-2-36.html)
-5.  [**19**Nov**Patch 2.2.34**Buffs for X.Borg, Silvanna and Yu Zhong and more, nerfs to Ixia, Paquito and Cici![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
+5.  [**19**Nov**Patch 2.2.34**Buffs for X.Borg, Silvanna, Yu Zhong and more, nerfs to Ixia, Paquito and Cici![](/images/heroes/ixia.webp)![](/images/heroes/x-borg.webp)![](/images/heroes/dyrroth.webp)![](/images/heroes/silvanna.webp)![](/images/heroes/yu-zhong.webp)![](/images/heroes/barats.webp)**+23**
 
     -   _▲_**22**buffs
     -   _▼_**3**nerfs

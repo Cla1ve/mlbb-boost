@@ -76,7 +76,7 @@ B
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#lukas)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффЛукас был слаб на линии, поэтому ему повысили урон в начале матча, сохранив прежний прирост от уровней навыков.](https://boostmlbb.ru/patches/s43-dec-16.html#lukas)
 
 ### Другие бойцы этой линии
 
@@ -322,9 +322,9 @@ B
 
 ## Изменения Лукаса в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#lukas)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#lukas)16 декабря 2026_▲_Бафф
 
-Instead of the skill-level change, Lukas gets more early damage because his laning was weak.
+Лукас был слаб на линии, поэтому ему повысили урон в начале матча, сохранив прежний прирост от уровней навыков.
 
 #### ![](/images/mlbb/skills/lukas-1.webp)1-й навык · Комбовспышка_▲_
 
@@ -501,4 +501,4 @@ Instead of the skill-level change, Lukas gets more early damage because his lani
 
 Когда последний раз меняли Лукаса?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Лукаса усилили. Изменения затронули 1-й навык.
+В патче S43 от 16 декабря 2026 года Лукаса усилили. Изменения затронули 1-й навык.

@@ -17,9 +17,9 @@ const PRICE = '/order.html?type=standard';
 // and disappears where the same date already follows ("2.2.23 от 2 декабря 2026"). Addresses keep the English slug.
 export function ruVersionLabels(text) {
   return text
-    .replace(/(\b\d+\.\d+\.\d+[a-z]?) \((Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\)/g,
+    .replace(/(\b(?:S\d+|\d+\.\d+\.\d+[a-z]?)) \((Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\)/g,
       (_, version, month, day) => `${version} (${Number(day)} ${MONTHS_RU[MONTHS_SHORT_EN.indexOf(month)]})`)
-    .replace(/(\b\d+\.\d+\.\d+[a-z]?) \((\d{1,2} [а-я]+)\)( от \2)/g, '$1$3');
+    .replace(/(\b(?:S\d+|\d+\.\d+\.\d+[a-z]?)) \((\d{1,2} [а-я]+)\)( от \2)/g, '$1$3');
 }
 const ROLE_RU = { Tank: 'Танк', Fighter: 'Боец', Assassin: 'Убийца', Mage: 'Маг', Marksman: 'Стрелок', Support: 'Поддержка' };
 const ROLE_ICON = { Tank: 'tank', Fighter: 'fighter', Assassin: 'assassin', Mage: 'mage', Marksman: 'marksman', Support: 'support' };
@@ -167,8 +167,8 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
     const parts = [];
     if (lang === 'en') {
       if (rework.length) parts.push(`${rework.some(c => c.type === 'new') && !rework.some(c => c.type === 'rework') ? 'new hero' : 'revamp of'} ${joinList(names(rework), 'en')}`);
-      if (buffs.length) parts.push(`buffs for ${joinList(names(buffs), 'en')}${buffs.length > limit ? ' and more' : ''}`);
-      if (nerfs.length) parts.push(`nerfs to ${joinList(names(nerfs), 'en')}${nerfs.length > limit ? ' and more' : ''}`);
+      if (buffs.length) parts.push(`buffs for ${buffs.length > limit ? names(buffs).join(', ') : joinList(names(buffs), 'en')}${buffs.length > limit ? ' and more' : ''}`);
+      if (nerfs.length) parts.push(`nerfs to ${nerfs.length > limit ? names(nerfs).join(', ') : joinList(names(nerfs), 'en')}${nerfs.length > limit ? ' and more' : ''}`);
       if (!parts.length && adjust.length) parts.push(`changes to ${joinList(names(adjust), 'en')}`);
       const text = parts.join(', ');
       return text ? text[0].toUpperCase() + text.slice(1) : 'Balance and system changes';
@@ -176,8 +176,8 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
     const newOnes = rework.filter(c => c.type === 'new'), revamps = rework.filter(c => c.type === 'rework');
     if (newOnes.length) parts.push(`${newOnes.length > 1 ? 'новые герои' : 'новый герой'} ${joinList(newOnes.slice(0, limit).map(c => c.hero.ru), 'ru')}`);
     if (revamps.length) parts.push(`ревамп ${joinList(revamps.slice(0, limit).map(c => gen(c.hero)), 'ru')}`);
-    if (buffs.length) parts.push(`${buffs.length > 1 ? 'усилены' : buffs[0].hero.ru.match(/[ая]$/) ? 'усилена' : 'усилен'} ${joinList(names(buffs), 'ru')}${buffs.length > limit ? ' и другие' : ''}`);
-    if (nerfs.length) parts.push(`${nerfs.length > 1 ? 'ослаблены' : nerfs[0].hero.ru.match(/[ая]$/) ? 'ослаблена' : 'ослаблен'} ${joinList(names(nerfs), 'ru')}${nerfs.length > limit ? ' и другие' : ''}`);
+    if (buffs.length) parts.push(`${buffs.length > 1 ? 'усилены' : buffs[0].hero.ru.match(/[ая]$/) ? 'усилена' : 'усилен'} ${buffs.length > limit ? names(buffs).join(', ') : joinList(names(buffs), 'ru')}${buffs.length > limit ? ' и другие' : ''}`);
+    if (nerfs.length) parts.push(`${nerfs.length > 1 ? 'ослаблены' : nerfs[0].hero.ru.match(/[ая]$/) ? 'ослаблена' : 'ослаблен'} ${nerfs.length > limit ? names(nerfs).join(', ') : joinList(names(nerfs), 'ru')}${nerfs.length > limit ? ' и другие' : ''}`);
     if (!parts.length && adjust.length) parts.push(`изменения ${joinList(adjust.slice(0, limit).map(c => gen(c.hero)), 'ru')}`);
     const text = parts.join('; ');
     return text ? text[0].toUpperCase() + text.slice(1) : 'Баланс и системные изменения';
@@ -286,17 +286,17 @@ export function patchGuides(model, { root, academyData, skinsData, cases = {} })
     const ruHead = patchHead(patch, 'ru'), enHead = patchHead(patch, 'en');
     const bodyHtml = lang => `${verdict(patch, lang)}${toolbar(patch, lang)}<div class="pt-groups" data-pt-groups>${patchBody(patch, lang)}</div>${cta(lang)}${pager(patch, lang)}<script src="/js/patches.js?v=1" defer></script>`;
     // Short titles: the version, the revamp or new hero when there is one, and how many heroes changed.
-    const n = patch.heroChanges.length;
+    const n = new Set(byType(patch, ['buff', 'nerf', 'adjust']).map(c => c.hero.slug)).size;
     const newOnes = byType(patch, ['new']), revamps = byType(patch, ['rework']);
     const leadRu = [newOnes.length ? `${newOnes.length > 1 ? 'новые герои' : 'новый герой'} ${joinList(newOnes.map(c => c.hero.ru), 'ru')}` : '', revamps.length ? `ревамп ${joinList(revamps.map(c => gen(c.hero)), 'ru')}` : ''].filter(Boolean).join(', ');
     const leadEn = [newOnes.length ? `new hero ${joinList(newOnes.map(c => c.hero.en), 'en')}` : '', revamps.length ? `${joinList(revamps.map(c => c.hero.en), 'en')} revamp` : ''].filter(Boolean).join(', ');
-    const restRu = n ? `баффы и нерфы ${n} ${plural(n, ['героя', 'героев', 'героев'])}` : 'баланс и система';
-    const restEn = n ? `buffs and nerfs for ${n} ${n === 1 ? 'hero' : 'heroes'}` : 'balance and system changes';
+    const restRu = n ? `изменения для ${n} ${plural(n, ['героя', 'героев', 'героев'])}` : 'баланс и система';
+    const restEn = n ? `changes to ${n} ${n === 1 ? 'hero' : 'heroes'}` : 'balance and system changes';
     const titleRu = live ? `Патч ${patch.version} MLBB: ${leadRu ? `${leadRu}, ` : ''}${restRu} | MLBB Boost` : `Тестовый сервер MLBB ${patch.version}: ${leadRu ? `${leadRu}, ` : ''}${restRu} | MLBB Boost`;
     const titleEn = live ? `MLBB patch ${patch.version}: ${leadEn ? `${leadEn}, ` : ''}${restEn} | MLBB Boost` : `MLBB test server ${patch.version}: ${leadEn ? `${leadEn}, ` : ''}${restEn} | MLBB Boost`;
     const listRu = (types, word) => { const list = byType(patch, types).slice(0, 4).map(c => c.hero.ru); return list.length ? ` ${word}: ${list.join(', ')}.` : ''; };
     const descRu = live
-      ? `Обновление ${patch.version} Mobile Legends вышло ${date(patch.released, 'ru')}.${listRu(['rework', 'new'], 'Ревамп')}${listRu(['buff'], 'Усилены')}${listRu(['nerf'], 'Ослаблены')} Все изменения героев и предметов с цифрами «было → стало».`
+      ? `Обновление ${patch.version} Mobile Legends вышло ${date(patch.released, 'ru')}.${listRu(['new'], 'Новые герои')}${listRu(['rework'], 'Ревамп')}${listRu(['buff'], 'Усилены')}${listRu(['nerf'], 'Ослаблены')} Все изменения героев и предметов с цифрами «было → стало».`
       : `Патч ${patch.version} тестового сервера MLBB от ${date(patch.released, 'ru')}: изменения героев и баланса.${listRu(['rework', 'new'], 'Новое')}${listRu(['buff'], 'Усиления')}${listRu(['nerf'], 'Ослабления')}`;
     const descEn = `MLBB ${live ? 'patch' : 'test server patch'} ${patch.version} (${date(patch.released, 'en')}): every hero, item and battlefield change with old and new values.`;
     return {

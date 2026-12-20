@@ -33,7 +33,7 @@ MPL MENA S10, чемпион
 
     Ermuunbaatar Tumurbaatar · Монголия
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 6")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 6")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 5")
 
@@ -43,7 +43,7 @@ MPL MENA S10, чемпион
 
     Anand Baatarkhuu · Монголия
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 8")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 5")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 4")
 
@@ -53,7 +53,7 @@ MPL MENA S10, чемпион
 
     Muath Saad S Alkoraini · Саудовская Аравия
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
     [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 9")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 5")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 4")
 
@@ -63,7 +63,7 @@ MPL MENA S10, чемпион
 
     Sulaiman Musallam S Alrashdi · Саудовская Аравия
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -71,7 +71,7 @@ MPL MENA S10, чемпион
 
     Mohamed Mahmoud Mohamed Telep AbdRabuo · Египет
 
-    В команде с апрель 2025
+    В команде с апреля 2025
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -79,7 +79,7 @@ MPL MENA S10, чемпион
 
     Moayed Ayman M Kharaba · Саудовская Аравия
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -87,7 +87,7 @@ MPL MENA S10, чемпион
 
     Amr Wafed Yassein Hafez Elsayed · Египет
 
-    В команде с май 2026
+    В команде с мая 2026
 
 
 ## Матчи на M8
@@ -99,6 +99,8 @@ MPL MENA S10, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -274,7 +276,7 @@ MuMu (линия опыта), Xeno (лес), Cuffin (мид), Saano (линия 
 
 Когда Team Falcons играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Team Yandex — 3 января, время уточняется.
 
 Как Team Falcons попала на M8?
 

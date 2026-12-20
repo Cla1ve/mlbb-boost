@@ -9,7 +9,7 @@ language: en
 
 Bangkok and Istanbul · December 17 – January 23 · $1,000,000 · 23 teams
 
-Starts December 17
+Swiss stage — January 3
 
 Bangkok and Istanbul, $1,000,000 prize pool
 
@@ -26,7 +26,9 @@ Bangkok and Istanbul, $1,000,000 prize pool
 
 ## M8 schedule, bracket and results
 
-1**Wild Card**December 17–202**Swiss stage**January 3–103**Playoffs**January 14–194**Grand final**January 23
+1**Wild Card**December 17–20_Finished_2**Swiss stage**January 3–103**Playoffs**January 14–194**Grand final**January 23
+
+Qualified for the Swiss stage via the Wild Card Aurevia Team, Team Yandex, FUT Esports.
 
 -   1st: straight to the Swiss stage
 -   2nd–3rd: Wild Card playoffs
@@ -60,13 +62,13 @@ W–L
 
 4
 
-![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+![](/images/esports/teams/lyon.webp)LYON
 
 1–3
 
 5
 
-![](/images/esports/teams/lyon.webp)LYON
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
 
 1–3
 
@@ -92,13 +94,13 @@ W–L
 
 3
 
-![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
+![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
 
 2–2
 
 4
 
-![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
+![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
 
 2–2
 
@@ -132,6 +134,8 @@ Dec 19, 15:25Bo5![](/images/esports/teams/fut-esports.webp)FUT Esports**3**![](/
 
 Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**3**
 
+Qualified for the Swiss stage via the Wild Card Aurevia Team, Team Yandex, FUT Esports.
+
 -   3 wins: playoffs
 -   3 losses: out
 
@@ -139,7 +143,7 @@ Dec 20, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0*
 
 0–0
 
-Time TBABo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Time TBABo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Time TBABo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Time TBABo1![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Time TBABo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Time TBABo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Time TBABo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ Time TBABo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
+Jan 3 · Time TBABo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Jan 3 · Time TBABo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Jan 3 · Time TBABo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Jan 3 · Time TBABo1![](/images/esports/teams/team-spirit.webp)Team Spirit_CIS_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Jan 3 · Time TBABo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Jan 3 · Time TBABo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Jan 3 · Time TBABo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_CIS_ Jan 3 · Time TBABo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_CIS_
 
 #### Round 2Bo1
 
@@ -376,9 +380,11 @@ Match details
 -   ![](/images/esports/teams/fut-esports.webp)**[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)**MTC Türkiye S8, place 2
 -   ![](/images/esports/teams/titan-esports-club-ar.webp)**[Titan Esports Club AR](https://boostmlbb.ru/en/m8/titan-esports-club-ar.html)**MPL MENA S10, place 2
 
+[Liquipedia](https://liquipedia.net/mobilelegends/M8_World_Championship) ([CC BY-SA](https://liquipedia.net/mobilelegends/Liquipedia:Copyrights))
+
 ## CIS teams at M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championStraight to Swiss, from Jan 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Wild Card, from Dec 17BadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Wild Card, from Dec 17Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, championSwiss stage from January 3Kid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/en/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, place 2Swiss stage from January 3BadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/en/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, place 3Swiss stage from January 3Castle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/en/m8/team-yandex.html)
 
 ## M8 meta: most picked and banned
 
@@ -390,7 +396,7 @@ Share of 31 games played in which the hero was picked or banned.
 
 When is M8 MLBB?
 
-The Wild Card runs December 17–20, 2026 in Bangkok; the Swiss stage, playoffs and the grand final are in Istanbul, January 3–23, 2027.
+Bangkok hosted the Wild Card on December 17–20, 2026. Istanbul hosts the Swiss stage on January 3–10, 2027, playoffs on January 14–19 and the grand final on January 23.
 
 How many teams play at M8?
 
@@ -402,4 +408,4 @@ $1,000,000.
 
 Which CIS teams play at M8?
 
-Team Spirit (MCC S8 champion) starts in the Swiss stage, Aurevia Team and Team Yandex in the Wild Card.
+Team Spirit qualified directly for the Swiss stage. Team Yandex and Aurevia Team won their Wild Card groups and joined Team Spirit.

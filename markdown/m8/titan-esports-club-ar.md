@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -33,7 +33,7 @@ MPL MENA S10, 2-е место
 
     Ahmed Osama Ibrahim Aly · Египет
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 3")[![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 2")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 2")
 
@@ -43,7 +43,7 @@ MPL MENA S10, 2-е место
 
     Osama Abdel-baset Saleh · Египет
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 5")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 3")[![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")
 
@@ -53,7 +53,7 @@ MPL MENA S10, 2-е место
 
     Египет
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -61,7 +61,7 @@ MPL MENA S10, 2-е место
 
     Omar Sami Ali · Египет
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -69,7 +69,7 @@ MPL MENA S10, 2-е место
 
     Египет
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -77,7 +77,7 @@ MPL MENA S10, 2-е место
 
     Carl Vincent Tinio · Норвегия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -85,7 +85,7 @@ MPL MENA S10, 2-е место
 
     Meikel Busch · Германия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Маша](/images/heroes/masha.webp)](https://boostmlbb.ru/heroes/masha.html "Маша: 3")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")
 

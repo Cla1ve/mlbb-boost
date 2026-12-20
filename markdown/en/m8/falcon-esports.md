@@ -88,6 +88,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/vigor-apex.webp)[Vigor Apex](https://boostmlbb.ru/en/m8/vigor-apex.html)
@@ -260,7 +262,7 @@ New Cold (exp lane), Lucky (jungle), Ps (mid), OP Tempest (gold lane), KidX (roa
 
 When does Falcon Esports play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Vigor Apex on January 3, time TBA.
 
 How did Falcon Esports qualify for M8?
 

@@ -33,7 +33,7 @@ MTC Türkiye S8, чемпион
 
     Mehmet Ibrahim Ilgun · Турция
 
-    В команде с март 2025
+    В команде с марта 2025
 
     [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 14")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 6")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 5")
 
@@ -43,7 +43,7 @@ MTC Türkiye S8, чемпион
 
     Sidar Menteşe · Турция
 
-    В команде с март 2025
+    В команде с марта 2025
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 17")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 12")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 2")
 
@@ -53,7 +53,7 @@ MTC Türkiye S8, чемпион
 
     Ahmet Taha Batır · Турция
 
-    В команде с март 2025
+    В команде с марта 2025
 
     [![Новария](/images/heroes/novaria.webp)](https://boostmlbb.ru/heroes/novaria.html "Новария: 11")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 10")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 7")
 
@@ -63,7 +63,7 @@ MTC Türkiye S8, чемпион
 
     Şiyar Akbulut · Турция
 
-    В команде с март 2025
+    В команде с марта 2025
 
     [![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 8")[![Обсидия](/images/heroes/obsidia.webp)](https://boostmlbb.ru/heroes/obsidia.html "Обсидия: 7")[![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 5")
 
@@ -73,7 +73,7 @@ MTC Türkiye S8, чемпион
 
     Lukasz Bigus · Польша
 
-    В команде с сентябрь 2025
+    В команде с сентября 2025
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -81,7 +81,7 @@ MTC Türkiye S8, чемпион
 
     Furkan Akbulut · Турция
 
-    В команде с июнь 2026
+    В команде с июня 2026
 
 
 ## Матчи на M8
@@ -93,6 +93,8 @@ MTC Türkiye S8, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -262,7 +264,7 @@ Lunar (линия опыта), Tienzy (лес), Rosa (мид), Sigibum (лини
 
 Когда Aurora Gaming играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Aurevia Team — 3 января, время уточняется.
 
 Как Aurora Gaming попала на M8?
 

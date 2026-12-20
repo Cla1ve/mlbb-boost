@@ -77,7 +77,7 @@ S
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▼_Нерф](https://boostmlbb.ru/patches/s43-dec-16.html#masha)
+[**Патч S43 (16 декабря)**16 декабря 2026_▼_НерфМаша стала менее мобильной и хуже контролирует врагов, зато она сильнее на линии и быстрее зачищает волны миньонов. Как и другие герои линии опыта, она получает больше пользы от повышения уровня навыков.](https://boostmlbb.ru/patches/s43-dec-16.html#masha)
 
 ### Другие танки этой линии
 
@@ -315,26 +315,26 @@ S
 
 ## Изменения Маши в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#masha)16 декабря 2026_▼_Нерф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#masha)16 декабря 2026_▼_Нерф
 
-Masha loses mobility and crowd control but gets a stronger lane and faster wave clear. As an EXP Lane hero she also gains more from skill levels.
+Маша стала менее мобильной и хуже контролирует врагов, зато она сильнее на линии и быстрее зачищает волны миньонов. Как и другие герои линии опыта, она получает больше пользы от повышения уровня навыков.
 
 #### ![](/images/mlbb/skills/masha-0.webp)Пассивный · Первобытный пакт_▲_
 
--   Dealing damage to creeps no longer grants Feral.
--   New Effect: Skills can now break the target's Wound.
--   Enhanced Basic Attacks After Breaking a Wound3→2
--   Урон усиленной базовой атаки2 (+ 0.2 \* hero level + 0.5% Extra Physical Attack)% of the target's Max HP→(3.5 + 0.1 \* hero level + 1% Extra Physical Attack)% of the target's Max HP
--   Enhanced Basic Attack HP Recovery(3% + 0.2 \* hero level)% of own Max HP→100 + 100 \* hero level (50% of this amount against non-hero units)
--   New Effect: Masha's skills now also inflict Wounds when dealing damage to minions.
--   Removed Effect: Masha no longer gains Resilience while Feral.
--   Movement Speed Bonus While Feral15% (+1% × ур. героя)→15% на всех уровнях
--   Attack Speed Bonus While Feral15% + (1% x ур. героя)→60% на всех уровнях
+-   Маша больше не накапливает «Дикость», нанося урон лесным монстрам.
+-   Новый эффект: Теперь навыки могут разрывать «Рану» на цели.
+-   Число усиленных базовых атак после разрыва «Раны»3→2
+-   Урон усиленной базовой атаки2 (+ 0,2 × уровень героя + 0,5% дополнительной физической атаки)% от макс. ОЗ цели→(3,5 + 0,1 × уровень героя + 1% дополнительной физической атаки)% от макс. ОЗ цели
+-   Восстановление ОЗ при усиленной базовой атаке(3% + 0,2 × уровень героя)% от собственных макс. ОЗ→100 + 100 × уровень героя (при атаке любой цели, кроме героя, — 50% от этого значения)
+-   Новый эффект: Теперь навыки Маши оставляют «Раны» и на миньонах, которым наносят урон.
+-   Убран эффект: В состоянии «Дикости» Маша больше не получает бонус к устойчивости.
+-   Бонус к скорости передвижения в состоянии «Дикости»15% (+1% × ур. героя)→15% на всех уровнях
+-   Бонус к скорости атаки в состоянии «Дикости»15% + (1% x ур. героя)→60% на всех уровнях
 
 #### ![](/images/mlbb/skills/masha-1.webp)1-й навык · Свирепый взмах_◆_
 
 -   Урон250/290/330/370/410/450 (+55% общей физической атаки)→200/230/270/320/380/450 (+80% общей физической атаки)
--   Removed Effect: Extra damage to minions.
+-   Убран эффект: Дополнительный урон по миньонам.
 
 #### ![](/images/mlbb/skills/masha-2.webp)2-й навык · Взмах когтями_▼_
 
@@ -345,7 +345,7 @@ Masha loses mobility and crowd control but gets a stronger lane and faster wave 
 #### ![](/images/mlbb/skills/masha-3.webp)Ультимейт · Яростное растерзание_▼_
 
 -   Урон300/450/600 (+50% доп. ОЗ)→200/350/600 (+120% общей физической атаки)
--   Stun Duration1 с→0,5 с
+-   Длительность оглушения1 с→0,5 с
 
 #### [Патч 2.2.23](https://boostmlbb.ru/patches/2-2-23.html#masha)11 ноября 2026_▼_Нерф
 
@@ -440,4 +440,4 @@ Masha loses mobility and crowd control but gets a stronger lane and faster wave 
 
 Когда последний раз меняли Машу?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Машу ослабили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и ультимейт.
+В патче S43 от 16 декабря 2026 года Машу ослабили. Изменения затронули пассивный навык, 1-й навык, 2-й навык и ультимейт.

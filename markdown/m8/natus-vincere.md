@@ -29,7 +29,7 @@ MPL Indonesia S18, 2-е место
 
     Karsten William Tjugito · Индонезия
 
-    В команде с август 2025
+    В команде с августа 2025
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -37,7 +37,7 @@ MPL Indonesia S18, 2-е место
 
     Rio Wijaya · Индонезия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -45,7 +45,7 @@ MPL Indonesia S18, 2-е место
 
     Joshua Adonai Nathan Kurniawan · Индонезия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 17")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 14")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 9")
 
@@ -55,7 +55,7 @@ MPL Indonesia S18, 2-е место
 
     Muhammad Najiyullah · Индонезия
 
-    В команде с май 2026
+    В команде с мая 2026
 
     [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 12")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 8")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 7")
 
@@ -65,7 +65,7 @@ MPL Indonesia S18, 2-е место
 
     Budi Liunardi · Индонезия
 
-    В команде с май 2026
+    В команде с мая 2026
 
     [![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 9")[![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 8")[![Мия](/images/heroes/miya.webp)](https://boostmlbb.ru/heroes/miya.html "Мия: 7")
 
@@ -75,7 +75,7 @@ MPL Indonesia S18, 2-е место
 
     Muhammad Azzidan Marchiano · Индонезия
 
-    В команде с август 2025
+    В команде с августа 2025
 
     [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 8")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 8")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 7")
 
@@ -89,6 +89,8 @@ MPL Indonesia S18, 2-е место
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -216,7 +218,7 @@ Karss (линия опыта), Febbb (линия опыта), Joshua (лес), J
 
 Когда Natus Vincere играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против DreamMax e-Sports — 3 января, время уточняется.
 
 Как Natus Vincere попала на M8?
 

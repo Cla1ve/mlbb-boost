@@ -33,7 +33,7 @@ MPL Malaysia S18, 2-е место
 
     Малайзия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -41,7 +41,7 @@ MPL Malaysia S18, 2-е место
 
     Muhammad Irfan bin Aujang · Малайзия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -49,7 +49,7 @@ MPL Malaysia S18, 2-е место
 
     Muhammad Aditya Irawan · Индонезия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 10")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 10")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 8")
 
@@ -59,7 +59,7 @@ MPL Malaysia S18, 2-е место
 
     Adam Alhakim Bin Mohamad Ali · Малайзия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 8")[![Цзэтянь](/images/heroes/zetian.webp)](https://boostmlbb.ru/heroes/zetian.html "Цзэтянь: 8")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 7")
 
@@ -69,7 +69,7 @@ MPL Malaysia S18, 2-е место
 
     Ervino Clice Sutanto · Индонезия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 13")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 7")[![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 5")
 
@@ -79,7 +79,7 @@ MPL Malaysia S18, 2-е место
 
     Abdul Azim bin Abdul Rashid · Малайзия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 7")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 6")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 6")
 
@@ -93,6 +93,8 @@ MPL Malaysia S18, 2-е место
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -256,7 +258,7 @@ JWen (линия опыта), Sepat (линия опыта), Dolynn (лес), No
 
 Когда Team Rey играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Bigetron by Vitality — 3 января, время уточняется.
 
 Как Team Rey попала на M8?
 

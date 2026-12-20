@@ -33,7 +33,7 @@ MCT SEA, 2-е место
 
     Hy Mengkong · Камбоджа
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 6")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 4")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 2")
 
@@ -43,7 +43,7 @@ MCT SEA, 2-е место
 
     Камбоджа
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -51,7 +51,7 @@ MCT SEA, 2-е место
 
     Hok Vongpanha · Камбоджа
 
-    В команде с май 2026
+    В команде с мая 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -59,7 +59,7 @@ MCT SEA, 2-е место
 
     Nhem Chandavan · Камбоджа
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -67,7 +67,7 @@ MCT SEA, 2-е место
 
     Sovann Chanmakara · Камбоджа
 
-    В команде с декабрь 2025
+    В команде с декабря 2025
 
     [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 5")[![Цзэтянь](/images/heroes/zetian.webp)](https://boostmlbb.ru/heroes/zetian.html "Цзэтянь: 4")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 3")
 
@@ -77,7 +77,7 @@ MCT SEA, 2-е место
 
     Keo Phavin · Камбоджа
 
-    В команде с декабрь 2025
+    В команде с декабря 2025
 
     [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 8")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 5")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 2")
 
@@ -87,7 +87,7 @@ MCT SEA, 2-е место
 
     Ty Oudom · Камбоджа
 
-    В команде с февраль 2026
+    В команде с февраля 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -95,7 +95,7 @@ MCT SEA, 2-е место
 
     Sok Viera · Камбоджа
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 
 ## Матчи на M8
@@ -107,6 +107,8 @@ MCT SEA, 2-е место
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -224,7 +226,7 @@ Shadoww (линия опыта), Chhe (лес), Erlan (лес), Detective (ле�
 
 Когда Vigor Apex играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Falcon Esports — 3 января, время уточняется.
 
 Как Vigor Apex попала на M8?
 

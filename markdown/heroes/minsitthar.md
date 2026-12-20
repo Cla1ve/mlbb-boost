@@ -75,7 +75,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#minsitthar)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффПосле обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.](https://boostmlbb.ru/patches/s43-dec-16.html#minsitthar)
 
 ### Другие бойцы этой линии
 
@@ -307,9 +307,9 @@ D
 
 ## Изменения Минситтара в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#minsitthar)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#minsitthar)16 декабря 2026_▲_Бафф
 
-Part of the EXP Lane update: this hero’s skills gain more from each skill level.
+После обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.
 
 #### ![](/images/mlbb/skills/minsitthar-0.webp)Пассивный · Метка короля_▲_
 
@@ -455,4 +455,4 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Когда последний раз меняли Минситтара?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Минситтара усилили. Изменения затронули пассивный навык и 2-й навык.
+В патче S43 от 16 декабря 2026 года Минситтара усилили. Изменения затронули пассивный навык и 2-й навык.

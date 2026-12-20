@@ -33,7 +33,7 @@ MPL Philippines S18, 2-е место
 
     David Charles Canon · Филиппины
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -41,7 +41,7 @@ MPL Philippines S18, 2-е место
 
     Edferdz P. Fernandez · Филиппины
 
-    В команде с август 2025
+    В команде с августа 2025
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -49,7 +49,7 @@ MPL Philippines S18, 2-е место
 
     Michael Angelo Sayson · Филиппины
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 21")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 13")[![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 6")
 
@@ -59,7 +59,7 @@ MPL Philippines S18, 2-е место
 
     Salic Alauya Imam · Филиппины
 
-    В команде с февраль 2026
+    В команде с февраля 2026
 
     [![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 15")[![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 7")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 5")
 
@@ -69,7 +69,7 @@ MPL Philippines S18, 2-е место
 
     Marco Stephen Requitiano · Филиппины
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
     [![Пакито](/images/heroes/paquito.webp)](https://boostmlbb.ru/heroes/paquito.html "Пакито: 10")[![Броуди](/images/heroes/brody.webp)](https://boostmlbb.ru/heroes/brody.html "Броуди: 6")[![Мия](/images/heroes/miya.webp)](https://boostmlbb.ru/heroes/miya.html "Мия: 5")
 
@@ -79,7 +79,7 @@ MPL Philippines S18, 2-е место
 
     Rowgien Stimpson Unigo · Филиппины
 
-    В команде с февраль 2025
+    В команде с февраля 2025
 
     [![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 12")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 8")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 8")
 
@@ -93,6 +93,8 @@ MPL Philippines S18, 2-е место
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -268,7 +270,7 @@ FlapTzy (линия опыта), Ferdz (линия опыта), KyleTzy (лес)
 
 Когда Team Falcons PH играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против The MongolZ — 3 января, время уточняется.
 
 Как Team Falcons PH попала на M8?
 

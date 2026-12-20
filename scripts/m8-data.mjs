@@ -60,19 +60,21 @@ export function templates(text, wanted) {
 }
 
 export function parseDate(value) {
-  // Some pages write "2026-12-17 - 13:10 {{Abbr/ICT}}".
-  const iso = String(value).match(/\b(20\d\d)-(\d{2})-(\d{2})(?:\s*-\s*(\d{1,2}):(\d{2}))?\s*(?:\{\{[Aa]bbr\/([A-Z]+)\}\})?/);
-  if (iso) {
-    const day = `${iso[1]}-${iso[2]}-${iso[3]}`;
-    return iso[4] ? { day, at: `${day}T${iso[4].padStart(2, '0')}:${iso[5]}:00${OFFSETS[iso[6]] || '+00:00'}` } : { day, at: null };
-  }
-  const match = String(value).match(/([A-Za-z]+)\s+(\d{1,2}),?\s+(20\d\d)(?:\s*-\s*(\d{1,2}):(\d{2}))?\s*(?:\{\{[Aa]bbr\/([A-Z]+)\}\})?/);
-  if (!match) return null;
-  const month = MONTHS.indexOf(match[1].toLowerCase());
-  if (month < 0) return null;
+  const text = String(value).trim();
+  const iso = text.match(/^(20\d\d-\d{2}-\d{2})\b/);
+  const named = text.match(/^([A-Za-z]+)\s+(\d{1,2}),?\s+(20\d\d)\b/);
   const pad = n => String(n).padStart(2, '0');
-  const day = `${match[3]}-${pad(month + 1)}-${pad(match[2])}`;
-  return match[4] ? { day, at: `${day}T${pad(match[4])}:${match[5]}:00${OFFSETS[match[6]] || '+00:00'}` } : { day, at: null };
+  if (!iso && !named) return null;
+  const day = iso ? iso[1] : `${named[3]}-${pad(MONTHS.indexOf(named[1].toLowerCase()) + 1)}-${pad(named[2])}`;
+  const date = new Date(day);
+  if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== day) return null;
+  // No UTC assumption for an unpublished hour or an unknown time zone.
+  const tail = text.slice((iso || named)[0].length);
+  const time = tail.match(/^\s*[-–]\s*(\d{1,2}):(\d{2})\s*\{\{\s*abbr\/([a-z]+)\s*\}\}/i);
+  const offset = time && OFFSETS[time[3].toUpperCase()];
+  const at = offset && Number(time[1]) < 24 && Number(time[2]) < 60
+    ? `${day}T${pad(time[1])}:${time[2]}:00${offset}` : null;
+  return { day, at };
 }
 
 const opponent = value => {
@@ -104,7 +106,7 @@ export function parseMatch(source) {
     const vod = String(map.vod || '').trim();
     games.push({ w: winner === 1 || winner === 2 ? winner : 0, len: String(map.length || '').trim(), picks, ...(bans[0].length || bans[1].length ? { bans } : {}), vod: /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(vod) ? vod : '' });
   }
-  if (a.score !== null && b.score !== null) wins = [a.score, b.score];
+  if ([a.score, b.score].every(n => Number.isInteger(n) && n >= 0) && a.score + b.score >= wins[0] + wins[1]) wins = [a.score, b.score];
   const need = Math.floor(bo / 2) + 1;
   let winner = Number(data.winner) === 1 || Number(data.winner) === 2 ? Number(data.winner) : 0;
   if (!winner && wins[0] >= need) winner = 1;
@@ -167,8 +169,15 @@ export function swiss(text) {
 
 // Participants of the main page: name (or the qualifier still to be played), route and place there.
 export function participants(text) {
-  const clean = strip(text);
-  const section = (from, to) => clean.slice(clean.indexOf(from), clean.indexOf(to));
+  const clean = strip(text).replace(/^===\s*Swiss Stage\s*===\s*$/gim, '===Swiss Stage===')
+    .replace(/^===\s*Wild\s*Card\s*===\s*$/gim, '===Wildcard===')
+    .replace(/^==\s*Results\s*==\s*$/gim, '==Results==');
+  const section = (from, to) => {
+    const start = clean.indexOf(from);
+    if (start < 0) return '';
+    const end = clean.indexOf(to, start + from.length);
+    return clean.slice(start, end < 0 ? undefined : end);
+  };
   const parse = chunk => templates(chunk, 'Opponent').filter(item => item.named.qualification !== undefined).map(item => {
     const q = templates(item.named.qualification, 'Qualification')[0]?.named || {};
     return { name: (item.list[0] || '').trim(), route: q.page || q.text || '', place: Number(q.placement) || 0 };
@@ -225,10 +234,11 @@ async function teamNames(keys) {
   return out;
 }
 
-export async function collect(event) {
+export async function collect(event, { downloadLogos = true } = {}) {
   const pages = [event, `${event}/Wildcard`, `${event}/Swiss Stage`, `${event}/Knockout Stage`];
   const { query } = await call({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', titles: pages.join('|'), redirects: '1' });
   const byTitle = Object.fromEntries(query.pages.map(page => [page.title, strip(page.revisions?.[0].slots.main.content || '')]));
+  for (const { from, to } of [...(query.normalized || []), ...(query.redirects || [])].reverse()) byTitle[from] = byTitle[to];
   const [main, wild, swissText, knockout] = pages.map(title => byTitle[title] || '');
   const info = templates(main, 'Infobox league')[0]?.named || {};
   const data = {
@@ -249,7 +259,8 @@ export async function collect(event) {
   for (const list of Object.values(data.participants)) for (const team of list) if (team.name) keys.add(team.name.toLowerCase());
   data.teams = await teamNames([...keys]);
   canonicalize(data);
-  await logos(data.teams);
+  if (downloadLogos) await logos(data.teams);
+  else for (const team of Object.values(data.teams)) delete team.file;
   data.streams = streams(main);
   return data;
 }
@@ -324,9 +335,15 @@ async function logos(teams) {
 export function canonicalize(data) {
   const canon = key => key ? (data.teams[key]?.name || key).toLowerCase() : '';
   const match = m => { m.a = canon(m.a); m.b = canon(m.b); };
+  for (const list of Object.values(data.participants || {})) {
+    for (const team of list) {
+      const key = team.name.toLowerCase();
+      if (canon(key) !== key) team.name = data.teams[key].name;
+    }
+  }
   data.wildcard.groups.forEach(g => { g.teams = g.teams.map(canon); g.matches.forEach(match); });
   data.wildcard.bracket?.rounds.forEach(r => r.matches.forEach(match));
-  data.swiss.teams = [...new Set(data.swiss.teams.map(canon))];
+  data.swiss.teams = [...new Set(data.swiss.teams.map(canon).filter(key => key && key !== 'tbd'))];
   data.swiss.rounds.forEach(r => r.matches.forEach(match));
   data.knockout?.rounds.forEach(r => r.matches.forEach(match));
   data.teams = Object.fromEntries(Object.entries(data.teams).map(([key, info]) => [canon(key), info]));
@@ -339,6 +356,53 @@ export function totalMatches(data) {
     + (data.knockout?.rounds.reduce((sum, r) => sum + r.matches.length, 0) || 0);
 }
 
+// Losing the entire knockout bracket still leaves 56 matches. Check stages independently.
+export function validateM8(data, previous = null) {
+  function check(ok, reason) {
+    if (!ok) throw new Error(`m8: ${reason}, keeping the previous file`);
+  }
+  const matches = d => [...d.wildcard.groups, ...(d.wildcard.bracket?.rounds || []),
+    ...d.swiss.rounds, ...(d.knockout?.rounds || [])].flatMap(r => r.matches);
+  const entrants = [...data.participants.swiss, ...data.participants.wildcard].map(t => t.name.toLowerCase());
+  check(parseDate(data.start)?.day === data.start && parseDate(data.end)?.day === data.end && data.start < data.end && data.prize > 0, 'invalid event details');
+  check(data.participants.swiss.length === 13 && data.participants.wildcard.length === 10
+    && new Set(entrants).size === 23 && entrants.every(k => data.teams[k]?.name), 'missing participants');
+  const wc = data.wildcard;
+  check(wc.groups.length === 2 && wc.groups.every(g => new Set(g.teams).size === 5 && g.matches.length === 10
+      && g.matches.every(m => g.teams.includes(m.a) && g.teams.includes(m.b)))
+    && wc.bracket?.rounds.some(r => r.round === 'final' && r.matches.length === 1)
+    && wc.bracket.rounds.some(r => r.round === 'sf' && r.matches.length === 2), 'incomplete Wild Card');
+  const round = n => data.swiss.rounds.filter(r => r.round === n).flatMap(r => r.matches);
+  check([8, 8, 8, 6, 3].every((n, i) => round(i + 1).length === n), 'incomplete Swiss rounds');
+  const draw = round(1).flatMap(m => [m.a, m.b]);
+  check(new Set(data.swiss.teams).size === 16 && data.swiss.teams.every(k => entrants.includes(k) && draw.includes(k)), 'incomplete Swiss draw');
+  const knockout = data.knockout?.rounds || [];
+  const layout = BRACKETS['Bracket/8U4L2DSL1D'];
+  check(knockout.length === layout.length && layout.every(keys =>
+    knockout.some(r => r.round === keys.at(-1) && r.matches.length === keys.length - 1)), 'incomplete knockout bracket');
+  const byId = new Map();
+  for (const m of matches(data)) {
+    check(m.id && !m.id.startsWith('undefined-') && !byId.has(m.id), 'invalid match id');
+    byId.set(m.id, m);
+    check(parseDate(m.day)?.day === m.day && m.day >= data.start && m.day <= data.end && (!m.at || (m.at.startsWith(m.day + 'T') && Number.isFinite(Date.parse(m.at)))), `invalid date for ${m.id}`);
+    check([1, 3, 5, 7].includes(m.bo) && (!m.a || m.a !== m.b)
+      && [m.a, m.b].every(k => k ? entrants.includes(k) : !m.winner), `invalid teams or format for ${m.id}`);
+    if (m.score) {
+      const limit = (m.bo + 1) / 2;
+      check(m.score.every(n => Number.isInteger(n) && n >= 0 && n <= limit)
+        && (!m.winner || (m.score[m.winner - 1] === limit && m.score[2 - m.winner] < limit)), `invalid score for ${m.id}`);
+    }
+  }
+  if (!previous) return;
+  for (const old of matches(previous)) {
+    const match = byId.get(old.id);
+    if (old.a && old.b) check(match?.a && match?.b, `lost pairing for ${old.id}`);
+    if (!old.winner) continue;
+    check(match?.winner && (!old.score || match.score) && (!old.at || match.at), `lost result for ${old.id}`);
+  }
+  for (const lang of ['ru', 'en']) check(!previous.streams?.[lang]?.length || data.streams?.[lang]?.length, `missing ${lang} streams`);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const option = name => { const i = args.indexOf(name); return i < 0 ? null : args[i + 1]; };
@@ -348,8 +412,12 @@ async function main() {
   if (args.includes('--if-window') && (today < WINDOW[0] || today > WINDOW[1])) { console.log(`m8: outside ${WINDOW.join('..')}, nothing to do`); return; }
   const data = await collect(event);
   // A broken page or a template change must not wipe the schedule.
-  if (totalMatches(data) < 40 || (!option('--event') && data.participants.swiss.length < 10)) throw new Error(`m8: suspicious data (${totalMatches(data)} matches), keeping the previous file`);
-  const previous = await readFile(out, 'utf8').then(JSON.parse).catch(() => null);
+  const previous = await readFile(out, 'utf8').then(JSON.parse).catch(error => {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  });
+  if (event === 'M8 World Championship') validateM8(data, previous);
+  else if (totalMatches(data) < 40) throw new Error('m8: suspicious data, keeping the previous file');
   const body = JSON.stringify({ ...data });
   if (previous && !args.includes('--force')) {
     const { updated, ...rest } = previous;

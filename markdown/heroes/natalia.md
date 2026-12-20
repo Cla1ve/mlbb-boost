@@ -77,7 +77,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч 2.2.42**17 декабря 2026_▼_Нерфтестовый сервер](https://boostmlbb.ru/patches/test/2-2-42.html#natalia)
+[**Патч 2.2.42**17 декабря 2026_▼_Нерфтестовый серверПосле прошлых изменений обновлённая Наталья оказалась слишком сильной в начале матча.](https://boostmlbb.ru/patches/test/2-2-42.html#natalia)
 
 ### Другие убийцы этой линии
 
@@ -315,21 +315,21 @@ D
 
 #### [Патч 2.2.42](https://boostmlbb.ru/patches/test/2-2-42.html#natalia)17 декабря 2026_▼_Нерф
 
-The revamped Natalia was too strong early after her last change. Her Passive hits softer early and harder late, Skill 1 now scales its creep and minion damage with level, and her Ultimate deals less damage on a longer cooldown.
+После прошлых изменений обновлённая Наталья оказалась слишком сильной в начале матча. Теперь её пассивный навык наносит меньше урона в начале игры и больше в конце. Урон 1-го навыка по монстрам и миньонам теперь растёт с уровнем. Ультимейт наносит меньше урона и дольше перезаряжается.
 
 #### ![](/images/mlbb/skills/natalia-0.webp)Пассивный · Инстинкт ассасина_◆_
 
 -   Урон360 + 30 × ур. героя (+80% общей физической атаки)→320 + 35 × ур. героя (+80% общей физической атаки)
--   Damage Against Creeps110%→115%
+-   Урон по монстрам110%→115%
 
 #### ![](/images/mlbb/skills/natalia-1.webp)1-й навык · Удар когтями_▼_
 
--   Damage Against Minions and Creeps150%→100–150%
+-   Урон по миньонам и монстрам150%→100–150%
 
 #### ![](/images/mlbb/skills/natalia-3.webp)Ультимейт · Охота_▼_
 
 -   Перезарядка28–16 с→32–20 с
--   Damage per Strike80–160 + 60% Extra Physical Attack + (4 + 0.7% Extra Physical Attack)% of the target's Lost HP→70–130 + 60% Extra Physical Attack + (3 + 0.6% Extra Physical Attack)% of the target's Lost HP
+-   Урон за удар80–160 + 60% дополнительной физической атаки + (4 + 0,7% дополнительной физической атаки)% от потерянных ОЗ цели→70–130 + 60% дополнительной физической атаки + (3 + 0,6% дополнительной физической атаки)% от потерянных ОЗ цели
 
 С 4 ноября 2025 года Наталья не менялась в патчах основного сервера.
 

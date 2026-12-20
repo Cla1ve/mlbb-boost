@@ -1,14 +1,7 @@
-// Russian for the patch notes: lists what content/patches/ru.json still lacks and, when a translation service is
-// configured, fills it in.
-// Usage:
-//   node scripts/patches-translate.mjs                 -> prints the count per patch, writes content/patches/missing.json
-//   node scripts/patches-translate.mjs --apply <file>  -> merges a {"English": "Русский"} file into the memory
-//   node scripts/patches-translate.mjs --llm           -> translates the missing pieces through an OpenAI-compatible
-//                                                        chat API: PATCH_TRANSLATE_URL (…/v1/chat/completions),
-//                                                        PATCH_TRANSLATE_KEY, PATCH_TRANSLATE_MODEL. Without them it
-//                                                        only reports and exits successfully.
-// The pages render a piece without a translation in English, so a new patch is published at once and becomes Russian
-// as soon as the memory has its lines.
+// Report missing Russian text, --apply <file> to import reviewed translations,
+// --llm to try a configured chat API, --local for the optional Qwen fallback.
+// --check fails if any published patch still lacks a translation.
+import { validTranslation } from './patch-translator/quality.mjs';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -45,24 +38,25 @@ const at = args.indexOf('--apply');
 if (at >= 0) {
   const added = saveMemory(JSON.parse(readFileSync(path.resolve(args[at + 1]), 'utf8')));
   console.log(`Added or changed ${added} translations.`);
-  process.exit(0);
 }
 
-const model = load();
-const report = {};
-const pieces = new Set();
-for (const patch of model.published) {
-  const list = model.missing(patch);
-  if (list.length) report[patch.id] = list.length;
-  for (const piece of list) pieces.add(piece);
+function reportMissing() {
+  const model = load();
+  const pieces = new Set();
+  for (const patch of model.published) {
+    const list = model.missing(patch);
+    if (list.length) console.log('Missing:', patch.id, list.length);
+    for (const piece of list) pieces.add(piece);
+  }
+  console.log('Untranslated pieces:', pieces.size, 'across', model.published.length, 'patches.');
+  writeFileSync(path.join(root, 'content/patches/missing.json'), JSON.stringify([...pieces], null, 1) + '\n');
+  return pieces;
 }
-console.log(`Patches with untranslated pieces: ${Object.keys(report).length} of ${model.published.length}; pieces: ${pieces.size}.`);
-for (const [id, count] of Object.entries(report)) console.log(`  ${id}: ${count}`);
-writeFileSync(path.join(root, 'content/patches/missing.json'), JSON.stringify([...pieces], null, 1) + '\n');
 
-if (args.includes('--llm') && pieces.size) {
+let pieces = reportMissing();
+async function translateRemote() {
   const { PATCH_TRANSLATE_URL: url, PATCH_TRANSLATE_KEY: key, PATCH_TRANSLATE_MODEL: model_ } = process.env;
-  if (!url || !key || !model_) { console.log('No translation service configured; the new lines stay in English until translated.'); process.exit(0); }
+  if (!url || !key || !model_) { console.log('No translation API configured.'); return; }
   const system = [
     'You translate Mobile Legends: Bang Bang patch notes from English into Russian for a Russian fan site.',
     'Use the wording of the official Russian game client: ОЗ (HP), мана, физическая атака, магическая сила, физическая/магическая защита, скорость передвижения, скорость атаки, базовая атака, перезарядка, пассивный навык, ультимейт, урон, щит, контроль, миньоны, лесные монстры, Черепаха, Лорд, башня, линия золота, линия опыта, средняя линия, лес, роум.',
@@ -72,21 +66,34 @@ if (args.includes('--llm') && pieces.size) {
     'Answer with one JSON object mapping every input string to its Russian translation and nothing else.'
   ].join(' ');
   const list = [...pieces];
-  const result = {};
+  const result = new Map();
   for (let i = 0; i < list.length; i += 40) {
     const batch = list.slice(i, i + 40);
     const response = await fetch(url, {
-      method: 'POST',
+      method: 'POST', signal: AbortSignal.timeout(60000),
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
       body: JSON.stringify({ model: model_, temperature: 0.2, response_format: { type: 'json_object' }, messages: [{ role: 'system', content: system }, { role: 'user', content: JSON.stringify(Object.fromEntries(batch.map(text => [text, '']))) }] })
     }).catch(error => ({ ok: false, statusText: error.message }));
     if (!response.ok) { console.warn(`Translation request failed: ${response.status || ''} ${response.statusText}`); break; }
-    const json = await response.json();
     try {
+      const json = await response.json();
       const text = json.choices?.[0]?.message?.content || '{}';
-      Object.assign(result, JSON.parse(text.replace(/^```(?:json)?|```$/g, '')));
+      const translated = JSON.parse(text.replace(/^```(?:json)?|```$/g, ''));
+      for (const en of batch) if (validTranslation(en, translated[en])) result.set(en, translated[en]);
     } catch (error) { console.warn(`Could not read a translation batch: ${error.message}`); }
   }
-  const added = saveMemory(Object.fromEntries(Object.entries(result).filter(([en]) => pieces.has(en))));
+  const added = saveMemory(Object.fromEntries(result));
   console.log(`Machine translation added ${added} lines.`);
 }
+
+if (args.includes('--llm') && pieces.size) {
+  await translateRemote();
+  pieces = reportMissing();
+}
+if (args.includes('--local') && pieces.size) {
+  const { translateMissing } = await import('./patch-translator/local.mjs');
+  const added = saveMemory(await translateMissing([...pieces], read('content/heroes.json').heroes));
+  console.log('Local translation added', added, 'lines.');
+  pieces = reportMissing();
+}
+if (args.includes('--check') && pieces.size) throw new Error('Incomplete Russian patch notes. See content/patches/missing.json.');

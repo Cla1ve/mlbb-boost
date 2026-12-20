@@ -75,7 +75,7 @@ S
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#freya)
+[**Патч S43 (16 декабря)**16 декабря 2026_◆_ИзменёнКак и другие герои линии опыта, Фрейя получает больше пользы от повышения уровня навыков. Она и так была сильна, поэтому урон усиленных базовых атак теперь меньше зависит от физической атаки.](https://boostmlbb.ru/patches/s43-dec-16.html#freya)
 
 ### Другие бойцы этой линии
 
@@ -313,9 +313,9 @@ S
 
 ## Изменения Фрейи в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#freya)16 декабря 2026_◆_Изменён
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#freya)16 декабря 2026_◆_Изменён
 
-Freya gains more from skill levels like the other EXP Lane heroes, but her Physical bonus drops because she was already strong.
+Как и другие герои линии опыта, Фрейя получает больше пользы от повышения уровня навыков. Она и так была сильна, поэтому урон усиленных базовых атак теперь меньше зависит от физической атаки.
 
 #### ![](/images/mlbb/skills/freya-2.webp)2-й навык · Натиск валькирии_◆_
 
@@ -326,9 +326,9 @@ Freya gains more from skill levels like the other EXP Lane heroes, but her Physi
 -   Базовый урон300/425/550→300/425/600
 -   Урон усиленной базовой атаки100/150/200 (+70% общей физической атаки)→100/150/240 (+60% общей физической атаки)
 
-#### [Патч 2.2.23 (Dec 2)](https://boostmlbb.ru/patches/2-2-23-dec-2.html#freya)2 декабря 2026_▲_Бафф
+#### [Патч 2.2.23 (2 декабря)](https://boostmlbb.ru/patches/2-2-23-dec-2.html#freya)2 декабря 2026_▲_Бафф
 
-The developers want Freya to be stronger in the EXP Lane and jungle.
+Разработчики хотят усилить Фрейю на линии опыта и в лесу.
 
 #### ![](/images/mlbb/skills/freya-2.webp)2-й навык · Натиск валькирии_▲_
 
@@ -488,4 +488,4 @@ The developers want Freya to be stronger in the EXP Lane and jungle.
 
 Когда последний раз меняли Фрейю?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Фрейю изменили. Изменения затронули 2-й навык и ультимейт.
+В патче S43 от 16 декабря 2026 года Фрейю изменили. Изменения затронули 2-й навык и ультимейт.

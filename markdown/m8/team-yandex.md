@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Swiss-стадия с 3 января
 
 Путь на M8
 
@@ -37,7 +37,7 @@ MCC S8, 3-е место
 
     Atalaev Atalaevich Ramazan · Россия
 
-    В команде с июль 2026
+    В команде с июля 2026
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта (временно)
 
@@ -45,7 +45,7 @@ MCC S8, 3-е место
 
     Ruslan Ildarovich Gabdrakhmanov · Россия
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -53,7 +53,7 @@ MCC S8, 3-е место
 
     Aleksandr Anatolievich Markov · Россия
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")[![Люнокс](/images/heroes/lunox.webp)](https://boostmlbb.ru/heroes/lunox.html "Люнокс: 1")
 
@@ -63,7 +63,7 @@ MCC S8, 3-е место
 
     Ermek Eduardovich Baibulsinov · Россия
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 1")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 1")
 
@@ -73,7 +73,7 @@ MCC S8, 3-е место
 
     Timur Yurievich Falin · Россия
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 1")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 1")[![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 1")
 
@@ -83,7 +83,7 @@ MCC S8, 3-е место
 
     Andrey Yurevich Loginov · Россия
 
-    В команде с июль 2026
+    В команде с июля 2026
 
     [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
 
@@ -93,7 +93,7 @@ MCC S8, 3-е место
 
     Ruslan · Россия
 
-    В команде с март 2026
+    В команде с марта 2026
 
 
 ## Матчи на M8
@@ -137,6 +137,8 @@ Wild Card, группа A
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/m8/guangzhou-gaming.html)
 
 1:0
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -268,7 +270,7 @@ Castle (линия опыта), Yustinian (лес), Kodjikk (мид), Black marc
 
 Когда Team Yandex играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч против Team Falcons — 3 января, время уточняется.
 
 Как Team Yandex попала на M8?
 

@@ -24,9 +24,29 @@ assert.deepEqual(englishUrls, expectedEnglishUrls, 'Google English sitemap must 
 const pages = new Map();
 const titles = new Set();
 const paths = [...urls.map(url => new URL(url).pathname), '/404.html', '/en/404.html'];
+function checkOffers(document, pathname) {
+  assert(!document.querySelector('[data-season-start], .wo'), pathname + ': retired world title banner');
+  const route = pathname.replace(/^\/en\//, '/');
+  if (!['/m8/', '/patches/', '/patches/test/', '/heroes/'].includes(route)) return;
+  const banners = document.querySelectorAll('main aside.bo');
+  assert.equal(banners.length, 1, pathname + ': expected one rank calculator');
+  const banner = banners[0];
+  const url = new URL(banner.querySelector('a').getAttribute('href'), origin);
+  assert.equal(url.pathname, pathname.startsWith('/en/') ? '/en/order.html' : '/order.html');
+  if (route === '/m8/') {
+    assert.equal(banner.parentElement.previousElementSibling?.id, 'm8-live');
+    assert.equal(url.searchParams.get('to'), 'immortal');
+    assert.equal(url.searchParams.get('ts'), '100');
+  } else if (route === '/heroes/') assert(banner.previousElementSibling?.matches('.tier-method'));
+  else assert.equal(banner.nextElementSibling?.id, 'archive');
+}
 for (const pathname of paths) {
   const source = await read(filename(pathname));
   const { document } = parseHTML(source);
+  checkOffers(document, pathname);
+  if (pathname.startsWith('/patches/')) {
+    assert(!document.querySelector('main .pt-groups span[lang="en"]'), pathname + ': English text in Russian patch');
+  }
   const canonical = origin + pathname;
   const lang = pathname.startsWith('/en/') ? 'en' : 'ru';
   assert.equal(document.documentElement.lang, lang, `${pathname}: incorrect language`);
@@ -43,6 +63,7 @@ for (const pathname of paths) {
   if (/^\/(heroes|items|skins|patches|m8)\//.test(pathname)) {
     // Hero stat pages: the English copy is indexable by Google but closed to Yandex.
     const english = parseHTML(await read(filename('/en' + pathname))).document;
+    checkOffers(english, '/en' + pathname);
     assert.equal(english.querySelector('link[rel="canonical"]')?.href, origin + '/en' + pathname, `${pathname}: incorrect English canonical`);
     assert(!english.querySelector('meta[name="robots"]').content.includes('noindex'), `${pathname}: English copy must be open to Google`);
     assert.equal(english.querySelector('meta[name="yandex"]')?.content, 'noindex, follow', `${pathname}: English copy must be closed to Yandex`);

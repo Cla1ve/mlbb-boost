@@ -1,7 +1,7 @@
 name: M8 schedule and results
 
-# Every half hour while the M8 World Championship is near or running (December 10, 2026 to January 25, 2027):
-# reads Liquipedia (two requests), rebuilds the article only when something changed, publishes.
+# The script accepts scheduled updates from December 1, 2026 through January 31, 2027 (UTC).
+# Read Liquipedia and publish the M8 pages only when data or logos change.
 on:
   schedule:
     - cron: "7,37 * * 12,1 *"
@@ -49,6 +49,7 @@ jobs:
             exit 0
           fi
           # The /m8/ section and the team pages are built by the site build (it runs the news build too).
+          node scripts/test-m8.mjs
           npm run site:build
           npm run site:validate
           git config user.name "github-actions[bot]"

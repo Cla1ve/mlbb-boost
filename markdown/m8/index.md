@@ -9,7 +9,7 @@ language: ru
 
 Бангкок и Стамбул · 17 декабря — 23 января · $1 000 000 · 23 команды
 
-Старт 17 декабря
+Swiss — 3 января
 
 Бангкок и Стамбул, призовой фонд $1 000 000
 
@@ -25,7 +25,9 @@ language: ru
 
 ## Расписание, сетка и результаты M8
 
-1**Wild Card**17–20 декабря2**Швейцарская система**3–10 января3**Плей-офф**14–19 января4**Гранд-финал**23 января
+1**Wild Card**17–20 декабря_Завершён_2**Швейцарская система**3–10 января3**Плей-офф**14–19 января4**Гранд-финал**23 января
+
+Из Wild Card в Swiss прошли Aurevia Team, Team Yandex, FUT Esports.
 
 -   1-е место: сразу в Swiss
 -   2–3-е: плей-офф Wild Card
@@ -59,13 +61,13 @@ language: ru
 
 4
 
-![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
+![](/images/esports/teams/lyon.webp)LYON
 
 1–3
 
 5
 
-![](/images/esports/teams/lyon.webp)LYON
+![](/images/esports/teams/guangzhou-gaming.webp)Guangzhou Gaming
 
 1–3
 
@@ -91,13 +93,13 @@ language: ru
 
 3
 
-![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
+![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
 
 2–2
 
 4
 
-![](/images/esports/teams/leon-esports-th.webp)Leon Esports TH
+![](/images/esports/teams/dianfengyaoguai.webp)DianFengYaoGuai
 
 2–2
 
@@ -131,6 +133,8 @@ language: ru
 
 20 дек, 11:15Bo5![](/images/esports/teams/saigon-phantom.webp)Saigon Phantom**0**![](/images/esports/teams/fut-esports.webp)FUT Esports**3**
 
+Из Wild Card в Swiss прошли Aurevia Team, Team Yandex, FUT Esports.
+
 -   3 победы: плей-офф
 -   3 поражения: вылет
 
@@ -138,7 +142,7 @@ language: ru
 
 0–0
 
-Время уточняетсяBo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey Время уточняетсяBo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants Время уточняетсяBo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex Время уточняетсяBo1![](/images/esports/teams/team-spirit.webp)Team Spirit_СНГ_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH Время уточняетсяBo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH Время уточняетсяBo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere Время уточняетсяBo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_ Время уточняетсяBo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_
+3 янв · Время уточняетсяBo1![](/images/esports/teams/bigetron-by-vitality.webp)Bigetron by Vitality![](/images/esports/teams/team-rey.webp)Team Rey 3 янв · Время уточняетсяBo1![](/images/esports/teams/fut-esports.webp)FUT Esports![](/images/esports/teams/selangor-red-giants.webp)Selangor Red Giants 3 янв · Время уточняетсяBo1![](/images/esports/teams/falcon-esports.webp)Falcon Esports![](/images/esports/teams/vigor-apex.webp)Vigor Apex 3 янв · Время уточняетсяBo1![](/images/esports/teams/team-spirit.webp)Team Spirit_СНГ_![](/images/esports/teams/aurora-gaming-ph.webp)Aurora Gaming PH 3 янв · Время уточняетсяBo1![](/images/esports/teams/the-mongolz.webp)The MongolZ![](/images/esports/teams/team-falcons-ph.webp)Team Falcons PH 3 янв · Время уточняетсяBo1![](/images/esports/teams/dreammax-e-sports.webp)DreamMax e-Sports![](/images/esports/teams/natus-vincere.webp)Natus Vincere 3 янв · Время уточняетсяBo1![](/images/esports/teams/aurora-gaming.webp)Aurora Gaming![](/images/esports/teams/aurevia-team.webp)Aurevia Team_СНГ_ 3 янв · Время уточняетсяBo1![](/images/esports/teams/team-falcons.webp)Team Falcons![](/images/esports/teams/team-yandex.webp)Team Yandex_СНГ_
 
 #### Раунд 2Bo1
 
@@ -375,9 +379,11 @@ vs
 -   ![](/images/esports/teams/fut-esports.webp)**[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)**MTC Türkiye S8, 2-е место
 -   ![](/images/esports/teams/titan-esports-club-ar.webp)**[Titan Esports Club AR](https://boostmlbb.ru/m8/titan-esports-club-ar.html)**MPL MENA S10, 2-е место
 
+[Liquipedia](https://liquipedia.net/mobilelegends/M8_World_Championship) ([CC BY-SA](https://liquipedia.net/mobilelegends/Liquipedia:Copyrights))
+
 ## Команды СНГ на M8
 
-[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, чемпионСразу в Swiss, с 3 январяKid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, 2-е местоWild Card, с 17 декабряBadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, 3-е местоWild Card, с 17 декабряCastle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/m8/team-yandex.html)
+[![](/images/esports/teams/team-spirit.webp)**Team Spirit**MCC S8, чемпионSwiss-стадия с 3 январяKid Bomba · zaur egoist · Sunset Lover · Hiko · SAWO](https://boostmlbb.ru/m8/team-spirit.html)[![](/images/esports/teams/aurevia-team.webp)**Aurevia Team**MCC S8, 2-е местоSwiss-стадия с 3 январяBadKot · Magistor · Orb1t · Bober · Super Egorka · Fangor](https://boostmlbb.ru/m8/aurevia-team.html)[![](/images/esports/teams/team-yandex.webp)**Team Yandex**MCC S8, 3-е местоSwiss-стадия с 3 январяCastle · Yustinian · Kodjikk · Black march · A F K](https://boostmlbb.ru/m8/team-yandex.html)
 
 ## Мета M8: кого берут и банят
 
@@ -387,9 +393,9 @@ vs
 
 ## Частые вопросы
 
-Когда начинается M8 по MLBB?
+Когда проходят матчи M8 по MLBB?
 
-Wild Card — 17–20 декабря 2026 года в Бангкоке. Swiss-стадия, плей-офф и гранд-финал — в Стамбуле с 3 по 23 января 2027 года.
+Wild Card прошёл 17–20 декабря 2026 года в Бангкоке. Даты матчей в Стамбуле в январе 2027 года — 3–10 января (Swiss), 14–19 января (плей-офф) и 23 января (гранд-финал).
 
 Где смотреть M8 на русском?
 
@@ -405,7 +411,7 @@ $1 000 000.
 
 Кто от СНГ играет на M8?
 
-Team Spirit, чемпион MCC S8, начинает сразу со Swiss-стадии. Aurevia Team и Team Yandex стартуют с Wild Card.
+Team Spirit вышла в Swiss напрямую как чемпион MCC S8. Team Yandex и Aurevia Team выиграли свои группы Wild Card и тоже прошли в Swiss.
 
 Как проходит M8?
 

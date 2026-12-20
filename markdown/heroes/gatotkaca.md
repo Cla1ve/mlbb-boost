@@ -77,7 +77,7 @@ B
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)
+[**Патч S43 (16 декабря)**16 декабря 2026_◆_ИзменёнСразу после применения ультимейта камера перестаёт следовать за Гатоткачей и удерживает в кадре всю область приземления. При быстром применении ультимейт больше не наводится автоматически на некоторых врагов поблизости.](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)
 
 ### Другие танки этой линии
 
@@ -275,9 +275,9 @@ B
 
 ## Изменения Гатоткачи в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)16 декабря 2026_◆_Изменён
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#gatotkaca)16 декабря 2026_◆_Изменён
 
-Once his Ultimate starts, the camera now stays on the landing area instead of returning to him, so the whole area stays in view. Quick casts no longer auto-target certain nearby enemies.
+Сразу после применения ультимейта камера перестаёт следовать за Гатоткачей и удерживает в кадре всю область приземления. При быстром применении ультимейт больше не наводится автоматически на некоторых врагов поблизости.
 
 #### [Патч 2.1.88](https://boostmlbb.ru/patches/2-1-88.html#gatotkaca)17 июня 2026_▲_Бафф
 
@@ -364,4 +364,4 @@ Once his Ultimate starts, the camera now stays on the landing area instead of re
 
 Когда последний раз меняли Гатоткачу?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Гатоткачу изменили.
+В патче S43 от 16 декабря 2026 года Гатоткачу изменили.

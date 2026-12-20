@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Swiss-стадия с 3 января
 
 Путь на M8
 
@@ -33,7 +33,7 @@ MCC S8, 2-е место
 
     Denis Bogomolov · Россия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 2")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 2")
 
@@ -43,7 +43,7 @@ MCC S8, 2-е место
 
     Eduard Rukosuev · Россия
 
-    В команде с август 2026
+    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -51,7 +51,7 @@ MCC S8, 2-е место
 
     Россия
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес (временно)
 
@@ -59,7 +59,7 @@ MCC S8, 2-е место
 
     Alexander Sharkov · Россия
 
-    В команде с ноябрь 2026
+    В команде с ноября 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -67,7 +67,7 @@ MCC S8, 2-е место
 
     Dmitry Belyaev · Россия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Валентина](/images/heroes/valentina.webp)](https://boostmlbb.ru/heroes/valentina.html "Валентина: 1")
 
@@ -77,7 +77,7 @@ MCC S8, 2-е место
 
     Egor Bugaev · Россия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 2")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 1")[![Мелисса](/images/heroes/melissa.webp)](https://boostmlbb.ru/heroes/melissa.html "Мелисса: 1")
 
@@ -87,7 +87,7 @@ MCC S8, 2-е место
 
     Stanislav Sergeevich Gorin · Россия
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 2")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 1")[![Баданг](/images/heroes/badang.webp)](https://boostmlbb.ru/heroes/badang.html "Баданг: 1")
 
@@ -133,6 +133,8 @@ Wild Card, группа B
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/m8/fut-esports.html)
 
 1:0
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -230,7 +232,7 @@ BadKot (линия опыта), Magistor (лес), Orb1t (лес), Bober (мид
 
 Когда Aurevia Team играет на M8?
 
-С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.
+Следующий матч против Aurora Gaming — 3 января, время уточняется.
 
 Как Aurevia Team попала на M8?
 

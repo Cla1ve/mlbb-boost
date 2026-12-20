@@ -88,6 +88,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/aurora-gaming-ph.webp)[Aurora Gaming PH](https://boostmlbb.ru/en/m8/aurora-gaming-ph.html)
@@ -260,7 +262,7 @@ Kid Bomba (exp lane), zaur egoist (jungle), Sunset Lover (mid), Hiko (gold lane)
 
 When does Team Spirit play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Aurora Gaming PH on January 3, time TBA.
 
 How did Team Spirit qualify for M8?
 

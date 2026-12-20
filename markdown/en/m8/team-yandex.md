@@ -15,7 +15,7 @@ CIS · Russia
 
 At M8
 
-Wild Card from December 17
+Swiss stage from January 3
 
 Qualified
 
@@ -137,6 +137,8 @@ Wild Card, group A
 ![](/images/esports/teams/guangzhou-gaming.webp)[Guangzhou Gaming](https://boostmlbb.ru/en/m8/guangzhou-gaming.html)
 
 1:0
+
+January 3, time TBA
 
 Swiss, round 1
 
@@ -268,7 +270,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next match against Team Falcons on January 3, time TBA.
 
 How did Team Yandex qualify for M8?
 

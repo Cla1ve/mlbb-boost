@@ -1,7 +1,7 @@
 name: Patch notes
 
 # Every three hours: one request to the patch list; a new or changed patch of the live or test server is read,
-# translated (when a translation service is configured), built into /patches/ and the hero profiles, published,
+# translated, built into /patches/ and the hero profiles, published,
 # and announced to Yandex and Bing through IndexNow.
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
   patches:
     if: github.repository == 'Cla1ve/mlbb-boost'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     steps:
       - name: Check out main
         uses: actions/checkout@v4
@@ -42,6 +42,22 @@ jobs:
         continue-on-error: true
         run: node scripts/patches-data.mjs
 
+      # Repair old gaps even if the source hasn't changed. Never pass API secrets to the local model.
+      - name: Translate missing lines
+        env:
+          PATCH_TRANSLATE_URL: ${{ secrets.PATCH_TRANSLATE_URL }}
+          PATCH_TRANSLATE_KEY: ${{ secrets.PATCH_TRANSLATE_KEY }}
+          PATCH_TRANSLATE_MODEL: ${{ secrets.PATCH_TRANSLATE_MODEL }}
+        run: node scripts/patches-translate.mjs --llm
+
+      - name: Complete and verify Russian text
+        shell: bash
+        run: |
+          if node -e "process.exit(require('./content/patches/missing.json').length ? 0 : 1)"; then
+            bash scripts/patch-translator/start-local.sh
+          fi
+          node scripts/patches-translate.mjs --local --check
+
       - name: Look for a change
         id: change
         shell: bash
@@ -53,17 +69,6 @@ jobs:
             git status --porcelain -- content/patches images/patches
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
-      # Optional: an OpenAI-compatible chat API (repository secrets PATCH_TRANSLATE_URL, PATCH_TRANSLATE_KEY,
-      # PATCH_TRANSLATE_MODEL). Without them new lines stay in English until content/patches/ru.json gets them.
-      - name: Translate new lines
-        if: steps.change.outputs.changed == 'true'
-        continue-on-error: true
-        env:
-          PATCH_TRANSLATE_URL: ${{ secrets.PATCH_TRANSLATE_URL }}
-          PATCH_TRANSLATE_KEY: ${{ secrets.PATCH_TRANSLATE_KEY }}
-          PATCH_TRANSLATE_MODEL: ${{ secrets.PATCH_TRANSLATE_MODEL }}
-        run: node scripts/patches-translate.mjs --llm
 
       - name: Build and validate
         if: steps.change.outputs.changed == 'true'

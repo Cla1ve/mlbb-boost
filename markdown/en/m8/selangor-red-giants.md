@@ -94,6 +94,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/fut-esports.webp)[FUT Esports](https://boostmlbb.ru/en/m8/fut-esports.html)
@@ -272,7 +274,7 @@ Kramm (exp lane), Sekys (jungle), Unii (jungle), Stormie (mid), Innocent (gold l
 
 When does Selangor Red Giants play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against FUT Esports on January 3, time TBA.
 
 How did Selangor Red Giants qualify for M8?
 

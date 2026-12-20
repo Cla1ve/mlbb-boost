@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -37,7 +37,7 @@ MCT East Asia, 3-е место
 
     Li Gaorong · Китай
 
-    В команде с май 2025
+    В команде с мая 2025
 
     [![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")[![Бенедетта](/images/heroes/benedetta.webp)](https://boostmlbb.ru/heroes/benedetta.html "Бенедетта: 1")[![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 1")
 
@@ -47,7 +47,7 @@ MCT East Asia, 3-е место
 
     Peng Kuohai · Китай
 
-    В команде с март 2025
+    В команде с марта 2025
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -55,7 +55,7 @@ MCT East Asia, 3-е место
 
     Wang Calvin Jacob · Гонконг (САР)
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -63,7 +63,7 @@ MCT East Asia, 3-е место
 
     Prince Jeck Canoneo · Филиппины
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
@@ -71,7 +71,7 @@ MCT East Asia, 3-е место
 
     Xu Weile · Китай
 
-    В команде с март 2025
+    В команде с марта 2025
 
     [![Ив](/images/heroes/yve.webp)](https://boostmlbb.ru/heroes/yve.html "Ив: 1")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 1")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")
 
@@ -81,7 +81,7 @@ MCT East Asia, 3-е место
 
     Cymond Torres · Филиппины
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
     [![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 2")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 2")
 
@@ -91,7 +91,7 @@ MCT East Asia, 3-е место
 
     Zhou Ri · Китай
 
-    В команде с октябрь 2025
+    В команде с октября 2025
 
     [![Матильда](/images/heroes/mathilda.webp)](https://boostmlbb.ru/heroes/mathilda.html "Матильда: 1")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 1")
 

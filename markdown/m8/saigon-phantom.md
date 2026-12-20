@@ -11,11 +11,11 @@ language: ru
 
 # Saigon Phantom
 
-Юго-Восточная Азия · Vietnam
+Юго-Восточная Азия · Вьетнам
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -37,7 +37,7 @@ MCT SEA, 4-е место
 
     Nguyễn Đức Nam · Вьетнам
 
-    В команде с сентябрь 2025
+    В команде с сентября 2025
 
 -   ![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -45,7 +45,7 @@ MCT SEA, 4-е место
 
     Võ Tấn Lâm · Вьетнам
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -53,7 +53,7 @@ MCT SEA, 4-е место
 
     Nguyễn Văn Tô Đô · Вьетнам
 
-    В команде с сентябрь 2025
+    В команде с сентября 2025
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 3")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 3")[![Харли](/images/heroes/harley.webp)](https://boostmlbb.ru/heroes/harley.html "Харли: 2")
 
@@ -63,7 +63,7 @@ MCT SEA, 4-е место
 
     Lâm Văn Đạt · Вьетнам
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 3")[![Лилия](/images/heroes/lylia.webp)](https://boostmlbb.ru/heroes/lylia.html "Лилия: 2")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 2")
 
@@ -73,7 +73,7 @@ MCT SEA, 4-е место
 
     Вьетнам
 
-    В команде с январь 2026
+    В команде с января 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -81,7 +81,7 @@ MCT SEA, 4-е место
 
     Nguyễn Việt Anh · Вьетнам
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -89,7 +89,7 @@ MCT SEA, 4-е место
 
     Вьетнам
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -97,7 +97,7 @@ MCT SEA, 4-е место
 
     Phạm Ngọc Trạng · Вьетнам
 
-    В команде с апрель 2026
+    В команде с апреля 2026
 
     [![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 4")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 3")[![Калеа](/images/heroes/kalea.webp)](https://boostmlbb.ru/heroes/kalea.html "Калеа: 1")
 

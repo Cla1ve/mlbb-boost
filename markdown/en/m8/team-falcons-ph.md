@@ -94,6 +94,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/the-mongolz.webp)[The MongolZ](https://boostmlbb.ru/en/m8/the-mongolz.html)
@@ -268,7 +270,7 @@ FlapTzy (exp lane), Ferdz (exp lane), KyleTzy (jungle), Hadji (mid), Super Marco
 
 When does Team Falcons PH play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against The MongolZ on January 3, time TBA.
 
 How did Team Falcons PH qualify for M8?
 

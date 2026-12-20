@@ -33,7 +33,7 @@ MPL Philippines S18, чемпион
 
     Nathanael Sumpay Estrologo · Филиппины
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 16")[![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 13")[![Эсмеральда](/images/heroes/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html "Эсмеральда: 6")
 
@@ -43,7 +43,7 @@ MPL Philippines S18, чемпион
 
     Kyle Shawn Reyes · Филиппины
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 21")[![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 15")[![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 8")
 
@@ -53,7 +53,7 @@ MPL Philippines S18, чемпион
 
     Kenneth Carl Tadeo · Филиппины
 
-    В команде с июль 2024
+    В команде с июля 2024
 
     [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 16")[![Кимми](/images/heroes/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html "Кимми: 7")[![Эйдора](/images/heroes/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html "Эйдора: 7")
 
@@ -63,7 +63,7 @@ MPL Philippines S18, чемпион
 
     Jan Dominic Del Delmundo · Филиппины
 
-    В команде с июль 2024
+    В команде с июля 2024
 
     [![Обсидия](/images/heroes/obsidia.webp)](https://boostmlbb.ru/heroes/obsidia.html "Обсидия: 11")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 10")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 6")
 
@@ -73,7 +73,7 @@ MPL Philippines S18, чемпион
 
     Dylan Aaron Poblete Catipon · Филиппины
 
-    В команде с август 2025
+    В команде с августа 2025
 
     [![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 10")[![Белерик](/images/heroes/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html "Белерик: 8")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 7")
 
@@ -83,7 +83,7 @@ MPL Philippines S18, чемпион
 
     Justin Ericson Yecla · Филиппины
 
-    В команде с август 2026
+    В команде с августа 2026
 
 
 ## Матчи на M8
@@ -95,6 +95,8 @@ MPL Philippines S18, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -272,7 +274,7 @@ Nathzz (линия опыта), Koyl (лес), Yue (мид), Domeng (линия 
 
 Когда Aurora Gaming PH играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Team Spirit — 3 января, время уточняется.
 
 Как Aurora Gaming PH попала на M8?
 

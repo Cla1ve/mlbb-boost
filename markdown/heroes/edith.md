@@ -76,7 +76,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_▲_Бафф](https://boostmlbb.ru/patches/s43-dec-16.html#edith)
+[**Патч S43 (16 декабря)**16 декабря 2026_▲_БаффПосле обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.](https://boostmlbb.ru/patches/s43-dec-16.html#edith)
 
 ### Другие танки этой линии
 
@@ -314,9 +314,9 @@ D
 
 ## Изменения Эдит в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#edith)16 декабря 2026_▲_Бафф
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#edith)16 декабря 2026_▲_Бафф
 
-Part of the EXP Lane update: this hero’s skills gain more from each skill level.
+После обновления линии опыта каждый новый уровень навыка даёт этому герою больший прирост, чем раньше.
 
 #### ![](/images/mlbb/skills/edith-1.webp)1-й навык · Сотрясение земли_▲_
 
@@ -485,4 +485,4 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Когда последний раз меняли Эдит?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Эдит усилили. Изменения затронули 1-й навык и ультимейт.
+В патче S43 от 16 декабря 2026 года Эдит усилили. Изменения затронули 1-й навык и ультимейт.

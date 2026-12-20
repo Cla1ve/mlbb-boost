@@ -77,7 +77,7 @@ D
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
-[**Патч S43 (Dec 16)**16 декабря 2026_◆_Изменён](https://boostmlbb.ru/patches/s43-dec-16.html#fredrinn)
+[**Патч S43 (16 декабря)**16 декабря 2026_◆_ИзменёнТеперь основная роль Фредрина — танк.](https://boostmlbb.ru/patches/s43-dec-16.html#fredrinn)
 
 ### Другие танки этой линии
 
@@ -327,9 +327,9 @@ D
 
 ## Изменения Фредрина в патчах
 
-#### [Патч S43 (Dec 16)](https://boostmlbb.ru/patches/s43-dec-16.html#fredrinn)16 декабря 2026_◆_Изменён
+#### [Патч S43 (16 декабря)](https://boostmlbb.ru/patches/s43-dec-16.html#fredrinn)16 декабря 2026_◆_Изменён
 
-Fredrinn is now listed as a Tank first.
+Теперь основная роль Фредрина — танк.
 
 -   РольБоец / Танк→Танк / Боец
 
@@ -502,4 +502,4 @@ Fredrinn is now listed as a Tank first.
 
 Когда последний раз меняли Фредрина?
 
-В патче S43 (Dec 16) от 16 декабря 2026 года Фредрина изменили.
+В патче S43 от 16 декабря 2026 года Фредрина изменили.

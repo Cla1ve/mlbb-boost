@@ -33,7 +33,7 @@ MCT SEA, чемпион
 
     Khit Thit Min Myat · Мьянма (Бирма)
 
-    В команде с сентябрь 2025
+    В команде с сентября 2025
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 5")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 3")[![Кармилла](/images/heroes/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html "Кармилла: 2")
 
@@ -43,7 +43,7 @@ MCT SEA, чемпион
 
     Thant Zin Soe · Мьянма (Бирма)
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 5")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 4")[![Люнокс](/images/heroes/lunox.webp)](https://boostmlbb.ru/heroes/lunox.html "Люнокс: 2")
 
@@ -53,7 +53,7 @@ MCT SEA, чемпион
 
     Wai Phyo Aung · Мьянма (Бирма)
 
-    В команде с март 2026
+    В команде с марта 2026
 
     [![Валир](/images/heroes/valir.webp)](https://boostmlbb.ru/heroes/valir.html "Валир: 3")[![Люнокс](/images/heroes/lunox.webp)](https://boostmlbb.ru/heroes/lunox.html "Люнокс: 3")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 2")
 
@@ -63,7 +63,7 @@ MCT SEA, чемпион
 
     Shine Min Aung · Мьянма (Бирма)
 
-    В команде с август 2026
+    В команде с августа 2026
 
     [![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 6")[![Клинт](/images/heroes/clint.webp)](https://boostmlbb.ru/heroes/clint.html "Клинт: 3")[![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 2")
 
@@ -73,7 +73,7 @@ MCT SEA, чемпион
 
     Ye Htet Si Thu · Мьянма (Бирма)
 
-    В команде с январь 2024
+    В команде с января 2024
 
     [![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 3")[![Матильда](/images/heroes/mathilda.webp)](https://boostmlbb.ru/heroes/mathilda.html "Матильда: 2")[![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 2")
 
@@ -87,6 +87,8 @@ MCT SEA, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -260,7 +262,7 @@ New Cold (линия опыта), Lucky (лес), Ps (мид), OP Tempest (ли�
 
 Когда Falcon Esports играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Vigor Apex — 3 января, время уточняется.
 
 Как Falcon Esports попала на M8?
 

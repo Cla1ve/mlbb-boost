@@ -88,6 +88,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/team-rey.webp)[Team Rey](https://boostmlbb.ru/en/m8/team-rey.html)
@@ -254,7 +256,7 @@ Shogun (exp lane), Nnael (jungle), Moreno (mid), EMANN (gold lane), Finn (roam).
 
 When does Bigetron by Vitality play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Team Rey on January 3, time TBA.
 
 How did Bigetron by Vitality qualify for M8?
 

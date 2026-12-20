@@ -1,9 +1,10 @@
+import { toUsd } from './en-usd.mjs';
 import { mountRising } from './rising-widget.mjs';
 import { renderNickTool } from './nickname-page.mjs';
 import { glossaryGuide } from './glossary-page.mjs';
 import { gameMenu } from './game-menu.mjs';
 import { BACK_SCRIPT } from './page-back.mjs';
-import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, rename, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,11 +27,27 @@ async function save(file, text) {
   const filename = path.join(root, file);
   await mkdir(path.dirname(filename), { recursive: true });
   const lf = text.replace(/\r\n/g, '\n');
-  const normalized = !file.startsWith('en/') && /\.(?:html|xml)$/.test(file) ? ruVersionLabels(lf) : lf;
+  const normalized = file.startsWith('en/') && file.endsWith('.html') ? toUsd(lf)
+    : !file.startsWith('en/') && !file.startsWith('markdown/en/') && /\.(?:html|xml|md)$/.test(file) ? ruVersionLabels(lf) : lf;
   const next = file.endsWith('.html') ? normalized.replace(/[\t ]+$/gm, '') : normalized;
   let old = '';
   try { old = await readFile(filename, 'utf8'); } catch {}
-  if (old !== next) await writeFile(filename, next);
+  if (old === next) return;
+  // Some Windows indexers lock generated pages against truncation. Publish a complete file in one rename.
+  const temp = filename + '.' + process.pid + '.tmp';
+  try {
+    await writeFile(temp, next);
+    for (let attempt = 0; ; attempt++) {
+      try { await rename(temp, filename); break; }
+      catch (error) {
+        if (process.platform !== 'win32' || !['EBUSY', 'UNKNOWN', 'EPERM', 'EACCES'].includes(error.code) || attempt >= 6) throw error;
+        await new Promise(resolve => setTimeout(resolve, 100 * 2 ** attempt));
+      }
+    }
+  } catch (error) {
+    await unlink(temp).catch(() => {});
+    throw error;
+  }
 }
 const escape = text => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const config = JSON.parse(await read('content/seo-pages.json'));
@@ -96,13 +113,10 @@ config.guides.push({
   en: ['MLBB nickname and font generator | MLBB Boost', 'Create a Mobile Legends nickname by name, hero or style. Preview fonts and copy your favorite.', '']
 });
 const data = JSON.parse(await read('content/public-data.json'));
-// The two offers (scripts/offer-banners.mjs): the boost price and the world title before the season.
+// Rank calculator banners on content pages.
 const offerData = JSON.parse(await read('content/offer-banners.json'));
 const offers = offerKit({ publicData: data, offers: offerData });
 const heroBySlug = Object.fromEntries(heroesData.heroes.map(hero => [hero.slug, hero]));
-// Both offers on every catalog page and on the main pages (owner, 06.12.2026). The world title sits near the top:
-// a strip under a profile head, or the full block after the first part of a hub. The boost price takes the place of
-// the old price block, or closes the content. Pages that already are the price (calculator, prices, landings) get the world title only.
 function placeOffers(document, file, guide, lang) {
   const main = document.querySelector('main');
   if (!main) return;
@@ -111,25 +125,12 @@ function placeOffers(document, file, guide, lang) {
   const section = parts[0];
   const slug = parts[1]?.replace(/\.html$/, '');
   const hero = ['heroes', 'skins'].includes(section) && heroBySlug[slug] && offerData.heroes[slug] ? slug : null;
-  const names = hero && { en: heroBySlug[hero].en };
-  const world = strip => make(offers.world({ lang, hero, names, strip }));
-  const generated = node => { node.setAttribute('data-seo-generated', 'offers'); return node; };
   // Some pages stack full-width sections, each with its own .container: an offer placed between them gets one too.
   const contained = node => {
     if (!node.parentElement.closest('.container')) { const box = document.createElement('div'); box.className = 'container'; node.replaceWith(box); box.append(node); }
     return node;
   };
-  if (!guide) {
-    // Main pages are their own source: their offers carry data-seo-generated and are rebuilt every time.
-    if (file === 'index.html') {
-      const band = document.createElement('section'); band.className = 'offers-band';
-      const inner = document.createElement('div'); inner.className = 'container'; inner.append(world(false)); band.append(inner);
-      main.querySelector(':scope > section.hero')?.after(generated(band));
-    }
-    if (['prices.html', 'services.html'].includes(file)) main.querySelector(':scope > div.container')?.append(generated(world(false)));
-    return;
-  }
-  if (guide.kind === 'service') { main.querySelector('.lp-body')?.append(world(false)); return; }
+  if (!guide || guide.kind === 'service') return;
   const article = main.querySelector('article');
   if (!article) return;
   // 1. The price: every old price block becomes the new one, with the same link and title. A hero page names the hero.
@@ -155,15 +156,19 @@ function placeOffers(document, file, guide, lang) {
     if (faq) faq.before(block); else article.append(block);
     contained(block);
   }
-  // 2. The world title.
-  const after = (selector, strip = false) => { const anchor = main.querySelector(selector); if (anchor) { const block = world(strip); anchor.after(block); contained(block); } return Boolean(anchor); };
-  if (file === 'heroes/index.html') after('details.tier-method');
-  else if (article.querySelector('.list-page')) after('.list-page > section');
-  else if (['patches/index.html', 'patches/test/index.html'].includes(file)) after('.pt-servers');
-  else if (file === 'm8/index.html') after('#m8-live');
-  // The nickname tool: nothing between the tool and its results (owner, 29.11); both offers close the page.
-  else if (guide.kind === 'tool') { const block = world(false); main.querySelector('.bo').parentElement.after(block); contained(block); }
-  else after('article > header', true);
+  // Keep the entire interactive section together. Move the original link, preserving its calculator settings.
+  const banner = article.querySelector('aside.bo');
+  if (!banner) return;
+  const anchor = file === 'm8/index.html' ? article.querySelector('#m8-live')
+    : file === 'heroes/index.html' ? article.querySelector('details.tier-method')
+    : ['patches/index.html', 'patches/test/index.html'].includes(file) ? article.querySelector('#archive')
+    : null;
+  if (anchor) {
+    if (anchor.id === 'archive') anchor.before(banner);
+    else anchor.after(banner);
+    banner.dataset.offerPosition = anchor.id === 'archive' ? 'before-archive' : anchor.id ? 'after-schedule' : 'after-tier-list';
+    contained(banner);
+  }
 }
 const changedDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(data.checkedAt));
 const context = vm.createContext({ window: { MLBB_DICT: {} } });
@@ -538,13 +543,9 @@ function schema(document, file, lang, title, description, url) {
 const markdown = new TurndownService({ headingStyle: 'atx', bulletListMarker: '-', codeBlockStyle: 'fenced' });
 const rendered = [];
 const aboutTemplate = await read('about.html');
-for (const guide of config.guides) {
-  const { document } = parseHTML(aboutTemplate);
-  document.querySelector('main').innerHTML = guideArticle(guide, 'ru');
-  await save(guide.file, '<!DOCTYPE html>\n' + document.documentElement.outerHTML + '\n');
-}
+// The localized guide is rendered below. Never write temporary pages with the About title.
 for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
-  const source = await read(file);
+  const source = guideOf(file) ? aboutTemplate : await read(file);
   for (const lang of ['ru', 'en']) {
     const { document } = parseHTML(source);
     const navigation = document.querySelector('.nav-list');
@@ -714,9 +715,9 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       document.querySelector('link[rel="stylesheet"]')?.before(font);
     }
     document.querySelectorAll('link[href*="/styles/offers.css"], script[src*="/js/offers.js"]').forEach(node => node.remove());
-    if (document.querySelector('main .bo, main .wo')) {
-      const offerStyle = document.createElement('link'); offerStyle.rel = 'stylesheet'; offerStyle.href = '/styles/offers.css?v=1'; document.head.append(offerStyle);
-      const offerScript = document.createElement('script'); offerScript.src = '/js/offers.js?v=1'; offerScript.setAttribute('defer', ''); document.head.append(offerScript);
+    if (document.querySelector('main .bo')) {
+      const offerStyle = document.createElement('link'); offerStyle.rel = 'stylesheet'; offerStyle.href = '/styles/offers.css?v=2'; document.head.append(offerStyle);
+      const offerScript = document.createElement('script'); offerScript.src = '/js/offers.js?v=2'; offerScript.setAttribute('defer', ''); document.head.append(offerScript);
     }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();
     const interfaceStyle = document.createElement('link'); interfaceStyle.rel = 'stylesheet'; interfaceStyle.href = '/styles/ui.css?v=40'; document.head.append(interfaceStyle);
@@ -829,7 +830,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     const output = lang === 'en' ? 'en/' + file : file;
     await save(output, '<!DOCTYPE html>\n' + document.documentElement.outerHTML + '\n');
     const mainCopy = main.cloneNode(true);
-    mainCopy.querySelectorAll('script, style, .loader, #particles-js, .hero-gradient-overlay, .hero-character, .effects-toggle, .price-format-bar, .bo, .wo, .offers-band').forEach(el => el.remove());
+    mainCopy.querySelectorAll('script, style, .loader, #particles-js, .hero-gradient-overlay, .hero-character, .effects-toggle, .price-format-bar, .bo').forEach(el => el.remove());
     for (const anchor of mainCopy.querySelectorAll('a[href]')) anchor.href = new URL(anchor.getAttribute('href'), origin).href;
     const text = markdown.turndown(mainCopy.innerHTML).replace(/[\t ]+$/gm, '');
     await save(mdPath.slice(1), `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\ncanonical: ${canonical}\nlanguage: ${lang}\n---\n\n${text}\n`);

@@ -25,8 +25,6 @@ let M8_DATA = null;
 try { M8_DATA = JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'm8.json'), 'utf8')); } catch { /* the article still builds without it */ }
 let HEROES = [];
 try { HEROES = JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'heroes.json'), 'utf8')).heroes; } catch { /* drafts show without hero icons */ }
-// The two offers of the site (scripts/offer-banners.mjs): the boost price closes the article (and sits in the middle of
-// long reads), the world title before the season stands between them.
 const OFFERS = offerKit({
   publicData: JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'public-data.json'), 'utf8')),
   offers: JSON.parse(readFileSync(path.join(SITE_ROOT, 'content', 'offer-banners.json'), 'utf8'))
@@ -1543,13 +1541,13 @@ function renderCommonHead(locale = 'ru') {
   <link rel="stylesheet" href="/styles/ui.css?v=40">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">
-  <link rel="stylesheet" href="/styles/offers.css?v=1">`;
+  <link rel="stylesheet" href="/styles/offers.css?v=2">`;
 }
 
 function renderScripts() {
   return `
   <script defer src="/js/consent.js?v=37"></script>
-  <script defer src="/js/offers.js?v=1"></script>
+  <script defer src="/js/offers.js?v=2"></script>
   <script defer src="/js/news-language.js?v=1"></script>
   <script defer src="/js/news.js?v=9"></script>`;
 }
@@ -1691,7 +1689,6 @@ ${GENERATED_MARKER}
   ${renderNavigation('news', locale, languageTargets)}
   <main id="main-content">
     <header class="container journal-heading"><h1>${escapeHtml(indexCopy.heroLine)}</h1></header>
-    <div class="container">${OFFERS.world({ lang: locale, strip: true })}</div>
     <section class="news-feed-section" id="latest" data-news-feed data-page-size="${pageSize}">
       <div class="container">
         <div class="news-section-heading">
@@ -2059,8 +2056,6 @@ function renderBlock(block, locale = 'ru') {
         offer: block.offerId || 'article-end', position: 'article',
         linkAttrs: `data-news-cta data-cta-position="${escapeHtml(block.position)}"`
       });
-    case 'world':
-      return OFFERS.world({ lang: locale });
     default:
       throw new Error(`Неизвестный тип контент-блока: ${block.type}`);
   }
@@ -2142,18 +2137,6 @@ function renderArticle(post, { preview = false, locale = 'ru', related = [] } = 
       });
       if (inline.replaceEnd) footerOffer = null;
     }
-  }
-  // The world title before the season: before a section heading near the middle, as far as possible from the price offers
-  // (two blocks at least), so the two never share a screen. Not before the first section when there is a choice.
-  {
-    const offerAt = contents.map((block, index) => block.type === 'cta' ? index : -1).filter(index => index >= 0).concat(contents.length);
-    const distance = index => Math.min(...offerAt.map(at => index <= at ? at - index : index - at - 1));
-    const headings = contents.map((block, index) => block.type === 'heading' ? index : -1).filter(index => index > 0);
-    const later = headings.length > 1 ? headings.slice(1) : headings;
-    const middle = contents.length / 2;
-    const best = later.filter(index => distance(index) >= 2)
-      .sort((a, b) => distance(b) - distance(a) || Math.abs(a - middle) - Math.abs(b - middle))[0];
-    contents.splice(best ?? Math.max(1, Math.floor(middle)), 0, { type: 'world', id: 'world-offer' });
   }
   const tool = TOOLS[post.tool] || null;
   const toc = [...(tool ? tool.toc(locale) : []), ...post.blocks.filter((block) => block.type === 'heading')];

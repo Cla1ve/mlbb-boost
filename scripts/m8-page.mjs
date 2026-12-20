@@ -74,7 +74,7 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
     const id = m.id || `m${++serial}`;
     const side = key => { const info = team(key); return info ? { n: info.name, l: info.logo || '', c: CIS.has(key) ? 1 : 0 } : null; };
     payload[id] = {
-      st: stage, bo: m.bo, at: m.at, a: side(m.a), b: side(m.b), s: m.score, w: m.winner, note,
+      st: stage, bo: m.bo, at: m.at, day: dayOf(m), a: side(m.a), b: side(m.b), s: m.score, w: m.winner, note,
       g: (m.games || []).map(game => ({ w: game.w, len: game.len, vod: game.vod, p: game.picks.map(list => list.map(name => { const h = hero(name); return h ? [h.slug, en ? h.en : h.ru] : null; }).filter(Boolean)) }))
     };
     return id;
@@ -89,12 +89,12 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
   const box = (m, stage, note, format = 'time') => {
     const id = register(m, stage, note);
     const cis = CIS.has(m.a) || CIS.has(m.b);
-    const when = m.at ? `<time datetime="${m.at}" data-format="${format}">${format === 'time' ? clock(m.at) : `${shortDay(dayOf(m))}, ${clock(m.at)}`}</time>` : `<span>${t('Время уточняется', 'Time TBA')}</span>`;
-    return `<button type="button" class="mb${m.winner ? ' is-done' : ''}" data-match="${esc(id)}"${cis ? ' data-cis' : ''}${m.at ? ` data-at="${m.at}" data-bo="${m.bo}"` : ''}>
+    const when = m.at ? `<time datetime="${m.at}" data-format="${format}">${format === 'time' ? clock(m.at) : `${shortDay(dayOf(m))}, ${clock(m.at)}`}</time>` : `<span>${m.day ? shortDay(m.day) + ' · ' : ''}${t('Время уточняется', 'Time TBA')}</span>`;
+    return `<button type="button" class="mb${m.winner ? ' is-done' : ''}" data-match="${esc(id)}"${cis ? ' data-cis' : ''}${m.at ? ` data-at="${m.at}" data-bo="${m.bo}"` : m.day ? ` data-day="${m.day}"` : ''}>
       <span class="mb__meta">${when}<span>Bo${m.bo}</span></span>${side(m, 'a')}${side(m, 'b')}</button>`;
   };
 
-  const standings = (teams, matches) => {
+  const standings = (teams, matches, group = false) => {
     const table = new Map(teams.filter(Boolean).map(key => [key, { key, w: 0, l: 0, diff: 0 }]));
     for (const m of matches) {
       if (!m.winner) continue;
@@ -104,7 +104,15 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
       if (table.has(win)) { table.get(win).w++; table.get(win).diff += margin; }
       if (table.has(loss)) { table.get(loss).l++; table.get(loss).diff -= margin; }
     }
-    return [...table.values()].sort((a, b) => b.w - a.w || a.l - b.l || b.diff - a.diff);
+    // Wild Card: points, then points in the mini-league of tied teams, then game difference.
+    if (group) {
+      for (const row of table.values()) row.h2h = 0;
+      for (const m of matches) {
+        const a = table.get(m.a), b = table.get(m.b);
+        if (m.winner && a && b && a.w === b.w) (m.winner === 1 ? a : b).h2h++;
+      }
+    }
+    return [...table.values()].sort((a, b) => b.w - a.w || (group ? b.h2h - a.h2h : a.l - b.l) || b.diff - a.diff);
   };
   const tableHTML = (caption, rows, slots, mark, placeholder = () => t('Не определена', 'TBD')) => {
     const body = rows.map((item, i) => {
@@ -145,32 +153,42 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
   const ko = Object.fromEntries((data.knockout?.rounds || []).map(r => [r.round, r.matches]));
   const swissRounds = data.swiss.rounds;
   const allDays = list => list.map(m => dayOf(m)).filter(Boolean).sort();
-  const span = list => { const d = allDays(list); return d.length ? [d[0], d.at(-1)] : [null, null]; };
+  const stageInfo = list => {
+    const days = allDays(list);
+    const firstDay = list.filter(m => dayOf(m) === days[0]);
+    const begins = firstDay.length && firstDay.every(m => m.at) ? Math.min(...firstDay.map(m => Date.parse(m.at))) : null;
+    return { dates: [days[0], days.at(-1)], begins, done: !!list.length && list.every(m => m.winner), started: list.some(m => m.winner || m.score) };
+  };
   const wcMatches = [...groups.flatMap(g => g.matches), ...wcRounds.flatMap(r => r.matches)];
   const swissMatches = swissRounds.flatMap(r => r.matches);
   const koMatches = Object.entries(ko).filter(([round]) => round !== 'grand-final').flatMap(([, list]) => list);
   const gf = ko['grand-final']?.[0] || null;
   const steps = [
-    { id: 'wildcard', title: 'Wild Card', place: t('Бангкок', 'Bangkok'), dates: span(wcMatches) },
-    { id: 'swiss', title: t('Швейцарская система', 'Swiss stage'), place: t('Стамбул', 'Istanbul'), dates: span(swissMatches) },
-    { id: 'playoffs', title: t('Плей-офф', 'Playoffs'), place: t('Стамбул', 'Istanbul'), dates: span(koMatches) },
-    { id: 'final', title: t('Гранд-финал', 'Grand final'), place: 'Ora Arena', dates: span(gf ? [gf] : []) }
+    { id: 'wildcard', title: 'Wild Card', place: t('Бангкок', 'Bangkok'), ...stageInfo(wcMatches) },
+    { id: 'swiss', title: t('Швейцарская система', 'Swiss stage'), place: t('Стамбул', 'Istanbul'), ...stageInfo(swissMatches) },
+    { id: 'playoffs', title: t('Плей-офф', 'Playoffs'), place: t('Стамбул', 'Istanbul'), ...stageInfo(koMatches) },
+    { id: 'final', title: t('Гранд-финал', 'Grand final'), place: 'Ora Arena', ...stageInfo(gf ? [gf] : []) }
   ];
 
   // Wild Card
   const legend = items => `<ul class="m8-legend">${items.map(([state, text]) => `<li data-state="${state}">${text}</li>`).join('')}</ul>`;
   const wcTeams = data.participants.wildcard;
+  const promoted = wcTeams.filter(entry => data.swiss.teams.includes(entry.name.toLowerCase()))
+    .map(entry => team(entry.name.toLowerCase()).name);
+  const qualifiers = steps[0].done && promoted.length === 3
+    ? `<p class="m8-lead">${t('Из Wild Card в Swiss прошли', 'Qualified for the Swiss stage via the Wild Card')} ${esc(promoted.join(', '))}.</p>` : '';
   const waiting = wcTeams.map(entry => {
     const key = entry.name.toLowerCase(), info = entry.name ? team(key) : null;
     return `<li class="chip${info ? '' : ' is-tbd'}"${CIS.has(key) ? ' data-cis' : ''}>${logo(info, 22)}<span>${info ? esc(info.name) : t(`${entry.place}-е место ${ROUTES[entry.route] || ''}`, `${ROUTES[entry.route] || ''} place ${entry.place}`)}</span>${CIS.has(key) ? `<i class="cis">${t('СНГ', 'CIS')}</i>` : ''}</li>`;
   }).join('');
   const groupNote = t('Соперников определит жеребьёвка групп 14 декабря.', 'The group draw on December 14 decides the opponents.');
   const groupTables = groups.map(g => {
-    const rows = standings(g.teams, g.matches);
+    const rows = standings(g.teams, g.matches, true);
     const finished = g.matches.length && g.matches.every(m => m.winner);
     return `<div class="m8-card">${tableHTML(t(`Группа ${g.name}`, `Group ${g.name}`), rows, Math.max(5, g.teams.length), (_, i) => finished ? (i === 0 ? 'through' : i < 3 ? 'playoff' : 'out') : '')}</div>`;
   }).join('');
   const wildcard = `
+    ${qualifiers}
     ${legend([['through', t('1-е место: сразу в Swiss', '1st: straight to the Swiss stage')], ['playoff', t('2–3-е: плей-офф Wild Card', '2nd–3rd: Wild Card playoffs')], ['out', t('4–5-е: вылет', '4th–5th: out')]])}
     ${drawn ? '' : `<p class="m8-await">${groupNote}</p>`}
     ${drawn ? `<div class="m8-grid2">${groupTables}</div>` : ''}
@@ -179,6 +197,7 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
     ${bracket(wcRounds.map((r, i) => ({ title: ROUND[r.round] || r.round, matches: r.matches, join: i === 0 ? 'pair' : 'straight', stage: `Wild Card, ${(ROUND[r.round] || '').toLowerCase()}`, note: t('Сюда выйдут 2-е и 3-е места групп.', 'Second and third places of the groups play here.') })), 2)}` : ''}`;
 
   // Swiss
+  const active = steps.find(s => !s.done) || steps.at(-1);
   const swissTeams = data.swiss.teams.filter(Boolean);
   const swissRows = standings(swissTeams, swissMatches);
   const recordOf = r => r.record || (r.round === 1 ? '0-0' : r.round === 5 ? '2-2' : '');
@@ -190,6 +209,7 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
     return `<div class="sw-col"><h4>${t(`Раунд ${n}`, `Round ${n}`)}<span>${[...new Set(bo)].map(b => `Bo${b}`).join(', ')}</span></h4>${lists.map(r => `<div class="sw-group"><p>${recordOf(r).replace('-', '–')}</p>${r.matches.map(m => box(m, t(`Swiss, раунд ${n}`, `Swiss, round ${n}`), note, 'datetime')).join('')}</div>`).join('')}</div>`;
   }).join('');
   const swiss = `
+    ${qualifiers}
     ${legend([['through', t('3 победы: плей-офф', '3 wins: playoffs')], ['out', t('3 поражения: вылет', '3 losses: out')]])}
     <div class="sw-board" tabindex="0" aria-label="${t('Раунды Swiss', 'Swiss rounds')}">${swissCols}</div>
     ${swissMatches.some(m => m.a || m.b) ? `<h3>${t('Положение команд', 'Standings')}</h3>
@@ -205,12 +225,14 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
   // Grand final
   const champion = gf?.winner ? team(gf.winner === 1 ? gf.a : gf.b) : null;
   const finalSide = key => { const info = team(key); return `<div class="gf-team${info ? '' : ' is-tbd'}">${logo(info, 72)}<b>${info ? esc(info.name) : t('Не определена', 'TBD')}</b></div>`; };
+  const finalMatch = gf && { ...gf, id: gf.id || 'm8-grand-final' };
   const final = gf ? `<p class="m8-lead">${t('Победитель верхней сетки против победителя нижней, до четырёх побед.', 'The upper bracket winner meets the lower bracket winner, best of seven.')}</p>
     <div class="gf">
       ${champion ? `<p class="gf-champ">${t('Чемпион M8', 'M8 champion')}: ${esc(champion.name)}</p>` : ''}
       <div class="gf-row">${finalSide(gf.a)}<div class="gf-score">${gf.score ? `${gf.score[0]}<span>:</span>${gf.score[1]}` : '<span>vs</span>'}</div>${finalSide(gf.b)}</div>
-      <p class="gf-when">${gf.at ? `<time datetime="${gf.at}" data-format="full">${dayTitle(dayOf(gf))}, ${clock(gf.at)}</time>` : ''}<span>Ora Arena, ${t('Стамбул', 'Istanbul')}</span><span>Bo${gf.bo}</span></p>
-      <button type="button" class="btn-ghost" data-match="${esc(register(gf, t('Гранд-финал', 'Grand final'), t('Победители верхней и нижней сетки.', 'The upper and lower bracket winners.')))}">${t('Подробнее о матче', 'Match details')}</button>
+      <p class="gf-when">${gf.at ? `<time datetime="${gf.at}" data-format="full">${dayTitle(dayOf(gf))}, ${clock(gf.at)}</time>` : gf.day ? dayTitle(gf.day) : ''}<span>Ora Arena, ${t('Стамбул', 'Istanbul')}</span><span>Bo${gf.bo}</span></p>
+      <template data-m8-final>${box(finalMatch, t('Гранд-финал', 'Grand final'), t('Победители верхней и нижней сетки.', 'The upper and lower bracket winners.'), 'datetime')}</template>
+      <button type="button" class="btn-ghost" data-match="${esc(finalMatch.id)}">${t('Подробнее о матче', 'Match details')}</button>
     </div>` : '';
 
   // Teams
@@ -228,18 +250,18 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
   const panels = [
     ['wildcard', wildcard], ['swiss', swiss], ['playoffs', playoffs], ['final', final]
   ];
-  const updated = new Date(Date.parse(data.updated) + 3 * 3600e3);
-  const updatedText = en ? `${MONTHS.en[updated.getUTCMonth()]} ${updated.getUTCDate()}, ${updated.toISOString().slice(11, 16)} Moscow time` : `${updated.getUTCDate()} ${MONTHS.ru[updated.getUTCMonth()]} в ${updated.toISOString().slice(11, 16)} по Москве`;
   const first = [...wcMatches, ...swissMatches].filter(m => m.at).sort((a, b) => Date.parse(a.at) - Date.parse(b.at))[0];
-  const startText = champion ? t(`Чемпион M8: ${champion.name}`, `M8 champion: ${champion.name}`) : first ? t(`Старт ${range(dayOf(first))}`, `Starts ${range(dayOf(first))}`) : 'M8';
+  const startText = champion ? t(`Чемпион M8: ${champion.name}`, `M8 champion: ${champion.name}`) : steps[0].done && !steps[1].started && steps[1].dates[0]
+    ? t(`Swiss — ${range(steps[1].dates[0])}`, `Swiss stage — ${range(steps[1].dates[0])}`)
+    : steps[0].started ? t('Матчи M8', 'M8 matches') : first ? t(`Старт ${range(dayOf(first))}`, `Starts ${range(dayOf(first))}`) : 'M8';
 
   // Structured data: the event itself, so search can show dates, place and teams.
-  const lastDay = gf?.at || [...koMatches, ...swissMatches].map(m => m.at).filter(Boolean).sort().at(-1) || first?.at;
+  const lastDay = data.end || gf?.day || gf?.at || [...koMatches, ...swissMatches].map(m => m.at).filter(Boolean).sort().at(-1) || first?.at;
   const eventLd = first ? {
     "@context": "https://schema.org", "@type": "SportsEvent", name: "M8 World Championship (Mobile Legends: Bang Bang)",
     url: `https://boostmlbb.ru${en ? "/en" : ""}${pageUrl || '/news/m8-istanbul-world-road/'}`, startDate: first.at, endDate: lastDay, sport: "Mobile Legends: Bang Bang",
     eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
-    location: [{ "@type": "Place", name: "ICONSIAM", address: { "@type": "PostalAddress", addressLocality: "Bangkok", addressCountry: "TH" } }, { "@type": "Place", name: "Ora Arena", address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" } }],
+    location: [{ "@type": "Place", name: "ICONSIAM", address: { "@type": "PostalAddress", addressLocality: "Bangkok", addressCountry: "TH" } }, { "@type": "Place", name: "ESA Arena", address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" } }, { "@type": "Place", name: "Ora Arena", address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" } }],
     organizer: { "@type": "Organization", name: "MOONTON", url: "https://en.moonton.com/" },
     competitor: [...data.participants.swiss, ...data.participants.wildcard].filter(e => e.name).map(e => ({ "@type": "SportsTeam", name: team(e.name.toLowerCase()).name })),
     ...(champion ? { winner: { "@type": "SportsTeam", name: champion.name } } : {})
@@ -255,7 +277,7 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
     </div>
     <div class="m8-stages" id="m8-stages">
       <h2 class="arena-sr">${t('Расписание, сетка и результаты M8', 'M8 schedule, bracket and results')}</h2>
-      <div class="m8-steps" role="tablist" aria-label="${t('Этапы M8', 'M8 stages')}">${steps.map((s, i) => `<button type="button" role="tab" id="m8-tab-${s.id}" aria-controls="m8-${s.id}" aria-selected="${i === 0}"${s.dates[0] ? ` data-from="${s.dates[0]}" data-to="${s.dates[1]}"` : ''}><span class="m8-step__dot" aria-hidden="true">${i + 1}</span><span class="m8-step__text"><b>${s.title}</b><span>${range(...s.dates)}</span><em data-m8-state></em></span></button>`).join('')}</div>
+      <div class="m8-steps" role="tablist" aria-label="${t('Этапы M8', 'M8 stages')}">${steps.map((s, i) => `<button type="button" role="tab" id="m8-tab-${s.id}" aria-controls="m8-${s.id}" aria-selected="${s === active}"${s.begins ? ` data-begins="${s.begins}"` : ''}${s.done ? ' data-finished' : s.started ? ' data-started' : ''}${s.dates[0] ? ` data-from="${s.dates[0]}" data-to="${s.dates[1]}"` : ''}><span class="m8-step__dot" aria-hidden="true">${i + 1}</span><span class="m8-step__text"><b>${s.title}</b><span>${range(...s.dates)}</span><em data-m8-state>${s.done ? t('Завершён', 'Finished') : ''}</em></span></button>`).join('')}</div>
       ${panels.map(([id, html]) => `<div class="m8-panel" id="m8-${id}" role="tabpanel" aria-labelledby="m8-tab-${id}" tabindex="-1">${html}</div>`).join('\n')}
     </div>
     <section class="m8-teams" id="m8-teams">
@@ -263,11 +285,12 @@ export function renderM8(data, locale, heroes = [], { teamHref = null, pageUrl =
       <h3>${t('Сразу в Swiss', 'Straight to the Swiss stage')}<span>${data.participants.swiss.length}</span></h3><ul class="tcs">${data.participants.swiss.map(teamCard).join('')}</ul>
       <h3>${t('Начинают с Wild Card', 'Starting in the Wild Card')}<span>${wcTeams.length}</span></h3><ul class="tcs">${wcTeams.map(teamCard).join('')}</ul>
     </section>
+    <p class="esports-note"><a href="${esc(data.source)}" rel="noopener" target="_blank">Liquipedia</a> (<a href="https://liquipedia.net/mobilelegends/Liquipedia:Copyrights" rel="noopener" target="_blank">CC BY-SA</a>)</p>
     <dialog class="m8-dialog" data-m8-dialog aria-labelledby="m8-dialog-title"><div class="m8-dialog__body"></div></dialog>
     <script type="application/json" data-m8-json>${JSON.stringify({ matches: payload, watch: streams.map(s => [s.kind, STREAM_NAMES[s.kind], s.url, svg(ICONS[s.kind])]) }).replace(/</g, '\\u003c')}</script>
   </section>
-  ${eventLd && ldInline ? `<script type="application/ld+json">${JSON.stringify(eventLd).replace(/</g, '\u003c')}</script>` : ''}
-  <script src="/js/m8.js?v=8" defer></script>`;
+  ${eventLd && ldInline ? `<script type="application/ld+json">${JSON.stringify(eventLd).replace(/</g, '\\u003c')}</script>` : ''}
+  <script src="/js/m8.js?v=9" defer></script>`;
 }
 // The same event object for pages whose structured data is collected by the site build (site-build.mjs removes inline JSON-LD).
 export function m8EventLd(data, locale, pageUrl) {

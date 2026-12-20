@@ -94,6 +94,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/bigetron-by-vitality.webp)[Bigetron by Vitality](https://boostmlbb.ru/en/m8/bigetron-by-vitality.html)
@@ -256,7 +258,7 @@ JWen (exp lane), Sepat (exp lane), Dolynn (jungle), NovaXcobar (roam).
 
 When does Team Rey play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against Bigetron by Vitality on January 3, time TBA.
 
 How did Team Rey qualify for M8?
 

@@ -15,7 +15,7 @@ Europe · Turkey
 
 At M8
 
-Wild Card from December 17
+Swiss stage from January 3
 
 Qualified
 
@@ -141,6 +141,8 @@ Wild Card final
 ![](/images/esports/teams/saigon-phantom.webp)[Saigon Phantom](https://boostmlbb.ru/en/m8/saigon-phantom.html)
 
 3:0
+
+January 3, time TBA
 
 Swiss, round 1
 
@@ -280,7 +282,7 @@ Ekşi (exp lane), Kazue (jungle), Saiki (mid), Rx (gold lane), Ranque (gold lane
 
 When does FUT Esports play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next match against Selangor Red Giants on January 3, time TBA.
 
 How did FUT Esports qualify for M8?
 

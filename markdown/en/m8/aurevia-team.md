@@ -15,7 +15,7 @@ CIS · Russia
 
 At M8
 
-Wild Card from December 17
+Swiss stage from January 3
 
 Qualified
 
@@ -134,6 +134,8 @@ Wild Card, group B
 
 1:0
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/aurora-gaming.webp)[Aurora Gaming](https://boostmlbb.ru/en/m8/aurora-gaming.html)
@@ -230,7 +232,7 @@ BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka 
 
 When does Aurevia Team play at M8?
 
-From the Wild Card in Bangkok, starting December 17, 2026.
+Next match against Aurora Gaming on January 3, time TBA.
 
 How did Aurevia Team qualify for M8?
 

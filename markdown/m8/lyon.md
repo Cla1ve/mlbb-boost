@@ -15,7 +15,7 @@ language: ru
 
 На M8
 
-Wild Card с 17 декабря
+Выбыла из турнира
 
 Путь на M8
 
@@ -33,7 +33,7 @@ MCT Americas, 2-е место
 
     Rosevelt Zuniga · Канада
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 2")[![Бартс](/images/heroes/barats.webp)](https://boostmlbb.ru/heroes/barats.html "Бартс: 2")
 
@@ -43,7 +43,7 @@ MCT Americas, 2-е место
 
     Carlos Ortega Vega · Соединенные Штаты
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
     [![Су Ё](/images/heroes/suyou.webp)](https://boostmlbb.ru/heroes/suyou.html "Су Ё: 1")[![Ли Сун-Син](/images/heroes/yi-sun-shin.webp)](https://boostmlbb.ru/heroes/yi-sun-shin.html "Ли Сун-Син: 1")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")
 
@@ -53,7 +53,7 @@ MCT Americas, 2-е место
 
     Канада
 
-    В команде с октябрь 2026
+    В команде с октября 2026
 
     [![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Ив](/images/heroes/yve.webp)](https://boostmlbb.ru/heroes/yve.html "Ив: 1")
 
@@ -63,7 +63,7 @@ MCT Americas, 2-е место
 
     Kisler Ganash Ayso Esperanza · Соединенные Штаты
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -71,7 +71,7 @@ MCT Americas, 2-е место
 
     Mark Joshua Cabansag · Соединенные Штаты
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -79,7 +79,7 @@ MCT Americas, 2-е место
 
     Donn Joshua Camacho Palado · Соединенные Штаты
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -87,7 +87,7 @@ MCT Americas, 2-е место
 
     Zidric Ibrahim Capili Beltran · Соединенные Штаты
 
-    В команде с сентябрь 2026
+    В команде с сентября 2026
 
 
 ## Матчи на M8

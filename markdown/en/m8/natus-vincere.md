@@ -90,6 +90,8 @@ Opponent
 
 Score
 
+January 3, time TBA
+
 Swiss, round 1
 
 ![](/images/esports/teams/dreammax-e-sports.webp)[DreamMax e-Sports](https://boostmlbb.ru/en/m8/dreammax-e-sports.html)
@@ -216,7 +218,7 @@ Karss (exp lane), Febbb (exp lane), Joshua (jungle), Jiizee (mid), Zeonn (gold l
 
 When does Natus Vincere play at M8?
 
-From the Swiss stage in Istanbul, starting January 3, 2027.
+Next match against DreamMax e-Sports on January 3, time TBA.
 
 How did Natus Vincere qualify for M8?
 

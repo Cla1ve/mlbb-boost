@@ -33,7 +33,7 @@ MPL Indonesia S18, чемпион
 
     Dylont Ananda Setya Huraihira · Индонезия
 
-    В команде с август 2025
+    В команде с августа 2025
 
     [![Уранус](/images/heroes/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html "Уранус: 10")[![Фрейя](/images/heroes/freya.webp)](https://boostmlbb.ru/heroes/freya.html "Фрейя: 8")[![Фовиус](/images/heroes/phoveus.webp)](https://boostmlbb.ru/heroes/phoveus.html "Фовиус: 7")
 
@@ -43,7 +43,7 @@ MPL Indonesia S18, чемпион
 
     Manuel Simbolon · Индонезия
 
-    В команде с август 2025
+    В команде с августа 2025
 
     [![Нолан](/images/heroes/nolan.webp)](https://boostmlbb.ru/heroes/nolan.html "Нолан: 21")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 12")[![Аулус](/images/heroes/aulus.webp)](https://boostmlbb.ru/heroes/aulus.html "Аулус: 9")
 
@@ -53,7 +53,7 @@ MPL Indonesia S18, чемпион
 
     Marcel Juan Moreno Sinulingga · Индонезия
 
-    В команде с июль 2022
+    В команде с июля 2022
 
     [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 18")[![Новария](/images/heroes/novaria.webp)](https://boostmlbb.ru/heroes/novaria.html "Новария: 9")[![Чжусинь](/images/heroes/zhuxin.webp)](https://boostmlbb.ru/heroes/zhuxin.html "Чжусинь: 9")
 
@@ -63,7 +63,7 @@ MPL Indonesia S18, чемпион
 
     Eman Llanda Sangco · Филиппины
 
-    В команде с февраль 2024
+    В команде с февраля 2024
 
     [![Чичи](/images/heroes/cici.webp)](https://boostmlbb.ru/heroes/cici.html "Чичи: 13")[![Чу](/images/heroes/chou.webp)](https://boostmlbb.ru/heroes/chou.html "Чу: 9")[![Клауд](/images/heroes/claude.webp)](https://boostmlbb.ru/heroes/claude.html "Клауд: 8")
 
@@ -73,7 +73,7 @@ MPL Indonesia S18, чемпион
 
     Muhammad Arifin Hikmatullah · Индонезия
 
-    В команде с апрель 2025
+    В команде с апреля 2025
 
     [![Глу](/images/heroes/gloo.webp)](https://boostmlbb.ru/heroes/gloo.html "Глу: 15")[![Марсель](/images/heroes/marcel.webp)](https://boostmlbb.ru/heroes/marcel.html "Марсель: 9")[![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 9")
 
@@ -87,6 +87,8 @@ MPL Indonesia S18, чемпион
 Соперник
 
 Счёт
+
+3 января, время уточняется
 
 Swiss, раунд 1
 
@@ -254,7 +256,7 @@ Shogun (линия опыта), Nnael (лес), Moreno (мид), EMANN (лини
 
 Когда Bigetron by Vitality играет на M8?
 
-Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.
+Следующий матч против Team Rey — 3 января, время уточняется.
 
 Как Bigetron by Vitality попала на M8?
 

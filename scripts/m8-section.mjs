@@ -5,7 +5,7 @@ import { renderM8, heroResolver, m8EventLd } from './m8-page.mjs';
 
 const esc = text => String(text ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const MONTHS = { ru: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'], en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
-const MONTHS_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
+
 const CIS = new Set(['team spirit', 'aurevia team', 'team yandex']);
 // How Russian speakers write the names in search ("тим спирит млбб").
 const RU_ALIAS = { 'team spirit': 'Тим Спирит', 'team yandex': 'Тим Яндекс', 'aurevia team': 'Ауревия', 'natus vincere': 'НАВИ', 'team falcons': 'Фалконс', 'team falcons ph': 'Фалконс', 'aurora gaming': 'Аврора', 'aurora gaming ph': 'Аврора' };
@@ -37,7 +37,7 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
   const msk = iso => new Date(Date.parse(iso) + 3 * 3600e3);
   const dayText = (iso, lang) => { const d = msk(iso); return lang === 'en' ? `${MONTHS.en[d.getUTCMonth()]} ${d.getUTCDate()}` : `${d.getUTCDate()} ${MONTHS.ru[d.getUTCMonth()]}`; };
   const clock = iso => msk(iso).toISOString().slice(11, 16);
-  const monthYear = (date, lang) => { const [y, m] = String(date).split('-').map(Number); return m ? (lang === 'en' ? `${MONTHS.en[m - 1]} ${y}` : `${MONTHS_NOM[m - 1]} ${y}`) : String(y || ''); };
+  const monthYear = (date, lang) => { const [y, m] = String(date).split('-').map(Number); return m ? (lang === 'en' ? `${MONTHS.en[m - 1]} ${y}` : `${MONTHS.ru[m - 1]} ${y}`) : String(y || ''); };
   const logo = (team, size) => team?.logo ? `<img class="tl" src="${team.logo}" width="${size}" height="${size}" alt="" loading="lazy" decoding="async" style="--s:${size}px">` : `<span class="tl tl--empty" style="--s:${size}px" aria-hidden="true"></span>`;
   const heroChip = (hero, lang, note = '') => `<a class="ehero" href="/heroes/${hero.slug}.html"><img src="/images/heroes/${hero.slug}.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><span><b>${esc(lang === 'en' ? hero.en : hero.ru)}</b>${note ? `<small>${note}</small>` : ''}</span></a>`;
   const cta = lang => `<aside class="hero-cta esports-cta"><div><strong>${lang === 'en' ? 'How much is a boost to Immortal?' : 'Сколько стоит дойти до Бессмертного?'}</strong><span>${lang === 'en' ? 'Pick your rank now: the calculator shows the price right away.' : 'Укажите ранг сейчас — калькулятор сразу покажет цену.'}</span></div><a class="calc-btn" href="/order.html?type=standard&amp;to=immortal&amp;ts=100" data-rank-offer="m8"><img src="/images/ranks/Mythical_Immortal.webp" width="32" height="32" alt="" loading="lazy" decoding="async">${lang === 'en' ? 'Calculate price' : 'Рассчитать цену'}</a></aside>`;
@@ -49,9 +49,12 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
     ...(m8.wildcard.bracket?.rounds || []).flatMap(r => r.matches.map(m => ({ m, stage: ROUND[r.round] || [r.round, r.round] }))),
     ...m8.swiss.rounds.flatMap(r => r.matches.map(m => ({ m, stage: [`Swiss, раунд ${r.round}`, `Swiss, round ${r.round}`] }))),
     ...(m8.knockout?.rounds || []).flatMap(r => r.matches.map(m => ({ m, stage: ROUND[r.round] || [r.round, r.round] })))
-  ].filter(entry => entry.m.at || entry.m.day);
-  const games = allMatches.flatMap(({ m }) => (m.games || []).map(game => ({ ...game, a: m.a, b: m.b })));
-  const firstAt = allMatches.map(entry => entry.m.at).filter(Boolean).sort()[0];
+  ];
+  const games = allMatches.flatMap(({ m }) => (m.games || []).filter(game => game.w).map(game => ({ ...game, a: m.a, b: m.b })));
+  const swissMatches = m8.swiss.rounds.flatMap(r => r.matches);
+  const swissStart = swissMatches.map(m => m.at || m.day).filter(Boolean).sort()[0];
+  const wildMatches = [...m8.wildcard.groups.flatMap(g => g.matches), ...(m8.wildcard.bracket?.rounds || []).flatMap(r => r.matches)];
+  const wildDone = wildMatches.length > 0 && wildMatches.every(m => m.winner);
   const gf = (m8.knockout?.rounds || []).find(r => r.round === 'grand-final')?.matches[0];
   const champion = gf?.winner ? keyOf(gf.winner === 1 ? gf.a : gf.b) : '';
 
@@ -83,12 +86,38 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
     return { w, l };
   };
 
+  // A gap before the next draw is not elimination. Use Swiss records and knockout losses.
+  const teamStatus = key => {
+    const plays = m => m.a === key || m.b === key;
+    const won = m => m.winner && (m.winner === 1 ? m.a : m.b) === key;
+    const lost = m => m.winner && plays(m) && !won(m);
+    const swiss = swissMatches.filter(plays);
+    const inSwiss = swiss.length > 0 || m8.swiss.teams.includes(key) || teams[key].start === 'swiss';
+    const rounds = m8.knockout?.rounds || [];
+    const inPlayoffs = swiss.filter(won).length >= 3 || rounds.some(r => r.matches.some(plays));
+    const eliminated = rounds.some(r => r.round.startsWith('lb-') && r.matches.some(lost));
+    const out = !!(champion && champion !== key) || eliminated || swiss.filter(lost).length >= 3
+      || (wildDone && !inSwiss && m8.swiss.teams.length === 16);
+    const label = lang => {
+      const en = lang === 'en';
+      if (champion === key) return en ? 'M8 champion' : 'Чемпион M8';
+      if (gf && plays(gf)) return champion ? (en ? 'Runner-up' : 'Второе место') : (en ? 'Grand final' : 'Гранд-финал');
+      if (out) return en ? 'Eliminated' : 'Выбыла из турнира';
+      if (inPlayoffs) return en ? 'Playoffs' : 'Плей-офф';
+      if (!inSwiss) return 'Wild Card';
+      if (swiss.some(m => m.winner) || !swissStart) return en ? 'Swiss stage' : 'Swiss-стадия';
+      const date = dayText(swissStart, lang);
+      return en ? `Swiss stage from ${date}` : `Swiss-стадия с ${date}`;
+    };
+    return { out, label };
+  };
+
   // ---------- team pages ----------
   const teamKeys = Object.keys(teams);
   const teamPages = teamKeys.map(key => {
     const team = teams[key];
     const alias = RU_ALIAS[key];
-    const matches = allMatches.filter(({ m }) => keyOf(m.a) === key || keyOf(m.b) === key).sort((x, y) => Date.parse(x.m.at || x.m.day) - Date.parse(y.m.at || y.m.day));
+    const matches = allMatches.filter(({ m }) => keyOf(m.a) === key || keyOf(m.b) === key).sort((x, y) => (Date.parse(x.m.at || x.m.day) || Infinity) - (Date.parse(y.m.at || y.m.day) || Infinity));
     const atM8 = m8Drafts(key);
     const qual = qualifierDrafts(team);
     const heroesM8 = pool(atM8), heroesQual = pool(qual);
@@ -99,15 +128,9 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
     const { w, l } = record(key);
     const roster = (team.roster || []).filter(player => player.nick);
     const players = roster.filter(player => POSITION_SLOT[player.position.toLowerCase().replace(/\s*\(.*\)$/, '')] !== undefined);
-    const next = matches.find(({ m }) => !m.winner && m.at);
-    const out = !champion && matches.length && !next && matches.every(({ m }) => m.winner) && matches.at(-1);
+    const { out, label: status } = teamStatus(key);
+    const next = matches.find(({ m }) => !m.winner);
     const titles = (team.achievements || []).filter(row => PLACE(row.place) === 1);
-    const status = lang => {
-      const en = lang === 'en';
-      if (champion === key) return en ? 'M8 champion' : 'Чемпион M8';
-      if (team.start === 'swiss') return en ? `Swiss stage from ${dayText('2027-01-03T10:00:00Z', 'en')}` : 'Swiss-стадия с 3 января';
-      return en ? `Wild Card from ${dayText(firstAt || '2026-12-17T06:00:00Z', 'en')}` : `Wild Card с ${dayText(firstAt || '2026-12-17T06:00:00Z', 'ru')}`;
-    };
     const name = team.name;
     const head = lang => {
       const en = lang === 'en';
@@ -154,11 +177,11 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
         const oppTeam = teams[opp] || m8.teams[opp];
         const score = m.score ? (home ? `${m.score[0]}:${m.score[1]}` : `${m.score[1]}:${m.score[0]}`) : '';
         const result = m.winner ? ((m.winner === 1) === home ? 'win' : 'loss') : '';
-        return `<tr${result ? ` data-result="${result}"` : ''}><td>${m.at ? `<time datetime="${m.at}">${dayText(m.at, lang)}, ${clock(m.at)}</time>` : ''}</td><td>${esc(stage[en ? 1 : 0])}</td><td><span class="vs">${logo(oppTeam, 22)}${teams[opp] ? `<a href="${teamUrl(opp)}">${esc(oppTeam.name)}</a>` : esc(oppTeam?.name || t('Не определена', 'TBD'))}</span></td><td class="score">${score || `Bo${m.bo}`}</td></tr>`;
+        return `<tr${result ? ` data-result="${result}"` : ''}><td>${m.at || m.day ? `<time datetime="${m.at || m.day}">${dayText(m.at || m.day, lang)}, ${m.at ? clock(m.at) : t('время уточняется', 'time TBA')}</time>` : t('Дата уточняется', 'Date TBA')}</td><td>${esc(stage[en ? 1 : 0])}</td><td><span class="vs">${logo(oppTeam, 22)}${teams[opp] ? `<a href="${teamUrl(opp)}">${esc(oppTeam.name)}</a>` : esc(oppTeam?.name || t('Не определена', 'TBD'))}</span></td><td class="score">${score || `Bo${m.bo}`}</td></tr>`;
       }).join('');
       blocks.push(`<section class="esports-block" id="matches"><h2>${t('Матчи на M8', 'M8 matches')}</h2>${matchRows
         ? `<div class="etable-wrap"><table class="etable"><thead><tr><th scope="col">${t('Когда (МСК)', 'When (Moscow)')}</th><th scope="col">${t('Стадия', 'Stage')}</th><th scope="col">${t('Соперник', 'Opponent')}</th><th scope="col">${t('Счёт', 'Score')}</th></tr></thead><tbody>${matchRows}</tbody></table></div>`
-        : `<p class="esports-note">${team.start === 'swiss' ? t('Команда начинает со Swiss-стадии в Стамбуле 3 января. Пары первого раунда определит жеребьёвка — матчи появятся здесь сами.', 'The team starts in the Swiss stage in Istanbul on January 3. A draw sets the first round, the matches will appear here.') : t('Команда начинает с Wild Card в Бангкоке 17 декабря. Соперников по группе определит жеребьёвка 14 декабря — матчи появятся здесь сами.', 'The team starts in the Wild Card in Bangkok on December 17. The group draw on December 14 decides the opponents.')}</p>`}
+        : `<p class="esports-note">${t('Расписание матчей уточняется.', 'Match schedule to be announced.')}</p>`}
         <p class="esports-more"><a href="/m8/#m8-stages">${t('Вся сетка и расписание M8', 'Full M8 bracket and schedule')}</a></p></section>`);
       if (usePool.total.length) {
         const lanes = SLOTS.map((slot, i) => {
@@ -187,13 +210,17 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
       const rosterText = main.map(player => `${player.nick} (${(POSITION[player.position.toLowerCase().replace(/\s*\(.*\)$/, '')] || [player.position, player.position])[en ? 1 : 0].toLowerCase()})`).join(', ');
       const nextMatch = next ? next.m : null;
       const opp = nextMatch ? (keyOf(nextMatch.a) === key ? nextMatch.b : nextMatch.a) : '';
+      const date = nextMatch?.at || nextMatch?.day;
+      const opponent = teams[keyOf(opp)]?.name || m8.teams[keyOf(opp)]?.name;
       const rows = [];
       if (rosterText) rows.push([en ? `Who plays for ${name} in MLBB?` : `Кто играет в ${name} по MLBB?`, en ? `${rosterText}.` : `${rosterText}.`]);
       rows.push([en ? `When does ${name} play at M8?` : `Когда ${name} играет на M8?`, nextMatch
-        ? (en ? `Next: ${dayText(nextMatch.at, 'en')} at ${clock(nextMatch.at)} Moscow time${opp && teams[keyOf(opp)] ? ` against ${teams[keyOf(opp)].name}` : ''}.` : `Следующий матч — ${dayText(nextMatch.at, 'ru')} в ${clock(nextMatch.at)} по Москве${opp && teams[keyOf(opp)] ? ` против ${teams[keyOf(opp)].name}` : ''}.`)
+        ? (en
+          ? `Next match${opponent ? ' against ' + opponent : ''}${date ? ' on ' + dayText(date, 'en') : ''}${nextMatch.at ? ' at ' + clock(nextMatch.at) + ' Moscow time' : ', time TBA'}.`
+          : `Следующий матч${opponent ? ' против ' + opponent : ''}${date ? ' — ' + dayText(date, 'ru') : ''}${nextMatch.at ? ' в ' + clock(nextMatch.at) + ' по Москве' : ', время уточняется'}.`)
+        : champion === key ? (en ? 'M8 champion.' : 'Чемпион M8.')
         : out ? (en ? `The team has finished its M8 run with ${w}–${l} in matches.` : `Команда завершила выступление на M8 со счётом матчей ${w}–${l}.`)
-        : team.start === 'swiss' ? (en ? 'From the Swiss stage in Istanbul, starting January 3, 2027.' : 'Со Swiss-стадии в Стамбуле, она стартует 3 января 2027 года.')
-        : (en ? 'From the Wild Card in Bangkok, starting December 17, 2026.' : 'С Wild Card в Бангкоке, она стартует 17 декабря 2026 года.')]);
+        : (en ? 'The next match is yet to be announced.' : 'Следующий матч пока не объявлен.')]);
       rows.push([en ? `How did ${name} qualify for M8?` : `Как ${name} попала на M8?`, en ? `${routeName(team.route)}${team.place ? `, ${placeText(team.place, 'en')}` : ''}.` : `Через ${routeName(team.route)}${team.place ? ` (${placeText(team.place, 'ru')})` : ''}.`]);
       if (titles.length) rows.push([en ? `What has ${name} won?` : `Что выигрывала ${name}?`, `${titles.slice(0, 5).map(row => `${row.tournament} (${row.date.slice(0, 4)})`).join(', ')}.`]);
       if (usePool.total.length) rows.push([en ? `Which heroes does ${name} pick most?` : `Каких героев чаще берёт ${name}?`, `${usePool.total.slice(0, 5).map(row => en ? `${row.hero.en} (${row.n})` : `${row.hero.ru} (${row.n})`).join(', ')}.`]);
@@ -243,7 +270,7 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
     const cards = [...CIS].filter(key => teams[key]).map(key => {
       const team = teams[key];
       const roster = (team.roster || []).filter(player => POSITION_SLOT[player.position.toLowerCase().replace(/\s*\(.*\)$/, '')] !== undefined && !/\(stand-in|loan\)/i.test(player.position));
-      return `<a class="cis-card" href="${teamUrl(key)}"><span class="cis-card__top">${logo(team, 48)}<span><b>${esc(team.name)}</b><small>${esc(`${routeName(team.route)}, ${placeText(team.place, lang)}`)}</small></span></span><span class="cis-card__start">${team.start === 'swiss' ? t('Сразу в Swiss, с 3 января', 'Straight to Swiss, from Jan 3') : t('Wild Card, с 17 декабря', 'Wild Card, from Dec 17')}</span><span class="cis-card__roster">${esc(roster.map(player => player.nick).join(' · '))}</span></a>`;
+      return `<a class="cis-card" href="${teamUrl(key)}"><span class="cis-card__top">${logo(team, 48)}<span><b>${esc(team.name)}</b><small>${esc(`${routeName(team.route)}, ${placeText(team.place, lang)}`)}</small></span></span><span class="cis-card__start">${esc(teamStatus(key).label(lang))}</span><span class="cis-card__roster">${esc(roster.map(player => player.nick).join(' · '))}</span></a>`;
     }).join('');
     return cards ? `<section class="esports-block" id="m8-cis"><h2>${t('Команды СНГ на M8', 'CIS teams at M8')}</h2><div class="cis-cards">${cards}</div></section>` : '';
   };
@@ -252,16 +279,16 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
     const total = m8.participants.swiss.length + m8.participants.wildcard.length;
     const streams = (m8.streams?.ru || []).map(s => `${s.kind === 'youtube' ? 'YouTube' : s.kind === 'twitch' ? 'Twitch' : s.kind === 'vk' ? 'VK' : s.kind === 'tiktok' ? 'TikTok' : s.kind} ${s.handle}`).join(', ');
     return en ? [
-      ['When is M8 MLBB?', `The Wild Card runs December 17–20, 2026 in Bangkok; the Swiss stage, playoffs and the grand final are in Istanbul, January 3–23, 2027.`],
+      ['When is M8 MLBB?', `Bangkok hosted the Wild Card on December 17–20, 2026. Istanbul hosts the Swiss stage on January 3–10, 2027, playoffs on January 14–19 and the grand final on January 23.`],
       ['How many teams play at M8?', `${total}: ${m8.participants.swiss.length} start in the Swiss stage, ${m8.participants.wildcard.length} in the Wild Card.`],
       ['What is the M8 prize pool?', `$${new Intl.NumberFormat('en-US').format(m8.prize || 1000000)}.`],
-      ['Which CIS teams play at M8?', 'Team Spirit (MCC S8 champion) starts in the Swiss stage, Aurevia Team and Team Yandex in the Wild Card.']
+      ['Which CIS teams play at M8?', 'Team Spirit qualified directly for the Swiss stage. Team Yandex and Aurevia Team won their Wild Card groups and joined Team Spirit.']
     ] : [
-      ['Когда начинается M8 по MLBB?', 'Wild Card — 17–20 декабря 2026 года в Бангкоке. Swiss-стадия, плей-офф и гранд-финал — в Стамбуле с 3 по 23 января 2027 года.'],
+      ['Когда проходят матчи M8 по MLBB?', 'Wild Card прошёл 17–20 декабря 2026 года в Бангкоке. Даты матчей в Стамбуле в январе 2027 года — 3–10 января (Swiss), 14–19 января (плей-офф) и 23 января (гранд-финал).'],
       ['Где смотреть M8 на русском?', streams ? `Официальные русские трансляции: ${streams}.` : 'На официальных каналах MLBB СНГ.'],
       ['Сколько команд играет на M8?', `${total}: ${m8.participants.swiss.length} начинают со Swiss-стадии, ${m8.participants.wildcard.length} — с Wild Card.`],
       ['Какой призовой фонд у M8?', `$${new Intl.NumberFormat('ru-RU').format(m8.prize || 1000000).replace(/\s/g, ' ')}.`],
-      ['Кто от СНГ играет на M8?', 'Team Spirit, чемпион MCC S8, начинает сразу со Swiss-стадии. Aurevia Team и Team Yandex стартуют с Wild Card.'],
+      ['Кто от СНГ играет на M8?', 'Team Spirit вышла в Swiss напрямую как чемпион MCC S8. Team Yandex и Aurevia Team выиграли свои группы Wild Card и тоже прошли в Swiss.'],
       ['Как проходит M8?', 'Wild Card: две группы по пять команд, первые места проходят сразу, вторые и третьи играют плей-офф за последнее место. Swiss: 16 команд, три победы выводят в плей-офф, три поражения выбивают. Плей-офф: 8 команд, двойное выбывание. Гранд-финал — до четырёх побед.']
     ];
   };
@@ -286,7 +313,7 @@ export function m8Guides({ m8, teamsData, heroes, proMeta = null, cases = {} }) 
 function plural(n, forms) { const a = n % 100, b = n % 10; return forms[a > 10 && a < 15 ? 2 : b === 1 ? 0 : b > 1 && b < 5 ? 1 : 2]; }
 // "Russia" -> "Россия": the infobox writes countries in English.
 function countryFromName(name) {
-  const codes = { Russia: 'RU', Indonesia: 'ID', Philippines: 'PH', Malaysia: 'MY', Mongolia: 'MN', Brazil: 'BR', Turkey: 'TR', 'Saudi Arabia': 'SA', Thailand: 'TH', China: 'CN', Mexico: 'MX', Egypt: 'EG', Cambodia: 'KH', Myanmar: 'MM', Singapore: 'SG', 'United States': 'US', Peru: 'PE', Kazakhstan: 'KZ', Ukraine: 'UA', Serbia: 'RS' };
+  const codes = { Russia: 'RU', Indonesia: 'ID', Philippines: 'PH', Malaysia: 'MY', Mongolia: 'MN', Brazil: 'BR', Turkey: 'TR', 'Saudi Arabia': 'SA', Thailand: 'TH', Vietnam: 'VN', China: 'CN', Mexico: 'MX', Egypt: 'EG', Cambodia: 'KH', Myanmar: 'MM', Singapore: 'SG', 'United States': 'US', Peru: 'PE', Kazakhstan: 'KZ', Ukraine: 'UA', Serbia: 'RS' };
   const code = codes[String(name).trim()];
   try { return code ? new Intl.DisplayNames(['ru'], { type: 'region' }).of(code) : ''; } catch { return ''; }
 }
