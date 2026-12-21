@@ -57,14 +57,9 @@ export function mountOrder(doc, lang, heroes) {
       <h1 id="rc-title" tabindex="-1">${t('Расчёт стоимости буста','Boost cost calculator')}</h1>
       <div id="rc-saved" hidden>
         <button type="button" id="rc-resume"><strong></strong><span></span>${arrow}</button>
-        <button type="button" id="rc-discard" aria-controls="rc-reset-check" aria-expanded="false">
+        <button type="button" id="rc-discard">
           ${icon('M3 4v6h6 M3 10a9 9 0 1 1 2 8')}${t('Сбросить все параметры','Reset all settings')}
         </button>
-        <div id="rc-reset-check" role="group" aria-labelledby="rc-reset-label" hidden>
-          <span id="rc-reset-label">${t('Очистить расчёт и начать заново?','Clear this calculation and start over?')}</span>
-          <button type="button" id="rc-cancel">${t('Отмена','Cancel')}</button>
-          <button type="button" id="rc-reset">${t('Сбросить всё','Reset all')}</button>
-        </div>
       </div>
       <p class="rc-lead">${t('Выберите формат','Choose a boost type')}</p>
       <div class="boost-type-selector">${formats}</div>
@@ -138,6 +133,11 @@ export function mountOrder(doc, lang, heroes) {
       <h2 id="result-type" class="rc-sr"></h2>
       <div id="result-route" class="rc-pair"></div>
       <p class="result-target-note hidden" id="result-target-note"></p>
+      <div class="rc-facts">
+        <p id="rc-extras" hidden></p>
+        <p id="party-note" class="party-note hidden"></p>
+        <p id="rc-placement" hidden></p>
+      </div>
       <div class="rc-estimates">
         <p><span>${icon('M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2')}${t('Длительность','Duration')}</span><strong id="result-time"></strong></p>
         <p><span>${icon('M8 4h8v6a4 4 0 0 1-8 0z M8 6H3q0 6 5 6 M16 6h5q0 6-5 6 M12 14v6 M8 20h8')}${t('Оценка винрейта','Estimated win rate')}</span><strong id="result-winrate"></strong></p>
@@ -158,12 +158,7 @@ export function mountOrder(doc, lang, heroes) {
         <span>${t('Показать QR-код','Show QR code')}</span>
       </button>
       <div class="result-qr" id="result-qr" hidden></div>
-      <div class="rc-facts">
-        <p id="rc-extras" hidden></p>
-        <p id="party-note" class="party-note hidden"></p>
-        <p id="rc-placement" hidden></p>
-      </div>
     </section>`;
   doc.getElementById('rc-hero').setAttribute('data-roster',JSON.stringify(heroes));
-  doc.querySelector('link[href*="/styles/contact.css"]').href='/styles/contact.css?v=flow-3';
+  doc.querySelector('link[href*="/styles/contact.css"]').href='/styles/contact.css?v=flow-4';
 }

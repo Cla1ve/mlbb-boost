@@ -11,8 +11,6 @@ language: ru
 
 Сбросить все параметры
 
-Очистить расчёт и начать заново? Отмена Сбросить всё
-
 Выберите формат
 
  ![](/images/ranks/Mythic.webp) **Обычный буст**Бустер играет на вашем аккаунте![](/images/mlbb/filters/exp.webp)![](/images/mlbb/filters/mid.webp)![](/images/mlbb/filters/gold.webp) **На роли**Вы выбираете роль бустера ![](/images/heroes/ling.webp)![](/images/heroes/angela.webp) **В пати**Играете в одной команде с бустером ![](/images/heroes/fanny.webp) **На герое**Бустер поднимает ранг и MMR героя ![](/images/ranks/rising.webp) **Rising**Этапы и финал чемпионата дивизиона

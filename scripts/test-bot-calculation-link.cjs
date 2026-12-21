@@ -29,8 +29,9 @@ async function checkRising() {
         }
       }
       assert.equal(document.querySelectorAll('#rc-saved[hidden] #rc-resume').length,1);
-      assert.equal(document.querySelectorAll('#rc-saved > #rc-discard[aria-controls="rc-reset-check"]').length,1);
-      assert.equal(document.querySelectorAll('#rc-reset-check[hidden] button').length,2);
+      assert.equal(document.querySelectorAll('#rc-saved > #rc-discard').length,1);
+      assert.equal(document.querySelectorAll('#rc-saved button').length,2);
+      assert.ok(document.querySelector('#result-route ~ .rc-facts + .rc-estimates'));
       assert.equal(document.querySelectorAll('.rc-estimates strong').length,3);
       assert.equal(document.querySelectorAll('.rc-rank-change').length,2);
       assert.equal(document.querySelectorAll('.boost-type-btn').length, 5);
@@ -243,6 +244,17 @@ assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", con
     'https://t.me/Cla1ve?text=' + encodeURIComponent("Hello! I'd like to order: Standard boost, Legend V, 1⭐ → Mythic, 0⭐, $26.03."),
     'The English direct message carries the visible route and price');
   for (const id of ['result-type', 'result-route', 'discounted-price']) delete fields[id];
+  fields['result-time'] = {};
+  fields['result-start'] = {};
+  for (const lang of ['ru', 'en']) {
+    context.document.documentElement.lang = lang;
+    for (const type of ['standard', 'role', 'hero', 'party']) {
+      vm.runInContext(`selectBoostType('${type}'); displayResult(1000, '24 h', '90%', {}, null)`, context);
+      assert.equal(fields['result-start'].textContent, lang === 'ru' ? 'В течение часа' : 'Within an hour');
+      assert.equal(fields['result-time'].textContent,
+        type !== 'party' ? '24 h' : lang === 'ru' ? 'Зависит от вас' : 'Depends on you');
+    }
+  }
   context.document.documentElement.lang = 'ru';
   console.log('Bot links: both languages, all Rank types, original placement target and stale responses passed.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -1029,7 +1029,8 @@ function rankPicture(rank,size) {
 function renderPair(root, editable) {
   const [a,b]=['from','to'].map(rankDetail);
   const delta=calculateAbsoluteStars('to')-calculateAbsoluteStars('from');
-  const key=[a.name,a.stars,b.name,b.stars,delta].join('/');
+  const hero = !editable && activeHeroName() ? selectedHero : null;
+  const key=[a.name,a.stars,b.name,b.stars,delta,hero?.slug].join('/');
   if (root.dataset.pair === key) return;
   root.dataset.pair=key;
   root.dataset.copy=a.name+' '+a.stars+'★ → '+b.name+' '+b.stars+'★';
@@ -1061,6 +1062,14 @@ function renderPair(root, editable) {
     return node;
   });
   root.replaceChildren(nodes[0],gain,nodes[1]);
+  root.classList.toggle('rc-with-hero',!!hero);
+  if (hero) {
+    const identity = document.createElement('span');
+    identity.className = 'rc-identity';
+    identity.textContent = hero.name;
+    showReceiptImage(identity,'/images/heroes/'+hero.slug+'.webp');
+    root.prepend(identity);
+  }
 }
 
 function syncRouteSwitch() {
@@ -1357,22 +1366,15 @@ function readOrder() {
   } catch { /* Optional tab storage. */ }
 }
 
-function confirmReset(open, focus = true) {
-  const discard = byId('rc-discard');
-  discard.hidden = open;
-  discard.setAttribute('aria-expanded', String(open));
-  byId('rc-reset-check').hidden = !open;
-  if (focus) (open ? byId('rc-cancel') : discard).focus({preventScroll:true});
-}
-
 function showResume() {
-  confirmReset(false, false);
   const box = byId('rc-saved');
   const p = readOrder();
   box.hidden = !p;
   if (!p) return;
   const type = p.get('type');
-  const label = document.querySelector('.boost-type-btn[data-type="'+type+'"] .btn-label').textContent;
+  const hero = type === 'hero' && orderHeroes.find(h=>h.slug===p.get('hero'));
+  const label = hero ? rcText(hero.ru,hero.en)
+    : document.querySelector('.boost-type-btn[data-type="'+type+'"] .btn-label').textContent;
   const detail = side => {
     const [key,div] = (p.get(side)||'').split('-');
     const stars = p.get(side==='from'?'fs':'ts');
@@ -1385,10 +1387,6 @@ function showResume() {
     : to ? rcText('Цель · ','Target · ')+to : '';
   if (type==='rising') summary = p.get('view')==='final' ? rcText('Финал','Final') :
     rcText('Этап ','Stage ')+p.get('stage');
-  if (type==='hero' && !summary) {
-    const hero=orderHeroes.find(h=>h.slug===p.get('hero'));
-    if (hero) summary=rcText(hero.ru,hero.en);
-  }
   byId('rc-resume').querySelector('strong').textContent = p.get('step')==='result'
     ? rcText('Вернуться к цене','Return to price') : rcText('Продолжить расчёт','Continue calculation');
   byId('rc-resume').querySelector('span').textContent = [label,summary].filter(Boolean).join(' · ');
@@ -1422,13 +1420,8 @@ function bindReturn() {
       refreshHero();
     }
   };
-  byId('rc-discard').onclick = () => confirmReset(true);
-  byId('rc-cancel').onclick = () => confirmReset(false);
-  byId('rc-reset-check').onkeydown = event => {
-    if (event.key === 'Escape') confirmReset(false);
-  };
-  byId('rc-reset').onclick = () => {
-    if (byId('rc-reset-check').hidden || flow.screen !== 'formats') return;
+  byId('rc-discard').onclick = () => {
+    if (flow.screen !== 'formats') return;
     memoryDraft = null;
     try { sessionStorage.removeItem(draftKey); } catch {}
     resetCalibrationSelection();
@@ -1926,14 +1919,13 @@ function displayResult(originalPrice, estimatedTime, winrate, calculation, place
   if (extras) {
     const weak = currentBoostType !== 'party' && byId('weak-account')?.checked;
     extras.textContent = [
-      currentBoostType === 'hero' && (activeHeroName() || rcText('Выбор героя в Telegram','Hero to be confirmed')),
+      currentBoostType === 'hero' && !activeHeroName() && rcText('Выбор героя в Telegram','Hero to be confirmed'),
       currentBoostType === 'role' && executionLabel(),
       weak && rcText('Слабый аккаунт +10%', 'Weak account +10%')
     ].filter(Boolean).join(' · ');
     extras.hidden = !extras.textContent;
     const role = executionRole(currentBoostType);
     if (role) showReceiptImage(extras,'/images/mlbb/filters/'+lanes[role][0]+'.webp');
-    if (activeHeroName()) showReceiptImage(extras,'/images/heroes/'+selectedHero.slug+'.webp');
   }
   if (resultRoute) renderPair(resultRoute,false);
   const targetNote = document.getElementById('result-target-note');
@@ -1948,15 +1940,12 @@ function displayResult(originalPrice, estimatedTime, winrate, calculation, place
 
   const start = document.getElementById('result-start');
   const party = currentBoostType === 'party';
-  if (start) start.textContent = party
-    ? (useUsd ? 'Within an hour' : 'В течение часа')
-    : (useUsd ? 'Arrange with your booster' : 'Согласуете с бустером');
+  if (start) start.textContent = rcText('В течение часа','Within an hour');
   if (resultTime) {
-    resultTime.classList.toggle('rc-schedule',party);
     const duration = useUsd ? String(estimatedTime)
       .replace(/день|дня|дней/g, 'd').replace(/часов|часа|час/g, 'h')
       .replace(/минуты|минут|минута|мин/g, 'min').replace('уточняется','To be confirmed') : estimatedTime;
-    resultTime.textContent = party ? (useUsd ? 'Depends on your schedule' : 'Зависит от вашего графика') : duration;
+    resultTime.textContent = party ? rcText('Зависит от вас','Depends on you') : duration;
   }
   if (resultWinrate) resultWinrate.textContent = useUsd && winrate === 'уточняется' ? 'To be confirmed' : winrate;
 

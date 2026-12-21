@@ -11,8 +11,6 @@ JavaScript is required for automatic calculation. [View prices](https://boostmlb
 
 Reset all settings
 
-Clear this calculation and start over? Cancel Reset all
-
 Choose a boost type
 
  ![](/images/ranks/Mythic.webp) **Standard boost**A booster plays on your account![](/images/mlbb/filters/exp.webp)![](/images/mlbb/filters/mid.webp)![](/images/mlbb/filters/gold.webp) **Role boost**Choose the role your booster plays ![](/images/heroes/ling.webp)![](/images/heroes/angela.webp) **Party boost**Play on the same team as your booster ![](/images/heroes/fanny.webp) **Hero boost**Raise your rank and your hero’s MMR ![](/images/ranks/rising.webp) **Rising**Division Championship stages and final
