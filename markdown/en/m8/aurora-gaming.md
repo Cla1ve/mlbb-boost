@@ -94,7 +94,7 @@ Opponent
 
 Score
 
-January 3, time TBA
+January 4, time TBA
 
 Swiss, round 1
 
@@ -264,7 +264,7 @@ Lunar (exp lane), Tienzy (jungle), Rosa (mid), Sigibum (gold lane), Pagu (roam),
 
 When does Aurora Gaming play at M8?
 
-Next match against Aurevia Team on January 3, time TBA.
+Next match against Aurevia Team on January 4, time TBA.
 
 How did Aurora Gaming qualify for M8?
 

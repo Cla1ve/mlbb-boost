@@ -100,7 +100,7 @@ Opponent
 
 Score
 
-January 3, time TBA
+January 4, time TBA
 
 Swiss, round 1
 
@@ -276,7 +276,7 @@ MuMu (exp lane), Xeno (jungle), Cuffin (mid), Saano (gold lane), Koba (gold lane
 
 When does Team Falcons play at M8?
 
-Next match against Team Yandex on January 3, time TBA.
+Next match against Team Yandex on January 4, time TBA.
 
 How did Team Falcons qualify for M8?
 

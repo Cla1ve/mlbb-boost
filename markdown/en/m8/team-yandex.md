@@ -138,7 +138,7 @@ Wild Card, group A
 
 1:0
 
-January 3, time TBA
+January 4, time TBA
 
 Swiss, round 1
 
@@ -270,7 +270,7 @@ Castle (exp lane), Yustinian (jungle), Kodjikk (mid), Black march (gold lane), A
 
 When does Team Yandex play at M8?
 
-Next match against Team Falcons on January 3, time TBA.
+Next match against Team Falcons on January 4, time TBA.
 
 How did Team Yandex qualify for M8?
 

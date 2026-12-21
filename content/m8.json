@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:11:52Z",
+ "updated": "2026-12-21T08:44:35Z",
  "event": "M8 World Championship",
  "source": "https://liquipedia.net/mobilelegends/M8_World_Championship",
  "start": "2026-12-17",
@@ -1567,16 +1567,6 @@
      {
       "id": "M8SWISSRD1-M1",
       "bo": 1,
-      "a": "bigetron by vitality",
-      "b": "team rey",
-      "score": null,
-      "winner": 0,
-      "at": null,
-      "day": "2027-01-03"
-     },
-     {
-      "id": "M8SWISSRD1-M2",
-      "bo": 1,
       "a": "fut esports",
       "b": "selangor red giants",
       "score": null,
@@ -1585,17 +1575,7 @@
       "day": "2027-01-03"
      },
      {
-      "id": "M8SWISSRD1-M3",
-      "bo": 1,
-      "a": "falcon esports",
-      "b": "vigor apex",
-      "score": null,
-      "winner": 0,
-      "at": null,
-      "day": "2027-01-03"
-     },
-     {
-      "id": "M8SWISSRD1-M4",
+      "id": "M8SWISSRD1-M2",
       "bo": 1,
       "a": "team spirit",
       "b": "aurora gaming ph",
@@ -1605,17 +1585,27 @@
       "day": "2027-01-03"
      },
      {
-      "id": "M8SWISSRD1-M5",
+      "id": "M8SWISSRD1-M3",
       "bo": 1,
-      "a": "the mongolz",
-      "b": "team falcons ph",
+      "a": "bigetron by vitality",
+      "b": "team rey",
       "score": null,
       "winner": 0,
       "at": null,
       "day": "2027-01-03"
      },
      {
-      "id": "M8SWISSRD1-M6",
+      "id": "M8SWISSRD1-M4",
+      "bo": 1,
+      "a": "falcon esports",
+      "b": "vigor apex",
+      "score": null,
+      "winner": 0,
+      "at": null,
+      "day": "2027-01-03"
+     },
+     {
+      "id": "M8SWISSRD1-M5",
       "bo": 1,
       "a": "dreammax e-sports",
       "b": "natus vincere",
@@ -1625,24 +1615,34 @@
       "day": "2027-01-03"
      },
      {
-      "id": "M8SWISSRD1-M7",
+      "id": "M8SWISSRD1-M6",
       "bo": 1,
-      "a": "aurora gaming",
-      "b": "aurevia team",
+      "a": "the mongolz",
+      "b": "team falcons ph",
       "score": null,
       "winner": 0,
       "at": null,
       "day": "2027-01-03"
      },
      {
-      "id": "M8SWISSRD1-M8",
+      "id": "M8SWISSRD1-M7",
       "bo": 1,
       "a": "team falcons",
       "b": "team yandex",
       "score": null,
       "winner": 0,
       "at": null,
-      "day": "2027-01-03"
+      "day": "2027-01-04"
+     },
+     {
+      "id": "M8SWISSRD1-M8",
+      "bo": 1,
+      "a": "aurora gaming",
+      "b": "aurevia team",
+      "score": null,
+      "winner": 0,
+      "at": null,
+      "day": "2027-01-04"
      }
     ]
    },

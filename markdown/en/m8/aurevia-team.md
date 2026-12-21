@@ -134,7 +134,7 @@ Wild Card, group B
 
 1:0
 
-January 3, time TBA
+January 4, time TBA
 
 Swiss, round 1
 
@@ -232,7 +232,7 @@ BadKot (exp lane), Magistor (jungle), Orb1t (jungle), Bober (mid), Super Egorka 
 
 When does Aurevia Team play at M8?
 
-Next match against Aurora Gaming on January 3, time TBA.
+Next match against Aurora Gaming on January 4, time TBA.
 
 How did Aurevia Team qualify for M8?
 
