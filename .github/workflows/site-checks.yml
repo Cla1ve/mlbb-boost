@@ -15,10 +15,14 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Check tracked files and public API snapshot
+        run: node .github/check-public-tree.mjs
       - run: npm ci
       - name: Validate committed site
         timeout-minutes: 8
@@ -32,4 +36,4 @@ jobs:
       - name: Ensure generated content is reproducible
         run: |
           npm run site:build
-          git diff --exit-code
+          git diff --stat --exit-code

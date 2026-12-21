@@ -90,6 +90,7 @@ jobs:
             echo "The build produced no change."
             exit 0
           fi
+          node .github/check-public-tree.mjs
           git commit -m "chore(patches): update patch notes"
           git push origin HEAD:main
           # GITHUB_TOKEN commits do not trigger the default Pages build.
