@@ -1541,7 +1541,7 @@ function renderCommonHead(locale = 'ru') {
   <link rel="stylesheet" href="/styles/ui.css?v=40">
   <link rel="stylesheet" href="/styles/arena.css?v=9">
   <link rel="stylesheet" href="/styles/journal.css?v=7">
-  <link rel="stylesheet" href="/styles/offers.css?v=2">`;
+  <link rel="stylesheet" href="/styles/offers.css?v=3">`;
 }
 
 function renderScripts() {
@@ -2053,7 +2053,7 @@ function renderBlock(block, locale = 'ru') {
       // The price offer (scripts/offer-banners.mjs), at the end and in the middle of long reads. Its title is not a section heading.
       return OFFERS.price({
         lang: locale, title: block.title, href: siteHref(block.href, locale), seed: block.seed || block.id, id: block.id,
-        offer: block.offerId || 'article-end', position: 'article',
+        offer: block.offerId || 'article-end', position: block.position,
         linkAttrs: `data-news-cta data-cta-position="${escapeHtml(block.position)}"`
       });
     default:
@@ -2066,28 +2066,34 @@ function renderBlock(block, locale = 'ru') {
 const RU_RANKS_TEXT = 'Укажите текущий ранг и цель. Цена появится сразу на сайте.';
 const EN_RANKS_TEXT = 'Pick your current rank and target to see the price right away.';
 const INLINE_OFFERS = {
+  // Relocate the sole CTA after the main answer, keeping step-by-step instructions intact.
+  'mlbb-beginner-guide': { before: 'mistakes', replaceEnd: true },
+  'mlbb-new-heroes-2026': { before: 'now', replaceEnd: true },
+  'mlbb-collaborations': { before: 'years-2019-2021', replaceEnd: true },
+  'mlbb-change-nickname': { before: 'invisible', replaceEnd: true },
+  'msc-2026-playoff-schedule': { before: 'champion-path', replaceEnd: true },
   'mlbb-meta-tier-list': { before: 'bans', href: '/order.html?type=standard&to=immortal&ts=100', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит дойти до Бессмертного?', text: 'Цель уже выбрана в калькуляторе, укажите только свой текущий ранг.', button: 'Рассчитать цену' },
     en: { title: 'What does a boost to Mythical Immortal cost?', text: 'The target is already set in the calculator, just pick your current rank.', button: 'Check the price' } },
-  'mlbb-who-to-ban': { before: 'by-rank', ranks: ['Mythical_Immortal'],
+  'mlbb-who-to-ban': { replaceEnd: true, before: 'by-rank', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит подняться на ранг выше?', text: 'Укажите текущий ранг и цель. Цена появится сразу, без регистрации.', button: 'Рассчитать цену' },
     en: { title: 'How much is a boost to the next rank?', text: 'Pick your current rank and target. The price shows up right away, no sign-up.', button: 'Check the price' } },
   'mlbb-rank-up-solo': { before: 'heroes', href: '/order.html?type=standard&to=mythic&ts=0', ranks: ['Mythic'],
     ru: { title: 'Сколько стоит этот путь с бустером?', text: 'Цель «Мифик» уже выбрана в калькуляторе, укажите свой текущий ранг.', button: 'Рассчитать цену' },
     en: { title: 'What would this climb cost with a booster?', text: 'Mythic is already set as the target, just pick your current rank.', button: 'Check the price' } },
-  'mlbb-ranks-in-order': { before: 'matches', ranks: ['Mythical_Immortal'],
+  'mlbb-ranks-in-order': { replaceEnd: true, before: 'matches', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит дойти до нужного ранга?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'How much is a boost to the rank you want?', text: EN_RANKS_TEXT, button: 'Check the price' } },
   'mlbb-season-end-rank-reset': { before: 'rewards', href: '/order.html?type=standard&from=epic-2&fs=1', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит вернуть ранг после сброса?', text: 'Мифик до 99 звёзд начинает сезон с Эпика II. Он уже стоит в калькуляторе, выберите свою цель.', button: 'Рассчитать цену' },
     en: { title: 'What does it cost to win your rank back?', text: 'Mythic up to 99 stars restarts from Epic II. It is already set, pick your target.', button: 'Check the price' } },
-  'mlbb-builds-2026': { before: 'items', ranks: ['Mythical_Immortal'],
+  'mlbb-builds-2026': { replaceEnd: true, before: 'items', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сборка есть. Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'Build sorted. What does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-emblems': { before: 'examples', ranks: ['Mythical_Immortal'],
+  'mlbb-emblems': { replaceEnd: true, before: 'talents', ranks: ['Mythical_Immortal'],
     ru: { title: 'Сколько стоит поднять ранг?', text: RU_RANKS_TEXT, button: 'Рассчитать цену' },
     en: { title: 'How much does a rank boost cost?', text: EN_RANKS_TEXT, button: 'Check the price' } },
-  'mlbb-starlight': { before: 'year-2026', ranks: ['Mythical_Immortal'],
+  'mlbb-starlight': { replaceEnd: true, before: 'year-2026', ranks: ['Mythical_Immortal'],
     ru: { title: 'Звёзды ранга за алмазы не купить', text: 'Их поднимет бустер. Укажите текущий ранг и цель, цена появится сразу.', button: 'Рассчитать цену' },
     en: { title: 'Rank stars are not sold for diamonds', text: 'A booster can earn them for you. Pick your ranks to see the price right away.', button: 'Check the price' } },
   'mlbb-server-region-id': { before: 'top', href: '/order.html?type=hero', ranks: ['Mythical_Immortal'],

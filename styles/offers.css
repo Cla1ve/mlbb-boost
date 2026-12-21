@@ -78,6 +78,54 @@
   .bo .bo__body { max-width: 52%; padding: 30px 8px 30px 36px; gap: 14px; }
 }
 
+/* Between sections keep the next heading in reach. Use the same art, price and calculator link. */
+.bo.bo--inline, .bo[data-rank-offer="article-inline"] {
+  container-name: bo-inline;
+  margin-block: 28px;
+}
+@container bo-inline (min-width: 0px) {
+  .bo .bo__art {
+    --zoom: 1.06;
+    position: absolute; inset: 0 0 0 auto; width: 44%; height: auto;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 62%);
+    mask-image: linear-gradient(90deg, transparent, #000 62%);
+  }
+  .bo .bo__body { margin: 0; gap: 8px; padding: 16px; }
+  .bo .bo__title {
+    max-width: 69%; font-size: clamp(1.125rem, 5.6cqi, 1.5rem);
+    line-height: 1.18; overflow-wrap: anywhere;
+  }
+  .bo .bo__price { font-size: .9375rem; gap: 0 6px; }
+  .bo .bo__price b { font-size: 1.625rem; }
+  .bo .bo__act { width: auto; margin-top: 2px; gap: 6px; }
+  .bo a.bo__btn { min-height: 46px; padding: 0 16px; font-size: 1rem; gap: 8px; }
+  .bo .bo__note { color: var(--soft); }
+}
+@container bo-inline (max-width: 519px) {
+  .bo .bo__pill { display: none; }
+}
+@container bo-inline (min-width: 520px) {
+  .bo .bo__body { padding: 18px 22px; }
+  .bo .bo__act { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+  .bo a.bo__btn { width: auto; }
+  .bo .bo__note { text-shadow: 0 1px 4px #07191b; }
+}
+@container bo-inline (min-width: 920px) {
+  .bo .bo__art { width: 36%; }
+  .bo .bo__body {
+    width: 70%; padding: 20px 24px; align-items: center;
+    grid-template-columns: minmax(0, 1fr) auto; column-gap: 22px;
+  }
+  .bo .bo__title { max-width: none; }
+  .bo .bo__act { grid-area: 1 / 2 / 4 / 3; display: grid; margin: 0; }
+  .bo a.bo__btn { min-height: 50px; padding: 0 22px; }
+}
+/* A query or role filter hides the new releases. Also skip the editorial series and offer
+   so the results (or the reset button) immediately follow the search controls. */
+.skins-hub [data-skins-new][hidden] ~ #series,
+.skins-hub [data-skins-new][hidden] ~ .bo,
+.items-page:has(#item-empty:not([hidden])) > .bo { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
   .bo.is-seen a.bo__btn { animation: none; }
   .bo .bo__art img { transition: none; }

@@ -156,18 +156,41 @@ function placeOffers(document, file, guide, lang) {
     if (faq) faq.before(block); else article.append(block);
     contained(block);
   }
-  // Keep the entire interactive section together. Move the original link, preserving its calculator settings.
+  // Move the existing link as one unit. Filters and their results must stay together.
   const banner = article.querySelector('aside.bo');
   if (!banner) return;
-  const anchor = file === 'm8/index.html' ? article.querySelector('#m8-stages')
-    : file === 'heroes/index.html' ? article.querySelector('details.tier-method')
-    : ['patches/index.html', 'patches/test/index.html'].includes(file) ? article.querySelector('#archive')
-    : null;
-  if (anchor) {
-    if (anchor.id === 'm8-stages' || anchor.id === 'archive') anchor.before(banner);
-    else anchor.after(banner);
-    banner.dataset.offerPosition = anchor.id === 'archive' ? 'before-archive' : anchor.id === 'm8-stages' ? 'before-schedule' : 'after-tier-list';
+  const place = (anchor, side, position, compact = true) => {
+    if (!anchor) return;
+    anchor[side](banner);
+    banner.dataset.offerPosition = position;
+    if (compact) banner.classList.add('bo--inline');
     contained(banner);
+  };
+  if (file === 'm8/index.html') {
+    place(article.querySelector('#m8-stages'), 'before', 'before-schedule', false);
+  } else if (guide.kind === 'esports') {
+    place(article.querySelector('#matches'), 'after', 'after-team-matches');
+  } else if (file === 'heroes/index.html') {
+    place(article.querySelector('details.tier-method'), 'after', 'after-tier-list', false);
+  } else if (file.startsWith('heroes/best-')) {
+    place(article.querySelector('.list-page > #table'), 'after', 'after-role-table');
+  } else if (file === 'patches/index.html' || file === 'patches/test/index.html') {
+    place(article.querySelector('#archive'), 'before', 'before-archive', false);
+  } else if (guide.kind === 'patch') {
+    // Short notes can be read in one pass. On long ones use the gap after the linked summary.
+    if (article.querySelectorAll('.pt-groups .pt-card, .pt-groups .pt-feature').length >= 8) {
+      place(article.querySelector('.pt-verdict'), 'after', 'after-patch-summary');
+    }
+  } else if (file === 'skins/index.html') {
+    place(article.querySelector('.skins-hub > #heroes'), 'before', 'after-skin-series');
+  } else if (guide.kind === 'skin' && article.querySelector('.skin-hero')) {
+    place(article.querySelector('#hero-skins, #series'), 'before', 'after-skin-details');
+  } else if (file === 'skins/how-to-get.html') {
+    place(article.querySelector('#series'), 'before', 'after-skin-guide');
+  } else if (file === 'items/index.html') {
+    place(article.querySelector('#popular'), 'before', 'after-item-catalog');
+  } else if (guide.kind === 'item' && article.querySelector('.item-chapters > :is(#effect, #recipe, #heroes)')) {
+    place(article.querySelector('.item-chapters > #story, .item-chapters > #more'), 'before', 'after-item-details');
   }
 }
 const changedDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(data.checkedAt));
@@ -716,7 +739,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     }
     document.querySelectorAll('link[href*="/styles/offers.css"], script[src*="/js/offers.js"]').forEach(node => node.remove());
     if (document.querySelector('main .bo')) {
-      const offerStyle = document.createElement('link'); offerStyle.rel = 'stylesheet'; offerStyle.href = '/styles/offers.css?v=2'; document.head.append(offerStyle);
+      const offerStyle = document.createElement('link'); offerStyle.rel = 'stylesheet'; offerStyle.href = '/styles/offers.css?v=3'; document.head.append(offerStyle);
       const offerScript = document.createElement('script'); offerScript.src = '/js/offers.js?v=2'; offerScript.setAttribute('defer', ''); document.head.append(offerScript);
     }
     document.querySelector('link[href*="/styles/ui.css"]')?.remove();

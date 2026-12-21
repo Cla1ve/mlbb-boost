@@ -27,19 +27,66 @@ const paths = [...urls.map(url => new URL(url).pathname), '/404.html', '/en/404.
 function checkOffers(document, pathname) {
   assert(!document.querySelector('[data-season-start], .wo'), pathname + ': retired world title banner');
   const route = pathname.replace(/^\/en\//, '/');
-  if (!['/m8/', '/patches/', '/patches/test/', '/heroes/'].includes(route)) return;
-  const banners = document.querySelectorAll('main aside.bo');
+  const catalog = /^\/(heroes|items|skins|patches|m8)\//.test(route);
+  const news = route.startsWith('/news/');
+  if (!catalog && !news && !['/glossary/', '/nickname-generator/'].includes(route)) return;
+  const banners = [...document.querySelectorAll('main aside.bo')];
+  const calculator = pathname.startsWith('/en/') ? '/en/order.html' : '/order.html';
+  const targets = banners.map(banner => new URL(banner.querySelector('a').getAttribute('href'), origin));
+  for (const url of targets) {
+    assert.equal(url.origin, origin, pathname);
+    assert.equal(url.pathname, calculator, pathname);
+  }
+  if (news && route !== '/news/') {
+    assert(banners.length >= 1 && banners.length <= 2, pathname);
+    assert.equal(new Set(targets.map(url => url.href)).size, banners.length, pathname + ': duplicate calculator target');
+    for (const banner of banners) {
+      assert.equal(banner.dataset.offerPosition, banner.querySelector('[data-news-cta]').dataset.ctaPosition, pathname);
+      if (banner.dataset.rankOffer === 'article-inline') {
+        assert.equal(banner.dataset.offerPosition, 'before-' + banner.nextElementSibling.id, pathname);
+      }
+    }
+    return;
+  }
   assert.equal(banners.length, 1, pathname + ': expected one rank calculator');
-  const banner = banners[0];
-  const url = new URL(banner.querySelector('a').getAttribute('href'), origin);
-  assert.equal(url.pathname, pathname.startsWith('/en/') ? '/en/order.html' : '/order.html');
+  const [banner] = banners;
+  const [url] = targets;
+  const previous = banner.previousElementSibling;
+  const next = banner.nextElementSibling;
   if (route === '/m8/') {
     assert.equal(banner.parentElement.id, 'm8-live');
-    assert.equal(banner.nextElementSibling?.id, 'm8-stages');
+    assert.equal(next?.id, 'm8-stages');
     assert.equal(url.searchParams.get('to'), 'immortal');
     assert.equal(url.searchParams.get('ts'), '100');
-  } else if (route === '/heroes/') assert(banner.previousElementSibling?.matches('.tier-method'));
-  else assert.equal(banner.nextElementSibling?.id, 'archive');
+  } else if (route.startsWith('/m8/')) {
+    assert.equal(previous?.id, 'matches', pathname);
+  } else if (route === '/heroes/') {
+    assert(previous?.matches('.tier-method'));
+  } else if (route.startsWith('/heroes/best-')) {
+    assert.equal(previous?.id, 'table', pathname);
+    assert.equal(url.searchParams.get('type'), 'role', pathname);
+  } else if (route === '/patches/' || route === '/patches/test/') {
+    assert.equal(next?.id, 'archive', pathname);
+  } else if (route.startsWith('/patches/')) {
+    assert(previous?.matches('.pt-groups') || (previous?.matches('.pt-verdict') && next?.matches('[data-pt-tools]')), pathname);
+    if (route === '/patches/s43-dec-16.html') assert(previous?.matches('.pt-verdict'), pathname);
+  } else if (route === '/skins/') {
+    assert.equal(previous?.id, 'series', pathname);
+    assert.equal(next?.id, 'heroes', pathname);
+  } else if (document.querySelector('.skin-page .skin-hero, .skin-page .skin-mast')) {
+    const slug = route.split('/')[2].replace(/\.html$/, '');
+    assert.equal(url.searchParams.get('type'), 'hero', pathname);
+    assert.equal(url.searchParams.get('hero'), slug, pathname);
+    assert(url.searchParams.get('hn'), pathname);
+    if (document.querySelector('.skin-hero') && document.querySelector('#hero-skins')) {
+      assert.equal(next?.id, 'hero-skins', pathname);
+    }
+  } else if (route === '/items/') {
+    assert.equal(next?.id, 'popular', pathname);
+    assert(!banner.closest('.arena-workspace'), pathname);
+  } else if (route.startsWith('/items/') && document.querySelector('.item-chapters #more')) {
+    assert(next?.matches('#story, #more'), pathname);
+  }
 }
 for (const pathname of paths) {
   const source = await read(filename(pathname));
